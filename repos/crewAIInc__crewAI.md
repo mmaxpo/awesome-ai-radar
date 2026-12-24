@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2023-10-27 |
 | 📦 **Latest release** | [1.15.54](https://github.com/crewAIInc/crewAI/releases/tag/1.15.54) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 310.6 MB |
+| 💾 **Size** | 314.1 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
 ### [1.15.54](https://github.com/crewAIInc/crewAI/releases/tag/1.15.54)
-<sub>2026-12-19 · 4d ago</sub>
+<sub>2026-12-19 · 5d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [1.15.53](https://github.com/crewAIInc/crewAI/releases/tag/1.15.53)
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52)
-<sub>2026-12-11 · 11d ago</sub>
+<sub>2026-12-11 · 12d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51)
-<sub>2026-12-08 · 14d ago</sub>
+<sub>2026-12-08 · 15d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50)
-<sub>2026-12-04 · 18d ago</sub>
+<sub>2026-12-04 · 19d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [feat(agent): strengthen the standalone kickoff loop (#11281)](https://github.com/crewAIInc/crewAI/commit/c9beff7a94e96fb305b37160ff6e1690f9787abf) | lorenzejay |
-| 2026-12-23 | [perf(agent): open the model connection when a chat starts (#11198)](https://github.com/crewAIInc/crewAI/commit/787e76622bab063a5aa1f1490ec91e5739ed1714) | lorenzejay |
-| 2026-12-23 | [fix(cli): end crewai run promptly when the chat quits mid-turn (#11206)](https://github.com/crewAIInc/crewAI/commit/918a3da4b40f088cad0671c721a904a13fe445ec) | lorenzejay |
-| 2026-12-23 | [feat(cli): show how long a chat turn has been waiting in the TUI (#11…](https://github.com/crewAIInc/crewAI/commit/1715072b5e1e886456b86afe9d959675178dad3a) | lorenzejay |
-| 2026-12-23 | [perf(cli): redraw only what changed in the chat TUI (#11199)](https://github.com/crewAIInc/crewAI/commit/8190bca1c90acf40bb634a02a61b76f1a7422197) | lorenzejay |
-| 2026-12-23 | [fix(deps): raise pypdf to 7.2 and wcmatch to 13 for new advisories (#…](https://github.com/crewAIInc/crewAI/commit/16c082bafa2a281f9ed9101bf49a1b71f3f9f004) | lorenzejay |
-| 2026-12-22 | [perf(mcp): list an agent's mcp servers at once instead of one by one …](https://github.com/crewAIInc/crewAI/commit/637b78ac1b338b1c91bd442c3ebe0164cdb6091a) | joaomdmoura |
-| 2026-12-22 | [fix(telemetry): carry each task's declared templates on its spans (#1…](https://github.com/crewAIInc/crewAI/commit/0a5b1bad5a4eece99d6e1c5b3ecba3bf2f727c20) | alexmarchenko-crewai |
-| 2026-12-22 | [perf(llms): skip the token count request when a prompt cannot overflo…](https://github.com/crewAIInc/crewAI/commit/052f43e4652c866d9963f3e87cebce0b5d50ec87) | RaghavChamadiya |
-| 2026-12-22 | [perf(agent): summarize a long chat once instead of on every turn (#11…](https://github.com/crewAIInc/crewAI/commit/b018de01882d9ddd6cd820e946cd729afd4cd7d7) | lorenzejay |
+| 2026-12-24 | [fix(files): fetch FileUrl and spreadsheet URLs through the SSRF guard…](https://github.com/crewAIInc/crewAI/commit/80b769d746105c3d593f7cdc0c94446d626dbb5e) | Vidit-Ostwal |
+| 2026-12-24 | [refactor(security): move the SSRF guard to crewai-core and refuse hid…](https://github.com/crewAIInc/crewAI/commit/aa61ef80ff431274559eaf68f0c7169af2d37e60) | Vidit-Ostwal |
+| 2026-12-24 | [fix(checkpoint): keep keys of tools and MCP servers out of checkpoint…](https://github.com/crewAIInc/crewAI/commit/31d70eca25f8a16fd649f126cf851bac710ca2ba) | joaomdmoura |
+| 2026-12-24 | [fix(a2a): check audience and issuer when introspecting oauth2 tokens …](https://github.com/crewAIInc/crewAI/commit/5b99b514926a70d625f3e238bf5bd8b31a472d06) | joaomdmoura |
+| 2026-12-24 | [docs: match the login, telemetry and install docs to recent changes (…](https://github.com/crewAIInc/crewAI/commit/53b9132233724d12cae70ac7db1f203e5eb5ba45) | joaomdmoura |
+| 2026-12-24 | [feat(skills): let an agent read the files of an always-on skill (#11353)](https://github.com/crewAIInc/crewAI/commit/8a8468d9ff91364cafe6c19bd300ce354485125e) | joaomdmoura |
+| 2026-12-24 | [fix: keep runs that share an agent apart (#11355)](https://github.com/crewAIInc/crewAI/commit/249760c22a9e72ab55e9adcd783a48d377b08f4a) | joaomdmoura |
+| 2026-12-23 | [feat: reasoning_effort works for GPT-6 Luna when it uses tools (#11318)](https://github.com/crewAIInc/crewAI/commit/531fb176af6a1b844271a4b83f877ac8bb4ce5d9) | joaomdmoura |
+| 2026-12-23 | [fix(agent): log no second error when a timed-out kickoff stops (#11352)](https://github.com/crewAIInc/crewAI/commit/97ad500ab6b59f5d5fddded349e1c56b35608789) | joaomdmoura |
+| 2026-12-23 | [feat(agent): pick a model for each run from several (#11317)](https://github.com/crewAIInc/crewAI/commit/093f1b9449cb5d84badc9ebde5ef46592e0cfd86) | joaomdmoura |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

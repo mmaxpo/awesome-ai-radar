@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.7k |
-| 🍴 **Forks** | 278 |
-| 🐞 **Open issues + PRs** | [1.5k](https://github.com/BraveOPotato/NoSignups/issues) |
+| 🍴 **Forks** | 279 |
+| 🐞 **Open issues + PRs** | [1.6k](https://github.com/BraveOPotato/NoSignups/issues) |
 | 💻 **Languages** | TypeScript 62% · CSS 27% · Python 10% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-08 (14d ago) |
+| 🕒 **Last activity** | 2026-12-08 (15d ago) |
 | 📅 **Created** | 2026-05-07 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

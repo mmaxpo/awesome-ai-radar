@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 29.1k |
-| 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [478](https://github.com/dmlc/xgboost/issues) |
+| ⭐ **Stars** | 29.2k |
+| 🍴 **Forks** | 9.1k |
+| 🐞 **Open issues + PRs** | [479](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 16% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.5.0](https://github.com/dmlc/xgboost/releases/tag/v3.5.0) — Release 3.5.0 stable
-<sub>2026-12-21 · 2d ago</sub>
+<sub>2026-12-21 · 3d ago</sub>
 
 > **Release notes**
 > https://xgboost.readthedocs.io/en/latest/changes/v3.5.0.html
@@ -82,6 +82,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [Basic support for ppc64le. (#13019)](https://github.com/dmlc/xgboost/commit/e691f346ecb9f94b60c79525dc9a5b6ded269e1c) | trivialfis |
 | 2026-12-23 | [[R] Fix flaky model compatibility check. (#13012)](https://github.com/dmlc/xgboost/commit/c5592ddfd75581e4215fca27df23dd9a52b2d428) | trivialfis |
 | 2026-12-22 | [Suppress warnings from sphinx-llm. (#12992)](https://github.com/dmlc/xgboost/commit/f8af6f745a7a18201aaf0f93c03ca7cb72f4a7a5) | trivialfis |
 | 2026-12-22 | [Cleanup stats. (#13004)](https://github.com/dmlc/xgboost/commit/7b151b52ba9429e66d43a96ad6a9c40c39ed1ed2) | trivialfis |
@@ -91,7 +92,6 @@
 | 2026-12-21 | [Deterministic scan by weight (#13003)](https://github.com/dmlc/xgboost/commit/a99f6c6db200893ef236bf6d92e4d8d65b558a99) | trivialfis |
 | 2026-12-19 | [Make radix select deterministic. (#13002)](https://github.com/dmlc/xgboost/commit/0352108b02b9066570cc72bdbeea80ebc800204b) | trivialfis |
 | 2026-12-17 | [Fix and cleanup distributed tests. (#12999)](https://github.com/dmlc/xgboost/commit/1de8d6d45fd56b33fdc757158913f6d3aa07e4a1) | trivialfis |
-| 2026-12-17 | [v3.5.0 release note. (#12994)](https://github.com/dmlc/xgboost/commit/5d2d00abe6e406c7577738b6643e7d1421a33752) | trivialfis |
 
 [See all commits ↗](https://github.com/dmlc/xgboost/commits)
 

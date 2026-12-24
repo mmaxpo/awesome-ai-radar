@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 50.9k |
+| ⭐ **Stars** | 51.0k |
 | 🍴 **Forks** | 8.8k |
-| 🐞 **Open issues + PRs** | [646](https://github.com/HKUDS/nanobot/issues) |
+| 🐞 **Open issues + PRs** | [653](https://github.com/HKUDS/nanobot/issues) |
 | 💻 **Languages** | Python 53% · TypeScript 45% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-agents` `openclaw` `agent-framework` `chatbot` `chatops` `discord-bot` `llm-agents` `llms` `local-llm` `mcp` `model-context-protocol` `multi-agent` `openai-compatible` `personal-ai-assistant` `python` `self-hosted` `telegram-bot-ai-assistant` `webui` `workflow-automation` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-02-01 |
 | 📦 **Latest release** | [v0.5.1](https://github.com/HKUDS/nanobot/releases/tag/v0.5.1) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 153.4 MB |
+| 💾 **Size** | 156.0 MB |
 | 🌐 **Website** | https://nanobot.wiki |
 
 ## 📦 Recent releases
 
 ### [v0.5.1](https://github.com/HKUDS/nanobot/releases/tag/v0.5.1)
-<sub>2026-12-14 · 8d ago</sub>
+<sub>2026-12-14 · 9d ago</sub>
 
 > This patch reduces repeated work in long conversations and improves recovery when a connection drops.
 > - **Sessions and tools.** nanobot reuses stable prompt content between tool calls and writes less data at recovery checkpoints. The token counter now includes the `cl100k_base` vocabulary for offline use.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.0](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0) — v0.5.0: Brand New Day
-<sub>2026-12-07 · 15d ago</sub>
+<sub>2026-12-07 · 16d ago</sub>
 
 > *Meanwhile, in your workspace…*
 > Last night you left nanobot reviewing a patch and switched chats to plan a release. This morning the review is in. Open **Chats**: the reply is waiting, and neither conversation has moved. Pick up the thread.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [docs: serve the WeChat group QR code from preview (#7553)](https://github.com/HKUDS/nanobot/commit/c6bbf0cd560abb2562f5678961de04c7a0317396) | chengyongru |
-| 2026-12-23 | [docs: refresh the WeChat group 2 invite for December 23 (#7552)](https://github.com/HKUDS/nanobot/commit/831af5eee325cb7f35b609590960d3ba8076bf33) | chengyongru |
-| 2026-12-22 | [fix(webui): keep graph node details reachable and handle immediate Es…](https://github.com/HKUDS/nanobot/commit/94034dd978ff7058797511d6b83880637ac661df) | Re-bin |
-| 2026-12-22 | [perf(webui): mount context graph keyboard controls across frames](https://github.com/HKUDS/nanobot/commit/f9c88a9a2eeddfdd935578a58e732ffd4b3754d3) | Re-bin |
-| 2026-12-22 | [test(webui): wait for the stop color to reset and use a valid non-ASC…](https://github.com/HKUDS/nanobot/commit/2fa8745042079678bce0f9adb45fd5f18eafcd38) | Re-bin |
-| 2026-12-22 | [perf(tui): fast-forward plain-text spans in LaTeX streaming and skip …](https://github.com/HKUDS/nanobot/commit/9b4ecd27d85165ac4df9f00d1073c984826f9cf8) | chengyongru |
-| 2026-12-22 | [perf(agent): avoid quadratic regex rescans during token streaming (#7…](https://github.com/HKUDS/nanobot/commit/b6ed0fbce626bcb55195a326823dcbab7b33ab00) | chengyongru |
-| 2026-12-22 | [perf(cli): defer heavy config imports and lazy-load version metadata …](https://github.com/HKUDS/nanobot/commit/abeae5c007738509a0dcb00690256db0f3902dbe) | chengyongru |
-| 2026-12-22 | [fix(webui): reclaim external channel context state and bound stream t…](https://github.com/HKUDS/nanobot/commit/5117ae8d14a8e7900fc680f274ed1d7678da0491) | chengyongru |
-| 2026-12-22 | [ci(security): ban all unguarded direct HTTP client calls in agent too…](https://github.com/HKUDS/nanobot/commit/98b0f86b8269c9fc82483f7afefecd95db8dafae) | chengyongru |
+| 2026-12-24 | [refactor(desktop): remove the unused macOS folder picker server](https://github.com/HKUDS/nanobot/commit/ad93ed770b81067c6042b85926a86ff918ec69b5) | chengyongru |
+| 2026-12-24 | [fix(desktop): reload the WebUI after a beta update without raising hi…](https://github.com/HKUDS/nanobot/commit/a15fad912a0f9feebef3618fc4aedcea76913b6f) | chengyongru |
+| 2026-12-24 | [fix(desktop): keep the Windows tray alive during updates and failed s…](https://github.com/HKUDS/nanobot/commit/6bf40c9a11466e19131c01030a256c355b28bdeb) | chengyongru |
+| 2026-12-24 | [docs(desktop): build the checked-out core in the quick start](https://github.com/HKUDS/nanobot/commit/01b040013d3afea3ebb7134701ed35b6d9d32589) | Re-bin |
+| 2026-12-24 | [feat(desktop): bring the native macOS, Windows and Linux hosts into n…](https://github.com/HKUDS/nanobot/commit/d1e524db4eec4ce7e43086d58567cda9aecbf39c) | Re-bin |
+| 2026-12-24 | [test(ci): consolidate redundant tests to speed up CI without losing c…](https://github.com/HKUDS/nanobot/commit/7a86c3aeb38634ec5c8e375439d879ff58824182) | chengyongru |
+| 2026-12-24 | [fix(webui): hide More menu active dot on Remote connections view (#7569)](https://github.com/HKUDS/nanobot/commit/19e58cc5bb5c7185b9c19b21fa578e6c42e1c90c) | KailBug |
+| 2026-12-24 | [test(webui): wait for Markdown before checking quote selection positi…](https://github.com/HKUDS/nanobot/commit/ee1b82326debbdc07ea78e0fea18b8c7949abf09) | chengyongru |
+| 2026-12-24 | [fix(webui): center the mobile More button and clear its highlight aft…](https://github.com/HKUDS/nanobot/commit/a1ace35c7daae56d8c92c6be52ce70879f9042f9) | chengyongru |
+| 2026-12-24 | [fix(webui): keep ConnectionBadge dot status colors on light and hover…](https://github.com/HKUDS/nanobot/commit/78acf9565a9158f87123c82158e396141addc2f7) | KailBug |
 
 [See all commits ↗](https://github.com/HKUDS/nanobot/commits)
 

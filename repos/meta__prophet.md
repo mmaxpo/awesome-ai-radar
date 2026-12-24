@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 20.6k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [474](https://github.com/meta/prophet/issues) |
+| 🐞 **Open issues + PRs** | [476](https://github.com/meta/prophet/issues) |
 | 💻 **Languages** | Python 67% · R 31% · Stan 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `forecasting` `r` `python` |
-| 🕒 **Last activity** | 2026-12-07 (15d ago) |
+| 🕒 **Last activity** | 2026-12-07 (16d ago) |
 | 📅 **Created** | 2016-11-16 |
 | 📦 **Latest release** | [v1.6.0](https://github.com/meta/prophet/releases/tag/v1.6.0) — 2026-12-05 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.6.0](https://github.com/meta/prophet/releases/tag/v1.6.0) — 1.6.0
-<sub>2026-12-05 · 18d ago</sub>
+<sub>2026-12-05 · 19d ago</sub>
 
 > **What's Changed**
 > * Adding references to Helter Skelter project by @diegoruotolo in https://github.com/meta/prophet/pull/2750
@@ -72,7 +72,7 @@
 > **Full Changelog**: https://github.com/facebook/prophet/compare/v1.3.0...v1.4.0
 
 ### [v1.3.0](https://github.com/meta/prophet/releases/tag/v1.3.0)
-<sub>2026-01-27 · 10mo ago</sub>
+<sub>2026-01-27 · 11mo ago</sub>
 
 > **What's Changed**
 > * minor: Support pandas 3.0 and numpy 2.4 by @tcuongd in https://github.com/facebook/prophet/pull/2715

@@ -20,61 +20,61 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 36.9k |
+| ⭐ **Stars** | 37.0k |
 | 🍴 **Forks** | 2.8k |
 | 🐞 **Open issues + PRs** | [1.6k](https://github.com/trycua/cua/issues) |
 | 💻 **Languages** | Rust 54% · TypeScript 17% · Python 14% · Swift 8% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `apple` `cua` `lume` `macos` `virtualization` `virtualization-framework` `swift` `ai-agent` `computer-use` `manus` `operator` `agent` `containerization` `windows` `windows-sandbox` `hacktoberfest` `computer-use-agent` `desktop-automation` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2025-01-31 |
-| 📦 **Latest release** | [cua-sdk-v0.34.5](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.34.5) — 2026-12-23 |
+| 📦 **Latest release** | [cua-spacesd-v0.23.0](https://github.com/trycua/cua/releases/tag/cua-spacesd-v0.23.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 841.9 MB |
+| 💾 **Size** | 843.9 MB |
 | 🌐 **Website** | https://cua.ai |
 
 ## 📦 Recent releases
 
-### [cua-sdk-v0.34.5](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.34.5) — cua SDK 0.34.5
-<sub>2026-12-23 · today</sub>
+### [nightly-lume-v0.11.5-nightly.20261224.51511637864](https://github.com/trycua/cua/releases/tag/nightly-lume-v0.11.5-nightly.20261224.51511637864) _(pre-release)_
+<sub>2026-12-24 · today</sub>
 
-> cua SDK 0.34.5 release assets.
-
-### [cua-spaces-v0.44.9](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.44.9) — Cua Spaces v0.44.9
-<sub>2026-12-23 · today</sub>
-
-> **Cua Spaces 0.44.9**
-> **Summary**
-> This release includes 2 fixes.
-> **Fixes**
-> - exit 4 from cua auth whoami when no session is stored. ([#10210](https://github.com/trycua/cua/pull/10210)) reported by @coygeek.
-> - classify direct hosts as computers and surface host lookup errors. ([#10201](https://github.com/trycua/cua/pull/10201)) reported by @eric-gitta-moore.
+> **Lume 0.11.5-nightly.20261224.51511637864 (nightly)**
+> Automated immutable nightly built from an exact `main` commit. Nightlies are
+> opt-in, may be less stable than regular releases, and never replace stable
+> update discovery.
+> **Source**
+> - Commit: [`ddb518b1b04ddf32ef08bd76f70c5fc9e5b1eaa3`](https://github.com/trycua/cua/commit/ddb518b1b04ddf32ef08bd76f70c5fc9e5b1eaa3)
 > …
 
-### [lume-v0.11.4](https://github.com/trycua/cua/releases/tag/lume-v0.11.4) — lume: v0.11.4
+### [cua-spacesd-v0.23.0](https://github.com/trycua/cua/releases/tag/cua-spacesd-v0.23.0) — cua-spacesd 0.23.0
+<sub>2026-12-24 · today</sub>
+
+> cua-spacesd 0.23.0 release assets.
+
+### [bench-v0.4.49](https://github.com/trycua/cua/releases/tag/bench-v0.4.49) — cua-bench v0.4.49
 <sub>2026-12-23 · today</sub>
 
-> **Lume 0.11.4**
+> **Cua Bench 0.4.49**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - report Lume checkpoint creation time instead of call time. ([#10209](https://github.com/trycua/cua/pull/10209)) reported by @methanoya.
+> - accept cua-driver 0.86. ([#10282](https://github.com/trycua/cua/pull/10282))
 > **Contributors**
 > …
 
-### [cua-sdk-v0.34.4](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.34.4) — cua SDK 0.34.4
+### [cua-sdk-v0.34.10](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.34.10) — cua SDK 0.34.10
 <sub>2026-12-23 · today</sub>
 
-> cua SDK 0.34.4 release assets.
+> cua SDK 0.34.10 release assets.
 
-### [cua-spaces-v0.44.8](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.44.8) — Cua Spaces v0.44.8
+### [cua-spaces-v0.44.14](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.44.14) — Cua Spaces v0.44.14
 <sub>2026-12-23 · today</sub>
 
-> **Cua Spaces 0.44.8**
+> **Cua Spaces 0.44.14**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - enforce single-instance takeover and stop concurrent launches. ([#10196](https://github.com/trycua/cua/pull/10196)) reported by @jasonyuezhang.
+> - clarify which AWS resources receive --tag (CUA-5356). ([#10267](https://github.com/trycua/cua/pull/10267)) reported by @nick-inkeep.
 > **Contributors**
 > …
 
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [chore(main): release cua-spaces 0.44.11 (#10242)](https://github.com/trycua/cua/commit/21732abfbe6349de06ca471be2991c4c9b4a0660) | cua-release-bot[bot] |
-| 2026-12-23 | [fix(cua-driver): read the Windows UIA tree one element per call (#10239)](https://github.com/trycua/cua/commit/9b22d35dcdf0ae0ed874312eb4ce2353b79a3f42) | injaneity |
-| 2026-12-23 | [fix(cua-driver): confirm KWin Wayland focus readiness, gate counts, a…](https://github.com/trycua/cua/commit/4eeb48ae6c61d60761dafea6b2681c53da70dbe9) | f-trycua |
-| 2026-12-23 | [fix(spaces): list persisted local sandboxes not yet in spaces.json (#…](https://github.com/trycua/cua/commit/d3dbcaab0ad56bbd686fcb347a9d84d7c2766888) | f-trycua |
-| 2026-12-23 | [chore(main): release cua-driver-rs 0.85.0 (#10072)](https://github.com/trycua/cua/commit/2f491e11b4f6ae1d6f0f19adfeb01ccbd1135d93) | cua-release-bot[bot] |
-| 2026-12-23 | [fix(cua-driver): require get_desktop_state before macOS desktop scrol…](https://github.com/trycua/cua/commit/543166103984975c20001e3c532f529178a1e99c) | f-trycua |
-| 2026-12-23 | [fix(cua-driver): send single-character Unicode events to background C…](https://github.com/trycua/cua/commit/41bc9386952c1448935ba4aef02fc4df16a125a8) | f-trycua |
-| 2026-12-23 | [fix(cua-driver): scale Windows agent cursor and session badge with di…](https://github.com/trycua/cua/commit/2e7105cdf3de99384f85ee4e5cdc73b1c7a51d70) | f-trycua |
-| 2026-12-23 | [chore(main): release cua-sdk 0.34.6 (#10229)](https://github.com/trycua/cua/commit/93446d82c7b60949d11031e37acea801232efef3) | cua-release-bot[bot] |
-| 2026-12-23 | [fix(cua-driver): revert macOS foreground HID pixel wheel scroll (#102…](https://github.com/trycua/cua/commit/05b9a72413797f25b7a11525e86375bba4276b0d) | injaneity |
+| 2026-12-24 | [fix(cua-driver): describe Windows scroll element_token and Linux laun…](https://github.com/trycua/cua/commit/b133d0e64b4d89477175807fc2a5e64ff5fe8325) | injaneity |
+| 2026-12-24 | [fix(cua-driver): explain per-app control permissions on macOS 27.3 (#…](https://github.com/trycua/cua/commit/8b98edbdab96fcfd22fa6dbac536953dff02525a) | injaneity |
+| 2026-12-24 | [perf(cua-driver): share desktop dispatch and fast foreground input (#…](https://github.com/trycua/cua/commit/a5dca5bafa34a24070a01af8ffdf8d08e340feec) | injaneity |
+| 2026-12-24 | [fix(cua-driver): use Cargo's emitted SDK library for bindings (#10301)](https://github.com/trycua/cua/commit/4c20f12150eacae8b73e24f90ec133148c0167f2) | Iflaqbhat |
+| 2026-12-24 | [fix(cua-driver): treat ScreenSaver.GetActive NotSupported as unsuppor…](https://github.com/trycua/cua/commit/77757a6f3962cbbe50284bfba3312dab7781f71a) | f-trycua |
+| 2026-12-24 | [fix(cua-driver): give each connection its own live session labels (#1…](https://github.com/trycua/cua/commit/ddb518b1b04ddf32ef08bd76f70c5fc9e5b1eaa3) | injaneity |
+| 2026-12-24 | [chore(main): release cua-spacesd 0.23.0 (#10287)](https://github.com/trycua/cua/commit/45673f89e3c53a552dc283b828121a73df2a2bb2) | cua-release-bot[bot] |
+| 2026-12-23 | [chore(main): release cua-spaces 0.45.0 (#10286)](https://github.com/trycua/cua/commit/be597ff636b25ea7917a2014850dc1115e9ac729) | cua-release-bot[bot] |
+| 2026-12-23 | [feat(cua-driver)!: retire the page stack and consolidate desktop tool…](https://github.com/trycua/cua/commit/d2839575820c9eb8339412f42b1a704d81ee2919) | injaneity |
+| 2026-12-23 | [fix(sandbox): validate QEMURuntime mode and mode-specific options (CU…](https://github.com/trycua/cua/commit/496383171ac7a563b265abbef5f0e6ba0caeac9f) | f-trycua |
 
 [See all commits ↗](https://github.com/trycua/cua/commits)
 

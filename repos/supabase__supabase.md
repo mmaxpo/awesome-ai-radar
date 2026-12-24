@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 116.3k |
 | 🍴 **Forks** | 14.8k |
-| 🐞 **Open issues + PRs** | [1.5k](https://github.com/supabase/supabase/issues) |
+| 🐞 **Open issues + PRs** | [1.6k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [docs: add note on automatic collation drift remediation (#55747)](https://github.com/supabase/supabase/commit/c5f63419799d9d182141d32efdf24fa89d75465b) | divyasharma95 |
-| 2026-12-23 | [chore(deps): bump @aws-sdk/xml-builder to 3.972.45 (#55779)](https://github.com/supabase/supabase/commit/f5e5c50756483f09cf11d789fb782e1e55ba8292) | supabase-vercel-tedd[bot] |
-| 2026-12-23 | [fix(studio): adapt the home page agent prompt for self-hosted and the…](https://github.com/supabase/supabase/commit/7d32845e0499a52bbbb2c24f51685e04bf1fb841) | aantti |
-| 2026-12-23 | [chore: fix layout on dev-only mode (#55652)](https://github.com/supabase/supabase/commit/3b5bf9b90e3e43e1766119a140932bc14332ec26) | jeremenichelli |
-| 2026-12-23 | [fix(studio): Improve OAuth apps callback URL edition (#55780)](https://github.com/supabase/supabase/commit/8f690d0f7201cea024102bcabb58f086b6ce74f8) | djhi |
-| 2026-12-23 | [chore(deps): bump happy-dom to 21.0.4 via lexical 0.54.0 (#55633)](https://github.com/supabase/supabase/commit/2490e577d86c766bb63da7c8115a744a2b903c6a) | supabase-vercel-tedd[bot] |
-| 2026-12-23 | [chore(deps): upgrade to TypeScript 7.1 (#55695)](https://github.com/supabase/supabase/commit/a2dabc82c65cc0af08178b87a2e1fe2a367bf4ef) | alaister |
-| 2026-12-23 | [fix: close modal on upgrade click (#55761)](https://github.com/supabase/supabase/commit/6f77dc4e6deb0caa87594bb606a1c31491d0b6c3) | kevcodez |
-| 2026-12-23 | [[FE-3191] (part 7/17) – refactor(studio): migrate Database & Pipeline…](https://github.com/supabase/supabase/commit/76bc4c5854a3b26d0fe146c3541a52325314a77a) | alaister |
-| 2026-12-23 | [chore(docs): upgrade twoslash to 0.3.10 and use async API (#55694)](https://github.com/supabase/supabase/commit/1ff48067de411f3c3db58bf6a818f66ad5f34e10) | alaister |
+| 2026-12-24 | [feat(studio): prefill the last-used email on the SSO sign-in page (#5…](https://github.com/supabase/supabase/commit/5da9432d12ce2445debcfafa457f65919a4e9fb1) | supabase-vercel-tedd[bot] |
+| 2026-12-24 | [feat(docs): establish new look for reference (#55285)](https://github.com/supabase/supabase/commit/cec5000c3091dc780a90d3821cbc1cb678996cf4) | antlio |
+| 2026-12-24 | [docs(billing): fix the active payment method step and add Pay now to …](https://github.com/supabase/supabase/commit/2bf71395751145a14768f871608816fbf0c554b3) | Heman10x-NGU |
+| 2026-12-24 | [docs(database): name the services that hold their own connection pool…](https://github.com/supabase/supabase/commit/2a745048f1853f72eb7c355338de877f43bcfc5f) | nrichers |
+| 2026-12-23 | [chore(deps): bump axios to 1.22.0 (#55805)](https://github.com/supabase/supabase/commit/4248a88e81a62cf66d924617cc4a5e4aeeb4b0c2) | supabase-vercel-tedd[bot] |
+| 2026-12-23 | [feat: Display a different status for refunded invoices (#55750)](https://github.com/supabase/supabase/commit/d8f8ed650dd3bb17b083f28f0e96fa68e6960cbf) | danielmx-dev |
+| 2026-12-23 | [docs(self-hosting): list every guide on the self-hosting hub (#55738)](https://github.com/supabase/supabase/commit/9cc201f916b2fe34083020f68008a731674762bb) | nrichers |
+| 2026-12-23 | [feat(kb): show a table of contents on troubleshooting guides (#55741)](https://github.com/supabase/supabase/commit/4c16eddc98f7ce621527ffbd5a1e5c810b725235) | supabase-vercel-tedd[bot] |
+| 2026-12-23 | [fix(www): fetch agent skills index without a GitHub token (#55793)](https://github.com/supabase/supabase/commit/f075b6e5547c6340c211f03a5bb3593e459923ab) | awaseem |
+| 2026-12-23 | [fix(docs): refresh edited guides in search embeddings (#55790)](https://github.com/supabase/supabase/commit/7413b862cfbfafd3e654d1e904b5bebc02b72c47) | awaseem |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

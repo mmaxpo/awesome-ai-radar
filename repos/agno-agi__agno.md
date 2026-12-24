@@ -26,17 +26,28 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2022-05-04 |
-| 📦 **Latest release** | [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5) — 2026-12-18 |
+| 📦 **Latest release** | [v3.3.6](https://github.com/agno-agi/agno/releases/tag/v3.3.6) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 350.0 MB |
+| 💾 **Size** | 346.7 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
+### [v3.3.6](https://github.com/agno-agi/agno/releases/tag/v3.3.6)
+<sub>2026-12-23 · today</sub>
+
+> **Changelog**
+> **New Features:**
+> - **DocsKnowledge**: Index a documentation site from its root URL or `llms.txt` with `DocsKnowledge(db=db, url=...)` and serve it through an Agent, Team or AgentOS, with incremental refresh, hybrid search and full-page reads. See [cookbook](https://github.com/agno-agi/agno/blob/main/cookbook/07_knowledge/06_docs_knowledge/01_index.py).
+>   - **Page context**: Page-backed Knowledge and `DocsKnowledge` share one search result format across Agent, Team and MCP, and follow-up reads are pinned to the published revision. See [cookbook](https://github.com/agno-agi/agno/blob/main/cookbook/07_knowledge/06_docs_knowledge/10_page_context.py).
+> - **Per-turn context**: `Agent(context=...)` and `Team(context=...)` take a string or a sync or async callable. It is resolved once per run, placed just before the user input, and kept out of saved history, memory and compaction. See [cookbook](https://github.com/agno-agi/agno/blob/main/cookbook/02_agents/03_context_management/prefetch_knowledge.py).
+> - **Typed tool results**: With `@tool(output_schema=...)` a tool can return a `ToolResult` with text for the model, a typed object for MCP clients and `is_error` for an expected failure. One definition works on an Agent, a Team and an MCP server. See [cookbook](https://github.com/agno-agi/agno/blob/main/cookbook/05_agent_os/14_mcp/shared_tool_result.py).
+> …
+
 ### [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5)
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -47,7 +58,7 @@
 > …
 
 ### [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4)
-<sub>2026-12-14 · 8d ago</sub>
+<sub>2026-12-14 · 9d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -58,7 +69,7 @@
 > …
 
 ### [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3)
-<sub>2026-12-11 · 11d ago</sub>
+<sub>2026-12-11 · 12d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -69,7 +80,7 @@
 > …
 
 ### [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2)
-<sub>2026-12-08 · 14d ago</sub>
+<sub>2026-12-08 · 15d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -79,31 +90,20 @@
 > - **Company Attention Sources**: each item from `GET /company/attention/items` has `sources`, a list of `{source_id, type, reference, link}` naming the GitHub issue, Slack thread or other Source a Routine proposed the Task from. It is empty for Tasks a person created, for Projects, and for callers without `sources:read`. ([#12236](https://github.com/agno-agi/agno/pull/12236))
 > …
 
-### [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1)
-<sub>2026-12-07 · 15d ago</sub>
-
-> **Changelog**
-> **New Features**
-> - **Proactive Super Agent:** `OSManager(proactive=True)` can post one actionable Company decision at a time to Slack, including proposed work, questions requiring a person, reviews, and failures. Checks prioritize decisions that can change an outcome now and avoid reposting the same decision. ([#12187](https://github.com/agno-agi/agno/pull/12187), [#12228](https://github.com/agno-agi/agno/pull/12228))
-> - **Company Attention:** Tasks can explicitly ask a person a question while remaining `in_review`, and Company attention responses include how long each Task has waited. New typed attention items and counts cover proposed Projects, proposed Tasks, questions, reviews, and failures. ([#12189](https://github.com/agno-agi/agno/pull/12189), [#12214](https://github.com/agno-agi/agno/pull/12214))
-> - **GitHub and Slack Goal Sources:** Company Goals can read GitHub issues and pull requests or recent threads from a Slack channel, allowing Routines to propose Tasks with source links and evidence hashes. ([#12188](https://github.com/agno-agi/agno/pull/12188), [#12190](https://github.com/agno-agi/agno/pull/12190))
-> - **Editable and deploy-synced Goals:** `PATCH /company/sources/{source_id}` edits an existing Source without losing its identity or historical Task evidence. `Goal(sync_on_deploy=True)` reconciles explicitly declared Goal, Routine, and Source fields while preserving operator edits and reporting conflicts. ([#12213](https://github.com/agno-agi/agno/pull/12213), [#12217](https://github.com/agno-agi/agno/pull/12217))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [chore: release 3.3.6 (#12611)](https://github.com/agno-agi/agno/commit/9e592534ac610099476f37b0f8a1a7fd3332a54f) | ysolanky |
+| 2026-12-23 | [feat: grant platform roles evaluation access with caller and target c…](https://github.com/agno-agi/agno/commit/288ae699178ff5611db5899a58c299661528f1f4) | ashpreetbedi |
+| 2026-12-23 | [feat: compose evaluation suites and compare local runs (#12613)](https://github.com/agno-agi/agno/commit/c5d6e9bd4b322e6a13b785d7367e0f052cca6b11) | ashpreetbedi |
+| 2026-12-23 | [feat: share revision-pinned page context and search tools (#12607)](https://github.com/agno-agi/agno/commit/3f850f3d1b726395341682f061342a4bfe2da77b) | ashpreetbedi |
+| 2026-12-23 | [feat: edit a queued run in place (#12298)](https://github.com/agno-agi/agno/commit/3e1e5fe2207844a94dfb235afcf1c468cf3123b4) | ysolanky |
+| 2026-12-23 | [fix: preserve read and aread on Super Agent turn contexts (#12610)](https://github.com/agno-agi/agno/commit/c557b940e091a09f1f5f058c71546b4ef09c6bc4) | ashpreetbedi |
 | 2026-12-23 | [test: fix stale integration tests failing on release `3.3.6` (#12621)](https://github.com/agno-agi/agno/commit/3c71d133bb46643803bf32e2cbe62a2f904f2394) | sannya-singal |
 | 2026-12-23 | [fix: make Mnemoverse cookbook feedback opt-in and remove import-time …](https://github.com/agno-agi/agno/commit/920551f658139868bbc939020a4dd140eaabe8fe) | Himanshu040604 |
 | 2026-12-23 | [feat: invoke registered tools without borrowing run context (#12606)](https://github.com/agno-agi/agno/commit/d6fff6b7ac84428f0a853424ff4522851571afc8) | ashpreetbedi |
 | 2026-12-23 | [feat: charge public quotas from request-scoped tools (#12605)](https://github.com/agno-agi/agno/commit/bc0f64c9e84938131fe824410630b5c8c4e8eac1) | ashpreetbedi |
-| 2026-12-23 | [fix: apply approvers' blank and null edits, refuse clearing required …](https://github.com/agno-agi/agno/commit/5de7870a8269ba1dba3702dca754a0ca111bad2b) | Himanshu040604 |
-| 2026-12-23 | [feat: share typed tool results across agents, teams and MCP (#12585)](https://github.com/agno-agi/agno/commit/37773b489cf242333176eab145b486e10df21f99) | ashpreetbedi |
-| 2026-12-23 | [[fix] Keep Gemini function responses separate from following user tex…](https://github.com/agno-agi/agno/commit/de1560e19ffabd0c71d4565d01bb0834a316fddc) | saquibjawedbit |
-| 2026-12-22 | [fix: unify PostgreSQL engines and keep credentials out of component c…](https://github.com/agno-agi/agno/commit/42783f1acc5da6ff149bce823a14676a073cb96c) | ashpreetbedi |
-| 2026-12-22 | [feat: run, wait for and check background runs with AgentOSClient (#12…](https://github.com/agno-agi/agno/commit/7811969c20741e3a93fff654ad75ea5aa684eb52) | ashpreetbedi |
-| 2026-12-22 | [fix: a Task run continues when its approval is resolved (#12461)](https://github.com/agno-agi/agno/commit/85e5fae95b7f67fb959c0325a4282808e34a99c2) | ysolanky |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 223.3k |
-| 🍴 **Forks** | 11.6k |
+| ⭐ **Stars** | 223.6k |
+| 🍴 **Forks** | 11.7k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/firecrawl/firecrawl/issues) |
 | 💻 **Languages** | TypeScript 57% · Python 16% · Rust 11% · Java 4% · PHP 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 194.8 MB |
+| 💾 **Size** | 194.9 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases

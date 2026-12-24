@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 6.4k |
-| 🍴 **Forks** | 727 |
-| 🐞 **Open issues + PRs** | [434](https://github.com/crmne/zapfast/issues) |
+| ⭐ **Stars** | 6.5k |
+| 🍴 **Forks** | 735 |
+| 🐞 **Open issues + PRs** | [384](https://github.com/crmne/zapfast/issues) |
 | 💻 **Languages** | Rust 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `chat` `desktop-app` `egui` `linux` `macos` `messaging` `rust` `whatsapp` `whatsapp-client` `windows` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-08-29 |
-| 📦 **Latest release** | [v0.22.1](https://github.com/crmne/zapfast/releases/tag/v0.22.1) — 2026-12-13 |
+| 📦 **Latest release** | [v0.22.2](https://github.com/crmne/zapfast/releases/tag/v0.22.2) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 68.8 MB |
+| 💾 **Size** | 69.1 MB |
 | 🌐 **Website** | https://zapfast.rocks/ |
 
 ## 📦 Recent releases
 
+### [v0.22.2](https://github.com/crmne/zapfast/releases/tag/v0.22.2) — ZapFast v0.22.2
+<sub>2026-12-23 · today</sub>
+
+> ZapFast 0.22.2 is mostly fixes: the other person's voice no longer crackles on calls, touchscreens can scroll a chat, large accounts stay smooth while you search, and Windows no longer needs the Visual C++ runtime installed. Meta AI's replies can be read on accounts linked long ago, YouTube links show a preview again, and pasting text you copied in ZapFast no longer freezes it on Wayland. You can now also choose your microphone, speaker and camera.
+> **Download ZapFast:** [Mac](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-v0.22.2-macos-universal.dmg) · [Windows](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-v0.22.2-x86_64-pc-windows-msvc.msi) · [Windows ARM](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-v0.22.2-aarch64-pc-windows-msvc.msi) · [Linux](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-v0.22.2-x86_64-unknown-linux-gnu.tar.gz) · [Linux ARM](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-v0.22.2-aarch64-unknown-linux-gnu.tar.gz) · [AppImage](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-0.22.2-x86_64.AppImage) · [AppImage ARM](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-0.22.2-aarch64.AppImage) · [Flatpak](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-v0.22.2-x86_64.flatpak) · [Debian/Ubuntu](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast_0.22.2_amd64.deb) · [Fedora/openSUSE](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-0.22.2-1.x86_64.rpm)
+> On Linux, `curl -fsSL https://zapfast.rocks/install | sh` adds ZapFast's signed package repository to apt, dnf, zypper or pacman and installs ZapFast, which then updates with the rest of your system. On a Mac, `brew install --cask crmne/tap/zapfast`. On Arch, `yay -S zapfast-bin` still works.
+> **New**
+> - **Choose your microphone, speaker and camera** in Settings > Audio and video, or during a call from the small arrow on the mute, camera and speaker buttons. A device you unplug falls back to the system's default. By @gsmatheus; thanks @brotasangre and @ThatOneCalculator, who asked for it. (#1214, #999)
+>   ![The microphone, speaker and camera in Settings](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-0.22.2-devices.png)
+> …
+
 ### [v0.22.1](https://github.com/crmne/zapfast/releases/tag/v0.22.1) — ZapFast v0.22.1
-<sub>2026-12-13 · 9d ago</sub>
+<sub>2026-12-13 · 10d ago</sub>
 
 > ZapFast 0.22.1 makes large groups easy to browse: the info panel lists a group's members properly, with a Members page you can search. Video statuses now play in Updates, audio stickers play their sound, Arabic and Hebrew statuses read right to left, and Arabic marks are no longer cut off in the message and search fields. It also fixes a contact who seemed to keep typing after their message arrived, messages running off the right of the window on Windows, a "Your phone did not send older messages" warning nobody asked for, documents with long names that failed to download, and ZapFast freezing on a very long message with no spaces.
 > ![A group's info panel with its members listed](https://github.com/crmne/zapfast/releases/download/v0.22.1/zapfast-0.22.1-group-info.png)
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.22.0](https://github.com/crmne/zapfast/releases/tag/v0.22.0) — ZapFast v0.22.0
-<sub>2026-12-09 · 13d ago</sub>
+<sub>2026-12-09 · 14d ago</sub>
 
 > ZapFast 0.22.0 adds status updates and communities, one list of the unread chats of every linked number, and taking photos with your computer's camera. On Linux, one command now adds a signed package repository, so ZapFast updates with the rest of your system. It also adds reacting from the reaction list, emoji search by keyword and four new translations, uses less memory and CPU with many pictures and long chats, and fixes sending to groups that failed with "bad-request", a crash sending large pictures on Linux ARM, profile pictures that never updated, a full core of CPU used while the internet is down, and messages that could run ZapFast out of memory.
 > ![ZapFast 0.22.0 in the light theme](https://github.com/crmne/zapfast/releases/download/v0.22.0/zapfast-0.22.0-light.png)
@@ -79,31 +90,20 @@
 > - **ZapFast speaks Dutch.** The whole interface, following your system's language. By @TheDutchSmoke. (#770)
 > …
 
-### [v0.21.1](https://github.com/crmne/zapfast/releases/tag/v0.21.1) — ZapFast v0.21.1
-<sub>2026-11-03 · 1mo ago</sub>
-
-> ZapFast 0.21.1 fixes the disappearing messages menu, which 0.21.0 added but never opened, lines up the info panel's header with the chat beside it, and plays videos that some encoders lay out differently.
-> **Download ZapFast:** [Mac](https://github.com/crmne/zapfast/releases/download/v0.21.1/zapfast-v0.21.1-macos-universal.dmg) · [Windows](https://github.com/crmne/zapfast/releases/download/v0.21.1/zapfast-v0.21.1-x86_64-pc-windows-msvc.msi) · [Windows ARM](https://github.com/crmne/zapfast/releases/download/v0.21.1/zapfast-v0.21.1-aarch64-pc-windows-msvc.msi) · [Linux](https://github.com/crmne/zapfast/releases/download/v0.21.1/zapfast-v0.21.1-x86_64-unknown-linux-gnu.tar.gz) · [Linux ARM](https://github.com/crmne/zapfast/releases/download/v0.21.1/zapfast-v0.21.1-aarch64-unknown-linux-gnu.tar.gz) · [AppImage](https://github.com/crmne/zapfast/releases/download/v0.21.1/zapfast-0.21.1-x86_64.AppImage) · [AppImage ARM](https://github.com/crmne/zapfast/releases/download/v0.21.1/zapfast-0.21.1-aarch64.AppImage) · [Flatpak](https://github.com/crmne/zapfast/releases/download/v0.21.1/zapfast-v0.21.1-x86_64.flatpak) · [Debian/Ubuntu](https://github.com/crmne/zapfast/releases/download/v0.21.1/zapfast_0.21.1_amd64.deb) · [Fedora](https://github.com/crmne/zapfast/releases/download/v0.21.1/zapfast-0.21.1-1.x86_64.rpm)
-> On a Mac, `brew install --cask crmne/tap/zapfast`. On Arch, `yay -S zapfast-bin`.
-> **Fixed**
-> - **The disappearing messages timer opens its choices.** In 0.21.0 the timer in a chat's info panel showed the current setting, but a click or Enter on it did nothing. By @crmne. (#531)
-> - **The info panel's header lines up with the chat header beside it.** Its edge sat a few points lower, and on the Messages theme, where the chat header has no edge, it drew a line of its own. By @crmne; thanks @ArthurWillers, who reported it. (#639)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [Serve the installer from main between releases](https://github.com/crmne/zapfast/commit/b2e810bd443999379882ab8d341cbc8d15face23) | crmne |
-| 2026-12-23 | [Update an installed ZapFast when the installer runs again on Fedora](https://github.com/crmne/zapfast/commit/c61360acc18b8a5925dd1e6da499931d485aa7c3) | crmne |
-| 2026-12-20 | [Publish prereleases to the beta channel of the package repositories](https://github.com/crmne/zapfast/commit/010403fc964893f66a0ee3c8b28aa3360d9701ef) | crmne |
-| 2026-12-14 | [Pick audio and video devices in Settings and from the call's buttons …](https://github.com/crmne/zapfast/commit/1926cd8dfcf3c35707b6bdf7444ef3ffec6fb7a2) | gsmatheus |
-| 2026-12-14 | [Name fastframe in About, with a link to it](https://github.com/crmne/zapfast/commit/37d31b52a0ec14e8d94290a90ad90ba967b0c443) | crmne |
-| 2026-12-14 | [Update fastframe to v0.20.0 (#1458)](https://github.com/crmne/zapfast/commit/b50a6be85aca67688fa66223d49ec375213df0b7) | renovate[bot] |
-| 2026-12-13 | [Show the current layout in the app screenshots](https://github.com/crmne/zapfast/commit/88786e7fb1038f4ac7b9286ac9850611cefb83ff) | crmne |
-| 2026-12-13 | [Release 0.22.1](https://github.com/crmne/zapfast/commit/6a12a8543d52d88252761199080e1bad9fe5e793) | crmne |
-| 2026-12-13 | [Move Fedora COPR users to pkgs.plenty.is with one last build](https://github.com/crmne/zapfast/commit/3add37b825794ae8d1beb2297b73332c94a3b9b2) | crmne |
-| 2026-12-13 | [Press the Mac's keys in the long Arabic draft test](https://github.com/crmne/zapfast/commit/a5f06243170bfa2f9d38fc34f254a4e721817261) | crmne |
+| 2026-12-23 | [Release 0.22.2](https://github.com/crmne/zapfast/commit/a9992c0363156f2b07de5bf7ff0e125dd617f9b5) | crmne |
+| 2026-12-23 | [Read the lock file by line in the eframe storage test](https://github.com/crmne/zapfast/commit/dabfdbd6be73b7aa8c9ecaf36a00f0e4dff44788) | crmne |
+| 2026-12-23 | [Type the characters Ctrl+Alt makes on Windows](https://github.com/crmne/zapfast/commit/d2207e508cabd3187d3a340ac5afe1e4070da017) | crmne |
+| 2026-12-23 | [Say in the log why a message could not be decrypted](https://github.com/crmne/zapfast/commit/2a0bc79af28ebcc02d374d0f815790576548be2c) | crmne |
+| 2026-12-23 | [Keep an account that is not linked on the linking screen (#1426)](https://github.com/crmne/zapfast/commit/492f69b3c39f8bdb90aecf138b85c898eeb15b4f) | oktavsm |
+| 2026-12-23 | [Recover the keys that decrypt Meta AI's replies (#1528)](https://github.com/crmne/zapfast/commit/9ea5dd85d74d9568db4d958c0e02ef70700c661d) | c101639 |
+| 2026-12-23 | [Take back the phone-silence warning once the phone answers (#861)](https://github.com/crmne/zapfast/commit/b64f733e3153acf996405b025486321a484aad34) | taciturn2021 |
+| 2026-12-23 | [Never send a visible receipt for a status or broadcast list the accou…](https://github.com/crmne/zapfast/commit/b42d2af171e1b8ccb3db868035e9a9375aa19802) | crmne |
+| 2026-12-23 | [Clear a chat's unread count on the phone when read receipts are off (…](https://github.com/crmne/zapfast/commit/4dab7f9e98bd26a7109dac3db742ebbd6b08aa19) | dgc77 |
+| 2026-12-23 | [Show a bot's profile name over its push name (#1335)](https://github.com/crmne/zapfast/commit/0e46b3efa6f05748be4afca9fe378d14f9cbe1f4) | Mynoush |
 
 [See all commits ↗](https://github.com/crmne/zapfast/commits)
 

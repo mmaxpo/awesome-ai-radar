@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 132.7k |
-| 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [55](https://github.com/Leonxlnx/taste-skill/issues) |
+| ⭐ **Stars** | 133.1k |
+| 🍴 **Forks** | 9.1k |
+| 🐞 **Open issues + PRs** | [58](https://github.com/Leonxlnx/taste-skill/issues) |
 | 💻 **Languages** | JavaScript 55% · HTML 37% · CSS 8% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `frontend` `agent-skills` `ai-agents` `anti-slop` `cursor` `design-system` `landing-page` `ui-design` `web-design` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-02-19 |
 | 📦 **Latest release** | [v2.6.0](https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 191.4 MB |
+| 💾 **Size** | 192.0 MB |
 | 🌐 **Website** | https://tasteskill.dev |
 
 ## 📦 Recent releases
 
 ### [v2.6.0](https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0) — tasteskill v2.6
-<sub>2026-12-17 · 5d ago</sub>
+<sub>2026-12-17 · 6d ago</sub>
 
 > Taste Skill 2.6 helps your coding agent turn a brief into a working website, portfolio or dashboard. It uses the project’s own stack and checks the result in a browser.
 > **[Try the two demos](https://github.com/Leonxlnx/taste-skill/releases/download/v2.6.0/taste-demos-2.6.0.zip)** · Unzip and open either HTML file. Line up two printing inks in Ink Club or turn the wheels on the Orbit desk calendar. Both examples work offline.
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.1.5](https://github.com/Leonxlnx/taste-skill/releases/tag/v2.1.5) — tasteskill v2.1.5
-<sub>2026-10-24 · 1mo ago</sub>
+<sub>2026-10-24 · 2mo ago</sub>
 
 > Fixes from the community. Thanks to everyone who reported and sent them.
 > - **Safe text in charts and split headings** (#160, #169, thanks @jcastilla89 and @Pablolakotek): `charts.js` and the `Stage.split` fallback escape the text they insert, so a label or heading from user data can no longer inject markup.

@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 92.1k |
+| ⭐ **Stars** | 92.2k |
 | 🍴 **Forks** | 57.2k |
-| 🐞 **Open issues + PRs** | [3.0k](https://github.com/opencv/opencv/issues) |
+| 🐞 **Open issues + PRs** | [3.1k](https://github.com/opencv/opencv/issues) |
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `opencv` `c-plus-plus` `computer-vision` `deep-learning` `image-processing` |
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [Merge pull request #31899 from poojithparchuri-iiitk/pyerr-invalid-ut…](https://github.com/opencv/opencv/commit/400205aeae4763a0a93a9f5ed947cd2e54fc3a39) | abhishek-gola |
 | 2026-12-23 | [test(core): restored calcCovarMatrix accuracy coverage (#31810)](https://github.com/opencv/opencv/commit/5afe0d5e8a57704c9f3d2ea4a05c18222a4b35d4) | ChandraguptSharma07 |
 | 2026-12-23 | [Merge pull request #31535 from abhishek-gola/accel-imgproc-resize](https://github.com/opencv/opencv/commit/7fb6e045bdae2a061744deec070f120aed32d68a) | abhishek-gola |
 | 2026-12-23 | [core: compute multiply and divide in CV_64F when the result is CV_64F…](https://github.com/opencv/opencv/commit/752b3d94e274b875ee9e59c51244d6a2d8764bf1) | sshivensolanki |
+| 2026-12-22 | [python: do not crash on invalid UTF-8 in cv.error text (5.x port)](https://github.com/opencv/opencv/commit/a272502c836f81c5194ac3896a0eacb6cf9fa4a8) | poojithparchuri-iiitk |
 | 2026-12-22 | [imgproc: fix CV_16SC2 fixed-point map1 and map2 in initInverseRectifi…](https://github.com/opencv/opencv/commit/6d4c558c7a18833d1b852bcf8a03946596d52e69) | Hiten0305l |
 | 2026-12-22 | [Merge pull request #31834 from Kataglyphis/findonnx-imported-target](https://github.com/opencv/opencv/commit/0d32c5d693dcb7fc148f417f12b5d3d5dc388ca4) | abhishek-gola |
 | 2026-12-22 | [core: honour iterFactor in randShuffle 🤖🤖🤖 (#31761)](https://github.com/opencv/opencv/commit/78d92e8b0f8c5e62c225339b7c6d5721c8eed431) | ternaus |
 | 2026-12-22 | [Merge pull request #31868 from Robotcell/docs/https-gabor-wiki](https://github.com/opencv/opencv/commit/9c9f6febf59ff67aed064177086e21d9993ba6bf) | abhishek-gola |
 | 2026-12-22 | [Merge pull request #31869 from Robotcell/docs/https-phasecorr-wiki](https://github.com/opencv/opencv/commit/90dba43054475e5bae1c097efe787e730dc426b1) | abhishek-gola |
-| 2026-12-22 | [imgproc: use HTTPS for Wikipedia link in phasecorr.cpp](https://github.com/opencv/opencv/commit/33ace47b6f368b401e4d5fc9ef28b9a74ce152aa) | Robotcell |
-| 2026-12-22 | [imgproc: use HTTPS for Wikipedia link in gabor.cpp](https://github.com/opencv/opencv/commit/7d4d85e273f5bd130d6bf2834e84e2bd5f566d2f) | Robotcell |
 
 [See all commits ↗](https://github.com/opencv/opencv/commits)
 

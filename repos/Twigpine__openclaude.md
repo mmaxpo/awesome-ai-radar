@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/Twigpine/openclaude)
 
-> runs anywhere. uses anything
+> Open terminal for any LLM
 
 ## 📝 Notes
 
@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 34.9k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [24](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [42](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-04-01 |
 | 📦 **Latest release** | [v0.39.1](https://github.com/Twigpine/openclaude/releases/tag/v0.39.1) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 43.0 MB |
+| 💾 **Size** | 42.7 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
 ### [v0.39.1](https://github.com/Twigpine/openclaude/releases/tag/v0.39.1)
-<sub>2026-12-21 · 2d ago</sub>
+<sub>2026-12-21 · 3d ago</sub>
 
 > **[0.39.1](https://github.com/Twigpine/openclaude/compare/v0.39.0...v0.39.1) (2026-12-20)**
 > **Bug Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.39.0](https://github.com/Twigpine/openclaude/releases/tag/v0.39.0)
-<sub>2026-12-16 · 7d ago</sub>
+<sub>2026-12-16 · 8d ago</sub>
 
 > **[0.39.0](https://github.com/Twigpine/openclaude/compare/v0.38.0...v0.39.0) (2026-12-15)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
-<sub>2026-12-02 · 21d ago</sub>
+<sub>2026-12-02 · 22d ago</sub>
 
 > **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [fix(web-search): match the Linkup and Mojeek API requests (#2706)](https://github.com/Twigpine/openclaude/commit/98dbd2b3759b868598a65141e2c9b23e562ea4ca) | pcbeingused33 |
-| 2026-12-23 | [chore: reduce safe any usage and update report (#2702)](https://github.com/Twigpine/openclaude/commit/fa03bde1b733ee7e603d7dd88a4beb33a021c8df) | Gravirei |
-| 2026-12-23 | [feat(compact): per-provider compaction model (#2701)](https://github.com/Twigpine/openclaude/commit/47306dc55fc9a92c4531f1be07baa564119ac0ff) | jatmn |
-| 2026-12-23 | [fix(api): fall back past blank provider env vars (#2684)](https://github.com/Twigpine/openclaude/commit/32a4b8f5c9f36d01943fb89b7457a5248c93320a) | pcbeingused33 |
-| 2026-12-22 | [feat(compact): implement cached microcompact decision module (#2699)](https://github.com/Twigpine/openclaude/commit/5921f6b1664e73bdb9bc30f1283eb09a8fb26006) | jatmn |
-| 2026-12-22 | [feat(openrouter): cache prompts for Claude models (#2698)](https://github.com/Twigpine/openclaude/commit/681af725c065eb15a66e6096ff5dbf1270596033) | kevincodex1 |
-| 2026-12-22 | [feat(openrouter): attribute usage to OpenClaude (#2697)](https://github.com/Twigpine/openclaude/commit/a0f8227887ede0af2ad7d7ee518ff80b91367683) | kevincodex1 |
-| 2026-12-22 | [fix(model): recognize claude-opus-5-6 and claude-sonnet-5-6 in Claude…](https://github.com/Twigpine/openclaude/commit/423026d0d46fafe13838dac1c58f6087d8cc17af) | pcbeingused33 |
-| 2026-12-22 | [fix(codex): handle refusal events and content parts in Responses shim…](https://github.com/Twigpine/openclaude/commit/8d122b0ea09c625545e2a0f8b403fcc7b5a03737) | pcbeingused33 |
-| 2026-12-22 | [fix(memory): keep recalled memories out of the system prompt (#2694)](https://github.com/Twigpine/openclaude/commit/411c92d345759ad5e5298185c2fec811db65dcc6) | kevincodex1 |
+| 2026-12-24 | [fix(sandbox): skip the dependency check when the sandbox is off (#2733)](https://github.com/Twigpine/openclaude/commit/02223d95c6c83113dd09e5ad92da083698d8c968) | jatmn |
+| 2026-12-24 | [fix(openai): preserve model refusal text in Chat Completions shim (#2…](https://github.com/Twigpine/openclaude/commit/a2df070a87d4f65fd07778312f77d269538978e2) | jatmn |
+| 2026-12-24 | [fix(redaction): redact bare PEM private key blocks (#2725)](https://github.com/Twigpine/openclaude/commit/a3a497db940e85f6722d2e5b2418d17df2e1e8fe) | jatmn |
+| 2026-12-24 | [perf(repo-map): share concurrent grammar loads (#2722)](https://github.com/Twigpine/openclaude/commit/8f64424dfb292b99b54b239dfea27e127c015da7) | Gravirei |
+| 2026-12-24 | [fix(deps): bump axios to 1.22.0 (#2730)](https://github.com/Twigpine/openclaude/commit/1c851dcaa0d4ed67a0e1327821067d4c422d7926) | kevincodex1 |
+| 2026-12-24 | [test(deep-link): restore module mocks after the gate tests (#2729)](https://github.com/Twigpine/openclaude/commit/cc79679a6fa65bf862bc98f1ec7d2faa2a81c7b8) | kevincodex1 |
+| 2026-12-23 | [refactor(mcp): share server signature indexing (#2716)](https://github.com/Twigpine/openclaude/commit/851cdbcd54209180ae3bfe8ffdc41da192728998) | Gravirei |
+| 2026-12-23 | [fix(read): preserve fitting CRLF lines across stream chunks (#2719)](https://github.com/Twigpine/openclaude/commit/8bea1cb29400c02b2bb915e9a20b2c03ded83ce2) | Ricardo-M-L |
+| 2026-12-23 | [refactor(format): share reset time suffix formatting (#2723)](https://github.com/Twigpine/openclaude/commit/46ab568f3e62a2c0950143a89366a13dd67262b7) | Gravirei |
+| 2026-12-23 | [refactor(provider): share dedicated route profile checks (#2715)](https://github.com/Twigpine/openclaude/commit/48fc48491f976cb1f85bf19e6c7dc1058e51069f) | Gravirei |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 

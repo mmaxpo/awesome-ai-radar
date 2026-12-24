@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 355.9k |
-| 🍴 **Forks** | 30.1k |
-| 🐞 **Open issues + PRs** | [233](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 356.6k |
+| 🍴 **Forks** | 30.2k |
+| 🐞 **Open issues + PRs** | [235](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 67% · JavaScript 33% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
@@ -92,6 +92,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [docs: add internal aihero.dev links to 6 skill docs (#1643)](https://github.com/mattpocock/skills/commit/688f28b1fffc493a91d0d92f4a41ec1a8a853194) | joelhooks |
 | 2026-12-23 | [domain-modeling: qualify generic nouns (#1642)](https://github.com/mattpocock/skills/commit/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280) | mattpocock |
 | 2026-12-19 | [GitLab template: glab mr note create (#1629)](https://github.com/mattpocock/skills/commit/6634aff3416b6cd9cc6ac825ab68349096ff35eb) | mattpocock |
 | 2026-12-18 | [wizard: re-prompt on an undecodable .env value instead of wiping it (…](https://github.com/mattpocock/skills/commit/349eb107553f051004ac8fb48323ba4e0e804193) | mattpocock |
@@ -101,7 +102,6 @@
 | 2026-12-15 | [Rename the chief-of-staff skill to ea (#1612)](https://github.com/mattpocock/skills/commit/4cf254eb8ad1036500595515332f8b3030c25cce) | mattpocock |
 | 2026-12-15 | [out-of-scope: list #1386 under grilling question metadata (#1609)](https://github.com/mattpocock/skills/commit/295a2de07ad67c3a37665d2784377a030dcffac4) | mattpocock |
 | 2026-12-15 | [implement: review all commits made in this session (#1608)](https://github.com/mattpocock/skills/commit/830563b137a12139f022e76a3cdea95617620e44) | mattpocock |
-| 2026-12-15 | [out-of-scope: metadata on grilling questions (#1607)](https://github.com/mattpocock/skills/commit/c3674cb29712e7ba0d9786212cf51b464bcad33e) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 163.6k |
-| 🍴 **Forks** | 25.9k |
+| 🍴 **Forks** | 26.0k |
 | 🐞 **Open issues + PRs** | [1.7k](https://github.com/langgenius/dify/issues) |
-| 💻 **Languages** | Python 58% · TypeScript 39% · JavaScript 1% |
+| 💻 **Languages** | Python 57% · TypeScript 40% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 825.4 MB |
+| 💾 **Size** | 829.0 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — v1.21.0
-<sub>2026-12-11 · 12d ago</sub>
+<sub>2026-12-11 · 13d ago</sub>
 
 > **Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.
 > [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [test(api): consolidate webhook trigger node tests (#49298)](https://github.com/langgenius/dify/commit/94319fa415a206e183a27e58fc5615db0c82b0db) | hyoban |
-| 2026-12-23 | [test(api): consolidate workflow observability layer tests (#49308)](https://github.com/langgenius/dify/commit/b91f3da6f8644d1b45180a5a0833989f6d4e45cc) | hyoban |
-| 2026-12-23 | [test(api): consolidate core file tests (#49306)](https://github.com/langgenius/dify/commit/04ce7ead2264d0d1d113b804999a54ee60095248) | hyoban |
-| 2026-12-23 | [test(api): consolidate core logging tests (#49311)](https://github.com/langgenius/dify/commit/e44ec81585bc23dd8c448951241d25e5c2ba19d8) | hyoban |
-| 2026-12-23 | [test(api): consolidate text splitter tests (#49277)](https://github.com/langgenius/dify/commit/15b97474347f701ebd851384de640bab3465bb26) | hyoban |
-| 2026-12-23 | [test(api): consolidate rerank tests (#49276)](https://github.com/langgenius/dify/commit/e6b97e240c33dca0e551d0df8f59a77b8f4fd07b) | hyoban |
-| 2026-12-23 | [fix(web): tell users to retry after the embedding model changed (#49272)](https://github.com/langgenius/dify/commit/8a36c370090baa96489c1e400134dc670697c9bb) | JohnJyong |
-| 2026-12-23 | [fix(email): refine en-US, zh-Hans, and ja-JP copy to align with UI te…](https://github.com/langgenius/dify/commit/bcef35650f4d7d4e99374f8faed1239c167331c2) | ielseu |
-| 2026-12-23 | [ci(web): compare bundle size against the tested merge base (#49271)](https://github.com/langgenius/dify/commit/6db7a1ad7c2e0caf366bd6ce5db4c85d04752d72) | hyoban |
-| 2026-12-23 | [chore(deps): bump transformers to >=5.25.0 in /api for CVE-2026-14580…](https://github.com/langgenius/dify/commit/a584318ea92f151fe76126329d88deff1570f40b) | wylswz |
+| 2026-12-24 | [ci: run jobs only when their inputs change (#49436)](https://github.com/langgenius/dify/commit/331220fa3bbfd38094a561fbea31b87d741f3561) | hyoban |
+| 2026-12-24 | [docs(api): add scoped agent guide for api tests (#49433)](https://github.com/langgenius/dify/commit/6578d487a51b443908b0a1eb186100761dfeac28) | hyoban |
+| 2026-12-24 | [fix(agent): validate tool file references before returning final outp…](https://github.com/langgenius/dify/commit/dba9af9a684dcf6f8e142ae25329493067b6752c) | Jiayze |
+| 2026-12-24 | [chore(deps): bump ujson from 5.13.0 to 6.0.0 in /api (#49393)](https://github.com/langgenius/dify/commit/c19a9b21e270d8e3003e109906025b1ca5993c76) | dependabot[bot] |
+| 2026-12-24 | [test(api): optimize slow test fixtures, guard repos, and clean up boi…](https://github.com/langgenius/dify/commit/8233852ae6a2fa785ef2c23182ee3d47c8ee5cb4) | hyoban |
+| 2026-12-24 | [fix(web): keep storage help open when Billing usage arrives (#49428)](https://github.com/langgenius/dify/commit/8a414716432b00035be7b6e367565ca5d3d02382) | lyzno1 |
+| 2026-12-24 | [fix(rbac): enforce RBAC checks on workflow run archives and billing (…](https://github.com/langgenius/dify/commit/4a80d04421c8836a009f10db21eaf61ba9f8fdb9) | hjlarry |
+| 2026-12-24 | [fix(api): relay Agent V2 build-chat finalize status codes and log dia…](https://github.com/langgenius/dify/commit/45093237d622c09fb857ff770e410330acb4c4ed) | BeautyyuYanli |
+| 2026-12-24 | [fix(web): show Billing usage while storage usage loads (#49427)](https://github.com/langgenius/dify/commit/62719b2fad56cc9db54f23d872372f9a36086062) | lyzno1 |
+| 2026-12-24 | [chore(i18n): sync translations with en-US (#49423)](https://github.com/langgenius/dify/commit/ef666bdc73195d02c96f88f6392b17d9ef1ed0e4) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

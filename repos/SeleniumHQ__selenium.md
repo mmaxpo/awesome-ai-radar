@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 34.7k |
 | 🍴 **Forks** | 8.7k |
-| 🐞 **Open issues + PRs** | [193](https://github.com/SeleniumHQ/selenium/issues) |
+| 🐞 **Open issues + PRs** | [196](https://github.com/SeleniumHQ/selenium/issues) |
 | 💻 **Languages** | Java 33% · C# 14% · JavaScript 11% · Python 10% · C++ 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `selenium` `webdriver` `java` `ruby` `python` `javascript` `dotnet` `rust` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2013-01-14 |
 | 📦 **Latest release** | [selenium-4.55.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.55.0) — 2026-12-10 |
 | 🌿 **Default branch** | `trunk` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) — Nightly _(pre-release)_
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-24 · today</sub>
 
 > **What's Changed**
 > * [py] Fix the RGB value of rebeccapurple in Color by @jaduichirag in https://github.com/SeleniumHQ/selenium/pull/18467
@@ -47,7 +47,7 @@
 > …
 
 ### [selenium-4.55.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.55.0) — Selenium 4.55.0
-<sub>2026-12-10 · 12d ago</sub>
+<sub>2026-12-10 · 13d ago</sub>
 
 > **Detailed Changelogs by Component**
 > <img src="https://www.selenium.dev/images/programming/java.svg" width="20" height="20"> **[Java](https://github.com/SeleniumHQ/selenium/blob/trunk/java/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/python.svg" width="20" height="20"> **[Python](https://github.com/SeleniumHQ/selenium/blob/trunk/py/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/dotnet.svg" width="20" height="20"> **[DotNet](https://github.com/SeleniumHQ/selenium/blob/trunk/dotnet/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/ruby.svg" width="20" height="20"> **[Ruby](https://github.com/SeleniumHQ/selenium/blob/trunk/rb/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/javascript.svg" width="20" height="20"> **[JavaScript](https://github.com/SeleniumHQ/selenium/blob/trunk/javascript/selenium-webdriver/CHANGES.md)**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [[docs] ADR 17776: mark accepted, link record from Selenium 5 plan](https://github.com/SeleniumHQ/selenium/commit/8e3196d3672b1962ff82b8b2b959e4adebbb151c) | titusfortner |
+| 2026-12-23 | [[adr] script and logging async/event API on driver.script (#17776)](https://github.com/SeleniumHQ/selenium/commit/5d5d5f5e4524667850ce6dd2a4edfbdc64a470f0) | titusfortner |
 | 2026-12-23 | [[py] Fix ActionBuilder.get_device_with always returning None (#18514)](https://github.com/SeleniumHQ/selenium/commit/e94ca22b45c51f641c1cf2f687aa95a3952f89bc) | dmitgush |
 | 2026-12-22 | [[build] Automated Browser Version Update (#18509)](https://github.com/SeleniumHQ/selenium/commit/fdc45a88a59563ff57f25374d5aead65c1d6ec75) | selenium-ci |
 | 2026-12-22 | [[build] Automated CDDL Spec Update (#18515)](https://github.com/SeleniumHQ/selenium/commit/aceb10297f0b84212f45092d2f231c3f5c112fc1) | selenium-ci |
@@ -102,8 +104,6 @@
 | 2026-12-22 | [[build] pin a spec's single unnamed webref CDDL file when it has no -…](https://github.com/SeleniumHQ/selenium/commit/1ec0a19470b0126c774bae1d406dee78978baedd) | titusfortner |
 | 2026-12-21 | [[build] Automated Selenium Manager Update](https://github.com/SeleniumHQ/selenium/commit/623a41367e53e82895f5096efd518d3938aa890b) | selenium-ci |
 | 2026-12-21 | [[build] Automated Dependency Update (#18511)](https://github.com/SeleniumHQ/selenium/commit/520a3b1511c40d25669999d58b836515179b83e9) | selenium-ci |
-| 2026-12-21 | [[js][bidi] Add tests for BiDi surface added by CDDL updates (#18507)](https://github.com/SeleniumHQ/selenium/commit/71fb152abdbcc6f23b9a43acf921f009bdbaa9b6) | pujagani |
-| 2026-12-18 | [[rb] name exceptions in Safari script guards only when the spec raise…](https://github.com/SeleniumHQ/selenium/commit/7ce5ef6605945d7006e8aa4ad790a9d27173f145) | titusfortner |
 
 [See all commits ↗](https://github.com/SeleniumHQ/selenium/commits)
 

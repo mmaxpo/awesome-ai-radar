@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 235.5k |
-| 🍴 **Forks** | 32.5k |
-| 🐞 **Open issues + PRs** | [4.7k](https://github.com/anomalyco/opencode/issues) |
+| ⭐ **Stars** | 235.8k |
+| 🍴 **Forks** | 32.6k |
+| 🐞 **Open issues + PRs** | [4.1k](https://github.com/anomalyco/opencode/issues) |
 | 💻 **Languages** | Rust 46% · TypeScript 31% · MDX 20% · JavaScript 2% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2025-04-30 |
 | 📦 **Latest release** | [v2.6.7](https://github.com/anomalyco/opencode/releases/tag/v2.6.7) — 2026-12-22 |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 1062.9 MB |
+| 💾 **Size** | 1071.5 MB |
 | 🌐 **Website** | https://opencode.ai |
 
 ## 📦 Recent releases
 
+### [cli-rs-v0.1.0-preview.9](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9) — opencode-native 0.1.0-preview.9 _(pre-release)_
+<sub>2026-12-23 · today</sub>
+
+> `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
+> **This is a preview.** We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. The macOS, Windows and Linux arm64/musl downloads are built and signed/verified in CI, but we have not interactively tested every platform yet. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
+> **What's new since 0.1.0-preview.8**
+> - **New release targets (8 platforms total):** adds static Linux musl builds (`x86_64-unknown-linux-musl` and `aarch64-unknown-linux-musl` for Alpine/musl systems) and signed Windows ARM64 (`aarch64-pc-windows-msvc`).
+> - **Media viewer, plugins & slash commands:** backs the media viewer gallery lazily with the server's `session_asset` index (with `503`/`404` fallback on older servers), caches script plugin `models`/`providers`/`sessions`/`tabs` read snapshots and fixes `host.sessions()` returning empty for script plugins, adds the `/restart` slash command, and honors `NODE_EXTRA_CA_CERTS` in the API TLS trust store.
+> - **TUI, Mini & ACP parity:** full-page `PageUp`/`PageDown` and half-page scrolling, attaching skills typed directly as `@skill-id` without opening the popup, keeping background subagent activity summaries active while their child runs, stopping pending prompts left by failed runs from keeping tabs busy, hiding staged revert prompts in the fork dialog, applying only the newest queued TUI config save, preserving Mini's active file search when editing `#line` ranges, and preserving verbatim ACP slash-command arguments plus permission hook reasons.
+> …
+
 ### [cli-rs-v0.1.0-preview.8](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.8) — opencode-native 0.1.0-preview.8 _(pre-release)_
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.6.7](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)
-<sub>2026-12-22 · yesterday</sub>
+<sub>2026-12-22 · 2d ago</sub>
 
 > **Highlights**
 > - **Persistent mode on more models**: The `Persistent` variant is now available on Responses API models that support it, keeping the agent working through a task to a verified result. ([#74258](https://github.com/anomalyco/opencode/pull/74258))
@@ -58,7 +69,7 @@
 > …
 
 ### [cli-rs-v0.1.0-preview.7](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7) — opencode-native 0.1.0-preview.7 _(pre-release)_
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.6.6](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)
-<sub>2026-12-20 · 3d ago</sub>
+<sub>2026-12-20 · 4d ago</sub>
 
 > **Highlights**
 > - **GUI plugins on Web and remote servers**: Experimental GUI plugins now work in OpenCode Web and with remote servers in Desktop, isolated per server while your host server's plugins stay loaded. ([#73679](https://github.com/anomalyco/opencode/pull/73679), [#73713](https://github.com/anomalyco/opencode/pull/73713))
@@ -79,31 +90,20 @@
 > **Improvements**
 > …
 
-### [v2.6.5](https://github.com/anomalyco/opencode/releases/tag/v2.6.5)
-<sub>2026-12-19 · 3d ago</sub>
-
-> **Highlights**
-> - **Configurable Prompt Shortcuts**: In **Settings › Shortcuts › Prompt**, you can rebind all five send and newline actions, including using `Mod+Enter` to send and `Enter` for a newline. ([#73023](https://github.com/anomalyco/opencode/pull/73023))
-> - **Project Sidebar Actions**: Hover a project group’s header to start a session in that project, or right-click it for bulk actions such as marking sessions read, hiding them, or closing tabs. ([#72958](https://github.com/anomalyco/opencode/pull/72958))
-> - **Full-Width File Previews**: Use the new **Full width** toolbar button in rendered Markdown and HTML previews to fill the file panel; your choice persists across restarts. ([#72826](https://github.com/anomalyco/opencode/pull/72826))
-> - **Gemini Helium by Default**: New Google AI plan sessions and native TUI sign-ins now select Gemini Helium at `high` effort by default, while preserving your configured default. ([#73058](https://github.com/anomalyco/opencode/pull/73058))
-> **Core**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [feat(cli-rs): wire in-TUI updater, unified upgrade delegation, and Wi…](https://github.com/anomalyco/opencode/commit/0ba8cb07adf79ac1efe4325ba65aa33279d6b28e) | simonklee |
-| 2026-12-23 | [fix(cli-rs): fix Windows test and PATH lookup failures from check-cli…](https://github.com/anomalyco/opencode/commit/f84772902995142eea927ae5fc05282dc5ab91fe) | simonklee |
-| 2026-12-23 | [fix(core): match absolute path rules against relative file resources …](https://github.com/anomalyco/opencode/commit/4abc48888704d1ee85360c3edaae51b3cdf97eb3) | neriousy |
-| 2026-12-23 | [fix(core): retry MCP connects on Node fetch failures that carry their…](https://github.com/anomalyco/opencode/commit/a258b4aceb3fbf8db1320445545d0a7ebd911a4b) | opencodejr[bot] |
-| 2026-12-23 | [chore(cli-rs): align check-cli-rs with check-test and wire release ga…](https://github.com/anomalyco/opencode/commit/346f1674dc9eb674dc0a2b46c37c2713d7dd4ee4) | simonklee |
-| 2026-12-23 | [fix(desktop): keep the launching terminal's identity out of integrate…](https://github.com/anomalyco/opencode/commit/fa417c6cd474e4f5eb7d2c7c42643457fa41cf74) | opencodejr[bot] |
-| 2026-12-23 | [fix(site): stop a malformed URL fragment from breaking docs search (#…](https://github.com/anomalyco/opencode/commit/febfd09fe5fc8f0a77197437c03b2e48eacb5cb2) | opencodejr[bot] |
-| 2026-12-23 | [fix(tui): scroll a full page on page up/down and half a page on half-…](https://github.com/anomalyco/opencode/commit/2c56953546d5a2d3d35c07d8f2d2a496a7e42640) | opencodejr[bot] |
-| 2026-12-23 | [fix(core): treat command arguments as text, not shell blocks (#69806)](https://github.com/anomalyco/opencode/commit/1d5b54dd6c4cd48827d7484fcb0caa46fa4ac6f9) | opencodejr[bot] |
-| 2026-12-23 | [fix(cli): honor OPENCODE_EXPERIMENTAL_DISABLE_FILEWATCHER (#69915)](https://github.com/anomalyco/opencode/commit/f5cf0140b8fe55a88fd940670d81c0954d22863d) | opencodejr[bot] |
+| 2026-12-24 | [feat(core): normalize git project IDs and resolve remote workspaces (…](https://github.com/anomalyco/opencode/commit/2e79f75ce5b5233d60aeb8efc4ceb257ecb4676a) | vimtor |
+| 2026-12-24 | [feat(desktop): replace No project with an experimental Home folder (#…](https://github.com/anomalyco/opencode/commit/07c65373387cd49fcc98ae19e943a03c277510d5) | neriousy |
+| 2026-12-24 | [chore(github): require core bug-form fields and exempt opencodejr (#7…](https://github.com/anomalyco/opencode/commit/e654298e91eaaa9c7f85722807dbd5a3b9f2ac2d) | neriousy |
+| 2026-12-24 | [fix(cli): only add a trailing newline to opencode api output in a ter…](https://github.com/anomalyco/opencode/commit/a71447e7e9a237b768cffeb7eb1a5974000a3c9e) | opencodejr[bot] |
+| 2026-12-24 | [fix(cli-rs): ask the service for its pid when the Linux start-time ch…](https://github.com/anomalyco/opencode/commit/85c21834af284d1c0a57021a3143fa73cc051b66) | opencodejr[bot] |
+| 2026-12-24 | [refactor(core): warm up Code Mode lazily on first execute (#75836)](https://github.com/anomalyco/opencode/commit/f75967e54b625a24c62559073c33ae483ab0ff00) | rekram1-node |
+| 2026-12-24 | [fix(core): stop replaying full subagent history without afterSeq (#75…](https://github.com/anomalyco/opencode/commit/b12e47f12dbdc79f2f879445a3fc6617f7fd1011) | rekram1-node |
+| 2026-12-24 | [feat(core): support MCP events poll delivery (#75813)](https://github.com/anomalyco/opencode/commit/c16e89ba4d83f411988f5017a0431eb181dd8021) | rekram1-node |
+| 2026-12-24 | [feat(core): decode optional title on MCP event types (#75818)](https://github.com/anomalyco/opencode/commit/f42d8a81d8ea5dae011e3d0b71b0e7e48208dc5c) | rekram1-node |
+| 2026-12-24 | [fix: keep ResponseStreamEnded patch in upgrade-mcp-sdk (#75812)](https://github.com/anomalyco/opencode/commit/aef4b2bd76cd002525ab5257ecda89a8b0989b23) | rekram1-node |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

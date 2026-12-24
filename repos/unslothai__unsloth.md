@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 85.0k |
+| ⭐ **Stars** | 85.1k |
 | 🍴 **Forks** | 8.0k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/unslothai/unsloth/issues) |
 | 💻 **Languages** | Python 74% · TypeScript 23% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llms` `gemma` `unsloth` `llm` `deepseek` `text-to-speech` `tts` `qwen` `agent` `openai` `reinforcement-learning` `self-hosted` `ui` `image-generation` `stable-diffusion` `chatgpt` `ai` `python` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2023-11-29 |
-| 📦 **Latest release** | [v0.1.940-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta) — 2026-12-21 |
+| 📦 **Latest release** | [v0.1.942-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.942-beta) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1109.3 MB |
+| 💾 **Size** | 1161.2 MB |
 | 🌐 **Website** | https://unsloth.ai |
 
 ## 📦 Recent releases
 
+### [v0.1.942-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.942-beta) — Git in Chat + New Side Panel + Folders
+<sub>2026-12-24 · today</sub>
+
+> You can now work in your own folders, then commit, push and browse your Git history without leaving the chat. A new side panel keeps your files, changes and side chats next to the conversation, and Activity brings everything about a chat together in one place. There's lots more coming!
+> https://github.com/user-attachments/assets/d40b20e3-50e7-42ea-ba3c-2f58d82fb4de
+> **Highlights**
+> - **Git in chat** lets you commit, push, switch branches & browse commit histories
+> - **2.8x Faster [Muse Glimmer](https://unsloth.ai/docs/models/muse-glimmer)** on AMD and 1.5x on Mac
+> - **New side panel** with your files, changes, side chats and a live GPU and memory monitor
+> …
+
+### [v0.1.941-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.941-beta) — Git in Chat + New Side Panel + Folders _(pre-release)_
+<sub>2026-12-23 · today</sub>
+
+> You can now work in your own folders, then commit, push and browse your Git history without leaving the chat. A new side panel keeps your files, changes and side chats next to the conversation, and Activity brings everything about a chat together in one place. There's lots more coming!
+> https://github.com/user-attachments/assets/d40b20e3-50e7-42ea-ba3c-2f58d82fb4de
+> **Highlights**
+> - **Git in chat** lets you commit, push, switch branches & browse commit histories
+> - **2.8x Faster [Muse Glimmer](https://unsloth.ai/docs/models/muse-glimmer)** on AMD and 1.5x on Mac
+> - **New side panel** with your files, changes, side chats and a live GPU and memory monitor
+> …
+
 ### [v0.1.940-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta) — Compaction Improvements
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > You can now choose auto-compaction thresholds, and compaction has greately improved allowing graceful recovery across running tool calls, file edits and reasoning,. Also connect Claude Desktop and Claude CLI to your local model via Unsloth
 > **Highlights**
@@ -47,7 +69,7 @@
 > …
 
 ### [v0.1.939-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.939-beta) — Meta Muse Glimmer 1.5
-<sub>2026-12-19 · 4d ago</sub>
+<sub>2026-12-19 · 5d ago</sub>
 
 > Run Meta's new **[Muse Glimmer 1.5](https://unsloth.ai/docs/models/muse-glimmer)** locally in Unsloth, a 30B vision model for coding and AI agents with a 1M+ token context window.
 > We also support Mistral 5's **NemoChonk Nano**, a 95B MoE model with just 6.7B active parameters.
@@ -58,7 +80,7 @@
 > …
 
 ### [v0.1.937-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.937-beta) — Connect Apps + Christmas Themes 🎄
-<sub>2026-12-18 · 5d ago</sub>
+<sub>2026-12-18 · 6d ago</sub>
 
 > Connect 26 apps directly to Unsloth, including GitHub, Notion, Linear, Google Workspace and Telegram.
 > You can also @mention skills in chat and choose from 11 Christmas and Winter themes.
@@ -68,42 +90,20 @@
 > - **Mistral NemoChonk** Preliminary support + GGUFs
 > …
 
-### [v0.1.936-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.936-beta) — Connect Apps + Christmas Themes 🎄
-<sub>2026-12-17 · 5d ago</sub>
-
-> Connect 26 apps directly to Unsloth, including GitHub, Notion, Linear, Google Workspace and Telegram.
-> You can also @mention skills in chat and choose from 11 Christmas and Winter themes.
-> **Highlights**
-> - **Connect 26 apps** and choose which tools your models can use
-> - **Christmas and Winter themes** with snow, lights and frost
-> - **@Mention skills** and features directly in chat
-> …
-
-### [v0.1.935-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta) — DeepSeek-V4.1-Flash-1214 + New Menu
-<sub>2026-12-15 · 8d ago</sub>
-
-> Unsloth now supports **[DeepSeek-V4.1-Flash-1214](https://unsloth.ai/docs/models/deepseek-v4.1-flash)** fast inference with automatic MoE + engram offloading. We also have a redesigned composer `+` menu with search, custom ordering, and in-chat image generation. Also new: Assistants, multi-model group chats, Ideogram 4.6 dev, QAT distillation, DSpark drafters, and faster FLUX.3 Klein and MiniMax-H3.
-> <img width="500" alt="new menu" src="https://unsloth.ai/docs/~gitbook/image?url=https%3A%2F%2F3215535692-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FxhOjnexMCB3dmuQFQ2Zq%252Fuploads%252FUfUSi6ktWgYxHqOFZthv%252FUnsloth-Winter-Glass-Prefilled-12s.gif%3Falt%3Dmedia%26token%3D4a41d1bd-8c89-45e5-87db-615047d0274d&width=768&dpr=3&quality=100&sign=e4221fd5f73363ee99706b8625876e37&sv=3" />
-> **Highlights**
-> * **DeepSeek-V4.1-Flash-1214:** Run locally from 64 GB RAM + VRAM with Engram on SSD - [Guide](https://unsloth.ai/docs/models/deepseek-v4.1-flash) · [GGUF](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF)
-> * **Redesigned composer `+` menu:** Sections, search, show/hide toggles, custom ordering, quick MCP access, `Cmd+U` file attach, and **Create image** straight from chat without switching off your active chat model.
-> * **Assistants:** Dedicated page for reusable task helpers with templates, custom chat defaults, and preferred models.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [Studio: check the recorded checksums of the Qwen-Image-2.1 Turbo and …](https://github.com/unslothai/unsloth/commit/a8ab73ec0ca24c801af33ffa5ca69bfbf68e69a9) | danielhanchen |
-| 2026-12-23 | [4-bit models that land on the CPU as a whole say so at load, and are …](https://github.com/unslothai/unsloth/commit/954f0ac4f5c33b25265ade9bf22b3322e5f42469) | danielhanchen |
-| 2026-12-23 | [Studio: use the DFlash drafter for Muse Glimmer in Auto on Macs (#25251)](https://github.com/unslothai/unsloth/commit/54b9c4399ad94686451372f6eae636ae9ef82ba3) | danielhanchen |
-| 2026-12-23 | [Tests: gfx11 wide head tests pass on a CPU-only PyTorch (#25344)](https://github.com/unslothai/unsloth/commit/93935b8d363d2fd3c8c7ec1c41b386b86f7f853f) | danielhanchen |
-| 2026-12-23 | [pip extras and auto-install support PyTorch 2.15 and 2.16, and CUDA 1…](https://github.com/unslothai/unsloth/commit/e14b2eb99c6b2e9c06e74e3a124a9620b3e803e5) | danielhanchen |
-| 2026-12-23 | [Reward and classifier models: score on a T4 after training, and load …](https://github.com/unslothai/unsloth/commit/debabf6cd4fca63369a91b5c1e339e4e6b3581b2) | danielhanchen |
-| 2026-12-23 | [Studio: LTX-2.3 video renders 14 to 18% faster on T4 and RTX 20 cards…](https://github.com/unslothai/unsloth/commit/5d5e0d7e7c23fedf7100dde719bcea386c3dc740) | danielhanchen |
-| 2026-12-23 | [Unsloth: show Git actions, commit history and Activity in the side pa…](https://github.com/unslothai/unsloth/commit/610da1ebd7f1f4c5dea6fee84811d0307831fe58) | shimmyshimmer |
-| 2026-12-23 | [Studio: MiniMax-H3-Image downloads its text encoder in the load, not …](https://github.com/unslothai/unsloth/commit/308da0d8bcfe9206114c65a3e25d6361f3d7332a) | danielhanchen |
-| 2026-12-23 | [Unsloth: keep project folders connected on Docker and Colab (#25331)](https://github.com/unslothai/unsloth/commit/287a56ca39ecf26ebb597b40626c9b6bdd7a1469) | shimmyshimmer |
+| 2026-12-24 | [Studio: tell models that they can open an address the user gives (#25…](https://github.com/unslothai/unsloth/commit/d039ac63f9f163145c18f24d78833e59283a7df2) | danielhanchen |
+| 2026-12-24 | [NemoChonk: train on its GGUF files and export the adapter as GGUF (#2…](https://github.com/unslothai/unsloth/commit/ddfb5b8bd7ed6ea938ac00c4a5396c42a23538d2) | danielhanchen |
+| 2026-12-24 | [Studio on Windows: Qwen-Image-2.1 starts about 2 seconds faster again…](https://github.com/unslothai/unsloth/commit/c8daa9931568cc5a9ae47c12122a7d3d92315a2a) | danielhanchen |
+| 2026-12-24 | [Merged GGUF and 4-bit exports keep what was trained, in the same file…](https://github.com/unslothai/unsloth/commit/d9b59a7682a7517866f94b6071a3e904fb3b2d8d) | danielhanchen |
+| 2026-12-24 | [Studio: make room for new tool results in chats that cannot be compac…](https://github.com/unslothai/unsloth/commit/7adcb07835bfaa304b6abb6c6ce13bb1f60811d1) | danielhanchen |
+| 2026-12-24 | [Studio: keep the update bar from jumping back, and lift the update bu…](https://github.com/unslothai/unsloth/commit/bc452f4ab5c5ba4bf29510415cc491bc9307a43f) | shimmyshimmer |
+| 2026-12-24 | [Studio tests: Qwen-Image-2.1 batch checks no longer depend on the pro…](https://github.com/unslothai/unsloth/commit/6f9da6f139de9bec65a8c74253352278f4df1102) | danielhanchen |
+| 2026-12-24 | [Studio speed check: measure a page once its startup work is over (#25…](https://github.com/unslothai/unsloth/commit/9a2417150e8069ae495ab26bc85bd5c8ab110acc) | danielhanchen |
+| 2026-12-24 | [Studio: a web search for an address or an own file says how to open i…](https://github.com/unslothai/unsloth/commit/a21e88c8e8dc30409846ced6be603c7f02069e31) | danielhanchen |
+| 2026-12-24 | [Studio: read Office files, RTF and e-books opened by web address (#25…](https://github.com/unslothai/unsloth/commit/ce3eab6cd679de9e6ef26c04675885f429f60c63) | danielhanchen |
 
 [See all commits ↗](https://github.com/unslothai/unsloth/commits)
 

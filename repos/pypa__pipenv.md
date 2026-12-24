@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [5](https://github.com/pypa/pipenv/issues) |
-| 💻 **Languages** | Python 82% · HTML 17% |
+| 🐞 **Open issues + PRs** | [6](https://github.com/pypa/pipenv/issues) |
+| 💻 **Languages** | Python 83% · HTML 17% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2017-01-20 |
-| 📦 **Latest release** | [v2026.14.5](https://github.com/pypa/pipenv/releases/tag/v2026.14.5) — 2026-12-23 |
+| 📦 **Latest release** | [v2026.15.0](https://github.com/pypa/pipenv/releases/tag/v2026.15.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 237.8 MB |
+| 💾 **Size** | 237.3 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
+### [v2026.15.0](https://github.com/pypa/pipenv/releases/tag/v2026.15.0) — Release v2026.15.0
+<sub>2026-12-24 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Added**
+> - Audit locked dependency groups and persist verified dependency fixes to the lock file
+> - Support project-aware audit that targets the active interpreter and rolls back paired lock writes on failure
+> **Fixed**
+> - Reject malformed pylock fields (non-string values, empty arrays, invalid nested paths) during both validation and direct conversion
+> …
+
 ### [v2026.14.5](https://github.com/pypa/pipenv/releases/tag/v2026.14.5) — Release v2026.14.5
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -47,7 +58,7 @@
 > …
 
 ### [v2026.14.4](https://github.com/pypa/pipenv/releases/tag/v2026.14.4) — Release v2026.14.4
-<sub>2026-12-22 · yesterday</sub>
+<sub>2026-12-22 · 2d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -58,7 +69,7 @@
 > …
 
 ### [v2026.14.3](https://github.com/pypa/pipenv/releases/tag/v2026.14.3) — Release v2026.14.3
-<sub>2026-12-21 · 2d ago</sub>
+<sub>2026-12-21 · 3d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -69,7 +80,7 @@
 > …
 
 ### [v2026.14.2](https://github.com/pypa/pipenv/releases/tag/v2026.14.2) — Release v2026.14.2
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Added**
@@ -79,31 +90,20 @@
 > **Fixed**
 > …
 
-### [v2026.14.1](https://github.com/pypa/pipenv/releases/tag/v2026.14.1) — Release v2026.14.1
-<sub>2026-12-16 · 7d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Fixed**
-> - Fixed validation of `pylock.toml` files against PEP 751 specification
-> - Fixed pure-python marker narrowing in the resolver when packages have mixed parent markers
-> - Fixed Simple API metadata parsing to be more robust and keyed by SHA256 digest
-> - Fixed missing type annotations for pylock packages to satisfy mypy
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [Release v2026.14.5](https://github.com/pypa/pipenv/commit/fb2a0360dd70c3e630d491076dc89ff1d9fbe864) | matteius |
-| 2026-12-23 | [Bumped version to 2026.14.5.](https://github.com/pypa/pipenv/commit/0323477a43e01059c3945b5f326ca94b1a09ab53) | matteius |
-| 2026-12-23 | [Merge pull request #6958 from jimmyallinai/fix/rich-markup-cli-paths](https://github.com/pypa/pipenv/commit/6d8f0d8826e35e4e98d54203ade7a12717e4508c) | matteius |
-| 2026-12-23 | [Merge pull request #6956 from pcbeingused33/fix/routines-rich-markup](https://github.com/pypa/pipenv/commit/48c74b0c8a415a79678da082e528ff6904959f22) | matteius |
-| 2026-12-23 | [fix(audit): escape JSON-sourced count in output; make Windows path as…](https://github.com/pypa/pipenv/commit/dad6ec8a825825702ec1ebe3b0b06c0a624b9619) | matteius |
-| 2026-12-23 | [fix: escape remaining markup interpolation sites and make init marker…](https://github.com/pypa/pipenv/commit/bfc98756926a7d8d8ad0369d1e4bc406bed47ae7) | matteius |
-| 2026-12-23 | [Merge pull request #6959 from draarivpatel-ui/fix-extra-or-marker](https://github.com/pypa/pipenv/commit/91ef143b4aa6b17628294549c763fc22a74ebce1) | matteius |
-| 2026-12-23 | [Merge pull request #6955 from jimmyallinai/fix/disjoint-equality-markers](https://github.com/pypa/pipenv/commit/4a66db5865ef24a9b0f05dd83b0adf5384fb7dfc) | matteius |
-| 2026-12-23 | [refactor: drop os_name fold-in now that translate_markers keeps it](https://github.com/pypa/pipenv/commit/5f145f8df9b56648b989b932f04ac3f633812d57) | matteius |
-| 2026-12-23 | [Merge main (os_name shorthand fix) into disjoint-equality-markers](https://github.com/pypa/pipenv/commit/f5bc369781979129cb469f07a76b5891639cc280) | matteius |
+| 2026-12-24 | [Release v2026.15.0](https://github.com/pypa/pipenv/commit/ac6bd462421c7f7c7446859532f37413336acb85) | matteius |
+| 2026-12-24 | [Bumped version to 2026.15.0.](https://github.com/pypa/pipenv/commit/9148b868c69f5e35c3b37cd89f56f7ded84f7cb8) | matteius |
+| 2026-12-24 | [Merge pull request #6976 from jimmyallinai/fix/pylock-convert-malform…](https://github.com/pypa/pipenv/commit/a30796df71ca6a8cb5d7d0fc4a822119f25bb751) | matteius |
+| 2026-12-24 | [Merge pull request #6975 from pypa/feat/project-aware-audit](https://github.com/pypa/pipenv/commit/66d4139f7b1268fc284f826769811926e28de34b) | matteius |
+| 2026-12-24 | [fix: reject malformed pylock before reading extras/groups](https://github.com/pypa/pipenv/commit/3c747973e0d88060cb89b478034d947c31b8e4bb) | jimmyallinai |
+| 2026-12-24 | [fix: reject empty audit dry runs and honor explicit pin-only scans](https://github.com/pypa/pipenv/commit/50dd1fd37a9b376eae641630df65d764003e54de) | matteius |
+| 2026-12-24 | [fix: reject malformed pylock fields in direct conversion](https://github.com/pypa/pipenv/commit/4bff0c509f8c6c2ca45b88bd511d26c560c40437) | jimmyallinai |
+| 2026-12-24 | [fix: audit the target interpreter and roll back paired lock writes](https://github.com/pypa/pipenv/commit/3217fddf3e68ab573e2fdd2611d495253608d48d) | matteius |
+| 2026-12-24 | [Merge remote-tracking branch 'origin/main' into feat/project-aware-audit](https://github.com/pypa/pipenv/commit/80a9048f26135b5d860eea6c3754b94dcf704312) | matteius |
+| 2026-12-24 | [Merge pull request #6974 from jimmyallinai/fix/pylock-archive-tool-ha…](https://github.com/pypa/pipenv/commit/38cb022c614445ff9f809ca8fdd5dc92fa407a28) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

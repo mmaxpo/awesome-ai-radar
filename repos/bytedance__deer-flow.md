@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.7k |
+| ⭐ **Stars** | 86.8k |
 | 🍴 **Forks** | 12.4k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/bytedance/deer-flow/issues) |
 | 💻 **Languages** | Python 81% · TypeScript 15% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 127.0 MB |
+| 💾 **Size** | 128.9 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [fix(frontend): open the current guide for migrated extensions (#9681)](https://github.com/bytedance/deer-flow/commit/adce4bf83bef86ed0aa902bf9f615c62a2d6f34e) | web-expert93 |
-| 2026-12-23 | [docs(tests): require fixture directories to be regular packages (#9682)](https://github.com/bytedance/deer-flow/commit/ed2f16977c4eeafc3cbb699f2f23d4a1531cd364) | zhfeng |
-| 2026-12-23 | [fix(github-research): keep each tree entry on one line (#9661)](https://github.com/bytedance/deer-flow/commit/18113de7ae1eb4246291ce836448dfd15914d8d7) | TeRiRi-H |
-| 2026-12-23 | [test(runtime): stabilize lease renewal during staged finalization (#9…](https://github.com/bytedance/deer-flow/commit/285a19e5500dbea2ed8a43b25d314aa6d951bf76) | WillemJiang |
-| 2026-12-23 | [fix(knowledge): read config fallback off the event loop (#9608)](https://github.com/bytedance/deer-flow/commit/fd9b02ee957b143c63a850262e728e31e9137ed7) | he-yufeng |
-| 2026-12-23 | [fix(artifacts): keep adjacent Markdown sandbox links separate (#9638)](https://github.com/bytedance/deer-flow/commit/717a34e991b3133f3a4fbc71c353cd4cf3dc84ef) | jaymedcx |
-| 2026-12-23 | [test(deploy): skip symlink fixtures only where links are needed (#9635)](https://github.com/bytedance/deer-flow/commit/4b98e25d4817427511e4577f0a83c5cb8bc69f07) | letterbeezps |
-| 2026-12-23 | [fix(coordination): check caller authority before committing cancellat…](https://github.com/bytedance/deer-flow/commit/4fb97b15d41c8c262bf2fe54e9cc9926fb8d775a) | Loveca |
-| 2026-12-23 | [test(extensions): close the review follow-ups on the host checks (#9655)](https://github.com/bytedance/deer-flow/commit/c617eb8d7493b38f3db30619358e9c956b5d47c0) | zhfeng |
-| 2026-12-23 | [test(extensions): retain host guarantees after the example migrations…](https://github.com/bytedance/deer-flow/commit/0ee8fedcb32f7b7c53cbad07e0ed62b80bad46ef) | zhfeng |
+| 2026-12-24 | [docs(blog): show how Skill Review turns a successful CSV run into an …](https://github.com/bytedance/deer-flow/commit/c46bda873d06875ecd9aae40091f76c5607a795f) | shaojunying |
+| 2026-12-24 | [fix(mcp): refuse links when preparing the stdio MCP temp dir (#9723)](https://github.com/bytedance/deer-flow/commit/be9f27ec2c774d714c7cc8723fa81f7a5b02469d) | zuizhuai |
+| 2026-12-24 | [fix(mcp): keep OAuth refresh waiters off the default executor (#6465)](https://github.com/bytedance/deer-flow/commit/6d4c968d0b911b21d964d91ad9516b4d216f0876) | LingYi-Liang |
+| 2026-12-24 | [docs(blog): introduce the DeerFlow extension ecosystem (#9721)](https://github.com/bytedance/deer-flow/commit/25068b11650332c24e009c36c3f1ce28e965c08e) | zhfeng |
+| 2026-12-24 | [feat(sandbox): add sandbox.options namespace and unified startup conf…](https://github.com/bytedance/deer-flow/commit/c722746d7470b1daf6d6d657eb5197083aaa41b2) | Loveca |
+| 2026-12-24 | [fix(gateway): persist chat history by default and warn on in-memory s…](https://github.com/bytedance/deer-flow/commit/6472fc7ce1ae18e720fa5574d8a477570821ec69) | WillemJiang |
+| 2026-12-24 | [test(tools): cover cumulative deferred tool promotion within a single…](https://github.com/bytedance/deer-flow/commit/29c682fc01e9899f229ce4fa853cfb5affe33154) | greatyitu |
+| 2026-12-24 | [feat(models): enforce shared rolling token budgets before dispatch (#…](https://github.com/bytedance/deer-flow/commit/e7451e1b30fd6edfbaac2a2f9108657438b763d8) | chaneray |
+| 2026-12-24 | [fix(frontend): complete zh-CN skill card catalog for all built-in ski…](https://github.com/bytedance/deer-flow/commit/1dc8be3cea662c9aac49c83aaa126b036cd26068) | AdityaPagare619 |
+| 2026-12-24 | [fix(ci): validate GitHub label descriptions before syncing (#9711)](https://github.com/bytedance/deer-flow/commit/0eff549b3ab6c64f05158a2d5572f1adbac4c601) | WillemJiang |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

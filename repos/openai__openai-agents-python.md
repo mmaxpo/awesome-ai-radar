@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 31.5k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [20](https://github.com/openai/openai-agents-python/issues) |
+| 🐞 **Open issues + PRs** | [12](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2025-03-11 |
-| 📦 **Latest release** | [v0.29.0](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0) — 2026-12-21 |
+| 📦 **Latest release** | [v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 200.9 MB |
+| 💾 **Size** | 207.3 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
+### [v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0)
+<sub>2026-12-24 · today</sub>
+
+> **[0.30.0](https://github.com/openai/openai-agents-python/compare/v0.29.0...v0.30.0) (2026-12-24)**
+> **Features**
+> * configure the input format for initial guardrails ([#6951](https://github.com/openai/openai-agents-python/issues/6951)) ([f16f532](https://github.com/openai/openai-agents-python/commit/f16f5328aadb459f1fd03df1be0de27b519a5277))
+> **Bug Fixes**
+> * allow input before a pending handoff on resume ([#6957](https://github.com/openai/openai-agents-python/issues/6957)) ([c5b16f3](https://github.com/openai/openai-agents-python/commit/c5b16f32671d30d17570e6c6e5c1578ed41dbb77))
+> * allow RunState.add_input before a pending handoff ([#6962](https://github.com/openai/openai-agents-python/issues/6962)) ([f8bbbe9](https://github.com/openai/openai-agents-python/commit/f8bbbe995099c9ec0f2238d48a6053f3758345f2))
+> …
+
 ### [v0.29.0](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > **[0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21)**
 > **Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > **[0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18)**
 > **Features**
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) — OpenAI Agents SDK v1.0.0-alpha.7 _(pre-release)_
-<sub>2026-12-14 · 8d ago</sub>
+<sub>2026-12-14 · 9d ago</sub>
 
 > **OpenAI Agents SDK for Python v1.0.0-alpha.7**
 > Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arrive. The experimental Temporal adapter adds specialists, concurrent children and searchable tool catalogs.
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)
-<sub>2026-12-09 · 13d ago</sub>
+<sub>2026-12-09 · 14d ago</sub>
 
 > **[0.27.0](https://github.com/openai/openai-agents-python/compare/v0.26.2...v0.27.0) (2026-12-09)**
 > **Features**
@@ -79,31 +90,20 @@
 > * **ci:** disable persisted checkout credentials in test jobs ([#6328](https://github.com/openai/openai-agents-python/issues/6328)) ([b5ee3d5](https://github.com/openai/openai-agents-python/commit/b5ee3d582f31556b5bd92f26fc2b7aeb20901435))
 > …
 
-### [v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) — OpenAI Agents SDK v1.0.0-alpha.6 _(pre-release)_
-<sub>2026-12-09 · 14d ago</sub>
-
-> Alpha.6 lets you choose a model provider for each agent and sign in locally with ChatGPT. You can keep history on the Responses API or import a text conversation from Classic SQLite. Handoffs can now pass just the conversation's visible messages and trusted runtime guidance.
-> **Upgrading**
-> > **Breaking change in v1.** Alpha.5 limited each run to 10 model calls by default. Alpha.6 has no default limit (`max_turns=None`). A tool or handoff loop can keep running and adding to your costs. Classic still defaults to 10 calls. #6541
-> To keep the alpha.5 limit, pass `max_turns=10` whenever you call `run()` or `stream()` on an agent or session. For example, change `await agent.run(prompt)` to `await agent.run(prompt, max_turns=10)`. Set a finite limit for untrusted prompts.
-> Handoffs share the limit. Each model call counts once, even if it requests several tools. The limit excludes native child agents and resets on the next turn. With `max_turns=10`, the SDK raises `MaxTurnsExceeded` with code `max_turns_exceeded` before the 11th call. Check which tools have already run before retrying.
-> **Other behavior changes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [fix(deps): update locked Daytona clients to 0.240.0 (#6941)](https://github.com/openai/openai-agents-python/commit/14970b205abd4c1871aa3cee77fc1fe2c87293a9) | dependabot[bot] |
-| 2026-12-23 | [fix(deps): bump mcp from 1.30.0 to 2.3.0 (#6940)](https://github.com/openai/openai-agents-python/commit/1cd0500a2e50b9d667f54024d2a600fcfa83d651) | dependabot[bot] |
-| 2026-12-23 | [fix: invalidate stale compaction response IDs after session appends (…](https://github.com/openai/openai-agents-python/commit/153909fce7cdf59db564a0480a775adad0daac61) | seratch |
-| 2026-12-23 | [fix: recover pending approvals after a resumed Session write fails (#…](https://github.com/openai/openai-agents-python/commit/31c54b0dc8afef5a6a90bcfec355db5f551adbff) | seratch |
-| 2026-12-23 | [fix: preserve sandbox snapshots when workspace startup fails (#6969)](https://github.com/openai/openai-agents-python/commit/7a9ba33ad30c11ba9998943144c4f44e22a18c22) | seratch |
-| 2026-12-23 | [fix: mark hosted MCP WebSocket send and receive timeouts as replay-un…](https://github.com/openai/openai-agents-python/commit/7d83914c93415ae23097e6e7dcdb582e3055dcff) | seratch |
-| 2026-12-23 | [Queue follow-ups and steer an active agent run [2b] (#6777)](https://github.com/openai/openai-agents-python/commit/e74a6f7b38a534690ebb48394ef95dff280f4f73) | markstuart-oai |
-| 2026-12-23 | [Show how to resume a scheduled wait on another worker [2c] (#6772)](https://github.com/openai/openai-agents-python/commit/d351ab7810d889a164f8165c4ed264301426651b) | markstuart-oai |
-| 2026-12-23 | [Show how to renew reasoning deadlines within a turn limit [2a] (#6773)](https://github.com/openai/openai-agents-python/commit/bbfb9d1693e468cac8b85ee40952a10f972fbef5) | markstuart-oai |
-| 2026-12-23 | [Support native persistent reasoning and resumable deadline checkpoint…](https://github.com/openai/openai-agents-python/commit/327449695e32d2f53447cd8795a6614aa58fba89) | markstuart-oai |
+| 2026-12-24 | [release: 0.30.0 (#6911)](https://github.com/openai/openai-agents-python/commit/46167fb392dda864984e2097f4157a9cef588588) | openai-sdks[bot] |
+| 2026-12-24 | [fix: respect Redis client encoding when reading and popping session h…](https://github.com/openai/openai-agents-python/commit/8f1db06eb22b21241bdb89de847eb65f8a8b7131) | seratch |
+| 2026-12-24 | [fix: compact only session history retained after appends (#6984)](https://github.com/openai/openai-agents-python/commit/74e6551db5c1575f403327e94558f47721b8ccb9) | seratch |
+| 2026-12-24 | [docs: limit test output in the Docker migration example (#7002)](https://github.com/openai/openai-agents-python/commit/944dceb0d187967c1d249131f01dffc79af02288) | markstuart-oai |
+| 2026-12-24 | [Respect pooled Redis client encoding when popping encrypted messages …](https://github.com/openai/openai-agents-python/commit/55090178c39d74e5396b76da4663d70f38fc9ee8) | markstuart-oai |
+| 2026-12-24 | [fix: preserve execute bits for scripts copied by LocalDir (#6978)](https://github.com/openai/openai-agents-python/commit/3c5389f6b8a0e230aee19057358ab4b251133c25) | seratch |
+| 2026-12-24 | [fix: recover tool results after end hooks fail with deferred input (#…](https://github.com/openai/openai-agents-python/commit/a6f2473d2ba5a9dc262de76dda52608d6c401221) | seratch |
+| 2026-12-24 | [fix: keep UnixLocal PTY writes from blocking the event loop (#6983)](https://github.com/openai/openai-agents-python/commit/a7c0bc668a4f54790c496aaaaa8fed00812fd43e) | seratch |
+| 2026-12-24 | [Report per-agent model and tool activity to tracing processors (#6993)](https://github.com/openai/openai-agents-python/commit/d23d33441990d26e3289f360d1ef18c13aaf7ac4) | markstuart-oai |
+| 2026-12-24 | [fix: preserve unreadable encrypted messages during compaction (#6989)](https://github.com/openai/openai-agents-python/commit/8e0a4852795d3a58c329401a135e2698a2384ff5) | markstuart-oai |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

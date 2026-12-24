@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 76.0k |
+| ⭐ **Stars** | 76.2k |
 | 🍴 **Forks** | 9.3k |
-| 🐞 **Open issues + PRs** | [226](https://github.com/hindsightai/hindsight/issues) |
+| 🐞 **Open issues + PRs** | [251](https://github.com/hindsightai/hindsight/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 17% · MDX 11% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `memory` `agents` `ai-memory` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2025-10-30 |
 | 📦 **Latest release** | [v1.4.1](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 866.5 MB |
+| 💾 **Size** | 866.9 MB |
 | 🌐 **Website** | https://hindsight.ai/oss |
 
 ## 📦 Recent releases
 
 ### [v1.4.1](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1)
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > **What's Changed**
 > * docs(blog): Sessions API launch post by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7753
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.4.0](https://github.com/hindsightai/hindsight/releases/tag/v1.4.0)
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.3.3 by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7722
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.3.3](https://github.com/hindsightai/hindsight/releases/tag/v1.3.3)
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.3.2 by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7404
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.3.2](https://github.com/hindsightai/hindsight/releases/tag/v1.3.2)
-<sub>2026-12-10 · 12d ago</sub>
+<sub>2026-12-10 · 13d ago</sub>
 
 > **What's Changed**
 > * feat(pydantic-ai): HindsightMemory capability and Pydantic AI 2.x support by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7202
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.3.1](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1)
-<sub>2026-12-02 · 20d ago</sub>
+<sub>2026-12-02 · 21d ago</sub>
 
 > **What's Changed**
 > * feat(obsidian): skip notes by frontmatter tag; pick a retain strategy per vault or note by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/6867
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [docs(extensions): document the new operation validator hooks (#7853)](https://github.com/hindsightai/hindsight/commit/fc7ea87f381ddba852e4038da6d8fb1539415ec7) | cdbartholomew |
+| 2026-12-23 | [feat(extensions): finer write scopes and bank access for operation va…](https://github.com/hindsightai/hindsight/commit/ab0d5dd46757a357dbd9792d1ced0159d422d471) | cdbartholomew |
+| 2026-12-23 | [release(agent-framework): v0.2.0 (#7851)](https://github.com/hindsightai/hindsight/commit/e38312aa32860681b03fab26a8afb569fa03bc47) | benfrank241 |
+| 2026-12-23 | [feat(agent-framework): per-run bank, stable turn document ids, async …](https://github.com/hindsightai/hindsight/commit/78034bcaeda738fe28099d24390c7612f60139c6) | benfrank241 |
+| 2026-12-23 | [chore(deps): update es-toolkit and postcss-selector-parser in the roo…](https://github.com/hindsightai/hindsight/commit/ff87705fc929ebfad3687e6ab27cba88e5942ee8) | cdbartholomew |
+| 2026-12-23 | [chore(deps): update domutils and css-select in the embed control cent…](https://github.com/hindsightai/hindsight/commit/32ae7fc6eed574df54ab9d461875e462fc582f29) | cdbartholomew |
+| 2026-12-23 | [chore(deps): update hono and postcss-selector-parser in coding-agents…](https://github.com/hindsightai/hindsight/commit/3646f7b2c809751a822c4999896d9e2d979c6f2c) | cdbartholomew |
+| 2026-12-23 | [chore(deps): update pypdf in the superagent integration lockfile (#7843)](https://github.com/hindsightai/hindsight/commit/ac36c38eaa0b46db848f58abd5651fded96f0db1) | cdbartholomew |
 | 2026-12-22 | [release(hermes): v2.1.3](https://github.com/hindsightai/hindsight/commit/605f5a9b51ca84a01efe8785b1323ee8170b7ba4) | nicoloboschi |
 | 2026-12-22 | [fix(hermes): keep the API key on its host, tool output opt-in, extra …](https://github.com/hindsightai/hindsight/commit/3de35ce12e8baa4995ae218a1d8612ac1169ed5d) | nicoloboschi |
-| 2026-12-22 | [docs(blog): what's new in Hindsight Coding Agents 0.10 (#7805)](https://github.com/hindsightai/hindsight/commit/efba3427148c1d3a55ff6b9037b49f361d93ebe6) | nicoloboschi |
-| 2026-12-22 | [chore(deps): bump transformers and docutils in root lockfile (#7816)](https://github.com/hindsightai/hindsight/commit/60354e68ebfd63e9c8902906442ed63d03cf0c93) | cdbartholomew |
-| 2026-12-22 | [docs(blog): Introducing Thoughts: proactive memory for AI agents (#7810)](https://github.com/hindsightai/hindsight/commit/1dc9372c8d2c6ad06e3b87b14b2228dcd000d844) | nicoloboschi |
-| 2026-12-22 | [chore(deps): drop orjson from langgraph integration lockfile (#7815)](https://github.com/hindsightai/hindsight/commit/60cccb144d0b953ceb1f8041bb6b353e3d15a1d6) | cdbartholomew |
-| 2026-12-22 | [chore(deps): bump parse5 and cron-parser in root npm lockfile (#7814)](https://github.com/hindsightai/hindsight/commit/a4553d962c223e5e888840dfa4753200fea40cd8) | cdbartholomew |
-| 2026-12-22 | [docs: changelog for v1.4.1 (#7813)](https://github.com/hindsightai/hindsight/commit/77f3f739374da1060f92cf525295173f62c29e09) | nicoloboschi |
-| 2026-12-22 | [docs(blog): what's new in the Hindsight Hermes plugin 2.1 (#7806)](https://github.com/hindsightai/hindsight/commit/230bdc627c7294ccded2e23e2bd6b7d3ee336f5c) | nicoloboschi |
-| 2026-12-22 | [Release v1.4.1](https://github.com/hindsightai/hindsight/commit/7dcd90ed76fe565b22fbc47a520b71963196f09f) | nicoloboschi |
 
 [See all commits ↗](https://github.com/hindsightai/hindsight/commits)
 

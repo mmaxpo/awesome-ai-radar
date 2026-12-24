@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 12.2k |
 | 🍴 **Forks** | 294 |
-| 🐞 **Open issues + PRs** | [42](https://github.com/mrkai77/Loop/issues) |
+| 🐞 **Open issues + PRs** | [39](https://github.com/mrkai77/Loop/issues) |
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `macos` `swift` `window-management` `swiftui` `radial-menu` `macos-app` `menu` `productivity` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2023-01-24 |
 | 📦 **Latest release** | [1.4.2](https://github.com/mrkai77/Loop/releases/tag/1.4.2) — 2026-01-26 |
 | 🌿 **Default branch** | `develop` |
@@ -34,7 +34,7 @@
 
 ## 📦 Recent releases
 
-### [prerelease](https://github.com/mrkai77/Loop/releases/tag/prerelease) — 🧪 1.4.3 (1809) _(pre-release)_
+### [prerelease](https://github.com/mrkai77/Loop/releases/tag/prerelease) — 🧪 1.4.3 (1811) _(pre-release)_
 <sub>2025-11-08 · 1y ago</sub>
 
 > **📰 Development News**
@@ -93,6 +93,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [✨ Desktop switching actions + scope stashes per desktop + fix Move to…](https://github.com/mrkai77/Loop/commit/0a9298d2f136cac4617c0e58fe7b7133bef2b896) | mrkai77 |
+| 2026-12-23 | [🐞 Fix translocated installations failing to update + harden updater (…](https://github.com/mrkai77/Loop/commit/4a37acd510245d0c7e506635672d1cc5ff7386cc) | mrkai77 |
 | 2026-12-21 | [✨ Run the CLI from Loop's own binary, and add loop launch (#1237)](https://github.com/mrkai77/Loop/commit/cadd2b07952e438abe785f4ae13f006604cf2b40) | mrkai77 |
 | 2026-12-20 | [🐞 Allow automatic updates when only the menu bar icon is visible (#1233)](https://github.com/mrkai77/Loop/commit/90e7f8149f4e899bd43328cff48c63ceef58fe29) | jvanderen1 |
 | 2026-12-20 | [🐞 Keep the newest Loop instance running when launches overlap (#1234)](https://github.com/mrkai77/Loop/commit/596b0829612ca6be03652ba15436b7d1f7d3bc16) | jvanderen1 |
@@ -101,8 +103,6 @@
 | 2026-12-16 | [💄 Show settings values in points, with consistent units and formats (…](https://github.com/mrkai77/Loop/commit/d997b787aeee2723d4e45368d8cbdd0e9175e6c4) | mrkai77 |
 | 2026-12-16 | [🌐 Update Localizable.xcstrings from Crowdin (#1221)](https://github.com/mrkai77/Loop/commit/5589c2397c747122efb053682c558e965b87202d) | github-actions[bot] |
 | 2026-12-16 | [✨Caption radial menu actions in the action picker](https://github.com/mrkai77/Loop/commit/d5dd1490e1f62ad67c3bdd4f71113e24630bea22) | mrkai77 |
-| 2026-12-16 | [🐞 Place the app picker hint under the picker and name its Add button](https://github.com/mrkai77/Loop/commit/0cffe453026492ab31e1d370dc981c0d3821a1e5) | mrkai77 |
-| 2026-12-16 | [🐞 Mirror the permission guide for RTL System Settings](https://github.com/mrkai77/Loop/commit/b9c43efcfc9fe260bd86a7a3206953a3a77d64bf) | mrkai77 |
 
 [See all commits ↗](https://github.com/mrkai77/Loop/commits)
 

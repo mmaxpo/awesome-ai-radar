@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.2k |
+| ⭐ **Stars** | 25.3k |
 | 🍴 **Forks** | 2.2k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/temporalio/temporal/issues) |
 | 💻 **Languages** | Go 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2019-10-16 |
 | 📦 **Latest release** | [v1.32.4](https://github.com/temporalio/temporal/releases/tag/v1.32.4) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 186.5 MB |
+| 💾 **Size** | 186.7 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
 
 ### [v1.32.4](https://github.com/temporalio/temporal/releases/tag/v1.32.4)
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > **What's Changed**
 > * Use internode TLS for internal frontend HTTP (#13567) by @veeral-patel in https://github.com/temporalio/temporal/pull/13643
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.31.7](https://github.com/temporalio/temporal/releases/tag/v1.31.7)
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > **What's Changed**
 > * Use internode TLS for internal frontend HTTP (#13567) by @veeral-patel in https://github.com/temporalio/temporal/pull/13642
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.33.0](https://github.com/temporalio/temporal/releases/tag/v1.33.0)
-<sub>2026-12-17 · 5d ago</sub>
+<sub>2026-12-17 · 6d ago</sub>
 
 > **Schema changes**
 > > [!WARNING]
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10)
-<sub>2026-12-08 · 15d ago</sub>
+<sub>2026-12-08 · 16d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.30.x by @tekkaya in https://github.com/temporalio/temporal/pull/13080
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.32.3](https://github.com/temporalio/temporal/releases/tag/v1.32.3)
-<sub>2026-12-07 · 15d ago</sub>
+<sub>2026-12-07 · 16d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.32.x by @tekkaya in https://github.com/temporalio/temporal/pull/13078
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [Bump go.temporal.io/testx to b56f78e9b](https://github.com/temporalio/temporal/commit/3d5633b060526deb3c357ed5158a7518b1004c45) | temporal-data |
+| 2026-12-23 | [Bump Go SDK to v1.53.0 (#14053)](https://github.com/temporalio/temporal/commit/3043fb898933b32b9578cc502d54fcda250b1ba2) | feiyang3cat |
 | 2026-12-23 | [Update test shard salt (#14103)](https://github.com/temporalio/temporal/commit/6f1263af4e13f70502187053004d4680d582e043) | temporal-cicd[bot] |
 | 2026-12-23 | [Skip matching when no pollers are waiting (#14079)](https://github.com/temporalio/temporal/commit/10bd54ec43161baaa736c25b5101f021b6fd14e1) | rkannan82 |
 | 2026-12-22 | [Bump go.temporal.io/testx to b56f78e9b](https://github.com/temporalio/temporal/commit/001b33ddbf712e44f202da62e36a0733a65b8eef) | temporal-data |
@@ -102,8 +104,6 @@
 | 2026-12-22 | [Add testonlyfailpoint.Call and rename the legacy Call to CallLegacy (…](https://github.com/temporalio/temporal/commit/20bbd9cb88a58145beaae2a985248f9169173446) | stephanos |
 | 2026-12-22 | [Lint the guarded calls and the declarations of testonlyfailpoint (#14…](https://github.com/temporalio/temporal/commit/c5024f654fafda75ac88f7de618d2b22c263539f) | stephanos |
 | 2026-12-22 | [Give testonlyfailpoint the API of the failpoint package (#14009)](https://github.com/temporalio/temporal/commit/45f20de5233d488cd2673b9bb7c53e7e60eb6e61) | stephanos |
-| 2026-12-22 | [Add failpointtest.NewRegistry and clean up the registries of the fail…](https://github.com/temporalio/temporal/commit/5c0c138f698f993cca4eb5a6514336c53b61b57a) | stephanos |
-| 2026-12-22 | [Require lowercase failpoint key names (#14034)](https://github.com/temporalio/temporal/commit/e227462aab84817f28692c37da0ccfc14487b812) | stephanos |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

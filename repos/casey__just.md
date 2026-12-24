@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 37.2k |
 | 🍴 **Forks** | 909 |
-| 🐞 **Open issues + PRs** | [169](https://github.com/casey/just/issues) |
+| 🐞 **Open issues + PRs** | [167](https://github.com/casey/just/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2016-06-17 |
 | 📦 **Latest release** | [1.60.0](https://github.com/casey/just/releases/tag/1.60.0) — 2026-12-20 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.60.0](https://github.com/casey/just/releases/tag/1.60.0)
-<sub>2026-12-20 · 3d ago</sub>
+<sub>2026-12-20 · 4d ago</sub>
 
 > **Changed**
 > - Replace `dotenvy` with a recursive descent parser ([#3807](https://github.com/casey/just/pull/3807) by [casey](https://github.com/casey))
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [Fix single-quoted string escape example (#3824)](https://github.com/casey/just/commit/13b12753ba88e0b978f66139e8468e7d8a43672b) | casey |
+| 2026-12-24 | [Remove Chinese readme translation (#3823)](https://github.com/casey/just/commit/64490128bf3421a165004dafa61921759b19e098) | casey |
+| 2026-12-23 | [Remove escape sequence evaluation output from readme (#3822)](https://github.com/casey/just/commit/5258f30542b5dc5bcffbfca44907327a8df744f8) | casey |
 | 2026-12-22 | [Allow inline modules to be empty (#3819)](https://github.com/casey/just/commit/297b1d92cd497218137a1f040d20b62f2b0f64e7) | casey |
 | 2026-12-22 | [Allow modules to be defined inline (#3818)](https://github.com/casey/just/commit/a2c3d495ab336d27ad48fc1012ae535ec6cb043d) | casey |
 | 2026-12-22 | [Store AST on parser (#3817)](https://github.com/casey/just/commit/7b1914ed7d48aae02c006fb7067b5bfb81eee209) | casey |
@@ -101,9 +104,6 @@
 | 2026-12-22 | [Include `script_interpreter` in JSON dump (#3815)](https://github.com/casey/just/commit/e77fb01486da3ca761107e214710680cd275cf42) | casey |
 | 2026-12-20 | [Release 1.60.0 (#3813)](https://github.com/casey/just/commit/debd90f78f42da6b74bfd405435ed4c9fe5d84dd) | casey |
 | 2026-12-20 | [Add glob imports (#3812)](https://github.com/casey/just/commit/fe998bc218a4c68334e1f55d2a2b303520132f3c) | casey |
-| 2026-12-19 | [Allow defaults with `${FOO:-default}` in `.env` files (#3811)](https://github.com/casey/just/commit/4aadabce262a9e35618a86e8863d23996c62ebef) | casey |
-| 2026-12-19 | [Improve dotenv variable substitution error messages (#3810)](https://github.com/casey/just/commit/a1d8e8490427309c487f080192fe9018d1babe4c) | casey |
-| 2026-12-19 | [Fix dotenv command parse error message (#3809)](https://github.com/casey/just/commit/123648c0b44572024437bf6ead5b816fd4543580) | casey |
 
 [See all commits ↗](https://github.com/casey/just/commits)
 

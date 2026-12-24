@@ -23,20 +23,20 @@
 | ⭐ **Stars** | 6.1k |
 | 🍴 **Forks** | 254 |
 | 🐞 **Open issues + PRs** | [26](https://github.com/jacklandrin/OnlySwitch/issues) |
-| 💻 **Languages** | Swift 80% · HTML 15% · JavaScript 4% |
+| 💻 **Languages** | Swift 80% · HTML 14% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `macos` `swiftui` `statusbar` `menubar-app` `notch` `audioplayer` `dark-mode` `pomodoro-timer` `shortcuts` `composable-architecture` `stagemanager` `widgetkit` `widgets` `ai` `ai-agents` `remote-control` `systemmonitor` `claude-code` `codex` `screenshot` |
 | 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2021-11-30 |
 | 📦 **Latest release** | [release_3.9.2](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.2) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 63.3 MB |
+| 💾 **Size** | 63.8 MB |
 | 🌐 **Website** | https://onlyswitch.click/ |
 
 ## 📦 Recent releases
 
 ### [release_3.9.2](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.2)
-<sub>2026-12-19 · 3d ago</sub>
+<sub>2026-12-19 · 4d ago</sub>
 
 > OnlySwitch 3.9.2 fixes Screen Test and Stream Deck controls and adds more ways to use OnlySwitch Remote.
 > - Screen Test now opens only once, even if you start it repeatedly. You can also end a running test from Remote.
@@ -45,7 +45,7 @@
 > Requires macOS 14 or later on Apple silicon or Intel. Remote interface changes require the corresponding companion app update.
 
 ### [release_3.9.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.1)
-<sub>2026-12-12 · 10d ago</sub>
+<sub>2026-12-12 · 11d ago</sub>
 
 > OnlySwitch 3.9.1 improves status updates and the Customize experience for the companion Remote app.
 > - Keep Customize control status fresh when switching pages or changing layouts.
@@ -54,7 +54,7 @@
 > Requires macOS 14 or later. Supports Apple Silicon and Intel Macs. Remote app UI improvements require the corresponding companion app update.
 
 ### [release_3.9.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.0)
-<sub>2026-12-10 · 12d ago</sub>
+<sub>2026-12-10 · 13d ago</sub>
 
 > OnlySwitch 3.9.0 introduces a customizable Control Center-style OnlyControl dashboard and improves everyday controls.
 > - Add, reorder, and resize OnlyControl modules for switches, media, Sound Mixer, brightness, system stats, and AI usage, with improved content fitting.
@@ -65,7 +65,7 @@
 > …
 
 ### [release_3.8.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.8.1)
-<sub>2026-12-07 · 16d ago</sub>
+<sub>2026-12-07 · 17d ago</sub>
 
 > Improvements and fixes：
 > - Reliable shortcut notifications. Toggling a switch with a keyboard shortcut now shows a native macOS notification with the switch's new state. OnlySwitch asks for notification permission the first time, and no longer shows a notification when the switch action fails. (#239)
@@ -73,7 +73,7 @@
 > Requires macOS 14.0 or later. Supports Apple Silicon and Intel Macs.
 
 ### [release_3.8.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.8.0)
-<sub>2026-12-06 · 16d ago</sub>
+<sub>2026-12-06 · 17d ago</sub>
 
 > New features
 > - Stream Deck integration. Toggle Keep Awake, Dark Mode, and Hide Desktop Icons from your Stream Deck. Each key shows the current state, including changes made from the OnlySwitch menu bar or macOS. Requires Stream Deck 7.1 or later and the separately installed OnlySwitch plugin.
@@ -87,16 +87,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [feat: pair OnlyRemote by QR code and fall back to Tailscale](https://github.com/jacklandrin/OnlySwitch/commit/c039c429bfbaf2b71938c12a6d9d64520fc582d2) | jacklandrin |
-| 2026-12-22 | [feat: show hidden menu bar icons in a second row](https://github.com/jacklandrin/OnlySwitch/commit/77c74b446a5675c3cec4d104bf12d264e905d9d7) | jacklandrin |
-| 2026-12-20 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/ea87aa0c450ce604fa2f74a649f364c951e44980) | jacklandrin |
-| 2026-12-19 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/266b6d1b65b2063fe3d41db48e3dffc5dbbfdd4a) | jacklandrin |
-| 2026-12-19 | [StreamDeck: persist per-key switch selections using the inspector UUI…](https://github.com/jacklandrin/OnlySwitch/commit/50bcd9e1f3dba0c847e07feb25c2f2297fc8cb7f) | jacklandrin |
-| 2026-12-19 | [fix: prevent duplicate Screen Test sessions and allow remote shutdown](https://github.com/jacklandrin/OnlySwitch/commit/1f2cd24865298cb70430252155dca6a44bd5fac7) | jacklandrin |
-| 2026-12-12 | [feat: show Pomodoro countdown on the Remote](https://github.com/jacklandrin/OnlySwitch/commit/35ca0f0f1e419be813aa24da4266d5844d5a8136) | jacklandrin |
-| 2026-12-12 | [feat: show Back Noises as a remote media player](https://github.com/jacklandrin/OnlySwitch/commit/df877d5a621d8c0009bc8d0c0c26e2377acf03f7) | jacklandrin |
-| 2026-12-12 | [fix: keep dragged Customize control visible after drop](https://github.com/jacklandrin/OnlySwitch/commit/c09dd74f3d55d3e7c9da9253b944ed370b577664) | jacklandrin |
-| 2026-12-12 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/f7cb58ea39e5ba36ba1fc196d9584d73dffaff7a) | jacklandrin |
+| 2026-12-23 | [fix: recheck consent before sending and drop outdated Screen Guide hi…](https://github.com/jacklandrin/OnlySwitch/commit/4ca1f659b4a42fd59b25b6e09a740d8f31c172e2) | jacklandrin |
+| 2026-12-23 | [fix: correct the Spanish name for capturing the whole display](https://github.com/jacklandrin/OnlySwitch/commit/37261752ad4b962b78db249d7e9a0fd06543ea4a) | jacklandrin |
+| 2026-12-23 | [fix: send Ollama requests to the host the settings show](https://github.com/jacklandrin/OnlySwitch/commit/2dde1930bf1445ea392551bd801ec23971946807) | jacklandrin |
+| 2026-12-23 | [fix: refresh the shared Codex session once across runtimes](https://github.com/jacklandrin/OnlySwitch/commit/a5671d7e4b96336190b802d9c50e86ecfaabf6c3) | jacklandrin |
+| 2026-12-23 | [docs: describe Screen Guide in the architecture notes](https://github.com/jacklandrin/OnlySwitch/commit/842fc9a0ca3b01ed3980e659ee869eea59bf3e6b) | jacklandrin |
+| 2026-12-23 | [feat: add Screen Guide settings](https://github.com/jacklandrin/OnlySwitch/commit/732243626245d89c38451994febf03cc91c275b9) | jacklandrin |
+| 2026-12-23 | [feat: ask about the screen from a shortcut or the desktop pet](https://github.com/jacklandrin/OnlySwitch/commit/3226e49ea37863963eaeca330a2eca14792dfef0) | jacklandrin |
+| 2026-12-23 | [feat: add the Screen Guide bubble and its translations](https://github.com/jacklandrin/OnlySwitch/commit/f85f14c871a5a9e3093322c07c76a13809d0009b) | jacklandrin |
+| 2026-12-23 | [fix: bound every Screen Guide accessibility query with the messaging …](https://github.com/jacklandrin/OnlySwitch/commit/eebc0043b12450365c9860b25335b0e1f16025a1) | jacklandrin |
+| 2026-12-23 | [feat: extend Sound Wave to Apple Music, Spotify and the macOS Dock](https://github.com/jacklandrin/OnlySwitch/commit/a628267eaa99cfa2ec18758c0329d78974fb4fc9) | jacklandrin |
 
 [See all commits ↗](https://github.com/jacklandrin/OnlySwitch/commits)
 

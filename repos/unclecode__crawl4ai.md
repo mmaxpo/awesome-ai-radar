@@ -20,20 +20,31 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 89.3k |
+| ⭐ **Stars** | 89.4k |
 | 🍴 **Forks** | 9.4k |
 | 🐞 **Open issues + PRs** | [452](https://github.com/unclecode/crawl4ai/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `crawler` `data-extraction` `llm` `markdown` `mcp` `open-source` `playwright` `python` `rag` `scraper` `web-crawler` `web-crawling` `web-scraping` `crawl4ai-cloud` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2024-05-09 |
-| 📦 **Latest release** | [v0.9.6](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.6) — 2026-11-20 |
+| 📦 **Latest release** | [v0.9.7](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.7) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 148.8 MB |
 | 🌐 **Website** | https://crawl4ai.com/signin/?ref=github-about |
 
 ## 📦 Recent releases
+
+### [v0.9.7](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.7) — Release v0.9.7
+<sub>2026-12-24 · today</sub>
+
+> **🎉 Crawl4AI v0.9.7 Released!**
+> **📦 Installation**
+> **PyPI:**
+> ```bash
+> pip install crawl4ai==0.9.7
+> ```
+> …
 
 ### [v0.9.6](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.6) — Release v0.9.6
 <sub>2026-11-20 · 1mo ago</sub>
@@ -79,31 +90,20 @@
 > ```
 > …
 
-### [v0.9.2](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.2) — Release v0.9.2
-<sub>2026-07-15 · 5mo ago</sub>
-
-> **🎉 Crawl4AI v0.9.2 Released!**
-> **📦 Installation**
-> **PyPI:**
-> ```bash
-> pip install crawl4ai==0.9.2
-> ```
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Merge pull request #2714 from unclecode/ci/discord-notify-no-template](https://github.com/unclecode/crawl4ai/commit/67b33bd827ca110c171d1e28100c26c03de0946f) | unclecode |
-| 2026-12-14 | [ci: send Discord notifications with jq and curl](https://github.com/unclecode/crawl4ai/commit/d30e928467294c9dffb817d313ccb0e12fd9d8c5) | ntohidi |
-| 2026-11-23 | [Merge pull request #2614 from unclecode/feat/docs-s2-8](https://github.com/unclecode/crawl4ai/commit/4e4bab5d44a7557eb403f137ec589833368a3e38) | unclecode |
-| 2026-11-23 | [S2-8: a plain brand title and description for the docs home page](https://github.com/unclecode/crawl4ai/commit/8cb9df8dce15bc44b623bc8585c2e60d002796b6) | unclecode |
-| 2026-11-23 | [Merge pull request #2613 from unclecode/feat/docs-s2](https://github.com/unclecode/crawl4ai/commit/d1c7fa1cddc950cebcec2f7c08deb513cf8d73be) | unclecode |
-| 2026-11-23 | [S2-9: TechArticle structured data on every docs page](https://github.com/unclecode/crawl4ai/commit/0fa0238e07c0c38661d06d10d05fa2d039ef14a2) | unclecode |
-| 2026-11-23 | [S2-5: one rule for every link to crawl4ai.com](https://github.com/unclecode/crawl4ai/commit/d89aaa69d6a9d08786a1287eb6d425f482e55102) | unclecode |
-| 2026-11-23 | [S2-4: self-hosting names 0.9.6 as the latest release](https://github.com/unclecode/crawl4ai/commit/0706c4d3ecd981388b709296766ea9316c88010c) | unclecode |
-| 2026-11-23 | [S2-3: plain links to crawl4ai.com on every docs page](https://github.com/unclecode/crawl4ai/commit/a20296fff840947c309c43949506c269288d9469) | unclecode |
-| 2026-11-23 | [S2-2: the Cloud strip and install boxes use IBM Plex and crawl4ai.com…](https://github.com/unclecode/crawl4ai/commit/f3476d452a1dbaa94d437d48095db9bc21680ee5) | unclecode |
+| 2026-12-24 | [Merge pull request #2805 from unclecode/release/v0.9.7](https://github.com/unclecode/crawl4ai/commit/ae5bf8403c68688cd2893b5890d32d4dda7cfb19) | unclecode |
+| 2026-12-24 | [fix(docker): use the new Redis package signing key](https://github.com/unclecode/crawl4ai/commit/4ed42f3deb4ac566289cdfae900235a7e03edf72) | ntohidi |
+| 2026-12-24 | [docs(security): add advisory ids and Yujie Xing's GitHub login for v0…](https://github.com/unclecode/crawl4ai/commit/2bcbc0d03bbe6c5be99212f5eba4b24e98e83068) | ntohidi |
+| 2026-12-24 | [chore(release): v0.9.7 changelog, release notes, and version](https://github.com/unclecode/crawl4ai/commit/790ccee30057d1a65e40bbd4d9c28e51b6bf1cdc) | ntohidi |
+| 2026-12-24 | [Merge branch 'main' into prep/v0.9.7](https://github.com/unclecode/crawl4ai/commit/1f030f698c6d14d692b23e7edf346404c1c2199d) | ntohidi |
+| 2026-12-24 | [Merge branch 'security/fix-2026-11-vulns' into prep/v0.9.7](https://github.com/unclecode/crawl4ai/commit/5def8e95a958f8383ef513b4212ffb78b645a451) | ntohidi |
+| 2026-12-24 | [fix(downloads): save PDF links and stop late downloads](https://github.com/unclecode/crawl4ai/commit/f6d9638b2a4a9ea5831c7291b336440433151b30) | ntohidi |
+| 2026-12-24 | [fix(security): read DomainFilter hosts the way the browser does](https://github.com/unclecode/crawl4ai/commit/882bb2a376d35e3442947f785a41bb3e33050108) | ntohidi |
+| 2026-12-24 | [fix(security): clamp every viewport form and device_scale_factor for …](https://github.com/unclecode/crawl4ai/commit/832817a27167c1d32f792c9609d0e6d373398994) | ntohidi |
+| 2026-12-23 | [Merge pull request #2799 from unclecode/fix/media-desc-threshold](https://github.com/unclecode/crawl4ai/commit/ff8904f143a12ae6c8656b51b379f7a77e724082) | ntohidi |
 
 [See all commits ↗](https://github.com/unclecode/crawl4ai/commits)
 

@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.5k |
-| 🍴 **Forks** | 488 |
+| 🍴 **Forks** | 490 |
 | 🐞 **Open issues + PRs** | [356](https://github.com/lmstudio-ai/lms/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `lmstudio` `nodejs` `typescript` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [Show and match runtime displayVersion in runtime subcommands (#677)](https://github.com/lmstudio-ai/lms/commit/9be2c69133e3723a40bb9b72ebae3f281f16a98c) | will-lms |
 | 2026-12-18 | [Update Node to 26.15.1 (#673)](https://github.com/lmstudio-ai/lms/commit/8099d2ac45cd742f233a9493a3ffd4ca10ab197a) | ryan-the-crayon |
 | 2026-12-03 | [Do not satisfy requested model quantization with a drafter (#670)](https://github.com/lmstudio-ai/lms/commit/f2451dca8413d4ed67cb2e8ec82a545d77499ed8) | will-lms |
 | 2026-11-27 | [Push model.yaml drafters in manifest.json (#669)](https://github.com/lmstudio-ai/lms/commit/cdf919fc5c3b9728cf841e8b0adedc64d0221279) | yagil |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-10-09 | [Fix CLI discovery and authentication for Bionic coexistence (#656)](https://github.com/lmstudio-ai/lms/commit/344c04e37239805b7b7a46b2f3eee450d54aba76) | rugvedS07 |
 | 2026-10-06 | [Decision Model lms Support (#652)](https://github.com/lmstudio-ai/lms/commit/dcefd5aa69f56b503ae118a7a7ba91cb378a8479) | samir-lms |
 | 2026-09-25 | [Show install messages for runtime downloads (#648)](https://github.com/lmstudio-ai/lms/commit/1b7181be21f1e898e0ac32b197d04eed6c2cf06d) | Neil Mehta |
-| 2026-09-25 | [Merge pull request #647 from lmstudio-ai/bionic/automatic-load-help](https://github.com/lmstudio-ai/lms/commit/58417b8b5fd62ee4ac52a9f9f21febd357470e93) | samir-lms |
 
 [See all commits ↗](https://github.com/lmstudio-ai/lms/commits)
 

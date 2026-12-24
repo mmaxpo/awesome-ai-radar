@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 113.2k |
+| ⭐ **Stars** | 113.4k |
 | 🍴 **Forks** | 12.7k |
 | 🐞 **Open issues + PRs** | [1.6k](https://github.com/nexu-io/open-design/issues) |
 | 💻 **Languages** | TypeScript 72% · HTML 21% · CSS 4% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-design` `byok` `design-systems` `claude-design` `hermes-agent` `agent-skills` `desktop-app` `figma-alternative` `prototyping` `ui-generator` `claude-code-for-design` `codex-design` `cursor-design` `deepseek-harness` `dsh-plugin` `dsh` `deepseek` `desktop-apps` `local-first` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-04-28 |
 | 📦 **Latest release** | [open-design-v0.27.4](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3581.1 MB |
+| 💾 **Size** | 3582.9 MB |
 | 🌐 **Website** | https://open-design.ai |
 
 ## 📦 Recent releases
 
 ### [open-design-v0.27.4](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4) — Open Design 0.27.4
-<sub>2026-12-09 · 13d ago</sub>
+<sub>2026-12-09 · 15d ago</sub>
 
 > **Summary**
 > - channel: stable
@@ -47,7 +47,7 @@
 > …
 
 ### [open-design-v0.27.3](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.3) — Open Design 0.27.3 — More Cloud Models, Smoother Desktop
-<sub>2026-12-02 · 20d ago</sub>
+<sub>2026-12-02 · 21d ago</sub>
 
 > **🌟 Codename: *More Cloud Models, Smoother Desktop***
 > Open Design 0.27.3 expands the Cloud image and video catalog, restores previews in the design library, and addresses desktop issues when signing in or quitting.
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [chore(review): add Pullfrog v0.1.201 workflow, REVIEW.md, and CODEOWN…](https://github.com/nexu-io/open-design/commit/9b62052db1238c0566b7087552e494636193cb7a) | heggria |
+| 2026-12-23 | [docs(readme): point general OpenDesign Cloud CTA links to https://ope…](https://github.com/nexu-io/open-design/commit/10d1412092580a9d57a48a20ef1bd57c1094a634) | huihui-crypto |
 | 2026-12-23 | [docs(readme): add OpenDesign Cloud Studio CTA and fix /cloud/ link (#…](https://github.com/nexu-io/open-design/commit/7971011f71f2fac9ef52c8492ef05520a381668b) | huihui-crypto |
 | 2026-12-19 | [[OPEND-7650] docs(readme): link to the Seedance 2.6 offer and update …](https://github.com/nexu-io/open-design/commit/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d) | huihui-crypto |
 | 2026-12-18 | [fix(dsh-runtime): read answer text from the assembled assistant/messa…](https://github.com/nexu-io/open-design/commit/cf58d3857424853f2307c92566c48cdd314c2c12) | 240xu |
@@ -102,8 +104,6 @@
 | 2026-12-10 | [[OPEND-3483] fix(daemon): preserve negotiated encoding on cold campai…](https://github.com/nexu-io/open-design/commit/5898d2fe6b4fe3696dac5b813a52a2ddeabbff45) | open-design-crew[bot] |
 | 2026-12-10 | [[OPEND-4242] fix(web): remove the home Test campaign replay control (…](https://github.com/nexu-io/open-design/commit/ea012e6208d210d02d45a330610cc18be5674700) | open-design-crew[bot] |
 | 2026-12-09 | [fix(daemon): provision isolated macOS session keychain for AMR and sa…](https://github.com/nexu-io/open-design/commit/7a50edc86d8bfc64dd702b3ebf33b438c4c22ac5) | lefarcen |
-| 2026-12-08 | [[OPEND-6401] [OPEND-6500] [OPEND-6501] fix(i18n): overhaul Japanese c…](https://github.com/nexu-io/open-design/commit/cfd8c4fa3a1eafcbc229808d1c55dd8de086924b) | open-design-crew[bot] |
-| 2026-12-03 | [chore(web): retire Feishu group entries and keep Discord only (#9769)](https://github.com/nexu-io/open-design/commit/de4359c6ee6b4f36f9585b7d6c146e26ccb7f2bf) | joeylee12629-star |
 
 [See all commits ↗](https://github.com/nexu-io/open-design/commits)
 

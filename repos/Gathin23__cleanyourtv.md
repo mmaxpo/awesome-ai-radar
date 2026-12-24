@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 66.2k |
-| 🍴 **Forks** | 8.8k |
-| 🐞 **Open issues + PRs** | [216](https://github.com/Gathin23/cleanyourtv/issues) |
+| ⭐ **Stars** | 66.4k |
+| 🍴 **Forks** | 8.9k |
+| 🐞 **Open issues + PRs** | [221](https://github.com/Gathin23/cleanyourtv/issues) |
 | 💻 **Languages** | Python 51% · Java 44% · Kotlin 2% · Shell 2% · PowerShell 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `adb` `android-tv` `claude-code` `debloat` `launcher` `xiaomi` `android-tv-launcher` `bloatware-removal` `google-tv` `smart-tv` `sony-bravia` `tcl` `adblock` `apple-tv` `fire-tv` `privacy` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-21 (yesterday) |
+| 🕒 **Last activity** | 2026-12-21 (2d ago) |
 | 📅 **Created** | 2026-10-17 |
 | 📦 **Latest release** | [v3.8.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.8.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0) — CleanYourTV 3.8: the holiday edition
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > Thirteen days, **117 pull requests from 56 people**. CleanYourTV 3.8 is the **holiday edition**: the Christmas and New Year themes now bring a festive skin with them, fairy lights that light with your Wi-Fi signal, a tree or a star for Settings, and snow or confetti over the first Home of the day.
 > Since v3.7.0: **552 TV models** (from 542), **150 brands** (from 148), **43 add-ons** (from 41), **310 projects in the showcase** (from 301), the README in **20 languages** (from 17), **117 pull requests from 56 people**. No binaries, as always: build the launcher with `launcher/build-and-install.sh`.
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.7.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.7.0) — CleanYourTV 3.7: 36 languages and 542 TV models
-<sub>2026-12-08 · 14d ago</sub>
+<sub>2026-12-08 · 15d ago</sub>
 
 > Eighteen days, **434 pull requests from 170 people**. CleanYourTV 3.7 speaks **36 languages**: Japanese, Greek, Slovenian, Slovak and Hungarian join the launcher. The lists now cover **542 TV models from 148 brands**.
 > Since v3.6.0: **542 TV models** (from 504), **148 brands** (from 138), **36 languages** (from 31), **35 themes** (from 33), **41 add-ons** (from 39), **301 projects in the showcase** (from 268), **434 pull requests from 170 people**. No binaries, as always: build the launcher with `launcher/build-and-install.sh`.

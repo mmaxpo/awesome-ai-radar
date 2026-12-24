@@ -19,8 +19,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 887 |
-| 🍴 **Forks** | 152 |
-| 🐞 **Open issues + PRs** | [19](https://github.com/luispedro/mahotas/issues) |
+| 🍴 **Forks** | 153 |
+| 🐞 **Open issues + PRs** | [20](https://github.com/luispedro/mahotas/issues) |
 | 💻 **Languages** | Python 63% · C++ 35% · Meson 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `computer-vision` `numpy` `python` `c-plus-plus` `python-2` `python-3` |

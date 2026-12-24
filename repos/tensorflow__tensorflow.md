@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 200.3k |
+| ⭐ **Stars** | 200.2k |
 | 🍴 **Forks** | 76.8k |
 | 🐞 **Open issues + PRs** | [3.5k](https://github.com/tensorflow/tensorflow/issues) |
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1) — 2026-12-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1446.3 MB |
+| 💾 **Size** | 1449.0 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1) — TensorFlow 2.22.1
-<sub>2026-12-22 · yesterday</sub>
+<sub>2026-12-22 · 2d ago</sub>
 
 > **Release 2.22.1**
 > **TensorFlow**
@@ -44,7 +44,7 @@
 > * **XLA GPU Compiler (`AlgebraicSimplifierVisitor::HandleReduceWindow`):** Preserves element-type conversions and scalar constants during `cumsum` `ReduceWindow` simplification, fixing an XLA GPU `CHECK` failure when compiling models such as KerasHub's `DiffusionGemmaBlockDiffusionLM` ([#131345](https://github.com/tensorflow/tensorflow/issues/131345), [#131447](https://github.com/tensorflow/tensorflow/pull/131447)).
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 22d ago</sub>
+<sub>2026-11-30 · 23d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -66,7 +66,7 @@
 > …
 
 ### [v2.22.0-rc0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc0) — TensorFlow 2.22.0-rc0 _(pre-release)_
-<sub>2026-09-24 · 2mo ago</sub>
+<sub>2026-09-24 · 3mo ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [[XLA:GPU] Warn when the autotuner discards a candidate that compiled …](https://github.com/tensorflow/tensorflow/commit/ed685dbaf255311093b38d17793017d2505f9cdc) | chsigg |
-| 2026-12-23 | [[XLA:GPU] Keep unit lhs_scale dims when canonicalizing xtile.dot_scaled](https://github.com/tensorflow/tensorflow/commit/a18e5e835fc67104a4b4ec519eaaeff01e44cffb) | chsigg |
-| 2026-12-23 | [PR #55812: [XLA:GPU][SPIR-V] Move default address space globals to Cr…](https://github.com/tensorflow/tensorflow/commit/36237ca733f7cc06d24e848c451eb2c87dffd244) | akhilgoe |
-| 2026-12-23 | [[XLA:CPU] Test the .so path in many of existing tests](https://github.com/tensorflow/tensorflow/commit/d73e56a2e16944f2e867586e4743821b3d6eeacb) | EusebioDM |
-| 2026-12-23 | [[XLA:GPU] Rename TilingConfig anchor fields from parallel/sequential …](https://github.com/tensorflow/tensorflow/commit/cbe53b50e9a14ed9921dcb5cc786b5cad68150c7) | metaflow |
-| 2026-12-23 | [[XLA:CPU] Register `__truncsfhf2` and `__extendhfsf2` builtins on Linux](https://github.com/tensorflow/tensorflow/commit/1f61b27a00a0ae246819fbfe27ff549c20026b7f) | EusebioDM |
-| 2026-12-23 | [compat: Update forward compatibility horizon to 2026-12-23](https://github.com/tensorflow/tensorflow/commit/8740fc285bb83030893fc7ad391b0268cabee995) | tensorflower-gardener |
-| 2026-12-23 | [Update GraphDef version to 2815.](https://github.com/tensorflow/tensorflow/commit/cd5e8ba94d14d522e6aecd1a3d722de59be8273c) | tensorflower-gardener |
-| 2026-12-23 | [[TF:XLA] Delete unreachable SetOutputForConstant.](https://github.com/tensorflow/tensorflow/commit/32cd781e4b3587f57f7a8fbfcf02598bcf1bbf62) | PatriosTheGreat |
-| 2026-12-23 | [[XLA:CPU] Add ORC-free `xla_aot_function_no_orc`](https://github.com/tensorflow/tensorflow/commit/814d91f8bc5c0612138536777daa9b47a47dd272) | EusebioDM |
+| 2026-12-24 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/c9776b3b8bfe56887fa699426176a34a524eb30a) | tensorflower-gardener |
+| 2026-12-24 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/b9d27dff2dd17c7d665262b4b5d1912693b12bdd) | tensorflower-gardener |
+| 2026-12-24 | [PR #55988: [ROCm] Repin MORI to xla-pin-20261221](https://github.com/tensorflow/tensorflow/commit/c7cbbc58e2c0d16745e99df66c44d9c53f98959b) | pemeliya |
+| 2026-12-24 | [Update GraphDef version to 2816.](https://github.com/tensorflow/tensorflow/commit/5917e8118633e79c41ad5b66ee82856ce0fca4f9) | tensorflower-gardener |
+| 2026-12-24 | [compat: Update forward compatibility horizon to 2026-12-24](https://github.com/tensorflow/tensorflow/commit/bffbb1c9026c04be3d914d8d4140c819b810c324) | tensorflower-gardener |
+| 2026-12-24 | [Update XLA hlo_dump_ui_bin_sanitized.js golden after safevalues update.](https://github.com/tensorflow/tensorflow/commit/072337be30cb97c49924895f4a7bb760d88dd53a) | tensorflower-gardener |
+| 2026-12-24 | [[IFRT] Update `program_memory_tracer_test_lib` and `xla_executable_im…](https://github.com/tensorflow/tensorflow/commit/9878a98c9b51232578d8009e9cff819b416ef28e) | junwhanahn |
+| 2026-12-24 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/ca509e93b72bd2cc8e8c67cd643b6e9d0f9f7ace) | tensorflower-gardener |
+| 2026-12-24 | [[XLA:GPU] Skip NCCL barrier prep when RaggedAllToAll cannot use it.](https://github.com/tensorflow/tensorflow/commit/846a761e0b5e65e1fd4553b59b561a9a42f24a58) | sunnyps |
+| 2026-12-24 | [Integrate LLVM at llvm/llvm-project@68037a5bb333](https://github.com/tensorflow/tensorflow/commit/606b43ae3da38d3dd29859ee483e6c95d4450aa1) | tensorflower-gardener |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

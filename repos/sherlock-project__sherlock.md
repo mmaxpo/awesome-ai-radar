@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.0k |
+| ⭐ **Stars** | 124.1k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [100](https://github.com/sherlock-project/sherlock/issues) |
+| 🐞 **Open issues + PRs** | [115](https://github.com/sherlock-project/sherlock/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `osint` `reconnaissance` `linux` `cli` `sherlock` `python3` `redteam` `tools` `information-gathering` `hacktoberfest` `python` `cybersecurity` `cti` `forensics` `infosec` `pentesting` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2018-12-24 |
 | 📦 **Latest release** | [v0.16.2](https://github.com/sherlock-project/sherlock/releases/tag/v0.16.2) — 2026-09-08 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 19.4 MB |
+| 💾 **Size** | 19.2 MB |
 | 🌐 **Website** | https://sherlockproject.org |
 
 ## 📦 Recent releases
 
-### [v0.16.2](https://github.com/sherlock-project/sherlock/releases/tag/v0.16.2)
+### [v0.16.2](https://github.com/sherlock-project/sherlock/releases/tag/v0.16.2) — Sherlock v0.16.2
 <sub>2026-09-08 · 3mo ago</sub>
 
 > Release created because its been a long time since the previous one and several minor changes have been made.
@@ -67,16 +67,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [Merge pull request #1576 from P3nt3st3r123/P3nt3st3r123-kakao-check-u…](https://github.com/sherlock-project/sherlock/commit/7100e79a139ff6c487de454309f6ae13d2ca00cb) | sdushantha |
-| 2026-12-23 | [Merge pull request #1887 from ekstdo/ddnet-added](https://github.com/sherlock-project/sherlock/commit/f84dd85406ac936345a8593a9bb2351cfc8324a4) | sdushantha |
-| 2026-12-23 | [Merge pull request #1900 from ProgramCrafter/patch-1](https://github.com/sherlock-project/sherlock/commit/9d96d515daee70524debf3d83c5b01f9bc0eb3f3) | sdushantha |
-| 2026-12-23 | [Merge pull request #1902 from bharat-nair/add-osrs](https://github.com/sherlock-project/sherlock/commit/99b49337e4b6d102d6c6e2c90634a1cd9190557f) | sdushantha |
-| 2026-12-23 | [Merge pull request #2015 from fauzaanu/master](https://github.com/sherlock-project/sherlock/commit/be8f4632c4830d84da83e8029fa7996e4774ae83) | sdushantha |
-| 2026-12-23 | [Merge pull request #2062 from nomd-instruction/tilde_neocities_wow_hts](https://github.com/sherlock-project/sherlock/commit/bb5e2dc602276c79daf0abd653bb8475c111ede8) | sdushantha |
-| 2026-12-23 | [Add username checks for Tilde.club and Neocities](https://github.com/sherlock-project/sherlock/commit/3a51c726d59639cb5b6e3c8e376d17263f861d39) | sdushantha |
-| 2026-12-23 | [Merge pull request #2846 from dagecko/runner-guard/fix-ci-security](https://github.com/sherlock-project/sherlock/commit/05851590f188a082147c249d9491b4746e2431f5) | sdushantha |
-| 2026-12-23 | [Merge pull request #2849 from Chintanpatel24/patch-1](https://github.com/sherlock-project/sherlock/commit/b5f034fdafcd22d2d585a901d2546e107e8ea252) | sdushantha |
-| 2026-12-23 | [Merge pull request #2946 from jameswjr/keep-request-futures-local](https://github.com/sherlock-project/sherlock/commit/9aa4c231990cdce150674e9019e0bc7d2875635a) | sdushantha |
+| 2026-12-24 | [Merge pull request #3383 from sherlock-project/site-health-check](https://github.com/sherlock-project/sherlock/commit/27c8b92a817767c85a62943fefe798a7b71a67c8) | sdushantha |
+| 2026-12-24 | [Run the site health check at 11:00 UTC](https://github.com/sherlock-project/sherlock/commit/d09a46776478a2a081b8117f5ca7ebf6b071d62c) | sdushantha |
+| 2026-12-23 | [Add daily site health check](https://github.com/sherlock-project/sherlock/commit/d4e6f43406109e83b37986ec4c5f4c8c47bb6bc6) | sdushantha |
+| 2026-12-23 | [Merge pull request #3090 from juliosuas/fix/gnome-vcs-patched-clean](https://github.com/sherlock-project/sherlock/commit/c1c0fc811d4b816e41f28c501045fc6576d86e2a) | sdushantha |
+| 2026-12-23 | [Merge pull request #3381 from sherlock-project/improve-actions](https://github.com/sherlock-project/sherlock/commit/a860e538e9d02b862442cc752df2bbfb31f172e2) | sdushantha |
+| 2026-12-23 | [Stop testing on Python 3.10, which is end-of-life](https://github.com/sherlock-project/sherlock/commit/be9242a61e51bf3db44bb1cbfbeabe36fba62191) | sdushantha |
+| 2026-12-23 | [Reduce CI test matrix and run live tests once](https://github.com/sherlock-project/sherlock/commit/76dea2af2fd7f1624448b1b56e6725c3c04a7349) | sdushantha |
+| 2026-12-23 | [Merge pull request #3291 from hakarrr/hakarrr-patch-b3](https://github.com/sherlock-project/sherlock/commit/d8fff1a3f107366b12cccfea9ae72827ffc6787e) | sdushantha |
+| 2026-12-23 | [Merge pull request #3292 from hakarrr/hakarrr-patch-b4](https://github.com/sherlock-project/sherlock/commit/ab125e09d7b11c97c84fb1a838a84d82fa3eb7e8) | sdushantha |
+| 2026-12-23 | [Merge pull request #3300 from hakarrr/sanitize-xlsx-report-cells](https://github.com/sherlock-project/sherlock/commit/d456169b018d271254375c34e9e60cb1e71915f5) | sdushantha |
 
 [See all commits ↗](https://github.com/sherlock-project/sherlock/commits)
 

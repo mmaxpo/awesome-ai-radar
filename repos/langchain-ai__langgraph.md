@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 46.7k |
 | 🍴 **Forks** | 8.2k |
-| 🐞 **Open issues + PRs** | [557](https://github.com/langchain-ai/langgraph/issues) |
+| 🐞 **Open issues + PRs** | [559](https://github.com/langchain-ai/langgraph/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `chatgpt` `deepagents` `enterprise` `framework` `gemini` `generative-ai` `langchain` `langgraph` `llm` `multiagent` `open-source` `openai` `pydantic` `python` `rag` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-22 (yesterday) |
 | 📅 **Created** | 2023-08-09 |
 | 📦 **Latest release** | [1.3.6](https://github.com/langchain-ai/langgraph/releases/tag/1.3.6) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.3.6](https://github.com/langchain-ai/langgraph/releases/tag/1.3.6) — langgraph==1.3.6
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > Changes since 1.3.5
 > * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290)
@@ -44,20 +44,20 @@
 > * fix(langgraph): keep a thread's messages when its channel changes to or from TranscriptChannel (#10221)
 
 ### [checkpoint==4.4.2](https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2) — langgraph-checkpoint==4.4.2
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > Changes since checkpoint==4.4.1
 > * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290)
 > * feat(langgraph): let TranscriptChannel give each entry its search text (#10282)
 
 ### [1.3.5](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) — langgraph==1.3.5
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > Changes since 1.3.4
 > * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228)
 
 ### [prebuilt==1.2.0](https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0) — langgraph-prebuilt==1.2.0
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > Changes since prebuilt==1.1.3
 > * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228)
@@ -68,7 +68,7 @@
 > …
 
 ### [1.3.4](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) — langgraph==1.3.4
-<sub>2026-12-16 · 6d ago</sub>
+<sub>2026-12-16 · 7d ago</sub>
 
 > Changes since 1.3.3
 > * release(langgraph): 1.3.4 (#10208)

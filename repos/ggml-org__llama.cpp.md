@@ -20,70 +20,70 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 140.3k |
-| 🍴 **Forks** | 27.7k |
+| ⭐ **Stars** | 140.5k |
+| 🍴 **Forks** | 27.8k |
 | 🐞 **Open issues + PRs** | [3.4k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 18% · Python 7% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13655](https://github.com/ggml-org/llama.cpp/releases/tag/b13655) — 2026-12-23 |
+| 📦 **Latest release** | [b13685](https://github.com/ggml-org/llama.cpp/releases/tag/b13685) — 2026-12-24 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 548.1 MB |
+| 💾 **Size** | 548.2 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13655](https://github.com/ggml-org/llama.cpp/releases/tag/b13655) _(pre-release)_
-<sub>2026-12-23 · today</sub>
+### [b13685](https://github.com/ggml-org/llama.cpp/releases/tag/b13685) _(pre-release)_
+<sub>2026-12-24 · today</sub>
 
 > <details open>
-> jinja : implement str.isalnum() (#35654)
-> * jinja : implement str.isalnum()
-> The Relic-Y2K-20B-Chat chat template calls it on tool schema keys, so a request with an array or object tool parameter failed with HTTP 500.
-> ASCII only, like the byte-based string iteration.
-> Assisted-by: Claude
+> ggml : add HGGC backend (#34899)
+> * ggml : add PPU backend
+> Enable PPU inference through the HGGC runtime and ACBLAS.
+> Reuse CUDA kernels with backend registration, build support and fallbacks for NVIDIA-only paths.
+> Assisted-by: Qoder
 > …
 
-### [b13654](https://github.com/ggml-org/llama.cpp/releases/tag/b13654) _(pre-release)_
-<sub>2026-12-23 · today</sub>
+### [b13683](https://github.com/ggml-org/llama.cpp/releases/tag/b13683) _(pre-release)_
+<sub>2026-12-24 · today</sub>
 
 > <details open>
-> imatrix : guard collect_imatrix against ops without sources (#35666)
-> Assisted-by: Antigravity
+> opencl : fix remaining warm program cache misses (#35699)
 > </details>
 > **Website:**
 > - <https://llama.app>
+> **Attestations:**
 > …
 
-### [b13649](https://github.com/ggml-org/llama.cpp/releases/tag/b13649) _(pre-release)_
-<sub>2026-12-23 · today</sub>
+### [b13682](https://github.com/ggml-org/llama.cpp/releases/tag/b13682) _(pre-release)_
+<sub>2026-12-24 · today</sub>
 
 > <details open>
-> metal: fix misaligned matrix loads in mul_mm (#35659)
-> The mul_mm kernels load src0 and src1 through matrix types, which need
-> 16-byte aligned addresses for float and 8-byte for half and bfloat.
-> Use the existing element-wise path when an address or a stride is not
-> aligned, for MUL_MAT and MUL_MAT_ID.
+> opencl : fix Adreno 830 invalid work-group size in q6_K tiled GEMM (#31485)
+> </details>
+> **Website:**
+> - <https://llama.app>
+> **Attestations:**
 > …
 
-### [b13648](https://github.com/ggml-org/llama.cpp/releases/tag/b13648) _(pre-release)_
-<sub>2026-12-23 · today</sub>
+### [b13681](https://github.com/ggml-org/llama.cpp/releases/tag/b13681) _(pre-release)_
+<sub>2026-12-24 · today</sub>
 
 > <details open>
-> CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices (#35572)
-> cublasSgemmBatched gets its matrix pointers from device memory, so it
-> can not check their alignment on the host. A src0 view that is not
-> 16-byte aligned, with a broadcast, aborts with "misaligned address".
-> Run one cublasSgemm per matrix when a pointer or a batch stride is not
+> llama : gather DFlash target features on the target device (#35642)
+> </details>
+> **Website:**
+> - <https://llama.app>
+> **Attestations:**
 > …
 
-### [b13647](https://github.com/ggml-org/llama.cpp/releases/tag/b13647) _(pre-release)_
-<sub>2026-12-23 · today</sub>
+### [b13680](https://github.com/ggml-org/llama.cpp/releases/tag/b13680) _(pre-release)_
+<sub>2026-12-24 · today</sub>
 
 > <details open>
-> CUDA: avoid cublasGemmBatchedEx when batch pointers are not 16-byte aligned (#35567)
+> hex-gdn: use widening multiply on qf16 add result in f16 output path (#34902)
 > </details>
 > **Website:**
 > - <https://llama.app>
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [ui: refine reasoning and microphone controls (#35675)](https://github.com/ggml-org/llama.cpp/commit/fb681a34c587db77a4b64006448270ae4df033ff) | allozaur |
-| 2026-12-23 | [webgpu: fix CI, destroy the device before the driver cleans up at exi…](https://github.com/ggml-org/llama.cpp/commit/0b144e87cc5af4946e98f350f571a794c81a285a) | ServeurpersoCom |
-| 2026-12-23 | [jinja : implement str.isalnum() (#35654)](https://github.com/ggml-org/llama.cpp/commit/d7d27617a2f5446e45b6909e184168eed7f8b34e) | kangtegong |
-| 2026-12-23 | [imatrix : guard collect_imatrix against ops without sources (#35666)](https://github.com/ggml-org/llama.cpp/commit/b73db588ec6e54fec6a08850c596d951e0731901) | eatingDream |
-| 2026-12-23 | [skills : add test-backend-ops skill (#35251)](https://github.com/ggml-org/llama.cpp/commit/5fa6accd3629373f178852be484939ba7358c306) | ggerganov |
-| 2026-12-23 | [convert : reject duplicate tensor names across shards (#35571)](https://github.com/ggml-org/llama.cpp/commit/d483d45c1a11b2ae4e98d3ba1c01ee96dc211ce1) | elice4321 |
-| 2026-12-23 | [ui: keep the quantizer badge visible during model downloads (#35665)](https://github.com/ggml-org/llama.cpp/commit/6876fbd06e8f831889a185ab3b1d3ec10e4a3043) | allozaur |
-| 2026-12-23 | [convert : download tokenizer.jsonl for --remote models (#35645)](https://github.com/ggml-org/llama.cpp/commit/a8c760a84ee9d7b03c67db474e3a5a96582e0760) | kangtegong |
-| 2026-12-23 | [metal: fix misaligned matrix loads in mul_mm (#35659)](https://github.com/ggml-org/llama.cpp/commit/0dc1839057881c3e00f5dcfc8f957153586b2d6d) | ServeurpersoCom |
-| 2026-12-23 | [CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices (#35572)](https://github.com/ggml-org/llama.cpp/commit/4ad6576f7e67ee72ca812e6619a0333302aafc8f) | ServeurpersoCom |
+| 2026-12-24 | [model : set n_rot for plamo2 (#35789)](https://github.com/ggml-org/llama.cpp/commit/3eb48dc7ea7bfedc76724ce88c37ac02825f268d) | kangtegong |
+| 2026-12-24 | [models : add GLM-5.4 text support (#35707)](https://github.com/ggml-org/llama.cpp/commit/29bf7a1b237341063bd14b40b3b372eeec218c2c) | notforu777 |
+| 2026-12-24 | [vulkan: add Intel Xe2 int8 coopmat matmul support (#35560)](https://github.com/ggml-org/llama.cpp/commit/0e0a8c2e4f414ba22a5ce609c2d89dd62c0e7976) | 0cc4m |
+| 2026-12-24 | [ui: fix skip reasoning after a tool call (#35777)](https://github.com/ggml-org/llama.cpp/commit/b01ad285306969f03b94e3948b7f48dd283d4c6a) | 0x3ddie |
+| 2026-12-24 | [ggml : add HGGC backend (#34899)](https://github.com/ggml-org/llama.cpp/commit/5f85959287ca8e7e9bdeff2b03508be33e384010) | shizongcaiAlibaba |
+| 2026-12-24 | [ui: use the regular MCP sign-in for the Hugging Face MCP server (#35588)](https://github.com/ggml-org/llama.cpp/commit/fe3744d1126ad9b43f792fc1fa225a11914c256d) | allozaur |
+| 2026-12-24 | [opencl : fix remaining warm program cache misses (#35699)](https://github.com/ggml-org/llama.cpp/commit/d5805a310531ead22814f7be4c148252bb0bcb4b) | MultiVerse2501 |
+| 2026-12-24 | [opencl : fix Adreno 830 invalid work-group size in q6_K tiled GEMM (#…](https://github.com/ggml-org/llama.cpp/commit/f8d1d48fd4856fbef46afc68c231255b2721eca0) | fasternfaster |
+| 2026-12-24 | [llama : gather DFlash target features on the target device (#35642)](https://github.com/ggml-org/llama.cpp/commit/1d113fe07aaf9ab8cd2348b386df10c6df711374) | am17an |
+| 2026-12-23 | [hex-gdn: use widening multiply on qf16 add result in f16 output path …](https://github.com/ggml-org/llama.cpp/commit/d3b8b1d7ade42f50a92ff964f469385b182dc79b) | aparmp-quic |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

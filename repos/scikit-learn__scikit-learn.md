@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 92% · Cython 6% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — Scikit-learn 1.10.0
-<sub>2026-12-10 · 13d ago</sub>
+<sub>2026-12-10 · 14d ago</sub>
 
 > We're happy to announce the 1.10.0 release.
 > You can read the release highlights under https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_10_0.html and the long version of the change log under https://scikit-learn.org/stable/whats_new/v1.10.html
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [TST fix all warnings in tests of `sklearn.preprocessing` (#35788)](https://github.com/scikit-learn/scikit-learn/commit/d7914e80432c3d0ae44911ab67b4aeb0e3c2d391) | lorentzenchr |
+| 2026-12-24 | [TST fix all warnings in tests of `sklearn.gaussian_process` (#35792)](https://github.com/scikit-learn/scikit-learn/commit/a15d80b889682cc1b1a5f30ad14c4d66ad825e25) | lorentzenchr |
+| 2026-12-24 | [TST fix all warnings in tests of `sklearn.feature_selection` (#35785)](https://github.com/scikit-learn/scikit-learn/commit/93210b049083992802bb4a977668906d9b74fbd8) | lorentzenchr |
+| 2026-12-24 | [TST fix all warnings in tests of sklearn.datasets (#35780)](https://github.com/scikit-learn/scikit-learn/commit/50481bbcb2556b040d1470ab90b8b99f38c43b93) | lorentzenchr |
+| 2026-12-23 | [CI: cleanup nightly upload for the pyodide wheels (#35835)](https://github.com/scikit-learn/scikit-learn/commit/7f59323fe242cffb6eadf198f24b37e5cc5d768d) | ogrisel |
 | 2026-12-23 | [MNT Avoid SciPy SPEC 7 warnings in 1.4, 1.5 release highlights and SV…](https://github.com/scikit-learn/scikit-learn/commit/db6cd10feea52df5cd35b126fb2212ced504e881) | virchan |
 | 2026-12-22 | [CI Add Python 3.15 to Pyodide wheels (#35607)](https://github.com/scikit-learn/scikit-learn/commit/f8b5af7c3b8b4187b2f27417239a2cfda7e332d9) | agriyakhetarpal |
 | 2026-12-22 | [DOC Fix LogisticRegressionCV solver documentation (#35816)](https://github.com/scikit-learn/scikit-learn/commit/61cad40820005a40d734b0c6b35c4b09d8aafafb) | BinaryGenius06 |
 | 2026-12-22 | [FIX move_estimator_to no longer converts constructor parameter arrays…](https://github.com/scikit-learn/scikit-learn/commit/5411886ab8963512b2a8fa9949bd07ec5099dc03) | StefanieSenger |
 | 2026-12-21 | [FIX multi-task coordinate descent with sparse X and non-centered Y (#…](https://github.com/scikit-learn/scikit-learn/commit/cd808aafa8fbaa6e279c0e6c81090e8a46a977cb) | lorentzenchr |
-| 2026-12-21 | [MNT Avoid SciPy SPEC 7 `random_state` deprecation warnings (#35797)](https://github.com/scikit-learn/scikit-learn/commit/1222726f6a6c39ed884fe592aa16f3b7fdec6dff) | virchan |
-| 2026-12-20 | [TST fix all warnings in tests of `sklearn.impute` (#35787)](https://github.com/scikit-learn/scikit-learn/commit/3426b1c6a974eff135d8a36291f96203fad0a4db) | lorentzenchr |
-| 2026-12-19 | [TST fix all warnings in tests of `sklearn.feature_extraction` (#35784)](https://github.com/scikit-learn/scikit-learn/commit/f1a7d9c526c9aef06718ec2269e55a8e10ea5c95) | lorentzenchr |
-| 2026-12-19 | [TST fix all warnings in tests of `sklearn.inspection` (#35786)](https://github.com/scikit-learn/scikit-learn/commit/854f9b6db58f029afc0210a7a41cbe5e7e1868a5) | lorentzenchr |
-| 2026-12-19 | [TST fix all warnings in tests of `sklearn.mixture` (#35781)](https://github.com/scikit-learn/scikit-learn/commit/ab2d03d8c810763992630ce095998ce7c8a65010) | lorentzenchr |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

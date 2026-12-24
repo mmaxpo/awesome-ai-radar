@@ -19,12 +19,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.5k |
-| 🍴 **Forks** | 551 |
-| 🐞 **Open issues + PRs** | [26](https://github.com/jordan-gibbs/hyperresearch/issues) |
+| 🍴 **Forks** | 555 |
+| 🐞 **Open issues + PRs** | [27](https://github.com/jordan-gibbs/hyperresearch/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `agentskills` `claude-code` `deep-research` `deep-research-agent` `codex` `deepresearch` `research` `research-agent` `research-tools` `codex-plugin` `codex-skill` `citations` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-08 (14d ago) |
+| 🕒 **Last activity** | 2026-12-08 (15d ago) |
 | 📅 **Created** | 2026-04-09 |
 | 📦 **Latest release** | [v0.13.3](https://github.com/jordan-gibbs/hyperresearch/releases/tag/v0.13.3) — 2026-11-16 |
 | 🌿 **Default branch** | `main` |
@@ -73,7 +73,7 @@
 > …
 
 ### [v0.12.0](https://github.com/jordan-gibbs/hyperresearch/releases/tag/v0.12.0)
-<sub>2026-09-24 · 2mo ago</sub>
+<sub>2026-09-24 · 3mo ago</sub>
 
 > Scholarly search filters, a Serply web provider, and the repo as a Claude Code plugin (`/plugin marketplace add jordan-gibbs/hyperresearch`).
 > **Behaviour change:** crawl4ai's headless browser now verifies TLS certificates. A bad certificate raises `CertVerificationError`; `[fetch] browser_verify_tls = false` opts out.

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 21.3k |
+| ⭐ **Stars** | 21.6k |
 | 🍴 **Forks** | 3.0k |
-| 🐞 **Open issues + PRs** | [8](https://github.com/JuneYaooo/rea-video/issues) |
+| 🐞 **Open issues + PRs** | [7](https://github.com/JuneYaooo/rea-video/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai-video` `aigc-detection` `claude-code` `codex` `ffmpeg` `prompt-engineering` `remotion` `reverse-engineering` `short-video` `shot-detection` `subtitles` `video-analysis` `video-breakdown` `video-editing` `video-generation` `vlm` `videomd` |
-| 🕒 **Last activity** | 2026-12-22 (yesterday) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-10-29 |
 | 📦 **Latest release** | [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0) — 2026-11-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 73.8 MB |
+| 💾 **Size** | 73.9 MB |
 | 🌐 **Website** | https://www.reavideo.ai/ |
 
 ## 📦 Recent releases
@@ -50,16 +50,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [Tag English lines in H3 dialogue as English](https://github.com/JuneYaooo/rea-video/commit/f5226aeb83968d03dc2f6a557e119accb34c44e9) | JuneYaooo |
+| 2026-12-24 | [generation: tag H3 dialogue with the language it is spoken in](https://github.com/JuneYaooo/rea-video/commit/6e0ab9246d1061e1279e27eedcc753efc39a2651) | ZERLB |
+| 2026-12-24 | [Add --asr-lang es: Spanish speech recognition](https://github.com/JuneYaooo/rea-video/commit/a0772e64abd7466d5c08abeb0c54600120590efe) | ZERLB |
+| 2026-12-24 | [prosody: measure the speaking rate of Bengali lines](https://github.com/JuneYaooo/rea-video/commit/e12a3d55655224143e541cbf9507d317d5359e47) | ZERLB |
+| 2026-12-24 | [fix(survey): require time contiguity when merging zoom gaps in _windows](https://github.com/JuneYaooo/rea-video/commit/d76c98e3324e0cd7af87937834c9ce040ccf3d61) | lvhaojie456 |
 | 2026-12-22 | [Keep local paths out of packages and accept looser review answers](https://github.com/JuneYaooo/rea-video/commit/80deb2b46c09242aa3bf20fcd2ba65beb84c0345) | JuneYaooo |
 | 2026-12-22 | [Use UTF-8 with agent readers](https://github.com/JuneYaooo/rea-video/commit/3bed5e3fe47b2c3184e589d4f8b4c8d393df9315) | JuneYaooo |
 | 2026-12-22 | [Cache Gemini answers and wait out rate limits](https://github.com/JuneYaooo/rea-video/commit/f217d46201f1ecc4e6373b608b1a53db65029c7b) | JuneYaooo |
 | 2026-12-22 | [Skip finished jobs in remake-run](https://github.com/JuneYaooo/rea-video/commit/05c2972c11608623104c618ecd438b9dc0174343) | JuneYaooo |
 | 2026-12-22 | [Let image review choose between AI video and avatar](https://github.com/JuneYaooo/rea-video/commit/bddc7a0e828dd9b6083506da8c51dfb4bfabd390) | JuneYaooo |
-| 2026-12-22 | [Read JSON files that start with a byte order mark](https://github.com/JuneYaooo/rea-video/commit/68ca1d48362f8123d885bf41e8d9bc59bdabe4c4) | JuneYaooo |
-| 2026-12-22 | [fix(util): read .env files that start with a byte order mark](https://github.com/JuneYaooo/rea-video/commit/39281da3f64a4c4717d2a54a8ac8383f48f25459) | kwy404 |
-| 2026-12-19 | [Update WeChat group QR code](https://github.com/JuneYaooo/rea-video/commit/951275620a906f2aa16bd071af1c50aecc89be0d) | JuneYaooo |
-| 2026-12-17 | [Shorten README docs list](https://github.com/JuneYaooo/rea-video/commit/f3069512874086cb3f98d94c87a9e64300a61396) | JuneYaooo |
-| 2026-12-17 | [Add English help for asr](https://github.com/JuneYaooo/rea-video/commit/ce7750a854e1509b8813b5370341b13d84bafe6d) | JuneYaooo |
 
 [See all commits ↗](https://github.com/JuneYaooo/rea-video/commits)
 

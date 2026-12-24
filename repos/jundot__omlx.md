@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 26.2k |
 | 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [632](https://github.com/jundot/omlx/issues) |
+| 🐞 **Open issues + PRs** | [695](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 83% · Swift 7% · HTML 4% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.9](https://github.com/jundot/omlx/releases/tag/v0.8.9) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 110.0 MB |
+| 💾 **Size** | 109.3 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.9](https://github.com/jundot/omlx/releases/tag/v0.8.9) — 0.8.9
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > **oMLX 0.8.9**
 > oMLX 0.8.9 brings Prefill Accelerator V2, which makes prefill 1.9x faster with the same 10 GB GPU. Muse Glimmer and Qwen4 decode faster, most of all with several requests at once, and long sessions need less memory.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.8](https://github.com/jundot/omlx/releases/tag/v0.8.8) — 0.8.8
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > **oMLX 0.8.8**
 > oMLX 0.8.8 is a short follow-up to 0.8.7. It makes Mistral 5 NemoChonk and Muse Glimmer faster and more stable, cuts NemoChonk Flash memory by 30 GB, and lets one loaded model switch LoRA adapters per request.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7) — 0.8.7
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > > **Hotfix release:** Fixes NemoChonk using too much memory on long prompts in hot cache only mode (#6605), and maps its `reasoning_effort` to the levels the model knows (#6607). The rest of the notes are the same as 0.8.6.
 > **oMLX 0.8.7**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.6](https://github.com/jundot/omlx/releases/tag/v0.8.6) — 0.8.6
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > > **A hotfix, [oMLX 0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7), is out.** It fixes NemoChonk using too much memory on long prompts in hot cache only mode (#6605). The download links below get 0.8.7.
 > **oMLX 0.8.6**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.6rc2](https://github.com/jundot/omlx/releases/tag/v0.8.6rc2) — 0.8.6rc2
-<sub>2026-12-13 · 10d ago</sub>
+<sub>2026-12-13 · 11d ago</sub>
 
 > **oMLX 0.8.6rc2**
 > > This is a release candidate. If you need a stable release, please use [oMLX 0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5).
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [fix(cuda-helper): pin tokenizers below 1.0 and release 0.1.12 (#6954)](https://github.com/jundot/omlx/commit/dca25f1d6b5a893ea03c25af6f0dd971508b0a38) | jundot |
+| 2026-12-23 | [fix(cluster): name the Mac that has no SSH host key when pairing fails](https://github.com/jundot/omlx/commit/257ec9940d2de38df2386bca353d9fca11b049e7) | jundot |
 | 2026-12-23 | [formula: bump to 0.8.9](https://github.com/jundot/omlx/commit/77e1ba9d6ab69de43ea56142cad7c37ae4f59f23) | github-actions[bot] |
 | 2026-12-23 | [chore: bump version to 0.8.9](https://github.com/jundot/omlx/commit/7053ba8ec993290e17856c317e184a20a4a016f7) | jundot |
 | 2026-12-23 | [feat(prefill): run Muse Glimmer 1.5 on the Prefill Accelerator (#6927)](https://github.com/jundot/omlx/commit/c0a2f81707c437e6f624258a100e5570ed05a9a3) | jundot |
@@ -102,8 +104,6 @@
 | 2026-12-23 | [feat(cluster): let a helper Mac run more layers than its memory holds…](https://github.com/jundot/omlx/commit/7ab06651548396d3ec251dbaa3968eab4d7dee22) | jundot |
 | 2026-12-23 | [perf(cuda-helper): speed up prefill with 2, 3, 5 and 6-bit MoE expert…](https://github.com/jundot/omlx/commit/356a2727e855921422a8f9f6ccaf3ab6f4321d75) | jundot |
 | 2026-12-23 | [fix(qwen4): continue a partial assistant message instead of raising (…](https://github.com/jundot/omlx/commit/a7dc5e279503565c7c42b74311bed0ce4a5e59d7) | zviratko |
-| 2026-12-23 | [fix(memory-guard): leave freed_hot out of the reclaim log when it is …](https://github.com/jundot/omlx/commit/879f97afdc0c09cf578ab5f5c07d327825945b95) | jundot |
-| 2026-12-23 | [fix(mac): hide the Dock icon when the last window closes (#6910, #2888)](https://github.com/jundot/omlx/commit/0194163e953c93a2992de0e1fb3d699b732071e4) | jundot |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

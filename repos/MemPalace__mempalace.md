@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 61.1k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [753](https://github.com/MemPalace/mempalace/issues) |
+| 🐞 **Open issues + PRs** | [751](https://github.com/MemPalace/mempalace/issues) |
 | 💻 **Languages** | Python 95% · JavaScript 2% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chromadb` `llm` `mcp` `memory` `python` |
-| 🕒 **Last activity** | 2026-12-21 (2d ago) |
+| 🕒 **Last activity** | 2026-12-21 (3d ago) |
 | 📅 **Created** | 2026-04-05 |
 | 📦 **Latest release** | [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — 2026-11-12 |
 | 🌿 **Default branch** | `develop` |

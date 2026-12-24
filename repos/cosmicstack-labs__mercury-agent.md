@@ -21,19 +21,30 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.3k |
-| 🍴 **Forks** | 451 |
-| 🐞 **Open issues + PRs** | [31](https://github.com/cosmicstack-labs/mercury-agent/issues) |
-| 💻 **Languages** | TypeScript 68% · Kotlin 11% · Swift 10% · Rust 4% · MDX 3% |
+| 🍴 **Forks** | 452 |
+| 🐞 **Open issues + PRs** | [37](https://github.com/cosmicstack-labs/mercury-agent/issues) |
+| 💻 **Languages** | TypeScript 68% · Kotlin 11% · Swift 10% · Rust 4% · MDX 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-assistant` `llm` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-04-20 |
-| 📦 **Latest release** | [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — 2026-11-22 |
+| 📦 **Latest release** | [v1.5.7](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.7) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 92.0 MB |
+| 💾 **Size** | 101.9 MB |
 | 🌐 **Website** | https://mercuryagent.sh/ |
 
 ## 📦 Recent releases
+
+### [v1.5.7](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.7) — Mercury v1.5.7
+<sub>2026-12-24 · today</sub>
+
+> **☿ Mercury Agent v1.5.7**
+> Undo any task in one step, Auto mode that stops interrupting, memory that recalls by meaning, and Windows that works like macOS.
+> **Before you update: no more passwords**
+> - **Mercury has no password any more.** Connect phones and Mercury Desktop on another computer with a QR code (`/server pair`, or "Pair a phone" in Desktop's Settings) or a device token (`/server token <name>`). Open the dashboard on this computer with `mercury web`.
+> - **Older phone and Desktop builds that only sign in with a password can't connect** until they're updated or given a device token. Browser sessions keep working until they expire (7 days).
+> **Undo**
+> …
 
 ### [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — CAPTCHA Solver 0.1.0
 <sub>2026-11-22 · 1mo ago</sub>
@@ -77,27 +88,20 @@
 > - **Calls hear you, not the room.** Background talk and noise don't count as you speaking.
 > …
 
-### [optimus-v0.5.2](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/optimus-v0.5.2) — Optimus 0.5.2
-<sub>2026-11-14 · 1mo ago</sub>
-
-> Plugin-only update. Install or update with `/plugins update optimus`, or **Plugins → Optimus → Update** in Mercury Desktop. Works with Mercury 1.3.9 and newer; screenshot sizing per model needs Mercury 1.5.2.
-> - **Screenshots sized for the model in use.** Optimus resizes each capture to what the model reads best: Claude and OpenAI 1024×640, Gemini 768×480, open vision models 896×560. Click coordinates stay exact.
-> - **No screenshot for models that can't see images.** Optimus says which window is in front instead of sending a picture the model can't read.
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/3b137e3d108d49ef9c8cc5fe988188f48b58522a) | mercuryagent |
-| 2026-12-22 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/c440aa04d3f71680ece76082ec9f22fc8f5f9c5e) | mercuryagent |
-| 2026-12-22 | [test: type the Signal and fetch_url test internals instead of any](https://github.com/cosmicstack-labs/mercury-agent/commit/0f79bec21e1515a59060ad37c447c13399faf3e9) | hotheadhacker |
-| 2026-12-22 | [Merge pull request #359: feat(signal): forward signal-cli image and d…](https://github.com/cosmicstack-labs/mercury-agent/commit/3a6ff172232d2cf7cf9db00491927d5f4886e524) | hotheadhacker |
-| 2026-12-22 | [Merge pull request #340: fix(web): list every model an OpenAI-compati…](https://github.com/cosmicstack-labs/mercury-agent/commit/1ccf04bcde9bb16ca1b045e1d0ce768a44f05772) | hotheadhacker |
-| 2026-12-22 | [Merge pull request #356: fix(bots): deliver artifacts without blockin…](https://github.com/cosmicstack-labs/mercury-agent/commit/b3fa1960f8f1f535b899cd8f8c85e58e18e0faf6) | hotheadhacker |
-| 2026-12-22 | [Merge pull request #355: fix(skills): discover shared skills whose fo…](https://github.com/cosmicstack-labs/mercury-agent/commit/033f372fba343a010b229938e63fa4b49e62f921) | hotheadhacker |
-| 2026-12-22 | [Merge pull request #334: chore(ci): enable Dependabot with grouped up…](https://github.com/cosmicstack-labs/mercury-agent/commit/2ef75ed0f3d903799ef3af97ff2727a0f4984074) | hotheadhacker |
-| 2026-12-22 | [Merge pull request #343: fix(spotify): replay a request after a rejec…](https://github.com/cosmicstack-labs/mercury-agent/commit/7d02209708be78a1e181b2f3ed0ab27492a63270) | hotheadhacker |
-| 2026-12-22 | [Merge pull request #358: fix(signal): resolve group-scoped pendingRep…](https://github.com/cosmicstack-labs/mercury-agent/commit/3a1f4d352846cf4ec99abed0d423730c546afd5f) | hotheadhacker |
+| 2026-12-24 | [release: v1.5.7 on mercuryagent.sh (downloads, updates, docs)](https://github.com/cosmicstack-labs/mercury-agent/commit/b28dd48642742e21ffd9f87d5a6d7e2ea7b872f9) | mercuryagent |
+| 2026-12-24 | [Merge pull request #390 from cosmicstack-labs/release/sign-check-arm64](https://github.com/cosmicstack-labs/mercury-agent/commit/1c583868048e1c200630c69be36fca48139d56cd) | hotheadhacker |
+| 2026-12-24 | [ci(release): check the signature only on the Apple Silicon binary](https://github.com/cosmicstack-labs/mercury-agent/commit/6898f5d1885dcc99e9b842da8c0a2fd66d17e71d) | hotheadhacker |
+| 2026-12-24 | [Merge pull request #389 from cosmicstack-labs/release/intel-macs](https://github.com/cosmicstack-labs/mercury-agent/commit/9242c58a757b1eb7f5211975e3ffdfbb49b97c39) | hotheadhacker |
+| 2026-12-24 | [ci(release): build on Intel Macs; Apple Silicon runners were unavailable](https://github.com/cosmicstack-labs/mercury-agent/commit/3036415e9b1a5e455b4e2b8d047b34ed470f491b) | hotheadhacker |
+| 2026-12-24 | [Merge pull request #386: release: one 1.5.7 entry for everything sinc…](https://github.com/cosmicstack-labs/mercury-agent/commit/b3b812c75cc60b970da56b84327115d0aac59457) | hotheadhacker |
+| 2026-12-24 | [release: one 1.5.7 entry for everything since 1.5.5](https://github.com/cosmicstack-labs/mercury-agent/commit/2951d926e27626a4a7e2a0e99324e540b4341db8) | hotheadhacker |
+| 2026-12-24 | [Merge pull request #385: release: 1.5.7 notes cover everything since …](https://github.com/cosmicstack-labs/mercury-agent/commit/d1efddf3d68aaec5e4ae8854bd709abe807a4dad) | hotheadhacker |
+| 2026-12-24 | [release: 1.5.7 notes cover everything since 1.5.5](https://github.com/cosmicstack-labs/mercury-agent/commit/6a4b5ee166eec9ef6f2f7392a0e6381477d1cdc4) | hotheadhacker |
+| 2026-12-24 | [Merge pull request #384: Mercury 1.5.7](https://github.com/cosmicstack-labs/mercury-agent/commit/6c4b2f9953bf58abde0c14b3c08df7f298ddb7b0) | hotheadhacker |
 
 [See all commits ↗](https://github.com/cosmicstack-labs/mercury-agent/commits)
 

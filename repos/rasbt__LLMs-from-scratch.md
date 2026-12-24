@@ -14,19 +14,17 @@
 | **Why it's worth a look** | Build a ChatGPT-like LLM in PyTorch step by step |
 | **Added** | 2026-11-15 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 110.4k |
+| ⭐ **Stars** | 110.5k |
 | 🍴 **Forks** | 17.1k |
-| 🐞 **Open issues + PRs** | [16](https://github.com/rasbt/LLMs-from-scratch/issues) |
+| 🐞 **Open issues + PRs** | [21](https://github.com/rasbt/LLMs-from-scratch/issues) |
 | 💻 **Languages** | Jupyter Notebook 72% · Python 28% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `gpt` `large-language-models` `llm` `python` `pytorch` `ai` `artificial-intelligence` `language-model` `deep-learning` `machine-learning` `from-scratch` `generative-ai` `transformers` `attention-mechanism` `finetuning` `instruction-tuning` `natural-language-processing` `pretraining` `tokenizer` |
-| 🕒 **Last activity** | 2026-12-17 (6d ago) |
+| 🕒 **Last activity** | 2026-12-17 (7d ago) |
 | 📅 **Created** | 2023-07-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

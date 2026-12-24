@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 152.6k |
+| ⭐ **Stars** | 152.8k |
 | 🍴 **Forks** | 18.4k |
 | 🐞 **Open issues + PRs** | [5.9k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2023-01-17 |
-| 📦 **Latest release** | [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — 2026-12-15 |
+| 📦 **Latest release** | [v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) — 2026-12-23 |
 | 🌿 **Default branch** | `master` |
 | 💾 **Size** | 110.0 MB |
 | 🌐 **Website** | https://www.comfy.org/ |
 
 ## 📦 Recent releases
 
+### [v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0)
+<sub>2026-12-23 · today</sub>
+
+> **What's Changed**
+> * Optimize resident quantized weights for GEMM by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/17861
+> * Fix portable release CI. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/18461
+> * Update workflow templates to v0.11.136 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pull/18463
+> * Use comfy-kitchen mesh ops on HIP as well as CUDA by @0xDELUXA in https://github.com/Comfy-Org/ComfyUI/pull/17581
+> * Support bundled DFlash M8/M16 decoding for Qwen by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/18078
+> …
+
 ### [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0)
-<sub>2026-12-15 · 8d ago</sub>
+<sub>2026-12-15 · 9d ago</sub>
 
 > **Highlights**
 > * ACE Music V1 Flash
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
-<sub>2026-12-09 · 13d ago</sub>
+<sub>2026-12-09 · 14d ago</sub>
 
 > **Highlights**
 > * Ideogram 4.6
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)
-<sub>2026-12-02 · 21d ago</sub>
+<sub>2026-12-02 · 22d ago</sub>
 
 > **What's Changed**
 > * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918
@@ -79,31 +90,20 @@
 > * Conform Concatenate Video clips to the first clip's frame rate and audio (FRONT-3775) by @jtydhr88 in https://github.com/Comfy-Org/ComfyUI/pull/17621
 > …
 
-### [v0.45.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0)
-<sub>2026-11-10 · 1mo ago</sub>
-
-> **What's Changed**
-> * Bump comfyui-frontend-package to 1.58.5 by @comfy-pr-bot in https://github.com/Comfy-Org/ComfyUI/pull/17442
-> * Add better error for when pixel_space VAE wrongly selected. by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/17518
-> * Make SeedVR2 VAE slice length adaptive to free memory by @kijai in https://github.com/Comfy-Org/ComfyUI/pull/17508
-> * [Partner Nodes] feat(Pika): add Pika H3 Flex nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17509
-> * [Partner Nodes] feat(Pika): add Pika Soundtrack, SFX and Music nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17328
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [Skip frontend prereleases without dist.zip (#17462)](https://github.com/Comfy-Org/ComfyUI/commit/d51e0b502e359624dcd56175097055a8d8080158) | christian-byrne |
+| 2026-12-24 | [feat: Support SDForcer (CORE-824) (#18610)](https://github.com/Comfy-Org/ComfyUI/commit/25c0ed2844592eb4cf4a49513dd3822c0d4991e5) | kijai |
+| 2026-12-24 | [[Partner Nodes] feat(ByteDance): add 480p to Seedance 2.6 Flash (#18659)](https://github.com/Comfy-Org/ComfyUI/commit/d4cc7afb428f4ccb51ba8392c7e107e53a308e72) | bigcat88 |
+| 2026-12-23 | [Make portable smaller by removing images from some templates. (#18661)](https://github.com/Comfy-Org/ComfyUI/commit/c7f421e4e2c63c4823047c0a51b123ce9a714f80) | comfyanonymous |
+| 2026-12-23 | [[Partner Nodes] feat(BFL): update Flux Video Upscale to V2 (#18647)](https://github.com/Comfy-Org/ComfyUI/commit/0044fea85e9e7d1bfadddbcae4140d52c21fbdcc) | bigcat88 |
+| 2026-12-23 | [[Partner Nodes] feat(Pruna): add P-Video-2 Pro Replace and Lipsync (#…](https://github.com/Comfy-Org/ComfyUI/commit/28a70744d558912422f95af3962b3240b442bc52) | bigcat88 |
 | 2026-12-23 | [Register asset management feature flags (#18343)](https://github.com/Comfy-Org/ComfyUI/commit/a115f14c9b02efc525a7bcff50909d4993256a23) | jaeone94 |
 | 2026-12-23 | [[Partner Nodes] fix(Ideogram): update Ideogram 4.5 price badges (#18653)](https://github.com/Comfy-Org/ComfyUI/commit/4bfeebcfa77eb675902dad46bd702c9f72888af2) | bigcat88 |
 | 2026-12-22 | [ComfyUI v0.50.0](https://github.com/Comfy-Org/ComfyUI/commit/908b255d84823bcd8449ce149bdd1ef3706a6490) | comfyanonymous |
 | 2026-12-22 | [Update workflow templates to v0.11.145 (#18643)](https://github.com/Comfy-Org/ComfyUI/commit/76392d81864de0f0c19ad147db0d801ae21c89f0) | comfyui-wiki |
-| 2026-12-22 | [[Partner Nodes] feat(Ideogram): add Layerize node (#18642)](https://github.com/Comfy-Org/ComfyUI/commit/9e2af42e81a5e005aa369e19a37f42cc5cf0fe12) | bigcat88 |
-| 2026-12-22 | [[Partner Nodes] feat(ByteDance): add Seedance 2.6 Flash model (#18641)](https://github.com/Comfy-Org/ComfyUI/commit/87b827bc5bc663ab43a4f183ae63f0f7dd419365) | bigcat88 |
-| 2026-12-22 | [feat(llm): add Muse-Glimmer-1.5-30B native text encoder & generation …](https://github.com/Comfy-Org/ComfyUI/commit/4543fb7c0eaf3a23800dfc3c7f574fdc64bd4bff) | synap5e |
-| 2026-12-22 | [feat: Add ForecastCache (#18626)](https://github.com/Comfy-Org/ComfyUI/commit/dd235f0d0f3b43079258702d99e97f6ceba9f1d9) | kijai |
-| 2026-12-22 | [Update workflow templates to v0.11.144 and embedded docs to v0.5.21 (…](https://github.com/Comfy-Org/ComfyUI/commit/793a7f72301f4831e78a5887cdcf214d012f4a07) | comfyui-wiki |
-| 2026-12-22 | [[Partner Nodes] feat(Anthropic): add Claude Opus 5.6 and Sonnet 5.6 (…](https://github.com/Comfy-Org/ComfyUI/commit/ea055412d7c3bc86773d5a12e877d39ea66ac3cb) | bigcat88 |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

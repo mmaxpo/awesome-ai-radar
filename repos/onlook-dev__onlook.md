@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 28.5k |
+| ⭐ **Stars** | 28.6k |
 | 🍴 **Forks** | 2.3k |
-| 🐞 **Open issues + PRs** | [57](https://github.com/onlook-dev/onlook/issues) |
+| 🐞 **Open issues + PRs** | [59](https://github.com/onlook-dev/onlook/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `react` `typescript` `design` `frontend` `ui` `figma` `cursor` `ide` `design-to-code` `vibe-coding` `ai` `vibecoding` `claude-code` `codex` `design-system` `design-tool` `visual-engineering` `astryx` `styled-components` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2024-06-25 |
 | 📦 **Latest release** | [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) — 2026-11-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 95.8 MB |
+| 💾 **Size** | 96.9 MB |
 | 🌐 **Website** | https://onlook.com |
 
 ## 📦 Recent releases
@@ -81,16 +81,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [feat(agent-host): ask before running a project's own tools (#3320)](https://github.com/onlook-dev/onlook/commit/70f0abeb646c20cdf19e620116eaf2737589f07d) | Krisodd |
-| 2026-12-22 | [fix(claude): read the login page the bundled CLI prints on the next l…](https://github.com/onlook-dev/onlook/commit/f755b6e16f87ca2294d89f24530a4eba892b9622) | Krisodd |
-| 2026-12-22 | [fix(canvas): pick an element on the first click, and keep the bubble …](https://github.com/onlook-dev/onlook/commit/d9dc501918f6dcf3205f1ca0ed48600136bbb413) | Krisodd |
-| 2026-12-22 | [fix(canvas): hold a Sample's share link still, and copy it from its m…](https://github.com/onlook-dev/onlook/commit/c30c6de75122615b400a2dae1906c1c3d2cbdd24) | Krisodd |
-| 2026-12-22 | [feat(tabs): pop a Preview out where you drop it, and keep the band's …](https://github.com/onlook-dev/onlook/commit/2b31bdb0ea2b98b9197b0f1ce89ded1a096c76b4) | Krisodd |
-| 2026-12-22 | [fix(chat): clear a frame chip when its prompt sends (ONL-3617) (#3462)](https://github.com/onlook-dev/onlook/commit/6b816218779471c26e9996a730d4be2025996c9f) | Krisodd |
-| 2026-12-22 | [feat(showroom): browse samples on a canvas, and report what a styling…](https://github.com/onlook-dev/onlook/commit/baa1fc1cfd90a4161f62c89c491b17bbf8137d0b) | thebrubaker |
-| 2026-12-22 | [fix(github): publish Projects through the connected account (#3309)](https://github.com/onlook-dev/onlook/commit/4bd3291fddfd56a3ffabf9fcc7684b80c79c98db) | Krisodd |
-| 2026-12-22 | [fix(mcp): explain why local agents cannot connect (ONL-3559) (#3406)](https://github.com/onlook-dev/onlook/commit/682e471fd2c0b83c66df2dbf346aad8ae6585c59) | Krisodd |
-| 2026-12-22 | [fix(canvas): keep Section names readable zoomed out (ONL-3675) (#3456)](https://github.com/onlook-dev/onlook/commit/8a9039d66f2f83a2e8722deff6ec09c36c819d0a) | Krisodd |
+| 2026-12-23 | [feat(perf): measure main's event-loop cost during agent turns (ONL-37…](https://github.com/onlook-dev/onlook/commit/82402817babd73d42ae4ad4e7f1184424c708bb6) | Krisodd |
+| 2026-12-23 | [test(agent-host): hold a start mid-flight when a quit lands (ONL-3524…](https://github.com/onlook-dev/onlook/commit/8be992d98afaadd3e84a89b8de707da01f6f995d) | Krisodd |
+| 2026-12-23 | [fix(agent-host): update the Claude Agent SDK to 0.3.354 for Opus 5.6 …](https://github.com/onlook-dev/onlook/commit/12503acc2a656250240edecb21169fb1fff8218f) | Krisodd |
+| 2026-12-23 | [fix(workspace): take a Project name in any script (#3494)](https://github.com/onlook-dev/onlook/commit/f80153cdebb32160e44f26841dabc3762aa95812) | Krisodd |
+| 2026-12-23 | [feat(perf): measure what Onlook costs when nobody is looking (#3479)](https://github.com/onlook-dev/onlook/commit/56ea383e233f2e166461b5220295c42af1cf4ecd) | Krisodd |
+| 2026-12-23 | [fix(perf): stop the canvas pan measurement growing with the gesture i…](https://github.com/onlook-dev/onlook/commit/1ee843fcdbddf8c57bc675407a90a79893816ee2) | Krisodd |
+| 2026-12-23 | [fix(canvas): tell the agent a Frame's dev server was stopped (ONL-376…](https://github.com/onlook-dev/onlook/commit/ad4f0652e07b4306d5b5ff4ad00078667843f423) | Krisodd |
+| 2026-12-23 | [test(agent-host): measure quit's shared limit on a clock the test own…](https://github.com/onlook-dev/onlook/commit/ab4d2a22c943319c584ae2dedd3486bd959fd85e) | Krisodd |
+| 2026-12-23 | [test(build): reapply a watch change until the rebuild runs (ONL-3592)…](https://github.com/onlook-dev/onlook/commit/53de0aeb393dd71a8d20e0dcd4a12bc90e319828) | Krisodd |
+| 2026-12-23 | [test(workspace): give each rejected blank-project name its own case (…](https://github.com/onlook-dev/onlook/commit/4d3d3459cad45c5416478d7b24fec436bc622713) | Krisodd |
 
 [See all commits ↗](https://github.com/onlook-dev/onlook/commits)
 

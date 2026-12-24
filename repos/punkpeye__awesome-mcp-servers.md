@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 99.5k |
-| 🍴 **Forks** | 23.6k |
-| 🐞 **Open issues + PRs** | [8.5k](https://github.com/punkpeye/awesome-mcp-servers/issues) |
+| 🍴 **Forks** | 23.7k |
+| 🐞 **Open issues + PRs** | [8.6k](https://github.com/punkpeye/awesome-mcp-servers/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `mcp` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-23 (yesterday) |
 | 📅 **Created** | 2024-11-30 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.8k |
-| 🍴 **Forks** | 15.3k |
-| 🐞 **Open issues + PRs** | [701](https://github.com/cheaper-inference/OmniRoute/issues) |
+| ⭐ **Stars** | 96.0k |
+| 🍴 **Forks** | 15.4k |
+| 🐞 **Open issues + PRs** | [735](https://github.com/cheaper-inference/OmniRoute/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 8% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `a2a` `ai-agents` `ai-gateway` `anthropic` `claude` `claude-code` `cline` `codex` `copilot` `cursor` `deepseek` `free-ai` `gemini` `llm-gateway` `mcp` `openai` `openai-proxy` `qwen` `token-saver` `kimi` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-02-13 |
-| 📦 **Latest release** | [v3.8.55](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55) — 2026-12-06 |
-| 🌿 **Default branch** | `release/v3.8.56` |
-| 💾 **Size** | 4321.4 MB |
+| 📦 **Latest release** | [v3.8.56](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.56) — 2026-12-24 |
+| 🌿 **Default branch** | `release/v3.8.57` |
+| 💾 **Size** | 4408.5 MB |
 | 🌐 **Website** | https://omniroute.online |
 
 ## 📦 Recent releases
 
+### [v3.8.56](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.56)
+<sub>2026-12-24 · today</sub>
+
+> **OmniRoute v3.8.56**
+> _Full per-change ledger: [`CHANGELOG.md` → `[3.8.56]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.56/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.56.md`._
+> **⚠️ Before you upgrade**
+> - **API keys in groups with model rules:** the rules now also apply to combos, web search (`/v1/search`), web fetch (`/v1/web/fetch`) and the other `/v1` routes, such as embeddings, images, video, audio, moderation and rerank, not only to direct chat. A request for a model that the key's groups do not allow is refused. For web search, allow the model name `search`; for web fetch, allow `web-fetch`. If the request names a combo in `model`, allow the combo's targets instead, such as `tavily-search/web`. A combo uses only the models they allow; a pipeline combo needs all of its models allowed, and a fusion combo needs its judge model allowed. Before you upgrade, check that each group allows the models its keys use on these routes. A group with only deny rules allows no model until you add an allow rule. A disabled group that still has rules allows no model either: enable it, or move the key to an active group that allows the models it needs. Groups with no model rules do not change.
+> - **Budgets on API keys:** every daily, weekly and monthly limit above 0 now blocks requests in its own period. Until now, only the limit picked in **Reset Interval** did. The Production and Dev templates save a daily and a monthly limit together, so a key that uses them can start to answer 429 at its daily limit. Check your keys in **Costs > Budget**, and set to 0 any limit that should not block. (#22168)
+> - **Login off, used from another machine or in Docker:** the routes that start processes (such as the CLI tools pages, plugins, skill installs, tunnels, automatic updates, MITM, embedded services and ACP agents) now need a dashboard session or an API key with the `manage` scope. The MCP endpoint accepts these too, or a key with `mcp:connect` plus the scopes of the tools it calls. In Docker with a published port this applies even on the same computer, because the container sees an address of the Docker network. Without Docker, `http://localhost:20128` on the machine that runs OmniRoute keeps working without login. If you have a password, turn on **Require login** in **Settings > Security**. If you have none, set `INITIAL_PASSWORD` to a strong password and restart OmniRoute: it saves the password and turns login on. (#23026)
+> …
+
 ### [v3.8.55](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55)
-<sub>2026-12-06 · 16d ago</sub>
+<sub>2026-12-06 · 17d ago</sub>
 
 > **OmniRoute v3.8.55**
 > _Full per-change ledger: [`CHANGELOG.md` → `[3.8.55]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.55/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.55.md`._
@@ -79,31 +90,20 @@
 > | | |
 > …
 
-### [v3.8.51](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.51)
-<sub>2026-09-30 · 2mo ago</sub>
-
-> **OmniRoute v3.8.51**
-> **2,022 documented changes** — 235 features, 1,454 fixes and 333 maintenance entries from 1,973 commits in the cycle, with **301 external contributors**. Thank you all.
-> 📄 **Complete release notes** (every entry, full description and credit): attached below as `CHANGELOG-v3.8.51.md`, and in [`CHANGELOG.md` → `[3.8.51]`](https://github.com/diegosouzapw/OmniRoute/blob/main/CHANGELOG.md). GitHub caps a release body at 125,000 characters, so the 1,454 fixes and 333 maintenance entries live there in full.
-> **📊 Release by the numbers**
-> | | |
-> | --- | ---: |
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [Merge PR #23851: chore(check): translate the bundle size gate into En…](https://github.com/cheaper-inference/OmniRoute/commit/b665a9e7864e815c22e653b95265c9c74424c16e) | diegosouzapw |
-| 2026-12-23 | [chore(check): translate the bundle size gate into English](https://github.com/cheaper-inference/OmniRoute/commit/950fee506a951afa0970bf345b5012fc11ed3d39) | drdixit |
-| 2026-12-23 | [Merge PR #23827: fix(cli): list the configured providers in the TUI P…](https://github.com/cheaper-inference/OmniRoute/commit/7f08e9be6174b1ce49df7e03d410d0244cd4bc1e) | diegosouzapw |
-| 2026-12-23 | [Merge PR #23842: fix(compliance): pause between call_logs batches in …](https://github.com/cheaper-inference/OmniRoute/commit/60431eeaef9b9a210579985e5bec9271956b8917) | diegosouzapw |
-| 2026-12-23 | [Merge PR #23841: fix(dashboard): say how long requests are kept on th…](https://github.com/cheaper-inference/OmniRoute/commit/11928cfabfaf5f12105e2cc1d0a3c47116993be6) | diegosouzapw |
-| 2026-12-23 | [Merge PR #23840: fix(db): handle repeated export worker errors and lo…](https://github.com/cheaper-inference/OmniRoute/commit/50dd68d42c665c5da1c2f5713ee5e36e50cbb8ce) | diegosouzapw |
-| 2026-12-23 | [test(cli): settle connection follow-ups in the TUI providers test](https://github.com/cheaper-inference/OmniRoute/commit/460895ab18dc2cedade6d9028bae35171c74ffbd) | diegosouzapw |
-| 2026-12-23 | [Merge PR #23828: fix(api): answer 400 instead of 500 when a webhook r…](https://github.com/cheaper-inference/OmniRoute/commit/f78a86e25be2d2baf8cf19462f71a7fd7720fd7a) | diegosouzapw |
-| 2026-12-23 | [Merge PR #23630: fix(combo): add an opt-in option to demote zero-head…](https://github.com/cheaper-inference/OmniRoute/commit/3d4503bf50c7c1c6b83ce99107b2451b72a124d7) | diegosouzapw |
-| 2026-12-23 | [Merge PR #23837: fix(dashboard): cap the provider health score at its…](https://github.com/cheaper-inference/OmniRoute/commit/a620898bdd5a5414ffcdf08a7b4be57b5f958fe2) | diegosouzapw |
+| 2026-12-24 | [Merge pull request #23975 from cheaper-inference/chore/derived-bump-v…](https://github.com/cheaper-inference/OmniRoute/commit/75cc6eb1b9a5a4f1848dc422ec18eeab2ab4391d) | diegosouzapw |
+| 2026-12-24 | [chore(release): record 3.8.57 in the derived facts snapshot](https://github.com/cheaper-inference/OmniRoute/commit/92364c70d52c050eb076f3efe515773bc4edf265) | diegosouzapw |
+| 2026-12-24 | [chore(release): open the v3.8.57 development cycle](https://github.com/cheaper-inference/OmniRoute/commit/d77e2f9aff3f315d742163ed8c10c83dc7c621ea) | diegosouzapw |
+| 2026-12-24 | [Merge PR #23961: docs: document v3.8.56 features that shipped without…](https://github.com/cheaper-inference/OmniRoute/commit/253d534eadacf4a07d25174e1931059ada45ac6c) | diegosouzapw |
+| 2026-12-24 | [Merge PR #23972: fix(ci): list sensitive-content findings as warnings…](https://github.com/cheaper-inference/OmniRoute/commit/6037afbb84954ff79fb2d3fa57dc25675ff28993) | diegosouzapw |
+| 2026-12-24 | [Merge PR #23973: chore(docs): refresh derived numbers on release/v3.8…](https://github.com/cheaper-inference/OmniRoute/commit/aae4695a7fe130433ed16627ab6620401a9f96db) | diegosouzapw |
+| 2026-12-24 | [chore(docs): refresh derived numbers on release/v3.8.56](https://github.com/cheaper-inference/OmniRoute/commit/ef68fffd3172ef106dc8d4cc0dfb1eeed6cf589f) | github-actions[bot] |
+| 2026-12-24 | [Merge PR #23963: fix(db): wait for other readers before replacing the…](https://github.com/cheaper-inference/OmniRoute/commit/d337e13a5018976eb62723130833fee525f154ae) | diegosouzapw |
+| 2026-12-24 | [Merge PR #23235: fix(proxy): check every relay redirect hop like dire…](https://github.com/cheaper-inference/OmniRoute/commit/4c6e1732e267fd3680e331ef6fd2f8e6df380836) | diegosouzapw |
+| 2026-12-24 | [Merge PR #23909: fix(antigravity): send JSON formats in the prompt on…](https://github.com/cheaper-inference/OmniRoute/commit/340ec991058528de6f5b65dede0d06ded6dc6a45) | diegosouzapw |
 
 [See all commits ↗](https://github.com/cheaper-inference/OmniRoute/commits)
 

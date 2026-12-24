@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 22d ago</sub>
+<sub>2026-11-30 · 23d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [DEPR: setting a 2-D value into a single row (GH#70257) (#71787)](https://github.com/pandas-dev/pandas/commit/7d97a8fb0944640257f9ebc54666623186390387) | jbrockmendel |
+| 2026-12-23 | [DEPR: select_dtypes matching timedelta64 for numeric string specs (GH…](https://github.com/pandas-dev/pandas/commit/ef617333b8a0a59f06411765fb8cf27c9b8bb5e3) | jbrockmendel |
+| 2026-12-23 | [Bump pypa/cibuildwheel from 4.3.5 to 4.4.0 (#73197)](https://github.com/pandas-dev/pandas/commit/08e83311ecba725f0b3d8a00c90f160c0e7abb51) | dependabot[bot] |
+| 2026-12-23 | [Bump peter-evans/create-pull-request from 8.1.3 to 8.1.4 (#73196)](https://github.com/pandas-dev/pandas/commit/0a01fe431006649067ef446b2c3140ecd8389822) | dependabot[bot] |
+| 2026-12-23 | [Bump the codeql-action group across 1 directory with 3 updates (#73195)](https://github.com/pandas-dev/pandas/commit/6490e314833453cb38cf7eb1277de9188f983243) | dependabot[bot] |
 | 2026-12-22 | [BUG: timedelta_range with periods losing precision far from zero (#72…](https://github.com/pandas-dev/pandas/commit/9670b9a7a8fd95bb60a5f81d2056c249048737a6) | Chetansahney |
 | 2026-12-22 | [BUG: `read_sas` wrote numeric cells outside the chunk buffer past 2**…](https://github.com/pandas-dev/pandas/commit/074bc729caf8a035798d62981398b83ce7524755) | mroeschke |
 | 2026-12-22 | [BUG: to_numeric with dtype_backend not converting NaN to NA for float…](https://github.com/pandas-dev/pandas/commit/cf2ebc27728d0efb591d987d10938a7cb0c680e7) | GiTaDi-CrEaTe |
 | 2026-12-22 | [ENH: convert date and datetime formatted columns when reading SAS XPO…](https://github.com/pandas-dev/pandas/commit/618119b7d00fe2c4e6252c4fe4950bddf5eed6c7) | bsc58 |
 | 2026-12-22 | [BUG: ujson decoder released a non-string object key twice (#73174)](https://github.com/pandas-dev/pandas/commit/57c0c516d34f0334e17e3a38d0a747ccfaf70426) | mroeschke |
-| 2026-12-22 | [PERF: `read_csv` with many duplicate column labels (#73173)](https://github.com/pandas-dev/pandas/commit/6a5325cc944351dec77bfbbdd4d5c6298c69d43b) | mroeschke |
-| 2026-12-22 | [BUG: `get_schema` did not quote the primary key constraint name for s…](https://github.com/pandas-dev/pandas/commit/24e174b9a62fc0a9c19c6fef9a7ed491db1a03a0) | mroeschke |
-| 2026-12-22 | [DEPR: ExtensionArray subclasses without __array__ (GH#45093) (#71690)](https://github.com/pandas-dev/pandas/commit/da086f86dcfdb009cec315c263e8d5eeb8ac7155) | jbrockmendel |
-| 2026-12-22 | [BUG: preserve IntEnum in DataFrame constructor when dtype=object (#70…](https://github.com/pandas-dev/pandas/commit/41ce818b760a90b0348859d58c7dadddc2c3f139) | tanveer-arch |
-| 2026-12-21 | [BUG: setitem of NaT/all-NaN float values into str column raised (#72634)](https://github.com/pandas-dev/pandas/commit/c07159293a63274d474bded296ee8108f1da645c) | jbrockmendel |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 83.7k |
+| ⭐ **Stars** | 83.9k |
 | 🍴 **Forks** | 5.7k |
-| 🐞 **Open issues + PRs** | [37](https://github.com/cathrynlavery/diagram-design/issues) |
+| 🐞 **Open issues + PRs** | [38](https://github.com/cathrynlavery/diagram-design/issues) |
 | 💻 **Languages** | HTML 52% · Python 48% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `claude-code` `codex` `data-visualization` `diagrams` `drawio` `mermaid` `svg` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-22 (yesterday) |
 | 📅 **Created** | 2026-04-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

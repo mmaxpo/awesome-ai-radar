@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.8k |
+| ⭐ **Stars** | 95.9k |
 | 🍴 **Forks** | 11.7k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/infiniflow/ragflow/issues) |
-| 💻 **Languages** | Go 72% · TypeScript 23% · C++ 3% · Python 2% |
+| 💻 **Languages** | Go 72% · TypeScript 22% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 211.8 MB |
+| 💾 **Size** | 212.8 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from df9bee34a6bfae5c2adc154c81185233f05e221a at 2026-12-22 13:21:23+00:00
+> Release nightly created from 149f74309023be8a1f7e9541243d56ee66153b9b at 2026-12-23 13:12:28+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · 16d ago</sub>
+<sub>2026-12-07 · 17d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [fix(sdk): preserve inline image references in Python chunk results (#…](https://github.com/infiniflow/ragflow/commit/dde41732218c4b8d4d9c60862d00d51c8edef619) | itsbearfr |
-| 2026-12-23 | [fix(agent): encode non-ASCII subjects in the Email tool (#24114)](https://github.com/infiniflow/ragflow/commit/06f89c9d3d417462a6fa4d450524d11784b529fd) | abhiishek-sharma |
-| 2026-12-23 | [fix(agentic-rag): preserve structure relation endpoints in navigation…](https://github.com/infiniflow/ragflow/commit/9d62227d5e324f379462b6a7a735edf065e66781) | Jeze-T |
-| 2026-12-23 | [fix(tree): enforce hard evidence validation and consistent claim sour…](https://github.com/infiniflow/ragflow/commit/f8ebbda9bef72c084a297f8df3e4c5ef607b5a35) | Jeze-T |
-| 2026-12-23 | [fix(agentic-rag): prevent structure navigation hangs on cyclic parent…](https://github.com/infiniflow/ragflow/commit/912488b09e60b03ecaf5a87b82ffb677b7f83abf) | Jeze-T |
-| 2026-12-23 | [fix(infinity): project vector column only when explicitly requested (…](https://github.com/infiniflow/ragflow/commit/19ef93dde09faff2d704af649729b42a464f6827) | qinling0210 |
-| 2026-12-23 | [fix(cli) add more commands (#24111)](https://github.com/infiniflow/ragflow/commit/203526d516fa757665c8da184bad465a82162991) | JinHai-CN |
-| 2026-12-23 | [fix(cli): add more commands (#24101)](https://github.com/infiniflow/ragflow/commit/e210c94f3e457ae98f1c6ee90e3a9593913244f6) | JinHai-CN |
-| 2026-12-23 | [fix(parser): trim trailing apostrophes after shortening XLSX sheet na…](https://github.com/infiniflow/ragflow/commit/8a9a0ef473c4ed075c992cec782a7ac8fdab666e) | kremnyi |
-| 2026-12-23 | [fix(dao): backfill user_id for rootFile (#24081)](https://github.com/infiniflow/ragflow/commit/a3acd477c2066ee78f3e7e7f15eaf40e46fd83df) | Lynn-Inf |
+| 2026-12-24 | [fix(agent): show plain numbers in the Code component's content (#24175)](https://github.com/infiniflow/ragflow/commit/1b5bc247798ffbc07a191ded6bae27900ad8b8d2) | abhiishek-sharma |
+| 2026-12-24 | [fix(i18n): resolve UI typos (#24180)](https://github.com/infiniflow/ragflow/commit/4f34130ea663b6acbb7ebd7b1ecdc5eeb0d43a96) | JinHai-CN |
+| 2026-12-24 | [reorder migration 29 to 24 (#24176)](https://github.com/infiniflow/ragflow/commit/5294deadffbf87d1f7f8c6d9e98db0541d04dd93) | wangq8 |
+| 2026-12-24 | [feat(web): add 400 missing zh-TW strings for the settings pages (#24156)](https://github.com/infiniflow/ragflow/commit/76aa98b83a1761def3c3b1050a37666035b118ed) | angting-ai |
+| 2026-12-24 | [fix(license) add more commands (#24167)](https://github.com/infiniflow/ragflow/commit/b9af42009aeda087b45b88bbc789d13099aa87bb) | JinHai-CN |
+| 2026-12-24 | [fix migration order (#24173)](https://github.com/infiniflow/ragflow/commit/520c74e0bcca3116fdc650cab1d6695e3f41265e) | JinHai-CN |
+| 2026-12-24 | [fix(service): mask the API token in the api_keys list response (#21093)](https://github.com/infiniflow/ragflow/commit/40e85ad2bf7112a3e3887ff3b77b8ecd7df7ff23) | RerankerGuo |
+| 2026-12-24 | [docs: require CE in CE PR titles (#24168)](https://github.com/infiniflow/ragflow/commit/5dc447731bcac20716eceb98afca1a08bf2628cf) | yuzhichang |
+| 2026-12-24 | [ci: skip PR Assistant on branch updates (#24166)](https://github.com/infiniflow/ragflow/commit/0d23dc0c2bc95434971af2dfbfacf4b869e489fc) | jay77721 |
+| 2026-12-24 | [fix(dao): keep document name, latest log, and root folder lookups ind…](https://github.com/infiniflow/ragflow/commit/2a67cb347e507c889f5a8e9d82361aa8872b63d9) | zlg-codes |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

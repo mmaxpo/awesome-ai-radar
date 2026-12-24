@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 44.1k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [14](https://github.com/wshobson/agents/issues) |
-| 💻 **Languages** | Python 86% · Shell 7% · C# 3% · JavaScript 2% · Makefile 1% |
+| 🐞 **Open issues + PRs** | [11](https://github.com/wshobson/agents/issues) |
+| 💻 **Languages** | Python 87% · Shell 6% · C# 2% · JavaScript 2% · Makefile 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `agent-skills` `agentic-ai` `ai-agents` `cursor` `cursor-rules` `mcp` `multi-agent` `opencode` `claude-code` `antigravity` `claude` `claude-skills` `subagents` `codex` `claude-code-marketplace` `claude-code-plugin` `github-copilot` `pi-coding-agent` `coding-agents` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2025-07-24 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.4 MB |
+| 💾 **Size** | 6.7 MB |
 | 🌐 **Website** | https://sethhobson.com |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [feat(llm-application-dev): add web documentation ingestion recipe to …](https://github.com/wshobson/agents/commit/1f81e6c0ec110edb0886e731aefe325604aac4a7) | JuampiHernandez |
-| 2026-12-22 | [test: check that plugin code examples parse, and fix two that don't (…](https://github.com/wshobson/agents/commit/15c4f5e3c00305eb0824b795c2a7d12368ae1f6a) | wshobson |
-| 2026-12-22 | [fix(plugin-eval): give the judge and Monte Carlo calls no tools or lo…](https://github.com/wshobson/agents/commit/dde76194c059b873f47921c06af58ea151c361b9) | wshobson |
-| 2026-12-22 | [fix(protect-mcp): stop the sample policies from exposing the policy a…](https://github.com/wshobson/agents/commit/d2134682052f6bdac2e97e3357d7faa7fb5d79a2) | wshobson |
-| 2026-12-22 | [fix(security): remove the brand-landingpage plugin (#921)](https://github.com/wshobson/agents/commit/40d8d5db4f9652b26b06c1e95d74098e167f3193) | wshobson |
-| 2026-12-22 | [fix(protect-mcp): stop three ways a tool call can skip the policy che…](https://github.com/wshobson/agents/commit/bde04ee1a028563f31c3175e120285037569a438) | wshobson |
-| 2026-12-22 | [fix(review-agent-governance): stop three ways a tool call can skip th…](https://github.com/wshobson/agents/commit/ff6f98527df6232608e6915b089f762b289b39d1) | wshobson |
-| 2026-12-22 | [fix(backend-development): make projection-patterns templates idempote…](https://github.com/wshobson/agents/commit/1421b78781bfd63caf90358cfbe8fa18d37589bc) | liuye0209 |
-| 2026-12-22 | [fix(review-agent-governance): take approval from outside the project …](https://github.com/wshobson/agents/commit/7e87a4071f8df4f1217707d2728e7fd83c0a5a9d) | davidcelekli |
-| 2026-12-22 | [fix(security-scanning): fix STRIDE risk score, nested fence, and DFD …](https://github.com/wshobson/agents/commit/463a5167eea19f07f73167f26bdb6a47350b1663) | liuye0209 |
+| 2026-12-24 | [feat(plugin-eval): check the judge against human labels with calibrat…](https://github.com/wshobson/agents/commit/dcc9d9131f7005a1b21e215919c591c916f7900f) | davidcelekli |
+| 2026-12-23 | [fix(plugin-eval): score skills that keep images or PDFs in references…](https://github.com/wshobson/agents/commit/22b67eee97c95dff12f18905aaa5b76b4b8881b2) | xfurqan0 |
+| 2026-12-23 | [fix(startup-business-analyst): stop pre-approving the shell in three …](https://github.com/wshobson/agents/commit/e18fa6e66b2408a510a71ffee2f1d3816f76650a) | wshobson |
+| 2026-12-23 | [test: write the npx skills listing to a file so it isn't cut off (#939)](https://github.com/wshobson/agents/commit/b7bfe79fde3152296515e75c97d45edc59a73361) | wshobson |
+| 2026-12-23 | [fix(llm-application-dev): ask the pairwise judge in both orders (#937)](https://github.com/wshobson/agents/commit/686b028124a874656895023872be5d02966b29bd) | davidcelekli |
+| 2026-12-23 | [ci: check plugins for unsafe content and review PRs against our polic…](https://github.com/wshobson/agents/commit/c1f48beb1d433f8f975a278f80d0105c66121f99) | wshobson |
+| 2026-12-23 | [fix: correct unsafe code examples in nine plugins (#935)](https://github.com/wshobson/agents/commit/a8f1fd32948f9e3e395a6e7278efdf2ec2ae0c76) | wshobson |
+| 2026-12-23 | [fix: keep users' existing files in block-no-verify and ship-mate (#934)](https://github.com/wshobson/agents/commit/a6ee6549fcabcf4909df1c3dcc7ca02d85a564fc) | wshobson |
+| 2026-12-23 | [fix: correct the remaining tool configs and examples in refactor-clea…](https://github.com/wshobson/agents/commit/bcede972204bc52f4f9690d5466d0e008935708c) | wshobson |
+| 2026-12-23 | [fix: make the Semgrep rules in refactor-clean load and match (#932)](https://github.com/wshobson/agents/commit/1296653646d8c52d762f1cb9d7c05849e5b62ced) | wshobson |
 
 [See all commits ↗](https://github.com/wshobson/agents/commits)
 

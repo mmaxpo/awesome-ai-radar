@@ -22,21 +22,41 @@
 |---|---|
 | ⭐ **Stars** | 14.9k |
 | 🍴 **Forks** | 1.2k |
-| 🐞 **Open issues + PRs** | [124](https://github.com/openai/codex-security/issues) |
-| 💻 **Languages** | TypeScript 95% · JavaScript 4% |
+| 🐞 **Open issues + PRs** | [113](https://github.com/openai/codex-security/issues) |
+| 💻 **Languages** | TypeScript 95% · JavaScript 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-security` `application-security` `cli` `code-scanning` `codex` `codex-security` `cybersecurity` `devsecops` `nodejs` `npm` `openai` `sdk` `security` `typescript` `vulnerability-scanning` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-07-13 |
-| 📦 **Latest release** | [action-v0.16.0](https://github.com/openai/codex-security/releases/tag/action-v0.16.0) — 2026-12-22 |
+| 📦 **Latest release** | [action-v0.17.0](https://github.com/openai/codex-security/releases/tag/action-v0.17.0) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 115.3 MB |
+| 💾 **Size** | 117.8 MB |
 | 🌐 **Website** | https://developers.openai.com/codex/security |
 
 ## 📦 Recent releases
 
+### [action-v0.17.0](https://github.com/openai/codex-security/releases/tag/action-v0.17.0) — Codex Security GitHub Action 0.17.0
+<sub>2026-12-23 · today</sub>
+
+> GitHub Action for [Codex Security 0.17.0](https://github.com/openai/codex-security/releases/tag/npm-v0.17.0).
+> Installs `@openai/codex-security@0.17.0`.
+> ```yaml
+> uses: openai/codex-security@46d4fe3628f6b812f7637bb99f732b30d4d6d609 # action-v0.17.0
+> ```
+
+### [npm-v0.17.0](https://github.com/openai/codex-security/releases/tag/npm-v0.17.0) — Codex Security 0.17.0
+<sub>2026-12-23 · today</sub>
+
+> **Highlights**
+> `cs patch --mode multi-pass` now applies the best reviewed patch even if every candidate scores below 7/10. The CLI shows the score and the judge’s full feedback in the terminal and in draft pull or merge requests. The [multi-pass skill](https://github.com/openai/codex-security/blob/npm-v0.17.0/docs/multi-pass.md#propose-a-patch-in-the-plugin) returns the reviewed diff and leaves your checkout unchanged.
+> - **Saved findings.** Run `cs findings show OCCURRENCE_ID` in a terminal to preview the validation method, outcome, evidence and limitations. Check the scan report for the full details.
+> - **Dependency investigations.** Validation instructions now tell agents to follow multiline imports and distinguish runtime aliases from type-only imports. Resuming an investigation preserves pending service lookups and the project each file belongs to.
+> - **Finding evidence.** Standard and Deep scans now ask reviewers to trace distinct inputs to the same operation, verify each claimed effect and flag unresolved parser behavior in the report. A grouped finding should explain how each input reaches the reported effect.
+> - **Scan scope and recovery.** New local scans recognize exclusions when the same file has a different spelling on disk. Deep Scan respects Git ignore rules in selected directories and preserves worker errors during recovery. Stopped scans retain findings with non-Latin identifiers.
+> …
+
 ### [action-v0.16.0](https://github.com/openai/codex-security/releases/tag/action-v0.16.0) — Codex Security GitHub Action 0.16.0
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > GitHub Action for [Codex Security 0.16.0](https://github.com/openai/codex-security/releases/tag/npm-v0.16.0).
 > Installs `@openai/codex-security@0.16.0`.
@@ -45,7 +65,7 @@
 > ```
 
 ### [npm-v0.16.0](https://github.com/openai/codex-security/releases/tag/npm-v0.16.0) — Codex Security 0.16.0
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > **Highlights**
 > `cs optimize-container` is now a regular CLI command. It can compare services deployed together, test batch jobs and estimate storage across hosts.
@@ -56,7 +76,7 @@
 > …
 
 ### [action-v0.15.1](https://github.com/openai/codex-security/releases/tag/action-v0.15.1) — Codex Security GitHub Action 0.15.1
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > GitHub Action for [Codex Security 0.15.1](https://github.com/openai/codex-security/releases/tag/npm-v0.15.1).
 > Installs `@openai/codex-security@0.15.1`.
@@ -64,40 +84,20 @@
 > uses: openai/codex-security@e863fe94ee352438e352b5250f9e68787ef91c4d # action-v0.15.1
 > ```
 
-### [npm-v0.15.1](https://github.com/openai/codex-security/releases/tag/npm-v0.15.1) — Codex Security 0.15.1
-<sub>2026-12-21 · yesterday</sub>
-
-> **Highlights**
-> The [Fix Security Finding (Multipass) skill](https://github.com/openai/codex-security/blob/npm-v0.15.1/docs/multi-pass.md#propose-a-patch-in-the-plugin) can now propose a fix on hosts where it previously stopped because it couldn’t confirm isolation between Codex subagents. It returns a reviewed diff and leaves your checkout unchanged.
-> - **Patch reviews.** When all subagent slots are busy, the skill queues work. It keeps the requested number of candidates and waits for three reviews of each patch before choosing a fix.
-> - **Dependencies.** This release updates the libraries for interactive bulk scans, CSV imports and archive handling in the GitHub Action. It also updates system packages in the Wolfi image.
-> **Upgrade notes**
-> **Subagent isolation.** Each solver, reviewer and judge gets a fresh conversation and a separate working copy. On shared hosts, the skill relies on instructions to keep agents within their assignments. If you require enforced isolation, confirm that your host blocks access to other agents’ sessions and files before running the skill.
-> …
-
-### [action-v0.15.0](https://github.com/openai/codex-security/releases/tag/action-v0.15.0) — Codex Security GitHub Action 0.15.0
-<sub>2026-12-21 · 2d ago</sub>
-
-> GitHub Action for [Codex Security 0.15.0](https://github.com/openai/codex-security/releases/tag/npm-v0.15.0).
-> Installs `@openai/codex-security@0.15.0`.
-> ```yaml
-> uses: openai/codex-security@108b849685b0f6d91b90e6da8cb55647f890678e # action-v0.15.0
-> ```
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [fix(cli): preserve Details viewport for late worker events (#4255)](https://github.com/openai/codex-security/commit/46232456574ceaf6d387cc1f3163dc8e731e4bdf) | TheOutlandsDev |
-| 2026-12-23 | [test(mcp): reuse environment, directory and executor fixtures (#4223)](https://github.com/openai/codex-security/commit/e1613b8d527e25a5f65d867fd0ac39b92e491829) | mldangelo-oai |
-| 2026-12-23 | [fix(workbench): read scan progress before phase history migration (#4…](https://github.com/openai/codex-security/commit/5ae2163e475d22841292af29bc6d5a53fe73fb96) | mldangelo-oai |
-| 2026-12-23 | [fix(output): escape terminal controls in saved scan logs (#4256)](https://github.com/openai/codex-security/commit/6950c206636edda9cbf7c24aaccb8b98de82deaa) | yuvrajtiwary-bitmesraece |
-| 2026-12-23 | [chore(deps): align Codex and its TypeScript SDK on 0.180.0 (#4259)](https://github.com/openai/codex-security/commit/22ca3c42e7aa547a57e244ab7b89cc915dbedd6d) | dependabot[bot] |
-| 2026-12-23 | [ci: align Bedrock examples on AWS credentials action 6.3.3 (#4258)](https://github.com/openai/codex-security/commit/b67c017448a5d790ad36eabff42edb127222ee77) | dependabot[bot] |
-| 2026-12-23 | [ci: update taiki-e/install-action to 2.91.2 (#4257)](https://github.com/openai/codex-security/commit/97bbd80d40d7c1d42a759d062e2eeaf5070c914a) | dependabot[bot] |
-| 2026-12-23 | [ci: align SARIF uploads on CodeQL Action 4.39.7 (#4237)](https://github.com/openai/codex-security/commit/bc27c3367996ed605cfcd4e3bbe2332c35dfd32b) | dependabot[bot] |
-| 2026-12-23 | [chore(deps-dev): update React types to 19.3.4 (#4239)](https://github.com/openai/codex-security/commit/7c2b840e6985e6d805132ca259e9f348d4ed1b59) | dependabot[bot] |
-| 2026-12-23 | [fix(sdk): stop reporting combined token totals past the safe integer …](https://github.com/openai/codex-security/commit/949a5daac4253cfe71e3d441cd297ac5ecb47ce2) | TangoEnSkai |
+| 2026-12-24 | [fix(cli): keep standard patch tooling outside writable directories (#…](https://github.com/openai/codex-security/commit/2c190bec4a98c1a3bcf7f2e8743f07b7cce3d359) | mldangelo-oai |
+| 2026-12-23 | [refactor(workbench): share Deep Scan recovery after a cost limit stop…](https://github.com/openai/codex-security/commit/d785e5a56750bbc050a7847c4f42818e571e29e9) | mldangelo-oai |
+| 2026-12-23 | [fix: respect enclosing checkouts when reading input files (#4289)](https://github.com/openai/codex-security/commit/b7abbd760a6b760099a346a9c794f661fd501561) | mldangelo-oai |
+| 2026-12-23 | [fix(cli): bind patch snapshots to the selected Git worktree (#4288)](https://github.com/openai/codex-security/commit/7de92b75473516585a183960417674bc1eb9253c) | mldangelo-oai |
+| 2026-12-23 | [fix(sdk): keep budget checks running during slow progress reads (#4277)](https://github.com/openai/codex-security/commit/6c8b91d59f0db72333296475f549fa935aafbbad) | mldangelo-oai |
+| 2026-12-23 | [fix(validation): correct RubyGems and NuGet advisory false negatives …](https://github.com/openai/codex-security/commit/5d40d4f3bff8d8c37acdc86d3b3531ec0d1ef206) | mldangelo-oai |
+| 2026-12-23 | [chore(release): 0.17.0](https://github.com/openai/codex-security/commit/9a8c5acf14bc7c3f3ae462e6b4d259f0cf59dbc8) | github-actions[bot] |
+| 2026-12-23 | [fix(plugin): honor case-variant folder exclusions and recover interru…](https://github.com/openai/codex-security/commit/99fa9e033af387814e418885856ccda2b38b46d8) | mldangelo-oai |
+| 2026-12-23 | [fix(deep-scan): respect Git ignores and submodule contents in selecte…](https://github.com/openai/codex-security/commit/39f1df04886094b8388a38e5e0c1525bd5c0e836) | mldangelo-oai |
+| 2026-12-23 | [fix(workbench): preserve Deep Scan worker errors during recovery (#4278)](https://github.com/openai/codex-security/commit/af6b6a4583fd2be29716978770ec8736285afaa7) | mldangelo-oai |
 
 [See all commits ↗](https://github.com/openai/codex-security/commits)
 

@@ -26,24 +26,24 @@
 | 💻 **Languages** | TypeScript 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-21 (2d ago) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2024-07-06 |
 | 📦 **Latest release** | [v4.1.30](https://github.com/cline/cline/releases/tag/v4.1.30) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 625.0 MB |
+| 💾 **Size** | 625.7 MB |
 | 🌐 **Website** | https://cline.bot |
 
 ## 📦 Recent releases
 
 ### [v4.1.30](https://github.com/cline/cline/releases/tag/v4.1.30)
-<sub>2026-12-16 · 6d ago</sub>
+<sub>2026-12-16 · 7d ago</sub>
 
 > **Fixed**
 > - Tidied the notice about Cline credits and ClinePass ending. The popup has a smaller title and even spacing, and the refund policy link is now a sentence in the body. The banner is one clickable strip that links to the announcement.
 > **Full Changelog**: https://github.com/cline/cline/compare/v4.1.29...v4.1.30
 
 ### [v4.1.29](https://github.com/cline/cline/releases/tag/v4.1.29)
-<sub>2026-12-16 · 6d ago</sub>
+<sub>2026-12-16 · 7d ago</sub>
 
 > **Added**
 > - Settings has a **Local Models** tab for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. From there you can start the runtime, download, load, unload or delete a model, and switch Cline to it.
@@ -54,7 +54,7 @@
 > …
 
 ### [desktop-v0.0.52](https://github.com/cline/cline/releases/tag/desktop-v0.0.52) — Desktop v0.0.52
-<sub>2026-12-16 · 6d ago</sub>
+<sub>2026-12-16 · 7d ago</sub>
 
 > - Local Models: downloaded models now come first and run from there. Each has a context length slider. You can download any model by name or by pasting a Hugging Face link, and catalog models link to their page
 > - Local Models: set a runtime's server URL and API key from the page, under the runtime picker
@@ -65,7 +65,7 @@
 > …
 
 ### [cli-v3.0.77](https://github.com/cline/cline/releases/tag/cli-v3.0.77) — CLI v3.0.77
-<sub>2026-12-16 · 6d ago</sub>
+<sub>2026-12-16 · 7d ago</sub>
 
 > - New `cline local` command for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. From there you can start the runtime, download, load, unload or delete a model, and switch Cline to it. `--json` or a non-terminal prints the same information
 > - The same screen opens from `/settings` → Local models, and from Run local model in the first-run welcome menu
@@ -76,7 +76,7 @@
 > …
 
 ### [sdk/sdk/v0.2.3](https://github.com/cline/cline/releases/tag/sdk/sdk/v0.2.3) — SDK v0.2.3
-<sub>2026-12-16 · 6d ago</sub>
+<sub>2026-12-16 · 7d ago</sub>
 
 > - Local model management moved into the SDK. `@cline/core` exports `getLocalModelsStatus`, `LOCAL_RUNTIME_BACKENDS`, `startLocalModelPull` and `cancelLocalModelPull` for Ollama and LM Studio. `@cline/shared` exports `LOCAL_MODEL_CATALOG`, `evaluateLocalModelFit` and `getRecommendedLocalModel`. `@cline/core` now depends on `ollama`
 > - `@cline/shared/storage` adds a trusted-folder allow list: `isWorkspaceTrusted`, `trustWorkspace` and `resolveTrustedWorkspacesPath`. Trust applies to the exact folder, not its children. Folders inside Cline's own directories are always trusted

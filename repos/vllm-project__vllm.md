@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 99.4k |
-| 🍴 **Forks** | 26.7k |
-| 🐞 **Open issues + PRs** | [13.9k](https://github.com/vllm-project/vllm/issues) |
+| ⭐ **Stars** | 99.5k |
+| 🍴 **Forks** | 26.8k |
+| 🐞 **Open issues + PRs** | [14.0k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 3% · C++ 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 443.4 MB |
+| 💾 **Size** | 444.9 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · 15d ago</sub>
+<sub>2026-12-08 · 16d ago</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [[Rust Frontend] Accept `tools` on chat `system` messages (#75245)](https://github.com/vllm-project/vllm/commit/2a092f0c4a7eaac187de9df62660c5cbabd1d4ab) | BugenZhao |
-| 2026-12-23 | [[KV Offload][KV Events] List the blocks of a sliding-window CPU chunk…](https://github.com/vllm-project/vllm/commit/4a4124adb48282e4f59d7a03835645d72fa1a96e) | sohom-cs |
-| 2026-12-23 | [[KV Offload] Reject invalid offload options at startup (#76968)](https://github.com/vllm-project/vllm/commit/7dd7c378b2d8a6c8f66c725453758a303bc61c81) | guan404ming |
-| 2026-12-23 | [[Rust Frontend] Move message tools from `ChatMessage::Developer` to a…](https://github.com/vllm-project/vllm/commit/7ad83818b674e94788d6d2b931c4daf009e9754d) | BugenZhao |
-| 2026-12-23 | [[CI][Rust Frontend] Check multimodal inputs against the Python fronte…](https://github.com/vllm-project/vllm/commit/5461d6e5e6c6cf708b4425988fa3954c6e01201d) | chenzl25 |
-| 2026-12-23 | [[Rust Frontend] Drop the duplicate message assembly in `collect_messa…](https://github.com/vllm-project/vllm/commit/88782134c2b93751ef2ba9834bd5f5a82210c564) | BugenZhao |
-| 2026-12-23 | [[CI][Rust Frontend] Fix flaky handshake, port, pid file and decisions…](https://github.com/vllm-project/vllm/commit/497599617f12e77c7d844ab420ed99aa8e8ba7b3) | BugenZhao |
-| 2026-12-23 | [[Rust Frontend][gRPC] Accept raw media at already-expanded placeholde…](https://github.com/vllm-project/vllm/commit/ff37fba7032eb3feacfde85390b46f90b368c4f0) | chenzl25 |
-| 2026-12-23 | [[Bugfix][Spec Decode] Fail when a Qwen3.5 MTP checkpoint has no mtp.*…](https://github.com/vllm-project/vllm/commit/62c3bfea93fbdd20f88506ea1be9ddcc7f6f4c3c) | LantaoJin |
-| 2026-12-23 | [[Bugfix][Test] Match EKA-1's hybrid pattern to the layer count in PP …](https://github.com/vllm-project/vllm/commit/2f7c9ccbffc11d91c9ad83c3412c657f3e2b340b) | stefankoncarevic |
+| 2026-12-24 | [[Platform] Expose UVA availability as a platform hook (#76853)](https://github.com/vllm-project/vllm/commit/bf7d26634f0b7508dd16a639cc4b2f55b69f1c66) | yzeyu71 |
+| 2026-12-24 | [[Perf][MoE] Compute packed SiLU UE8M0 scales from exponent bits (#75832)](https://github.com/vllm-project/vllm/commit/9659832750cc12859f8d46c1043673a367d02eba) | Heisenberg-Yin |
+| 2026-12-24 | [[Perf][MoE] Count expert tokens with masked bins and one-warp tiles (…](https://github.com/vllm-project/vllm/commit/16c850a33ff54cc5c4e07197944305cbabe18330) | Heisenberg-Yin |
+| 2026-12-24 | [[KV Offload] Skip unused key and spec builds for long prefix loads (#…](https://github.com/vllm-project/vllm/commit/501276f969c900bbf522cefccfe7ee47133c6f6e) | guan404ming |
+| 2026-12-24 | [[Rust Frontend] Ban crypto primitives outside OpenSSL in `deny.toml` …](https://github.com/vllm-project/vllm/commit/86cd8a6c37985df2bcf8e125df2e90982b1426de) | BugenZhao |
+| 2026-12-24 | [[CI][Rust Frontend] Triage and enable skipped server tests (#73018)](https://github.com/vllm-project/vllm/commit/9d233f178fb84c3ae668a9f3b350ceb920d5a3e3) | BugenZhao |
+| 2026-12-24 | [[Perf][LoRA] Avoid rebuilding the adapter registry for single-ID chec…](https://github.com/vllm-project/vllm/commit/7e83be08f8a027f7f3ada144ba403fb658e74424) | jiabaoTang |
+| 2026-12-24 | [[CI] Add a two-node NIXL P/D accuracy test over EFA (#76569)](https://github.com/vllm-project/vllm/commit/bc109b11445911c34c08dc0c7217038ad1f1a427) | Namita-aws |
+| 2026-12-24 | [[Rust Frontend][gRPC] Validate data URI media by its header, not a fu…](https://github.com/vllm-project/vllm/commit/599e2f60c195a6df73a0b71ede98e48d7d3f7ab5) | herotai214 |
+| 2026-12-24 | [[Bugfix][KV Offload] Report failed KVCR load submissions (#76790)](https://github.com/vllm-project/vllm/commit/2ba22bad379889f142745218111801ccd9e66cc2) | Viror-Huang |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

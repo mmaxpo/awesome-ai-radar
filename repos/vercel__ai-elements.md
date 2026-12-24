@@ -14,8 +14,6 @@
 | **Why it's worth a look** | shadcn/ui components for agent reasoning, tools and plans |
 | **Added** | 2026-11-14 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
@@ -26,7 +24,7 @@
 | 💻 **Languages** | TypeScript 88% · MDX 12% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `elements` `shadcn-ui` `vercel` |
-| 🕒 **Last activity** | 2026-12-16 (6d ago) |
+| 🕒 **Last activity** | 2026-12-16 (7d ago) |
 | 📅 **Created** | 2025-08-15 |
 | 📦 **Latest release** | [ai-elements@1.9.1](https://github.com/vercel/ai-elements/releases/tag/ai-elements%401.9.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |

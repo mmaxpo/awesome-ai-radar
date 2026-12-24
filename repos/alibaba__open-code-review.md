@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 60.2k |
+| ⭐ **Stars** | 60.6k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [303](https://github.com/alibaba/open-code-review/issues) |
+| 🐞 **Open issues + PRs** | [309](https://github.com/alibaba/open-code-review/issues) |
 | 💻 **Languages** | Go 70% · TypeScript 11% · JavaScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-05-18 |
 | 📦 **Latest release** | [v1.15.1](https://github.com/alibaba/open-code-review/releases/tag/v1.15.1) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.15.1](https://github.com/alibaba/open-code-review/releases/tag/v1.15.1)
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > **🚀 Features**
 > - feat(telemetry): honour OTEL_METRICS_EXPORTER=none (#2121)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.15.0](https://github.com/alibaba/open-code-review/releases/tag/v1.15.0)
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · 2d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(ci): run OCR reviews on Node 24 with Debian Trixie (#1563)
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.14.17](https://github.com/alibaba/open-code-review/releases/tag/v1.14.17)
-<sub>2026-12-21 · 2d ago</sub>
+<sub>2026-12-21 · 3d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(pages): restore homepage rendering and catch blank production builds (#2380)
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.14.16](https://github.com/alibaba/open-code-review/releases/tag/v1.14.16)
-<sub>2026-12-19 · 3d ago</sub>
+<sub>2026-12-19 · 4d ago</sub>
 
 > **🚀 Features**
 > - feat(agent): group review files using diff evidence and file relationships (#2316)
@@ -78,7 +78,7 @@
 > **Full Changelog**: https://github.com/alibaba/open-code-review/compare/v1.14.15...v1.14.16
 
 ### [v1.14.15](https://github.com/alibaba/open-code-review/releases/tag/v1.14.15)
-<sub>2026-12-17 · 5d ago</sub>
+<sub>2026-12-17 · 6d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(tool): coerce string-typed line arguments in file_read (#1900)
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [feat(llm): make SDK retry limit configurable (#1120)](https://github.com/alibaba/open-code-review/commit/f9f7e1143c04e687d55e067c9219589834907d80) | gorquan |
+| 2026-12-24 | [fix(ci): cancel outstanding checks when a PR is closed or merged (#2441)](https://github.com/alibaba/open-code-review/commit/49033af08d487c45ebbfeebf0566df84146e4b99) | lizhengfeng101 |
+| 2026-12-24 | [ci(build): limit cross-compilation to two parallel jobs (#2439)](https://github.com/alibaba/open-code-review/commit/c46e4de3d729b4ae30c4d49db3f8234fe34876bc) | lizhengfeng101 |
+| 2026-12-24 | [feat(llm): add Claude Opus 5.6 and Sonnet 5.6 to model suggestions (#…](https://github.com/alibaba/open-code-review/commit/b43abae4bd8be5fdf39858b191e3a17a6ec08a11) | Trainingcqy |
+| 2026-12-24 | [fix(ci): cancel OCR reviews when a PR is closed or merged (#2435)](https://github.com/alibaba/open-code-review/commit/647728e4db12ec7b74e60d0a04622d416e5c8024) | lizhengfeng101 |
+| 2026-12-24 | [test: scrub the host Git view environment before running unit tests (…](https://github.com/alibaba/open-code-review/commit/5fb92c9132a6f937630e866a61cb54597f76ac1c) | wzxsdf |
 | 2026-12-23 | [fix(scan): record the git branch in saved sessions (#2239)](https://github.com/alibaba/open-code-review/commit/a5f10efa1469f3e59fde8b6326e674a8eafb448c) | OUAO-FRANK |
 | 2026-12-23 | [perf(review): discourage unnecessary searches after the evidence chec…](https://github.com/alibaba/open-code-review/commit/a4057fb8d401866eeb54b7317802fcff27d78b5c) | lizhengfeng101 |
 | 2026-12-23 | [fix(scan): release the session after setup errors (#2238)](https://github.com/alibaba/open-code-review/commit/e4233f0b62d6431558215530eebea8d4f1f16a05) | OUAO-FRANK |
 | 2026-12-23 | [fix(ci): select Go jobs by path for Markdown and skill changes (#2418)](https://github.com/alibaba/open-code-review/commit/873bf21a776122a541f01a6cd0df4156225b99f0) | lizhengfeng101 |
-| 2026-12-23 | [docs(benchmark): disclose judge models and settings by AACR-Bench edi…](https://github.com/alibaba/open-code-review/commit/0b47afac16f34fa70618dcedde39d0a92c4f1557) | lizhengfeng101 |
-| 2026-12-23 | [docs(skill): add GitHub PR range-mode steps to open-code-review-deleg…](https://github.com/alibaba/open-code-review/commit/6cce52f5a2905cf697864aef80c86d2c0986faf9) | iannini25 |
-| 2026-12-23 | [fix(skill): report OCR_HOME PR refusal instead of redirecting to ocr …](https://github.com/alibaba/open-code-review/commit/9407844d4702e035f59ae0d53e9cb9373cdbbe4f) | LuckVd |
-| 2026-12-23 | [fix(review): make --max-tools a cap instead of a floor (#1687)](https://github.com/alibaba/open-code-review/commit/36bd495610f2a196188eea45d58379fecfb32025) | abhisheksharma2411 |
-| 2026-12-23 | [feat(telemetry): honour OTEL_METRICS_EXPORTER=none (#2121)](https://github.com/alibaba/open-code-review/commit/255ba08a5091323da534191758cea8881d8a4dc5) | Moep90 |
-| 2026-12-22 | [perf(review): reassess evidence after three code search rounds (#2398)](https://github.com/alibaba/open-code-review/commit/b4f617a60f22ba6f158e41b7a3884681cac18ce0) | lizhengfeng101 |
 
 [See all commits ↗](https://github.com/alibaba/open-code-review/commits)
 

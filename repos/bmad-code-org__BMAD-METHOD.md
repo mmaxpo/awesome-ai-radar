@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 57.2k |
+| ⭐ **Stars** | 57.3k |
 | 🍴 **Forks** | 6.3k |
-| 🐞 **Open issues + PRs** | [37](https://github.com/bmad-code-org/BMAD-METHOD/issues) |
+| 🐞 **Open issues + PRs** | [36](https://github.com/bmad-code-org/BMAD-METHOD/issues) |
 | 💻 **Languages** | Python 93% · JavaScript 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agile` `ai` `context-engineering` `spec-driven-development` `sdlc` |
@@ -30,12 +30,12 @@
 | 📅 **Created** | 2025-04-13 |
 | 📦 **Latest release** | [v7.3.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.3.0) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 63.3 MB |
+| 💾 **Size** | 63.4 MB |
 
 ## 📦 Recent releases
 
 ### [v7.3.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.3.0) — BMad Method v7.3.0 · Amelia Forges Her Destiny
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > ![Amelia Forges Her Destiny, BMad 7.3 comic cover. Amelia hammers glowing code on an anvil as reviewers cheer and an owl stamps a green check.](https://github.com/bmad-code-org/BMAD-METHOD/releases/download/v7.3.0/BMad-7.3-02-Comic.png)
 > **🛠️ Meet the new Amelia. Build, debug, test and review with one developer agent.**
@@ -46,7 +46,7 @@
 > …
 
 ### [v7.2.1](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.2.1) — BMad Method v7.2.1
-<sub>2026-12-07 · 16d ago</sub>
+<sub>2026-12-07 · 17d ago</sub>
 
 > **🔧 Update BMad while another session is working**
 > Setup now refreshes the scripts and configuration it owns in place. If another session writes to memory, a rendered skill or a state file during the update, that work stays in the project.
@@ -57,7 +57,7 @@
 > …
 
 ### [v7.2.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.2.0) — BMad Method v7.2.0 · Mission: Traceable
-<sub>2026-12-04 · 19d ago</sub>
+<sub>2026-12-04 · 20d ago</sub>
 
 > ![Mission: Traceable, BMad 7.2 comic cover. A team connects requirements, tickets, code and a final checkmark, with an owl watching.](https://github.com/bmad-code-org/BMAD-METHOD/releases/download/v7.2.0/BMad-7.2-03-Comic.png)
 > **🔎 Follow a requirement from the product spec to the code review**
@@ -68,7 +68,7 @@
 > …
 
 ### [v7.1.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.1.0) — BMad Method v7.1.0 · License to Configure
-<sub>2026-11-30 · 23d ago</sub>
+<sub>2026-11-30 · 24d ago</sub>
 
 > ![License to Configure, BMad 7.1 comic cover. A spy team and owl uncover a vault full of customizable tools.](https://github.com/bmad-code-org/BMAD-METHOD/releases/download/v7.1.0/BMad-7.1-03-Comic.png)
 > **🌳 One setup for your Git worktrees, shared rules across repositories**
@@ -79,7 +79,7 @@
 > …
 
 ### [v7.0.1](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.0.1) — BMad Method v7.0.1
-<sub>2026-11-30 · 23d ago</sub>
+<sub>2026-11-30 · 24d ago</sub>
 
 > **🛠️ A migration fix for early specs and clearer installation instructions**
 > If you tried the pre-release spec folders, some requirements may be plain lines without a list marker. BMad now counts those lines and keeps their original capability references when it moves the spec into a ticket.

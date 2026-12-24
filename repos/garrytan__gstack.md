@@ -20,22 +20,44 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 145.5k |
+| ⭐ **Stars** | 145.6k |
 | 🍴 **Forks** | 21.5k |
-| 🐞 **Open issues + PRs** | [75](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [77](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 2% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.113.3.0](https://github.com/garrytan/gstack/releases/tag/v1.113.3.0) — 2026-12-22 |
+| 📦 **Latest release** | [v1.114.1.0](https://github.com/garrytan/gstack/releases/tag/v1.114.1.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 344.5 MB |
+| 💾 **Size** | 342.4 MB |
 
 ## 📦 Recent releases
 
+### [v1.114.1.0](https://github.com/garrytan/gstack/releases/tag/v1.114.1.0) — gstack v1.114.1.0
+<sub>2026-12-24 · today</sub>
+
+> **gstack 1.114.1.0**
+> **Includes a security fix. Please update.** Run `/gstack-upgrade`.
+> **Before you update**
+> - **Windows:** run `./setup` again after updating. The copies gstack makes for Codex and other tools now include the packages their commands need. We tested the install, not a full Claude Code or Codex session. ([#5811](https://github.com/garrytan/gstack/pull/5811))
+> - **Your own gstack install now always wins over a copy kept inside a project.** If your team keeps gstack in a project, versions can now differ between teammates; `/gstack-upgrade` gets everyone on the latest. People without their own install still use the project's copy. ([#5819](https://github.com/garrytan/gstack/pull/5819))
+> - **`browse` opens only browser profiles gstack made on this machine.** If a project already holds another one, gstack renames it, starts a new one and says where the old one is. After moving a project, or if you use `BROWSE_EXTENSIONS_DIR`, this happens once per project; the message says how to get your logins back. ([#5834](https://github.com/garrytan/gstack/pull/5834), [#5841](https://github.com/garrytan/gstack/pull/5841))
+> …
+
+### [v1.114.0.0](https://github.com/garrytan/gstack/releases/tag/v1.114.0.0) — gstack v1.114.0.0
+<sub>2026-12-23 · today</sub>
+
+> **gstack 1.114.0.0**
+> **Includes a security fix. Please update.** Run `/gstack-upgrade`.
+> gstack now needs far fewer model reviews, and no review stops because of how many rounds have run.
+> **Before you update**
+> - **Bun:** 1.4.2 is still the oldest supported version, and `./setup` refuses anything below 1.3.3. On Bun 1.4.2 or older you'll see one harmless extra line when gstack starts. `bun upgrade` removes it.
+> - **Windows:** we tested the install, the core skills starting and the security fix, but not a full Claude Code or Codex session. Please update anyway.
+> …
+
 ### [v1.113.3.0](https://github.com/garrytan/gstack/releases/tag/v1.113.3.0) — gstack v1.113.3.0
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > **gstack v1.113.3.0**
 > **This is a partial fix.** gstack now refuses to land in several cases where a serious review finding was still open; more changes to these checks will follow.
@@ -46,7 +68,7 @@
 > …
 
 ### [v1.113.1.0](https://github.com/garrytan/gstack/releases/tag/v1.113.1.0) — gstack v1.113.1.0
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > **gstack v1.113.1.0 (regression release)**
 > **Regression release:** `#5613: worked in v1.99.4.0: bin/gstack-settings-hook inline bun -e argv exceeded Windows 32KB CreateProcess limit, breaking ./setup hook registration` (verified: #5613 carries the regression label and commit 5f8995cc2232 references it; v1.99.4.0 (81fb9008351d) is an earlier stable release). Every version since the previous release ships with it.
@@ -57,7 +79,7 @@
 > …
 
 ### [v1.113.0.0](https://github.com/garrytan/gstack/releases/tag/v1.113.0.0) — gstack v1.113.0.0
-<sub>2026-12-18 · 5d ago</sub>
+<sub>2026-12-18 · 6d ago</sub>
 
 > **gstack v1.113.0.0**
 > **What's new**
@@ -67,42 +89,20 @@
 > - Verified-evidence conflict resolution, coverage honesty & "What Actually Changed": Added N-seat union-find reconciliation where verified evidence outweighs unverified disagreement, strongest-dissent preservation, explicit degraded/roster-capped/offline/disabled coverage warnings (zero silent fake panels), and a "What Actually Changed" summary in `gate.json`, `review-record.md`, and owner/captain briefs. ([#5539](https://github.com/garrytan/gstack/pull/5539))
 > …
 
-### [v1.112.1.0](https://github.com/garrytan/gstack/releases/tag/v1.112.1.0) — gstack v1.112.1.0
-<sub>2026-12-17 · 6d ago</sub>
-
-> **gstack v1.112.1.0 (regression release)**
-> **Regression release:** `#5540: worked in v1.111.7.0: actionlint workflow passed before Docker Hub anonymous rate-limit exit 125 broke CI; pinned GitHub Release binary restores CI` (verified: #5540 carries the `regression` label and commit `dd73a71ae594` references it; `v1.111.7.0` is an earlier stable release). Every change landed since `v1.112.0.0` ships with this release.
-> **What's new**
-> - **Evidence-gated convergence review continuation default-ON ([#5499](https://github.com/garrytan/gstack/pull/5499)):** `bin/gstack-review-plan` and `bin/gstack-review-dispatch` now continue review rounds automatically past two rounds whenever immutable review logs prove unique root causes and severity are genuinely falling, with zero round-count stops or round-count approvals, fail-closed stops on churn/regressions/reopenings/scope drift/missing evidence/budget limits, v2 shadow telemetry, and instant reversible opt-out via `GSTACK_REVIEW_CAP_MODE=fixed2`, `GSTACK_REVIEW_CONVERGENCE_PILOT=0`, `GSTACK_CONVERGENCE_DISABLED=1`, `GSTACK_REVIEW_CONVERGENCE_ROLLBACK=1`, or `gstack-config set review_cap_mode fixed2`.
-> - **Unified convergence stop permanence and edge-case hardening ([#5537](https://github.com/garrytan/gstack/pull/5537)):** Aligned stop-permanence classification across local, hosted, bridge, and shadow paths so attempt-scoped stops and legacy two-round cap refusals stay retryable on corrected commits while explicit human stops and permanent convergence stops remain locked; fixed active review timing, pre-upgrade review log compatibility, and first-time panel-expansion trend comparisons without masking real blockers.
-> - **Speculative merge-planner primitives and allowlisted result codes ([#5518](https://github.com/garrytan/gstack/pull/5518), [#5514](https://github.com/garrytan/gstack/pull/5514)):** Added pure speculative merge-planner primitive modules with Git wildmatch parity, fail-closed safety latches, and unpooled compute attribution, plus structured merge-planner result codes, error envelopes, and closed zero-echo allowlist redaction backed by `lib/redact-engine.ts`.
-> …
-
-### [v1.112.0.0](https://github.com/garrytan/gstack/releases/tag/v1.112.0.0) — gstack v1.112.0.0
-<sub>2026-12-16 · 7d ago</sub>
-
-> **gstack v1.112.0.0**
-> **What's new**
-> - **Optional `/merge-queue` skill:** Added the read-only `/merge-queue` skill to the release pack for paginated pull-request readiness inventory, dry-run drain previews, and handoff-to-landing wait-time retrospectives. ([#5453](https://github.com/garrytan/gstack/pull/5453))
-> - **Review-convergence shadow evaluator:** Added a pure deterministic review-convergence evaluator with 30-vector parity tests and unconditional fail-open read-only shadow telemetry in `gstack-review-dispatch` (strictly observational with explicit observation-completeness tracking; zero changes to existing review gate decisions). ([#5481](https://github.com/garrytan/gstack/pull/5481))
-> - **`/autoplan` under restrictive `umask 0077`:** Accept owner-readable read-only methodology and snapshot artifacts (`0400`/`0440`/`0404`/`0444`) instead of requiring exact `0444`, while still rejecting writable, executable, special-bit, unreadable, or symlinked files. ([#5476](https://github.com/garrytan/gstack/pull/5476))
-> - **Ship docs audits standalone markers:** Accept optional matching single backticks around standalone `SESSION_KIND: spawned` lines, clarify the Step 14.5 audit prompt, and print the truthful `2/2` retry-cap hint when broad attempts are exhausted. ([#5479](https://github.com/garrytan/gstack/pull/5479))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [/autoplan's instructions no longer limit review to two rounds (#5794)](https://github.com/garrytan/gstack/commit/3f81f414b70fa3b7937c56b096e81f37b30d0139) | garrytan |
-| 2026-12-23 | [Use current models for evals and keep scores from different judges se…](https://github.com/garrytan/gstack/commit/bc08421d88ec3893fe40090d989327ce57ca2709) | garrytan |
-| 2026-12-23 | [/autoplan, /review and /office-hours no longer stop after a set numbe…](https://github.com/garrytan/gstack/commit/1baa1ea26c48afbbd44f41b061c48cc3ffe61e69) | garrytan |
-| 2026-12-23 | [Warn about missing or failed smoke and noise checks in eval results (…](https://github.com/garrytan/gstack/commit/96a8f60aa992e3bce4ab69cded894efbbf8ea3d5) | garrytan |
-| 2026-12-23 | [Let a user's own text reach the model they set up (#5786)](https://github.com/garrytan/gstack/commit/2ce2af86e0f045880760a14f8cae9a1e58fd19a0) | garrytan |
-| 2026-12-23 | [Start no code reviewer for a change that can be undone (#5779)](https://github.com/garrytan/gstack/commit/7f581a611bebb602b9324a06541b4446f345336c) | garrytan |
-| 2026-12-23 | [Update the skill size table at each release, not in every pull reques…](https://github.com/garrytan/gstack/commit/57c99f1c7f9f9270d50cf4a67777bfa6a45fb06f) | garrytan |
-| 2026-12-23 | [Code reviews no longer stop after a set number of rounds (#5784)](https://github.com/garrytan/gstack/commit/25e779279fec5e2fde3f5f09e4b16fba3cc0de87) | garrytan |
-| 2026-12-23 | [Never release a withdrawn stable version again (#5783)](https://github.com/garrytan/gstack/commit/1496096ee3b02e0abe47876143027b8786fccdc5) | garrytan |
-| 2026-12-23 | [Keep damaged taste profile aside instead of overwriting it (#5776)](https://github.com/garrytan/gstack/commit/55329b19c21d495891afc4b97e7c6979d61cf2f3) | garrytan |
+| 2026-12-24 | [Refuse to push a key that was committed and then deleted (#5854)](https://github.com/garrytan/gstack/commit/149f57294bc0e7f7f0efbcbb49c72b40f3a10afe) | garrytan |
+| 2026-12-24 | [Fix the stable rollback steps for the rule that protects stable (#5833)](https://github.com/garrytan/gstack/commit/225af3000430af6e11444301a2f7144c9fbe424b) | garrytan |
+| 2026-12-24 | [Remove two gstack features nobody could use (#5832)](https://github.com/garrytan/gstack/commit/24786b799f98cb423106be77a46902520923561c) | garrytan |
+| 2026-12-24 | [v1.114.1.0 release (#5845)](https://github.com/garrytan/gstack/commit/776333f4c14db6332e00257129283d2199e36df2) | garrytan |
+| 2026-12-24 | [Load /gstack-ship's test-framework setup only in projects without tes…](https://github.com/garrytan/gstack/commit/9d2e57e00205da8968c356455fa527e5e4f560ef) | garrytan |
+| 2026-12-24 | [Start both reviewers together in /gstack-ship, without waiting for CI…](https://github.com/garrytan/gstack/commit/ef6a47c1b1b2647dcd4738e2fc4f5af6b99d139e) | garrytan |
+| 2026-12-24 | [Find each package's own install when checking generated files, and wa…](https://github.com/garrytan/gstack/commit/2e491bad5b77f3015cdd3594cc355c8aced8fa54) | garrytan |
+| 2026-12-24 | [Make /qa and /qa-only faster and cheaper with one short page of instr…](https://github.com/garrytan/gstack/commit/a9865465b4a086c556653799ea419e81f823e62d) | garrytan |
+| 2026-12-24 | [Let two projects start a browser at once after gstack left a lock beh…](https://github.com/garrytan/gstack/commit/b8a3d96e0458eba4a09f76df3863d0abd775672b) | garrytan |
+| 2026-12-24 | [Keep earlier pages and other files when /design-html writes (#5838)](https://github.com/garrytan/gstack/commit/c837a307f2cedc3f28b20bc599ac2c180a6e4be3) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

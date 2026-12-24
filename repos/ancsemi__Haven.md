@@ -22,21 +22,43 @@
 |---|---|
 | ⭐ **Stars** | 1.3k |
 | 🍴 **Forks** | 137 |
-| 🐞 **Open issues + PRs** | [19](https://github.com/ancsemi/Haven/issues) |
+| 🐞 **Open issues + PRs** | [13](https://github.com/ancsemi/Haven/issues) |
 | 💻 **Languages** | JavaScript 82% · HTML 9% · CSS 8% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-02-11 |
-| 📦 **Latest release** | [v4.32.1](https://github.com/ancsemi/Haven/releases/tag/v4.32.1) — 2026-12-22 |
+| 📦 **Latest release** | [v4.33.0](https://github.com/ancsemi/Haven/releases/tag/v4.33.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 25.8 MB |
+| 💾 **Size** | 25.9 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
+### [v4.34.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.34.0-beta.1) — Haven 4.34.0-beta.1 _(pre-release)_
+<sub>2026-12-24 · today</sub>
+
+> Early access build. It has everything in 4.33.0, plus:
+> **Added**
+> - Co-hosted forum posts (#6042). In a post's Edit window its author can pick up to 10 members of the channel as co-hosts, who can then change the text, title and tags. The open topic shows when it was last edited and by whom, and a co-host's name appears on the post once they have edited it. Closing, deleting and the NSFW mark stay with the author and the moderators, a co-host can step down from the post's right-click menu, and two people editing at once are told instead of one overwriting the other.
+> - Sign in again after time away: an admin setting (Settings > Admin > Security) that makes a device sign in again once it has been disconnected from the server for longer than 1, 4 or 12 hours, or 1, 3 or 7 days. Each device is counted on its own, so a lost phone is signed out even while the same account stays online somewhere else, and checking over the web API never counts as being online. Off by default.
+> - Right-click a server icon in the server bar for Remove server. The red x in the corner of a server icon now appears only after the pointer has rested on the icon for half a second, so switching servers no longer removes one by accident.
+> - Muting and unmuting your microphone can play a sound of your choice, at its own volume (Settings > Sounds: Mic Muted, Mic Unmuted, Mute Cue Vol). Two new built-in sounds, Beep and Click, are easier to hear over a game, and uploaded sounds work too. Nothing changes until you pick (thanks SerChiz).
+> …
+
+### [v4.33.0](https://github.com/ancsemi/Haven/releases/tag/v4.33.0) — Haven 4.33.0
+<sub>2026-12-24 · today</sub>
+
+> Updating is recommended for everyone: this release includes the security fixes from 4.32.1.
+> If you run bots: in DMs and group chats a bot now has to send its messages encrypted. A bot that still sends plain text there gets an error that says what to change. Bots in channels are not affected.
+> This release collects everything from the 4.33.0 early access builds up to beta 3, plus fixes found since.
+> **Added**
+> - Manage channels: one window for moving, tagging and ordering channels. Tick as many channels as you like (Shift+click ticks a range), then move them under another channel or to the top level, give them a tag or remove it, and move them up or down. Nothing changes for anyone until you press Save, and then it all saves at once. Open it from a channel's ⋯ menu or the 📋 button above the channel list; its Sorting button opens the sorting options.
+> - Read receipts (#5995). In a DM, Sent, Delivered and Seen show under your last message, with the time it was seen. In channels and group chats, right-click your own message and pick Seen by to list who has read it and when. Both are off until you turn them on in Settings > Chat (Read receipts in DMs and group chats, Read receipts in channels): a DM shows them only when both people have the switch on, and Seen by lists only people who turned it on. Turning a switch off removes you from the lists straight away, and nothing about when you read is kept while it is off.
+> …
+
 ### [v4.33.0-beta.4](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.4) — Haven 4.33.0-beta.4 _(pre-release)_
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image. It has the same security fixes as 4.32.1, so please update.
 > Changes since 4.33.0-beta.3:
@@ -47,7 +69,7 @@
 > …
 
 ### [v4.32.1](https://github.com/ancsemi/Haven/releases/tag/v4.32.1) — Haven 4.32.1
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > A security update for every Haven server. Please update when you can.
 > - A round of security fixes across the server, from a full review of the code: game scores, message handling, moderation, roles, sign-in, bots and profiles all got stricter checks.
@@ -56,7 +78,7 @@
 > Nothing needs changing in your settings, and there are no new features in this one. Servers on early access get the same fixes in 4.33.0-beta.4.
 
 ### [v4.33.0-beta.3](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.3) — Haven 4.33.0-beta.3 _(pre-release)_
-<sub>2026-12-15 · 8d ago</sub>
+<sub>2026-12-15 · 9d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.33.0-beta.2:
@@ -66,42 +88,20 @@
 > - The RGB theme costs less and stops while Haven is in the background. It changed every color about 18 times a second whether or not anyone was looking, about a fifth of a processor core even with another window in front. It now changes about six times a second, which still looks like a smooth cycle, and holds its colors while another window has the keyboard.
 > …
 
-### [v4.33.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.2) — Haven 4.33.0-beta.2 _(pre-release)_
-<sub>2026-12-15 · 8d ago</sub>
-
-> This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
-> Changes since 4.33.0-beta.1:
-> **Added**
-> - Manage channels: one window for moving, tagging and ordering channels. Tick as many channels as you like (Shift+click ticks a range), then move them under another channel or to the top level, give them a tag or remove it, and move them up or down. Nothing changes for anyone until you press Save, and then it all saves at once. Open it from a channel's ⋯ menu or the 📋 button above the channel list; its Sorting button opens the sorting options.
-> - Read receipts (#5995). In a DM, Sent, Delivered and Seen show under your last message, with the time it was seen. In channels and group chats, right-click your own message and pick Seen by to list who has read it and when. Both are off until you turn them on in Settings > Chat (Read receipts in DMs and group chats, Read receipts in channels): a DM shows them only when both people have the switch on, and Seen by lists only people who turned it on. Turning a switch off removes you from the lists straight away, and nothing about when you read is kept while it is off.
-> - Bots get radio buttons, and can put a button, dropdown or radio in an embed's text. A radio (`"type": "radio"`) is one pick out of 2 to 25 drawn as a row of tabs rather than a list, so every choice is on show; it goes in an action row like a dropdown, and answers like a dropdown that takes exactly one value, so a bot that reads dropdowns needs no new code. A button, dropdown or radio listed in an embed's `widgets` and placed with `{{custom_id}}` sits on the line with the text instead of under the message, drawn small enough to read as part of the sentence, alongside the slider, toggle, countdown and progress bar that were already there. See "Embeds, Buttons and Dropdowns" in GUIDE.md.
-> …
-
-### [v4.33.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.1) — Haven 4.33.0-beta.1 _(pre-release)_
-<sub>2026-12-09 · 14d ago</sub>
-
-> This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
-> Changes since 4.32.0:
-> **Added**
-> - Settings pages list their sections in the menu. Picking a page such as Safety or People & roles opens a short list under it (Moderation, Security, Auto-Mod, Mod Mode); clicking one jumps to it, and the list marks the section you are reading. On a phone the list is a second row under the pages.
-> - Settings > Debug has a "Software drawing on Linux" switch for Haven Desktop on Linux (#5721): it draws the window without the graphics card while staying on native Wayland, to try if the window flickers and you would rather not use X11 mode. Off by default, uses more processor, and needs the next Haven Desktop version.
-> - Profile cards show a collapsed "Previously Known As" section with a member's last five display names, so someone who renames stays recognizable. A name a moderator replaced is not listed, and neither is one that matches the blocked names list (thanks Amnibro, #5974).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [Expect a refusal for broken sound settings on PostgreSQL](https://github.com/ancsemi/Haven/commit/bb59adddf55b95e353414c08619164f98e2d06a6) | ancsemi |
-| 2026-12-22 | [Website: Haven Desktop 1.10.1](https://github.com/ancsemi/Haven/commit/955593f6ac8a93fc5bc635e9739e520d22d996bf) | ancsemi |
-| 2026-12-22 | [Website: Haven 4.32.1](https://github.com/ancsemi/Haven/commit/172d9fe6b21b86c894e5a7d2dcc6018565c7f035) | ancsemi |
-| 2026-12-22 | [Release 4.33.0-beta.4](https://github.com/ancsemi/Haven/commit/68eb3066b2342af82dcf650fa6e1ee47b730023c) | ancsemi |
-| 2026-12-22 | [Reconnect after a password change made on this page](https://github.com/ancsemi/Haven/commit/36cc859cc9de19b059adf33c913e9687b0c473ce) | ancsemi |
-| 2026-12-22 | [Let the key backup be saved again right after a password change](https://github.com/ancsemi/Haven/commit/6964547623c03f9e4a7189d7a47556209e0f638a) | ancsemi |
-| 2026-12-22 | [Changelog: security fixes](https://github.com/ancsemi/Haven/commit/d1af35368e01ecf8dd1a122b4184b6c35360b4dd) | ancsemi |
-| 2026-12-22 | [Test the server rules against a running server](https://github.com/ancsemi/Haven/commit/27e3bc50cc70e654f97a1431adbe28e9e7f210a3) | ancsemi |
-| 2026-12-22 | [Escape a few more values in the client and drop leftover files](https://github.com/ancsemi/Haven/commit/ebc6cffc8e2992df9b78971e826a2a6a2061eecb) | ancsemi |
-| 2026-12-22 | [Tighten profile, key and upload checks](https://github.com/ancsemi/Haven/commit/d6ca75a68d063eaa3540c9e71a5bf6c53b1ecc67) | ancsemi |
+| 2026-12-24 | [Release 4.34.0-beta.1](https://github.com/ancsemi/Haven/commit/47a3e296e322390912fa72f01897f1f6e5658d58) | ancsemi |
+| 2026-12-24 | [Co-hosted forum posts, with last edited time and name (#6042)](https://github.com/ancsemi/Haven/commit/a1938ccf5b76365cda670f73d7ee552ff891c969) | ancsemi |
+| 2026-12-24 | [Share channel setting and admin list handlers across backends (#6041)](https://github.com/ancsemi/Haven/commit/0a2adda10b8b40f7bb8ba2b58117918cc2a25dbc) | envention-steve |
+| 2026-12-24 | [Share profile, preference and encryption key handlers across backends…](https://github.com/ancsemi/Haven/commit/ca3a45b7798e502f7f6347e4c2ae67ef0411e6ec) | envention-steve |
+| 2026-12-24 | [Website and changelog: Haven 4.33.0](https://github.com/ancsemi/Haven/commit/9aad807b68ba5073ca92d1d317c9bc95efe6ae44) | ancsemi |
+| 2026-12-24 | [Update axios to 1.23.0 (used by the tunnel library)](https://github.com/ancsemi/Haven/commit/ec1dcc709ba6f46e0017a759af4c0435d0999b25) | ancsemi |
+| 2026-12-24 | [Give the single sign-on test its own port](https://github.com/ancsemi/Haven/commit/ce9e5b30384f7be142644d25807a0a673506d61e) | ancsemi |
+| 2026-12-24 | [Refresh cache tags for the review fixes](https://github.com/ancsemi/Haven/commit/b88f3cd18eae3d7e1f263a598e9a383e33421dbe) | ancsemi |
+| 2026-12-24 | [Do not warn about the normal push setup at every start](https://github.com/ancsemi/Haven/commit/99ba1ef62d209ecfc1bb8382668e9a48dcfbd80a) | ancsemi |
+| 2026-12-24 | [Test the fixes from the 4.33.0 review](https://github.com/ancsemi/Haven/commit/3a109c686c23ef4b08b808a0d39d700a2d43d2c9) | ancsemi |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

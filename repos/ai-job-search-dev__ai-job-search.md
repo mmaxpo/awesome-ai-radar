@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 76.9k |
+| ⭐ **Stars** | 77.0k |
 | 🍴 **Forks** | 24.2k |
 | 🐞 **Open issues + PRs** | [13](https://github.com/ai-job-search-dev/ai-job-search/issues) |
 | 💻 **Languages** | Python 99% · TeX 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `ai-agents` `career` `claude-code` `cover-letter` `cv` `interview-preparation` `job-application` `job-hunting` `job-search` `latex` `resume` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-03-18 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.4.0) — 2026-12-21 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 6.4 MB |
+| 💾 **Size** | 6.5 MB |
 
 ## 📦 Recent releases
 
 ### [v2.4.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.4.0)
-<sub>2026-12-21 · 2d ago</sub>
+<sub>2026-12-21 · 3d ago</sub>
 
 > **What's Changed**
 > * fix(scrape): key a hit with no company field as an unnamed employer instead of crashing the batch by @Sujay1709 in https://github.com/ai-job-search-dev/ai-job-search/pull/943
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.3.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.3.0)
-<sub>2026-12-14 · 9d ago</sub>
+<sub>2026-12-14 · 10d ago</sub>
 
 > **What's Changed**
 > * fix(cv-template): keep CV bullets as text in the PDF text layer by @anatolykoptev in https://github.com/ai-job-search-dev/ai-job-search/pull/875
@@ -57,7 +57,7 @@
 > …
 
 ### [v2.2.1](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.1)
-<sub>2026-12-07 · 16d ago</sub>
+<sub>2026-12-07 · 17d ago</sub>
 
 > **What's Changed**
 > * fix(security-guards): refuse a fork-local negation that re-includes a required personal-data rule under another spelling by @MadsLorentzen in https://github.com/ai-job-search-dev/ai-job-search/pull/910
@@ -68,7 +68,7 @@
 > …
 
 ### [v2.2.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.0)
-<sub>2026-11-30 · 23d ago</sub>
+<sub>2026-11-30 · 24d ago</sub>
 
 > **What's Changed**
 > * feat(html-report): render the dashboard from a script instead of hand-written HTML by @loxator in https://github.com/ai-job-search-dev/ai-job-search/pull/796
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [fix(posting-guard): hide content-visibility:hidden, filter:opacity(0)…](https://github.com/ai-job-search-dev/ai-job-search/commit/64facc92b78e540e4dc522cad3baadb41354cb26) | rajultandi |
 | 2026-12-23 | [docs(apply): record the posting's language without assuming Danish or…](https://github.com/ai-job-search-dev/ai-job-search/commit/4ca04e795782d4a100326bf2fc0d74156353304b) | MadsLorentzen |
 | 2026-12-22 | [build: lock Python dependencies with pyproject.toml and uv.lock (#988)](https://github.com/ai-job-search-dev/ai-job-search/commit/71c9b983e764193a9d494c739325c929eae90629) | jakob1379 |
 | 2026-12-22 | [ci: set job timeouts and make two shell checks pipefail-safe (#987)](https://github.com/ai-job-search-dev/ai-job-search/commit/8cda66452a4361113030382d4630661952f407e1) | jakob1379 |
@@ -102,7 +103,6 @@
 | 2026-12-20 | [feat: add /story and a Stories discussion form so hired users can sha…](https://github.com/ai-job-search-dev/ai-job-search/commit/54c0e22350adba0f9a3638ebcc398650903d7258) | MadsLorentzen |
 | 2026-12-18 | [chore(ci): update all actions and use lockfile (#967)](https://github.com/ai-job-search-dev/ai-job-search/commit/0e0d06556d93e8499ba744c3ce6f08f9329973a4) | lucacome |
 | 2026-12-16 | [docs(cv): make the section rules match the 2-page budget (#955)](https://github.com/ai-job-search-dev/ai-job-search/commit/babd3443e7f6b109d621108dfda1016cc595c089) | Sujay1709 |
-| 2026-12-16 | [docs(cover-letter): use Dear Hiring Manager when the reader is unknow…](https://github.com/ai-job-search-dev/ai-job-search/commit/f7999ee780bfd970ddf65798b01f940d81f38538) | Sujay1709 |
 
 [See all commits ↗](https://github.com/ai-job-search-dev/ai-job-search/commits)
 

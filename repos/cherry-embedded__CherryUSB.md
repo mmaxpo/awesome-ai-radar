@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 2.1k |
 | 🍴 **Forks** | 471 |
-| 🐞 **Open issues + PRs** | [6](https://github.com/cherry-embedded/CherryUSB/issues) |
+| 🐞 **Open issues + PRs** | [7](https://github.com/cherry-embedded/CherryUSB/issues) |
 | 💻 **Languages** | C 97% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `usb-host` `usb-device` `usb` `cdc` `hid` `uvc` `uac` `dfu` `ehci` `hub` `rndis` `musb` `dwc2` `xhci` `cherryusb` `cdns2` `cdns3` `ohci` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2021-07-10 |
 | 📦 **Latest release** | [v1.6.1](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.6.1) — 2026-04-27 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.6.1](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.6.1) — CherryUSB v1.6.1
-<sub>2026-04-27 · 7mo ago</sub>
+<sub>2026-04-27 · 8mo ago</sub>
 
 > **Hi, there, this version is a freeze version, the next release time we planned is 2026-12-31, thank you for supporting cherryusb!**
 > **Common**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.0](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.6.0) — CherryUSB v1.6.0
-<sub>2026-01-27 · 10mo ago</sub>
+<sub>2026-01-27 · 11mo ago</sub>
 
 > **Common**
 > - update(demo): remove all old desc api
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [update(ci): put lwip bss into psram](https://github.com/cherry-embedded/CherryUSB/commit/b6076abe8b1ebd38416ceed27b30d9533f870970) | sakumisu |
+| 2026-12-23 | [chore(scons): build usb_host demo always](https://github.com/cherry-embedded/CherryUSB/commit/4d11c1c9a21dd6d327203a26d82ca72e7a180a6e) | sakumisu |
+| 2026-12-23 | [chore: make all clang-tidy warnings and misra mandatory rules to error](https://github.com/cherry-embedded/CherryUSB/commit/d1adac20ba999ac3b26e2a3fa3ed8d67f1e46ac0) | sakumisu |
+| 2026-12-23 | [update(port): update port reg](https://github.com/cherry-embedded/CherryUSB/commit/2ba02597306ccef9055dc4d7a6e8e7c6820f5e89) | sakumisu |
 | 2026-12-22 | [style: fix code warnings by clang-tidy](https://github.com/cherry-embedded/CherryUSB/commit/eea18eb2c7579bf6c1884487f2333cfdd4321912) | sakumisu |
 | 2026-12-21 | [fix(osal): fix some api implementation](https://github.com/cherry-embedded/CherryUSB/commit/459e9544b08076e03216b399aaa99997ab780d67) | sakumisu |
 | 2026-12-21 | [update: fix assert warnings in cppcheck](https://github.com/cherry-embedded/CherryUSB/commit/428ebc8569537ea590e198ca603b58d7288b059c) | sakumisu |
 | 2026-12-21 | [docs: update rst & md](https://github.com/cherry-embedded/CherryUSB/commit/7f018350cec96a6c05ee3709d3d4f2c8e154e832) | sakumisu |
 | 2026-12-20 | [chore(scons): update from rtt master](https://github.com/cherry-embedded/CherryUSB/commit/954d23c261c16eecdb43c258aa18e6caddc252cc) | sakumisu |
 | 2026-12-20 | [docs: update port rst](https://github.com/cherry-embedded/CherryUSB/commit/996e05782c9d0dcbe9b4c0981df28370d0a8e878) | sakumisu |
-| 2026-12-20 | [feat(ci): add lwip test for phytium](https://github.com/cherry-embedded/CherryUSB/commit/64c969166c9747219df514c6431f643fc6c434ef) | sakumisu |
-| 2026-12-20 | [update(port/dwc2): assert if dwc2 reset timeout because of phy incorr…](https://github.com/cherry-embedded/CherryUSB/commit/a46a265e5113cad3117eb141c16fb222154da7a3) | sakumisu |
-| 2026-12-20 | [update(port): always check align 4 for dwc2 and musb](https://github.com/cherry-embedded/CherryUSB/commit/345ea3134535d55f97731513704d48a3cf297756) | sakumisu |
-| 2026-12-20 | [feat(port/musb): support dma mode for standard musb ip, get epinfo,ra…](https://github.com/cherry-embedded/CherryUSB/commit/76b44cd364596553ef5564c644e157e47dd96423) | sakumisu |
 
 [See all commits ↗](https://github.com/cherry-embedded/CherryUSB/commits)
 

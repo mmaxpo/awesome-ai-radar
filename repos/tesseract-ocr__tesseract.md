@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 78.1k |
 | 🍴 **Forks** | 11.0k |
-| 🐞 **Open issues + PRs** | [503](https://github.com/tesseract-ocr/tesseract/issues) |
+| 🐞 **Open issues + PRs** | [508](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 95% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
-| 🕒 **Last activity** | 2026-12-21 (yesterday) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2014-08-12 |
 | 📦 **Latest release** | [5.5.6](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [5.5.6](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6)
-<sub>2026-12-19 · 3d ago</sub>
+<sub>2026-12-19 · 4d ago</sub>
 
 > **What's Changed**
 > This release fixes many crashes, memory errors, endless loops and long run times with crafted images, model files or parameter values. Most of them were found by a security scan and by OSS-Fuzz. All users should update.
@@ -47,7 +47,7 @@
 > …
 
 ### [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5)
-<sub>2026-11-26 · 26d ago</sub>
+<sub>2026-11-26 · 27d ago</sub>
 
 > **What's Changed**
 > This release fixes nine security advisories and many crashes, endless loops and timeouts with crafted images or model files.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [Detect NEON dot product and i8mm instructions on Windows ARM64 (#4838)](https://github.com/tesseract-ocr/tesseract/commit/c96141d36dcc34fc3da28d7d31abca9f36f721be) | hasanainshuja |
 | 2026-12-21 | [CI: Use UCRT64 instead of MINGW64 for the MSYS2 build (#4824)](https://github.com/tesseract-ocr/tesseract/commit/86c6c547f9377e4e0211509ba9f40203d2e413e6) | stweil |
 | 2026-12-21 | [autotools: remove unset RVV_CXXFLAGS from Makefile.am (#4823)](https://github.com/tesseract-ocr/tesseract/commit/ce4c7f5f78c6e3e51a4c52f57915411e62c17201) | stweil |
 | 2026-12-21 | [riscv: declare DotProduct asm clobbers and check compiler support (#4…](https://github.com/tesseract-ocr/tesseract/commit/4a503512ac747a6d3a4f7b874c2cd798a00a9f17) | carlosqwqqwq |
@@ -103,7 +104,6 @@
 | 2026-12-19 | [lstm: limit the nesting depth of the networks in a model](https://github.com/tesseract-ocr/tesseract/commit/a11ff032c8596e5b42ea1ab595285d1b2af999af) | stweil |
 | 2026-12-19 | [osd: don't score pseudo-scripts which have no score](https://github.com/tesseract-ocr/tesseract/commit/9c96f74eb9e2fbc8f29aa4ff26999d2dce624fed) | stweil |
 | 2026-12-19 | [lstm: reject a recoder with more entries than the unicharset](https://github.com/tesseract-ocr/tesseract/commit/bf772a14a6b840c16ba0458801605a978e3fe219) | stweil |
-| 2026-12-19 | [lstm: reject an Input layer whose outputs differ from its depth](https://github.com/tesseract-ocr/tesseract/commit/64df30d0cbac52446acf3eadc9bb6a9b5ecc7343) | stweil |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 

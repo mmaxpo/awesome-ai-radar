@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 70.0k |
+| ⭐ **Stars** | 70.1k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [424](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [427](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 346.8 MB |
+| 💾 **Size** | 349.8 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 19d ago</sub>
+<sub>2026-12-04 · 20d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [Merge pull request #2639 from ZloyS/denis/card-section-place](https://github.com/bilawalsidhu/gods-eye-view/commit/7152400317bbf8d91b3bc04ec1237acea030c160) | ZloyS |
-| 2026-12-23 | [test(context): a card embedded in a list shows no host section; the c…](https://github.com/bilawalsidhu/gods-eye-view/commit/b5f0fcd190a82378cc836133e27eb7a925e6862a) | ZloyS |
-| 2026-12-23 | [feat(context): an application can place its section of an item's card…](https://github.com/bilawalsidhu/gods-eye-view/commit/50ad2ec95e9a1a1982a587970310e4e4b5c2e565) | ZloyS |
-| 2026-12-23 | [Merge pull request #2535 from manjunath22466/fix/cockpit-contacts-rec…](https://github.com/bilawalsidhu/gods-eye-view/commit/ec7367ce570a0b1ab70d8d7a8f806037aa31587b) | manjunath22466 |
-| 2026-12-23 | [docs(changelog): add release note for #2535](https://github.com/bilawalsidhu/gods-eye-view/commit/03f777f832120955f5863eba7b19f9e152a25538) | manjunath22466 |
-| 2026-12-23 | [fix(cockpit): sync contacts subject on aircraft entry and local recei…](https://github.com/bilawalsidhu/gods-eye-view/commit/bd860c84e949db377f1378794d28f082cd500141) | manjunath22466 |
-| 2026-12-23 | [Merge pull request #2637 from bilawalsidhu/feat/cctv-host-parts](https://github.com/bilawalsidhu/gods-eye-view/commit/d6aba55df3f1865809068a44fc05d60ca409fda1) | samehkhamis |
-| 2026-12-23 | [fix(cctv): the CCTV part entries leave the renderer factories to thei…](https://github.com/bilawalsidhu/gods-eye-view/commit/360caec5fe12b76c7e861c189ee5008728e6bcd8) | samehkhamis |
-| 2026-12-23 | [fix(cctv): whether a part is replaced is read before its factory runs…](https://github.com/bilawalsidhu/gods-eye-view/commit/fb29b78b6f94c4f3de877e93dbebbedd8c902d43) | samehkhamis |
-| 2026-12-23 | [fix(cctv): the host parts group owns only the modules its exports rea…](https://github.com/bilawalsidhu/gods-eye-view/commit/41c18cc0599167d7b85bcb8560edbe62278b5ab1) | samehkhamis |
+| 2026-12-24 | [Merge pull request #2665 from ZloyS/denis/osm-answer-outline](https://github.com/bilawalsidhu/gods-eye-view/commit/30bcd9f83f59fa8dad2b453d94a644c0142649ec) | ZloyS |
+| 2026-12-24 | [docs: changelog for marking a listed place](https://github.com/bilawalsidhu/gods-eye-view/commit/f538af683f898b479621b2b5800e4216c46dd77a) | ZloyS |
+| 2026-12-24 | [fix(osm): a refused query rests no server, and neighbouring places ke…](https://github.com/bilawalsidhu/gods-eye-view/commit/c79c980b8be770b7ec7c415f44505129c86b8e3d) | ZloyS |
+| 2026-12-24 | [fix(osm): find a marked place's outline among its kind first, then by id](https://github.com/bilawalsidhu/gods-eye-view/commit/65d57ff9185e2a2b14bd61ff45c44ec20c08b395) | ZloyS |
+| 2026-12-24 | [feat(osm): number the listed places on the map and mark the answer's …](https://github.com/bilawalsidhu/gods-eye-view/commit/1b8de7d34488097aa20adb5443f2a3945c93ee6d) | ZloyS |
+| 2026-12-24 | [Merge pull request #2664 from ZloyS/denis/osm-query-conditions](https://github.com/bilawalsidhu/gods-eye-view/commit/d1092742bb66520050fbf1eaef87b99d32c02b1c) | ZloyS |
+| 2026-12-24 | [docs: changelog for asking places by condition and distance](https://github.com/bilawalsidhu/gods-eye-view/commit/a5e46707dcf2214bbfeb8ff742b7c5dbed02888e) | ZloyS |
+| 2026-12-24 | [fix(osm): an order by a number says which end it names](https://github.com/bilawalsidhu/gods-eye-view/commit/f4e95a857c1d8b42f06f63572424e3c035a236ad) | ZloyS |
+| 2026-12-24 | [fix(osm): keep place answers true where distances or facts are only p…](https://github.com/bilawalsidhu/gods-eye-view/commit/70ec7b25cfb76d1d5b94ab71dabacfad913dca57) | ZloyS |
+| 2026-12-24 | [feat(osm): ask for places by conditions, distance to another kind, an…](https://github.com/bilawalsidhu/gods-eye-view/commit/6f7d0dff3534b06d79f33524c292f6e99c216ff7) | ZloyS |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

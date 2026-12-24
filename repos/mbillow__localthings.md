@@ -21,21 +21,21 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.0k |
-| 🍴 **Forks** | 221 |
-| 🐞 **Open issues + PRs** | [103](https://github.com/mbillow/localthings/issues) |
+| 🍴 **Forks** | 224 |
+| 🐞 **Open issues + PRs** | [105](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-06-30 |
 | 📦 **Latest release** | [v0.43.0](https://github.com/mbillow/localthings/releases/tag/v0.43.0) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 9.4 MB |
+| 💾 **Size** | 10.2 MB |
 
 ## 📦 Recent releases
 
 ### [v0.43.0](https://github.com/mbillow/localthings/releases/tag/v0.43.0)
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > **🚀 Highlights**
 > - **Safer diagnostics.** Downloads now redact Wi-Fi passwords, remote-management PINs and other credentials, including inside embedded JSON. See the upgrade notes. Thanks to @Supremumguru! (#1235, #1153, for #1117)
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.42.0](https://github.com/mbillow/localthings/releases/tag/v0.42.0)
-<sub>2026-12-17 · 6d ago</sub>
+<sub>2026-12-17 · 7d ago</sub>
 
 > **🚀 Highlights**
 > - **Family Hub fridges.** The `25K_REF_LCD_FHUB10.0` sets up over Owner-PSK, with an ephemeral source port and per-href reads. Thanks to @Supremumguru and @davewilliamson! (#900, #1081)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0)
-<sub>2026-12-06 · 16d ago</sub>
+<sub>2026-12-06 · 17d ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbar announcements.** `tts.speak`, `media_player.play_media` and announcements play on the soundbar, without the cloud. Samsung's chime always plays first, and clips stop at about 41 s. Thanks to @vmonkey! (#912)
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.40.0](https://github.com/mbillow/localthings/releases/tag/v0.40.0)
-<sub>2026-11-26 · 27d ago</sub>
+<sub>2026-11-26 · 28d ago</sub>
 
 > **🚀 Highlights**
 > - **Powered-off appliances stay off after a restart.** A washer that drops off Wi-Fi once it turns itself off now shows off, not unavailable. Thanks to @vshijiav! (#845)
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [Bump version to 0.43.0](https://github.com/mbillow/localthings/commit/d3caa85cdbd06badd42a5235d5be0050989946f2) | mbillow |
-| 2026-12-23 | [Redact Wi-Fi passwords from diagnostics, and fix four open issues (#1…](https://github.com/mbillow/localthings/commit/1f0416a991e043f6116db8be332f8f29d5d21a82) | mbillow |
-| 2026-12-23 | [Fix triaged issues: vent fan name, ARF refrigerator, blank oven modes…](https://github.com/mbillow/localthings/commit/a72de77d54b3c93e1fff1457635493131b1ed875) | mbillow |
-| 2026-12-23 | [Document estimating power with the Derivative helper](https://github.com/mbillow/localthings/commit/e0a2ad023280c2e0410d8ce9801cb244f78a3bb1) | mbillow |
-| 2026-12-23 | [Bring the Hungarian translation up to date with main](https://github.com/mbillow/localthings/commit/e87a428783a18e65046c7a7b758a736e6301b6ab) | mbillow |
-| 2026-12-23 | [Add Hungarian translation (#1197)](https://github.com/mbillow/localthings/commit/7a73924f7c4a98cdf7c6a66516dfc1f2ae2d237c) | gerdave |
-| 2026-12-23 | [Add a start button for auto clean on /option/autoclean/vs/0 (#1205)](https://github.com/mbillow/localthings/commit/2f7990797d24adbbb027214a5841d7d03751a3d5) | parro75 |
-| 2026-12-23 | [Show a Samsung TV's input switch within a second, as an option (#1018)](https://github.com/mbillow/localthings/commit/5db01324368697683cac18c44e198aa8984e21c2) | alaraun |
-| 2026-12-23 | [fix(oven): clear cook operation time when stopping a scheduled cook (…](https://github.com/mbillow/localthings/commit/e3f7e1b870f1c24b49f1cb9ab059654057b2feb4) | figorr |
-| 2026-12-23 | [Add a troubleshooting guide and better issue forms (#1233)](https://github.com/mbillow/localthings/commit/5473f4a46698bcf53a25467638b6475205e32850) | mbillow |
+| 2026-12-24 | [Fix triaged issues: TV standby address and wake MAC, 8888 washer ener…](https://github.com/mbillow/localthings/commit/03f3605c759e36ea54888fc45825fafdfddbfb17) | mbillow |
+| 2026-12-24 | [Update ruff to 0.17.8 and ty to 1.5.0 (#1259)](https://github.com/mbillow/localthings/commit/04b75f25886ac70581cdda1f2448592466f2f34d) | mbillow |
+| 2026-12-24 | [Stop a loop variable shadowing dataclasses.field (#1258)](https://github.com/mbillow/localthings/commit/def0db7874dfdc854cb9a9502aa1f63a7d47d61d) | mbillow |
+| 2026-12-24 | [Say one other owner recovered a WD90F53AVSUS key](https://github.com/mbillow/localthings/commit/bcd3ae478b74b45c07f31fefc74cf322cdae1745) | mbillow |
+| 2026-12-24 | [Test the Samsung The Freestyle 2nd Gen projector (SP-LFF3CLA)](https://github.com/mbillow/localthings/commit/0d41a06d5f08508457ae0ec4d38f326af3927c28) | parro75 |
+| 2026-12-24 | [docs: Bespoke built-in-hub laundry units don't persist OwnerPSK to th…](https://github.com/mbillow/localthings/commit/b3514b718ccacc1f219465eb5820717d4dec564d) | jason-a-alexander |
+| 2026-12-24 | [fix(tv): re-register the notification service on a new session (#1251)](https://github.com/mbillow/localthings/commit/053fcbeab9f0668b67933ec1fb4f7dc3a92fb315) | DavidGao520 |
+| 2026-12-24 | [Give device fixtures one format and add a dump triage script (#1255)](https://github.com/mbillow/localthings/commit/b1eae3661ba97f26b1c75e76fdd8bec605e74d11) | mbillow |
+| 2026-12-23 | [Lock dev dependencies and test the oldest supported core (#1252)](https://github.com/mbillow/localthings/commit/9e1657284f5c761826eba989cf6ccbf4562387f4) | mbillow |
+| 2026-12-23 | [Rule out gating behavior on a model number (#1250)](https://github.com/mbillow/localthings/commit/c81506271d2ccf39853ab2d18eebc45565681293) | mbillow |
 
 [See all commits ↗](https://github.com/mbillow/localthings/commits)
 

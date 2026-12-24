@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 24.4k |
+| ⭐ **Stars** | 24.5k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [19](https://github.com/magicuidesign/magicui/issues) |
-| 💻 **Languages** | MDX 70% · TypeScript 29% |
+| 🐞 **Open issues + PRs** | [5](https://github.com/magicuidesign/magicui/issues) |
+| 💻 **Languages** | MDX 70% · TypeScript 30% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `framer-motion` `nextjs` `react` `tailwindcss` `typescript` `components` `shadcn-ui` |
 | 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 83.3 MB |
+| 💾 **Size** | 83.5 MB |
 | 🌐 **Website** | https://magicui.design |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [docs(mcp): update tool usage and Node.js requirements for v3 (#1178)](https://github.com/magicuidesign/magicui/commit/9a682744230f85cda16d61bce15ba7c4d99248ec) | jinho-yeom |
-| 2026-12-23 | [feat(marquee): add seven interactive examples (#1160)](https://github.com/magicuidesign/magicui/commit/28abf27952b76cf21a384055ad0eb501222a5656) | dillionverma |
-| 2026-12-23 | [fix(registry): start effects when scroll entries queue up (#1163)](https://github.com/magicuidesign/magicui/commit/5bc77afa2e6d822dc3acd564e6276bc88a5ce428) | dillionverma |
-| 2026-12-22 | [feat(globe): add Horizon, Destinations and Payments examples (#1161)](https://github.com/magicuidesign/magicui/commit/137127801e6eae71132d01ab01d915aa0e68e9ad) | dillionverma |
-| 2026-12-22 | [feat(iphone): rebuild the device frame for responsive media and live …](https://github.com/magicuidesign/magicui/commit/2f118c5fadef63415e3b4e868b025ce193ec91b1) | dillionverma |
-| 2026-12-22 | [feat(android): rebuild the device frame for responsive media and live…](https://github.com/magicuidesign/magicui/commit/bc6a79e363e9a4f217021bbd34f412a4e0242bdc) | dillionverma |
-| 2026-12-22 | [fix(word-rotate): respect reduced motion and pause in hidden tabs (#1…](https://github.com/magicuidesign/magicui/commit/5d3a45fb3d0d9470b31a252f54344307a497e08b) | user-ahsan |
-| 2026-12-22 | [feat(gallery): refresh button previews (#1156)](https://github.com/magicuidesign/magicui/commit/2e61cc201b84d3011f607d28859ea0d2eb81793d) | dillionverma |
-| 2026-12-22 | [feat(ripple-button-shader): add shader ripple component and improve r…](https://github.com/magicuidesign/magicui/commit/bac02529a3d4f59a3ae59139c985284ff532a43b) | dillionverma |
-| 2026-12-22 | [feat(rainbow-button): add six interactive examples (#1155)](https://github.com/magicuidesign/magicui/commit/8a115bfdcde74b9c0be7af404fc0cbcdac993372) | dillionverma |
+| 2026-12-23 | [feat(docs): generate manual install commands from the registry (#1180)](https://github.com/magicuidesign/magicui/commit/d14087cfba7c74ad9ac8d2bc5a4f161292269578) | jinho-yeom |
+| 2026-12-23 | [chore(registry): delete three files that nothing generates (#1187)](https://github.com/magicuidesign/magicui/commit/60fd1de05a376ba016ac1e8ec813016263a2d7da) | dillionverma |
+| 2026-12-23 | [fix(analytics): count a page view on client navigation (#1186)](https://github.com/magicuidesign/magicui/commit/9a5b394708ed4bae69dadda9a3ff4daadb2d1309) | dillionverma |
+| 2026-12-23 | [Merge pull request #1190 from magicuidesign/tooling-17-pnpm-11](https://github.com/magicuidesign/magicui/commit/652ef32ab2d6811430aa124991104744290819e9) | dillionverma |
+| 2026-12-23 | [Merge remote-tracking branch 'origin/main' into tooling-17-pnpm-11](https://github.com/magicuidesign/magicui/commit/f7ef745c12c3e3b7eacf92755dc91da92bd4d00b) | dillionverma |
+| 2026-12-23 | [fix(smooth-cursor): keep the native cursor for reduced motion (#1185)](https://github.com/magicuidesign/magicui/commit/b0068abbc7fb666232452bb9c3367b23dc35842c) | dillionverma |
+| 2026-12-23 | [fix(bento-grid): open the calendar on its selected month (#1184)](https://github.com/magicuidesign/magicui/commit/99a4f3d5c01ea95ae990ad26e0edefb3e597cea9) | dillionverma |
+| 2026-12-23 | [fix(globe): keep the page usable without WebGL and after unmount (#1183)](https://github.com/magicuidesign/magicui/commit/b69929b9556791afa4f94df65d259fa50b997eae) | dillionverma |
+| 2026-12-23 | [fix(deps): update hast-util-from-html to resolve parse5 advisory (#1182)](https://github.com/magicuidesign/magicui/commit/f84f4d8e6ff04e5ca5792952f5fdcb26c3694b07) | dillionverma |
+| 2026-12-23 | [build: move to pnpm 11](https://github.com/magicuidesign/magicui/commit/a566a8ff9cadd8fa2ef569b12943d4ed06715afd) | dillionverma |
 
 [See all commits ↗](https://github.com/magicuidesign/magicui/commits)
 

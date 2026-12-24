@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 508.5k |
-| 🍴 **Forks** | 121.1k |
+| ⭐ **Stars** | 509.5k |
+| 🍴 **Forks** | 121.3k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/morluto/rea/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 5% · Python 2% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `security` `java` `cpp` `rust` `react` `html` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 392.4 MB |
+| 💾 **Size** | 393.1 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
 ### [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — rea-agents: v7.2.0
-<sub>2026-12-17 · 6d ago</sub>
+<sub>2026-12-17 · 7d ago</sub>
 
 > **[7.2.0](https://github.com/morluto/rea/compare/rea-agents-7.1.0...rea-agents-7.2.0) (2026-12-16)**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — rea-agents: v7.1.0
-<sub>2026-12-09 · 13d ago</sub>
+<sub>2026-12-09 · 14d ago</sub>
 
 > **[7.1.0](https://github.com/morluto/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-09)**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
-<sub>2026-11-30 · 23d ago</sub>
+<sub>2026-11-30 · 24d ago</sub>
 
 > **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [feat(swf): keep indexed AVM2 object fields in evaluation order (#23748)](https://github.com/morluto/rea/commit/3daff9d0261d428fe84dd5736a66ba7beebc46d9) | vincentkoc |
-| 2026-12-23 | [feat(swf): separate AVM2 catch statements from shared code (#23746)](https://github.com/morluto/rea/commit/e85fbfe8546b1e8da3f33caf4ddc5e8607c33ab9) | vincentkoc |
-| 2026-12-23 | [feat(swf): recover conditional AVM2 field assignments that reuse a lo…](https://github.com/morluto/rea/commit/6a419207a117936a774158bff9ae2900f8ce04a0) | vincentkoc |
-| 2026-12-23 | [test(nix): verify installed ActionScript 3 inspection and extraction …](https://github.com/morluto/rea/commit/8202ed758191761d12f73e0d2bb00aaa9ab45c6d) | vincentkoc |
-| 2026-12-23 | [feat(swf): recover computed locals before AVM2 exception regions (#23…](https://github.com/morluto/rea/commit/610e91f2c3fd05a5a14c87cafc6c1234a1381bd6) | vincentkoc |
-| 2026-12-23 | [fix(swf): report the handler offset for hidden AVM2 catch types (#23743)](https://github.com/morluto/rea/commit/cef971c2c5feb09173a7b441c196e84d43bb192d) | vincentkoc |
-| 2026-12-23 | [feat(swf): recover shared defaults after AVM2 guard returns (#23742)](https://github.com/morluto/rea/commit/a61a7205557a45299475a1be94a76fecda30f37b) | vincentkoc |
-| 2026-12-23 | [perf(ci): omit redundant anonymous names in coverage shards (#23740)](https://github.com/morluto/rea/commit/356597f89c85ca832c368cb914617c9d4414fb28) | vincentkoc |
-| 2026-12-23 | [feat(swf): preserve common code after empty AVM2 catches (#23741)](https://github.com/morluto/rea/commit/0c2fccb1aa6accc64a6630798e58b4dac57df25b) | vincentkoc |
-| 2026-12-23 | [feat(swf): retain locals initialized before AVM2 exception regions (#…](https://github.com/morluto/rea/commit/5b0339fb6130d6610f3a19ca1a024871574b67f5) | vincentkoc |
+| 2026-12-24 | [perf(ci): reuse dense counter ID checks in coverage merges (#23994)](https://github.com/morluto/rea/commit/065e5650e4bc1863ecbc52ae49ded84a1c6d14bb) | vincentkoc |
+| 2026-12-24 | [perf(ci): overlap the package setup dry run with redirected output ch…](https://github.com/morluto/rea/commit/70acb8ad45032af3fddef7fc0ca0b2bddc09c9d0) | vincentkoc |
+| 2026-12-24 | [perf(ci): avoid redundant work when combining shard timings (#23991)](https://github.com/morluto/rea/commit/dc5ba7664eaccba1a75c2e1e3402f5a32ade885a) | vincentkoc |
+| 2026-12-24 | [perf(ci): reuse Vitest discovery for exact test runs (#23988)](https://github.com/morluto/rea/commit/5f3db084f30d2fa1c54700dcfe1e85937e99ca90) | vincentkoc |
+| 2026-12-24 | [perf(ci): reuse job-local bytecode for stdio MCP tests (#23985)](https://github.com/morluto/rea/commit/eb420fbb5d6b165508b668c5fdba3031f0e82ddf) | vincentkoc |
+| 2026-12-24 | [perf(ci): reuse job-local bytecode across CLI test workers (#23982)](https://github.com/morluto/rea/commit/218fb9fbe30788b90beb2e8d587ffe943beab97c) | vincentkoc |
+| 2026-12-24 | [perf(ci): reuse coverage file paths for shard counters (#23980)](https://github.com/morluto/rea/commit/f5deaf2d3b84e4b3ba33f9d7e641246d53f52ee0) | vincentkoc |
+| 2026-12-24 | [perf(ci): lower npm peak memory during source package checks (#23979)](https://github.com/morluto/rea/commit/64baee6025b378b2707a19a7ffa38a655f8650ae) | vincentkoc |
+| 2026-12-24 | [perf(ci): reduce peak memory during packaged update checks (#23977)](https://github.com/morluto/rea/commit/c0616b85ac58e22271e5869eeef5b1071c2983f9) | vincentkoc |
+| 2026-12-24 | [perf(ci): shrink coverage shards and reuse equivalent location frames…](https://github.com/morluto/rea/commit/347ca0b88a36a06aa947b602e3d8de79a40939b4) | vincentkoc |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

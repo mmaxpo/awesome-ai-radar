@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 39.6k |
-| 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [972](https://github.com/stanfordnlp/dspy/issues) |
+| 🍴 **Forks** | 3.7k |
+| 🐞 **Open issues + PRs** | [978](https://github.com/stanfordnlp/dspy/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 186.0 MB |
+| 💾 **Size** | 186.3 MB |
 | 🌐 **Website** | https://dspy.ai |
 
 ## 📦 Recent releases
 
 ### [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1)
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > **DSPy 3.5.1**
 > DSPy 3.5.1 removes `orjson` as a direct dependency and raises the managed Deno runtime minimum to 2.9.9 for an upstream V8 security fix. It also repairs an upgrade-time disk-cache miss introduced by the JSON switch and includes interpreter, adapter, and optimizer fixes.
@@ -69,7 +69,7 @@
 > …
 
 ### [3.4.0](https://github.com/stanfordnlp/dspy/releases/tag/3.4.0)
-<sub>2026-09-25 · 2mo ago</sub>
+<sub>2026-09-25 · 3mo ago</sub>
 
 > **DSPy 3.4.0**
 > DSPy 3.4 introduces **Jev integration through TypeSafe**, with three experimental decision types—`Noul`, `Choice`, and `Score`—that bring probability evidence into ordinary DSPy signatures. ReAnchor calibrates those decisions against your program's metric. This release also introduces native LM engines, a local CPython interpreter for trusted code, async ReActV2, and versioned documentation.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [feat(dspy): add a timeout option to dspy.GEPA (#11197)](https://github.com/stanfordnlp/dspy/commit/31b00ee54dd5037782593679c0dbd26ac8fe1d79) | michaelisaac-dev |
+| 2026-12-23 | [perf(dspy): reuse adapter templates and streamline tool validation (#…](https://github.com/stanfordnlp/dspy/commit/8dd43e89d18635949493b1fe3adb2c9f0e7137e2) | isaacbmiller |
+| 2026-12-23 | [perf(dspy): track evaluation progress incrementally and bound pending…](https://github.com/stanfordnlp/dspy/commit/ff496bfbc2a91f52ce2a51ddb479c2358d5bb5d0) | isaacbmiller |
+| 2026-12-23 | [fix(adapters): avoid competing response formats with tool calls (#11190)](https://github.com/stanfordnlp/dspy/commit/60e07fa96321c012aa50e5a128cf243d3cd64884) | isaacbmiller |
+| 2026-12-23 | [Refresh model metadata from LiteLLM 1.115.0 (#11188)](https://github.com/stanfordnlp/dspy/commit/ccdafe186e9aa958eeb2207636c6992515276200) | isaacbmiller |
 | 2026-12-22 | [fix(adapters): read ChatAdapter headers written without a space or af…](https://github.com/stanfordnlp/dspy/commit/2c90703aae625a5513fa5b9ca78b4c6fe75c7d58) | isaacbmiller |
 | 2026-12-21 | [ci: propose LiteLLM metadata refreshes from isolated jobs (#11153)](https://github.com/stanfordnlp/dspy/commit/58e19f92fea581b5d8c4d10f105a3366cf1c090f) | isaacbmiller |
 | 2026-12-19 | [Refresh metadata provenance to LiteLLM 1.114.2 (#11147)](https://github.com/stanfordnlp/dspy/commit/7137cc4306e2414fcb9def5d9979810c9a6f9c9c) | isaacbmiller |
 | 2026-12-18 | [Update versions for 3.5.1 (#11144)](https://github.com/stanfordnlp/dspy/commit/d5da103452364e34a68d0a87a6fc2caa86355901) | github-actions[bot] |
 | 2026-12-18 | [docs(dspy): record 3.5.1 on main (#11143)](https://github.com/stanfordnlp/dspy/commit/b4d496955518e70cedb022b67d7d509ad47f949f) | isaacbmiller |
-| 2026-12-18 | [fix(dspy): preserve legacy cache keys for small floats (#11141)](https://github.com/stanfordnlp/dspy/commit/c5d4e87d5e3ab0f71e71b69bed138ff825dbde7f) | isaacbmiller |
-| 2026-12-18 | [chore(dspy): refresh LiteLLM 1.114.1 metadata and scheduled prices (#…](https://github.com/stanfordnlp/dspy/commit/cde0208385b185a95d4d023f59f15835257c6b76) | isaacbmiller |
-| 2026-12-18 | [chore(dspy): require Deno 2.9.9 for the V8 JSON.parse fix (#11138)](https://github.com/stanfordnlp/dspy/commit/eeb5b99431dcec272bd95d7dc5ac1a13d440e123) | isaacbmiller |
-| 2026-12-17 | [perf(dspy): partition signature fields once and build one model (#11111)](https://github.com/stanfordnlp/dspy/commit/23293ee26ceac6feb46e03ed993de4c735ad1359) | isaacbmiller |
-| 2026-12-17 | [perf(dspy): load public exports on first use (#11115)](https://github.com/stanfordnlp/dspy/commit/4a49488a674eb7a9763a81bc97a263fbc31a59c5) | isaacbmiller |
 
 [See all commits ↗](https://github.com/stanfordnlp/dspy/commits)
 

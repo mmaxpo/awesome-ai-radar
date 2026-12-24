@@ -21,28 +21,28 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.9k |
-| 🍴 **Forks** | 895 |
-| 🐞 **Open issues + PRs** | [696](https://github.com/NVIDIA/Model-Optimizer/issues) |
+| 🍴 **Forks** | 898 |
+| 🐞 **Open issues + PRs** | [701](https://github.com/NVIDIA/Model-Optimizer/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2024-04-23 |
 | 📦 **Latest release** | [0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 190.4 MB |
+| 💾 **Size** | 191.0 MB |
 | 🌐 **Website** | https://nvidia.github.io/Model-Optimizer/ |
 
 ## 📦 Recent releases
 
 ### [0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) — ModelOpt 0.48.1 Release
-<sub>2026-12-09 · 13d ago</sub>
+<sub>2026-12-09 · 14d ago</sub>
 
 > **Bug Fixes**
 > - Fix NVFP4 fake quantization (e.g. ``NVFP4_DEFAULT_CFG``) with Triton 3.9, as in the PyTorch 26.11 container, on GPUs with compute capability 8.9 or newer: it failed with ``NotImplementedError: Block pointers have been removed in favor of the tensor descriptor API``.
 
 ### [0.48.1rc0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1rc0) _(pre-release)_
-<sub>2026-12-09 · 13d ago</sub>
+<sub>2026-12-09 · 14d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -50,7 +50,7 @@
 > ```
 
 ### [0.49.0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0) — ModelOpt 0.49.0 Release
-<sub>2026-12-09 · 13d ago</sub>
+<sub>2026-12-09 · 14d ago</sub>
 
 > **New Features**
 > **Quantization - ONNX**
@@ -61,7 +61,7 @@
 > …
 
 ### [0.49.0rc2](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc2) _(pre-release)_
-<sub>2026-12-08 · 14d ago</sub>
+<sub>2026-12-08 · 15d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -69,7 +69,7 @@
 > ```
 
 ### [0.49.0rc1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc1) _(pre-release)_
-<sub>2026-12-01 · 21d ago</sub>
+<sub>2026-12-01 · 22d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -80,6 +80,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [Share global QKV weight scales when HF export skips the MTP head (#3959)](https://github.com/NVIDIA/Model-Optimizer/commit/bcfdb89af648fb2a474929591d7fd459c842f9ab) | meenchen |
 | 2026-12-22 | [Note the Megatron export models dropped from nemo:27.02 in the change…](https://github.com/NVIDIA/Model-Optimizer/commit/ccc70515d50a70f19a6fa3cbe6b26f3c20db1ada) | kevalmorabia97 |
 | 2026-12-22 | [Add NVFP4 deploy cases for Qwen4-35B, Step-3.7-Flash, and K-EXAONE-2.…](https://github.com/NVIDIA/Model-Optimizer/commit/00217cca67a2f617773ab48306cf09c12d82f890) | yingguo-trt |
 | 2026-12-21 | [[NVBug 7128605] Fix Qwen3.5 W4A8 AutoQuantize QKV loading in TensorRT…](https://github.com/NVIDIA/Model-Optimizer/commit/3f0dba668941fd674db1f7b4c708453c547a93d3) | meenchen |
@@ -89,7 +90,6 @@
 | 2026-12-19 | [Mount SLURM_WORKSPACE into Slurm jobs at its host path (#3927)](https://github.com/NVIDIA/Model-Optimizer/commit/7a0960542eca84541a8e7ff43124b06e42a20019) | Zhehao-Hu |
 | 2026-12-18 | [Start each shard's hardest tasks first in the GPU-efficient agentic m…](https://github.com/NVIDIA/Model-Optimizer/commit/aaf1697cc3555ea7cdd784af4f6669584927a637) | cjluo-nv |
 | 2026-12-18 | [Pick vLLM serving images from recipes.vllm.ai in skills (#3916)](https://github.com/NVIDIA/Model-Optimizer/commit/9d10dc9f776aa1e72e2a8723ade7efc030e6d1ae) | younes-hourri |
-| 2026-12-18 | [Remove PGP key line from SECURITY.md (#3923)](https://github.com/NVIDIA/Model-Optimizer/commit/a74d041ba116f6a0c824a37108e6abcd5e59fd0f) | kevalmorabia97 |
 
 [See all commits ↗](https://github.com/NVIDIA/Model-Optimizer/commits)
 

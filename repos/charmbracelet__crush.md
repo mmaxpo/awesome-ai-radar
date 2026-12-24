@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 29.8k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [622](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [620](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 52.4 MB |
+| 💾 **Size** | 52.2 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-24 · today</sub>
 
 > ---
 > <details>
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0)
-<sub>2026-12-17 · 5d ago</sub>
+<sub>2026-12-17 · 6d ago</sub>
 
 > **Secret redaction, images, and more**
 > This release redacts secrets from the model model, adds image support in chat, and adds a cute little attachment viewer for text and image. Let's go!
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-<sub>2026-12-10 · 12d ago</sub>
+<sub>2026-12-10 · 13d ago</sub>
 
 > [Crush](https://github.com/charmbracelet/crush), is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. In runs in a TUI by default but is very powerful headless.
 > For more on Crush see, the [README](https://github.com/charmbracelet/crush), or read on for the v1.0.0 release notes.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)
-<sub>2026-12-03 · 19d ago</sub>
+<sub>2026-12-03 · 20d ago</sub>
 
 > **Plugins + whole lot of speed 🔌**
 > Hi! The exciting parts of this release are an initial foray into plugins, which allow custom OAuth providers and custom tools. We also made a bunch of things faster. Let's go!
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 25d ago</sub>
+<sub>2026-11-27 · 26d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [fix(agent): keep the conversation when a summary fails or is empty (#…](https://github.com/charmbracelet/crush/commit/77a3fdce14f1326eecc58f6165c9269bed491148) | andrinoff |
+| 2026-12-24 | [chore(legal): @andrinoff has signed the CLA](https://github.com/charmbracelet/crush/commit/ee79880e97ed4eed681893e41d2f7c0fd736a071) | charmcli |
+| 2026-12-23 | [chore(legal): @Rishabhmk25 has signed the CLA](https://github.com/charmbracelet/crush/commit/815e0190c71da066da4161a827114d9486cd13cf) | charmcli |
 | 2026-12-23 | [fix(ui): make paths in inline code clickable in the terminal (#4892)](https://github.com/charmbracelet/crush/commit/b80f6dbd0e7a44106443856193578236c933cd10) | andrinoff |
 | 2026-12-23 | [fix(prompt): include each context file once (#4890)](https://github.com/charmbracelet/crush/commit/9d296fe2e8509ef8ff3de8528787d2cb4ecb8db5) | andrinoff |
 | 2026-12-23 | [fix(server): give previews and waiting prompts their own result (#4882)](https://github.com/charmbracelet/crush/commit/b0051b1644bc4eb44fc339f9a152e5198b8f3719) | andrinoff |
@@ -101,9 +104,6 @@
 | 2026-12-23 | [fix(shell): never start a command on another terminal (#4857)](https://github.com/charmbracelet/crush/commit/ad02a658325c78c60258722d7ac8a5ea84e04251) | andrinoff |
 | 2026-12-23 | [feat(server): tell clients when GPG waits for a security key (#4868)](https://github.com/charmbracelet/crush/commit/0b1920878c366a8ce6ef98e80567ee09949edbf9) | andrinoff |
 | 2026-12-23 | [feat(server): let a client open a terminal of the user (#4869)](https://github.com/charmbracelet/crush/commit/665734f8d0f08d0e14983533116bf93a61487c9b) | andrinoff |
-| 2026-12-23 | [fix(shell): stop a program in the terminal from freezing Crush (#4881)](https://github.com/charmbracelet/crush/commit/4ad9bb90999e173320734afe06d4f63089c05b64) | andrinoff |
-| 2026-12-23 | [fix(mcp): ask for a sign-in once and only if someone can answer (#4877)](https://github.com/charmbracelet/crush/commit/84e8cb3d6169a99dfa13a245ac8626b39334a506) | andrinoff |
-| 2026-12-23 | [fix(ui): give attached files the colors of a newly chosen theme (#4876)](https://github.com/charmbracelet/crush/commit/98d9d98b8ca82bfed0c2aeda2c60b349e35110a2) | andrinoff |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

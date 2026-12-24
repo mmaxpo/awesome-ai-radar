@@ -20,8 +20,8 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 103.8k |
-| 🍴 **Forks** | 11.9k |
+| ⭐ **Stars** | 103.9k |
+| 🍴 **Forks** | 12.0k |
 | 🐞 **Open issues + PRs** | [2.3k](https://github.com/NationalSecurityAgency/ghidra/issues) |
 | 💻 **Languages** | Java 87% · C++ 6% · HTML 4% · C 2% · Python 1% |
 | 📜 **License** | Apache-2.0 |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2019-03-01 |
 | 📦 **Latest release** | [Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) — 2026-10-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 399.0 MB |
+| 💾 **Size** | 398.9 MB |
 
 ## 📦 Recent releases
 
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [GP-0: Fixing gradle buildNatives from a distribution](https://github.com/NationalSecurityAgency/ghidra/commit/c5dfd33d93f7368e8a8b569c18a5d33af834e4f8) | ryanmkurtz |
+| 2026-12-23 | [Merge branch 'GP-0_ryanmkurtz_PR-10626_Kaushik2210_fix_unsigned-divide'](https://github.com/NationalSecurityAgency/ghidra/commit/85f3e33848145aa898853598ed90f9aa3c558fd5) | ryanmkurtz |
+| 2026-12-23 | [GP-0: Deprecating](https://github.com/NationalSecurityAgency/ghidra/commit/82c4669294b368f3d0fd66fc77a0f8fe09ea8fad) | ryanmkurtz |
 | 2026-12-23 | [GP-7711: Improving ClassSearcher performance (file access)](https://github.com/NationalSecurityAgency/ghidra/commit/5cf2bde4c2de5dcbd386e259a25d49e812e56846) | ryanmkurtz |
 | 2026-12-23 | [GP-7711: Improving ClassSearcher performance (regex)](https://github.com/NationalSecurityAgency/ghidra/commit/fbc7c88784cbfc5f658ae83d232fa4b28cd68aa9) | ryanmkurtz |
+| 2026-12-23 | [MathUtilities: fix unsignedDivide/unsignedModulo for large divisors](https://github.com/NationalSecurityAgency/ghidra/commit/53433c6c3df8a5ba0f0560e1ec7d78b2304eb8e8) | Kaushik2210 |
 | 2026-12-22 | [Merge remote-tracking branch 'origin/GP-7670-dragonmacher-mouse-bindi…](https://github.com/NationalSecurityAgency/ghidra/commit/15e05f55ce997b9348a9fa7418f07ca9d87353c7) | ryanmkurtz |
 | 2026-12-22 | [GP-7670 - Actions - Updated to prevent assigning mouse bindings to sh…](https://github.com/NationalSecurityAgency/ghidra/commit/02435d426fc9ddbccb04a1619a84dddba84af354) | dragonmacher |
 | 2026-12-22 | [Merge branch](https://github.com/NationalSecurityAgency/ghidra/commit/bce2f64b47fa702e3903d280f1013c93fc02a562) | ryanmkurtz |
 | 2026-12-22 | [StringUtilities: pad to a full character in toQuotedString](https://github.com/NationalSecurityAgency/ghidra/commit/f115e5e67a746da6eb950a491cb9c4701c4f38b8) | Kaushik2210 |
-| 2026-12-22 | [Merge branch](https://github.com/NationalSecurityAgency/ghidra/commit/c229208f684303e90d7ea2ba719e42fcd92f6b2c) | ryanmkurtz |
-| 2026-12-22 | [Merge branch 'GP-0_ryanmkurtz_PR-10555_Kaushik2210_codex_reject-mispl…](https://github.com/NationalSecurityAgency/ghidra/commit/23ce8fcbf0de936508dd6e923b1a00bf8166b083) | ryanmkurtz |
-| 2026-12-22 | [Merge branch 'GP-0_ryanmkurtz_PR-10554_Kaushik2210_codex_unsigned-lon…](https://github.com/NationalSecurityAgency/ghidra/commit/0610ee586e2d881c93e31f35dd7eb810c12eb1ce) | ryanmkurtz |
-| 2026-12-22 | [Merge branch 'GP-0_ryanmkurtz_PR-10551_Kaushik2210_codex_reuse-parsed…](https://github.com/NationalSecurityAgency/ghidra/commit/01057ebfa7855a69236e314966c9769d6d6c659b) | ryanmkurtz |
 
 [See all commits ↗](https://github.com/NationalSecurityAgency/ghidra/commits)
 

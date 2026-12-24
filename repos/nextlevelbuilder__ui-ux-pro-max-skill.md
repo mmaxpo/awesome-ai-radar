@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 167.9k |
+| ⭐ **Stars** | 169.2k |
 | 🍴 **Forks** | 17.6k |
-| 🐞 **Open issues + PRs** | [105](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
+| 🐞 **Open issues + PRs** | [134](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
 | 💻 **Languages** | Python 83% · TypeScript 8% · JavaScript 6% · HTML 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-skills` `antigravity` `claude` `claude-code` `command-line` `copilot` `cursor-ai` `html5` `kiro` `landing-page` `mobile-ui` `react` `tailwindcss` `ui-design` `uikit` `windsurf-ai` `codex` `qoder` `trae` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2025-11-30 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0) — 2026-08-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 9.4 MB |
+| 💾 **Size** | 9.3 MB |
 | 🌐 **Website** | https://www.uupm.cc/ |
 
 ## 📦 Recent releases
@@ -70,6 +70,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [fix(stack): scope MCP pre-approval to the bundled servers (#742)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/813772fca40395c162d07851e652ce9f01d1c0f1) | shuhuNB515 |
+| 2026-12-24 | [fix(search): fail when required data files are missing (#744)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/ac914674f125a7db527ce23a5070269ba045ad3f) | shuhuNB515 |
+| 2026-12-23 | [fix(design): include JPEG and WebP mockups in the CIP presentation (#…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/96cb393334889490f551333ebbc0257852df712e) | tanmaythanvi |
 | 2026-12-23 | [fix(threejs): subtract the canvas offset in pointer-to-NDC snippets (…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/8b5fb8cac306bca82d2842e99231f3ff561955ef) | HEOJUNFO |
 | 2026-12-23 | [fix(cli): detect assistants in the target directory for global instal…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/d18aea91eae076fc7259ac546a4774b6c2f25752) | ryrk1020 |
 | 2026-12-23 | [fix(gallery): show a checkbox for each step in plain implementation c…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/da1055ec70df4e4945eb4250e13aeacc01411ae7) | ryrk1020 |
@@ -77,9 +80,6 @@
 | 2026-12-22 | [fix(gallery): clear unavailable type and complexity filters on status…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/9e49c6c9fe950f558a5f0806ad02ff81a6f61227) | ryrk1020 |
 | 2026-12-22 | [fix(design-system): reset BM25 state on refit and guard zero avgdl (#…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/1752d28c14474ef8e2240e8732898e0fe8de7c71) | Ridlo Abelian |
 | 2026-12-22 | [feat(design): add optional WorldRouter logo provider (#622)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/08bf7cb659675b8a5a7957904bc36315f0f798fe) | Opgeek-1 |
-| 2026-12-21 | [fix: keep non-ASCII project and page names distinct in persisted slug…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/80b938ed4c823726fc5bc43bd69fb4c2e7b5ef14) | harshajv7981 |
-| 2026-12-21 | [fix: make Query Contract order explicit for component bugs in a known…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/435d25c34b0667df8b62fd31f18866adf9fd948a) | goul4rt |
-| 2026-12-21 | [fix(stack): treat page content as untrusted data in design review pro…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/52f80ca2a9afda6bd8496ef2dfc51185c6f89034) | Doomguy-BFG9000 |
 
 [See all commits ↗](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commits)
 

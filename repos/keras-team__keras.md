@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 64.5k |
 | 🍴 **Forks** | 19.8k |
-| 🐞 **Open issues + PRs** | [461](https://github.com/keras-team/keras/issues) |
+| 🐞 **Open issues + PRs** | [464](https://github.com/keras-team/keras/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `tensorflow` `neural-networks` `machine-learning` `data-science` `python` `jax` `pytorch` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — Keras 3.16.0
-<sub>2026-12-03 · 19d ago</sub>
+<sub>2026-12-03 · 20d ago</sub>
 
 > **Keras 3.16.0 Release Notes**
 > <p align="center">
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.16.0.dev0](https://github.com/keras-team/keras/releases/tag/v3.16.0.dev0) — Keras 3.16.0.dev0 _(pre-release)_
-<sub>2026-12-03 · 19d ago</sub>
+<sub>2026-12-03 · 20d ago</sub>
 
 > **What's Changed**
 > * Bump GPU tests timeout to 3 hours. by @hertschuh in https://github.com/keras-team/keras/pull/23156
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.12.3](https://github.com/keras-team/keras/releases/tag/v3.12.3)
-<sub>2026-06-26 · 5mo ago</sub>
+<sub>2026-06-26 · 6mo ago</sub>
 
 > Keras 3.12.3 is a security patch release that hardens model saving, loading, and deserialization against a range of attack vectors.
 > **HDF5 Hardening**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [Decompose only aten.subtract aliases for Torch OpenVINO export (#24733)](https://github.com/keras-team/keras/commit/95fa416b7f1ec67a3aa6127185be7148325c1351) | jeffcarp |
+| 2026-12-23 | [Use stateful shuffle for unsharded TF ArrayDataAdapter (#24601)](https://github.com/keras-team/keras/commit/fe59eff10e4a01c88f715c1b1819a0a42a3fa3d9) | leogaudin |
+| 2026-12-23 | [Use torch.export instead of torch.jit.trace for OpenVINO export (#24717)](https://github.com/keras-team/keras/commit/960a573c079b52e513bac5b3941ed5411b042e13) | jeffcarp |
+| 2026-12-23 | [Fix count_loc to honor multiple file extensions (#24382)](https://github.com/keras-team/keras/commit/8624c673821152a9d3c521ffac188bdd59a39b97) | adityajai119 |
+| 2026-12-23 | [docs: clarify in_top_k prediction scores (#24529)](https://github.com/keras-team/keras/commit/235e3a17175c30d36de8fc11a83f7a0b35dea7c8) | hakimshifat |
+| 2026-12-23 | [Pin file_hash for MobileNet and MobileNetV2 weight downloads (#23865)](https://github.com/keras-team/keras/commit/fc07960dbc52dadcb556fee987b1072ad136edc6) | SABITHSAHEB |
+| 2026-12-23 | [Pass activity_regularizer to the base layer in SimpleRNN (#24706)](https://github.com/keras-team/keras/commit/fdf86f496872e419d4de416e2ad1d03e329e79de) | Arj052 |
+| 2026-12-23 | [Add run metadata and a JSON output file to the benchmark results (#24…](https://github.com/keras-team/keras/commit/7c8dd27dc8d99a08c061a0abfd79c180af458f59) | MarcosAsh |
 | 2026-12-23 | [Add backend-agnostic implementation for `signbit` (#24628)](https://github.com/keras-team/keras/commit/dc01a0a3028eaec3e9e14ed2f105831895de3681) | SamanehSaadat |
 | 2026-12-23 | [Build(deps): Bump the github-actions group with 5 updates (#24705)](https://github.com/keras-team/keras/commit/9d7a1faf230862fa622b3d651eb1e42567b50845) | dependabot[bot] |
-| 2026-12-22 | [Delegate `SwapEMAWeights` updates to the backend optimizer (#24671)](https://github.com/keras-team/keras/commit/45dad1dcc965ed473b4a3add5d41c80b0585ffde) | SamanehSaadat |
-| 2026-12-22 | [Score AWQ by layer output error and match reference grids (#24713)](https://github.com/keras-team/keras/commit/a91143febb13a325b11be6e8d415e6bdc1e01bf3) | JyotinderSingh |
-| 2026-12-22 | [Compare the logspace endpoint to the backend's power in test_logspace…](https://github.com/keras-team/keras/commit/55a3b7fbe4bdd5b1532baef49ca10b08daafa4f0) | MarcosAsh |
-| 2026-12-22 | [Make BackupAndRestore saves atomic and fall back on corrupted metadat…](https://github.com/keras-team/keras/commit/f6886c429339543a320a3b94c8719d7f2a90ea19) | maitry63 |
-| 2026-12-21 | [Add backend-agnostic implementation for `unravel_index` (#24666)](https://github.com/keras-team/keras/commit/8028a56e344097bcd3ffd7cd2076c07cce5f0524) | SamanehSaadat |
-| 2026-12-21 | [Introduce `ReductionOperation` base class and refactor ops. (#24652)](https://github.com/keras-team/keras/commit/17f89bffd536d044c0c2ae41914dfd4131d1fc71) | james77777778 |
-| 2026-12-21 | [Add backend-agnostic implementation for `sinc` (#24627)](https://github.com/keras-team/keras/commit/8a549abede64bc7686c73a16edddf78b2593df9a) | SamanehSaadat |
-| 2026-12-19 | [Relax TPU tolerances in GPTQReferenceTest for bfloat16 matmul precisi…](https://github.com/keras-team/keras/commit/de7508ed6fe112450cf9139088ee1c0795976ffc) | JyotinderSingh |
 
 [See all commits ↗](https://github.com/keras-team/keras/commits)
 

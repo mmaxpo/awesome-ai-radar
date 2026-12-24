@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 127.1k |
+| ⭐ **Stars** | 127.2k |
 | 🍴 **Forks** | 24.2k |
-| 🐞 **Open issues + PRs** | [184](https://github.com/TauricResearch/TradingAgents/issues) |
+| 🐞 **Open issues + PRs** | [186](https://github.com/TauricResearch/TradingAgents/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `finance` `llm` `multiagent` `trading` `investment` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2024-12-28 |
-| 📦 **Latest release** | [v1.0.3](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.3) — 2026-12-13 |
+| 📦 **Latest release** | [v1.0.4](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.4) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 11.4 MB |
+| 💾 **Size** | 11.5 MB |
 | 🌐 **Website** | https://tauric.ai |
 
 ## 📦 Recent releases
 
+### [v1.0.4](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.4)
+<sub>2026-12-23 · today</sub>
+
+> **New**
+> - Updates: **Update automatically**, in the update prompt, installs new releases in the background.
+> **Fixed**
+> - Updates: Ctrl+C stops an update that is downloading.
+> - Ratings: every instrument rated in one question is saved, not only the last.
+> - Plan mode: the step list also works when no agents are available, as without a Tauric key.
+> …
+
 ### [v1.0.3](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.3)
-<sub>2026-12-13 · 9d ago</sub>
+<sub>2026-12-13 · 10d ago</sub>
 
 > **Updated**
 > - **Tauric API 2.x support.** Users of TradingAgents 1.0.2 or earlier should upgrade to restore compatibility with Tauric.
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.0.2](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.2)
-<sub>2026-12-04 · 18d ago</sub>
+<sub>2026-12-04 · 19d ago</sub>
 
 > **Fixed**
 > - Limits: a question that reaches its time, step or token limit ends with an answer written from the research so far, saying what is missing.
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.0.1](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.1)
-<sub>2026-11-25 · 28d ago</sub>
+<sub>2026-11-25 · 29d ago</sub>
 
 > **Fixed**
 > - Plan mode: the PDF report shows the question you asked, with what you added while planning, instead of "Carry out the plan".
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.0.0](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.0)
-<sub>2026-11-24 · 29d ago</sub>
+<sub>2026-11-24 · 1mo ago</sub>
 
 > - TradingAgents: Towards Agentic Finance Research.
 > **Research**
@@ -79,31 +90,20 @@
 > - Plan mode: review and revise a research plan before it runs.
 > …
 
-### [v0.7.1](https://github.com/TauricResearch/TradingAgents/releases/tag/v0.7.1) — TradingAgents v0.7.1
-<sub>2026-10-27 · 1mo ago</sub>
-
-> Decisions are scored only on final closes and settle across long market holidays, a model's unpadded date no longer reads filings made after the run date, and fixes to portfolios, prices, SEC statements, reports, Azure and Claude settings.
-> **Upgrading from 0.7.0**
-> - Docker images no longer include `.env.enterprise`. For Azure OpenAI in Docker, put its keys in `.env`.
-> **Fixed**
-> - A date a model passes without zero padding, such as `2024-7-5`, is read as that date. It could compare as later than a filing made after the run date, and SEC EDGAR then served that filing. (#1488)
-> - A decision is no longer scored on the bar of a session still trading, and one made before a market closure longer than a week, such as a national holiday, settles once trading resumes instead of staying pending. (#1548, #1539)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [release: TradingAgents 1.0.3](https://github.com/TauricResearch/TradingAgents/commit/1d94c9c3a81567987d56b14b093f98fa995b71cd) | Yijia-Xiao |
-| 2026-12-12 | [ci: build on pushes only; npm publishes from release tags](https://github.com/TauricResearch/TradingAgents/commit/1441337941cfca71085719daa1997cb3a4335694) | Yijia-Xiao |
-| 2026-12-04 | [release: TradingAgents 1.0.2](https://github.com/TauricResearch/TradingAgents/commit/647ae8b7dde9571767a466cae08fe4290ef58f22) | Yijia-Xiao |
-| 2026-11-25 | [release: TradingAgents 1.0.1](https://github.com/TauricResearch/TradingAgents/commit/121265d18d467ac717f7af99cb0d669c15d2e73c) | Yijia-Xiao |
-| 2026-11-24 | [ci(npm): enable publishing for TradingAgents v1.0.0](https://github.com/TauricResearch/TradingAgents/commit/81501e0f108c9960f55f0f45b79cafa7857f2c0a) | Yijia-Xiao |
-| 2026-11-24 | [release: TradingAgents 1.0.0](https://github.com/TauricResearch/TradingAgents/commit/da95d501c9363f0a58bb0ce5746a6d31cc15df2f) | Yijia-Xiao |
-| 2026-11-04 | [announce Trading-R1 official release](https://github.com/TauricResearch/TradingAgents/commit/9fa1196fffbcfd9de5146d2dd2869df84ab99838) | Tauric-Research |
-| 2026-10-27 | [Merge pull request #1613 from TauricResearch/v0.7.1](https://github.com/TauricResearch/TradingAgents/commit/c4544913a14ed3df5f1ed7b9e8483270ce20682a) | Yijia-Xiao |
-| 2026-10-27 | [release: 0.7.1](https://github.com/TauricResearch/TradingAgents/commit/3e44faafa042daf953f6ec2422ae36bb1fd4f50f) | Yijia-Xiao |
-| 2026-10-27 | [fix(tools): accept only the statement frequencies the vendors serve (…](https://github.com/TauricResearch/TradingAgents/commit/bf7f4b55a300ede4a8106022044cc473fcbe85af) | Yijia-Xiao |
+| 2026-12-23 | [Merge pull request #1817 from TauricResearch/release/1.0.4](https://github.com/TauricResearch/TradingAgents/commit/d25ed9596a620534371509bad36966af32d732e0) | Yijia-Xiao |
+| 2026-12-23 | [release: TradingAgents 1.0.4](https://github.com/TauricResearch/TradingAgents/commit/5b74024eef5e9377922e3d9159337d46e83bd37f) | Yijia-Xiao |
+| 2026-12-23 | [docs(readme): remove the note on placing trades](https://github.com/TauricResearch/TradingAgents/commit/1c4617b566db2a902e7fe4b4dcda48722e197a7a) | Yijia-Xiao |
+| 2026-12-23 | [feat(data): support Tauric API 3.0.0](https://github.com/TauricResearch/TradingAgents/commit/16ebc655c5e948e17168a093c154208f4d67f908) | Yijia-Xiao |
+| 2026-12-23 | [feat(cli): add automatic updates](https://github.com/TauricResearch/TradingAgents/commit/d739a34a81ba7e7df5091a4486121e9c1df1438d) | Yijia-Xiao |
+| 2026-12-23 | [build(deps): update dependencies](https://github.com/TauricResearch/TradingAgents/commit/17e6c7bae795a09d853e0f4fba5554e27d448984) | Yijia-Xiao |
+| 2026-12-23 | [perf(yahoo): reuse one date format per exchange time zone](https://github.com/TauricResearch/TradingAgents/commit/fca0bb9e1c885820978242a23da373eefaed6950) | Yijia-Xiao |
+| 2026-12-23 | [fix(citations): show a citation without a matching result as [?]](https://github.com/TauricResearch/TradingAgents/commit/c2536a4478e971e4c44930843b468a1cbacfa174) | Yijia-Xiao |
+| 2026-12-23 | [fix(analysis): correct optimizer weights, flat-series correlation and…](https://github.com/TauricResearch/TradingAgents/commit/b5b53720859d2801a7a6201c5074df917b307c88) | Yijia-Xiao |
+| 2026-12-23 | [fix(engine): save every rating in a question and offer plans without …](https://github.com/TauricResearch/TradingAgents/commit/3a11a041ce17eb5cde5b0128e04dd3d0b28ce566) | Yijia-Xiao |
 
 [See all commits ↗](https://github.com/TauricResearch/TradingAgents/commits)
 

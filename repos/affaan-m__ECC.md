@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 327.2k |
-| 🍴 **Forks** | 47.7k |
-| 🐞 **Open issues + PRs** | [216](https://github.com/affaan-m/ECC/issues) |
+| ⭐ **Stars** | 327.7k |
+| 🍴 **Forks** | 47.8k |
+| 🐞 **Open issues + PRs** | [251](https://github.com/affaan-m/ECC/issues) |
 | 💻 **Languages** | JavaScript 76% · Python 11% · Rust 10% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm` `mcp` `productivity` |
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [fix(project-detect): count Symfony as a backend for fullstack project…](https://github.com/affaan-m/ECC/commit/88e768f5966094ce7ee163d205ce61c0a566ae31) | shoyann |
 | 2026-12-23 | [fix(taste): read and write config, graph and concat files as UTF-8 (#…](https://github.com/affaan-m/ECC/commit/25f044221f7ee83d5f77d41b92592221516b4401) | Lupin133 |
 | 2026-12-23 | [fix: accept UTF-8 BOM in Claude and OpenCode config readers (#4431)](https://github.com/affaan-m/ECC/commit/c2b761e6b59a08233e5fb8292a9ddd4cf64cbba2) | Akshat-Agrawal18 |
 | 2026-12-23 | [fix(plan-canvas): keep step numbers after a blank line or code block …](https://github.com/affaan-m/ECC/commit/2e8a48d7ab4bd1335c076761c5ee8751ea46efc9) | ryrk1020 |
@@ -103,7 +104,6 @@
 | 2026-12-22 | [Merge pull request #4457 from affaan-m/maintainer/python-origin-console](https://github.com/affaan-m/ECC/commit/40de59afeb0e345d880c9847ee7e4abaf77a918e) | haelyra |
 | 2026-12-22 | [fix(install): reject a separate .git path component](https://github.com/affaan-m/ECC/commit/8db6bbbdf0ba002671d49e8df8862d2c53d972f6) | haelyra |
 | 2026-12-22 | [fix(hooks): warn about console.log in directories like javascripts/](https://github.com/affaan-m/ECC/commit/d1bca598cfb1fe27f7825ccc400d872c5ae18215) | z4forzubair |
-| 2026-12-22 | [fix(install): normalize trailing slashes after Git suffixes](https://github.com/affaan-m/ECC/commit/e0b639f2a019091fd11331e237b6a5ebd14a21c8) | haelyra |
 
 [See all commits ↗](https://github.com/affaan-m/ECC/commits)
 

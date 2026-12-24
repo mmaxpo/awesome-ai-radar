@@ -20,83 +20,78 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 215.0k |
-| 🍴 **Forks** | 61.9k |
-| 🐞 **Open issues + PRs** | [1.1k](https://github.com/n8n-io/n8n/issues) |
+| ⭐ **Stars** | 215.3k |
+| 🍴 **Forks** | 62.0k |
+| 🐞 **Open issues + PRs** | [1.2k](https://github.com/n8n-io/n8n/issues) |
 | 💻 **Languages** | TypeScript 92% · Vue 6% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `automation` `ipaas` `n8n` `workflow` `typescript` `self-hosted` `integrations` `workflow-automation` `cli` `development` `low-code` `data-flow` `integration-framework` `apis` `low-code-platform` `no-code` `ai` `mcp` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2019-06-22 |
-| 📦 **Latest release** | [n8n@1.123.112](https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.112) — 2026-12-23 |
+| 📦 **Latest release** | [v2](https://github.com/n8n-io/n8n/releases/tag/v2) — 2026-12-24 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1045.7 MB |
+| 💾 **Size** | 1051.0 MB |
 | 🌐 **Website** | https://n8n.io |
 
 ## 📦 Recent releases
 
-### [n8n@1.123.112](https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.112)
-<sub>2026-12-23 · today</sub>
-
-> **[1.123.112](https://github.com/n8n-io/n8n/compare/n8n@1.123.111...n8n@1.123.112) (2026-12-23)**
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48584?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
-
 ### [v2](https://github.com/n8n-io/n8n/releases/tag/v2)
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-24 · today</sub>
 
-> **[2.50.19](https://github.com/n8n-io/n8n/compare/n8n@2.50.18...n8n@2.50.19) (2026-12-23)**
+> **[2.50.20](https://github.com/n8n-io/n8n/compare/n8n@2.50.19...n8n@2.50.20) (2026-12-24)**
 > **Bug Fixes**
-> * **Calendly Node:** Use PKCE for OAuth2 connections ([#48486](https://github.com/n8n-io/n8n/issues/48486)) ([49c61a9](https://github.com/n8n-io/n8n/commit/49c61a9abb0575d1f0f11c68bc3e9b19169cfe57))
-> * **core:** Show execution data when a sub-workflow uses a team project credential ([#48484](https://github.com/n8n-io/n8n/issues/48484)) ([45b51e3](https://github.com/n8n-io/n8n/commit/45b51e3214b0eaa4828cd589007c5f62c42dff67))
-> * **editor:** Hide Insights on Shared with you pages ([#48163](https://github.com/n8n-io/n8n/issues/48163)) ([3029c05](https://github.com/n8n-io/n8n/commit/3029c05093067cecce33a0e457ae66ff562e8b44))
-> * **editor:** Open the delete dialog for credential resolvers used by ([#48515](https://github.com/n8n-io/n8n/issues/48515)) ([8ae9490](https://github.com/n8n-io/n8n/commit/8ae9490bc60aeecd901e16841392a33eaf89fc93))
-> …
+> * **core:** Send Content-MD5 on S3 DeleteObjects requests ([#48492](https://github.com/n8n-io/n8n/issues/48492)) ([e03db37](https://github.com/n8n-io/n8n/commit/e03db3720deebce03ef37aebf4291b87d4a58d26))
+> * **Linear Node:** Mark the API key as required ([#48624](https://github.com/n8n-io/n8n/issues/48624)) ([e81b24f](https://github.com/n8n-io/n8n/commit/e81b24f9aa5c176bd9149d2d20eac4f5c491b367))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48678?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
-### [n8n@2.50.19](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.19)
-<sub>2026-12-23 · today</sub>
+### [n8n@2.50.20](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.20)
+<sub>2026-12-24 · today</sub>
 
-> **[2.50.19](https://github.com/n8n-io/n8n/compare/n8n@2.50.18...n8n@2.50.19) (2026-12-23)**
+> **[2.50.20](https://github.com/n8n-io/n8n/compare/n8n@2.50.19...n8n@2.50.20) (2026-12-24)**
 > **Bug Fixes**
-> * **Calendly Node:** Use PKCE for OAuth2 connections ([#48486](https://github.com/n8n-io/n8n/issues/48486)) ([49c61a9](https://github.com/n8n-io/n8n/commit/49c61a9abb0575d1f0f11c68bc3e9b19169cfe57))
-> * **core:** Show execution data when a sub-workflow uses a team project credential ([#48484](https://github.com/n8n-io/n8n/issues/48484)) ([45b51e3](https://github.com/n8n-io/n8n/commit/45b51e3214b0eaa4828cd589007c5f62c42dff67))
-> * **editor:** Hide Insights on Shared with you pages ([#48163](https://github.com/n8n-io/n8n/issues/48163)) ([3029c05](https://github.com/n8n-io/n8n/commit/3029c05093067cecce33a0e457ae66ff562e8b44))
-> * **editor:** Open the delete dialog for credential resolvers used by ([#48515](https://github.com/n8n-io/n8n/issues/48515)) ([8ae9490](https://github.com/n8n-io/n8n/commit/8ae9490bc60aeecd901e16841392a33eaf89fc93))
-> …
+> * **core:** Send Content-MD5 on S3 DeleteObjects requests ([#48492](https://github.com/n8n-io/n8n/issues/48492)) ([e03db37](https://github.com/n8n-io/n8n/commit/e03db3720deebce03ef37aebf4291b87d4a58d26))
+> * **Linear Node:** Mark the API key as required ([#48624](https://github.com/n8n-io/n8n/issues/48624)) ([e81b24f](https://github.com/n8n-io/n8n/commit/e81b24f9aa5c176bd9149d2d20eac4f5c491b367))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48678?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
+
+### [beta](https://github.com/n8n-io/n8n/releases/tag/beta) _(pre-release)_
+<sub>2026-12-24 · today</sub>
+
+> **[3.8.2](https://github.com/n8n-io/n8n/compare/n8n@3.8.1...n8n@3.8.2) (2026-12-24)**
+> **Bug Fixes**
+> * **core:** Remove SSO project access when the project roles claim is missing ([#48594](https://github.com/n8n-io/n8n/issues/48594)) ([617b8a2](https://github.com/n8n-io/n8n/commit/617b8a265501fe6b7f2dab3be4fad20ca5616d5e))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48677?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
+
+### [n8n@3.8.2](https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.2) _(pre-release)_
+<sub>2026-12-24 · today</sub>
+
+> **[3.8.2](https://github.com/n8n-io/n8n/compare/n8n@3.8.1...n8n@3.8.2) (2026-12-24)**
+> **Bug Fixes**
+> * **core:** Remove SSO project access when the project roles claim is missing ([#48594](https://github.com/n8n-io/n8n/issues/48594)) ([617b8a2](https://github.com/n8n-io/n8n/commit/617b8a265501fe6b7f2dab3be4fad20ca5616d5e))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48677?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [stable](https://github.com/n8n-io/n8n/releases/tag/stable)
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-24 · today</sub>
 
-> **[3.7.5](https://github.com/n8n-io/n8n/compare/n8n@3.7.4...n8n@3.7.5) (2026-12-23)**
+> **[3.7.6](https://github.com/n8n-io/n8n/compare/n8n@3.7.5...n8n@3.7.6) (2026-12-24)**
 > **Bug Fixes**
-> * **ai-builder:** Keep onboarding prompts queued while the Assistant opens ([#48530](https://github.com/n8n-io/n8n/issues/48530)) ([2e7694e](https://github.com/n8n-io/n8n/commit/2e7694ec05e8a79fcfb82dbec7f0ea0497014959))
-> * **core:** Read Azure Blob buffers with a single request ([#48362](https://github.com/n8n-io/n8n/issues/48362)) ([4202df4](https://github.com/n8n-io/n8n/commit/4202df420371aee282bcd0ee8c1b8d9d6b65999f))
-> * **core:** Show execution data when a sub-workflow uses a team project credential ([#48483](https://github.com/n8n-io/n8n/issues/48483)) ([ef01210](https://github.com/n8n-io/n8n/commit/ef01210bbbdc7dbe9149fb72e13ad95c48d7a0a9))
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48586?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
-
-### [n8n@3.7.5](https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.5)
-<sub>2026-12-23 · today</sub>
-
-> **[3.7.5](https://github.com/n8n-io/n8n/compare/n8n@3.7.4...n8n@3.7.5) (2026-12-23)**
-> **Bug Fixes**
-> * **ai-builder:** Keep onboarding prompts queued while the Assistant opens ([#48530](https://github.com/n8n-io/n8n/issues/48530)) ([2e7694e](https://github.com/n8n-io/n8n/commit/2e7694ec05e8a79fcfb82dbec7f0ea0497014959))
-> * **core:** Read Azure Blob buffers with a single request ([#48362](https://github.com/n8n-io/n8n/issues/48362)) ([4202df4](https://github.com/n8n-io/n8n/commit/4202df420371aee282bcd0ee8c1b8d9d6b65999f))
-> * **core:** Show execution data when a sub-workflow uses a team project credential ([#48483](https://github.com/n8n-io/n8n/issues/48483)) ([ef01210](https://github.com/n8n-io/n8n/commit/ef01210bbbdc7dbe9149fb72e13ad95c48d7a0a9))
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48586?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
+> * **core:** Name the n8n version when a promotion branch has no manifest.json ([#48495](https://github.com/n8n-io/n8n/issues/48495)) ([5436579](https://github.com/n8n-io/n8n/commit/5436579d2bdf22c8794e91826e62eea86f8900ed))
+> * **core:** Remove SSO project access when the project roles claim is missing ([#48595](https://github.com/n8n-io/n8n/issues/48595)) ([d93aecb](https://github.com/n8n-io/n8n/commit/d93aecbe0a5ff45a928723fbd18caee45a9a2df3))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48676?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [chore: Remove stale typeorm-persistence-boundary entries from the cod…](https://github.com/n8n-io/n8n/commit/da6aeae3b08563064b08a840264b5e4d77e09529) | afitzek |
-| 2026-12-23 | [ci: Build and cache n8n and runners images separately (#48554)](https://github.com/n8n-io/n8n/commit/9cfe4000180917543ed286d074f93d389b79435f) | shortstacked |
-| 2026-12-23 | [ci: Move MCP, custom MCP servers and n8n CLI ownership to AI Surfaces…](https://github.com/n8n-io/n8n/commit/48363af41d129a67fd93232c3e633ca342b8a19e) | nikhilkuria |
-| 2026-12-23 | [feat(core): Run agent turn requests, chat resumes and approvals on wo…](https://github.com/n8n-io/n8n/commit/79a74257dd3e7ec57b683f89c11078658bfbda66) | schrothbn |
-| 2026-12-23 | [feat(core): Sub-agent review routing redaction (#48459)](https://github.com/n8n-io/n8n/commit/267ffdc5ce0a3ef0208d31200d7f6c091059f91f) | aaguirre-rdit |
-| 2026-12-23 | [build: release @n8n/eslint-plugin-community-nodes@1.9.0 (no-changelog)](https://github.com/n8n-io/n8n/commit/c19e2e177347d775131a3e31a2ed91af743fde8d) | n8n-release-tag-merge[bot] |
-| 2026-12-23 | [feat(core): Support wakeup_timers tool in agent runtime evaluations (…](https://github.com/n8n-io/n8n/commit/aa80dea4172bb75a867c65aad574e96326b79fe5) | burivuhster |
-| 2026-12-23 | [refactor(core): Convert workflow-review repositories to the compositi…](https://github.com/n8n-io/n8n/commit/135e1718734b2ab4cfc0d59144cfb10c2afe630b) | n8n-cat-bot[bot] |
-| 2026-12-23 | [docs: Restore full db-migrations agent skill (#48516)](https://github.com/n8n-io/n8n/commit/d975f8ba92aa27ff0980c66828d44ce691cdd202) | burivuhster |
-| 2026-12-23 | [fix(API): Honor the requested workflow lookback period in credential …](https://github.com/n8n-io/n8n/commit/8251b8a3fb5bee1d65c4b7dced34ab9877a36047) | n8n-cat-bot[bot] |
+| 2026-12-24 | [refactor(core): Load token exchange metrics from the token exchange (…](https://github.com/n8n-io/n8n/commit/e3d4de2abf0cb761b659360540364ac25518b517) | n8n-cat-bot[bot] |
+| 2026-12-24 | [test: Add fault harness scenarios for worker drain and container stop…](https://github.com/n8n-io/n8n/commit/5e82e4d47cf407fb240461ce66532b924ebdaef4) | sovietspaceship |
+| 2026-12-24 | [ci: Schedule Playwright specs across PR runners with DevHub (#48599)](https://github.com/n8n-io/n8n/commit/da299798935ee0606e5cbded0c581b51877b3cde) | shortstacked |
+| 2026-12-24 | [fix(core): Guard missing resultData in AppWorkflowAdapter.toRunResult…](https://github.com/n8n-io/n8n/commit/e85acad61f84c0ff11a2843c1c502728d5d85324) | Swiftyos |
+| 2026-12-24 | [test: Add worker drain and stalled job scenarios to the fault harness…](https://github.com/n8n-io/n8n/commit/e4ce19dbe2a427147833bdee5ec53373f34e88dd) | sovietspaceship |
+| 2026-12-24 | [feat(editor): Warn about test world values in agent tool settings (no…](https://github.com/n8n-io/n8n/commit/5c4f3011f8ff36c390f8547de211a19ff150b735) | sudoish |
+| 2026-12-24 | [feat(core): Delete the stored content of an agent's private knowledge…](https://github.com/n8n-io/n8n/commit/5dc1db5c8bfce911e0b387f8c60714137f059ed7) | jgalmeida |
+| 2026-12-24 | [feat(core): Read an agent's own files from its private knowledge coll…](https://github.com/n8n-io/n8n/commit/f58597c69456f30776c49a90a3f6c46a4752d561) | jgalmeida |
+| 2026-12-24 | [feat(core): Store an agent's own files in its private knowledge colle…](https://github.com/n8n-io/n8n/commit/888b06cddee539e56bf1d6b2e83be523840a817d) | jgalmeida |
+| 2026-12-24 | [feat(core): Require a project on every knowledge collection (no-chang…](https://github.com/n8n-io/n8n/commit/e9fb175e272de42d354e1a802895855387a4d0df) | jgalmeida |
 
 [See all commits ↗](https://github.com/n8n-io/n8n/commits)
 

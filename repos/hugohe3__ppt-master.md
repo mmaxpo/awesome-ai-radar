@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.5k |
+| ⭐ **Stars** | 86.7k |
 | 🍴 **Forks** | 6.7k |
-| 🐞 **Open issues + PRs** | [3](https://github.com/hugohe3/ppt-master/issues) |
+| 🐞 **Open issues + PRs** | [2](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 97% · JavaScript 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2025-12-10 |
 | 📦 **Latest release** | [v8.1.0](https://github.com/hugohe3/ppt-master/releases/tag/v8.1.0) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 144.7 MB |
+| 💾 **Size** | 146.0 MB |
 | 🌐 **Website** | https://hugohe3.github.io/ppt-master-examples/ |
 
 ## 📦 Recent releases
 
 ### [v8.1.0](https://github.com/hugohe3/ppt-master/releases/tag/v8.1.0)
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > This feature release upgrades visual storytelling, editable multi-photo composition, native PowerPoint picture/text effects, multilingual typography pairings, built-in scrubbed composition studies, and PPTX layout learning — validated across multi-model image-rich benchmarks (Gemini Neon XHigh, Gemini Helium XHigh, DeepSeek-Flash, and Kimi-K3.2-Flash) in both Chinese and English.
 > **Visual Intent, Composition Studies & PPTX Layout Learning**
@@ -47,7 +47,7 @@
 > …
 
 ### [v8.0.2](https://github.com/hugohe3/ppt-master/releases/tag/v8.0.2)
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > This polish and capability-activation release builds on `v8.0.1` to eliminate cross-genre visual homogenization, unlock full native PowerPoint capabilities in blind runs, enforce readable body typography, and add optical vertical alignment + layout-balance guards — validated across multi-model blind benchmarks (DeepSeek-Flash and Kimi-K3.2-Flash) including photo-rich decks.
 > **Planning, Visual Differentiation & Native Capability Activation**
@@ -58,7 +58,7 @@
 > …
 
 ### [v8.0.1](https://github.com/hugohe3/ppt-master/releases/tag/v8.0.1)
-<sub>2026-12-22 · yesterday</sub>
+<sub>2026-12-22 · 2d ago</sub>
 
 > This maintenance and polish release hardens `v8.0.0` across authoring craft, Python slide-composition expressiveness, native PowerPoint export fidelity, and Confirm UI ergonomics based on extensive multi-model validation (DeepSeek, GPT-6.3-Astra, Gemini 4 Neon, and Claude Sonnet 5.5).
 > **Authoring Craft, Modular Scripts & Visual Quality Guards**
@@ -69,7 +69,7 @@
 > …
 
 ### [v8.0.0](https://github.com/hugohe3/ppt-master/releases/tag/v8.0.0)
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > This major release restructures PPT Master around modern frontier model capabilities, cutting token usage and wall-clock latency sharply while improving native PowerPoint fidelity and layout stability. Upgrading to `v8.x` is strongly recommended for all users: **Quick Mode** is now the default one-pass authoring workflow (planning and slide authoring unified without standalone planning artifacts), **Guided Mode** is redesigned as a constraint-first board where every unspecified dimension defaults to **Unrestricted**, **`svg_slide.py`** brings a compact Python slide-composition contract with auto-derived PowerPoint themes, **`quick-verify`** consolidates expansion, checking, notes, animations, draft export, LibreOffice preview, and delivery checks into one command, and **`inspect-reference`** enables one-off visual reference PPTX workflows without creating reusable template workspaces.
 > **Unified Quick Mode & `svg_slide.py` Authoring**
@@ -80,7 +80,7 @@
 > …
 
 ### [v7.4.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.4.0)
-<sub>2026-12-20 · 3d ago</sub>
+<sub>2026-12-20 · 4d ago</sub>
 
 > This minor release adds procedural vector drafting (`svg_draft.py`) with Booleans, Excalidraw-style rough sketches, and unified isometric projection; a pure-Python Mermaid-to-native-PowerPoint compiler (`mermaid_to_svg.py`); global and regional administrative maps (`geo_map.py`) with per-region native-editable fragments and thematic fills; isolated LibreOffice preview bundles and contact sheets (`pptx_preview.py`, `visual_review.py --contact-sheet`); ODP round-trip motion and animation-ergonomics delivery checks (`pptx_delivery_check.py`); authoritative archival URL ingestion (`image_search.py --from-url`); endpoint-bound native connectors; and comprehensive prompt streamlining across all routes.
 > **Procedural Vector Drafting (`svg_draft.py`), Booleans & Mermaid Compiler (`mermaid_to_svg.py`)**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [chore(release): bump version to 8.1.0](https://github.com/hugohe3/ppt-master/commit/11f13e3fc85c9367130f9bb0d48e72d5509a1a02) | hugohe3 |
-| 2026-12-23 | [feat(composition-recall): ship built-in studies and filtered PPTX lay…](https://github.com/hugohe3/ppt-master/commit/38680da930300b5e6651e7fa03a31f4425b74112) | hugohe3 |
-| 2026-12-23 | [fix(pdf-check): resolve scheme colors for outlined arched text](https://github.com/hugohe3/ppt-master/commit/eec90a69f14acddb7adcfc035214b5f18ccd5376) | hugohe3 |
-| 2026-12-23 | [docs(authoring): guide study reuse and native effect review](https://github.com/hugohe3/ppt-master/commit/f9e123f8c7b0c1826070559d33952a8977adc57e) | hugohe3 |
-| 2026-12-23 | [fix(quick-verify): surface native effects missing from previews](https://github.com/hugohe3/ppt-master/commit/c0a56d1ce10e46dd2b4d204a9ffd683962a7663b) | hugohe3 |
-| 2026-12-23 | [feat(composition-recall): bind editable study layouts in reading order](https://github.com/hugohe3/ppt-master/commit/fe4959a31993f3adfbf19a7234d08f6636c9502e) | hugohe3 |
-| 2026-12-23 | [docs(authoring): guide photo composition and multilingual type choices](https://github.com/hugohe3/ppt-master/commit/6cbcd35e60d2267751ceabdc5fd8f4552b3b4b16) | hugohe3 |
-| 2026-12-23 | [fix(authoring): check cropped image occlusion and align native effects](https://github.com/hugohe3/ppt-master/commit/0ae768065d3cc8a2777bba6334a804d4ae4a6387) | hugohe3 |
-| 2026-12-23 | [feat(authoring): fit editable photo layouts and verify rendered slides](https://github.com/hugohe3/ppt-master/commit/c946276b54a7eb53c5ab46c32f51625ddd2f1810) | hugohe3 |
-| 2026-12-23 | [feat(authoring): compose editable picture layouts from visual intent](https://github.com/hugohe3/ppt-master/commit/6d039c93aefce9b13f6faf6a20312e41b0d47314) | hugohe3 |
+| 2026-12-24 | [fix(mermaid,diagram,text): preserve explicit breaks and reflow contai…](https://github.com/hugohe3/ppt-master/commit/d9bcead838752b231c214eb954a8a62cfcc00876) | hugohe3 |
+| 2026-12-24 | [fix(text): preserve authored reflow widths, explicit breaks, and avoi…](https://github.com/hugohe3/ppt-master/commit/f771f6e931d8d5fd3477a1eec5bab2b51f6d1522) | hugohe3 |
+| 2026-12-24 | [fix(charts): match companion chart notes by position and drop Σ prefi…](https://github.com/hugohe3/ppt-master/commit/404268cfaa47a810aaffa2a694f653f2003da3c9) | hugohe3 |
+| 2026-12-24 | [fix(charts): compute horizontal bar plot margins from active labels a…](https://github.com/hugohe3/ppt-master/commit/137786bea818968164b46903cf3e8ef301a59c23) | hugohe3 |
+| 2026-12-24 | [Merge pull request #393 from zhengqiuyang/fix/pptx-to-svg-clrmap-over…](https://github.com/hugohe3/ppt-master/commit/19ceec228416ab1c389e20f9fdab5d9fe9efe7cc) | hugohe3 |
+| 2026-12-24 | [fix(pptx-to-svg): honor slide and layout clrMapOvr color overrides](https://github.com/hugohe3/ppt-master/commit/6ef3ae31a2ccac6d6a1467ebad3eb97fa74a658d) | zhengqiuyang |
+| 2026-12-24 | [Merge pull request #392 from zhengqiuyang/fix/source-to-md-omml-presc…](https://github.com/hugohe3/ppt-master/commit/dc6cf28805c3ab504f250dd9fd1ca6ab9588fd66) | hugohe3 |
+| 2026-12-24 | [fix(source-to-md): handle OMML prescripts, hidden limits, n-ary spaci…](https://github.com/hugohe3/ppt-master/commit/2483f2d92e06d13463280869191fbe12e847b9dd) | zhengqiuyang |
+| 2026-12-24 | [feat(templates): add a high-density research grant defense deck](https://github.com/hugohe3/ppt-master/commit/e5817cd8e7a7539b88c559d860baa1882600e175) | hugohe3 |
+| 2026-12-23 | [Demote and streamline edit-native-pptx into a Quick-first profile und…](https://github.com/hugohe3/ppt-master/commit/080a7fcf280f63a08178b9d65b23eeb6c99526cf) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

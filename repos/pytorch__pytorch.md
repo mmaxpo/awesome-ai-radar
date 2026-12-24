@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 106.3k |
-| 🍴 **Forks** | 30.4k |
+| 🍴 **Forks** | 30.3k |
 | 🐞 **Open issues + PRs** | [19.6k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1757.9 MB |
+| 💾 **Size** | 1765.1 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
 
 ### [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — PyTorch 2.16.0 Release
-<sub>2026-12-17 · 5d ago</sub>
+<sub>2026-12-17 · 6d ago</sub>
 
 > **PyTorch 2.16.0 Release Notes**
 > - [Highlights](#highlights)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [[inductor] fix cudagraph generation during backward (#209084)](https://github.com/pytorch/pytorch/commit/2636f08be9e6934bba077f67b5e7ef335455aedc) | khushi-411 |
-| 2026-12-23 | [[Titan][inductor] Compile coordinate descent candidates in the compil…](https://github.com/pytorch/pytorch/commit/34d4f6914bcf952eae364d9711a5a14ca34f44bd) | felipemello1 |
-| 2026-12-23 | [[dynamo] fix recompilations caused by 0/1 specialization of dynamic s…](https://github.com/pytorch/pytorch/commit/5324316c7a29feae561b60bc704624faa2e6946b) | khushi-411 |
-| 2026-12-23 | [[MPS] Extend gemv t2d to support multiple input rows (#207589)](https://github.com/pytorch/pytorch/commit/5b2cb7c3b1046312e3949560e5cdde960cbb9310) | Isalia20 |
-| 2026-12-23 | [[Testcase Refactoring] Add hardware classification labels to test_fsd…](https://github.com/pytorch/pytorch/commit/f40f04d1bcfe6f57eb6d1561f5e242d4b715f62c) | lixing-he |
-| 2026-12-23 | [[Titan][inductor] key the FX graph and AOTAutograd caches on custom o…](https://github.com/pytorch/pytorch/commit/fc06b46475a3557e402400ae50edbc7311c55a90) | felipemello1 |
-| 2026-12-23 | [Avoid introducing input-output or output-output aliasing in joint_gra…](https://github.com/pytorch/pytorch/commit/40769101ec3e1170ce9ecbda5a26c64edb2d8823) | Nidhish36 |
-| 2026-12-23 | [[XPU] un-skip `test_triton_gemm` test case from `test_multi_kernel.py…](https://github.com/pytorch/pytorch/commit/036a0086b249930fcce887eec727e8d7fba7ad23) | BBBela |
-| 2026-12-23 | [[CooR] Read a collective's ProcessGroup from its graph input (#209351)](https://github.com/pytorch/pytorch/commit/cd3ca8ebae2117cb0879edf227eba6ace9768153) | bobrenjc93 |
-| 2026-12-23 | [[inductor] fix cpu codegen for flex attention (#208464)](https://github.com/pytorch/pytorch/commit/1b239e6a4a811e274c936efae0c6902c534a4757) | khushi-411 |
+| 2026-12-24 | [Fix out-of-range shift counts on MPS (#202784)](https://github.com/pytorch/pytorch/commit/b31190c6649f7fc4eae319ce660618b44cdeb6b6) | aaishwarymishra |
+| 2026-12-24 | [[inductor] realize cpu flex attention captures before lowering score/…](https://github.com/pytorch/pytorch/commit/71957e488ba4a630d700a4ce97d91f13da178de0) | khushi-411 |
+| 2026-12-24 | [[dispatcher] Skip forward gradient lookups when no forward AD level i…](https://github.com/pytorch/pytorch/commit/852a893581aed6bc0f7f0b1e4851781260608652) | aorenste |
+| 2026-12-24 | [[dispatcher] Skip copying the default saved tensor hook stack in Thre…](https://github.com/pytorch/pytorch/commit/84860e512ce541545e9ffd13d571a6f4c8c34672) | aorenste |
+| 2026-12-24 | [[dispatcher] Copy autocast dtypes in bulk in ThreadLocalState (#210697)](https://github.com/pytorch/pytorch/commit/89e495d06ddf63722978a860b67cb167b4e52017) | aorenste |
+| 2026-12-24 | [[Testcase Refactoring] Decouple test_cpu_repro.py from CUDA-specific …](https://github.com/pytorch/pytorch/commit/9361c9a2557d638bff598c23c0268984af38cca4) | pengyeqing |
+| 2026-12-23 | [Fix DDPOptimizer donated-buffer corruption from mixed eager/lazy back…](https://github.com/pytorch/pytorch/commit/0418afa80d06ba2a9fe67f405a833bb584701958) | HOOLoLo |
+| 2026-12-23 | [[MPS] Fix inverted and truncated Event.elapsed_time() intervals (#210…](https://github.com/pytorch/pytorch/commit/16bfae68f42f2b2b0599e64ae79126319f5f5b82) | aditvenk |
+| 2026-12-23 | [[CPU][CUDA] Compute reduced precision loss backward norms in opmath (…](https://github.com/pytorch/pytorch/commit/6fa7c8ed05bb79014e3b4687d83e3d1be17bf375) | malfet |
+| 2026-12-23 | [[Testcase Refactoring] Classify test/test_ops.py for the test-case li…](https://github.com/pytorch/pytorch/commit/77ec6d4ca11352dfda412d652da33c1d6a63be50) | can-gaa-hou |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 63.7k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [899](https://github.com/penpot/penpot/issues) |
+| 🐞 **Open issues + PRs** | [909](https://github.com/penpot/penpot/issues) |
 | 💻 **Languages** | Clojure 78% · Rust 6% · TypeScript 5% · JavaScript 5% · SCSS 2% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2015-12-29 |
 | 📦 **Latest release** | [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0) — 2026-12-09 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 446.4 MB |
+| 💾 **Size** | 448.0 MB |
 | 🌐 **Website** | https://penpot.app |
 
 ## 📦 Recent releases
 
 ### [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0)
-<sub>2026-12-09 · 13d ago</sub>
+<sub>2026-12-09 · 14d ago</sub>
 
 > **:boom: Breaking changes & Deprecations**
 > **Make the legacy-db file data backend read-only**
@@ -47,7 +47,7 @@
 > …
 
 ### [2.19.5](https://github.com/penpot/penpot/releases/tag/2.19.5)
-<sub>2026-11-24 · 29d ago</sub>
+<sub>2026-11-24 · 1mo ago</sub>
 
 > **:bug: Bugs fixed**
 > - Revert [#13165](https://github.com/penpot/penpot/issues/13165), because it causes more regression, the issue is already correctly fixed on the upcoming 2.20.0
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [:bug: Wait for React before the numeric input tests end (#14024)](https://github.com/penpot/penpot/commit/12884efec8a41ab2c7fd9288cf5a0c4065ad7b53) | Alotor |
+| 2026-12-23 | [:bug: Show the layer opacity when its opacity token is broken (#14011)](https://github.com/penpot/penpot/commit/857d7fcac751e8a382c44d25860a5d28d666c7ce) | EvaMarco |
+| 2026-12-23 | [:paperclip: Drop the Docs and Question Issue Types from the issue too…](https://github.com/penpot/penpot/commit/d58d4756435fd0af709456bb1fa61943bad3f56e) | myfunnyandy |
+| 2026-12-23 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/7a1f92e18609d9d8214d9b3a271fa7888bfa0518) | niwinz |
+| 2026-12-23 | [:bug: Stop workspace shortcuts while a DS dialog is open (#14006)](https://github.com/penpot/penpot/commit/6b5c6102479765596bad2a3eb0f68088d179e54e) | luisddm |
 | 2026-12-23 | [:bug: Prefer the exact name in the plugin fonts findByName (#13821)](https://github.com/penpot/penpot/commit/3f62967dd1b53205f3cfbb31c3df3e49f48da434) | samuelmbabhazi |
 | 2026-12-23 | [:bug: Let pointer events pass through tooltips (#13958)](https://github.com/penpot/penpot/commit/3139f07c54ff64de64160a2b6d3ec0f76b405610) | minwookshin |
 | 2026-12-23 | [:bug: Match the font name in font family tokens applied to texts (#14…](https://github.com/penpot/penpot/commit/f8e36ddf139888a08c2bb6c739fbeefa68493a4d) | myfunnyandy |
 | 2026-12-23 | [:books: Fix three more help labels that no longer match the app (#14007)](https://github.com/penpot/penpot/commit/4b84971fbcaeb9664b77c7162f0216ad5476b5f3) | madalenapmelo-kp |
 | 2026-12-23 | [:bug: Repair stale component copies when they are pasted (#13711)](https://github.com/penpot/penpot/commit/1775305788fd41f7e5237ba25512f93b9578d9e8) | pabloalba |
-| 2026-12-23 | [:bug: Keep component data when a stale session touches a main (#13902)](https://github.com/penpot/penpot/commit/ba998fa6810d517034b8c015ef00df7802c68129) | pabloalba |
-| 2026-12-23 | [:bug: Make Plugin API export wait until the page is ready (#13994)](https://github.com/penpot/penpot/commit/702f62a3d69e4436d699ce41c66a26785b43bb3d) | superalex |
-| 2026-12-23 | [:bug: Stop the dashboard from flickering at some window sizes (#13434)](https://github.com/penpot/penpot/commit/1a35ea4514e06f5a20d62ec3d29a72796965d2cf) | OowhitecatoO |
-| 2026-12-23 | [:bug: Classify expected OIDC callback rejections (#13598)](https://github.com/penpot/penpot/commit/133cad4ba7037342fb118a14ef113c6ce0d53d4a) | niwinz |
-| 2026-12-23 | [:bug: Accept negative spread in shadow token values (#13625)](https://github.com/penpot/penpot/commit/394a7edf269206174a9edb59c6ed3461c658ee76) | myagizmaktav |
 
 [See all commits ↗](https://github.com/penpot/penpot/commits)
 
