@@ -20,20 +20,47 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 113.4k |
+| ⭐ **Stars** | 113.5k |
 | 🍴 **Forks** | 12.7k |
-| 🐞 **Open issues + PRs** | [1.6k](https://github.com/nexu-io/open-design/issues) |
+| 🐞 **Open issues + PRs** | [1.4k](https://github.com/nexu-io/open-design/issues) |
 | 💻 **Languages** | TypeScript 72% · HTML 21% · CSS 4% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-design` `byok` `design-systems` `claude-design` `hermes-agent` `agent-skills` `desktop-app` `figma-alternative` `prototyping` `ui-generator` `claude-code-for-design` `codex-design` `cursor-design` `deepseek-harness` `dsh-plugin` `dsh` `deepseek` `desktop-apps` `local-first` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2026-04-28 |
 | 📦 **Latest release** | [open-design-v0.27.4](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3582.9 MB |
+| 💾 **Size** | 1913.8 MB |
 | 🌐 **Website** | https://open-design.ai |
 
 ## 📦 Recent releases
+
+### [desktop-next-v1.0.0-beta.2](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.2) — OpenDesign 1.0.0-beta.2 _(pre-release)_
+<sub>2026-12-25 · today</sub>
+
+> New OpenDesign desktop app (beta)
+> - This beta is available for Mac only and requires macOS 13 or later. If your Mac has Apple silicon, download the file with arm64 in its name. If it has an Intel processor, choose the file with x64 in its name. We haven’t tested the Intel version on an Intel Mac yet. Please let us know if you run into any problems.
+> - The first time you install, open the DMG, drag OpenDesign onto the Applications shortcut, eject the disk image, then open OpenDesign from Applications. If Applications already has an app called OpenDesign, don’t replace it. Put this version in another folder and open it there.
+> - You can keep this app and the older one (Open Design, with a space) installed together. The beta won’t replace the version you use now or change its data.
+> - This version doesn’t bring over projects stored locally in the older app. Sign in to see your cloud projects.
+> - Choose Sign in and use your usual sign-in method in your default browser. If you’re already signed in to Studio there, the app uses that account. After browser verification, you can close the tab and return to the app to continue. If you close the sign-in page too soon, choose Retry in the app.
+> …
+
+### [desktop-next-updates](https://github.com/nexu-io/open-design/releases/tag/desktop-next-updates) — Desktop Next Updates _(pre-release)_
+<sub>2026-12-25 · today</sub>
+
+> These files are for automatic updates. To install OpenDesign, download the installer from the separate desktop beta release.
+
+### [desktop-next-v1.0.0-beta.1](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.1) — OpenDesign 1.0.0-beta.1 _(pre-release)_
+<sub>2026-12-25 · today</sub>
+
+> New OpenDesign desktop app (beta)
+> - This beta is available for Mac only and requires macOS 13 or later. If your Mac has Apple silicon, download the file with arm64 in its name. If it has an Intel processor, choose the file with x64 in its name. We haven’t tested the Intel version on an Intel Mac yet. Please let us know if you run into any problems.
+> - The first time you install, double-click the ZIP file to unzip it, drag OpenDesign to Applications, then open the app. If Applications already has an app called OpenDesign, don’t replace it. Put this version in another folder and open it there.
+> - You can keep this app and the older one (Open Design, with a space) installed together. The beta won’t replace the version you use now or change its data.
+> - This version doesn’t bring over projects stored locally in the older app. Sign in to see your cloud projects.
+> - Sign in with your email address or GitHub. If you normally use Google, enter exactly the same email address, use the six-digit code sent to your inbox, and set a password. You’ll be back in your existing account with your projects and credits. If you’ve set a password before, you’ll be asked for it instead. If the page asks for your name, the email address is probably different, so stop there. Follow the same steps if you use Apple and shared your email address. If you chose “Hide My Email,” you can’t access your existing account in this beta yet. Please keep using the older app. Entering your real email address would create a new account. You can use “Forgot password,” but it will sign you out everywhere else.
+> …
 
 ### [open-design-v0.27.4](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4) — Open Design 0.27.4
 <sub>2026-12-09 · 15d ago</sub>
@@ -47,7 +74,7 @@
 > …
 
 ### [open-design-v0.27.3](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.3) — Open Design 0.27.3 — More Cloud Models, Smoother Desktop
-<sub>2026-12-02 · 21d ago</sub>
+<sub>2026-12-02 · 22d ago</sub>
 
 > **🌟 Codename: *More Cloud Models, Smoother Desktop***
 > Open Design 0.27.3 expands the Cloud image and video catalog, restores previews in the design library, and addresses desktop issues when signing in or quitting.
@@ -57,43 +84,12 @@
 > - **Copy a Motion brief from GitHub.** Browse 40 references in the English and Chinese Motion galleries, then copy a brief to give the Agent a starting point. [#9465](https://github.com/nexu-io/open-design/pull/9465)
 > …
 
-### [open-design-v0.27.2](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.2) — Open Design 0.27.2 — Clearer Quotas, Sharper Displays
-<sub>2026-11-19 · 1mo ago</sub>
-
-> **🌟 Codename: *Clearer Quotas, Sharper Displays***
-> 0.27.2 is a focused reliability patch for the 0.27 line. No new surface—just clearer signals when a limit resets, a project action fails, a display changes, or a Mac app updates itself.
-> **🐛 Fixed**
-> **🖥️ Desktop and presentation**
-> - **Mac windows recover their sharpness after a display change.** A wake or monitor move no longer has to leave the app stretched at the wrong scale; refocusing gives the renderer another chance to match the display it is on. (#9409)
-> - **Installed macOS updates have a steadier handoff.** Payload updates now run through the installed app’s lifecycle, so a failed generation can recover without trapping the next launch on a broken handoff. (#8936) Thanks @PerishCode.
-> …
-
-### [open-design-v0.27.1](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.1) — OpenDesign 0.27.1 — Invite Friends, Earn Reset
-<sub>2026-11-10 · 1mo ago</sub>
-
-> Get up to 6 RESET on OpenDesign 🎉
-> Invite a friend to OpenDesign. When they sign up through your link and start their first paid subscription within 48 hours, you each receive a Reset Card if eligible. Use it to reset your Design Plan usage limits.
-> > 📥 **Download:** Find desktop installers on [GitHub Releases](https://github.com/nexu-io/open-design/releases).
-> **🔥 Highlights**
-> - **🎉 Invite friends, earn together.** Invite a friend to subscribe and both of you receive a Reset Card. A simple invitation turns into a shared boost for the next thing you make.
-> - **💡 Start creating from \$8.** Your first month starts at \$8, with up to \$220 in DeepSeek usage to help you keep experimenting.
-> …
-
-### [open-design-v0.27.0](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.0) — Open Design 0.27.0 — CoRouter for Teams
-<sub>2026-11-04 · 1mo ago</sub>
-
-> **🌟 Codename: *CoRouter for Teams***
-> **Unlimited seats. Shared credits.** One subscription gives your team shared access to model credits. Invite colleagues to your workspace for free, with no extra seat fees. Create in Open Design or call models through the API using the same shared credits. The workspace owner manages the subscription, upgrades and top-ups.
-> **🔥 Highlights**
-> - 🤝 **Invite colleagues, share the workspace.** Send email invitations from onboarding or Home, let teammates join your workspace, and collaborate on shared projects. Invitations show which emails succeeded and which need another attempt, so you can retry failed entries without sending successful invitations again. (#9120)
-> - 💳 **One workspace, shared credits.** See the workspace's shared Design Plan and metered allowance, with plan and model availability refreshed when the subscription changes. When balance or concurrency prevents a task from starting, your draft stays available; resolving the limit leaves you in control of when to send again. (#9120, #9138)
-> - 🔐 **Choose what the team can see.** Set a project's visibility to yourself or team members, including in the default Personal workspace. Keep workspace visibility separate from publishing a work link for review. (#9120, #9193)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [docs: announce OpenDesign 1.0 in the README (#10178)](https://github.com/nexu-io/open-design/commit/43b970b4769fb848cb8e551e2b03a8d587cf3cfb) | open-design-crew[bot] |
+| 2026-12-24 | [[OPEND-6678] ci: use standard GitHub-hosted runners by default (#10139)](https://github.com/nexu-io/open-design/commit/d135716440d37817a35256debba056e291543eff) | open-design-crew[bot] |
 | 2026-12-24 | [chore(review): add Pullfrog v0.1.201 workflow, REVIEW.md, and CODEOWN…](https://github.com/nexu-io/open-design/commit/9b62052db1238c0566b7087552e494636193cb7a) | heggria |
 | 2026-12-23 | [docs(readme): point general OpenDesign Cloud CTA links to https://ope…](https://github.com/nexu-io/open-design/commit/10d1412092580a9d57a48a20ef1bd57c1094a634) | huihui-crypto |
 | 2026-12-23 | [docs(readme): add OpenDesign Cloud Studio CTA and fix /cloud/ link (#…](https://github.com/nexu-io/open-design/commit/7971011f71f2fac9ef52c8492ef05520a381668b) | huihui-crypto |
@@ -102,8 +98,6 @@
 | 2026-12-16 | [chore(web): restore Feishu group community entries (revert #9769) (#9…](https://github.com/nexu-io/open-design/commit/a23b2a34d55db8ffc1159d877993c630c1f55f5f) | joeylee12629-star |
 | 2026-12-13 | [[OPEND-6213] feat: use workspace wallet decisions in Open Design Clou…](https://github.com/nexu-io/open-design/commit/b7b1fc18b5e15c70f8fc50b183a04c4325bcea8b) | open-design-crew[bot] |
 | 2026-12-10 | [[OPEND-3483] fix(daemon): preserve negotiated encoding on cold campai…](https://github.com/nexu-io/open-design/commit/5898d2fe6b4fe3696dac5b813a52a2ddeabbff45) | open-design-crew[bot] |
-| 2026-12-10 | [[OPEND-4242] fix(web): remove the home Test campaign replay control (…](https://github.com/nexu-io/open-design/commit/ea012e6208d210d02d45a330610cc18be5674700) | open-design-crew[bot] |
-| 2026-12-09 | [fix(daemon): provision isolated macOS session keychain for AMR and sa…](https://github.com/nexu-io/open-design/commit/7a50edc86d8bfc64dd702b3ebf33b438c4c22ac5) | lefarcen |
 
 [See all commits ↗](https://github.com/nexu-io/open-design/commits)
 

@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 129.2k |
+| ⭐ **Stars** | 129.6k |
 | 🍴 **Forks** | 16.8k |
-| 🐞 **Open issues + PRs** | [340](https://github.com/earendil-works/pi/issues) |
-| 💻 **Languages** | TypeScript 93% · Swift 2% · HTML 2% · C# 1% |
+| 🐞 **Open issues + PRs** | [345](https://github.com/earendil-works/pi/issues) |
+| 💻 **Languages** | TypeScript 93% · Swift 2% · HTML 1% · C# 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.11.0](https://github.com/earendil-works/pi/releases/tag/v1.11.0) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 226.4 MB |
+| 💾 **Size** | 227.5 MB |
 
 ## 📦 Recent releases
 
 ### [v1.11.0](https://github.com/earendil-works/pi/releases/tag/v1.11.0)
-<sub>2026-12-21 · 2d ago</sub>
+<sub>2026-12-21 · 3d ago</sub>
 
 > **New Features**
 > - **Decision and image models in `models.json`**: declare them with `"type": "classifier"` or `"type": "image"` on any provider, and adjust built-in ones with `classifierModelOverrides` and `imageModelOverrides`. See [Declare decision and image models](https://github.com/earendil-works/pi/blob/v1.11.0/packages/coding-agent/docs/models.md#declare-decision-and-image-models) and [Use decision models](https://github.com/earendil-works/pi/blob/v1.11.0/packages/coding-agent/docs/models.md#use-decision-models).
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0)
-<sub>2026-12-11 · 12d ago</sub>
+<sub>2026-12-11 · 13d ago</sub>
 
 > **New Features**
 > - **GPT-6.3 Astra**: available on the `openai` and `openai-codex` providers. See [Providers](https://github.com/earendil-works/pi/blob/v1.10.0/packages/coding-agent/docs/providers.md).
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.9.1](https://github.com/earendil-works/pi/releases/tag/v1.9.1)
-<sub>2026-12-10 · 13d ago</sub>
+<sub>2026-12-10 · 14d ago</sub>
 
 > **New Features**
 > - Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more [here](https://earendil.com/posts/radius/).
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0)
-<sub>2026-12-09 · 14d ago</sub>
+<sub>2026-12-09 · 15d ago</sub>
 
 > **New Features**
 > - **Google AI Ultra plan sign-in**: `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See [Google AI Ultra plan](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan).
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0)
-<sub>2026-12-03 · 20d ago</sub>
+<sub>2026-12-03 · 21d ago</sub>
 
 > **New Features**
 > - **[MCP 2026-07-28](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#protocol-versions):** Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `"protocol": "2026-07-28"` is set.
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [test(pi-roam): the script thread's cache folder goes once the thread …](https://github.com/earendil-works/pi/commit/9d2e9410962f1193111c219c830861f49e8d85d7) | badlogic |
-| 2026-12-24 | [refactor(pi-roam): the Role request's form goes, which nothing could …](https://github.com/earendil-works/pi/commit/718536ad8f4f6a0b743fd447132d96b20015aa4f) | badlogic |
-| 2026-12-24 | [fix(pi-roam): the browser's ResizeObserver note is no page error](https://github.com/earendil-works/pi/commit/32682f2278b7df5f461b9dc75c361ad09f88325c) | badlogic |
-| 2026-12-24 | [fix(pi-roam): a failed subagent's row says why in words, not "model_e…](https://github.com/earendil-works/pi/commit/43e5bbcd81cfc7f68ba5392c922981ff3629794a) | badlogic |
-| 2026-12-24 | [fix(chord,pi-roam): a plugin nobody edited no longer says "files chan…](https://github.com/earendil-works/pi/commit/882d0f10e2b2914cd856abf9d527e3363bece209) | badlogic |
-| 2026-12-24 | [fix(pi-roam): bind the agent tools test’s context methods to the real…](https://github.com/earendil-works/pi/commit/71bc7319baa9f19c2e4094c74b900793ab951f62) | badlogic |
-| 2026-12-24 | [fix(pi-roam): show a held list’s first failure while its watch waits …](https://github.com/earendil-works/pi/commit/8054b532a44e24e9864d63c744749fecb595d410) | badlogic |
-| 2026-12-24 | [docs(pi-roam): a plugin that keeps rows by a session or a person remo…](https://github.com/earendil-works/pi/commit/faee5c8dc0c64bc4b9bbcafe69f601375aa41467) | badlogic |
-| 2026-12-24 | [feat(pi-roam): agentAsks in /v1/testing: an open request of a session…](https://github.com/earendil-works/pi/commit/c949c75d6bda71dfdbd879404017c750ce624750) | badlogic |
-| 2026-12-24 | [fix(pi-roam): device code review follow-ups](https://github.com/earendil-works/pi/commit/d4b13774a1591bc29129be43abc4f3e03f0ad5fe) | mitsuhiko |
+| 2026-12-25 | [fix(pi-roam): the transcript keeps its end when WebKit puts back a po…](https://github.com/earendil-works/pi/commit/b0f6168147972926192fbf500d320666c042328c) | mitsuhiko |
+| 2026-12-25 | [fix(pi-roam): the figures' messages test says the session's cost](https://github.com/earendil-works/pi/commit/af101c22c96c41e673428eeed7bb6e101bf0c227) | mitsuhiko |
+| 2026-12-25 | [feat(pi-roam): the composer's cost is the session's, subagents includ…](https://github.com/earendil-works/pi/commit/51d8c1cc136602a6367d6e378a53d70a8c5cab5a) | mitsuhiko |
+| 2026-12-25 | [feat(durable): give programs up to 1 MiB of bash output](https://github.com/earendil-works/pi/commit/8e9c39d9de21c9747e45179a88910686451dd0e9) | mitsuhiko |
+| 2026-12-25 | [fix(roam): pass git review timeout in seconds, not milliseconds](https://github.com/earendil-works/pi/commit/0f7525ae679119d8ba19d2ccb91bb46e2cb4e275) | mitsuhiko |
+| 2026-12-25 | [fix(pi-roam): bump elanor-react to 0.3.3 (#13667)](https://github.com/earendil-works/pi/commit/d9d73d7184490a9048d9e6ad14c549c4c7bc9be0) | rwachtler |
+| 2026-12-25 | [fix(pi-roam): Back puts a transcript standing on its end at its new end](https://github.com/earendil-works/pi/commit/cd9c7cd4bcb93a318d99a7d6e2ccc9cea3aac6c7) | mitsuhiko |
+| 2026-12-25 | [fix(pi-roam): a layout's clamp of the transcript's position doesn't l…](https://github.com/earendil-works/pi/commit/0b0535f99b73449a03e86ea8476d157d6fe1149a) | mitsuhiko |
+| 2026-12-25 | [fix(ci): previews find the CI run's packages when it uploads more tha…](https://github.com/earendil-works/pi/commit/1bcdb950505f964c114d7a682b1b390e1d38ddae) | badlogic |
+| 2026-12-25 | [docs(pi-roam): an app gets on Home only by a tile, with a recipe; pro…](https://github.com/earendil-works/pi/commit/55314cefd9aca034a219fe19d35a6cc7ca984d2d) | badlogic |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

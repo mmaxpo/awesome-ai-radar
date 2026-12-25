@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 2.0k |
-| 🍴 **Forks** | 224 |
-| 🐞 **Open issues + PRs** | [105](https://github.com/mbillow/localthings/issues) |
+| ⭐ **Stars** | 2.1k |
+| 🍴 **Forks** | 229 |
+| 🐞 **Open issues + PRs** | [104](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2026-06-30 |
 | 📦 **Latest release** | [v0.43.0](https://github.com/mbillow/localthings/releases/tag/v0.43.0) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 10.2 MB |
+| 💾 **Size** | 9.3 MB |
 
 ## 📦 Recent releases
 
 ### [v0.43.0](https://github.com/mbillow/localthings/releases/tag/v0.43.0)
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > **🚀 Highlights**
 > - **Safer diagnostics.** Downloads now redact Wi-Fi passwords, remote-management PINs and other credentials, including inside embedded JSON. See the upgrade notes. Thanks to @Supremumguru! (#1235, #1153, for #1117)
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.42.0](https://github.com/mbillow/localthings/releases/tag/v0.42.0)
-<sub>2026-12-17 · 7d ago</sub>
+<sub>2026-12-17 · 8d ago</sub>
 
 > **🚀 Highlights**
 > - **Family Hub fridges.** The `25K_REF_LCD_FHUB10.0` sets up over Owner-PSK, with an ephemeral source port and per-href reads. Thanks to @Supremumguru and @davewilliamson! (#900, #1081)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0)
-<sub>2026-12-06 · 17d ago</sub>
+<sub>2026-12-06 · 18d ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbar announcements.** `tts.speak`, `media_player.play_media` and announcements play on the soundbar, without the cloud. Samsung's chime always plays first, and clips stop at about 41 s. Thanks to @vmonkey! (#912)
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.40.0](https://github.com/mbillow/localthings/releases/tag/v0.40.0)
-<sub>2026-11-26 · 28d ago</sub>
+<sub>2026-11-26 · 29d ago</sub>
 
 > **🚀 Highlights**
 > - **Powered-off appliances stay off after a restart.** A washer that drops off Wi-Fi once it turns itself off now shows off, not unavailable. Thanks to @vshijiav! (#845)
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [Fix triaged issues: TV standby address and wake MAC, 8888 washer ener…](https://github.com/mbillow/localthings/commit/03f3605c759e36ea54888fc45825fafdfddbfb17) | mbillow |
-| 2026-12-24 | [Update ruff to 0.17.8 and ty to 1.5.0 (#1259)](https://github.com/mbillow/localthings/commit/04b75f25886ac70581cdda1f2448592466f2f34d) | mbillow |
-| 2026-12-24 | [Stop a loop variable shadowing dataclasses.field (#1258)](https://github.com/mbillow/localthings/commit/def0db7874dfdc854cb9a9502aa1f63a7d47d61d) | mbillow |
-| 2026-12-24 | [Say one other owner recovered a WD90F53AVSUS key](https://github.com/mbillow/localthings/commit/bcd3ae478b74b45c07f31fefc74cf322cdae1745) | mbillow |
-| 2026-12-24 | [Test the Samsung The Freestyle 2nd Gen projector (SP-LFF3CLA)](https://github.com/mbillow/localthings/commit/0d41a06d5f08508457ae0ec4d38f326af3927c28) | parro75 |
-| 2026-12-24 | [docs: Bespoke built-in-hub laundry units don't persist OwnerPSK to th…](https://github.com/mbillow/localthings/commit/b3514b718ccacc1f219465eb5820717d4dec564d) | jason-a-alexander |
-| 2026-12-24 | [fix(tv): re-register the notification service on a new session (#1251)](https://github.com/mbillow/localthings/commit/053fcbeab9f0668b67933ec1fb4f7dc3a92fb315) | DavidGao520 |
-| 2026-12-24 | [Give device fixtures one format and add a dump triage script (#1255)](https://github.com/mbillow/localthings/commit/b1eae3661ba97f26b1c75e76fdd8bec605e74d11) | mbillow |
-| 2026-12-23 | [Lock dev dependencies and test the oldest supported core (#1252)](https://github.com/mbillow/localthings/commit/9e1657284f5c761826eba989cf6ccbf4562387f4) | mbillow |
-| 2026-12-23 | [Rule out gating behavior on a model number (#1250)](https://github.com/mbillow/localthings/commit/c81506271d2ccf39853ab2d18eebc45565681293) | mbillow |
+| 2026-12-25 | [Fix triaged issues: AC setpoint restored to a missing href, soundbar …](https://github.com/mbillow/localthings/commit/5a2a323ce95c2112be0d556446bd4f87dc0f0800) | mbillow |
+| 2026-12-25 | [Accept cycle label PRs without proof of each code](https://github.com/mbillow/localthings/commit/750dd936fa00b49858f43d645850fc383a041ed4) | mbillow |
+| 2026-12-25 | [docs: Say re-pairing restored one TV's key, not every appliance's](https://github.com/mbillow/localthings/commit/11286fb7897ee2e2ba8d52a6b75436350be838bb) | mbillow |
+| 2026-12-25 | [Fix Macedonian labels and add the strings it was missing](https://github.com/mbillow/localthings/commit/499c990b6bd65e6e8e7809d76001628ccdfe2490) | mbillow |
+| 2026-12-25 | [Add Macedonian translation (#1263)](https://github.com/mbillow/localthings/commit/4cf0515f8d5bace6522d08ad208667ea7e94ed0b) | Undergrounde |
+| 2026-12-25 | [Add Table_00 cycle labels for WW22N6850QX and DV22N6850HX (#1272)](https://github.com/mbillow/localthings/commit/07349b085c76e141db7f8503fe7bfc149d1094c5) | d01 |
+| 2026-12-25 | [docs(credential-acquisition): iOS re-onboard route for owned-but-keyl…](https://github.com/mbillow/localthings/commit/c9f741df7e5967966709e3308c588423a0fafc18) | brathjens |
+| 2026-12-25 | [Add TCP 8888 support for 2015 SHP/1.0 refrigerators (RF28HMELBSR) (#1…](https://github.com/mbillow/localthings/commit/5238b7e50b3915be9f73c183e6373c91714932f1) | wester911 |
+| 2026-12-25 | [Support sanitizingwash, addRinse and rinse-aid-empty alarm on dishwas…](https://github.com/mbillow/localthings/commit/5ea51a74d53c44127828ab021953c7d5dee682da) | wll1234 |
+| 2026-12-25 | [Check the remote's control permission for the TV actions (#1271)](https://github.com/mbillow/localthings/commit/e67d6a2d7f4a55b7206155e62b05ba5e0b4bf270) | Mitchx-Dev |
 
 [See all commits ↗](https://github.com/mbillow/localthings/commits)
 

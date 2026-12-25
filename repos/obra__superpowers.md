@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 343.1k |
+| ⭐ **Stars** | 343.5k |
 | 🍴 **Forks** | 30.4k |
-| 🐞 **Open issues + PRs** | [254](https://github.com/obra/superpowers/issues) |
+| 🐞 **Open issues + PRs** | [255](https://github.com/obra/superpowers/issues) |
 | 💻 **Languages** | Shell 62% · JavaScript 31% · Python 4% · TypeScript 1% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `brainstorming` `coding` `obra` `sdlc` `skills` `superpowers` `subagent-driven-development` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-24 (yesterday) |
 | 📅 **Created** | 2025-10-09 |
 | 📦 **Latest release** | [v7.1.0](https://github.com/obra/superpowers/releases/tag/v7.1.0) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v7.1.0](https://github.com/obra/superpowers/releases/tag/v7.1.0)
-<sub>2026-12-12 · 12d ago</sub>
+<sub>2026-12-12 · 13d ago</sub>
 
 > Brainstorming has a shorter path for small changes. If your agent can show you the whole fix in a message, you can approve it right there. Your agent also starts a new branch if you run a plan from `main` and asks before removing a worktree with uncommitted files.
 > **Brainstorming**
@@ -79,7 +79,7 @@
 > …
 
 ### [v6.4.2](https://github.com/obra/superpowers/releases/tag/v6.4.2)
-<sub>2026-09-25 · 2mo ago</sub>
+<sub>2026-09-25 · 3mo ago</sub>
 
 > `writing-plans` produces leaner plans, faster. Plans now record the decisions an implementer needs (signatures, test assertions, the spec's values) instead of writing out the code. Some frontier models, including Opus 5.5, could get overzealous during plan writing and, with certain prompting, would sometimes try to implement the entire project while designing the plan. The new skill keeps planning focused on the plan. When we reproduced the original report, the scratch builds went away, and plans took a quarter of the time and about a third of the tokens. Thanks to Harper Reed for the report and session bundle. (#2333)
 > **Writing Plans**

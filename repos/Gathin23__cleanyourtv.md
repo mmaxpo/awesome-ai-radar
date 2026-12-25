@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 66.4k |
+| ⭐ **Stars** | 66.6k |
 | 🍴 **Forks** | 8.9k |
-| 🐞 **Open issues + PRs** | [221](https://github.com/Gathin23/cleanyourtv/issues) |
-| 💻 **Languages** | Python 51% · Java 44% · Kotlin 2% · Shell 2% · PowerShell 1% |
+| 🐞 **Open issues + PRs** | [136](https://github.com/Gathin23/cleanyourtv/issues) |
+| 💻 **Languages** | Python 48% · Java 46% · Shell 2% · Kotlin 2% · PowerShell 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `adb` `android-tv` `claude-code` `debloat` `launcher` `xiaomi` `android-tv-launcher` `bloatware-removal` `google-tv` `smart-tv` `sony-bravia` `tcl` `adblock` `apple-tv` `fire-tv` `privacy` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-21 (2d ago) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2026-10-17 |
 | 📦 **Latest release** | [v3.8.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 110.3 MB |
+| 💾 **Size** | 112.8 MB |
 | 🌐 **Website** | https://cleanyour.tv |
 
 ## 📦 Recent releases
 
 ### [v3.8.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0) — CleanYourTV 3.8: the holiday edition
-<sub>2026-12-21 · 2d ago</sub>
+<sub>2026-12-21 · 3d ago</sub>
 
 > Thirteen days, **117 pull requests from 56 people**. CleanYourTV 3.8 is the **holiday edition**: the Christmas and New Year themes now bring a festive skin with them, fairy lights that light with your Wi-Fi signal, a tree or a star for Settings, and snow or confetti over the first Home of the day.
 > Since v3.7.0: **552 TV models** (from 542), **150 brands** (from 148), **43 add-ons** (from 41), **310 projects in the showcase** (from 301), the README in **20 languages** (from 17), **117 pull requests from 56 people**. No binaries, as always: build the launcher with `launcher/build-and-install.sh`.
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.7.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.7.0) — CleanYourTV 3.7: 36 languages and 542 TV models
-<sub>2026-12-08 · 15d ago</sub>
+<sub>2026-12-08 · 16d ago</sub>
 
 > Eighteen days, **434 pull requests from 170 people**. CleanYourTV 3.7 speaks **36 languages**: Japanese, Greek, Slovenian, Slovak and Hungarian join the launcher. The lists now cover **542 TV models from 148 brands**.
 > Since v3.6.0: **542 TV models** (from 504), **148 brands** (from 138), **36 languages** (from 31), **35 themes** (from 33), **41 add-ons** (from 39), **301 projects in the showcase** (from 268), **434 pull requests from 170 people**. No binaries, as always: build the launcher with `launcher/build-and-install.sh`.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [themes: christmas in eight high-resolution Commons photos (the drawn …](https://github.com/Gathin23/cleanyourtv/commit/2e51b2920d3c1162cdc1cbbcb760ff745a34e29a) | Gathin23 |
-| 2026-12-20 | [v3.8.0: launcher versionCode 17 / 3.8; the story's numbers brought to…](https://github.com/Gathin23/cleanyourtv/commit/07d4f221fdb83089f048a2c5447ee7fffc1c3ec8) | Gathin23 |
-| 2026-12-19 | [Launcher: the winter skins, christmas and new-year: fairy lights on t…](https://github.com/Gathin23/cleanyourtv/commit/6d5f962e6a2060f1f4315f285a1d35c46ceaa04c) | Gathin23 |
-| 2026-12-17 | [Round BR fixes: tests that pinned the launcher's Java or the recipes'…](https://github.com/Gathin23/cleanyourtv/commit/2dddc26058c59f5b308a4064d20b17be1346b105) | Gathin23 |
-| 2026-12-17 | [Merge PR #5042: docs: a Google Play services beta without cast_tv_dyn…](https://github.com/Gathin23/cleanyourtv/commit/aaceeef10483f905a37244621a178a3365c4ce75) | Gathin23 |
-| 2026-12-17 | [Merge PR #5041: examples: add a seventh Philips Google TV TA1 set (65…](https://github.com/Gathin23/cleanyourtv/commit/38837aad477030f54a183b254372714cc4ede3d5) | Gathin23 |
-| 2026-12-17 | [Merge PR #5038: addons: Jain Panchang, an offline Jain calendar](https://github.com/Gathin23/cleanyourtv/commit/14a04021d71449da8c4e04191da73f1b0f533d2f) | Gathin23 |
-| 2026-12-17 | [Merge PR #5037: examples: add the Hisense 43A6H (US) to the songshan …](https://github.com/Gathin23/cleanyourtv/commit/cedc12b073d5c2899e21eac44b66caf3fe6ad0cc) | Gathin23 |
-| 2026-12-17 | [Merge PR #5036: examples: TCL 55S450G-CA 17-day lived-with follow-up …](https://github.com/Gathin23/cleanyourtv/commit/75d818d7c69fb8038bcd2c40a37673dc96632229) | Gathin23 |
-| 2026-12-17 | [Merge PR #5035: tests: the second-list docstrings stop counting folde…](https://github.com/Gathin23/cleanyourtv/commit/00559586be798a515cf914c6b8a664c0b9fb0521) | Gathin23 |
+| 2026-12-25 | [Round BS: fixes folded in on merge, tables and cards regenerated](https://github.com/Gathin23/cleanyourtv/commit/d91ee8b08864e39164218bc880ddebe323ac41c1) | Gathin23 |
+| 2026-12-25 | [Merge PR #5209: examples: TCL 65C655 Pro (Turkey) as another unit of …](https://github.com/Gathin23/cleanyourtv/commit/b6eb003973583e65b40f9f58de2f7f511b1185c4) | Gathin23 |
+| 2026-12-25 | [Merge PR #5207: Showcase: add better-tv](https://github.com/Gathin23/cleanyourtv/commit/5681098572920589662e299eac48a890183995a5) | Gathin23 |
+| 2026-12-25 | [Merge PR #5206: SHOWCASE: add M3 Home, a Material 3 Expressive fork (…](https://github.com/Gathin23/cleanyourtv/commit/b56cfd9500d10815ea3acb9f73bec9f7f846fc57) | Gathin23 |
+| 2026-12-25 | [Merge PR #5205: Add example: SHARP 4T-M60Q6CA (Android 6.0)](https://github.com/Gathin23/cleanyourtv/commit/aef5d05bb2ca8c64523d7acf55b6f5ed8d5d52ce) | Gathin23 |
+| 2026-12-25 | [Merge PR #5202: SHOWCASE: add DisplayX, a wallpaper-first Google TV-s…](https://github.com/Gathin23/cleanyourtv/commit/0e6a49e72e050cb1d98ac4df5293c032be4a59fe) | Gathin23 |
+| 2026-12-25 | [Merge PR #5201: launcher: build-and-install.ps1 keeps non-ASCII lette…](https://github.com/Gathin23/cleanyourtv/commit/ed81757264c9b574b7ff7d2509ab4c8a3466cff7) | Gathin23 |
+| 2026-12-25 | [Merge PR #5200: Add Snowa 55SSD-SMART TV-R2VM3 (m7332) debloat list](https://github.com/Gathin23/cleanyourtv/commit/8f2d48ffe385705f2fa47ef4f3e8f842ff474086) | Gathin23 |
+| 2026-12-25 | [Merge PR #5199: docs: document ADB port 7637 on the KBS Hi3798MV310 T…](https://github.com/Gathin23/cleanyourtv/commit/1759445a42769caa046139b3bf535ea42ac3ff65) | Gathin23 |
+| 2026-12-25 | [Merge PR #5189: Launcher: fill the missing Bengali strings](https://github.com/Gathin23/cleanyourtv/commit/bcea71b0a513e9f92844001cc88e4f81f35cdaf2) | Gathin23 |
 
 [See all commits ↗](https://github.com/Gathin23/cleanyourtv/commits)
 

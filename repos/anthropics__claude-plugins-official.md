@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 50.5k |
+| ⭐ **Stars** | 50.6k |
 | 🍴 **Forks** | 5.4k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/anthropics/claude-plugins-official/issues) |
 | 💻 **Languages** | Python 62% · TypeScript 25% · JavaScript 9% · HTML 3% · Shell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `mcp` `skills` |
-| 🕒 **Last activity** | 2026-12-21 (2d ago) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2025-11-20 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 22.0 MB |
+| 💾 **Size** | 21.9 MB |
 | 🌐 **Website** | https://code.claude.com/docs/en/plugins |
 
 ## 📦 Recent releases

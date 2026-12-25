@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.7k |
-| 🍴 **Forks** | 904 |
-| 🐞 **Open issues + PRs** | [288](https://github.com/vastsa/PI-Desktop/issues) |
+| 🍴 **Forks** | 905 |
+| 🐞 **Open issues + PRs** | [245](https://github.com/vastsa/PI-Desktop/issues) |
 | 💻 **Languages** | TypeScript 50% · JavaScript 30% · Rust 15% · CSS 3% · HTML 2% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `pi-desktop` `ai-agent` `coding-agent` `desktop-app` `electron` `global` `i18n` `local-first` `mcp` `pi-agent` `plugins` `react` `rust` `typescript` `pi` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2023-03-22 |
 | 📦 **Latest release** | [v0.25.1](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.1) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 246.4 MB |
+| 💾 **Size** | 246.7 MB |
 | 🌐 **Website** | https://www.aiuo.net |
 
 ## 📦 Recent releases
 
-### [v0.25.2-beta.4](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.4) _(pre-release)_
+### [v0.25.2-beta.5](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.5) _(pre-release)_
 <sub>2026-12-24 · today</sub>
+
+> **What's Changed**
+> * fix(i18n): describe shared sidecar OOM as runtime-wide interruption by @skyler-developer in https://github.com/vastsa/PI-Desktop/pull/3136
+> * fix(host-core): require a new report after a blocked completion by @skyler-developer in https://github.com/vastsa/PI-Desktop/pull/3140
+> * fix(transcript): keep upward wheel intent when scroll arrives late by @vastsa in https://github.com/vastsa/PI-Desktop/pull/3139
+> * fix(desktop): prevent dev React performance.measure OOM and guard sendToRenderer by @ZhouJ-sh in https://github.com/vastsa/PI-Desktop/pull/3138
+> * fix(files): preserve Windows links and resolve deep chat references by @chengzhi-c in https://github.com/vastsa/PI-Desktop/pull/2819
+> …
+
+### [v0.25.2-beta.4](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.4) _(pre-release)_
+<sub>2026-12-24 · yesterday</sub>
 
 > **What's Changed**
 > * fix(goals): keep accepted continuations active when deadline cleanup fails by @Linuxdazhao in https://github.com/vastsa/PI-Desktop/pull/2884
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.25.2-beta.3](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.3) _(pre-release)_
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > **What's Changed**
 > * fix(agent-runtime): send thought signature sentinel for unsigned Gemini 3+ tool calls by @XingLiu0923 in https://github.com/vastsa/PI-Desktop/pull/3090
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.25.2-beta.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.2) _(pre-release)_
-<sub>2026-12-22 · 2d ago</sub>
+<sub>2026-12-22 · 3d ago</sub>
 
 > **What's Changed**
 > * feat(webui): show the session context card on the LAN WebUI by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/3069
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.25.1](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.1)
-<sub>2026-12-21 · 2d ago</sub>
+<sub>2026-12-21 · 3d ago</sub>
 
 > **What's Changed**
 > * feat(ci): add stateful incremental and sharded PR reviews by @vastsa in https://github.com/vastsa/PI-Desktop/pull/3010
@@ -79,27 +90,20 @@
 > * feat(scheduling): decouple async background Bash tasks and cross-turn subagents by @vastsa in https://github.com/vastsa/PI-Desktop/pull/3012
 > …
 
-### [v0.25.1-beta.3](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.1-beta.3) _(pre-release)_
-<sub>2026-12-21 · 2d ago</sub>
-
-> **What's Changed**
-> * chore(release): bundle File Manager 0.16.0 and prepare v0.25.1-beta.3 by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/3068
-> **Full Changelog**: https://github.com/vastsa/PI-Desktop/compare/v0.25.1-beta.2...v0.25.1-beta.3
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [Merge pull request #3157 from vastsa/fix/3153-cooperative-steering](https://github.com/vastsa/PI-Desktop/commit/43dadef31ae0c46e8abf5b392cf9e75b5c05a5eb) | vastsa |
-| 2026-12-24 | [Merge main after landing request segments](https://github.com/vastsa/PI-Desktop/commit/e4d5ddc4ce976acbbb7d5fddf3abf43069e21741) | vastsa |
-| 2026-12-24 | [Merge pull request #3156 from vastsa/fix/3151-request-segments](https://github.com/vastsa/PI-Desktop/commit/d9f228bdf5818e21387f55a03a3ef8a4259d5147) | vastsa |
-| 2026-12-24 | [test(steering): accept skipped tool rows in run header contract](https://github.com/vastsa/PI-Desktop/commit/a6d53aa624b8381aa6d5d019d8dd9e1ab3c2c448) | vastsa |
-| 2026-12-24 | [test(steering): integrate the chronological interruption check](https://github.com/vastsa/PI-Desktop/commit/8b41530129cc3575c4dcc2902f3306c403c7d3b3) | vastsa |
-| 2026-12-24 | [test(chat): verify interrupted continuations in transcript order](https://github.com/vastsa/PI-Desktop/commit/35799ef927775ae329deea1d49646be9d93c9e6e) | vastsa |
-| 2026-12-24 | [fix(steering): invalidate pending tool admissions without stopping work](https://github.com/vastsa/PI-Desktop/commit/a417ff9780e90cc5e123e2ee4eacd297b2fdf45a) | vastsa |
-| 2026-12-24 | [fix(chat): preserve transcript boundaries across automatic continuations](https://github.com/vastsa/PI-Desktop/commit/b36c1179fe74de73508ad5c2186a2f5ffc7bfc68) | vastsa |
-| 2026-12-24 | [Merge pull request #2849 from Linuxdazhao/perf/thread-scroll-mask](https://github.com/vastsa/PI-Desktop/commit/ca9eafaf974dd47222084687cdd528b643524fda) | vastsa |
-| 2026-12-24 | [fix(chat): narrow transcript mask optimization to theme surfaces](https://github.com/vastsa/PI-Desktop/commit/663da977d64e0b6aae8a8de24ec82c14d80fad90) | Linuxdazhao |
+| 2026-12-25 | [Merge pull request #3185 from vastsa/fix/model-context-scrub-ui](https://github.com/vastsa/PI-Desktop/commit/b07a10221f0b3c6c3c38fc72dda4a5360920ffd9) | vastsa |
+| 2026-12-25 | [fix(models): retry failed context scrub saves](https://github.com/vastsa/PI-Desktop/commit/f0987685d433ec33038e3e3d765882379f54746f) | vastsa |
+| 2026-12-25 | [fix(models): stabilize composer context scrub UI and drag](https://github.com/vastsa/PI-Desktop/commit/663e04b8626d08314a9aee0310710c062be19abc) | v_wyxgwang |
+| 2026-12-25 | [feat(models): adjust per-model context budgets from the composer (#3184)](https://github.com/vastsa/PI-Desktop/commit/f7905a9e6afd68322e34db88a366d27f4e9967af) | vastsa |
+| 2026-12-25 | [docs(models): register the context preference decision](https://github.com/vastsa/PI-Desktop/commit/cb4cc8ae02780d9760e54fd121c1b47560d641a3) | vastsa |
+| 2026-12-25 | [test(models): synchronize keyboard input with picker focus](https://github.com/vastsa/PI-Desktop/commit/2b172c2a56d4914fdacaac119f0bd331377bcf11) | vastsa |
+| 2026-12-25 | [feat(models): adjust per-model context budgets from the composer](https://github.com/vastsa/PI-Desktop/commit/942969798f7cabbcbae5ffcb2220f42f658a2e31) | vastsa |
+| 2026-12-25 | [Merge pull request #3134 from vastsa/pi/issue-3128-51491501995-1](https://github.com/vastsa/PI-Desktop/commit/759c30bbd9bad640272e0b530e042392b2779e5c) | vastsa |
+| 2026-12-25 | [Merge remote-tracking branch 'origin/main' into pi/issue-3128-5149150…](https://github.com/vastsa/PI-Desktop/commit/3d26478db48100c835a1da017ad04ad1478aa58f) | github-actions[bot] |
+| 2026-12-25 | [fix(work-panel): preserve explicit collapse across session switches](https://github.com/vastsa/PI-Desktop/commit/65d56d651af3f3ca6f12032d46456adb92ed4aca) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/vastsa/PI-Desktop/commits)
 

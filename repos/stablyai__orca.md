@@ -20,28 +20,50 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 209.8k |
-| 🍴 **Forks** | 13.6k |
-| 🐞 **Open issues + PRs** | [14.5k](https://github.com/stablyai/orca/issues) |
-| 💻 **Languages** | TypeScript 97% · JavaScript 2% |
+| ⭐ **Stars** | 212.6k |
+| 🍴 **Forks** | 13.8k |
+| 🐞 **Open issues + PRs** | [14.3k](https://github.com/stablyai/orca/issues) |
+| 💻 **Languages** | TypeScript 96% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `openclaw` `runtime` `swarm` `ade` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2026-03-17 |
-| 📦 **Latest release** | [v1.4.321](https://github.com/stablyai/orca/releases/tag/v1.4.321) — 2026-12-23 |
+| 📦 **Latest release** | [v1.4.322](https://github.com/stablyai/orca/releases/tag/v1.4.322) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 5817.7 MB |
+| 💾 **Size** | 6081.9 MB |
 | 🌐 **Website** | https://orca.dev |
 
 ## 📦 Recent releases
 
+### [android-v0.0.83](https://github.com/stablyai/orca/releases/tag/android-v0.0.83) — Orca Mobile Android android-v0.0.83 _(pre-release)_
+<sub>2026-12-24 · today</sub>
+
+> **Answer bot questions in chat, restore your last screen, and improved interfaces**
+> Reply to bot questions and set up tools directly inside your chats, pick up right where you left off after Android closes the app, and enjoy improved, cleaner interfaces across Bots, Activity, and Tasks.
+> **New in this release**
+> - 💬 **Answer bot questions in chat:** Reply to pending bot questions right inside the chat with item context, answered counts, and quick jumps back to the source conversation.
+> - 🔌 **Unified setup cards:** Connecting Google, Composio, webhooks, offers, and new bots now runs through cleaner, consistent cards right inside chat.
+> - 🔄 **Pick up where you left off:** Reopens your last screen after the OS closes Orca and preserves unsaved chat drafts when you switch apps.
+> …
+
+### [v1.4.322](https://github.com/stablyai/orca/releases/tag/v1.4.322)
+<sub>2026-12-24 · today</sub>
+
+> [Previous release · v1.4.321](https://github.com/stablyai/orca/releases/tag/v1.4.321)
+> **Cross-window dragging, reopen closed chats and Muse Code Support**
+> Drag work between Orca windows, bring back a closed chat with one shortcut and chat with Muse Code.
+> > 💡 **Missing Claude Opus 5.6?** Run `claude update` in a terminal.
+> **New in this release**
+> - **Drag between windows.** Move a bot, workspace, project or tab into a compatible Orca window, or drag files from Orca out to other apps.
+> …
+
 ### [mobile-ios-symbols-v0.0.83](https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.83) — Orca Mobile iOS symbols mobile-ios-symbols-v0.0.83 _(pre-release)_
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > Source maps and debug symbols for Orca Mobile iOS crash reports. Install the app from the App Store or TestFlight.
 
 ### [v1.4.321](https://github.com/stablyai/orca/releases/tag/v1.4.321)
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > **Customizable sidebar sections, draggable terminal panes**
 > This patch includes everything from [v1.4.320](https://github.com/stablyai/orca/releases/tag/v1.4.320), including the option to show or hide sidebar sections and drag terminal panes between tabs without losing your session.
@@ -52,7 +74,7 @@
 > …
 
 ### [v1.4.320](https://github.com/stablyai/orca/releases/tag/v1.4.320)
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > **Customizable sidebar sections, draggable terminal panes**
 > Choose which sections your left sidebar shows, and drag terminal panes between tabs without losing your session.
@@ -62,42 +84,20 @@
 > **New in this release**
 > …
 
-### [android-v0.0.82](https://github.com/stablyai/orca/releases/tag/android-v0.0.82) — Orca Mobile Android android-v0.0.82 _(pre-release)_
-<sub>2026-12-22 · yesterday</sub>
-
-> **Unified Bot Folders 📁, Activity on the main tab bar, Tasks "For you" and cleaner interfaces**
-> Your desktop bot folders — with their custom icons and colours — now mirror straight onto your phone's Bots tab. Also in this release:
-> - Jump straight into **Activity** from the main tab bar (with Usage one tap away in **More**)
-> - Cleaner, refreshed interfaces across **Sessions**, **Workspaces**, and **Tasks** (which now opens straight to what's yours across every source)
-> - Mention bots across paired computers with **@**, and read cleaner chats with capsule steps and calmer notices
-> **New in this release**
-> …
-
-### [v1.4.319](https://github.com/stablyai/orca/releases/tag/v1.4.319)
-<sub>2026-12-22 · 2d ago</sub>
-
-> **Agent auto updates, experimental threads**
-> > 💡 **Not seeing Claude Opus 5.6?** Run `claude update` in a terminal to get the latest model.
-> Orca now keeps Claude Code up to date for you where it can, and reminds you when other agents have updates, so you get new models sooner. Threads, still experimental, give you quick agent conversations right from the left sidebar, with no project or bot to set up.
-> 🔑 **DeepSeek Harness (DSH) permission fix:** saved DSH chats set to **Full access** open and keep working, including chats switched between Ask and Full access.
-> Plus: bot picture previews, keyboard navigation in Items search, and fixes across chat, settings and mobile.
-> > Windows ARM64 stays on version 1.4.317 in this release.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [fix(git): refuse reverting shallow-clone boundary commits (#78370)](https://github.com/stablyai/orca/commit/edb9aa17fdf6c00dac6d617889673bf857ae1eae) | LeonEvo1103 |
-| 2026-12-24 | [feat(orchestration): report a new worker worktree's base ref and docu…](https://github.com/stablyai/orca/commit/07e95008407f0a6aafab7fc3dd0d12fd71b5fce6) | nwparker |
-| 2026-12-24 | [fix(sidebar): identify Qoder CLI, Qoder CLI CN, MiMo Code and OpenCod…](https://github.com/stablyai/orca/commit/68e63196b8b85b7bae46e15712cabd7c1b6b5497) | xiaoyuCR7 |
-| 2026-12-24 | [fix(antigravity): follow the Keychain lock state on Macs started over…](https://github.com/stablyai/orca/commit/b5f3313cfc63ad2ea04b6ef69e7efaded0241c19) | niqibiao |
-| 2026-12-24 | [fix(native-chat): keep agent replies from cutting off a Codex answer …](https://github.com/stablyai/orca/commit/d0dc73392241b3f4abc7d77345a7ce90130d39b9) | Ellebam |
-| 2026-12-24 | [fix(accounts): let a Claude refresh retry backup logins held after a …](https://github.com/stablyai/orca/commit/4ba006f580bd869d7e583726df010e87c9dee13e) | nwparker |
-| 2026-12-24 | [refactor(store): name the store's set and get types once (#80246)](https://github.com/stablyai/orca/commit/61fc1ac5548d44b51599ea4b9fdf559e1d468b9d) | nwparker |
-| 2026-12-24 | [fix(codex): keep approvals of mcp_tool hooks in managed Codex homes (…](https://github.com/stablyai/orca/commit/842c22097fbab797b10a90d8d5f80a9a1bfe5443) | nwparker |
-| 2026-12-24 | [fix(emulator): give Android ax nodes the 0..1 frame that tap uses (#8…](https://github.com/stablyai/orca/commit/cc33d6a8f50da36a7008840e75289c035ca4d4f2) | nwparker |
-| 2026-12-24 | [test(sidebar): remove a flaky UI test for the turned-off WSL notice (…](https://github.com/stablyai/orca/commit/0bb7179700b690b58a434a2eda6ede2567d4dbc7) | nwparker |
+| 2026-12-25 | [fix(tasks): list a project's work once its Git remote is added (#82193)](https://github.com/stablyai/orca/commit/d14b7dcd0b4c3a5465d0220086219ed8e7e3f3cf) | RickyYii |
+| 2026-12-25 | [fix(checks-panel): keep a comment's text when you leave before GitHub…](https://github.com/stablyai/orca/commit/1b89ac58de6878c6add57a0c937799afb50d0d6e) | RickyYii |
+| 2026-12-25 | [fix(i18n): translate folded GitHub comment labels on desktop and phon…](https://github.com/stablyai/orca/commit/6a1be5a1e4cb8320f005bbc8f7c6dc6ed99dd813) | og-response |
+| 2026-12-25 | [fix(project-groups): match git whitespace rules in nested repo .gitig…](https://github.com/stablyai/orca/commit/8419c0fae24e8aecba793dd7ea9540310408ceb2) | qybaihe |
+| 2026-12-25 | [fix(ai-vault): recover Cursor workspace locations on Windows and Linu…](https://github.com/stablyai/orca/commit/0fda00061009d885c0830ad309188f2d00da96b4) | Pr1p |
+| 2026-12-25 | [fix(bots): count a repo checked out on several machines once on the p…](https://github.com/stablyai/orca/commit/1509d89f4fb4e0854b40b229a2a99278d362f043) | cnsanxs |
+| 2026-12-25 | [fix(worktrees): keep an unmerged branch when the main checkout is det…](https://github.com/stablyai/orca/commit/b9ee624210e64cc9ae5e38e609710717e6ee564d) | Arnobrizwan |
+| 2026-12-25 | [fix(i18n): translate the older terminal hosts group in Manage session…](https://github.com/stablyai/orca/commit/a38d14aa7aea1625192ffe0ab8036cfc99d2e4da) | og-response |
+| 2026-12-25 | [fix(mobile): commit every change when Create PR runs on more than 1,0…](https://github.com/stablyai/orca/commit/2dd66a54a98c8c3423d2e0cd10f6befdbed285c9) | nonpapfif |
+| 2026-12-25 | [perf(inbox): watch bot host changes only for retained items (#82474)](https://github.com/stablyai/orca/commit/89c0a1019c53e6f3df20e823c364d3419e201eb3) | nwparker |
 
 [See all commits ↗](https://github.com/stablyai/orca/commits)
 

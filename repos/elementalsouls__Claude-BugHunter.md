@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 40.7k |
+| ⭐ **Stars** | 40.8k |
 | 🍴 **Forks** | 3.5k |
-| 🐞 **Open issues + PRs** | [27](https://github.com/elementalsouls/Claude-BugHunter/issues) |
+| 🐞 **Open issues + PRs** | [30](https://github.com/elementalsouls/Claude-BugHunter/issues) |
 | 💻 **Languages** | Python 93% · PowerShell 4% · Shell 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-security` `anthropic` `application-security` `bug-bounty` `bugbounty` `bugcrowd` `claude` `claude-code` `claude-skills` `ethical-hacking` `hackerone` `offensive-security` `pentesting` `red-team` `security-tools` `web-security` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2026-05-05 |
 | 📦 **Latest release** | [v2.1.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.1.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1.1) — v2.1.1 — security + feature release
-<sub>2026-12-15 · 8d ago</sub>
+<sub>2026-12-15 · 9d ago</sub>
 
 > Security + feature release. Ships the four GitHub Security Advisories fixed on `main` after the v2.1.0 tag (which lagged 118 commits):
 > - **GHSA-4wf7-g5hc-fwv5**, **GHSA-vf2h-gj32-wqpj** — dashboard DNS-rebinding (Host-header validation)
@@ -71,6 +71,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/09c9e52071ce32380b81dbacc534b80b51c50fec) | github-actions[bot] |
 | 2026-12-24 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/03d9b39dd521ca48d0fa19c4485fd7ca5c91d5fd) | github-actions[bot] |
 | 2026-12-23 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/bffea524abb2a9e5c841e9019d36c57ce5494bbd) | github-actions[bot] |
 | 2026-12-22 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/5c820cff3ae3e9926d4e7ae7460b344a5ac3ea99) | github-actions[bot] |
@@ -80,7 +81,6 @@
 | 2026-12-19 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/54a615a88344aca269882156db9fc83ad829f056) | github-actions[bot] |
 | 2026-12-18 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/224ed6eeb34408612d5e83971088cb7fc0d136a0) | github-actions[bot] |
 | 2026-12-17 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/884d37270e5e5ed46deaa917921a3ce2db2d0d4c) | github-actions[bot] |
-| 2026-12-16 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/8107feba70652b4593099b6e69614e501dc5cc9c) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/elementalsouls/Claude-BugHunter/commits)
 

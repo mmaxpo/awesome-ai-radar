@@ -26,11 +26,11 @@
 | 💻 **Languages** | MDX 70% · TypeScript 30% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `framer-motion` `nextjs` `react` `tailwindcss` `typescript` `components` `shadcn-ui` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 83.5 MB |
+| 💾 **Size** | 84.2 MB |
 | 🌐 **Website** | https://magicui.design |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [fix(particles): draw the requested number of particles once per frame…](https://github.com/magicuidesign/magicui/commit/3b75c0bc973ffd6d9b04701d5801f1dfe702e59a) | dillionverma |
+| 2026-12-25 | [fix(seo): publish ISO dates and a valid logo in article metadata (#1195)](https://github.com/magicuidesign/magicui/commit/685013a651482aefc10ae4a92fcb52524a878b8d) | dillionverma |
+| 2026-12-25 | [fix(hooks): check registry inputs before formatting staged files (#1194)](https://github.com/magicuidesign/magicui/commit/1be40bcf210e5cef67d8a9c137c8c26956d545e1) | dillionverma |
+| 2026-12-25 | [fix(docs): preserve default exports in manual installs (#1193)](https://github.com/magicuidesign/magicui/commit/878ad0f8e0f7d25b6a429ce9071d173de494a5ac) | dillionverma |
+| 2026-12-25 | [fix(animated-theme-toggler): hydrate the next-themes demo with a save…](https://github.com/magicuidesign/magicui/commit/bd75c6edac27c9093ad980f40d21b85bcafba09c) | dillionverma |
+| 2026-12-24 | [fix(tweet-card): show Community Notes (#1191)](https://github.com/magicuidesign/magicui/commit/278d890b2f76defd6a3313b5c24e82c307f802e5) | gggscript |
 | 2026-12-23 | [feat(docs): generate manual install commands from the registry (#1180)](https://github.com/magicuidesign/magicui/commit/d14087cfba7c74ad9ac8d2bc5a4f161292269578) | jinho-yeom |
 | 2026-12-23 | [chore(registry): delete three files that nothing generates (#1187)](https://github.com/magicuidesign/magicui/commit/60fd1de05a376ba016ac1e8ec813016263a2d7da) | dillionverma |
 | 2026-12-23 | [fix(analytics): count a page view on client navigation (#1186)](https://github.com/magicuidesign/magicui/commit/9a5b394708ed4bae69dadda9a3ff4daadb2d1309) | dillionverma |
 | 2026-12-23 | [Merge pull request #1190 from magicuidesign/tooling-17-pnpm-11](https://github.com/magicuidesign/magicui/commit/652ef32ab2d6811430aa124991104744290819e9) | dillionverma |
-| 2026-12-23 | [Merge remote-tracking branch 'origin/main' into tooling-17-pnpm-11](https://github.com/magicuidesign/magicui/commit/f7ef745c12c3e3b7eacf92755dc91da92bd4d00b) | dillionverma |
-| 2026-12-23 | [fix(smooth-cursor): keep the native cursor for reduced motion (#1185)](https://github.com/magicuidesign/magicui/commit/b0068abbc7fb666232452bb9c3367b23dc35842c) | dillionverma |
-| 2026-12-23 | [fix(bento-grid): open the calendar on its selected month (#1184)](https://github.com/magicuidesign/magicui/commit/99a4f3d5c01ea95ae990ad26e0edefb3e597cea9) | dillionverma |
-| 2026-12-23 | [fix(globe): keep the page usable without WebGL and after unmount (#1183)](https://github.com/magicuidesign/magicui/commit/b69929b9556791afa4f94df65d259fa50b997eae) | dillionverma |
-| 2026-12-23 | [fix(deps): update hast-util-from-html to resolve parse5 advisory (#1182)](https://github.com/magicuidesign/magicui/commit/f84f4d8e6ff04e5ca5792952f5fdcb26c3694b07) | dillionverma |
-| 2026-12-23 | [build: move to pnpm 11](https://github.com/magicuidesign/magicui/commit/a566a8ff9cadd8fa2ef569b12943d4ed06715afd) | dillionverma |
 
 [See all commits ↗](https://github.com/magicuidesign/magicui/commits)
 

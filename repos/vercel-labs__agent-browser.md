@@ -26,7 +26,7 @@
 | 💻 **Languages** | Rust 95% · TypeScript 3% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-01-11 |
 | 📦 **Latest release** | [v0.45.1](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.45.1](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1)
-<sub>2026-12-15 · 9d ago</sub>
+<sub>2026-12-15 · 10d ago</sub>
 
 > **New Features**
 > - Added **post-action delta observations (`--observe`)**: opt in via `--observe`, `AGENT_BROWSER_OBSERVE`, `observe` in config, or the typed `observe` argument on 30 page-changing MCP tools and `batch` to return bounded multi-hunk snapshot deltas after actions and `wait` commands, settle triggered CDP requests while surfacing failed HTTP responses and uncaught page errors, and render compact `treeChange`-only deltas as readable diffs (#2881, #2886, #2927, #2928, #2929, #2934)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.45.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.0)
-<sub>2026-11-25 · 28d ago</sub>
+<sub>2026-11-25 · 29d ago</sub>
 
 > **New Features**
 > - Added a **Firefox engine** driven over WebDriver BiDi: pass `--engine firefox` (or set `AGENT_BROWSER_ENGINE=firefox`) with Firefox 150 or newer to drive a local Firefox install with snapshots and `@eN` refs across open and closed shadow roots and iframes, `find` locators, shared form preconditions and error codes (`fill`, `type`, `check`, `uncheck`, `select --by`), right-click, middle-click, and modifier keys (`--button`, `--modifiers`), network routes and HAR capture, `--allowed-domains`, downloads, viewport, media, geolocation, header, and offline emulation, isolated windows, `--pin-tab`, screenshots, PDF export, and dashboard live view (#2205, #2206, #2207, #2208, #2595, #2633)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [fix(daemon): bound the runtime shutdown so a normal exit cannot hang …](https://github.com/vercel-labs/agent-browser/commit/335ab46ba904ae5f899f7024edbcd93d2464e705) | Railly |
+| 2026-12-24 | [perf(diff): decode once when screenshots match (#3077)](https://github.com/vercel-labs/agent-browser/commit/9e068c8645f512f8854337d19bb93e831ac10979) | Railly |
+| 2026-12-24 | [fix(install): compare Chrome versions numerically (#3036)](https://github.com/vercel-labs/agent-browser/commit/30f7ad58f67643d101c52749ab0d6e88287c8ad3) | Railly |
+| 2026-12-24 | [perf(eve): probe the sandbox agent-browser version once per session (…](https://github.com/vercel-labs/agent-browser/commit/292faa5d04c2ea784aae34881383a3a97c533639) | Railly |
 | 2026-12-22 | [fix(keyboard): send key events when the focus takes no text (#3054)](https://github.com/vercel-labs/agent-browser/commit/4afc37cda839e2b6c6811c8967cfea98e8193492) | Railly |
 | 2026-12-22 | [Add a floating window to watch and take over the active session (#2466)](https://github.com/vercel-labs/agent-browser/commit/c9af3ac1032af9293a28b166622d2dc6845ee879) | Railly |
 | 2026-12-21 | [fix(skills): resolve Snyk W011 and W013 warnings in discovery stub (#…](https://github.com/vercel-labs/agent-browser/commit/04a1760c08d130cb8d2da1073d1f9cb5a7b6503d) | antfu |
 | 2026-12-20 | [Fix the port race in docs route tests (#2865)](https://github.com/vercel-labs/agent-browser/commit/bd5d91b1a0c56ea784a2198fb2e55b228d1c2559) | lahfir |
 | 2026-12-19 | [fix(chrome): add --no-sandbox when running inside a macOS Seatbelt sa…](https://github.com/vercel-labs/agent-browser/commit/bc164e7293773c52daa7444d79984543099a5c2f) | Railly |
 | 2026-12-19 | [perf(cli): cut warm input, liveness, and cold daemon startup latency …](https://github.com/vercel-labs/agent-browser/commit/e227defb7d5b8b8a5c75b13f39613701483190b0) | Railly |
-| 2026-12-19 | [fix(cli): keep trace and profiler stop waiting when the CDP event buf…](https://github.com/vercel-labs/agent-browser/commit/725eacb50a95c5fc43163c8e23b4bfd9c554e70a) | Railly |
-| 2026-12-18 | [perf(flow): skip the deferred replay poll for a command that sends no…](https://github.com/vercel-labs/agent-browser/commit/9f01d4036f9abab5841f0bd759e128002d64ddbf) | Railly |
-| 2026-12-18 | [fix(flow): ignore unfinished beacons when pinning and prefer user-par…](https://github.com/vercel-labs/agent-browser/commit/ed013c7919d514160a27a821e76874c12e7177ad) | Railly |
-| 2026-12-18 | [feat(flow): report session_required on unauthenticated cold runs (#2969)](https://github.com/vercel-labs/agent-browser/commit/1e0ba649d8aae782166ebfdfba1b57b7435ebf98) | Railly |
 
 [See all commits ↗](https://github.com/vercel-labs/agent-browser/commits)
 

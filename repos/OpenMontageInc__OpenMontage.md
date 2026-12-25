@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 90.8k |
-| 🍴 **Forks** | 12.4k |
-| 🐞 **Open issues + PRs** | [418](https://github.com/OpenMontageInc/OpenMontage/issues) |
+| ⭐ **Stars** | 91.0k |
+| 🍴 **Forks** | 12.5k |
+| 🐞 **Open issues + PRs** | [420](https://github.com/OpenMontageInc/OpenMontage/issues) |
 | 💻 **Languages** | Python 73% · HTML 16% · JavaScript 5% · TypeScript 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `agent` `agentic-ai` `ai` `claude` `copilot` `cursor` `elevenlabs` `ffmpeg` `flux` `image-generation` `open-source` `openai` `python` `remotion` `stable-diffusion` `text-to-speech` `text-to-video` `video-generation` `video-production` |
@@ -41,6 +41,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [fix(schema): edit_decisions accepts the Explainer scene props it rend…](https://github.com/OpenMontageInc/OpenMontage/commit/cdf36a075870201b164c1d865c00dbf7243c9ac0) | executorrr86 |
+| 2026-12-24 | [fix(explainer): theme heading font in TextCard, StatCard and HeroTitl…](https://github.com/OpenMontageInc/OpenMontage/commit/283b0282076c0ef64ef47304a29d3a76501c8aaf) | executorrr86 |
 | 2026-12-18 | [fix(video_stitch): keep fractional source frame rates (#1046)](https://github.com/OpenMontageInc/OpenMontage/commit/4daa0566053be270ee6109dee0b0c940bcce7301) | HEOJUNFO |
 | 2026-12-18 | [fix(video_compose): accept the scene_plan artifact in the slideshow g…](https://github.com/OpenMontageInc/OpenMontage/commit/6c2829ac7f3c4dfba2ee3bd85010d0aaebe1b41e) | executorrr86 |
 | 2026-12-17 | [fix(line_chart): print years on the x axis instead of "2.0K" (#922)](https://github.com/OpenMontageInc/OpenMontage/commit/e919f29169d0e62fb32cce6bf5da5cb031dff8ec) | executorrr86 |
@@ -49,8 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-16 | [fix(code_snippet): honor the declared border_radius and width inputs …](https://github.com/OpenMontageInc/OpenMontage/commit/65eca8b00baf55b836cd243bade66d998357b4d9) | bbudaedu |
 | 2026-12-15 | [fix(audio_mixer): full_mix target_duration no longer truncates at ran…](https://github.com/OpenMontageInc/OpenMontage/commit/5e978c76d30dd8f209f27ef332be02099ec2807e) | executorrr86 |
 | 2026-12-14 | [fix(audio_mixer): stop the ducked music bed from being cut short (#1045)](https://github.com/OpenMontageInc/OpenMontage/commit/f8caaff1a75e4ebd231748890d311dd7bed89e41) | calesthio |
-| 2026-12-14 | [feat(video): add HappyWan on fal (#1042)](https://github.com/OpenMontageInc/OpenMontage/commit/690db8771e3c8ee62ca1fdf5dd92f2a39721d0af) | calesthio |
-| 2026-12-14 | [feat(graphics): add GPT Image 2.6 on fal (#1043)](https://github.com/OpenMontageInc/OpenMontage/commit/1ec7efc2f6c4a4c7a74f04a097defdc29235f87c) | calesthio |
 
 [See all commits ↗](https://github.com/OpenMontageInc/OpenMontage/commits)
 

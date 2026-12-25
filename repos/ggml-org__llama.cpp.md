@@ -20,70 +20,70 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 140.5k |
+| ⭐ **Stars** | 140.7k |
 | 🍴 **Forks** | 27.8k |
 | 🐞 **Open issues + PRs** | [3.4k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 18% · Python 7% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13685](https://github.com/ggml-org/llama.cpp/releases/tag/b13685) — 2026-12-24 |
+| 📦 **Latest release** | [b13710](https://github.com/ggml-org/llama.cpp/releases/tag/b13710) — 2026-12-25 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 548.2 MB |
+| 💾 **Size** | 550.7 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13685](https://github.com/ggml-org/llama.cpp/releases/tag/b13685) _(pre-release)_
-<sub>2026-12-24 · today</sub>
+### [b13710](https://github.com/ggml-org/llama.cpp/releases/tag/b13710) _(pre-release)_
+<sub>2026-12-25 · today</sub>
 
 > <details open>
-> ggml : add HGGC backend (#34899)
-> * ggml : add PPU backend
-> Enable PPU inference through the HGGC runtime and ACBLAS.
-> Reuse CUDA kernels with backend registration, build support and fallbacks for NVIDIA-only paths.
-> Assisted-by: Qoder
-> …
-
-### [b13683](https://github.com/ggml-org/llama.cpp/releases/tag/b13683) _(pre-release)_
-<sub>2026-12-24 · today</sub>
-
-> <details open>
-> opencl : fix remaining warm program cache misses (#35699)
+> opencl : add CONV_3D GMEM bin kernel (#32269)
 > </details>
 > **Website:**
 > - <https://llama.app>
 > **Attestations:**
 > …
 
-### [b13682](https://github.com/ggml-org/llama.cpp/releases/tag/b13682) _(pre-release)_
-<sub>2026-12-24 · today</sub>
+### [b13709](https://github.com/ggml-org/llama.cpp/releases/tag/b13709) _(pre-release)_
+<sub>2026-12-25 · today</sub>
 
 > <details open>
-> opencl : fix Adreno 830 invalid work-group size in q6_K tiled GEMM (#31485)
+> sycl: fix local memory size in SOFT_MAX (#35708)
 > </details>
 > **Website:**
 > - <https://llama.app>
 > **Attestations:**
 > …
 
-### [b13681](https://github.com/ggml-org/llama.cpp/releases/tag/b13681) _(pre-release)_
-<sub>2026-12-24 · today</sub>
+### [b13708](https://github.com/ggml-org/llama.cpp/releases/tag/b13708) _(pre-release)_
+<sub>2026-12-25 · today</sub>
 
 > <details open>
-> llama : gather DFlash target features on the target device (#35642)
+> sycl: F16-KV and re-tiled Q8_0 decode arms for fattn-dpas on Xe2 (#32486)
 > </details>
 > **Website:**
 > - <https://llama.app>
 > **Attestations:**
 > …
 
-### [b13680](https://github.com/ggml-org/llama.cpp/releases/tag/b13680) _(pre-release)_
+### [b13707](https://github.com/ggml-org/llama.cpp/releases/tag/b13707) _(pre-release)_
 <sub>2026-12-24 · today</sub>
 
 > <details open>
-> hex-gdn: use widening multiply on qf16 add result in f16 output path (#34902)
+> server : read videos with vllm-d3 in /v1/systemone (#35240)
+> * server : read videos with vllm-d3 in /v1/systemone
+> Assisted-by: Claude Opus 5.5
+> * mtmd : hard-code the vllm-d3 video limits, no new gguf metadata
+> ---------
+> …
+
+### [b13706](https://github.com/ggml-org/llama.cpp/releases/tag/b13706) _(pre-release)_
+<sub>2026-12-24 · today</sub>
+
+> <details open>
+> opencl: support q8_0 get rows (#32204)
 > </details>
 > **Website:**
 > - <https://llama.app>
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [model : set n_rot for plamo2 (#35789)](https://github.com/ggml-org/llama.cpp/commit/3eb48dc7ea7bfedc76724ce88c37ac02825f268d) | kangtegong |
-| 2026-12-24 | [models : add GLM-5.4 text support (#35707)](https://github.com/ggml-org/llama.cpp/commit/29bf7a1b237341063bd14b40b3b372eeec218c2c) | notforu777 |
-| 2026-12-24 | [vulkan: add Intel Xe2 int8 coopmat matmul support (#35560)](https://github.com/ggml-org/llama.cpp/commit/0e0a8c2e4f414ba22a5ce609c2d89dd62c0e7976) | 0cc4m |
-| 2026-12-24 | [ui: fix skip reasoning after a tool call (#35777)](https://github.com/ggml-org/llama.cpp/commit/b01ad285306969f03b94e3948b7f48dd283d4c6a) | 0x3ddie |
-| 2026-12-24 | [ggml : add HGGC backend (#34899)](https://github.com/ggml-org/llama.cpp/commit/5f85959287ca8e7e9bdeff2b03508be33e384010) | shizongcaiAlibaba |
-| 2026-12-24 | [ui: use the regular MCP sign-in for the Hugging Face MCP server (#35588)](https://github.com/ggml-org/llama.cpp/commit/fe3744d1126ad9b43f792fc1fa225a11914c256d) | allozaur |
-| 2026-12-24 | [opencl : fix remaining warm program cache misses (#35699)](https://github.com/ggml-org/llama.cpp/commit/d5805a310531ead22814f7be4c148252bb0bcb4b) | MultiVerse2501 |
-| 2026-12-24 | [opencl : fix Adreno 830 invalid work-group size in q6_K tiled GEMM (#…](https://github.com/ggml-org/llama.cpp/commit/f8d1d48fd4856fbef46afc68c231255b2721eca0) | fasternfaster |
-| 2026-12-24 | [llama : gather DFlash target features on the target device (#35642)](https://github.com/ggml-org/llama.cpp/commit/1d113fe07aaf9ab8cd2348b386df10c6df711374) | am17an |
-| 2026-12-23 | [hex-gdn: use widening multiply on qf16 add result in f16 output path …](https://github.com/ggml-org/llama.cpp/commit/d3b8b1d7ade42f50a92ff964f469385b182dc79b) | aparmp-quic |
+| 2026-12-25 | [opencl : add CONV_3D GMEM bin kernel (#32269)](https://github.com/ggml-org/llama.cpp/commit/5090ef2882aa8c665218b633b840ef48afd186c0) | kurquhar |
+| 2026-12-25 | [sycl: fix local memory size in SOFT_MAX (#35708)](https://github.com/ggml-org/llama.cpp/commit/4d2408eae12dd2c937c6ee5d3325f2fcbcd9b009) | LyriC-spec |
+| 2026-12-25 | [sycl: F16-KV and re-tiled Q8_0 decode arms for fattn-dpas on Xe2 (#32…](https://github.com/ggml-org/llama.cpp/commit/237d04487aef89b40e1b564bda5843308ac71b48) | anantshri |
+| 2026-12-24 | [server : read videos with vllm-d3 in /v1/systemone (#35240)](https://github.com/ggml-org/llama.cpp/commit/6db905fd7330a1684474c418282effaf8f418a6a) | lllincoln |
+| 2026-12-24 | [opencl: support q8_0 get rows (#32204)](https://github.com/ggml-org/llama.cpp/commit/830f776cda5508e407b4fe307090337060b7b63e) | kurquhar |
+| 2026-12-24 | [opencl : add F32 POOL_2D support (#35763)](https://github.com/ggml-org/llama.cpp/commit/b3c478156041f545dc4f36a036e1a283ccac62b2) | huadeng408 |
+| 2026-12-24 | [ggml-cpu : use fused multiply-add in q4_K_q8_K NEON i8mm path to matc…](https://github.com/ggml-org/llama.cpp/commit/0fd7adf8e96a15903f4d77e452b23c9eddfe1151) | nikhilfujitsu |
+| 2026-12-24 | [ggml-cpu(riscv): use explicit RMM rounding in quantize_row_q8_0 and q…](https://github.com/ggml-org/llama.cpp/commit/307b5013a193e311a028ddb043454fdd5a7e6590) | carlosqwqqwq |
+| 2026-12-24 | [Build: add Haiku support (#33168)](https://github.com/ggml-org/llama.cpp/commit/9c6a37dab2ee86d34a054ec69a984fc26c108d56) | linuxid10t |
+| 2026-12-24 | [mtmd: phonon - space Japanese text, split long text on CJK, Devanagar…](https://github.com/ggml-org/llama.cpp/commit/8d72c26b8e9099e8e009ca94dad708e149171c0a) | davencyw |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

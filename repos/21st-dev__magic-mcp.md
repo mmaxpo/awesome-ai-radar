@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/21st-dev/magic-mcp)
 
-> The 21st MCP server for your editor, formerly Magic MCP. Find real UI with its code, show options, check the UI your agent wrote: the 21st MCP server and four skills
+> Give your agent taste. The 21st MCP server for your editor, formerly Magic MCP: find real UI with its code, show options, check the UI your agent wrote
 
 ## 📝 Notes
 
@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.2k |
-| 🍴 **Forks** | 630 |
+| 🍴 **Forks** | 632 |
 | 🐞 **Open issues + PRs** | [14](https://github.com/21st-dev/magic-mcp/issues) |
 | 💻 **Languages** | TypeScript 96% · Dockerfile 4% |
 | 📜 **License** | ISC |
 | 🏷 **Topics** | `21st` `claude` `cursor` `mcp` `model-context-protocol` `react` `tailwindcss` `ui-components` `ai-agents` `codex` `cursor-plugin` `design` `shadcn-ui` |
-| 🕒 **Last activity** | 2026-12-23 (yesterday) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2025-02-19 |
 | 📦 **Latest release** | [v0.2.3](https://github.com/21st-dev/magic-mcp/releases/tag/v0.2.3) — 2026-09-09 |
 | 🌿 **Default branch** | `main` |
@@ -47,6 +47,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [21st plugin 1.2.1](https://github.com/21st-dev/magic-mcp/commit/1d2f4f380841dc1fa5a1d4661665f0aa3be56117) | serafimcloud |
+| 2026-12-24 | [Contact address: support@21st.dev (#101)](https://github.com/21st-dev/magic-mcp/commit/fb1a4d1288850a018561dff73a6cde31e3310bc2) | serafimcloud |
 | 2026-12-23 | [21st plugin 1.2.0](https://github.com/21st-dev/magic-mcp/commit/256ec4d2e1a6acd911fb9f8e10f5db9bcf41dc1a) | serafimcloud |
 | 2026-12-23 | [21st plugin 1.2.0](https://github.com/21st-dev/magic-mcp/commit/713bf2b7fffaef9a537fe7f533aae74ec5d2d33a) | serafimcloud |
 | 2026-12-07 | [Ship all nine 21st skills and sign in without an API key (#94)](https://github.com/21st-dev/magic-mcp/commit/4c9de1cef4d47d37a5a5a02880c93e4a8c3b0847) | Rahuchpred |
@@ -55,8 +57,6 @@
 | 2026-09-01 | [feat: self-hosted marketplace indexes + direct-add install instructions](https://github.com/21st-dev/magic-mcp/commit/6e5a43d3621442a450948864a74396d206b23c65) | bunasQ |
 | 2026-08-31 | [feat: add Codex plugin manifest (.codex-plugin/plugin.json) for the C…](https://github.com/21st-dev/magic-mcp/commit/90efda5edd79c56a296fa892c8bea60867c06c7f) | bunasQ |
 | 2026-08-31 | [feat: package the 21st MCP as an agent plugin (Cursor / Claude / Grok…](https://github.com/21st-dev/magic-mcp/commit/0410559c03e20dadcdc4b97c8e36510bf2a99df1) | bunasQ |
-| 2026-07-31 | [0.2.2: stop asking a question that is already answered](https://github.com/21st-dev/magic-mcp/commit/dfba16c1b9baa63ed4efd0c69121ed08ba697b1a) | serafimcloud |
-| 2026-07-24 | [0.2.1: keep the raw endpoint URL out of human-facing copy](https://github.com/21st-dev/magic-mcp/commit/b3ea2b7e0ff09e2d11dffd1e4fd0ef7f05077b8d) | serafimcloud |
 
 [See all commits ↗](https://github.com/21st-dev/magic-mcp/commits)
 

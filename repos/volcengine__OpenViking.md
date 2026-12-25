@@ -26,17 +26,28 @@
 | 💻 **Languages** | Python 45% · TypeScript 22% · JavaScript 19% · Rust 8% · CSS 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` `magpie-plugin` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2026-01-05 |
-| 📦 **Latest release** | [cli@0.5.8](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.8) — 2026-12-24 |
+| 📦 **Latest release** | [openviking-superagent@0.6.0](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.6.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 480.3 MB |
+| 💾 **Size** | 480.7 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
-### [openviking-superagent-windows@0.6.0-windows-preview-b8340cc3dbd1](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.6.0-windows-preview-b8340cc3dbd1) — OpenViking SuperAgent Windows preview 0.6.0-windows-preview-b8340cc3dbd1 _(pre-release)_
+### [openviking-superagent@0.6.0](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.6.0) — OpenViking SuperAgent 0.6.0
 <sub>2026-12-24 · today</sub>
+
+> **Install**
+> macOS / Linux / WSL2 (this version):
+> ```sh
+> curl -fsSL https://ovrelease.tos-cn-beijing.volces.com/superagent/releases/0.6.0/install.sh | sh -s -- --version 0.6.0
+> ```
+> Windows users: use the PowerShell one-line installer in the shared guide below. Windows previews are published separately; this command and these release assets are for macOS / Linux.
+> …
+
+### [openviking-superagent-windows@0.6.0-windows-preview-b8340cc3dbd1](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.6.0-windows-preview-b8340cc3dbd1) — OpenViking SuperAgent Windows preview 0.6.0-windows-preview-b8340cc3dbd1 _(pre-release)_
+<sub>2026-12-24 · yesterday</sub>
 
 > Windows x64 preview of OpenViking SuperAgent, built for `openviking-superagent@0.6.0` from b8340cc3dbd13414f71f79cd7104233f03887222.
 > Install the current Windows preview:
@@ -47,12 +58,12 @@
 > …
 
 ### [cli@0.5.8](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.8)
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > _No notes._
 
 ### [v0.6.0](https://github.com/volcengine/OpenViking/releases/tag/v0.6.0)
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > **中文**
 > v0.6.0 将 OpenViking SuperAgent 合入主仓库，新增 `viking://buckets` 命名空间并把会话图片持久化到记忆，Compile 统一为一条先规划、再校验的流水线，同时减少检索、存储与 PostgreSQL 链路的冗余 I/O，并移除一批旧接口。
@@ -63,35 +74,24 @@
 > …
 
 ### [python-sdk@0.1.26](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.26)
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > _No notes._
-
-### [openviking-superagent@0.5.8-final-preview.3](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.8-final-preview.3) — OpenViking SuperAgent 0.5.8-final-preview.3 _(pre-release)_
-<sub>2026-12-23 · yesterday</sub>
-
-> **Install**
-> macOS / Linux / WSL2 (this version):
-> ```sh
-> curl -fsSL https://ovrelease.tos-cn-beijing.volces.com/superagent/releases/0.5.8-final-preview.3/install.sh | sh -s -- --version 0.5.8-final-preview.3
-> ```
-> Windows users: use the PowerShell one-line installer in the shared guide below. Windows previews are published separately; this command and these release assets are for macOS / Linux.
-> …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [feat(feishu): 为后台导入接入自适应流控与重试 (#9729)](https://github.com/volcengine/OpenViking/commit/6d5d6e9522e957e246b263bc0237fe545c44670f) | zhoujh01 |
-| 2026-12-24 | [fix(superagent): align report disclosure, reply routing and default a…](https://github.com/volcengine/OpenViking/commit/b8340cc3dbd13414f71f79cd7104233f03887222) | PapriKey |
-| 2026-12-24 | [Fix/compile stable reduce groups (#9812)](https://github.com/volcengine/OpenViking/commit/faf0c18389e509505663e2a6c80c86fa10a77073) | lihaozheCharlie1 |
-| 2026-12-24 | [fix(parse): restore CJK text and align font headings in local PDFs (#…](https://github.com/volcengine/OpenViking/commit/2e67d39fd36c1648293dd2b417c66babfaff20cb) | ShaoZegangByte |
-| 2026-12-24 | [feat(console): clarify Router mentions and track compact and legacy t…](https://github.com/volcengine/OpenViking/commit/f5655424980c9bb928b3e34481356f9d4ad27675) | PapriKey |
-| 2026-12-24 | [feat(superagent): add grep/glob search and layered read/list for Open…](https://github.com/volcengine/OpenViking/commit/76e782d468095796e56ca731e05d6c4f90dc0626) | gaolingxiao001 |
-| 2026-12-24 | [chore(superagent): release 0.6.0 (#9835)](https://github.com/volcengine/OpenViking/commit/3953c7d0a075265cf7102db228a2c4c9fd2de3b2) | krsish |
-| 2026-12-24 | [fix(hermes-plugin): show the user when automatic context is off (#9833)](https://github.com/volcengine/OpenViking/commit/4b055ff677584f8b22b7b7aa5f7912cd075f7824) | t0saki |
-| 2026-12-24 | [feat(superagent): enable release upgrades on native Termux arm64 (#9251)](https://github.com/volcengine/OpenViking/commit/e5a1249619b251f167075374b267abb46fe4f47d) | nexw |
-| 2026-12-24 | [fix(superagent): bound concurrent inline image preparation (#9800)](https://github.com/volcengine/OpenViking/commit/d56dd0aa01b60751a7dcde36ce02c0a3d113ce07) | nexw |
+| 2026-12-25 | [Feat/compile taxonomy (#9850)](https://github.com/volcengine/OpenViking/commit/2c492899579746e65b91a40b538abb67c309e254) | lihaozheCharlie1 |
+| 2026-12-25 | [fix(react): close the file tree hover hint when the pointer leaves (#…](https://github.com/volcengine/OpenViking/commit/8b9eefd78f36ada06525d0e7aadb6daa7f4f60b6) | openviking-superagent |
+| 2026-12-25 | [feat(directory-expire): 支持 account 粒度目录过期清理 (#9870)](https://github.com/volcengine/OpenViking/commit/adbda7e9ac6de0ff148dbf0667fe9bb752ca73d8) | qin-ctx |
+| 2026-12-25 | [perf(superagent): deduplicate Router preferences and preserve sender …](https://github.com/volcengine/OpenViking/commit/5b363f47d7f5ca59fd0cd1bcd98d75a9514d3bf0) | PapriKey |
+| 2026-12-25 | [feat(parse): 飞书人员提及显示姓名和邮箱 (#9851)](https://github.com/volcengine/OpenViking/commit/dbd69e8aed12c0b1af6f355f0d28e6b0109f111a) | zhoujh01 |
+| 2026-12-25 | [refactor(task): 拆分 TaskEmitter 与任务 handlers 目录并将清理域更名为 target (#9883)](https://github.com/volcengine/OpenViking/commit/9db4da5c3d54c62973887e5962533eff69411f3b) | qin-ctx |
+| 2026-12-25 | [fix(fs): 修复 Windows LocalFS stat 目录误报不存在 (#9879)](https://github.com/volcengine/OpenViking/commit/1f0b34a3f5d77e25078cad3fa1edec30b8a4c9bd) | hezhang-1216 |
+| 2026-12-25 | [perf(grep): defer file metadata lookups and make ignore probing confi…](https://github.com/volcengine/OpenViking/commit/62d0d2817e139ad18a8f581fdfadd9163bff13f1) | wangtao9 |
+| 2026-12-25 | [fix(fs): HTTP stat 固定刷新元信息 (#9871)](https://github.com/volcengine/OpenViking/commit/7f4648114829a26d6a51a513e3c4f7f46db79e44) | hezhang-1216 |
+| 2026-12-25 | [fix(superagent): show held group messages as context only (#9875)](https://github.com/volcengine/OpenViking/commit/5533c8c44fedc96ec1a437d00523c7506f09fd65) | yaokuku123 |
 
 [See all commits ↗](https://github.com/volcengine/OpenViking/commits)
 

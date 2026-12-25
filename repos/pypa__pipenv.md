@@ -22,21 +22,63 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [6](https://github.com/pypa/pipenv/issues) |
+| 🐞 **Open issues + PRs** | [3](https://github.com/pypa/pipenv/issues) |
 | 💻 **Languages** | Python 83% · HTML 17% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2017-01-20 |
-| 📦 **Latest release** | [v2026.15.0](https://github.com/pypa/pipenv/releases/tag/v2026.15.0) — 2026-12-24 |
+| 📦 **Latest release** | [v2026.17.3](https://github.com/pypa/pipenv/releases/tag/v2026.17.3) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 237.3 MB |
+| 💾 **Size** | 238.5 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
+### [v2026.17.3](https://github.com/pypa/pipenv/releases/tag/v2026.17.3) — Release v2026.17.3
+<sub>2026-12-25 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Fixed**
+> - Reject overlapping dev pins before writing pylock to prevent invalid lock file generation
+> - Restore installable development lock for releases to ensure correct dependency resolution
+> - Reject overlapping development dependency pins before writing the lockfile, preventing invalid lock states
+> - Restore installable development lock for release workflows
+> …
+
+### [v2026.17.1](https://github.com/pypa/pipenv/releases/tag/v2026.17.1) — Release v2026.17.1
+<sub>2026-12-25 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Fixed**
+> - Reuse cached Simple API responses during `pylock` generation to avoid redundant network requests when the warm cache contains valid data
+> ---
+> 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.17.0...v2026.17.1
+
+### [v2026.17.0](https://github.com/pypa/pipenv/releases/tag/v2026.17.0) — Release v2026.17.0
+<sub>2026-12-25 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Added**
+> - Launch interactive Bash shell directly in compatibility mode for improved shell integration
+> - Support native shell mode for a more seamless shell experience
+> **Changed**
+> - Defer CLI imports for version and help commands, improving startup performance
+> …
+
+### [v2026.16.0](https://github.com/pypa/pipenv/releases/tag/v2026.16.0) — Release v2026.16.0
+<sub>2026-12-25 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Added**
+> - Install `pipdeptree` on demand for `graph` and `update` commands, removing it as a vendored dependency
+> **Changed**
+> - Vendored pipdeptree's Python graph core into Pipenv directly, simplifying the dependency graph worker and package model
+> - Refactored `update` command to build reverse dependencies from installed metadata
+> …
+
 ### [v2026.15.0](https://github.com/pypa/pipenv/releases/tag/v2026.15.0) — Release v2026.15.0
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Added**
@@ -46,64 +88,20 @@
 > - Reject malformed pylock fields (non-string values, empty arrays, invalid nested paths) during both validation and direct conversion
 > …
 
-### [v2026.14.5](https://github.com/pypa/pipenv/releases/tag/v2026.14.5) — Release v2026.14.5
-<sub>2026-12-23 · yesterday</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Fixed**
-> - Escaped Rich markup in CLI path and package name output to prevent formatting errors when paths or names contain markup-like characters
-> - Escaped Rich markup in `check`, `scan`, and `audit` command output to prevent rendering issues with special characters
-> - Preserved packages whose environment marker joins an `extra` condition with `or`, preventing incorrect package exclusion
-> - Preserved decisive marker clauses that appear alongside unsupported marker comparisons
-> …
-
-### [v2026.14.4](https://github.com/pypa/pipenv/releases/tag/v2026.14.4) — Release v2026.14.4
-<sub>2026-12-22 · 2d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Fixed**
-> - Escape Rich markup in virtualenv paths, exception messages, and error output to prevent rendering artifacts
-> - Print install output, script output, pylock paths, and errors without Rich markup parsing
-> - Prefer CPython over PyPy when interpreter versions tie during environment resolution
-> - Run `EDITOR` directly without a shell, and correctly handle editor values that include arguments
-> …
-
-### [v2026.14.3](https://github.com/pypa/pipenv/releases/tag/v2026.14.3) — Release v2026.14.3
-<sub>2026-12-21 · 3d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Fixed**
-> - Escape Rich markup in PEP 508 parse failure output to prevent formatting errors during `check` and `scan` commands
-> - Print PEP 508 parse failure messages without markup or emoji processing for cleaner error output
-> - Reject pylock files that are missing a `packages` array during `clean` operations
-> - Read the correct lock file before inspecting installed packages during `clean` and `sync --clean`
-> …
-
-### [v2026.14.2](https://github.com/pypa/pipenv/releases/tag/v2026.14.2) — Release v2026.14.2
-<sub>2026-12-18 · 5d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Added**
-> - Support for `pylock.toml` as the only lock file format via new `lock_format` option
-> - `pylock.toml` is now read during `check`, `scan`, and `audit` commands when it is the only lock file present
-> - Build `pylock.toml` from the pure-python resolver's files
-> **Fixed**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [Release v2026.15.0](https://github.com/pypa/pipenv/commit/ac6bd462421c7f7c7446859532f37413336acb85) | matteius |
-| 2026-12-24 | [Bumped version to 2026.15.0.](https://github.com/pypa/pipenv/commit/9148b868c69f5e35c3b37cd89f56f7ded84f7cb8) | matteius |
-| 2026-12-24 | [Merge pull request #6976 from jimmyallinai/fix/pylock-convert-malform…](https://github.com/pypa/pipenv/commit/a30796df71ca6a8cb5d7d0fc4a822119f25bb751) | matteius |
-| 2026-12-24 | [Merge pull request #6975 from pypa/feat/project-aware-audit](https://github.com/pypa/pipenv/commit/66d4139f7b1268fc284f826769811926e28de34b) | matteius |
-| 2026-12-24 | [fix: reject malformed pylock before reading extras/groups](https://github.com/pypa/pipenv/commit/3c747973e0d88060cb89b478034d947c31b8e4bb) | jimmyallinai |
-| 2026-12-24 | [fix: reject empty audit dry runs and honor explicit pin-only scans](https://github.com/pypa/pipenv/commit/50dd1fd37a9b376eae641630df65d764003e54de) | matteius |
-| 2026-12-24 | [fix: reject malformed pylock fields in direct conversion](https://github.com/pypa/pipenv/commit/4bff0c509f8c6c2ca45b88bd511d26c560c40437) | jimmyallinai |
-| 2026-12-24 | [fix: audit the target interpreter and roll back paired lock writes](https://github.com/pypa/pipenv/commit/3217fddf3e68ab573e2fdd2611d495253608d48d) | matteius |
-| 2026-12-24 | [Merge remote-tracking branch 'origin/main' into feat/project-aware-audit](https://github.com/pypa/pipenv/commit/80a9048f26135b5d860eea6c3754b94dcf704312) | matteius |
-| 2026-12-24 | [Merge pull request #6974 from jimmyallinai/fix/pylock-archive-tool-ha…](https://github.com/pypa/pipenv/commit/38cb022c614445ff9f809ca8fdd5dc92fa407a28) | matteius |
+| 2026-12-25 | [Release v2026.17.3](https://github.com/pypa/pipenv/commit/3b6c0d2f0ee33db4a0ceaed176b4d277b7f68117) | matteius |
+| 2026-12-25 | [Bumped version to 2026.17.3.](https://github.com/pypa/pipenv/commit/e35045bfe27b0611698076484c822d463693c64d) | matteius |
+| 2026-12-25 | [fix: reject overlapping dev pins before writing pylock](https://github.com/pypa/pipenv/commit/bf2d5d8a893f8009692b93c04d2000dd1c322c67) | matteius |
+| 2026-12-25 | [test: isolate cache warning assertions from CLI logging](https://github.com/pypa/pipenv/commit/1e16a47b698dd6f2303525c5233e35941c709f7b) | matteius |
+| 2026-12-25 | [fix: restore an installable development lock for releases](https://github.com/pypa/pipenv/commit/0046f3504f6a9ca654bae84361411bec9d61975f) | matteius |
+| 2026-12-25 | [Release v2026.17.2](https://github.com/pypa/pipenv/commit/9c1b763c7b0e894819cf82a100024c33d96f5493) | matteius |
+| 2026-12-25 | [Bumped version to 2026.17.2.](https://github.com/pypa/pipenv/commit/2d8334ea2ffece73672428c657c2e77afdd9fff8) | matteius |
+| 2026-12-25 | [upgrade lock](https://github.com/pypa/pipenv/commit/49eb48f4d6061c59360013479f09a66d90dc2e64) | matteius |
+| 2026-12-25 | [Merge pull request #7021 from pypa/fix/simple-cache-transition](https://github.com/pypa/pipenv/commit/cb9cee2cf781c348355ba3001acaa9a7e02972bb) | matteius |
+| 2026-12-25 | [fix: treat HTTP Vary mismatches as cache misses](https://github.com/pypa/pipenv/commit/f3db552c146994f7cb6899c9af9dfa8d855acd08) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

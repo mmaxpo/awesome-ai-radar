@@ -20,23 +20,56 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 275.9k |
-| 🍴 **Forks** | 63.2k |
-| 🐞 **Open issues + PRs** | [58.7k](https://github.com/NousResearch/hermes-agent/issues) |
+| ⭐ **Stars** | 276.1k |
+| 🍴 **Forks** | 63.3k |
+| 🐞 **Open issues + PRs** | [59.0k](https://github.com/NousResearch/hermes-agent/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 28% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-agents` `llm` `anthropic` `chatgpt` `claude` `claude-code` `codex` `hermes` `hermes-agent` `nous-research` `openai` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2025-07-22 |
-| 📦 **Latest release** | [v1.1.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0) — 2026-12-23 |
+| 📦 **Latest release** | [v1.1.1](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1825.6 MB |
+| 💾 **Size** | 1832.6 MB |
 | 🌐 **Website** | https://hermesagent.com |
 
 ## 📦 Recent releases
 
-### [canary.20261224T064601Z-v1.1.0](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261224T064601Z-v1.1.0) — Hermes Agent canary canary.20261224T064601Z-v1.1.0 _(pre-release)_
+### [canary.20261225T064627Z-v1.1.1](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261225T064627Z-v1.1.1) — Hermes Agent canary canary.20261225T064627Z-v1.1.1 _(pre-release)_
+<sub>2026-12-25 · today</sub>
+
+> **Hermes Agent v1.1.1+canary.20261225T064627Z (canary.20261225T064627Z-v1.1.1)**
+> **Release Date:** December 25, 2026
+> **Downloads**
+> **Hermes Desktop**
+> | OS | Architecture | Download |
+> |---|---|---|
+> …
+
+### [canary.20261224T205128Z-v1.1.1](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261224T205128Z-v1.1.1) — Hermes Agent canary canary.20261224T205128Z-v1.1.1 _(pre-release)_
 <sub>2026-12-24 · today</sub>
+
+> **Hermes Agent v1.1.1+canary.20261224T205128Z (canary.20261224T205128Z-v1.1.1)**
+> **Release Date:** December 24, 2026
+> **Downloads**
+> **Hermes Desktop**
+> | OS | Architecture | Download |
+> |---|---|---|
+> …
+
+### [v1.1.1](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1) — Hermes Agent v1.1.1
+<sub>2026-12-24 · today</sub>
+
+> **Hermes Agent v1.1.1**
+> **Release Date:** December 24, 2026
+> > Patch release. It fixes sign-in for the Hermes Mobile apps against a v1.1.0 gateway, and rolls up the 45 PRs merged since v1.1.0 for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.2.0.
+> **Desktop downloads**
+> | Platform | Installer |
+> |---|---|
+> …
+
+### [canary.20261224T064601Z-v1.1.0](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261224T064601Z-v1.1.0) — Hermes Agent canary canary.20261224T064601Z-v1.1.0 _(pre-release)_
+<sub>2026-12-24 · yesterday</sub>
 
 > **Hermes Agent v1.1.0+canary.20261224T064601Z (canary.20261224T064601Z-v1.1.0)**
 > **Release Date:** December 24, 2026
@@ -47,43 +80,10 @@
 > …
 
 ### [canary.20261223T203905Z-v1.1.0](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261223T203905Z-v1.1.0) — Hermes Agent canary canary.20261223T203905Z-v1.1.0 _(pre-release)_
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > **Hermes Agent v1.1.0+canary.20261223T203905Z (canary.20261223T203905Z-v1.1.0)**
 > **Release Date:** December 23, 2026
-> **Downloads**
-> **Hermes Desktop**
-> | OS | Architecture | Download |
-> |---|---|---|
-> …
-
-### [v1.1.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0) — Hermes Agent v1.1.0 — The Marquee Release
-<sub>2026-12-23 · today</sub>
-
-> **Hermes Agent v1.1.0 — The Marquee Release**
-> **Release Date:** December 23, 2026
-> **Since v1.0.0:** ~9,880 commits · ~2,250 merged PRs · ~12,850 files changed · ~993,000 insertions · ~435,000 deletions · **~810 issues closed** · 850+ contributors
-> > **The Marquee Release.** v1.0 put Hermes on Olympus. v1.1 puts you and what you make on the marquee. The headline is video you can direct, starring the people and objects you choose. Beside it are the first beta of a real Python SDK for plugins, and computer use that plans several steps at a time instead of stopping before every click. Voice Chat answers in a second or two, long chats stop pausing to compact, and a dropped connection no longer costs you the work in progress. This release rolls up and fully documents the v1.0.1–v1.0.8 patch tags.
-> **Desktop downloads**
-> | Platform | Installer |
-> …
-
-### [canary.20261222T064612Z-v1.0.8](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261222T064612Z-v1.0.8) — Hermes Agent canary canary.20261222T064612Z-v1.0.8 _(pre-release)_
-<sub>2026-12-22 · 2d ago</sub>
-
-> **Hermes Agent v1.0.8+canary.20261222T064612Z (canary.20261222T064612Z-v1.0.8)**
-> **Release Date:** December 22, 2026
-> **Downloads**
-> **Hermes Desktop**
-> | OS | Architecture | Download |
-> |---|---|---|
-> …
-
-### [canary.20261221T065238Z-v1.0.8](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261221T065238Z-v1.0.8) — Hermes Agent canary canary.20261221T065238Z-v1.0.8 _(pre-release)_
-<sub>2026-12-21 · 3d ago</sub>
-
-> **Hermes Agent v1.0.8+canary.20261221T065238Z (canary.20261221T065238Z-v1.0.8)**
-> **Release Date:** December 21, 2026
 > **Downloads**
 > **Hermes Desktop**
 > | OS | Architecture | Download |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [fix(browser): delete a saved copy only when config.yaml still agrees](https://github.com/NousResearch/hermes-agent/commit/b59bd9698df511c56707810ed642afb89256bd11) | kshitijk4poor |
-| 2026-12-24 | [fix(browser): only deleting the copies needs a config that says off](https://github.com/NousResearch/hermes-agent/commit/a6b6e7eb73976a05adc80d9d79e34dc02f4579b7) | kshitijk4poor |
-| 2026-12-24 | [fix(browser): a config.yaml that can't be parsed never reads as conse…](https://github.com/NousResearch/hermes-agent/commit/a664385015cee4e6844e3e7443b396dd532ee698) | kshitijk4poor |
-| 2026-12-24 | [fix(browser): name, list and reuse only what a launch would accept](https://github.com/NousResearch/hermes-agent/commit/620c5fba6b3354812a2eedb68a8d3d4687df8593) | kshitijk4poor |
-| 2026-12-24 | [fix(browser): never name an uninstalled default browser as the one in…](https://github.com/NousResearch/hermes-agent/commit/04b4b3aed539edb4aba65f2e51bbc513d3f637ff) | kshitijk4poor |
-| 2026-12-24 | [test(browser): serve the live login pages from a threading server](https://github.com/NousResearch/hermes-agent/commit/b66baa29a1258685fe5bd79d31f3c887f59dadcb) | kshitijk4poor |
-| 2026-12-24 | [fix(browser): keep one record of whose browser is running](https://github.com/NousResearch/hermes-agent/commit/c2cd8d4b579a7e8c2feb138814c83d2c7c4149dd) | kshitijk4poor |
-| 2026-12-24 | [fix(browser): name each profile copy by its source and serve only the…](https://github.com/NousResearch/hermes-agent/commit/6bd8c2cf9abf3209fd7e8fc0c218f76ef413f789) | kshitijk4poor |
-| 2026-12-24 | [fix(desktop): real-profile settings name the chosen browser, show pro…](https://github.com/NousResearch/hermes-agent/commit/bbb196dc495fb4948ffe6ea5c6e9b9d4408d31a4) | kshitijk4poor |
-| 2026-12-24 | [fix(browser): make a profile switch safe across processes, upgrades a…](https://github.com/NousResearch/hermes-agent/commit/1f421ee32c85a238aee989ce225040e886c530b6) | kshitijk4poor |
+| 2026-12-25 | [fix(cli): print lines requested after an interrupt below the reply bo…](https://github.com/NousResearch/hermes-agent/commit/5abc6e4a3110a9b6d7766f545a385d270834156d) | kshitijk4poor |
+| 2026-12-25 | [fix(cli): finish an admitted callback's nested flush after the seal; …](https://github.com/NousResearch/hermes-agent/commit/a1444d0c7ba9951ba65751a7c49b202710062b5c) | kshitijk4poor |
+| 2026-12-25 | [fix(cli): one output owner for an abandoned turn's worker callbacks](https://github.com/NousResearch/hermes-agent/commit/32a18ac0c3efd7108c6808cff17543f8f79c50c3) | kshitijk4poor |
+| 2026-12-25 | [fix(cli): seal an abandoned turn's stream writer when the CLI settles it](https://github.com/NousResearch/hermes-agent/commit/7ecde9e2beb4b98cde9972ef3899e6c17a989cf2) | kshitijk4poor |
+| 2026-12-25 | [fix(tui): an unreadable profile store no longer hands the tip's resul…](https://github.com/NousResearch/hermes-agent/commit/6279d4a7272259fabee503ea5dbd45f1396cc4e2) | kshitijk4poor |
+| 2026-12-25 | [fix(relay): respect explicit failed=False deferrals and fallback empt…](https://github.com/NousResearch/hermes-agent/commit/110042b2e12d77f5cc069a0c19311c8105ae614d) | kshitijk4poor |
+| 2026-12-25 | [fix(relay): report a failed Codex turn as failed to the Relay turn sc…](https://github.com/NousResearch/hermes-agent/commit/21cc5deb4c8b215099a0f6fbd38109725b60433a) | kshitijk4poor |
+| 2026-12-25 | [fix(browser): keep the end of a padded address and the other choices …](https://github.com/NousResearch/hermes-agent/commit/d9db4744e674bd3646745842c009e7492cc9f262) | kshitijk4poor |
+| 2026-12-25 | [fix(browser): wait for a click's answer from the click, not from befo…](https://github.com/NousResearch/hermes-agent/commit/bce20b47505f6969e22f613a74dcef88e6ba5eb0) | kshitijk4poor |
+| 2026-12-25 | [fix(browser): press only the control named, and keep a value exactly …](https://github.com/NousResearch/hermes-agent/commit/5af0e8dd0a103ec3c2a51287ebda327daafa605b) | kshitijk4poor |
 
 [See all commits ↗](https://github.com/NousResearch/hermes-agent/commits)
 

@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1)
-<sub>2026-11-25 · 29d ago</sub>
+<sub>2026-11-25 · 1mo ago</sub>
 
 > _No notes._
 
@@ -64,6 +64,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [Infer return type of `reversed()` (GH-8234)](https://github.com/cython/cython/commit/723efa02a0cad90dec6b9c40131cf33e662dec8b) | matusvalo |
+| 2026-12-24 | [Document `auto_pickle` directive (#8268)](https://github.com/cython/cython/commit/612dee49b848c23582cac9401bb8ae83794b6134) | matusvalo |
 | 2026-12-23 | [Parse signed integers in -E/--compile-time-env as int (GH-8258)](https://github.com/cython/cython/commit/d5506e68ec17a50cc5c3037d880dd0d614ec14c6) | basil-k-aji-dev |
 | 2026-12-23 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/e53c4dcd6c3d1e2a2f3a532b153ebab0b83aa079) | scoder |
 | 2026-12-23 | [Revert "Mangle class-private property names in extension types (#8199)"](https://github.com/cython/cython/commit/9221908779b7036ddbfa1c8bb5fb6a5cd3377641) | scoder |
@@ -72,8 +74,6 @@
 | 2026-12-23 | [Fix indexing of large numbers in cclass (#8212)](https://github.com/cython/cython/commit/4f342d4b4863615226c97666bfb9363cdcd23585) | da-woods |
 | 2026-12-23 | [Update changelog.](https://github.com/cython/cython/commit/fe22e5bd8f14d465f66b13564de7f555037c6a7b) | scoder |
 | 2026-12-23 | [Tests: Fix tag usage.](https://github.com/cython/cython/commit/5a9980b3faf8099855db7ffb8feefb6c903ee05d) | scoder |
-| 2026-12-23 | [Fix out of range enum cast (GH-8261)](https://github.com/cython/cython/commit/34c5f10bb5d4bb505597e75ba234343384c0a32e) | da-woods |
-| 2026-12-23 | [Do not release a list item twice when appending it fails (#8163)](https://github.com/cython/cython/commit/1c3f1363ca39eedf0fe9346e14df7702b2fd45e9) | cnzakii |
 
 [See all commits ↗](https://github.com/cython/cython/commits)
 

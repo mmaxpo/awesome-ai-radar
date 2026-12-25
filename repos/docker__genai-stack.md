@@ -14,8 +14,6 @@
 | **Why it's worth a look** | Docker stack for GenAI apps (LLM + Neo4j + LangChain) |
 | **Added** | 2026-11-11 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
@@ -26,7 +24,7 @@
 | 💻 **Languages** | Python 54% · Svelte 16% · Shell 14% · JavaScript 8% · Dockerfile 7% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-18 (6d ago) |
+| 🕒 **Last activity** | 2026-12-18 (7d ago) |
 | 📅 **Created** | 2023-09-13 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

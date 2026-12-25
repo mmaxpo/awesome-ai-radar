@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 35.2k |
 | 🍴 **Forks** | 4.5k |
-| 🐞 **Open issues + PRs** | [916](https://github.com/davila7/claude-code-templates/issues) |
+| 🐞 **Open issues + PRs** | [919](https://github.com/davila7/claude-code-templates/issues) |
 | 💻 **Languages** | Python 38% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 354.9 MB |
+| 💾 **Size** | 358.6 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/4db90de4b8d0d853e265bad4395258049dcd5cc0) | github-actions[bot] |
-| 2026-12-23 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/43fe0c7e06d3d4fdc85615b780a78ff16c50b568) | github-actions[bot] |
-| 2026-12-22 | [release: 1.35.0 with --ade (Rex plugins) (#2255)](https://github.com/davila7/claude-code-templates/commit/51690ba21b6836720b2943f916703c399cfc338e) | davila7 |
-| 2026-12-22 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/70927355f27b692842e73e5acad9f19aeac882bf) | github-actions[bot] |
-| 2026-12-22 | [ci(ade): validate and load community Rex plugins, with contributor do…](https://github.com/davila7/claude-code-templates/commit/98614fb1e69c4e478f2d58266ba5a49ac1bef8f0) | davila7 |
-| 2026-12-22 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/c8477d4c291a78249630c301eae888e3b89d1fc5) | github-actions[bot] |
-| 2026-12-22 | [feat(ade): 8 new Rex plugins, plus agent methods and settings (#2250)](https://github.com/davila7/claude-code-templates/commit/be3d65d4c23c23be02bfc31a3d1b0789d6eb7700) | davila7 |
-| 2026-12-22 | [feat(dashboard): New badge moves to ADE plugins; off Companies, Leade…](https://github.com/davila7/claude-code-templates/commit/300c7c4a4ef15e2437d042807f10ac9ab5904747) | davila7 |
-| 2026-12-22 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/bc7c3e1cda854f1da9ba5a9fa9c29b93c5207140) | github-actions[bot] |
-| 2026-12-22 | [feat(ade): ADE plugins catalog type + Rex Agent Board and Command Cen…](https://github.com/davila7/claude-code-templates/commit/eb1a399b85c92ccd964e80c648a56b8641f8797b) | davila7 |
+| 2026-12-25 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/1c7e268428bedd77ebac16662747a78780ea95f3) | github-actions[bot] |
+| 2026-12-24 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/2d26f609423074c07bcc5efa5c67e76a331f93de) | github-actions[bot] |
+| 2026-12-24 | [Add AgentDrives MCP to devtools (#2158)](https://github.com/davila7/claude-code-templates/commit/ff3d812a54bd0df883172fa12423ca2d43fd5ccf) | agentdrives-bot |
+| 2026-12-24 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/19aabd03dbfbd9f1e4f79ce58fd140dca7338dfa) | github-actions[bot] |
+| 2026-12-24 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/3f5570b1741196ba9bf8b82dc824a3097a6a7d70) | github-actions[bot] |
+| 2026-12-24 | [Add skill: analytics/gtm-setup (external) (#2262)](https://github.com/davila7/claude-code-templates/commit/e06edc5cd4ba070bf120563da0c0497ff49d65f6) | In-Motion-Marketing |
+| 2026-12-24 | [Add plugin: observability/traceroot-observability (external) (#2237)](https://github.com/davila7/claude-code-templates/commit/7f86995e7b9e886638469204adfe32ee2e9fdbb5) | TanZeyu |
+| 2026-12-24 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/edaf2cefa9898c8fba559b3edf0d7a0f7e080d73) | github-actions[bot] |
+| 2026-12-24 | [feat: add ArabyHost hosting and domain plugins (#2260)](https://github.com/davila7/claude-code-templates/commit/661e93e7a05676c85767d7be23002412c5d09497) | arabyhost |
+| 2026-12-24 | [feat: add ArabyBot WhatsApp plugin (#2261)](https://github.com/davila7/claude-code-templates/commit/33d13adfee81d516299b5429bb670bb9f1883965) | arabyhost |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

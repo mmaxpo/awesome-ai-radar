@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.6k |
+| ⭐ **Stars** | 61.8k |
 | 🍴 **Forks** | 8.1k |
 | 🐞 **Open issues + PRs** | [2.5k](https://github.com/multica-ai/multica/issues) |
 | 💻 **Languages** | Go 51% · TypeScript 40% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2026-01-13 |
-| 📦 **Latest release** | [v0.17.3](https://github.com/multica-ai/multica/releases/tag/v0.17.3) — 2026-12-24 |
+| 📦 **Latest release** | [v0.17.4](https://github.com/multica-ai/multica/releases/tag/v0.17.4) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 523.1 MB |
+| 💾 **Size** | 528.4 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
+### [v0.17.4](https://github.com/multica-ai/multica/releases/tag/v0.17.4)
+<sub>2026-12-25 · today</sub>
+
+> **Changelog**
+> * 4c9a2c445fcbc8537a190534371cd55bdb2d22e2 MUL-12193 Mask credential name/value pairs in YAML and JSON (#13773) (@multica-team[bot], @forrestchang, and @ldnvnbl)
+> * 7612381c1a2d2cec4c2d611fcef543edf9ed4ceb MUL-12220 Edit project names and icons from either workbench title (#13801) (@multica-team[bot] and @forrestchang)
+> * 290679bcd1472a48f57723679f3c04a897afb904 MUL-12223 Use a clear yellow for in progress marks in the Default light theme (#13806) (@multica-team[bot] and @forrestchang)
+> * 54f12fbb52e7e639b57fe59b310e7b2570ac93aa MUL-12224 Initialize the project sidebar once from recent personal activity (#13803) (@multica-team[bot] and @forrestchang)
+> * f7e1e881079b47016ccbb0f5a8e936ea72a409ff MUL-12225 Remove the extra gap after Issue board in project chat (#13814) (@multica-team[bot] and @forrestchang)
+> …
+
 ### [v0.17.3](https://github.com/multica-ai/multica/releases/tag/v0.17.3)
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > **Changelog**
 > * e9faee601dfcf0cb8acfa8a8ce7d02ec1ed17217 Confirm Desktop quit and allow skipping idle prompts (MUL-12152) (#13721) (@multica-team[bot] and @forrestchang)
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.17.2](https://github.com/multica-ai/multica/releases/tag/v0.17.2)
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > **Changelog**
 > * 41d9ea5c439bc66d59310b13bfcace3babc9fa9d MUL-11783: fix(appearance): restore themeable sidebar surface, layered Kbd overrides, and unread-dot sizing (#13401) (@multica-team[bot] and @forrestchang)
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.17.1](https://github.com/multica-ai/multica/releases/tag/v0.17.1)
-<sub>2026-12-21 · 3d ago</sub>
+<sub>2026-12-21 · 4d ago</sub>
 
 > **Changelog**
 > * 6850cd5f3631f0995785971c68b1a642610ec472 MUL-11156 Read documents alongside Chat and Issues and reply from enlarged images (#12706) (@multica-team[bot], @multica-staging[bot], and @forrestchang)
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.17.0](https://github.com/multica-ai/multica/releases/tag/v0.17.0)
-<sub>2026-12-18 · 6d ago</sub>
+<sub>2026-12-18 · 7d ago</sub>
 
 > **Changelog**
 > * 5d67cf187c288c126a9750cd08147e39d9afa325 Guide agent issue reads to use compact and field projections (#13069) (@shihuangzhuizhu)
@@ -79,31 +90,20 @@
 > * 0c873ebcec9e6fa85d96191747d584c2db7b057e docs(agents): align mention-fix guidance and spell out deferred run outcomes (MUL-11391) (#12947) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
 > …
 
-### [v0.16.1](https://github.com/multica-ai/multica/releases/tag/v0.16.1)
-<sub>2026-12-16 · 8d ago</sub>
-
-> **Changelog**
-> * b0b52d1dd89d42048bb56c5d99efe71a6940b8cb MUL-11119: fix(agent): record the confirmed MCode model in token usage (#12647) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
-> * c0409c2666eeb36b8f8cad3ff52a5b09aa55f31b chore(changelog): release 0.16.1 (MUL-11337) (#12885) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
-> * 5a54dd1cad474f2f9989a66fc8acf86d2e830e1e chore(scripts): add scripts/co-author helper and branch-commit co-author workflow (MUL-11260) (#12799) (@multica-team[bot], @multica-staging[bot], and @forrestchang)
-> * ccf4ac3d97b26d3fb15731d2c38c85c0db474a2d ci: Next.js cache for frontend-build; main-only Go cache and one go test per package on Windows (MUL-11261) (#12857) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
-> * 9fd6afeb7b6666e88dd52cfc752f053fc34eb424 ci: run handler and migrate tests on their own runners, build e2e API and web in parallel (MUL-11261) (#12812) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [fix(views): only alert machine owners about runs waiting on an offlin…](https://github.com/multica-ai/multica/commit/a17a396bc81962eb1aca4e114bf65f4379039faa) | multica-team[bot] |
-| 2026-12-24 | [perf(issues): stop requesting the issue list when opening an issue (M…](https://github.com/multica-ai/multica/commit/4ed59159ed34991a04d2a5d36e81156c32e7dc08) | multica-team[bot] |
-| 2026-12-24 | [fix(settings): hide theme authors in the theme dropdown (MUL-12166) (…](https://github.com/multica-ai/multica/commit/6c9d80946d78e504856bf00ad9852be219cb5058) | multica-team[bot] |
-| 2026-12-24 | [fix(inbox): open 1.0 Inbox rows at the notification they show (MUL-12…](https://github.com/multica-ai/multica/commit/802d6c2497392e7d4ccd835ce16e61510268f122) | multica-team[bot] |
-| 2026-12-24 | [fix(annotations): remove extra blank lines from question card quotes …](https://github.com/multica-ai/multica/commit/80f289e2d25f889419a790008368b57f33221486) | multica-team[bot] |
-| 2026-12-24 | [fix: keep page layouts and reading positions stable during navigation…](https://github.com/multica-ai/multica/commit/2c88b3fa3e2650ab99670be53f8ec791b0f062c3) | multica-team[bot] |
-| 2026-12-24 | [test(issues): check the composer's release on a fake clock (#13714)](https://github.com/multica-ai/multica/commit/00619be594670c098d40bd9f6d6487328c163a94) | pseudoyu |
-| 2026-12-24 | [feat(issues): remember Include sub-issues in the execution log (MUL-1…](https://github.com/multica-ai/multica/commit/434ec8b950e5655dcc1caf9ede3890ad2654012b) | multica-team[bot] |
-| 2026-12-24 | [feat(issues): allow up to 10 questions on a question card (MUL-12155)…](https://github.com/multica-ai/multica/commit/3ec9ca4c08b8c91a9f7dfe26bfb647848647328e) | multica-team[bot] |
-| 2026-12-24 | [fix(ui): start sheets below Windows caption buttons (MUL-12157) (#13728)](https://github.com/multica-ai/multica/commit/3c2aec8b4c038dd8c7dd0afe4885d64913f470f2) | multica-team[bot] |
+| 2026-12-25 | [fix(redact): mask credentials in agent comments, question cards, run …](https://github.com/multica-ai/multica/commit/fb2b1298ac03a4ec92b30383f6ab9601812c7abe) | multica-team[bot] |
+| 2026-12-25 | [fix(views): align issue status icons and titles across number lengths…](https://github.com/multica-ai/multica/commit/417009050344ea1a4277a3dd7c1b4321da9294aa) | multica-team[bot] |
+| 2026-12-25 | [docs(billing): describe the Business trial as once per person (MUL-12…](https://github.com/multica-ai/multica/commit/581bcc913b5b8b8b37fb0dbce3cfaa3886eb5df4) | multica-team[bot] |
+| 2026-12-25 | [perf(inbox): coalesce the list refresh on new notifications (MUL-1228…](https://github.com/multica-ai/multica/commit/b32fb2d44b23858b34ab374971a7bcca2b1bd2f8) | multica-team[bot] |
+| 2026-12-25 | [feat(server): resolve the client address once and record the request …](https://github.com/multica-ai/multica/commit/355c669d79eed556a3ae1af29b139471ee5e5c74) | multica-team[bot] |
+| 2026-12-25 | [Keep unread Updates visible below long Needs me lists (MUL-12256) (#1…](https://github.com/multica-ai/multica/commit/20798ef04615a0f5a76aadc297d5e63cc1939773) | multica-team[bot] |
+| 2026-12-25 | [fix(editor): keep inline code from stretching prose lines (MUL-12288)…](https://github.com/multica-ai/multica/commit/d96b7fa8ddb300c807de74f0abf167dc3591dc3e) | multica-team[bot] |
+| 2026-12-25 | [fix(projects): stabilize split header clicks and resizing (MUL-12252)…](https://github.com/multica-ai/multica/commit/a7d84d7aa625a44edc85d44e7cdb27a2cdfd9838) | multica-team[bot] |
+| 2026-12-25 | [fix(ui): keep long dialog titles clear of the close button (MUL-12287…](https://github.com/multica-ai/multica/commit/5e5e0a16727a11765cefd9f301cb897a22d5c376) | multica-team[bot] |
+| 2026-12-25 | [chore(changelog): release 0.17.4 (MUL-12282) (#13858)](https://github.com/multica-ai/multica/commit/62f74502cde24882c5cced6ee8d96310112c1274) | multica-team[bot] |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

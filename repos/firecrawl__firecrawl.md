@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 223.6k |
+| ⭐ **Stars** | 223.9k |
 | 🍴 **Forks** | 11.7k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/firecrawl/firecrawl/issues) |
 | 💻 **Languages** | TypeScript 57% · Python 16% · Rust 11% · Java 4% · PHP 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 194.9 MB |
+| 💾 **Size** | 195.0 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [fix(js-sdk): keep the client timeout for prompt interact calls (#6644)](https://github.com/firecrawl/firecrawl/commit/f9f78beab42ab2d645514b072b978137822a5146) | Chadha93 |
 | 2026-12-22 | [README: keyless is a per-IP daily cap, not 1,000 credits a month (#6235)](https://github.com/firecrawl/firecrawl/commit/25528c1c5e872a67638ddabebeffc331f6d77db2) | ericciarla |
 | 2026-12-22 | [fix(api): report unrecognized document formats as unsupported files (…](https://github.com/firecrawl/firecrawl/commit/16d94e5b2d984ff905b1bc32662c96d380799db0) | Chadha93 |
 | 2026-12-22 | [fix(search): fall back to host-only site: matching when path prefix d…](https://github.com/firecrawl/firecrawl/commit/40941b74d19f30fd52c11d6f6f0cb6937e20ee0d) | rafaelsideguide |
@@ -103,7 +104,6 @@
 | 2026-12-20 | [feat(api): allow scrape.html.clean hooks to return pre-cleaned HTML (…](https://github.com/firecrawl/firecrawl/commit/d22f0b5ffaff3443ca7055d2c6ed0b97f357aca5) | mogery |
 | 2026-12-20 | [feat(search): apply the result scrape's zero data retention setting t…](https://github.com/firecrawl/firecrawl/commit/0d04c8c696725f7822a14b79ddb32d90ccc7590b) | rahul-firecrawl |
 | 2026-12-20 | [Block the optional-scalar shadow for teams with AI features disabled …](https://github.com/firecrawl/firecrawl/commit/6a7f7f1209c6a5c4419285c0af8c2cd789bd29fc) | micahstairs |
-| 2026-12-20 | [fix(api): route the query format to allowlisted providers under zero …](https://github.com/firecrawl/firecrawl/commit/d5c6999d33b3fd17c537603e73d740882a7b683f) | micahstairs |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

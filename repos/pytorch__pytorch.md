@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 106.3k |
-| 🍴 **Forks** | 30.3k |
-| 🐞 **Open issues + PRs** | [19.6k](https://github.com/pytorch/pytorch/issues) |
+| ⭐ **Stars** | 106.4k |
+| 🍴 **Forks** | 30.4k |
+| 🐞 **Open issues + PRs** | [19.7k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1765.1 MB |
+| 💾 **Size** | 1762.5 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
 
 ### [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — PyTorch 2.16.0 Release
-<sub>2026-12-17 · 6d ago</sub>
+<sub>2026-12-17 · 7d ago</sub>
 
 > **PyTorch 2.16.0 Release Notes**
 > - [Highlights](#highlights)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [Fix out-of-range shift counts on MPS (#202784)](https://github.com/pytorch/pytorch/commit/b31190c6649f7fc4eae319ce660618b44cdeb6b6) | aaishwarymishra |
-| 2026-12-24 | [[inductor] realize cpu flex attention captures before lowering score/…](https://github.com/pytorch/pytorch/commit/71957e488ba4a630d700a4ce97d91f13da178de0) | khushi-411 |
-| 2026-12-24 | [[dispatcher] Skip forward gradient lookups when no forward AD level i…](https://github.com/pytorch/pytorch/commit/852a893581aed6bc0f7f0b1e4851781260608652) | aorenste |
-| 2026-12-24 | [[dispatcher] Skip copying the default saved tensor hook stack in Thre…](https://github.com/pytorch/pytorch/commit/84860e512ce541545e9ffd13d571a6f4c8c34672) | aorenste |
-| 2026-12-24 | [[dispatcher] Copy autocast dtypes in bulk in ThreadLocalState (#210697)](https://github.com/pytorch/pytorch/commit/89e495d06ddf63722978a860b67cb167b4e52017) | aorenste |
-| 2026-12-24 | [[Testcase Refactoring] Decouple test_cpu_repro.py from CUDA-specific …](https://github.com/pytorch/pytorch/commit/9361c9a2557d638bff598c23c0268984af38cca4) | pengyeqing |
-| 2026-12-23 | [Fix DDPOptimizer donated-buffer corruption from mixed eager/lazy back…](https://github.com/pytorch/pytorch/commit/0418afa80d06ba2a9fe67f405a833bb584701958) | HOOLoLo |
-| 2026-12-23 | [[MPS] Fix inverted and truncated Event.elapsed_time() intervals (#210…](https://github.com/pytorch/pytorch/commit/16bfae68f42f2b2b0599e64ae79126319f5f5b82) | aditvenk |
-| 2026-12-23 | [[CPU][CUDA] Compute reduced precision loss backward norms in opmath (…](https://github.com/pytorch/pytorch/commit/6fa7c8ed05bb79014e3b4687d83e3d1be17bf375) | malfet |
-| 2026-12-23 | [[Testcase Refactoring] Classify test/test_ops.py for the test-case li…](https://github.com/pytorch/pytorch/commit/77ec6d4ca11352dfda412d652da33c1d6a63be50) | can-gaa-hou |
+| 2026-12-25 | [[Testcase Refactoring] Split test_c10d_spawn_gloo by hardware classif…](https://github.com/pytorch/pytorch/commit/183d682b30d86306043fc9b5c2a1b605028dfb39) | twthighd |
+| 2026-12-25 | [[XPU][Refactor] Launch cpp_wrapper and AOTI kernels with the static l…](https://github.com/pytorch/pytorch/commit/4e3e20da50388942137d47d0a3cd2511acf3fbc2) | etaf |
+| 2026-12-25 | [[XPU][Refactor] Move the static launcher's kernel load/submit code in…](https://github.com/pytorch/pytorch/commit/87eaae5dbb1cf35b856ac88573d3e65e80a9066c) | etaf |
+| 2026-12-25 | [[MPS] Fix `index_copy_` silently skipping writes to strided singleton…](https://github.com/pytorch/pytorch/commit/6bf32918becea946354450fe5f9b549864239daf) | Isalia20 |
+| 2026-12-25 | [[Titan][inductor] Extend scatter_upon_const_tensor to single-index sc…](https://github.com/pytorch/pytorch/commit/896f17bf9aab95083004405e684908b2dbb49c53) | felipemello1 |
+| 2026-12-25 | [[Testcase Refactoring] Classify test/test_ops.py for the test-case li…](https://github.com/pytorch/pytorch/commit/c06a39457507b1157856a98e9d2f5b0ce6b8e1ba) | can-gaa-hou |
+| 2026-12-25 | [[Testcase Refactoring] Classify test/test_torch.py for the test-case …](https://github.com/pytorch/pytorch/commit/f2bba69e265f9895bb4529f0e9244f481d8e23ea) | can-gaa-hou |
+| 2026-12-25 | [[Testcase Refactoring] Classify test/test_torch.py for the test-case …](https://github.com/pytorch/pytorch/commit/caf7d44327321e0a0aeda3ecbf83c6bb5ef0c7a8) | can-gaa-hou |
+| 2026-12-25 | [[Testcase Refactoring] Classify test/test_torch.py for the test-case …](https://github.com/pytorch/pytorch/commit/3ed2fb4e11c9176ddfd3afd19a92537e0276c8e5) | can-gaa-hou |
+| 2026-12-25 | [[Testcase Refactoring] Classify test/test_torch.py for the test-case …](https://github.com/pytorch/pytorch/commit/892bd9705364f3a5a606f6710174fabc236c35f9) | can-gaa-hou |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `object-detection` `tinygrad` `selfhosted` `nvr` `rtsp` `yolov9` `cctv` `clip` `ai` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-23 (yesterday) |
 | 📅 **Created** | 2025-01-04 |
 | 📦 **Latest release** | [0.2.8](https://github.com/roryclear/clearcam/releases/tag/0.2.8) — 2026-08-31 |
 | 🌿 **Default branch** | `main` |
@@ -50,7 +50,7 @@
 > - Added ability to change settings to during runtime
 
 ### [0.2.6](https://github.com/roryclear/clearcam/releases/tag/0.2.6)
-<sub>2026-05-29 · 6mo ago</sub>
+<sub>2026-05-29 · 7mo ago</sub>
 
 > Add Qwen3 VL notification summaries
 

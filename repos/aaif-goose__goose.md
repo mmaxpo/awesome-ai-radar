@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 58.2k |
 | 🍴 **Forks** | 6.8k |
-| 🐞 **Open issues + PRs** | [675](https://github.com/aaif-goose/goose/issues) |
-| 💻 **Languages** | Rust 73% · TypeScript 23% · Python 1% · JavaScript 1% · Shell 1% |
+| 🐞 **Open issues + PRs** | [671](https://github.com/aaif-goose/goose/issues) |
+| 💻 **Languages** | Rust 73% · TypeScript 23% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `mcp` `acp` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2024-08-23 |
 | 📦 **Latest release** | [v1.64.0](https://github.com/aaif-goose/goose/releases/tag/v1.64.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 986.7 MB |
+| 💾 **Size** | 986.8 MB |
 | 🌐 **Website** | https://goose-docs.ai/ |
 
 ## 📦 Recent releases
 
 ### [v1.64.0](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)
-<sub>2026-12-17 · 6d ago</sub>
+<sub>2026-12-17 · 7d ago</sub>
 
 > **✨ Features**
 > - Pass the tool result and the error to PostToolUse hooks [#13624](https://github.com/aaif-goose/goose/pull/13624)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.63.0](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)
-<sub>2026-12-10 · 13d ago</sub>
+<sub>2026-12-10 · 14d ago</sub>
 
 > **🐛 **Bug Fixes****
 > - Deliver subdirectory hints in tool results to preserve the prompt cache [#14144](https://github.com/aaif-goose/goose/pull/14144)
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0)
-<sub>2026-12-04 · 19d ago</sub>
+<sub>2026-12-04 · 20d ago</sub>
 
 > **✨ Features**
 > - Show verified elicitation requesters in CLI [#13926](https://github.com/aaif-goose/goose/pull/13926)
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.61.1](https://github.com/aaif-goose/goose/releases/tag/v1.61.1)
-<sub>2026-11-26 · 28d ago</sub>
+<sub>2026-11-26 · 29d ago</sub>
 
 > **🐛 **Bug Fixes****
 > - Drop tool approval state from imported sessions to prevent automatic tool execution on session load
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.61.0](https://github.com/aaif-goose/goose/releases/tag/v1.61.0)
-<sub>2026-11-25 · 29d ago</sub>
+<sub>2026-11-25 · 1mo ago</sub>
 
 > **✨ Features**
 > - Show the provider before the model on the model button [#13491](https://github.com/aaif-goose/goose/pull/13491)
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [feat(acp): run ACP agents on their own step list (#14351)](https://github.com/aaif-goose/goose/commit/250d77def390b48065d22aa8841e1404361b69d8) | DOsinga |
 | 2026-12-24 | [docs: ask contributors to file one issue per bug pattern (#14495)](https://github.com/aaif-goose/goose/commit/bdaead165409117679e8b6b9e127a6b66ea3b8ea) | DOsinga |
 | 2026-12-23 | [chore(release): bump version to 1.65.0 (minor) (#14450)](https://github.com/aaif-goose/goose/commit/583482f0b93dd7f33972eade5d6daf3cacda57dc) | github-actions[bot] |
 | 2026-12-22 | [fix(desktop): add restart and failure notices to GitHub updates (#13811)](https://github.com/aaif-goose/goose/commit/2c15ebd09365436b0e81a1d482f0e9bfef1708f8) | vincenzopalazzo |
@@ -103,7 +104,6 @@
 | 2026-12-18 | [feat(providers): use native ACP for Cursor Agent (#14336)](https://github.com/aaif-goose/goose/commit/99c56969385554571924b911f1fff135955a9480) | DOsinga |
 | 2026-12-17 | [upgrade hf crates (#14335)](https://github.com/aaif-goose/goose/commit/a01ae3bfea981d41203661bf0b06c0e9440e2ad5) | jamadeo |
 | 2026-12-17 | [fix(providers): identify goose with a User-Agent on provider requests…](https://github.com/aaif-goose/goose/commit/2ed11161f96c82377ace80a646222e2fbb6beb69) | TheSeydiCharyyev |
-| 2026-12-17 | [feat(providers): let custom provider auth configure its header (#14223)](https://github.com/aaif-goose/goose/commit/f942d1521303ffae1478c68aafb46ec65877481f) | jramnani |
 
 [See all commits ↗](https://github.com/aaif-goose/goose/commits)
 

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 26.2k |
+| ⭐ **Stars** | 26.3k |
 | 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [695](https://github.com/jundot/omlx/issues) |
+| 🐞 **Open issues + PRs** | [729](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 83% · Swift 7% · HTML 4% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-23 (yesterday) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.9](https://github.com/jundot/omlx/releases/tag/v0.8.9) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.8.9](https://github.com/jundot/omlx/releases/tag/v0.8.9) — 0.8.9
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > **oMLX 0.8.9**
 > oMLX 0.8.9 brings Prefill Accelerator V2, which makes prefill 1.9x faster with the same 10 GB GPU. Muse Glimmer and Qwen4 decode faster, most of all with several requests at once, and long sessions need less memory.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.8](https://github.com/jundot/omlx/releases/tag/v0.8.8) — 0.8.8
-<sub>2026-12-21 · 2d ago</sub>
+<sub>2026-12-21 · 3d ago</sub>
 
 > **oMLX 0.8.8**
 > oMLX 0.8.8 is a short follow-up to 0.8.7. It makes Mistral 5 NemoChonk and Muse Glimmer faster and more stable, cuts NemoChonk Flash memory by 30 GB, and lets one loaded model switch LoRA adapters per request.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7) — 0.8.7
-<sub>2026-12-18 · 5d ago</sub>
+<sub>2026-12-18 · 6d ago</sub>
 
 > > **Hotfix release:** Fixes NemoChonk using too much memory on long prompts in hot cache only mode (#6605), and maps its `reasoning_effort` to the levels the model knows (#6607). The rest of the notes are the same as 0.8.6.
 > **oMLX 0.8.7**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.6](https://github.com/jundot/omlx/releases/tag/v0.8.6) — 0.8.6
-<sub>2026-12-18 · 5d ago</sub>
+<sub>2026-12-18 · 6d ago</sub>
 
 > > **A hotfix, [oMLX 0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7), is out.** It fixes NemoChonk using too much memory on long prompts in hot cache only mode (#6605). The download links below get 0.8.7.
 > **oMLX 0.8.6**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.6rc2](https://github.com/jundot/omlx/releases/tag/v0.8.6rc2) — 0.8.6rc2
-<sub>2026-12-13 · 11d ago</sub>
+<sub>2026-12-13 · 12d ago</sub>
 
 > **oMLX 0.8.6rc2**
 > > This is a release candidate. If you need a stable release, please use [oMLX 0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5).

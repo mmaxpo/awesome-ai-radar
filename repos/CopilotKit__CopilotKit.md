@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 39.4k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [498](https://github.com/CopilotKit/CopilotKit/issues) |
+| 🐞 **Open issues + PRs** | [502](https://github.com/CopilotKit/CopilotKit/issues) |
 | 💻 **Languages** | TypeScript 80% · Python 6% · MDX 5% · JavaScript 2% · C# 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript` `agent` `agents` `ai-agent` `ai-assistant` `assistant` `copilot` `copilot-chat` `agent-native` `agentic-ai` `assistant-chat-bots` `generative-ui` `js` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-23 (yesterday) |
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | [v1.93.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.1) — 2026-12-20 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.93.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.1)
-<sub>2026-12-20 · 4d ago</sub>
+<sub>2026-12-20 · 5d ago</sub>
 
 > This release fixes a realtime reconnection bug that caused CopilotKit clients to repeatedly fail reconnecting to the realtime gateway, keeping memory, thread, and agent realtime channels alive through gateway and runtime deploys.
 > **Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [channels/v0.13.1](https://github.com/CopilotKit/CopilotKit/releases/tag/channels/v0.13.1)
-<sub>2026-12-19 · 4d ago</sub>
+<sub>2026-12-19 · 5d ago</sub>
 
 > This release hardens the WhatsApp webhook server against oversized and slow requests, and fixes channel startup in Worker runtimes like Cloudflare Workers. It also includes a security fix—upgrading is recommended.
 > **Fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.93.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.0)
-<sub>2026-12-16 · 8d ago</sub>
+<sub>2026-12-16 · 9d ago</sub>
 
 > This release updates the MCP Apps widget sandbox in `@copilotkit/mcp-apps-renderer` ([#8830](https://github.com/CopilotKit/CopilotKit/pull/8830)). We recommend upgrading.
 > **Breaking Changes**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.92.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.1)
-<sub>2026-12-13 · 11d ago</sub>
+<sub>2026-12-13 · 12d ago</sub>
 
 > This release improves streaming reliability and run handling in the runtime, adds accessibility and production polish to the A2UI and Inspector surfaces, and fixes several chat input and message-queueing issues in React. It also includes a security fix — upgrading is recommended.
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.92.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.0)
-<sub>2026-12-09 · 15d ago</sub>
+<sub>2026-12-09 · 16d ago</sub>
 
 > This release includes an important security fix for credentialed CORS handling, along with several reliability and layout fixes across the runtime and React packages. Upgrading is recommended.
 > **Breaking Changes**

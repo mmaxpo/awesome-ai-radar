@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 76.2k |
+| ⭐ **Stars** | 76.4k |
 | 🍴 **Forks** | 9.3k |
-| 🐞 **Open issues + PRs** | [251](https://github.com/hindsightai/hindsight/issues) |
+| 🐞 **Open issues + PRs** | [270](https://github.com/hindsightai/hindsight/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 17% · MDX 11% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `memory` `agents` `ai-memory` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2025-10-30 |
 | 📦 **Latest release** | [v1.4.1](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.4.1](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1)
-<sub>2026-12-22 · yesterday</sub>
+<sub>2026-12-22 · 2d ago</sub>
 
 > **What's Changed**
 > * docs(blog): Sessions API launch post by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7753
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.4.0](https://github.com/hindsightai/hindsight/releases/tag/v1.4.0)
-<sub>2026-12-21 · 2d ago</sub>
+<sub>2026-12-21 · 3d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.3.3 by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7722
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.3.3](https://github.com/hindsightai/hindsight/releases/tag/v1.3.3)
-<sub>2026-12-18 · 5d ago</sub>
+<sub>2026-12-18 · 6d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.3.2 by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7404
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.3.2](https://github.com/hindsightai/hindsight/releases/tag/v1.3.2)
-<sub>2026-12-10 · 13d ago</sub>
+<sub>2026-12-10 · 14d ago</sub>
 
 > **What's Changed**
 > * feat(pydantic-ai): HindsightMemory capability and Pydantic AI 2.x support by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7202
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.3.1](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1)
-<sub>2026-12-02 · 21d ago</sub>
+<sub>2026-12-02 · 22d ago</sub>
 
 > **What's Changed**
 > * feat(obsidian): skip notes by frontmatter tag; pick a retain strategy per vault or note by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/6867

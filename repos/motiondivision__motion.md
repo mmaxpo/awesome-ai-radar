@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 37.3k |
+| ⭐ **Stars** | 37.4k |
 | 🍴 **Forks** | 1.8k |
-| 🐞 **Open issues + PRs** | [26](https://github.com/motiondivision/motion/issues) |
+| 🐞 **Open issues + PRs** | [30](https://github.com/motiondivision/motion/issues) |
 | 💻 **Languages** | TypeScript 81% · HTML 15% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `animation` `animation-js` `motion` `react` `reactanimations` `spring` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2018-11-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1631.0 MB |
+| 💾 **Size** | 1630.9 MB |
 | 🌐 **Website** | https://motion.dev |
 
 ## 📦 Recent releases

@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.0k |
+| ⭐ **Stars** | 82.1k |
 | 🍴 **Forks** | 9.6k |
 | 🐞 **Open issues + PRs** | [785](https://github.com/usestrix/strix/issues) |
 | 💻 **Languages** | Python 79% · Go 11% · TypeScript 8% · Jinja 1% |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.8.1](https://github.com/usestrix/strix/releases/tag/v1.8.1)
-<sub>2026-12-11 · 12d ago</sub>
+<sub>2026-12-11 · 13d ago</sub>
 
 > **What's Changed**
 > * fix(shell): reject an exec_command call whose workdir is a runaway model turn by @ian-at-strix in https://github.com/usestrix/strix/pull/1875
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0)
-<sub>2026-11-30 · 23d ago</sub>
+<sub>2026-11-30 · 24d ago</sub>
 
 > **What's Changed**
 > * fix(tui): allow a longer startup when launching through go run by @aniyow07 in https://github.com/usestrix/strix/pull/1647
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [Support independent connections for sub-agent effort models (#2040)](https://github.com/usestrix/strix/commit/1435efc26a73d0fcf7f8f2e572c610980716d71d) | aneesh-at-strix |
 | 2026-12-22 | [style: fix lint in LiteLLM environment setup](https://github.com/usestrix/strix/commit/cd443cebc7be1518a30fdc8e0c7b17bbc0528449) | yoni-at-strix |
 | 2026-12-22 | [refactor(llm): handle Azure AI headers with a LiteLLM request hook](https://github.com/usestrix/strix/commit/add8c066ec4c79c8cfa9dfcad30469898ec7a46b) | yoni-at-strix |
 | 2026-12-22 | [fix(llm): send the reasoning effort to models LiteLLM routes but has …](https://github.com/usestrix/strix/commit/1989dd2880cca901e2ec555382841621a5952f0c) | ian-at-strix |
@@ -103,7 +104,6 @@
 | 2026-12-22 | [feat(runner): start a sub-agent on a named model at any effort](https://github.com/usestrix/strix/commit/bb3c3efd4e7e173247bd599dd8ce6de8d2591e21) | ian-at-strix |
 | 2026-12-22 | [fix(approvals): keep reasoning on for models that require it (#2037)](https://github.com/usestrix/strix/commit/40703ea6764a21757b37d1083561e8ac45367553) | bearsyankees |
 | 2026-12-21 | [docs: scan local Docker targets with STRIX_DOCKER_SANDBOX_NETWORK (#2…](https://github.com/usestrix/strix/commit/d50ebedb0c54c83485f43d208a5cea7be2fde0c2) | bearsyankees |
-| 2026-12-21 | [build(tui): use Go 1.27.5 toolchain (#2033)](https://github.com/usestrix/strix/commit/6a5e4e25e92ea41abd261c7653da06ef87ad0a9f) | bearsyankees |
 
 [See all commits ↗](https://github.com/usestrix/strix/commits)
 

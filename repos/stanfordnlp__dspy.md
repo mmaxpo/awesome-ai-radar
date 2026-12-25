@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 39.6k |
+| ⭐ **Stars** | 39.7k |
 | 🍴 **Forks** | 3.7k |
-| 🐞 **Open issues + PRs** | [978](https://github.com/stanfordnlp/dspy/issues) |
+| 🐞 **Open issues + PRs** | [1.0k](https://github.com/stanfordnlp/dspy/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 186.3 MB |
+| 💾 **Size** | 186.9 MB |
 | 🌐 **Website** | https://dspy.ai |
 
 ## 📦 Recent releases
 
 ### [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1)
-<sub>2026-12-18 · 5d ago</sub>
+<sub>2026-12-18 · 6d ago</sub>
 
 > **DSPy 3.5.1**
 > DSPy 3.5.1 removes `orjson` as a direct dependency and raises the managed Deno runtime minimum to 2.9.9 for an upstream V8 security fix. It also repairs an upgrade-time disk-cache miss introduced by the JSON switch and includes interpreter, adapter, and optimizer fixes.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [feat(dspy): add a timeout option to dspy.GEPA (#11197)](https://github.com/stanfordnlp/dspy/commit/31b00ee54dd5037782593679c0dbd26ac8fe1d79) | michaelisaac-dev |
-| 2026-12-23 | [perf(dspy): reuse adapter templates and streamline tool validation (#…](https://github.com/stanfordnlp/dspy/commit/8dd43e89d18635949493b1fe3adb2c9f0e7137e2) | isaacbmiller |
-| 2026-12-23 | [perf(dspy): track evaluation progress incrementally and bound pending…](https://github.com/stanfordnlp/dspy/commit/ff496bfbc2a91f52ce2a51ddb479c2358d5bb5d0) | isaacbmiller |
-| 2026-12-23 | [fix(adapters): avoid competing response formats with tool calls (#11190)](https://github.com/stanfordnlp/dspy/commit/60e07fa96321c012aa50e5a128cf243d3cd64884) | isaacbmiller |
-| 2026-12-23 | [Refresh model metadata from LiteLLM 1.115.0 (#11188)](https://github.com/stanfordnlp/dspy/commit/ccdafe186e9aa958eeb2207636c6992515276200) | isaacbmiller |
-| 2026-12-22 | [fix(adapters): read ChatAdapter headers written without a space or af…](https://github.com/stanfordnlp/dspy/commit/2c90703aae625a5513fa5b9ca78b4c6fe75c7d58) | isaacbmiller |
-| 2026-12-21 | [ci: propose LiteLLM metadata refreshes from isolated jobs (#11153)](https://github.com/stanfordnlp/dspy/commit/58e19f92fea581b5d8c4d10f105a3366cf1c090f) | isaacbmiller |
-| 2026-12-19 | [Refresh metadata provenance to LiteLLM 1.114.2 (#11147)](https://github.com/stanfordnlp/dspy/commit/7137cc4306e2414fcb9def5d9979810c9a6f9c9c) | isaacbmiller |
-| 2026-12-18 | [Update versions for 3.5.1 (#11144)](https://github.com/stanfordnlp/dspy/commit/d5da103452364e34a68d0a87a6fc2caa86355901) | github-actions[bot] |
-| 2026-12-18 | [docs(dspy): record 3.5.1 on main (#11143)](https://github.com/stanfordnlp/dspy/commit/b4d496955518e70cedb022b67d7d509ad47f949f) | isaacbmiller |
+| 2026-12-25 | [refactor(dspy): Skip unused MIPROv2 trial bookkeeping (#11274)](https://github.com/stanfordnlp/dspy/commit/79269142cddf9759a44318f68a89c0717daddf3e) | isaacbmiller |
+| 2026-12-25 | [fix(dspy): Avoid deprecated prefix arguments in MultiChainComparison …](https://github.com/stanfordnlp/dspy/commit/b0ef40ea3b2d587935b02e2205d2f596f02c41eb) | isaacbmiller |
+| 2026-12-25 | [fix(dspy): Decode custom LM engines once after class dispatch (#11272)](https://github.com/stanfordnlp/dspy/commit/1995a15af23ee5b5babb71d964375bf9da91b866) | isaacbmiller |
+| 2026-12-25 | [fix(dspy): call wrapped async tools through acall in Flex sandboxes (…](https://github.com/stanfordnlp/dspy/commit/30a9023ee48ada75ba22f9f4c72ad6534a1c48dc) | isaacbmiller |
+| 2026-12-25 | [fix(dspy): preserve Flex LM-call budget after rejected reservations (…](https://github.com/stanfordnlp/dspy/commit/af872e9d761f7bc0ebdcbd1db8dbe2d03787df2c) | isaacbmiller |
+| 2026-12-25 | [refactor(dspy): share adapter contract tests and exercise native Chat…](https://github.com/stanfordnlp/dspy/commit/0efa7caff8f4150ef170ff7b97637cfabfbfed4b) | isaacbmiller |
+| 2026-12-25 | [refactor(dspy): build sandbox signatures once on the host (#11263)](https://github.com/stanfordnlp/dspy/commit/6e481e5bda23b9b2cfab830a18534b9aa75590ab) | isaacbmiller |
+| 2026-12-25 | [fix(dspy): Match chat compatibility overrides against the routed mode…](https://github.com/stanfordnlp/dspy/commit/1b61c8b6312b20ac0a5761ba00564a02be53b776) | isaacbmiller |
+| 2026-12-25 | [refactor(dspy): let adapters define streaming field boundaries (#11261)](https://github.com/stanfordnlp/dspy/commit/4d574bff3d84cabe23dfb2abc10adac9f371e018) | isaacbmiller |
+| 2026-12-25 | [fix(dspy): share JSON export for nested examples in Predict and Evalu…](https://github.com/stanfordnlp/dspy/commit/2197a19345bce2f46a6c855321912f61821b6d04) | isaacbmiller |
 
 [See all commits ↗](https://github.com/stanfordnlp/dspy/commits)
 

@@ -20,23 +20,56 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.0k |
-| 🍴 **Forks** | 10.9k |
-| 🐞 **Open issues + PRs** | [124](https://github.com/thedotmack/claude-mem/issues) |
+| ⭐ **Stars** | 124.1k |
+| 🍴 **Forks** | 11.0k |
+| 🐞 **Open issues + PRs** | [123](https://github.com/thedotmack/claude-mem/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 29% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2025-08-31 |
-| 📦 **Latest release** | [v17.20.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.2) — 2026-12-24 |
+| 📦 **Latest release** | [v17.20.5](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.5) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1227.5 MB |
+| 💾 **Size** | 1234.0 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
-### [v17.20.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.2)
+### [v17.20.5](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.5)
+<sub>2026-12-25 · today</sub>
+
+> **claude-mem no longer stops other programs**
+> - **Stopping, restarting or updating claude-mem could close an unrelated program.** After a reboot or a crash, claude-mem still had the process numbers of its old helpers on file. If your system had since given one of those numbers to another program, claude-mem stopped that program, on Windows together with everything it had started. It now checks when a process started, and leaves alone any that started after its own record was written. (#8077, reported by @doosexpressy-dev in #8075)
+> **OMP saves your work again behind an HTTP proxy**
+> - The OMP hook reaches the worker on your own machine directly when a proxy is set. If the proxy could not reach your machine, no prompt, tool call or summary was saved and no memory was added. (#8076 by @socaseinpoint)
+> **Hooks stay current on every host**
+> - Codex, T3 Code and the other hosts now replace an outdated hook launcher when a session starts, as Claude Code already did. `doctor` compares against the installed plugin, and `teambrain status` shows your local versions. (#8064 by @Screddyice)
+> …
+
+### [v17.20.4](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.4)
 <sub>2026-12-24 · today</sub>
+
+> **Pi saves your work again behind an HTTP proxy**
+> - **Pi reaches the local worker directly when a proxy is set.** With `HTTP_PROXY` or Pi's own `httpProxy` setting, the Pi extension asked the proxy for the worker on your own machine. If the proxy could not reach it, no prompt, tool call or summary was saved and no memory was added. Requests to this machine now skip the proxy; everything else still uses it. This is the Pi side of the fix in 17.20.3. (#8037 by @socaseinpoint)
+> **More secrets are redacted before they are stored**
+> - Replicate API tokens. (#8029 by @KhadeerBasha1232)
+> - RubyGems API keys. (#8025 by @KhadeerBasha1232)
+> - Netlify tokens. (#8027 by @KhadeerBasha1232)
+> …
+
+### [v17.20.3](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.3)
+<sub>2026-12-24 · today</sub>
+
+> **Prompts are saved again when HTTP_PROXY is set**
+> - **Hooks reach the local worker directly behind a proxy.** With `HTTP_PROXY` set and `NO_PROXY` missing `127.0.0.1`, the hooks asked the proxy for the worker on your own machine. No prompt was saved, and Claude was told to restart a worker that was running fine. The hooks, the worker commands and the transcript watcher now keep requests to this machine off the proxy; everything else still uses it. This needs Bun 1.3.12 or newer. On an older Bun, set `NO_PROXY=127.0.0.1` in your shell. (#7967 by @karthikodes)
+> - The `owner-goals` skill also sends its local worker requests past the proxy. (#7933 by @Aashutosh-Mahajan)
+> **Capture keeps going**
+> - Pi keeps recording a turn after it compacts in the middle of a long run, and the summary carries the final answer. (#7963 by @socaseinpoint)
+> - When writing to the Codex app-server fails, the next turn starts a fresh process instead of failing against the broken one. (#7962 by @VIOLETee0)
+> …
+
+### [v17.20.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.2)
+<sub>2026-12-24 · yesterday</sub>
 
 > **MiniMax models work again through a gateway or alias**
 > - **The observer no longer fails on every request to MiniMax M3.1 or M4.** These models always think, so they refuse a request that turns reasoning off with "requires adaptive thinking". Claude-Mem did not recognize that wording, treated it as a fatal error and dropped every observation. It now resends the request once without the reasoning setting, the same recovery it already used for OpenRouter models whose reasoning cannot be turned off. (#7929 by @mcgrapeng)
@@ -47,58 +80,26 @@
 > …
 
 ### [v17.20.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.1)
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > **Search Claude-Mem before looking elsewhere**
 > - **Start with past work, even for an ordinary lookup.** Claude-Mem now asks connected agents to check memory before searching code, files, apps, the web or another memory system. Agents review the index, check the timeline around relevant hits and read only selected records. They can continue if memory is unavailable or has no relevant hits, and should verify current facts against live sources. (#7805)
 > - **Carry the rule across agents.** Shared MCP instructions, native integrations and the copy-paste setup prompts include the same search order. Existing settings for MCP memory guidance and user-edited Antigravity rules are preserved. This is guidance for the host agent. It does not block host tools.
 
-### [v17.20.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.0)
-<sub>2026-12-23 · today</sub>
-
-> **Top of mind: your standing rules, checked on every prompt**
-> - **Mark a rule or a tool once, and Claude-Mem brings it up when it fits.** Top of mind is a short ranked list of the rules you keep repeating and the tools you name for a job. Before each prompt, Claude-Mem asks your memory model one quick question, "does anything here apply to this prompt?", and adds only the lines that fit, or nothing. If the check fails or runs out of time, the prompt goes through unchanged. With nothing marked, no model call is made. (#7724)
-> - **Agents can read and mark the list.** Two new MCP tools, `top_of_mind` and `top_of_mind_mark`, and a new `top-of-mind` skill. An item rises when it is marked, repeated or opened, drops when it is corrected, and fades with time. (#7724)
-> - **The same list on every computer.** Top of mind travels through Cloud Sync alongside your synced to-do lists, and reaches the Claude Cowork plugin through cmem.ai. To turn the per-prompt check off, set `CLAUDE_MEM_TOP_OF_MIND` to `false`. (#7724)
-> - **Older computers are left alone.** Computers on earlier versions never receive these rows, so they never show up there as to-dos. cmem.ai, the self-hosted sync API and the self-hosted sync hub all hold them back, and a computer that upgrades catches up once on its own. (#7724, #7732)
-> - A top-of-mind check stops as soon as the prompt that asked for it is gone or out of time, instead of running on in the background. (#7760 by @VIOLETee0)
-> …
-
-### [v17.19.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.19.0)
-<sub>2026-12-23 · yesterday</sub>
-
-> **Your secrets stay out of memory**
-> - **Recognized secrets are now redacted by default.** API keys, tokens and private keys that claude-mem recognizes are removed before notes and logs are written. To go back, set `CLAUDE_MEM_REDACT_ENABLED` to `false`. (#7650 by @DeryFerd)
-> - Commands that print a bare credential, such as reading a Kubernetes secret, have their output left out of memory. (#7698 by @vinirib)
-> - Pages from other local sites can no longer read My Work, setup or TeamBrain data from the worker. (#7638 by @DeryFerd, #7670 by @dark13b)
-> **Codex settings are safe during install**
-> - Installing claude-mem for Codex no longer deletes unrelated settings that sit below the old `mcp-search` server in `config.toml`. (#7710 by @MaxUaLLM)
-> …
-
-### [v17.18.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.18.1)
-<sub>2026-12-21 · 2d ago</sub>
-
-> **Memory capture reliability**
-> - `npx claude-mem doctor` now distinguishes intentionally disabled capture from a refused observer login, even when the worker answers health checks. It gives targeted repair advice without printing the provider response. (#7640)
-> - Session startup skips a redundant probe when the worker version already matches and readiness is confirmed. This leaves more time for the first prompt to reach the worker. (#7641)
-> - Claude stream authentication refusals now use the existing access-failure handling and cooldown. This keeps the session available for fresh work after access is restored. (#7642)
-> - Observer setup failures now point to the correct dependency, including an unavailable working directory. Existing opt-in aggregate error reports distinguish failed starts from inference attempts. (#7643)
-> If sessions appear without observations, run `npx claude-mem doctor`, resolve any reported setup or access issue, then try a new session. This patch does not re-enable disabled capture or replay missed activity.
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [perf(git): dedupe stamped commit shas before the UNION sort (#7944)](https://github.com/thedotmack/claude-mem/commit/0e0672ab62b48767fd6e0329e2814f27887b8e1b) | nanami7777777 |
-| 2026-12-24 | [fix(cowork): strip a private region whole when it holds another one (…](https://github.com/thedotmack/claude-mem/commit/052dd7dc166a115e21a432f3f9768d91035fc968) | Aashutosh-Mahajan |
-| 2026-12-24 | [fix(import): leave out the replies to a private prompt (#7940)](https://github.com/thedotmack/claude-mem/commit/2929e0cd79af2a3c94db3d334f05658bdba58303) | tanmaythanvi |
-| 2026-12-24 | [fix(worker): keep the Claude credential profile out of HTTP writes (#…](https://github.com/thedotmack/claude-mem/commit/7df7db32e0cf717b07649f001faf1cbe032c488c) | mcgrapeng |
-| 2026-12-24 | [feat(provider): add a Flatkey preset for the openai-compatible provid…](https://github.com/thedotmack/claude-mem/commit/378eca9949506ff2483e3b1d908fc21dedcf908f) | AM-young-fun |
-| 2026-12-24 | [fix(worker): strictly parse origin and host URLs in origin-policy (#7…](https://github.com/thedotmack/claude-mem/commit/f96dafa780424def70c7aafe980d488247b63cda) | xqnode |
-| 2026-12-24 | [ci: skip the unused CUDA download in every Linux job (#7941)](https://github.com/thedotmack/claude-mem/commit/a7d5feb92fae2c16c9c3ff4b93e9d47eb6ac931c) | Aashutosh-Mahajan |
-| 2026-12-24 | [fix(owner-goals): send local worker requests past HTTP_PROXY (#7933)](https://github.com/thedotmack/claude-mem/commit/b5e9a8fe1fc8f9e444fbafa42f597b1ec3ff1e86) | Aashutosh-Mahajan |
-| 2026-12-24 | [fix(screenpipe): save when the worker listens on every address (#7934)](https://github.com/thedotmack/claude-mem/commit/4c7e939ec852d2eb1eaf82b0166c13f1663ea6c2) | Aashutosh-Mahajan |
-| 2026-12-24 | [fix(hermes): reach a worker that listens on every address on Windows …](https://github.com/thedotmack/claude-mem/commit/6ca71547f8147ba013cc0d1e71ea9c1529dfafae) | Aashutosh-Mahajan |
+| 2026-12-25 | [fix(repo-index): trace extensionless indexed filenames without hiding…](https://github.com/thedotmack/claude-mem/commit/fc8bce38de0d36d6ac1d154faaf1f839c625b773) | liuyinchu |
+| 2026-12-25 | [fix(redaction): cover Azure CLI commands that print access keys (#8113)](https://github.com/thedotmack/claude-mem/commit/feb58442ae72024d0884a0b6abd25b57ff4b1fc4) | KhadeerBasha1232 |
+| 2026-12-25 | [fix(smart-explore): list the associated types of a Swift protocol (#8…](https://github.com/thedotmack/claude-mem/commit/89072b1d1b3fda12b363665a3be853547ec8d865) | KhadeerBasha1232 |
+| 2026-12-25 | [fix(redaction): redact Square access tokens and application secrets (…](https://github.com/thedotmack/claude-mem/commit/f11b2a535cc221a58a4f84bf81d07052eef3c5f7) | KhadeerBasha1232 |
+| 2026-12-25 | [fix(smart-explore): list Haskell instances with their methods (#8093)](https://github.com/thedotmack/claude-mem/commit/4fd65278190c73ad33e4762255916ce1a5f3bbd7) | KhadeerBasha1232 |
+| 2026-12-25 | [fix(redaction): cover more commands that print secrets (#8111)](https://github.com/thedotmack/claude-mem/commit/75e394de4cbc8d9733b77d8e1bf6889f5d8e7830) | KhadeerBasha1232 |
+| 2026-12-25 | [fix(smart-explore): list CSS @scope blocks (#8099)](https://github.com/thedotmack/claude-mem/commit/31d001b87403f1079bb3ab2250a4992d939d43b1) | KhadeerBasha1232 |
+| 2026-12-25 | [fix(smart-explore): read .pyi stubs and .hxx headers (#8105)](https://github.com/thedotmack/claude-mem/commit/8793a9c1dd1f7d16ab9903d90caed1843db4d9d1) | KhadeerBasha1232 |
+| 2026-12-25 | [fix(smart-explore): list Swift macro declarations (#8101)](https://github.com/thedotmack/claude-mem/commit/ec4affb4b2e243043c349b4000426472610c7937) | KhadeerBasha1232 |
+| 2026-12-25 | [fix(redaction): redact Vercel tokens (#8115)](https://github.com/thedotmack/claude-mem/commit/0aa97de2703c2b761ceac17cfda354b2eeadf9b5) | KhadeerBasha1232 |
 
 [See all commits ↗](https://github.com/thedotmack/claude-mem/commits)
 

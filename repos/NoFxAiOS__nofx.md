@@ -14,19 +14,17 @@
 | **Why it's worth a look** | Compare AI trade-entry plans and approve orders locally |
 | **Added** | 2026-11-14 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 13.5k |
 | 🍴 **Forks** | 3.1k |
-| 🐞 **Open issues + PRs** | [705](https://github.com/NoFxAiOS/nofx/issues) |
+| 🐞 **Open issues + PRs** | [726](https://github.com/NoFxAiOS/nofx/issues) |
 | 💻 **Languages** | Go 60% · TypeScript 36% · CSS 2% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai-trading` `agentictrading` `ai` `trading` `arbitrage` `binance` `bitcoin` `exchange` `hyperliquid` `perp-dex` `forex` `metals` `stocks` `x402` `x402-agent` `commodities` `us-stocks` |
-| 🕒 **Last activity** | 2026-12-18 (6d ago) |
+| 🕒 **Last activity** | 2026-12-18 (7d ago) |
 | 📅 **Created** | 2025-10-28 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `dev` |

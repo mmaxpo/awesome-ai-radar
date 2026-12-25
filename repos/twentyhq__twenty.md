@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 62.7k |
 | 🍴 **Forks** | 10.6k |
-| 🐞 **Open issues + PRs** | [185](https://github.com/twentyhq/twenty/issues) |
+| 🐞 **Open issues + PRs** | [177](https://github.com/twentyhq/twenty/issues) |
 | 💻 **Languages** | TypeScript 83% · MDX 15% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2022-12-01 |
 | 📦 **Latest release** | [twenty/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.75.0) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4330.5 MB |
+| 💾 **Size** | 4370.1 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
 ### [twenty/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.75.0)
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Add the Icon field type on the server ([#34001](https://github.com/twentyhq/twenty/pull/34001)) by @bosiraphael
@@ -47,7 +47,7 @@
 > …
 
 ### [sdk/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.75.0)
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Add the Icon field type on the server ([#34001](https://github.com/twentyhq/twenty/pull/34001)) by @bosiraphael
@@ -58,7 +58,7 @@
 > …
 
 ### [twenty/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.74.0)
-<sub>2026-12-18 · 5d ago</sub>
+<sub>2026-12-18 · 6d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Require direction on calls and role on call participants at creation ([#33698](https://github.com/twentyhq/twenty/pull/33698)) by @ehconitin
@@ -69,7 +69,7 @@
 > …
 
 ### [sdk/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.74.0)
-<sub>2026-12-18 · 5d ago</sub>
+<sub>2026-12-18 · 6d ago</sub>
 
 > **✨ New features**
 > - feat(sdk): let apps read their workspace subscription ([#33771](https://github.com/twentyhq/twenty/pull/33771)) by @etiennejouan
@@ -80,7 +80,7 @@
 > …
 
 ### [twenty/v2.73.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.73.0)
-<sub>2026-12-16 · 7d ago</sub>
+<sub>2026-12-16 · 8d ago</sub>
 
 > **⚠️ Breaking changes**
 > - Bump postal-mime to 4.2.1 to fix CVE-2026-125756 ([#33162](https://github.com/twentyhq/twenty/pull/33162)) by @BOHEUS
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [Show in App logs what the Allo contact sync did (#34344)](https://github.com/twentyhq/twenty/commit/23d0057a422c1f3d767e91b12ec221df6ff51ea5) | ehconitin |
-| 2026-12-24 | [i18n - translations (#34343)](https://github.com/twentyhq/twenty/commit/49e1f44763f105e4dbd6cc4a6efdfa2b3e9bea39) | twenty-pr[bot] |
-| 2026-12-24 | [Filter phones and emails by category (#34163)](https://github.com/twentyhq/twenty/commit/45865f07bd3e377d3f0f42c27499490608e312f6) | FelixMalfait |
-| 2026-12-24 | [Add a Call Recording to recorded Aircall calls (#34340)](https://github.com/twentyhq/twenty/commit/587ac3d38a83c2f130e0bce6805ff78a645f347c) | ehconitin |
-| 2026-12-24 | [Show Aircall calls on people, companies and opportunities (#34337)](https://github.com/twentyhq/twenty/commit/ebd2f597c46dd51ab74b07da69e0c8ad7a74b213) | ehconitin |
-| 2026-12-24 | [i18n - translations (#34338)](https://github.com/twentyhq/twenty/commit/fb3dc7300714de3dcfb2161502362d796143b8c8) | twenty-pr[bot] |
-| 2026-12-24 | [Store who each workflow runs as (#34218)](https://github.com/twentyhq/twenty/commit/cab38ba34c12a2f87317794dfb6cf1e79ab8c013) | FelixMalfait |
-| 2026-12-24 | [Link Aircall callers to people (#34336)](https://github.com/twentyhq/twenty/commit/09b590920478fda3943e4a0301d276422d254fb4) | ehconitin |
-| 2026-12-24 | [i18n - translations (#34335)](https://github.com/twentyhq/twenty/commit/76bf431b116afe4635411a52b27cccc3587deca5) | twenty-pr[bot] |
-| 2026-12-24 | [Find a member's roles without loading every workspace member (#34322)](https://github.com/twentyhq/twenty/commit/d510477b03b92db76f4c4d979ee94588d359ab90) | FelixMalfait |
+| 2026-12-25 | [Link the generated client's types on first use to speed up logic func…](https://github.com/twentyhq/twenty/commit/94f90b3f82938992b4fdc4b3be25a1d84c67123d) | charlesBochet |
+| 2026-12-25 | [i18n - docs translations (#34418)](https://github.com/twentyhq/twenty/commit/0839aa751db1b3aa43291d18c4b389b01287e130) | twenty-pr[bot] |
+| 2026-12-25 | [i18n - translations (#34417)](https://github.com/twentyhq/twenty/commit/fa965047620723cde119932b8fea9ac33a3c21b2) | twenty-pr[bot] |
+| 2026-12-25 | [i18n - translations (#34415)](https://github.com/twentyhq/twenty/commit/f4868c9a6411f954f3240c84004da27ee2240f5a) | twenty-pr[bot] |
+| 2026-12-25 | [Compute install approvals with the shared grants algebra (#34200)](https://github.com/twentyhq/twenty/commit/9ab8882d93095a514a430b5631cc20a08ea855fc) | FelixMalfait |
+| 2026-12-25 | [Use one grants shape and one comparison for role permissions (#34197)](https://github.com/twentyhq/twenty/commit/51370fd40f94fbf6df81ec197feb35bec80d72f1) | FelixMalfait |
+| 2026-12-25 | [Resolve the applications a caller can use in one place (#34192)](https://github.com/twentyhq/twenty/commit/06be52dfea9311366c0ec6d44e55954300259380) | FelixMalfait |
+| 2026-12-25 | [docs(data): document phone and email categories (#34409)](https://github.com/twentyhq/twenty/commit/666128fa9381e61562992d0d007c994d749ba30d) | mintlify[bot] |
+| 2026-12-25 | [chore: sync AI model catalog (#34411)](https://github.com/twentyhq/twenty/commit/b13090257c5fe5c3c13c3402af63759497cfe5ee) | twenty-pr[bot] |
+| 2026-12-25 | [Rename 2 server files to the singular suffix in src/modules/messaging…](https://github.com/twentyhq/twenty/commit/8f63c87b5020110e55736877a9e60ae6bebed922) | twenty-pr-author[bot] |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 9.3k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [780](https://github.com/catboost/catboost/issues) |
+| 🐞 **Open issues + PRs** | [781](https://github.com/catboost/catboost/issues) |
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [ability to visit elements without double type checks](https://github.com/catboost/catboost/commit/f2895050e6c7541fe64451575d546908ec162462) | ilnurkh |
+| 2026-12-25 | [Apply default values before the options from the command line](https://github.com/catboost/catboost/commit/c14945eabf4d68712fdefb7f6924b66a42bb2d0d) | georgthegreat |
+| 2026-12-25 | [Убрать копирование первой строки CSV в TLinesSplitter::ConsumeLine](https://github.com/catboost/catboost/commit/83fa602b93ad31ee1cdb259c92fed34eaa3a51ff) | pnv1 |
+| 2026-12-25 | [Intermediate changes](https://github.com/catboost/catboost/commit/d378ec9277323a46c0fd2ec73ca3de7acbcd2d75) | robot-piglet |
+| 2026-12-25 | [Поддержать отдельную cgroup для серверных JVM javac и JStyle](https://github.com/catboost/catboost/commit/63af456c1186c3cf55fcd1e2c41e50e48e6758a9) | IlyaNiklyaev |
+| 2026-12-24 | [Update contrib/libs/cxxsupp/libcxxrt to 2026-12-20](https://github.com/catboost/catboost/commit/218ae2560fa0355b6870408da9b6968f0db4aa4a) | robot-piglet |
 | 2026-12-24 | [Fix TZstdDecompress missing truncated frames at read boundaries](https://github.com/catboost/catboost/commit/3199939d50cb24d66ea39eb039421df40501a77b) | tobo |
 | 2026-12-24 | [Separate Rust build script execution from crate compilation](https://github.com/catboost/catboost/commit/e59a77c45729181567e2c87a04f90f979f8b734b) | 4JustMe4 |
 | 2026-12-23 | [Fix column_description parameter.](https://github.com/catboost/catboost/commit/0ec249b13e9a60501dd84135aa0fb38893ae3fe2) | andrey-khropov |
 | 2026-12-23 | [Update contrib/libs/zstd to 1.6.0](https://github.com/catboost/catboost/commit/dc8d05029a3ec410984244996109533f35a66cb7) | robot-piglet |
-| 2026-12-23 | [Support interruptible TCP connections](https://github.com/catboost/catboost/commit/9b12e12054c834e5e18bc613358c1c4d3c7e5641) | dimdim1177 |
-| 2026-12-23 | [Add optional chunk reuse to TOneOneQueue and TManyOneQueue](https://github.com/catboost/catboost/commit/63d3a0dc674f205fb4231f6f87999059cbf5fa27) | tobo |
-| 2026-12-23 | [Make Rust host artifacts relocatable and build archives reproducible](https://github.com/catboost/catboost/commit/969c9c720d8b1e9439c00a0e3f00b563442d9f03) | 4JustMe4 |
-| 2026-12-22 | [fetch_from_sandbox.py не ходит в сеть](https://github.com/catboost/catboost/commit/1672b278035d6a43b21ae8ccea31f50fd0c12e12) | jolex007 |
-| 2026-12-21 | [Bump http-cache-semantics from 4.1.1 to 4.3.0 in /catboost/python-pac…](https://github.com/catboost/catboost/commit/f8e1caec5cc9defbf55c1fa3e3853f40755ff058) | dependabot[bot] [49699333+dependabot |
-| 2026-12-21 | [Make CatBoost LDA projections deterministic for a single observed class](https://github.com/catboost/catboost/commit/b7d8ef6accea3667327f86831807054ad1b956e9) | tobo |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

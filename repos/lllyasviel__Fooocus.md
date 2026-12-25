@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 54.1k |
+| ⭐ **Stars** | 54.2k |
 | 🍴 **Forks** | 8.6k |
 | 🐞 **Open issues + PRs** | [318](https://github.com/lllyasviel/Fooocus/issues) |
 | 💻 **Languages** | Python 97% · JavaScript 3% |

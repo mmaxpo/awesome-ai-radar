@@ -20,34 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 191.3k |
+| ⭐ **Stars** | 191.4k |
 | 🍴 **Forks** | 19.9k |
-| 🐞 **Open issues + PRs** | [5.3k](https://github.com/ollama/ollama/issues) |
+| 🐞 **Open issues + PRs** | [5.4k](https://github.com/ollama/ollama/issues) |
 | 💻 **Languages** | Go 80% · C 14% · TypeScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `llm` `llms` `go` `golang` `ollama` `mistral` `gemma` `deepseek` `qwen` `gpt-oss` `glm` `minimax` `muse` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2023-06-26 |
-| 📦 **Latest release** | [v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25) — 2026-12-19 |
+| 📦 **Latest release** | [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 103.6 MB |
+| 💾 **Size** | 104.6 MB |
 | 🌐 **Website** | https://ollama.com |
 
 ## 📦 Recent releases
 
-### [v0.40.26-rc1](https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1) — v0.40.26 _(pre-release)_
-<sub>2026-12-24 · today</sub>
+### [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26)
+<sub>2026-12-24 · yesterday</sub>
 
 > **What's Changed**
-> * mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in https://github.com/ollama/ollama/pull/20734
-> * openai: buffer streamed Responses API text and reasoning by item by @jmorganca in https://github.com/ollama/ollama/pull/20733
-> * parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in https://github.com/ollama/ollama/pull/20728
-> * openai: accept blank tool call arguments by @milennalim in https://github.com/ollama/ollama/pull/20595
-> * docs: clarify cloud model authentication by @ParthSareen in https://github.com/ollama/ollama/pull/20763
+> * More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855)
+> * Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855)
+> * Faster streaming of long responses through the OpenAI-compatible Responses API (#20733)
+> * `/v1/chat/completions` no longer returns an error when an earlier tool call has empty arguments (#20595)
+> * Fixed the macOS install script failing to launch Ollama on some systems (#16640)
 > …
 
 ### [v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25)
-<sub>2026-12-19 · 5d ago</sub>
+<sub>2026-12-19 · 6d ago</sub>
 
 > **What's Changed**
 > * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24)
-<sub>2026-12-17 · 6d ago</sub>
+<sub>2026-12-17 · 7d ago</sub>
 
 > **MolmoWeb2**
 > Ai2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23)
-<sub>2026-12-14 · 9d ago</sub>
+<sub>2026-12-14 · 10d ago</sub>
 
 > **Nemotron 3.5 Decision 8B**
 > NVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22)
-<sub>2026-12-05 · 18d ago</sub>
+<sub>2026-12-05 · 19d ago</sub>
 
 > **Conversation paging**
 > Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [anthropic: report context limits on /v1/messages (#20774)](https://github.com/ollama/ollama/commit/74d2531df97827c4dad9e3fd1d4954eadd41d9c4) | jmorganca |
+| 2026-12-24 | [agent: retry once when the reviewer returns an invalid decision (#20884)](https://github.com/ollama/ollama/commit/9ef70666839af1083103b6ec298d7420e6954d16) | jmorganca |
 | 2026-12-24 | [llama.cpp: link CoreGraphics so GGUF models load on macOS 14 (#20870)](https://github.com/ollama/ollama/commit/e26e8ad74e547a85e3c723c7410cee2ffe87cedf) | jmorganca |
 | 2026-12-24 | [llama.cpp: version bump b13665 (#20866)](https://github.com/ollama/ollama/commit/b8b7ca56deb92cb2ed7a8c8d75af81860f0675c5) | jmorganca |
 | 2026-12-24 | [parsers: new improved version of Muse Glimmer tool calling (#20855)](https://github.com/ollama/ollama/commit/3446ba3fe637efbf449393ff65d6b4a3fe2568ca) | jmorganca |
@@ -102,8 +104,6 @@
 | 2026-12-23 | [cmd: improve input, rendering, and text selection in ollama run -x (#…](https://github.com/ollama/ollama/commit/53b80f29d0f1da87a0443f1e8517a5ac85bbc2eb) | ParthSareen |
 | 2026-12-23 | [integration: use the default temperature for Qwen 3.5 2B chat tests (…](https://github.com/ollama/ollama/commit/4594b8afa0b82a8ba7eccb87d53c16a7a65ef0af) | jaingaurav |
 | 2026-12-23 | [cmd: save and load chats as JSON in ollama run -x (#20819)](https://github.com/ollama/ollama/commit/fa9062af170a183195d5fa8109d86b1473b0e837) | ParthSareen |
-| 2026-12-22 | [agent: add native agent runtime to Ollama (#20443)](https://github.com/ollama/ollama/commit/01e16e34323215cfaa20e58ff1bac4785997b9c7) | ParthSareen |
-| 2026-12-22 | [Fix macOS installer app launch path (#16640)](https://github.com/ollama/ollama/commit/2b95a20bcbcc7c872174c82fca71490b140d8415) | BeauDevCode |
 
 [See all commits ↗](https://github.com/ollama/ollama/commits)
 

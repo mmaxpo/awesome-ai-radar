@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 145.6k |
+| ⭐ **Stars** | 145.7k |
 | 🍴 **Forks** | 21.5k |
-| 🐞 **Open issues + PRs** | [77](https://github.com/garrytan/gstack/issues) |
-| 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 2% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [74](https://github.com/garrytan/gstack/issues) |
+| 💻 **Languages** | TypeScript 92% · Shell 5% · Go Template 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2026-03-11 |
 | 📦 **Latest release** | [v1.114.1.0](https://github.com/garrytan/gstack/releases/tag/v1.114.1.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 342.4 MB |
+| 💾 **Size** | 344.5 MB |
 
 ## 📦 Recent releases
 
 ### [v1.114.1.0](https://github.com/garrytan/gstack/releases/tag/v1.114.1.0) — gstack v1.114.1.0
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > **gstack 1.114.1.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.114.0.0](https://github.com/garrytan/gstack/releases/tag/v1.114.0.0) — gstack v1.114.0.0
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > **gstack 1.114.0.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.113.3.0](https://github.com/garrytan/gstack/releases/tag/v1.113.3.0) — gstack v1.113.3.0
-<sub>2026-12-22 · yesterday</sub>
+<sub>2026-12-22 · 2d ago</sub>
 
 > **gstack v1.113.3.0**
 > **This is a partial fix.** gstack now refuses to land in several cases where a serious review finding was still open; more changes to these checks will follow.
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.113.1.0](https://github.com/garrytan/gstack/releases/tag/v1.113.1.0) — gstack v1.113.1.0
-<sub>2026-12-18 · 5d ago</sub>
+<sub>2026-12-18 · 6d ago</sub>
 
 > **gstack v1.113.1.0 (regression release)**
 > **Regression release:** `#5613: worked in v1.99.4.0: bin/gstack-settings-hook inline bun -e argv exceeded Windows 32KB CreateProcess limit, breaking ./setup hook registration` (verified: #5613 carries the regression label and commit 5f8995cc2232 references it; v1.99.4.0 (81fb9008351d) is an earlier stable release). Every version since the previous release ships with it.
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.113.0.0](https://github.com/garrytan/gstack/releases/tag/v1.113.0.0) — gstack v1.113.0.0
-<sub>2026-12-18 · 6d ago</sub>
+<sub>2026-12-18 · 7d ago</sub>
 
 > **gstack v1.113.0.0**
 > **What's new**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [Refuse to push a key that was committed and then deleted (#5854)](https://github.com/garrytan/gstack/commit/149f57294bc0e7f7f0efbcbb49c72b40f3a10afe) | garrytan |
-| 2026-12-24 | [Fix the stable rollback steps for the rule that protects stable (#5833)](https://github.com/garrytan/gstack/commit/225af3000430af6e11444301a2f7144c9fbe424b) | garrytan |
-| 2026-12-24 | [Remove two gstack features nobody could use (#5832)](https://github.com/garrytan/gstack/commit/24786b799f98cb423106be77a46902520923561c) | garrytan |
-| 2026-12-24 | [v1.114.1.0 release (#5845)](https://github.com/garrytan/gstack/commit/776333f4c14db6332e00257129283d2199e36df2) | garrytan |
-| 2026-12-24 | [Load /gstack-ship's test-framework setup only in projects without tes…](https://github.com/garrytan/gstack/commit/9d2e57e00205da8968c356455fa527e5e4f560ef) | garrytan |
-| 2026-12-24 | [Start both reviewers together in /gstack-ship, without waiting for CI…](https://github.com/garrytan/gstack/commit/ef6a47c1b1b2647dcd4738e2fc4f5af6b99d139e) | garrytan |
-| 2026-12-24 | [Find each package's own install when checking generated files, and wa…](https://github.com/garrytan/gstack/commit/2e491bad5b77f3015cdd3594cc355c8aced8fa54) | garrytan |
-| 2026-12-24 | [Make /qa and /qa-only faster and cheaper with one short page of instr…](https://github.com/garrytan/gstack/commit/a9865465b4a086c556653799ea419e81f823e62d) | garrytan |
-| 2026-12-24 | [Let two projects start a browser at once after gstack left a lock beh…](https://github.com/garrytan/gstack/commit/b8a3d96e0458eba4a09f76df3863d0abd775672b) | garrytan |
-| 2026-12-24 | [Keep earlier pages and other files when /design-html writes (#5838)](https://github.com/garrytan/gstack/commit/c837a307f2cedc3f28b20bc599ac2c180a6e4be3) | garrytan |
+| 2026-12-25 | [v1.115.0.0 release (#5873)](https://github.com/garrytan/gstack/commit/5e799b65190b66681baa41d6810e049fb21b4ea0) | garrytan |
+| 2026-12-25 | [Delete the review records that three landing questions replaced (#5870)](https://github.com/garrytan/gstack/commit/5ef8cf210875fe30817ab66435c8a45a49e82842) | garrytan |
+| 2026-12-25 | [Land pull requests that change hundreds of files (#5871)](https://github.com/garrytan/gstack/commit/c21fd6d80cac72c464e3170adbfd51505b6cc410) | garrytan |
+| 2026-12-25 | [Ask three questions before a merge instead of checking review records…](https://github.com/garrytan/gstack/commit/ab586066f7d5bbad440d78f3e0c02d6b455def2e) | garrytan |
+| 2026-12-25 | [Revert "Ask three questions before a merge instead of checking review…](https://github.com/garrytan/gstack/commit/c06a105e08e79fc39c1c8d95381f9bb6fce07d93) | garrytan |
+| 2026-12-25 | [Fix four out-of-date places in the docs (#5863)](https://github.com/garrytan/gstack/commit/6795e6a33687a3d9d1513496a5582e3547c68044) | garrytan |
+| 2026-12-25 | [Ask three questions before a merge instead of checking review records…](https://github.com/garrytan/gstack/commit/e6f8efd02ba3b0f26091ff90bacaae892bd18aa5) | garrytan |
+| 2026-12-25 | [Say which gstack version each README result measured (#5862)](https://github.com/garrytan/gstack/commit/137a2caa804a1f622cfeca17be2b4f87b6cea507) | garrytan |
+| 2026-12-24 | [Notice when a crew wastes money, tell its Captain in dollars, and sta…](https://github.com/garrytan/gstack/commit/5611d0e8462d4458d7eb7e8c04a7bace20eefe23) | garrytan |
+| 2026-12-24 | [Remove /qa, /qa-only and /design-review (#5858)](https://github.com/garrytan/gstack/commit/a4051676e39b4a149c0d04cbd81d724fe41c1891) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

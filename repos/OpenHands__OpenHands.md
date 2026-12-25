@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 92% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `artificial-intelligence` `llm` `chatgpt` `claude-ai` `cli` `developer-tools` `gpt` `openai` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2024-03-13 |
 | 📦 **Latest release** | [v1.60.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 757.6 MB |
+| 💾 **Size** | 759.4 MB |
 | 🌐 **Website** | https://openhands.dev |
 
 ## 📦 Recent releases
 
 ### [v1.60.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0)
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > **1.60.0 (2026-12-24)**
 > **What's Changed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.59.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0)
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > **1.59.0 (2026-12-23)**
 > **What's Changed**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.58.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0)
-<sub>2026-12-21 · 2d ago</sub>
+<sub>2026-12-21 · 3d ago</sub>
 
 > **1.58.0 (2026-12-21)**
 > **What's Changed**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.57.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0)
-<sub>2026-12-18 · 5d ago</sub>
+<sub>2026-12-18 · 6d ago</sub>
 
 > **1.57.0 (2026-12-18)**
 > **What's Changed**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.56.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0)
-<sub>2026-12-18 · 5d ago</sub>
+<sub>2026-12-18 · 6d ago</sub>
 
 > **1.56.0 (2026-12-18)**
 > **What's Changed**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [docs(verify-openhands): map maintenance 2026-12-24 (#21067)](https://github.com/OpenHands/OpenHands/commit/d463dc71e113bb6deb7b2c3faccbaed837616d57) | enyst |
+| 2026-12-25 | [test(settings): move misplaced router editor tests into the MetaProfi…](https://github.com/OpenHands/OpenHands/commit/6f10f3d7455cde7e6c8a8e6320eb697a9faa1c47) | ArinSrini |
+| 2026-12-25 | [chore(deps): bump @microlink/react-json-view from 1.31.58 to 1.31.59 …](https://github.com/OpenHands/OpenHands/commit/b2060e86e57121885dd2564b2a52a48d89a25427) | dependabot[bot] |
+| 2026-12-25 | [chore(deps-dev): bump eslint-plugin-import-x from 4.20.2 to 4.20.3 in…](https://github.com/OpenHands/OpenHands/commit/0974fbbabee9c228326a7d11426c43705a3fd4b6) | dependabot[bot] |
+| 2026-12-24 | [fix(settings): preserve typed custom classifier in model router edito…](https://github.com/OpenHands/OpenHands/commit/9af6a0b67e51ffde998e596289cc35e97142d814) | sandiyochristan |
 | 2026-12-24 | [chore(main): release 1.60.0 (#21038)](https://github.com/OpenHands/OpenHands/commit/1c8c6af540273c37ba3d576f98e2f6e8802b894c) | openhands-release-bot[bot] |
 | 2026-12-24 | [fix(automations): hold Save and Create until agent fields stream in (…](https://github.com/OpenHands/OpenHands/commit/68ed2f1c3766521b794680eb4563956fc6c78d32) | enyst |
 | 2026-12-24 | [chore: bump agent-server to 1.73.1, automation to 2.4.0, extensions t…](https://github.com/OpenHands/OpenHands/commit/364245b7086bbcbe0c615bdb8ffb846fbaa212e8) | openhands-release-bot[bot] |
 | 2026-12-24 | [feat(factories): sample compact table cards (3/3 of the sample card s…](https://github.com/OpenHands/OpenHands/commit/23d9f411025a0b222ed8219c1f88e2ec7c8132bc) | jpshackelford |
 | 2026-12-24 | [feat(factories): sample change chip on Metric cards (2/3 of the sampl…](https://github.com/OpenHands/OpenHands/commit/8aca120728e029b22fbf69fd7ac1dd8ac636fe9f) | jpshackelford |
-| 2026-12-24 | [feat(factories): sample share-bar cards (1/3 of the sample card stack…](https://github.com/OpenHands/OpenHands/commit/4f999402bfa83e611a73ce00d0478410825708a1) | jpshackelford |
-| 2026-12-24 | [feat(factories): save sample cards and group the card picker (#21041)](https://github.com/OpenHands/OpenHands/commit/86ee7ee8a7da9af1fa5157638ed74bea2eee859b) | jpshackelford |
-| 2026-12-24 | [fix(factories): save the bucket a charted card reads in (#21057)](https://github.com/OpenHands/OpenHands/commit/5a05c3d665d801c4425ad8a1013a714389e9325d) | jpshackelford |
-| 2026-12-24 | [test(factories): give the ratio card read a placementId (#21052)](https://github.com/OpenHands/OpenHands/commit/d013c64a6b0535a8be26872b698c3eba880fdd88) | jpshackelford |
-| 2026-12-23 | [feat(factories): read an installed ratio metric card (#21008)](https://github.com/OpenHands/OpenHands/commit/c7815b7b0e35dc63bbd06a5812d14b1ff29e4a3b) | jpshackelford |
 
 [See all commits ↗](https://github.com/OpenHands/OpenHands/commits)
 

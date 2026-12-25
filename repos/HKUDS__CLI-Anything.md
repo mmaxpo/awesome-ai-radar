@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 75.7k |
+| ⭐ **Stars** | 75.8k |
 | 🍴 **Forks** | 6.8k |
 | 🐞 **Open issues + PRs** | [445](https://github.com/HKUDS/CLI-Anything/issues) |
 | 💻 **Languages** | Python 97% · C# 2% |
@@ -56,7 +56,7 @@
 > …
 
 ### [v0.2.0](https://github.com/HKUDS/CLI-Anything/releases/tag/v0.2.0)
-<sub>2026-03-30 · 8mo ago</sub>
+<sub>2026-03-30 · 9mo ago</sub>
 
 > **What's Changed**
 > * Add AnyGen OpenAPI CLI harness by @koltyu-anygen in https://github.com/HKUDS/CLI-Anything/pull/6

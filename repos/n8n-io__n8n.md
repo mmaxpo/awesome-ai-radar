@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 215.3k |
+| ⭐ **Stars** | 215.5k |
 | 🍴 **Forks** | 62.0k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/n8n-io/n8n/issues) |
 | 💻 **Languages** | TypeScript 92% · Vue 6% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `automation` `ipaas` `n8n` `workflow` `typescript` `self-hosted` `integrations` `workflow-automation` `cli` `development` `low-code` `data-flow` `integration-framework` `apis` `low-code-platform` `no-code` `ai` `mcp` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2019-06-22 |
 | 📦 **Latest release** | [v2](https://github.com/n8n-io/n8n/releases/tag/v2) — 2026-12-24 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1051.0 MB |
+| 💾 **Size** | 1051.5 MB |
 | 🌐 **Website** | https://n8n.io |
 
 ## 📦 Recent releases
 
 ### [v2](https://github.com/n8n-io/n8n/releases/tag/v2)
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > **[2.50.20](https://github.com/n8n-io/n8n/compare/n8n@2.50.19...n8n@2.50.20) (2026-12-24)**
 > **Bug Fixes**
@@ -45,7 +45,7 @@
 > <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48678?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [n8n@2.50.20](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.20)
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > **[2.50.20](https://github.com/n8n-io/n8n/compare/n8n@2.50.19...n8n@2.50.20) (2026-12-24)**
 > **Bug Fixes**
@@ -54,7 +54,7 @@
 > <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48678?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [beta](https://github.com/n8n-io/n8n/releases/tag/beta) _(pre-release)_
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > **[3.8.2](https://github.com/n8n-io/n8n/compare/n8n@3.8.1...n8n@3.8.2) (2026-12-24)**
 > **Bug Fixes**
@@ -62,7 +62,7 @@
 > <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48677?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [n8n@3.8.2](https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.2) _(pre-release)_
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > **[3.8.2](https://github.com/n8n-io/n8n/compare/n8n@3.8.1...n8n@3.8.2) (2026-12-24)**
 > **Bug Fixes**
@@ -70,7 +70,7 @@
 > <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48677?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [stable](https://github.com/n8n-io/n8n/releases/tag/stable)
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > **[3.7.6](https://github.com/n8n-io/n8n/compare/n8n@3.7.5...n8n@3.7.6) (2026-12-24)**
 > **Bug Fixes**
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [chore: Update e2e impact map (#48708)](https://github.com/n8n-io/n8n/commit/06cd6372c4a502112bb95f6bad34e3853d2e1c6d) | n8n-assistant[bot] |
+| 2026-12-24 | [feat(core): Transfer Skill availability by default in package exports…](https://github.com/n8n-io/n8n/commit/62e63f5cf7206c79f08f8b34a0fbfaa84bf0d660) | DeveloperTheExplorer |
+| 2026-12-24 | [feat(core): Split Skill content and metadata in format 1 packages (#4…](https://github.com/n8n-io/n8n/commit/52006feb7081d0581095229d7bfdd94697aedac0) | DeveloperTheExplorer |
+| 2026-12-24 | [refactor(core): Load execution ledger metrics from the module on (#48…](https://github.com/n8n-io/n8n/commit/8761c77bcceff50cbb0de88d13b570a4f17c4b2e) | n8n-cat-bot[bot] |
+| 2026-12-24 | [test: Add multi-main leader failover scenarios to the fault harness (…](https://github.com/n8n-io/n8n/commit/d81718b3c5ffa0e6554de6d124af9608e7d5161c) | sovietspaceship |
 | 2026-12-24 | [refactor(core): Load token exchange metrics from the token exchange (…](https://github.com/n8n-io/n8n/commit/e3d4de2abf0cb761b659360540364ac25518b517) | n8n-cat-bot[bot] |
 | 2026-12-24 | [test: Add fault harness scenarios for worker drain and container stop…](https://github.com/n8n-io/n8n/commit/5e82e4d47cf407fb240461ce66532b924ebdaef4) | sovietspaceship |
 | 2026-12-24 | [ci: Schedule Playwright specs across PR runners with DevHub (#48599)](https://github.com/n8n-io/n8n/commit/da299798935ee0606e5cbded0c581b51877b3cde) | shortstacked |
 | 2026-12-24 | [fix(core): Guard missing resultData in AppWorkflowAdapter.toRunResult…](https://github.com/n8n-io/n8n/commit/e85acad61f84c0ff11a2843c1c502728d5d85324) | Swiftyos |
 | 2026-12-24 | [test: Add worker drain and stalled job scenarios to the fault harness…](https://github.com/n8n-io/n8n/commit/e4ce19dbe2a427147833bdee5ec53373f34e88dd) | sovietspaceship |
-| 2026-12-24 | [feat(editor): Warn about test world values in agent tool settings (no…](https://github.com/n8n-io/n8n/commit/5c4f3011f8ff36c390f8547de211a19ff150b735) | sudoish |
-| 2026-12-24 | [feat(core): Delete the stored content of an agent's private knowledge…](https://github.com/n8n-io/n8n/commit/5dc1db5c8bfce911e0b387f8c60714137f059ed7) | jgalmeida |
-| 2026-12-24 | [feat(core): Read an agent's own files from its private knowledge coll…](https://github.com/n8n-io/n8n/commit/f58597c69456f30776c49a90a3f6c46a4752d561) | jgalmeida |
-| 2026-12-24 | [feat(core): Store an agent's own files in its private knowledge colle…](https://github.com/n8n-io/n8n/commit/888b06cddee539e56bf1d6b2e83be523840a817d) | jgalmeida |
-| 2026-12-24 | [feat(core): Require a project on every knowledge collection (no-chang…](https://github.com/n8n-io/n8n/commit/e9fb175e272de42d354e1a802895855387a4d0df) | jgalmeida |
 
 [See all commits ↗](https://github.com/n8n-io/n8n/commits)
 

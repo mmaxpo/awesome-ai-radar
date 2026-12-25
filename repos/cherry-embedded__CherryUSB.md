@@ -22,18 +22,29 @@
 |---|---|
 | ⭐ **Stars** | 2.1k |
 | 🍴 **Forks** | 471 |
-| 🐞 **Open issues + PRs** | [7](https://github.com/cherry-embedded/CherryUSB/issues) |
+| 🐞 **Open issues + PRs** | [6](https://github.com/cherry-embedded/CherryUSB/issues) |
 | 💻 **Languages** | C 97% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `usb-host` `usb-device` `usb` `cdc` `hid` `uvc` `uac` `dfu` `ehci` `hub` `rndis` `musb` `dwc2` `xhci` `cherryusb` `cdns2` `cdns3` `ohci` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2021-07-10 |
-| 📦 **Latest release** | [v1.6.1](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.6.1) — 2026-04-27 |
+| 📦 **Latest release** | [v1.7.0](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.7.0) — 2026-12-25 |
 | 🌿 **Default branch** | `master` |
 | 💾 **Size** | 104.1 MB |
 | 🌐 **Website** | https://cherryusb.readthedocs.io |
 
 ## 📦 Recent releases
+
+### [v1.7.0](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.7.0) — CherryUSB v1.7.0
+<sub>2026-12-25 · today</sub>
+
+> **Common**
+> - feat(demo): split config to fs & hs, add other speed desc
+> - chore: add wch & sifli ci
+> - feat(ci): add phytium test
+> - docs: add security md
+> - chore: add cherryusb.mk
+> …
 
 ### [v1.6.1](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.6.1) — CherryUSB v1.6.1
 <sub>2026-04-27 · 8mo ago</sub>
@@ -79,31 +90,20 @@
 > - update(demo): add more descriptor init macros
 > …
 
-### [v1.5.2](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.5.2) — CherryUSB v1.5.2
-<sub>2025-08-07 · 1y ago</sub>
-
-> **Common**
-> - update(common/usb_hc): change interval u8 to u32 for us
-> - update(usb_config): change CONFIG_USBHOST_MAX_INTF_ALTSETTINGS to 2 as default for less memory usage
-> - update(osal/idf): change freertos timer to esp_timer, change xtaskcreate to xTaskCreatePinnedToCore
-> - fix(common/usb_util): fix missing __ICCARM_V8 define
-> - style: remove some logs, fix log typo, format log
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [docs: release v1.7.0](https://github.com/cherry-embedded/CherryUSB/commit/b8558218b2b6477665c8c618917f16d0ad9d7dda) | sakumisu |
+| 2026-12-25 | [update(desc): ignore intf num increments](https://github.com/cherry-embedded/CherryUSB/commit/1fe62fb34d9f4e1eaf0b628866b7fc45fd3f5202) | sakumisu |
+| 2026-12-25 | [style: adjust code position](https://github.com/cherry-embedded/CherryUSB/commit/6e7c90dce85a8417ed1ece54d9f388f659d1884b) | sakumisu |
+| 2026-12-25 | [chore: update kconfig and ci](https://github.com/cherry-embedded/CherryUSB/commit/d72791b8dce76c42d8ddc42a816a451f2a251f55) | sakumisu |
 | 2026-12-23 | [update(ci): put lwip bss into psram](https://github.com/cherry-embedded/CherryUSB/commit/b6076abe8b1ebd38416ceed27b30d9533f870970) | sakumisu |
 | 2026-12-23 | [chore(scons): build usb_host demo always](https://github.com/cherry-embedded/CherryUSB/commit/4d11c1c9a21dd6d327203a26d82ca72e7a180a6e) | sakumisu |
 | 2026-12-23 | [chore: make all clang-tidy warnings and misra mandatory rules to error](https://github.com/cherry-embedded/CherryUSB/commit/d1adac20ba999ac3b26e2a3fa3ed8d67f1e46ac0) | sakumisu |
 | 2026-12-23 | [update(port): update port reg](https://github.com/cherry-embedded/CherryUSB/commit/2ba02597306ccef9055dc4d7a6e8e7c6820f5e89) | sakumisu |
 | 2026-12-22 | [style: fix code warnings by clang-tidy](https://github.com/cherry-embedded/CherryUSB/commit/eea18eb2c7579bf6c1884487f2333cfdd4321912) | sakumisu |
 | 2026-12-21 | [fix(osal): fix some api implementation](https://github.com/cherry-embedded/CherryUSB/commit/459e9544b08076e03216b399aaa99997ab780d67) | sakumisu |
-| 2026-12-21 | [update: fix assert warnings in cppcheck](https://github.com/cherry-embedded/CherryUSB/commit/428ebc8569537ea590e198ca603b58d7288b059c) | sakumisu |
-| 2026-12-21 | [docs: update rst & md](https://github.com/cherry-embedded/CherryUSB/commit/7f018350cec96a6c05ee3709d3d4f2c8e154e832) | sakumisu |
-| 2026-12-20 | [chore(scons): update from rtt master](https://github.com/cherry-embedded/CherryUSB/commit/954d23c261c16eecdb43c258aa18e6caddc252cc) | sakumisu |
-| 2026-12-20 | [docs: update port rst](https://github.com/cherry-embedded/CherryUSB/commit/996e05782c9d0dcbe9b4c0981df28370d0a8e878) | sakumisu |
 
 [See all commits ↗](https://github.com/cherry-embedded/CherryUSB/commits)
 

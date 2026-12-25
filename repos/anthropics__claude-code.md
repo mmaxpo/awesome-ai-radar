@@ -20,47 +20,47 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 160.3k |
-| 🍴 **Forks** | 24.8k |
-| 🐞 **Open issues + PRs** | [13.1k](https://github.com/anthropics/claude-code/issues) |
+| ⭐ **Stars** | 160.4k |
+| 🍴 **Forks** | 24.9k |
+| 🐞 **Open issues + PRs** | [12.6k](https://github.com/anthropics/claude-code/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2025-02-22 |
 | 📦 **Latest release** | [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 43.5 MB |
+| 💾 **Size** | 42.4 MB |
 | 🌐 **Website** | https://code.claude.com/docs/en/overview |
 
 ## 📦 Recent releases
 
 ### [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > **What's changed**
 > - Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing
 
 ### [v2.1.357](https://github.com/anthropics/claude-code/releases/tag/v2.1.357)
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > **What's changed**
 > - Bug fixes and reliability improvements
 
 ### [v2.1.356](https://github.com/anthropics/claude-code/releases/tag/v2.1.356)
-<sub>2026-12-22 · yesterday</sub>
-
-> **What's changed**
-> - Bug fixes and reliability improvements
-
-### [v2.1.355](https://github.com/anthropics/claude-code/releases/tag/v2.1.355)
 <sub>2026-12-22 · 2d ago</sub>
 
 > **What's changed**
 > - Bug fixes and reliability improvements
 
+### [v2.1.355](https://github.com/anthropics/claude-code/releases/tag/v2.1.355)
+<sub>2026-12-22 · 3d ago</sub>
+
+> **What's changed**
+> - Bug fixes and reliability improvements
+
 ### [v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)
-<sub>2026-12-21 · 2d ago</sub>
+<sub>2026-12-21 · 3d ago</sub>
 
 > **What's changed**
 > - Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok
@@ -74,16 +74,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/49394378c5431239292cd9091db22e319cd18b45) | actions-user |
+| 2026-12-25 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/310157d302d030fa5ae21d586f9f1339e98a963b) | actions-user |
+| 2026-12-25 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/7f57709b948d30513a7872dcb5c22222214e9fea) | actions-user |
+| 2026-12-25 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/9306aea14cd12827126b661302bec61582bec015) | actions-user |
+| 2026-12-24 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/9ad4ed1ac70bf7f2569c45300b7312759e055d38) | actions-user |
 | 2026-12-24 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/ff48a07d3757af172f872b73df0d97143f0330d9) | actions-user |
 | 2026-12-24 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/823e6c1cd42dd1fcc02f3656b6e5d9a584601d9e) | actions-user |
 | 2026-12-23 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/c0b4966359f4063b7c3fbf190e8fa3aa31c10c60) | actions-user |
 | 2026-12-23 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/ba980a079a9d82f8c19980d3419eb152b4144442) | actions-user |
 | 2026-12-22 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/7403d88521ec124142433e7f689de77cc2bc86f1) | actions-user |
-| 2026-12-22 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/efbf289785ba5cb8c5fbfd199d41d5cab0948f4a) | actions-user |
-| 2026-12-22 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/50820811acfa1bac3853e9931903fe4904eba719) | actions-user |
-| 2026-12-21 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/5871ec6ea95113fc2d9de352db98b91eb6a48862) | actions-user |
-| 2026-12-21 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/c22ae02580ac53822a0d3b0e16373426fb5b72d8) | actions-user |
-| 2026-12-21 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/1f121d9cf2ba4c044b5376c8e062e8bc9fa6ac74) | actions-user |
 
 [See all commits ↗](https://github.com/anthropics/claude-code/commits)
 

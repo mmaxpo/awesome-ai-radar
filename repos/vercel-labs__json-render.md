@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 20.2k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [121](https://github.com/vercel-labs/json-render/issues) |
+| 🐞 **Open issues + PRs** | [120](https://github.com/vercel-labs/json-render/issues) |
 | 💻 **Languages** | TypeScript 76% · Swift 10% · MDX 9% · Svelte 3% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-21 (2d ago) |
+| 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2026-01-14 |
 | 📦 **Latest release** | [v0.24.0](https://github.com/vercel-labs/json-render/releases/tag/v0.24.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.24.0](https://github.com/vercel-labs/json-render/releases/tag/v0.24.0)
-<sub>2026-12-09 · 15d ago</sub>
+<sub>2026-12-09 · 16d ago</sub>
 
 > **New Features**
 > - **TUI renderer:** Added `@json-render/tui`, a native-compilable terminal renderer built on Vercel Labs `tui`. It includes a 16-component catalog, immediate-mode layout and focus handling, `runTui` and `createTestTui`, and a session state machine for JSONL patch streaming, dirty-path preservation, and confirmations. The `examples/tui-agent` CLI demonstrates approval forms, a diff picker, a service inspector, and MCP control through `tui/agent` (#526, #527, #533)
@@ -89,6 +89,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [fix(chat): preserve spec state through catalog.validate (#654)](https://github.com/vercel-labs/json-render/commit/6907fa9944d22878bb3b62eb36b4dc1963d45f0b) | Railly |
 | 2026-12-20 | [fix(core): declare zod as peerDependency only to avoid dual-install t…](https://github.com/vercel-labs/json-render/commit/0e1893d47fe889fdf0e31c567e81675104aaab00) | lahfir |
 | 2026-12-20 | [feat(image): forward extra Satori options and export buildTree (#639)](https://github.com/vercel-labs/json-render/commit/48fd8e5c96ec389ba45a83615e4be635fd264d93) | lahfir |
 | 2026-12-20 | [feat(react-native): support functions, directives, and repeat visibil…](https://github.com/vercel-labs/json-render/commit/3bf92b4add2c980beb8e1e529a48b703e638856c) | lahfir |
@@ -98,7 +99,6 @@
 | 2026-12-18 | [feat(shadcn): add Radio direction prop in shadcn and shadcn-svelte (#…](https://github.com/vercel-labs/json-render/commit/de53b44e40a75f3908eac3eac7aa5ef4763c415a) | lahfir |
 | 2026-12-18 | [feat(shadcn): add Link target prop with rel noopener noreferrer (#631)](https://github.com/vercel-labs/json-render/commit/8de10d4a2254068e7239bed81960799b69910acf) | lahfir |
 | 2026-12-18 | [feat(react): warn in development on unknown component props (#627)](https://github.com/vercel-labs/json-render/commit/cab63d98017dae47b52e859a85922b9eb94744ef) | lahfir |
-| 2026-12-18 | [feat(shadcn-svelte): add responsive Grid columns and Stack className …](https://github.com/vercel-labs/json-render/commit/55222170f31066820ec71bb060fba765c34b8ac6) | lahfir |
 
 [See all commits ↗](https://github.com/vercel-labs/json-render/commits)
 

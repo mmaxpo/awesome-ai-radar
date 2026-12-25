@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 41.3k |
 | 🍴 **Forks** | 6.0k |
-| 🐞 **Open issues + PRs** | [348](https://github.com/HKUDS/LightRAG/issues) |
+| 🐞 **Open issues + PRs** | [363](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 92% · TypeScript 7% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-12-22 (yesterday) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 118.5 MB |
+| 💾 **Size** | 117.0 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
 ### [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2)
-<sub>2026-12-09 · 14d ago</sub>
+<sub>2026-12-09 · 15d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc2 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.9rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc1)
-<sub>2026-12-06 · 17d ago</sub>
+<sub>2026-12-06 · 18d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [Merge pull request #5479 from lin833532-crypto/perf/skip-single-group…](https://github.com/HKUDS/LightRAG/commit/b0ca8a0e2af907561d347cca3b789fed0900b97f) | danielaskdd |
-| 2026-12-22 | [test(chunker): fold the percentile rounding case into the span table](https://github.com/HKUDS/LightRAG/commit/d17f183f58da2504254c46b3ae540543de060dcc) | danielaskdd |
-| 2026-12-22 | [fix(chunker): keep the distance path when the chunk-count percentile …](https://github.com/HKUDS/LightRAG/commit/78d751073b4de5c04363335272764753486b3798) | danielaskdd |
-| 2026-12-22 | [Merge pull request #5440 from shengwei-peng/fix/embed-validate-uninde…](https://github.com/HKUDS/LightRAG/commit/f1e9c39c535d9fb459bf52e8aa1fbe1b6fa1e343) | danielaskdd |
-| 2026-12-22 | [Merge pull request #5515 from danielaskdd/fix/webui-mock-module-insta…](https://github.com/HKUDS/LightRAG/commit/47a56276fb4cb09a75b00cae3890220cd6d9d8c7) | danielaskdd |
-| 2026-12-22 | [perf(chunker): skip embeddings for any target of at most one group](https://github.com/HKUDS/LightRAG/commit/141077999933e8db991c228825d3473d2fe12288) | danielaskdd |
-| 2026-12-22 | [fix(llm): name the gateway error when an embedding response has no data](https://github.com/HKUDS/LightRAG/commit/78e2fdfcc8e7f2eabeb90caaa8b95824e36666fb) | danielaskdd |
-| 2026-12-22 | [test(webui): share one store instance between a test and its page](https://github.com/HKUDS/LightRAG/commit/5cc0b90d3a5c569a270d9313183c6900d2bdcad7) | danielaskdd |
-| 2026-12-22 | [Merge pull request #5433 from MEGH06/fix/strip-stray-opener](https://github.com/HKUDS/LightRAG/commit/a498fd2a42ae920e0e361ed5cbfe7df59aaea2cd) | danielaskdd |
-| 2026-12-22 | [Merge pull request #4603 from MohammadHijjawi97/fix/networkx-graph-ed…](https://github.com/HKUDS/LightRAG/commit/7653a944ed8ff9298b3b9962af945123da8813cf) | danielaskdd |
+| 2026-12-25 | [Merge pull request #5482 from TeRiRi-H/fix/export-omit-nano-vectors](https://github.com/HKUDS/LightRAG/commit/df498b73c5f8717f5ec8dcc4adbc1c680a918d17) | danielaskdd |
+| 2026-12-25 | [fix(export): keep the write-order token out of relationship exports](https://github.com/HKUDS/LightRAG/commit/d4acbf9c0f4216eab83a1ec28c1868f48d09a71d) | danielaskdd |
+| 2026-12-25 | [Merge pull request #5481 from zzhseu1108/perf/faiss-batch-upsert-lookup](https://github.com/HKUDS/LightRAG/commit/a394c8e5c05d12714d89942130aff769af0a6be8) | danielaskdd |
+| 2026-12-25 | [Merge pull request #5548 from HKUDS/dependabot/uv/python-minor-patch-…](https://github.com/HKUDS/LightRAG/commit/3cdcf5422fa2c8edf9208c6acb1f19101e7159ad) | danielaskdd |
+| 2026-12-25 | [Merge pull request #5547 from HKUDS/dependabot/uv/dev-tools-ddbe4c2e06](https://github.com/HKUDS/LightRAG/commit/f81db92a7726543011113b7e43c67120637eb1e4) | danielaskdd |
+| 2026-12-25 | [Merge pull request #5546 from HKUDS/dependabot/uv/web-framework-a8a17…](https://github.com/HKUDS/LightRAG/commit/aee8b20e375a4f345500f51f2639594723cc3d74) | danielaskdd |
+| 2026-12-25 | [Merge pull request #5544 from HKUDS/dependabot/uv/llm-providers-e4edf…](https://github.com/HKUDS/LightRAG/commit/a042dc54faaa72efe89ff6ba659ee842cbb39dd4) | danielaskdd |
+| 2026-12-25 | [Merge pull request #5545 from HKUDS/dependabot/uv/storage-c2119c327f](https://github.com/HKUDS/LightRAG/commit/d88ca328017d8b54458a3d4629c4c0f6c2c99160) | danielaskdd |
+| 2026-12-25 | [Merge pull request #5632 from danielaskdd/test/webui-radix-layer-sing…](https://github.com/HKUDS/LightRAG/commit/2c16cf219aa395c0eea24f643d57cd0b45e50a46) | danielaskdd |
+| 2026-12-25 | [test(webui): pin one locked copy of the Radix layer packages](https://github.com/HKUDS/LightRAG/commit/927faee8f756493d73e6ea585e462267930148de) | danielaskdd |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

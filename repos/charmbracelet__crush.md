@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 29.8k |
+| ⭐ **Stars** | 29.9k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [620](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [621](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2025-05-21 |
-| 📦 **Latest release** | [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0) — 2026-12-17 |
+| 📦 **Latest release** | [v1.2.1](https://github.com/charmbracelet/crush/releases/tag/v1.2.1) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 52.2 MB |
+| 💾 **Size** | 52.5 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-25 · today</sub>
 
 > ---
 > <details>
@@ -46,8 +46,30 @@
 > wget 'https://github.com/charmbracelet/crush/releases/download/nightly/checksums.txt'
 > …
 
+### [v1.2.1](https://github.com/charmbracelet/crush/releases/tag/v1.2.1)
+<sub>2026-12-24 · today</sub>
+
+> **Holiday Bonus**
+> Right after the last release, @cdancy piped up [and said](https://github.com/charmbracelet/crush/pull/4670) the world needs his Cyberpunk theme for Christmas. So, here it is.
+> It's a pretty sweet theme. If Cyberpunk doesn't say "holidays" we don't know what does.
+> Cheers!
+> Charm 🎁
+> P.S. We also released a _ton_ of other great things today, like a smaller system prompt and ACP support. See [the v1.2.0 release notes](https://github.com/charmbracelet/crush/releases/tag/v1.2.0).
+> …
+
+### [v1.2.0](https://github.com/charmbracelet/crush/releases/tag/v1.2.0)
+<sub>2026-12-24 · today</sub>
+
+> **Speed, much smaller system prompt, and ACP!**
+> So much good stuff in this one. Crush now works right inside editors like Zed and JetBrains IDEs. It also sends about half as many tokens before you've typed a word, uses less memory, and comes with a very large pile of fixes. Onward!
+> **Crush × ACP**
+> <p><img width="600" alt="image" src="https://github.com/user-attachments/assets/71a9d73c-9ed9-44c7-985e-14a1b9b8b875" /></p>
+> Crush now supports the [Agent Client Protocol](https://agentclientprotocol.com) (ACP), so editors that also support it can use Crush as their agent. Each thread is a regular Crush session, with the same tools, permissions and history you have in the terminal.
+> In Zed, add this to your `settings.json`:
+> …
+
 ### [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0)
-<sub>2026-12-17 · 6d ago</sub>
+<sub>2026-12-17 · 7d ago</sub>
 
 > **Secret redaction, images, and more**
 > This release redacts secrets from the model model, adds image support in chat, and adds a cute little attachment viewer for text and image. Let's go!
@@ -58,7 +80,7 @@
 > …
 
 ### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-<sub>2026-12-10 · 13d ago</sub>
+<sub>2026-12-10 · 14d ago</sub>
 
 > [Crush](https://github.com/charmbracelet/crush), is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. In runs in a TUI by default but is very powerful headless.
 > For more on Crush see, the [README](https://github.com/charmbracelet/crush), or read on for the v1.0.0 release notes.
@@ -68,42 +90,20 @@
 > **But actually,** you made this happen, with your love, support, acute critique, and contributions across not only Crush, but the entire Charm ecosystem, which Crush is built on. Thank you for everything, and let’s keep moving!
 > …
 
-### [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)
-<sub>2026-12-03 · 20d ago</sub>
-
-> **Plugins + whole lot of speed 🔌**
-> Hi! The exciting parts of this release are an initial foray into plugins, which allow custom OAuth providers and custom tools. We also made a bunch of things faster. Let's go!
-> **Plugins**
-> A plugin is a Bash script that adds providers or tools to Crush. If you've written a `crushrc`, you already know how: it's the same commands.
-> Put one in `~/.config/crush/plugins/`, or in `.crush/plugins/` to keep it to a project, and Crush loads it the next time it starts. You can also install plugins straight from GitHub:
-> ```bash
-> …
-
-### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 26d ago</sub>
-
-> **Better onboarding + maintenance**
-> Hey all, hope all americans are having a great Thanksgiving! 🦃
-> **Onboarding**
-> We plan to work on the onboarding to help new Crush users. On this release we're shipping a first pass:
-> * Before, we skipped the onboarding if any API were found on your ENV. Now we'll always show for new installations.
-> * ENVs keep working as expected. If one was found for the chosen provider, Crush will just use it and won't ask you to paste an API key.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [fix(ui): color shell heredocs up to their real end (#4901)](https://github.com/charmbracelet/crush/commit/12484e5156d24448185dc99647e51c29aea3d1b2) | taciturnaxolotl |
+| 2026-12-25 | [fix(permissions): let a stopped agent leave the prompt queue (#4897)](https://github.com/charmbracelet/crush/commit/bc5444435819840efc359eed109891bf10cf3039) | taciturnaxolotl |
+| 2026-12-25 | [chore(deps): bump glamour to v2.1.0 and lipgloss to v2.1.1](https://github.com/charmbracelet/crush/commit/0751c259145fdb10476a1aee544727608592e092) | taciturnaxolotl |
+| 2026-12-24 | [v1.2.1](https://github.com/charmbracelet/crush/commit/1cda8eb5cab02556d0dc93ea99e9fe42c57a5288) | meowgorithm |
+| 2026-12-24 | [themes: add built-in `cyberpunk` theme](https://github.com/charmbracelet/crush/commit/9035978fa2c72623fd914651df222a7d0265cc8b) | cdancy |
+| 2026-12-24 | [v1.2.0](https://github.com/charmbracelet/crush/commit/b16b7ad46d851a8717c77955c6a11e97027882e2) | andrinoff |
 | 2026-12-24 | [fix(agent): keep the conversation when a summary fails or is empty (#…](https://github.com/charmbracelet/crush/commit/77a3fdce14f1326eecc58f6165c9269bed491148) | andrinoff |
 | 2026-12-24 | [chore(legal): @andrinoff has signed the CLA](https://github.com/charmbracelet/crush/commit/ee79880e97ed4eed681893e41d2f7c0fd736a071) | charmcli |
 | 2026-12-23 | [chore(legal): @Rishabhmk25 has signed the CLA](https://github.com/charmbracelet/crush/commit/815e0190c71da066da4161a827114d9486cd13cf) | charmcli |
 | 2026-12-23 | [fix(ui): make paths in inline code clickable in the terminal (#4892)](https://github.com/charmbracelet/crush/commit/b80f6dbd0e7a44106443856193578236c933cd10) | andrinoff |
-| 2026-12-23 | [fix(prompt): include each context file once (#4890)](https://github.com/charmbracelet/crush/commit/9d296fe2e8509ef8ff3de8528787d2cb4ecb8db5) | andrinoff |
-| 2026-12-23 | [fix(server): give previews and waiting prompts their own result (#4882)](https://github.com/charmbracelet/crush/commit/b0051b1644bc4eb44fc339f9a152e5198b8f3719) | andrinoff |
-| 2026-12-23 | [fix(mcp): keep the connection to servers on the newest protocol (#4883)](https://github.com/charmbracelet/crush/commit/8a271ca43e5e70f6c190a86cb48b5d0968d9d1df) | andrinoff |
-| 2026-12-23 | [fix(shell): never start a command on another terminal (#4857)](https://github.com/charmbracelet/crush/commit/ad02a658325c78c60258722d7ac8a5ea84e04251) | andrinoff |
-| 2026-12-23 | [feat(server): tell clients when GPG waits for a security key (#4868)](https://github.com/charmbracelet/crush/commit/0b1920878c366a8ce6ef98e80567ee09949edbf9) | andrinoff |
-| 2026-12-23 | [feat(server): let a client open a terminal of the user (#4869)](https://github.com/charmbracelet/crush/commit/665734f8d0f08d0e14983533116bf93a61487c9b) | andrinoff |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.36.0](https://github.com/openremote/core/releases/tag/1.36.0)
-<sub>2026-12-14 · 9d ago</sub>
+<sub>2026-12-14 · 10d ago</sub>
 
 > > [!NOTE]
 > > We have also published a new `openremote/keycloak` release, version 26.8.2.1.
@@ -47,7 +47,7 @@
 > …
 
 ### [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1)
-<sub>2026-12-01 · 22d ago</sub>
+<sub>2026-12-01 · 23d ago</sub>
 
 > **What's Changed**
 > **🔒 Security updates**
@@ -58,7 +58,7 @@
 > …
 
 ### [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0)
-<sub>2026-11-24 · 29d ago</sub>
+<sub>2026-11-24 · 1mo ago</sub>
 
 > > [!IMPORTANT]
 > > We have addressed the CVE-2026-114938 Java4Shell vulnerability in this latest Docker image, with an OpenJDK upgrade in #3592.

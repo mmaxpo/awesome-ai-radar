@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 170.2k |
+| ⭐ **Stars** | 170.3k |
 | 🍴 **Forks** | 35.6k |
-| 🐞 **Open issues + PRs** | [1.3k](https://github.com/huggingface/transformers/issues) |
+| 🐞 **Open issues + PRs** | [1.2k](https://github.com/huggingface/transformers/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 587.4 MB |
+| 💾 **Size** | 587.5 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — Patch release v5.27.1
-<sub>2026-12-11 · 12d ago</sub>
+<sub>2026-12-11 · 13d ago</sub>
 
 > **Patch release v5.27.1**
 > This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:
@@ -46,7 +46,7 @@
 > - Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10
 
 ### [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — Release v5.27.0
-<sub>2026-12-07 · 16d ago</sub>
+<sub>2026-12-07 · 17d ago</sub>
 
 > **Release v5.27.0**
 > **New Model additions**
@@ -57,7 +57,7 @@
 > …
 
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · 20d ago</sub>
+<sub>2026-12-04 · 21d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -68,7 +68,7 @@
 > …
 
 ### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
-<sub>2026-12-02 · 21d ago</sub>
+<sub>2026-12-02 · 22d ago</sub>
 
 > **Patch release v5.25.1**
 > A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:
@@ -79,7 +79,7 @@
 > …
 
 ### [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — Release v5.25.0
-<sub>2026-12-01 · 22d ago</sub>
+<sub>2026-12-01 · 23d ago</sub>
 
 > **Release v5.25.0**
 > **New Model additions**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [Add sequence classification capability to Granite models (#44215)](https://github.com/huggingface/transformers/commit/f49b28caecaa62d8ada68f639d06aad8b2aea7b6) | jmriosal |
+| 2026-12-24 | [Restore token_type_ids in tokenizers that lost them in v5 (#52089)](https://github.com/huggingface/transformers/commit/6629d716b5f4490320184b0e8190fb780f38852f) | Rocketknight1 |
+| 2026-12-24 | [Don't freeze or sync private Trackio runs to a public static Space (#…](https://github.com/huggingface/transformers/commit/46bde5fccc2b48dded9a51c490dac63f90b5669a) | sergiopaniego |
+| 2026-12-24 | [[SAM2] Remove unused attention weight computation in `Sam2MultiScaleA…](https://github.com/huggingface/transformers/commit/00e4be20f41392d7a48f816d74d3ca75abdbfe67) | menglcai-amd |
 | 2026-12-23 | [Propagate fsdp_config['ignored_modules'] to accelerate FSDP plugin (#…](https://github.com/huggingface/transformers/commit/c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70) | Aarush Dubey |
 | 2026-12-23 | [Preserve exception cause when hub kernel loading fails (#47370)](https://github.com/huggingface/transformers/commit/f40ef932957bd779680247e645620491798ccbf9) | SebTardif |
 | 2026-12-23 | [[serve] Fetch image and audio URLs with safehttpx (#52080)](https://github.com/huggingface/transformers/commit/183aca6cc35093c471fa2962a7085d7d9a7b4e82) | abidlabs |
 | 2026-12-23 | [[DeepSpeed] Initialize parameters of nested child modules under ZeRO-…](https://github.com/huggingface/transformers/commit/3de0e1cd853e76d8188d5c2badfce5f39607fba5) | kashif |
 | 2026-12-23 | [Warn when Trainer's background Hub uploads fail (#52225)](https://github.com/huggingface/transformers/commit/659218e436505c743f4297e278e1d51023d1cbfc) | dmoliveira |
 | 2026-12-23 | [Add Qwen2 to the GGUF loading path (#51772)](https://github.com/huggingface/transformers/commit/b486c733bb3f5c921c3121ad123d7ea4ce727b98) | AlienBTw |
-| 2026-12-23 | [Support mass-preserving label smoothing for multi-label classificatio…](https://github.com/huggingface/transformers/commit/67ab3aa51a2008440d8612babb15383ea541c9cc) | nandan2003 |
-| 2026-12-23 | [Update zonos3-small (#52324)](https://github.com/huggingface/transformers/commit/fe275240f1d891e3411c1d688cfeb14dab5f3a6e) | eustlb |
-| 2026-12-22 | [fix(fp8): support partial blocks and non-divisible scale grids in Fp8…](https://github.com/huggingface/transformers/commit/4e8ef1340c02b58cb706b748da08c19b20f3d08b) | AbhijeetShk |
-| 2026-12-22 | [[CB] Do not switch models with heads above 256 to flash attention (#5…](https://github.com/huggingface/transformers/commit/22a44c7aec9f62e79f2d8c259dc4507acb762ccb) | qgallouedec |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

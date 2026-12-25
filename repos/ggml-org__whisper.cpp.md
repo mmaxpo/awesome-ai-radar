@@ -19,12 +19,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 56.4k |
-| 🍴 **Forks** | 6.4k |
-| 🐞 **Open issues + PRs** | [397](https://github.com/ggml-org/whisper.cpp/issues) |
+| 🍴 **Forks** | 6.5k |
+| 🐞 **Open issues + PRs** | [401](https://github.com/ggml-org/whisper.cpp/issues) |
 | 💻 **Languages** | C++ 51% · C 33% · Cuda 9% · Metal 3% · GLSL 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `openai` `speech-to-text` `transformer` `whisper` `inference` `speech-recognition` |
-| 🕒 **Last activity** | 2026-12-11 (13d ago) |
+| 🕒 **Last activity** | 2026-12-11 (14d ago) |
 | 📅 **Created** | 2022-09-25 |
 | 📦 **Latest release** | [v1.9.6](https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6) — 2026-11-23 |
 | 🌿 **Default branch** | `master` |

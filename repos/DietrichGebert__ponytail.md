@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 219.1k |
+| ⭐ **Stars** | 219.5k |
 | 🍴 **Forks** | 13.0k |
-| 🐞 **Open issues + PRs** | [467](https://github.com/DietrichGebert/ponytail/issues) |
+| 🐞 **Open issues + PRs** | [476](https://github.com/DietrichGebert/ponytail/issues) |
 | 💻 **Languages** | JavaScript 65% · TypeScript 20% · Python 15% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude` `claude-code` `claude-code-plugin` `cursor-rules` `developer-tools` `llm` `prompt-engineering` `yagni` |
-| 🕒 **Last activity** | 2026-12-14 (9d ago) |
+| 🕒 **Last activity** | 2026-12-14 (10d ago) |
 | 📅 **Created** | 2026-06-12 |
 | 📦 **Latest release** | [v5.4.0](https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v5.4.0](https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0)
-<sub>2026-12-12 · 12d ago</sub>
+<sub>2026-12-12 · 13d ago</sub>
 
 > 5.4.0 brings a new skill, `/ponytail-task-to-pr`. Give it a task (a ticket, an issue or plain text) and it builds the change in its own branch, opens a PR, then runs review rounds with a fresh ponytail-review agent until nothing is left. The rest is fixes: the band now counts forked sessions, worktree copies, older transcripts and subagent time correctly, hooks run in Windows PowerShell and cmd.exe, and your settings survive a broken or interrupted config save.
 > **What's Changed**

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 63.7k |
+| ⭐ **Stars** | 63.8k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [909](https://github.com/penpot/penpot/issues) |
-| 💻 **Languages** | Clojure 78% · Rust 6% · TypeScript 5% · JavaScript 5% · SCSS 2% |
+| 🐞 **Open issues + PRs** | [907](https://github.com/penpot/penpot/issues) |
+| 💻 **Languages** | Clojure 80% · Rust 6% · TypeScript 5% · JavaScript 4% · SCSS 2% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2015-12-29 |
 | 📦 **Latest release** | [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0) — 2026-12-09 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 448.0 MB |
+| 💾 **Size** | 448.5 MB |
 | 🌐 **Website** | https://penpot.app |
 
 ## 📦 Recent releases
 
 ### [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0)
-<sub>2026-12-09 · 14d ago</sub>
+<sub>2026-12-09 · 15d ago</sub>
 
 > **:boom: Breaking changes & Deprecations**
 > **Make the legacy-db file data backend read-only**
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [:bug: Wait for React before the numeric input tests end (#14024)](https://github.com/penpot/penpot/commit/12884efec8a41ab2c7fd9288cf5a0c4065ad7b53) | Alotor |
-| 2026-12-23 | [:bug: Show the layer opacity when its opacity token is broken (#14011)](https://github.com/penpot/penpot/commit/857d7fcac751e8a382c44d25860a5d28d666c7ce) | EvaMarco |
-| 2026-12-23 | [:paperclip: Drop the Docs and Question Issue Types from the issue too…](https://github.com/penpot/penpot/commit/d58d4756435fd0af709456bb1fa61943bad3f56e) | myfunnyandy |
-| 2026-12-23 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/7a1f92e18609d9d8214d9b3a271fa7888bfa0518) | niwinz |
-| 2026-12-23 | [:bug: Stop workspace shortcuts while a DS dialog is open (#14006)](https://github.com/penpot/penpot/commit/6b5c6102479765596bad2a3eb0f68088d179e54e) | luisddm |
-| 2026-12-23 | [:bug: Prefer the exact name in the plugin fonts findByName (#13821)](https://github.com/penpot/penpot/commit/3f62967dd1b53205f3cfbb31c3df3e49f48da434) | samuelmbabhazi |
-| 2026-12-23 | [:bug: Let pointer events pass through tooltips (#13958)](https://github.com/penpot/penpot/commit/3139f07c54ff64de64160a2b6d3ec0f76b405610) | minwookshin |
-| 2026-12-23 | [:bug: Match the font name in font family tokens applied to texts (#14…](https://github.com/penpot/penpot/commit/f8e36ddf139888a08c2bb6c739fbeefa68493a4d) | myfunnyandy |
-| 2026-12-23 | [:books: Fix three more help labels that no longer match the app (#14007)](https://github.com/penpot/penpot/commit/4b84971fbcaeb9664b77c7162f0216ad5476b5f3) | madalenapmelo-kp |
-| 2026-12-23 | [:bug: Repair stale component copies when they are pasted (#13711)](https://github.com/penpot/penpot/commit/1775305788fd41f7e5237ba25512f93b9578d9e8) | pabloalba |
+| 2026-12-24 | [:sparkles: Accept duration values for audit consumer pauses](https://github.com/penpot/penpot/commit/7a27d5e1ab79636a59c01a9169dc4074d000a46a) | niwinz |
+| 2026-12-24 | [Merge pull request #13997 from penpot/alotor-component-improvements](https://github.com/penpot/penpot/commit/9546b1947221fbc2259ad275fce96cda15b48a51) | niwinz |
+| 2026-12-24 | [:lipstick: Format the plugin file export options](https://github.com/penpot/penpot/commit/e7f3143527ad29b7a33d083f0e5acb273284072d) | niwinz |
+| 2026-12-24 | [:bug: Preserve converted text overrides after a rollback](https://github.com/penpot/penpot/commit/811170d8425191cb1593b30058adcf0c30b87c34) | niwinz |
+| 2026-12-24 | [:zap: Leave the generated component tests out of the CI](https://github.com/penpot/penpot/commit/34a084a1cb10ab618e90e026b40a0424831dc435) | Alotor |
+| 2026-12-24 | [:fire: Drop the keyboard test of the components v2 info dialog](https://github.com/penpot/penpot/commit/522c131557d64d01ea7c37c04f37141bf768c7c6) | Alotor |
+| 2026-12-24 | [:bug: Let the component tests clean up a store never filled](https://github.com/penpot/penpot/commit/0fbeb9fd3f86902548b776f834badd8da9c68b95) | Alotor |
+| 2026-12-24 | [:recycle: Drop the exclamation mark from the new test helpers](https://github.com/penpot/penpot/commit/baf2823e66024e7f138f01b03ec2b62b387621d5) | Alotor |
+| 2026-12-24 | [:sparkles: Let migrated component overrides survive a rollback](https://github.com/penpot/penpot/commit/214582dc98c1505f51a927ba55d3676bbcf48f12) | Alotor |
+| 2026-12-24 | [:recycle: Move the component data check to the file type](https://github.com/penpot/penpot/commit/f6556f6994229b8c5ea1380846fd0f676b79fd9b) | Alotor |
 
 [See all commits ↗](https://github.com/penpot/penpot/commits)
 

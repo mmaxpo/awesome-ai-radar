@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 60.6k |
+| ⭐ **Stars** | 61.1k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [309](https://github.com/alibaba/open-code-review/issues) |
-| 💻 **Languages** | Go 70% · TypeScript 11% · JavaScript 11% · Kotlin 5% · CSS 2% |
+| 🐞 **Open issues + PRs** | [329](https://github.com/alibaba/open-code-review/issues) |
+| 💻 **Languages** | Go 69% · JavaScript 11% · TypeScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2026-05-18 |
 | 📦 **Latest release** | [v1.15.1](https://github.com/alibaba/open-code-review/releases/tag/v1.15.1) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 62.4 MB |
+| 💾 **Size** | 62.9 MB |
 | 🌐 **Website** | https://open-codereview.ai |
 
 ## 📦 Recent releases
 
 ### [v1.15.1](https://github.com/alibaba/open-code-review/releases/tag/v1.15.1)
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > **🚀 Features**
 > - feat(telemetry): honour OTEL_METRICS_EXPORTER=none (#2121)
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.14.17](https://github.com/alibaba/open-code-review/releases/tag/v1.14.17)
-<sub>2026-12-21 · 3d ago</sub>
+<sub>2026-12-21 · 4d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(pages): restore homepage rendering and catch blank production builds (#2380)
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.14.16](https://github.com/alibaba/open-code-review/releases/tag/v1.14.16)
-<sub>2026-12-19 · 4d ago</sub>
+<sub>2026-12-19 · 5d ago</sub>
 
 > **🚀 Features**
 > - feat(agent): group review files using diff evidence and file relationships (#2316)
@@ -78,7 +78,7 @@
 > **Full Changelog**: https://github.com/alibaba/open-code-review/compare/v1.14.15...v1.14.16
 
 ### [v1.14.15](https://github.com/alibaba/open-code-review/releases/tag/v1.14.15)
-<sub>2026-12-17 · 6d ago</sub>
+<sub>2026-12-17 · 7d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(tool): coerce string-typed line arguments in file_read (#1900)
@@ -92,6 +92,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [feat(config): allow unsetting LLM and provider request overrides (#2459)](https://github.com/alibaba/open-code-review/commit/34f6eda725bd3eb32a703e9f43a393cd2affd764) | lizhengfeng101 |
+| 2026-12-24 | [feat(dsh): add a DeepSeek Harness bundle with OCR health checks (#2218)](https://github.com/alibaba/open-code-review/commit/c11be7a982bf241a14957c265e4fdeb242b280e6) | iluv7 |
 | 2026-12-24 | [feat(llm): make SDK retry limit configurable (#1120)](https://github.com/alibaba/open-code-review/commit/f9f7e1143c04e687d55e067c9219589834907d80) | gorquan |
 | 2026-12-24 | [fix(ci): cancel outstanding checks when a PR is closed or merged (#2441)](https://github.com/alibaba/open-code-review/commit/49033af08d487c45ebbfeebf0566df84146e4b99) | lizhengfeng101 |
 | 2026-12-24 | [ci(build): limit cross-compilation to two parallel jobs (#2439)](https://github.com/alibaba/open-code-review/commit/c46e4de3d729b4ae30c4d49db3f8234fe34876bc) | lizhengfeng101 |
@@ -100,8 +102,6 @@
 | 2026-12-24 | [test: scrub the host Git view environment before running unit tests (…](https://github.com/alibaba/open-code-review/commit/5fb92c9132a6f937630e866a61cb54597f76ac1c) | wzxsdf |
 | 2026-12-23 | [fix(scan): record the git branch in saved sessions (#2239)](https://github.com/alibaba/open-code-review/commit/a5f10efa1469f3e59fde8b6326e674a8eafb448c) | OUAO-FRANK |
 | 2026-12-23 | [perf(review): discourage unnecessary searches after the evidence chec…](https://github.com/alibaba/open-code-review/commit/a4057fb8d401866eeb54b7317802fcff27d78b5c) | lizhengfeng101 |
-| 2026-12-23 | [fix(scan): release the session after setup errors (#2238)](https://github.com/alibaba/open-code-review/commit/e4233f0b62d6431558215530eebea8d4f1f16a05) | OUAO-FRANK |
-| 2026-12-23 | [fix(ci): select Go jobs by path for Markdown and skill changes (#2418)](https://github.com/alibaba/open-code-review/commit/873bf21a776122a541f01a6cd0df4156225b99f0) | lizhengfeng101 |
 
 [See all commits ↗](https://github.com/alibaba/open-code-review/commits)
 

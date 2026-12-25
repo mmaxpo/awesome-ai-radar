@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 105.6k |
 | 🍴 **Forks** | 10.4k |
-| 🐞 **Open issues + PRs** | [44](https://github.com/fastapi/fastapi/issues) |
+| 🐞 **Open issues + PRs** | [48](https://github.com/fastapi/fastapi/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `json` `openapi` `api` `framework` `async` `pydantic` `json-schema` `fastapi` `rest` `web` `sse` `streaming` `websockets` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2018-12-08 |
 | 📦 **Latest release** | [0.168.4](https://github.com/fastapi/fastapi/releases/tag/0.168.4) — 2026-12-21 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 59.0 MB |
+| 💾 **Size** | 60.3 MB |
 | 🌐 **Website** | https://fastapi.tiangolo.com/ |
 
 ## 📦 Recent releases
 
 ### [0.168.4](https://github.com/fastapi/fastapi/releases/tag/0.168.4)
-<sub>2026-12-21 · 2d ago</sub>
+<sub>2026-12-21 · 3d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Fixes**
@@ -46,7 +46,7 @@
 > * 🔨 Get rid of `pull_request_target` trigger in GH workflows. PR [#16895](https://github.com/fastapi/fastapi/pull/16895) by [@YuriiMotov](https://github.com/YuriiMotov).
 
 ### [0.168.3](https://github.com/fastapi/fastapi/releases/tag/0.168.3)
-<sub>2026-12-17 · 6d ago</sub>
+<sub>2026-12-17 · 7d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Fixes**
@@ -55,7 +55,7 @@
 > * 🔧 Remove MicroAuth from FastAPI sponsors. PR [#16973](https://github.com/fastapi/fastapi/pull/16973) by [@tiangolo](https://github.com/tiangolo).
 
 ### [0.168.2](https://github.com/fastapi/fastapi/releases/tag/0.168.2)
-<sub>2026-12-17 · 6d ago</sub>
+<sub>2026-12-17 · 7d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Features**
@@ -66,14 +66,14 @@
 > …
 
 ### [0.168.1](https://github.com/fastapi/fastapi/releases/tag/0.168.1)
-<sub>2026-12-14 · 9d ago</sub>
+<sub>2026-12-14 · 10d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Docs**
 > * 📝 Add an upgrade guide to the FastAPI skill. PR [#16915](https://github.com/fastapi/fastapi/pull/16915) by [@tiangolo](https://github.com/tiangolo).
 
 ### [0.168.0](https://github.com/fastapi/fastapi/releases/tag/0.168.0)
-<sub>2026-12-11 · 12d ago</sub>
+<sub>2026-12-11 · 13d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Features**
@@ -83,16 +83,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/7cc661ea2f63568045e62e654fb1f5dc7beabc71) | latest-changes[bot] |
-| 2026-12-22 | [⚡️ Skip unrelated routers with dynamic path prefixes (#17002)](https://github.com/fastapi/fastapi/commit/f6167071a79ea64df03818b898f5a66778d10ee9) | tiangolo |
-| 2026-12-22 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/df8fb40fe519ee7af37c7cec6bb3d0638106111e) | latest-changes[bot] |
-| 2026-12-22 | [👷 Add routing benchmarks for dynamic prefixes (#17001)](https://github.com/fastapi/fastapi/commit/3d7811a182eb794f4733cf74bbcc2e36b45c9bf0) | tiangolo |
-| 2026-12-22 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/5eec46469dff5dbe2645ef5a64a947b8b72f4355) | latest-changes[bot] |
-| 2026-12-22 | [⚡️ Use common path prefixes to skip unrelated routers (#17000)](https://github.com/fastapi/fastapi/commit/0b9c569472a9356eb9a2c0b95a19d829a39568ad) | tiangolo |
-| 2026-12-22 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/0f9912b1f0a000a9efe511d73e93e867a55cfebe) | latest-changes[bot] |
-| 2026-12-22 | [⚡️ Skip included routers whose prefix cannot match the request path (…](https://github.com/fastapi/fastapi/commit/7f83c5f8fd7f8dd6722aa6f9c81a1152094b3437) | Kludex |
-| 2026-12-22 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/8f30a1677b7b70b8e4090550e4ff92a5ac662b26) | latest-changes[bot] |
-| 2026-12-22 | [👷 Add routing benchmarks (#16999)](https://github.com/fastapi/fastapi/commit/5bbc61cefbb1eef6f439e569d6ca305d09bab4b2) | tiangolo |
+| 2026-12-25 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/6231c7820da3d954171c3a9642239257a4787b31) | latest-changes[bot] |
+| 2026-12-25 | [👷 Add routing benchmarks for 404s within matching prefixes (#17016)](https://github.com/fastapi/fastapi/commit/def051ef7a584b621b0c6eae29154e00ad739af7) | tiangolo |
+| 2026-12-25 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/c30d4e4a2a8d7f984551016fb21e733d821ce88b) | latest-changes[bot] |
+| 2026-12-25 | [⚡️ Speed up route cache invalidation for included routers (#17015)](https://github.com/fastapi/fastapi/commit/4ad9d2e91d5df76e11020ba060f33e79d1798923) | tiangolo |
+| 2026-12-25 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/bf928d64241fda28744342844e37249494400a8c) | latest-changes[bot] |
+| 2026-12-25 | [⚡️ Build included route handlers on demand (#17011)](https://github.com/fastapi/fastapi/commit/a59ef18aee0343a5eedf3a14a66a666db330247c) | tiangolo |
+| 2026-12-24 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/551b3d4a53c4c55c08171acde9086630ae5310d2) | latest-changes[bot] |
+| 2026-12-24 | [👷 Expand first-request routing benchmarks and isolate the regex cache…](https://github.com/fastapi/fastapi/commit/da7b1d10e41439cb37cf43271b36f3bac91af4b1) | tiangolo |
+| 2026-12-24 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/97927677d3b28e659a4cd007646132088f0f8a29) | latest-changes[bot] |
+| 2026-12-24 | [⚡️ Reuse the selected route in included routers (#17009)](https://github.com/fastapi/fastapi/commit/426e303d7e6998ebdf99cb457a6cf2e26107f86c) | tiangolo |
 
 [See all commits ↗](https://github.com/fastapi/fastapi/commits)
 

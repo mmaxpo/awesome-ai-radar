@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/wshobson/agents)
 
-> Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
+> Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
 
 ## 📝 Notes
 
@@ -22,16 +22,16 @@
 |---|---|
 | ⭐ **Stars** | 44.1k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [11](https://github.com/wshobson/agents/issues) |
-| 💻 **Languages** | Python 87% · Shell 6% · C# 2% · JavaScript 2% · Makefile 1% |
+| 🐞 **Open issues + PRs** | [7](https://github.com/wshobson/agents/issues) |
+| 💻 **Languages** | Python 87% · Shell 7% · C# 2% · JavaScript 2% · Cedar 1% |
 | 📜 **License** | MIT |
-| 🏷 **Topics** | `anthropic` `agent-skills` `agentic-ai` `ai-agents` `cursor` `cursor-rules` `mcp` `multi-agent` `opencode` `claude-code` `antigravity` `claude` `claude-skills` `subagents` `codex` `claude-code-marketplace` `claude-code-plugin` `github-copilot` `pi-coding-agent` `coding-agents` |
+| 🏷 **Topics** | `agent-skills` `agentic-ai` `ai-agents` `cursor` `multi-agent` `opencode` `claude-code` `antigravity` `claude` `claude-skills` `subagents` `codex` `claude-code-plugin` `github-copilot` `coding-agents` `ai-tools` `claude-code-skills` `code-review` `codex-skills` `developer-tools` |
 | 🕒 **Last activity** | 2026-12-24 (today) |
 | 📅 **Created** | 2025-07-24 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.7 MB |
-| 🌐 **Website** | https://sethhobson.com |
+| 💾 **Size** | 7.0 MB |
+| 🌐 **Website** | https://sethhobson.com/projects/agents/ |
 
 ## 📦 Recent releases
 
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [feat(plugin-eval): check the judge against human labels with calibrat…](https://github.com/wshobson/agents/commit/dcc9d9131f7005a1b21e215919c591c916f7900f) | davidcelekli |
-| 2026-12-23 | [fix(plugin-eval): score skills that keep images or PDFs in references…](https://github.com/wshobson/agents/commit/22b67eee97c95dff12f18905aaa5b76b4b8881b2) | xfurqan0 |
-| 2026-12-23 | [fix(startup-business-analyst): stop pre-approving the shell in three …](https://github.com/wshobson/agents/commit/e18fa6e66b2408a510a71ffee2f1d3816f76650a) | wshobson |
-| 2026-12-23 | [test: write the npx skills listing to a file so it isn't cut off (#939)](https://github.com/wshobson/agents/commit/b7bfe79fde3152296515e75c97d45edc59a73361) | wshobson |
-| 2026-12-23 | [fix(llm-application-dev): ask the pairwise judge in both orders (#937)](https://github.com/wshobson/agents/commit/686b028124a874656895023872be5d02966b29bd) | davidcelekli |
-| 2026-12-23 | [ci: check plugins for unsafe content and review PRs against our polic…](https://github.com/wshobson/agents/commit/c1f48beb1d433f8f975a278f80d0105c66121f99) | wshobson |
-| 2026-12-23 | [fix: correct unsafe code examples in nine plugins (#935)](https://github.com/wshobson/agents/commit/a8f1fd32948f9e3e395a6e7278efdf2ec2ae0c76) | wshobson |
-| 2026-12-23 | [fix: keep users' existing files in block-no-verify and ship-mate (#934)](https://github.com/wshobson/agents/commit/a6ee6549fcabcf4909df1c3dcc7ca02d85a564fc) | wshobson |
-| 2026-12-23 | [fix: correct the remaining tool configs and examples in refactor-clea…](https://github.com/wshobson/agents/commit/bcede972204bc52f4f9690d5466d0e008935708c) | wshobson |
-| 2026-12-23 | [fix: make the Semgrep rules in refactor-clean load and match (#932)](https://github.com/wshobson/agents/commit/1296653646d8c52d762f1cb9d7c05849e5b62ced) | wshobson |
+| 2026-12-24 | [ci: run the governance hook tests (#963)](https://github.com/wshobson/agents/commit/a9ef5575c0232ded3cc5fcdce09bc4cef249d1b5) | wshobson |
+| 2026-12-24 | [fix(observability-monitoring): make the SLO alerts in slo-implement w…](https://github.com/wshobson/agents/commit/10ba0b9017429a7477b51db254594a3a249a7d20) | wshobson |
+| 2026-12-24 | [fix(security): start the governance hooks' npx in the root folder (#960)](https://github.com/wshobson/agents/commit/3b2a73f6a6526d9190026f487f3f292627a5d54e) | wshobson |
+| 2026-12-24 | [ci: let the Claude review read earlier comments (#961)](https://github.com/wshobson/agents/commit/d98eac8237de51b72c199199e82b1d1f5325446d) | wshobson |
+| 2026-12-24 | [fix(startup-business-analyst): correct burn and SaaS example numbers …](https://github.com/wshobson/agents/commit/4d7f66869c3d32626da0dddc9637aa48a2bd924d) | wshobson |
+| 2026-12-24 | [fix(ui-design): make the React and Vue skill examples work (#958)](https://github.com/wshobson/agents/commit/7b677771dec0ed45c989d54a7f19adfb2bc3f78f) | wshobson |
+| 2026-12-24 | [fix(systems-programming): make the async Rust examples compile and fi…](https://github.com/wshobson/agents/commit/540c23fb3697948cbdcfc160fe6de4bc81c1e5bc) | wshobson |
+| 2026-12-24 | [fix(python-development): correct wrong examples in four Python skills…](https://github.com/wshobson/agents/commit/97bf79ad0c7aca2ab87f1a6885d9a4ccac68c0e8) | wshobson |
+| 2026-12-24 | [fix(shell-scripting): correct the shellcheck-configuration examples (…](https://github.com/wshobson/agents/commit/94ec93a2fa9d1dc83dd39a511ec2f55ee770f561) | wshobson |
+| 2026-12-24 | [fix(observability-monitoring): update the grafana-dashboards examples…](https://github.com/wshobson/agents/commit/4bf46879ad544259c05bc879aedc2f210f3f6aa6) | wshobson |
 
 [See all commits ↗](https://github.com/wshobson/agents/commits)
 

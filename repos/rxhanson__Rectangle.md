@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 30.6k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [30](https://github.com/rxhanson/Rectangle/issues) |
+| 🐞 **Open issues + PRs** | [31](https://github.com/rxhanson/Rectangle/issues) |
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-22 (yesterday) |
+| 🕒 **Last activity** | 2026-12-22 (2d ago) |
 | 📅 **Created** | 2019-06-21 |
 | 📦 **Latest release** | [v2.0.7](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.7) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.0.7](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.7)
-<sub>2026-12-22 · yesterday</sub>
+<sub>2026-12-22 · 2d ago</sub>
 
 > **What's Changed**
 > * Honor footprintBorderWidth when it is set to 0 by @sikhunit10 in https://github.com/rxhanson/Rectangle/pull/2001
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.0.6](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.6)
-<sub>2026-12-16 · 8d ago</sub>
+<sub>2026-12-16 · 9d ago</sub>
 
 > **What's Changed**
 > * Translate the new 2.0.5 Behavior strings for zh-Hans by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1980

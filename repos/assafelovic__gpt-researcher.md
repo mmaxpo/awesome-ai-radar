@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 31.3k |
 | 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [154](https://github.com/assafelovic/gpt-researcher/issues) |
+| 🐞 **Open issues + PRs** | [159](https://github.com/assafelovic/gpt-researcher/issues) |
 | 💻 **Languages** | Python 70% · TypeScript 21% · JavaScript 4% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `python` `agent` `automation` `research` `search` `webscraping` `llms` `deepresearch` `mcp` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-19 (5d ago) |
+| 🕒 **Last activity** | 2026-12-19 (6d ago) |
 | 📅 **Created** | 2023-05-12 |
 | 📦 **Latest release** | [v3.8.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.1) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.8.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.1) — v3.8.1 - Performance and bug fixes
-<sub>2026-12-16 · 8d ago</sub>
+<sub>2026-12-16 · 9d ago</sub>
 
 > **What's Changed**
 > * ci: remove the dead AWS ECR build and Terraform deploy workflows by @assafelovic in https://github.com/assafelovic/gpt-researcher/pull/2276

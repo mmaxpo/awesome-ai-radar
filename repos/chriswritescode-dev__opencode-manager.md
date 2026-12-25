@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 1.1k |
 | 🍴 **Forks** | 137 |
-| 🐞 **Open issues + PRs** | [22](https://github.com/chriswritescode-dev/opencode-manager/issues) |
+| 🐞 **Open issues + PRs** | [23](https://github.com/chriswritescode-dev/opencode-manager/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `web` `mobile` `ai-agents` `ai-coding` `coding-agent` `developer-tools` `docker` `llm` `opencode` `pwa` `react` `remote-development` `self-hosted` `terminal` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2025-11-24 |
 | 📦 **Latest release** | [v1.2.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.2.0) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 40.1 MB |
+| 💾 **Size** | 39.8 MB |
 | 🌐 **Website** | https://opencodemanager.app |
 
 ## 📦 Recent releases
 
 ### [v1.2.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.2.0) — OpenCode Manager v1.2.0
-<sub>2026-12-22 · 2d ago</sub>
+<sub>2026-12-22 · 3d ago</sub>
 
 > **Highlights**
 > - **Two-surface mobile/PWA experience**: swipe session drawer, morphing composer with inline permission and form docks, session details sheet, media/files/links browser, unified dictation/TTS, and iOS PWA fixes.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.1.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.1.0) — OpenCode Manager v1.1.0
-<sub>2026-10-26 · 1mo ago</sub>
+<sub>2026-10-26 · 2mo ago</sub>
 
 > **Highlights**
 > - **Linked OpenCode servers**: pair any machine running `opencode serve` with `ocm link` and a QR code, then run sessions, terminals, schedules, multi-runs, goals and permission modes on it from Manager. Linked servers' projects appear on the home page.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [Merge pull request #534 from chriswritescode-dev/feat/background-sess…](https://github.com/chriswritescode-dev/opencode-manager/commit/468ddb4095392b08e8117b6323ce3ab34a149851) | chriswritescode-dev |
+| 2026-12-25 | [fix: harden popup token tracking, opt-out loading, and custom Escape](https://github.com/chriswritescode-dev/opencode-manager/commit/b80dd22dd2f34ed0a2f2e8b0d00a74bcd0824153) | chriswritescode-dev |
+| 2026-12-25 | [feat: add popup dictation and exclude automated sessions](https://github.com/chriswritescode-dev/opencode-manager/commit/1bb6789636d0c9e0a3add1cce5ac9003f01bec60) | chriswritescode-dev |
+| 2026-12-25 | [Fix background session popup defects found validating feat/background…](https://github.com/chriswritescode-dev/opencode-manager/commit/66a70d0e46f9fea5c2d320c549d41422c09e0886) | Forge Sandbox |
+| 2026-12-25 | [feat: add background session popups for desktop and mobile](https://github.com/chriswritescode-dev/opencode-manager/commit/0e4a46b1f40eb24477c2c63e32cc00808ae3a0a7) | chriswritescode-dev |
 | 2026-12-23 | [Merge pull request #532 from chriswritescode-dev/fix/require-bun-1-4](https://github.com/chriswritescode-dev/opencode-manager/commit/d24bcb5685abf3f7ddac6b1cdb5dd7f3140f11fa) | chriswritescode-dev |
 | 2026-12-23 | [fix(docker): skip persisted Bun floor removal when BUN_MIN_VERSION is…](https://github.com/chriswritescode-dev/opencode-manager/commit/69dfec300aa359c4f94ea70f8ba4a69d1c5952f8) | chriswritescode-dev |
 | 2026-12-23 | [fix(runtime): require Bun >= 1.4.0 to prevent fetch abort memory leak](https://github.com/chriswritescode-dev/opencode-manager/commit/946364e5f93918f3cf75e7f00310018d7673a1e6) | chriswritescode-dev |
 | 2026-12-22 | [Merge pull request #529 from chriswritescode-dev/chore/release-1.2.0](https://github.com/chriswritescode-dev/opencode-manager/commit/3ffe7eba13abf3628a6e96c02dfdeb62fc2e02be) | chriswritescode-dev |
 | 2026-12-22 | [test: make sandbox and TTS tests portable and deterministic](https://github.com/chriswritescode-dev/opencode-manager/commit/9630e8996c43787d8328f84206c24b873d426a02) | chriswritescode-dev |
-| 2026-12-22 | [chore(release): bump manager to 1.2.0](https://github.com/chriswritescode-dev/opencode-manager/commit/956805d28ac1e24cf884502e3d60ad5b27ff5d25) | chriswritescode-dev |
-| 2026-12-22 | [Merge pull request #528 from chriswritescode-dev/feat/remote-project-…](https://github.com/chriswritescode-dev/opencode-manager/commit/2b9e744d12e37ae5e520776bc6762c9afc8113fe) | chriswritescode-dev |
-| 2026-12-21 | [Render highlighted line inline inside single pre for large read-only …](https://github.com/chriswritescode-dev/opencode-manager/commit/3eddd2c4cdbb2cee49551c858b0c0b92d7c092ab) | chriswritescode-dev |
-| 2026-12-21 | [Preserve blank surrounding lines and scroll highlighted target in lar…](https://github.com/chriswritescode-dev/opencode-manager/commit/fbc61396a76e42008e62c78ce2e413fbcc9db33f) | chriswritescode-dev |
-| 2026-12-21 | [Keep large read-only previews O(1) with line highlight and propagate …](https://github.com/chriswritescode-dev/opencode-manager/commit/fdd270a2a24e7a13a3a5cd9efd2476d0636a9089) | chriswritescode-dev |
 
 [See all commits ↗](https://github.com/chriswritescode-dev/opencode-manager/commits)
 

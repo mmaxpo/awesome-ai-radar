@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 16.0k |
 | 🍴 **Forks** | 1.5k |
-| 🐞 **Open issues + PRs** | [372](https://github.com/Unstructured-IO/unstructured/issues) |
-| 💻 **Languages** | HTML 85% · Python 14% |
+| 🐞 **Open issues + PRs** | [351](https://github.com/Unstructured-IO/unstructured/issues) |
+| 💻 **Languages** | HTML 84% · Python 15% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `document-parsing` `machine-learning` `nlp` `ocr` `information-retrieval` `data-pipelines` `ml` `preprocessing` `pdf-to-text` `natural-language-processing` `pdf` `pdf-to-json` `document-image-analysis` `donut` `document-image-processing` `document-parser` `docx` `langchain` `llm` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2022-09-26 |
 | 📦 **Latest release** | [0.27.40](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.40) — 2026-12-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 239.0 MB |
+| 💾 **Size** | 239.3 MB |
 | 🌐 **Website** | https://www.unstructured.io/ |
 
 ## 📦 Recent releases
 
 ### [0.27.40](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.40)
-<sub>2026-12-20 · 3d ago</sub>
+<sub>2026-12-20 · 4d ago</sub>
 
 > **What's Changed**
 > **Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [0.27.39](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39)
-<sub>2026-12-02 · 22d ago</sub>
+<sub>2026-12-02 · 23d ago</sub>
 
 > **What's Changed**
 > **Other changes**
@@ -58,7 +58,7 @@
 > …
 
 ### [0.27.38](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.38)
-<sub>2026-11-24 · 29d ago</sub>
+<sub>2026-11-24 · 1mo ago</sub>
 
 > **What's Changed**
 > **Enhancements**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [fix(audio): partition non-seekable file streams (#4878)](https://github.com/Unstructured-IO/unstructured/commit/6d334c1474149d64cf0d84bb9965a006f92790ae) | pcbeingused33 |
-| 2026-12-24 | [docs: match the case of the code of conduct link (#4955)](https://github.com/Unstructured-IO/unstructured/commit/acbfcf8100176277d2cdac1340d2e425e0a0aa57) | luxiaoyu070 |
-| 2026-12-24 | [docs: fix GitHub Docs contributing guidelines link (#4511)](https://github.com/Unstructured-IO/unstructured/commit/5c9a7036584a71538a77368ad3af0edd5209b8c1) | pratikgx |
-| 2026-12-24 | [fix(ndjson): preserve source modification time during rehydration (#4…](https://github.com/Unstructured-IO/unstructured/commit/04f0d8de699297e92080b4bbd8abc9b10de1519e) | Zhi-Xiang-Guo |
-| 2026-12-24 | [fix(embed): expose vector metadata as interface properties (#4732)](https://github.com/Unstructured-IO/unstructured/commit/13e86fe274dc49bef7e6b0914bde6770cfee6f33) | Afloat16 |
-| 2026-12-24 | [fix(embed): default VertexAI embedding model to gemini-embedding-001 …](https://github.com/Unstructured-IO/unstructured/commit/2393a4b1ecfcbd3ce96927e9936b2ea5a0b08cec) | pcbeingused33 |
-| 2026-12-24 | [fix: keep server redirect queries separate from initial request param…](https://github.com/Unstructured-IO/unstructured/commit/a21bc7b7ef38e485dd650cef2f48a0e3fed35b6f) | Afloat16 |
-| 2026-12-24 | [chore(pdf): remove the pdfminer psparser patch that can no longer app…](https://github.com/Unstructured-IO/unstructured/commit/3fee0f8d7d34f609c96de6589a41c6a772321d3a) | KRRT7 |
-| 2026-12-24 | [#3713 fix the wrong file path in README.md (#3714)](https://github.com/Unstructured-IO/unstructured/commit/2cbc861e6ebddad0d55965a1b55e67b792b0de08) | shaofengshi |
-| 2026-12-24 | [ci: pin ludeeus/action-shellcheck to a full commit SHA (#4396)](https://github.com/Unstructured-IO/unstructured/commit/37c88359c699d87393b3928913425666edcc1c09) | kobihikri |
+| 2026-12-25 | [docs(text_type): describe under_non_alpha_ratio by the letter proport…](https://github.com/Unstructured-IO/unstructured/commit/96c6483842c22d4774edb636dd6cb5b219838d28) | chrikrah |
+| 2026-12-25 | [fix(cleaners): find all forms of IPv6 address in extract_ip_address (…](https://github.com/Unstructured-IO/unstructured/commit/72d8f563aade22bed64230505b68b81aa01c90fb) | Talha089 |
+| 2026-12-25 | [fix(docx): keep the equations in Word documents (#4999)](https://github.com/Unstructured-IO/unstructured/commit/1a5a9fcbb83215e8b736205291f1399e65bad5a2) | rajultandi |
+| 2026-12-25 | [fix(embed): restore Bedrock and Hugging Face encoder construction (#4…](https://github.com/Unstructured-IO/unstructured/commit/7897aff47a52106cb4dadda61239630cdf868eb5) | cragwolfe |
+| 2026-12-25 | [fix(cleaners): keep the query string in extracted image URLs (#5002)](https://github.com/Unstructured-IO/unstructured/commit/a3559d3dc24ca2cef59d65498780e9a4fc7b1fa3) | ud-ai-journey |
+| 2026-12-25 | [fix(email): join soft-wrapped lines of format=flowed text (#5004)](https://github.com/Unstructured-IO/unstructured/commit/102acc490949f65e243ddab778595bc97200dcfa) | kkschauhan |
+| 2026-12-25 | [fix: preserve HTML image payloads from parameterized data URLs (#4784)](https://github.com/Unstructured-IO/unstructured/commit/6e15f8ba9a4a1b7024d59cb75782aae8b4a9148b) | Afloat16 |
+| 2026-12-25 | [fix(sorting): retain positive extents when shrinking thin boxes (#4705)](https://github.com/Unstructured-IO/unstructured/commit/ce2e72fed73c71362e651e9adce04ecc2e4e4433) | Afloat16 |
+| 2026-12-25 | [fix: accept binary upload streams through the partition API SDK (#4792)](https://github.com/Unstructured-IO/unstructured/commit/8e7ba75a2fd10a59a430aca453398d56a12ca074) | Afloat16 |
+| 2026-12-25 | [perf: avoid per-element copies of metadata field names (#4769)](https://github.com/Unstructured-IO/unstructured/commit/0142813357d1485e58ba0adcf38749e2450cae0b) | Afloat16 |
 
 [See all commits ↗](https://github.com/Unstructured-IO/unstructured/commits)
 

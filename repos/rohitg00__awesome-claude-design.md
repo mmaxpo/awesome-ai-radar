@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.3k |
-| 🍴 **Forks** | 158 |
-| 🐞 **Open issues + PRs** | [9](https://github.com/rohitg00/awesome-claude-design/issues) |
+| 🍴 **Forks** | 159 |
+| 🐞 **Open issues + PRs** | [10](https://github.com/rohitg00/awesome-claude-design/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-design` `anthropic` `awesome` `awesome-list` `claude-code` `claude-design` `claude-skills` `design-md` `design-system` |

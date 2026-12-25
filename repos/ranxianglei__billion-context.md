@@ -21,21 +21,21 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 9.7k |
-| 🍴 **Forks** | 777 |
+| 🍴 **Forks** | 781 |
 | 🐞 **Open issues + PRs** | [2.3k](https://github.com/ranxianglei/billion-context/issues) |
 | 💻 **Languages** | TypeScript 95% · JavaScript 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2026-08-06 |
 | 📦 **Latest release** | [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219) — 2026-12-06 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 114.5 MB |
+| 💾 **Size** | 114.0 MB |
 
 ## 📦 Recent releases
 
 ### [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219)
-<sub>2026-12-06 · 18d ago</sub>
+<sub>2026-12-06 · 19d ago</sub>
 
 > **What's Changed**
 > * [PR] kernel: Remove crush tool result rewriter (owner directive) — mark config keys as INERT, synchronously remove invariant- | kernel: 移除 crush 工具结果重写器（owner 指令）— 配置键 INERT 化，invariant-judge 豁免同步删除 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7966
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.1.218](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.218)
-<sub>2026-11-29 · 24d ago</sub>
+<sub>2026-11-29 · 25d ago</sub>
 
 > **Changes since v0.1.217**
 > - docs: regenerate configuration.ja.md after the desc_ja typo fix (docs-sync drift, 402bdcfc8)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.1.217](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.217)
-<sub>2026-11-28 · 26d ago</sub>
+<sub>2026-11-28 · 27d ago</sub>
 
 > **What's Changed**
 > * [PR] fix(diagnostics): register the attribution topic the banner already reports to by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7054
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [Merge pull request #9240 from ranxianglei/threads-protocol-9214](https://github.com/ranxianglei/billion-context/commit/d2031f7a59dafa51c604a8767352de2998501d06) | ranxianglei |
-| 2026-12-24 | [Merge pull request #9242 from ranxianglei/2026-12-24_9228-ccr-removal](https://github.com/ranxianglei/billion-context/commit/a2fabd3f03587760b9d7cdf0516afd554b37c975) | ranxianglei |
-| 2026-12-24 | [Merge origin/master into threads-protocol-9214](https://github.com/ranxianglei/billion-context/commit/95ae9f7bcb85768cbd11936267cf6088a9ca9720) | bili-agent |
-| 2026-12-24 | [remove CCR: delete host content-store/retrieve layer, storage, and te…](https://github.com/ranxianglei/billion-context/commit/10b52a4dc9535f49f3c79d0a0b53e5f3dff012c5) | ranxianglei |
-| 2026-12-24 | [remove CCR: delete kernel content-store/retrieve layer (#9228)](https://github.com/ranxianglei/billion-context/commit/3d65ef23e74581257549aa424ceeaf1c362db8bd) | ranxianglei |
-| 2026-12-24 | [[#9214] threads continue: strip system+tools (message-threads API fix…](https://github.com/ranxianglei/billion-context/commit/7512c53c3eeb75db855c3c65920a9e0abf9a7e1e) | bili-agent |
-| 2026-12-24 | [Merge pull request #9247 from ranxianglei/ci/9235-followup-clear-inhe…](https://github.com/ranxianglei/billion-context/commit/e0a5a871508ce25ac058cadf6f4186ba9d184389) | ranxianglei |
-| 2026-12-24 | [chore(ci): 清掉两个继承自 master 的 CI 红(test-import-graph + unused-exports)](https://github.com/ranxianglei/billion-context/commit/36324dc30226494befe063d4ac0fad314b4877df) | ranxianglei |
-| 2026-12-24 | [Merge pull request #9241 from ranxianglei/fix/9235-disable-emergency-…](https://github.com/ranxianglei/billion-context/commit/2fcffadd23249ff7900dd9bf372ee8646e99a041) | ranxianglei |
-| 2026-12-24 | [docs(egress): narrow the #9235 gate claim to serving/booking paths; c…](https://github.com/ranxianglei/billion-context/commit/010ead756615388274ca23918c57d18f541e9c49) | ranxianglei |
+| 2026-12-25 | [Merge pull request #9341 from ranxianglei/fix/9332-direct-state-restore](https://github.com/ranxianglei/billion-context/commit/c9a141b3c0e9bbdf369b98c987e9f559a4bb3bb7) | ranxianglei |
+| 2026-12-25 | [Merge pull request #9351 from ranxianglei/fix/9335-midhistory-durable…](https://github.com/ranxianglei/billion-context/commit/b10e7080dee604af606f186c8355d6cdc15981fa) | ranxianglei |
+| 2026-12-25 | [Merge pull request #9340 from ranxianglei/fix/9320-event-line-anchoring](https://github.com/ranxianglei/billion-context/commit/7f066d97a4585b3168b80025ef9481d5241c823d) | ranxianglei |
+| 2026-12-25 | [Merge pull request #9337 from ranxianglei/2026-12-25_9336-nonstream-a…](https://github.com/ranxianglei/billion-context/commit/f9a8375af4e45ee19044a14594b9666592f5eab5) | ranxianglei |
+| 2026-12-25 | [test(#7398): capture the teardown servers in consts so the close call…](https://github.com/ranxianglei/billion-context/commit/444b96591964b23715b6d75543c639f022cd4bb8) | ranxianglei |
+| 2026-12-25 | [docs(#9332): finish the tsStamps re-derivation sweep — zh-CN twins, f…](https://github.com/ranxianglei/billion-context/commit/3976cb4bada7b6355a88a4d8d10575db00802764) | ranxianglei |
+| 2026-12-25 | [docs(#9332): stop describing the deleted tsStamps derivation as curre…](https://github.com/ranxianglei/billion-context/commit/fffb96e6b0edba8fd6f48137b086aa3863bb2402) | ranxianglei |
+| 2026-12-25 | [test(#9332): pin part-row stamp behavior; document the verifier noise…](https://github.com/ranxianglei/billion-context/commit/f5c06dcc82a87ce2db62f154088bc16357c6dc54) | ranxianglei |
+| 2026-12-25 | [review 修正: #9335 — 补上复现测试的前提断言、XML 标签按仓库规则转义、订正注释并注明已知残余](https://github.com/ranxianglei/billion-context/commit/703c10d29011c828bf94d041d45d50d2efd2b1c8) | ranxianglei |
+| 2026-12-25 | [fix(#9332): load restores runtime state directly — stop deriving tsSt…](https://github.com/ranxianglei/billion-context/commit/80dbae7dd0d7cfc54cb233156e2cc6d8656400fb) | ranxianglei |
 
 [See all commits ↗](https://github.com/ranxianglei/billion-context/commits)
 

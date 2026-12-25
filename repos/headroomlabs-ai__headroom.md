@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.5k |
+| ⭐ **Stars** | 82.6k |
 | 🍴 **Forks** | 6.6k |
-| 🐞 **Open issues + PRs** | [425](https://github.com/headroomlabs-ai/headroom/issues) |
+| 🐞 **Open issues + PRs** | [436](https://github.com/headroomlabs-ai/headroom/issues) |
 | 💻 **Languages** | Python 81% · Rust 13% · JavaScript 3% · TypeScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2026-01-07 |
 | 📦 **Latest release** | [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 118.4 MB |
+| 💾 **Size** | 119.7 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — Release v0.46.0
-<sub>2026-12-09 · 14d ago</sub>
+<sub>2026-12-09 · 15d ago</sub>
 
 > **[0.46.0](https://github.com/headroomlabs-ai/headroom/compare/v0.45.0...v0.46.0) (2026-12-09)**
 > **Features**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-24 | [feat(docker): add a compose file that serves a shared proxy over HTTP…](https://github.com/headroomlabs-ai/headroom/commit/43cfe556b3717d78876c742ef6a031c52b29ff55) | chopratejas |
 | 2026-12-22 | [fix(security): require litellm 1.114.2 for the December 2026 proxy ad…](https://github.com/headroomlabs-ai/headroom/commit/28b03933cebde35596cd806410e61ea5d577f54a) | KennethWKZ |
 | 2026-12-22 | [feat: retrieve original tool output over authenticated HTTP through g…](https://github.com/headroomlabs-ai/headroom/commit/15ab0a98285e79a741b5c7aa69507f0608fb173f) | chopratejas |
 | 2026-12-21 | [perf(gateway): reduce repeated token counting and response serializat…](https://github.com/headroomlabs-ai/headroom/commit/3a9f05c40b597b9e1769a499b3edd3f863aa6041) | chopratejas |
@@ -103,7 +104,6 @@
 | 2026-12-20 | [feat(lite): deterministic rule-based compression for tool output when…](https://github.com/headroomlabs-ai/headroom/commit/9cc1fe63bca863fcb161fc87d10f7fc5e677ec72) | chopratejas |
 | 2026-12-20 | [fix(rust): keep Markdown code fences atomic and guard abbreviations i…](https://github.com/headroomlabs-ai/headroom/commit/9c13d132624309da4660cb16a558d0b4a17690fd) | chopratejas |
 | 2026-12-20 | [fix(rust): score highest-severity log level, collapse inline CR, and …](https://github.com/headroomlabs-ai/headroom/commit/dfe976f9453de8606e15b275c1d35724f9a543d1) | chopratejas |
-| 2026-12-20 | [feat(learn): write rules that generalize, one section per heading (#5…](https://github.com/headroomlabs-ai/headroom/commit/4eafbd0ac8b15566d6660c749ceb7b1494bb84e4) | chopratejas |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 37.2k |
+| ⭐ **Stars** | 37.4k |
 | 🍴 **Forks** | 2.8k |
-| 🐞 **Open issues + PRs** | [779](https://github.com/meta/astryx/issues) |
+| 🐞 **Open issues + PRs** | [764](https://github.com/meta/astryx/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 25% · Objective-C++ 3% · Kotlin 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2026-01-09 |
-| 📦 **Latest release** | [v0.7.34](https://github.com/meta/astryx/releases/tag/v0.7.34) — 2026-12-23 |
+| 📦 **Latest release** | [v0.7.35](https://github.com/meta/astryx/releases/tag/v0.7.35) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 1452.7 MB |
 | 🌐 **Website** | http://astryx.atmeta.com |
 
 ## 📦 Recent releases
 
+### [v0.7.35](https://github.com/meta/astryx/releases/tag/v0.7.35)
+<sub>2026-12-24 · today</sub>
+
+> **Astryx v0.7.35**
+> Upgrade every Astryx package your app uses to `0.7.35`, then run:
+> ```bash
+> astryx upgrade --from 0.7.34 --apply
+> ```
+> **Know before you upgrade**
+> …
+
 ### [v0.7.34](https://github.com/meta/astryx/releases/tag/v0.7.34)
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > **Astryx v0.7.34**
 > Upgrade every Astryx package your app uses to `0.7.34`, then run:
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.7.33](https://github.com/meta/astryx/releases/tag/v0.7.33)
-<sub>2026-12-22 · yesterday</sub>
+<sub>2026-12-22 · 2d ago</sub>
 
 > Upgrade every Astryx package your app uses to `0.7.33`, then run:
 > ```bash
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.7.32](https://github.com/meta/astryx/releases/tag/v0.7.32)
-<sub>2026-12-21 · 2d ago</sub>
+<sub>2026-12-21 · 3d ago</sub>
 
 > **Astryx v0.7.32**
 > Upgrade every Astryx package your app uses to `0.7.32`, then run:
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.7.31](https://github.com/meta/astryx/releases/tag/v0.7.31)
-<sub>2026-12-20 · 3d ago</sub>
+<sub>2026-12-20 · 4d ago</sub>
 
 > **Astryx v0.7.31**
 > Upgrade every Astryx package your app uses to `0.7.31`, then run:
@@ -79,31 +90,20 @@
 > **Highlights**
 > …
 
-### [v0.7.30](https://github.com/meta/astryx/releases/tag/v0.7.30)
-<sub>2026-12-19 · 4d ago</sub>
-
-> **Astryx v0.7.30**
-> Upgrade every Astryx package your app uses to `0.7.30`, then run:
-> ```bash
-> astryx upgrade --from 0.7.29 --apply
-> ```
-> **Highlights**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [fix(react-native): Android pins a screen sticky header below the bars…](https://github.com/meta/astryx/commit/d1f36d1425e9c3343734cf674ce15a92b771b7c4) | imdreamrunner |
-| 2026-12-24 | [chore(react-native lab): web prop types snapshot: Theme's theme type,…](https://github.com/meta/astryx/commit/b399410a7e57bee9d2520117759c9808f0665f4f) | imdreamrunner |
-| 2026-12-24 | [fix(react-native lab): word TableBody's children prop in the lab's ow…](https://github.com/meta/astryx/commit/9f5316eaf6065ca22a9a4c01bbab727e15c2b4a6) | marie-lucas |
-| 2026-12-24 | [feat(theme): add --radius-data-key, a fixed 2px corner for chart data…](https://github.com/meta/astryx/commit/83aab4a31f055f7e518d92c4b13616ee5779b442) | marie-lucas |
-| 2026-12-24 | [feat(Selector): renderTrigger renders a caller's control as the only …](https://github.com/meta/astryx/commit/cdafc6e863a35389ac877c9af68c83c8b8bda300) | cixzhang |
-| 2026-12-24 | [fix(RadioList): an individually disabled option stays focusable (#15420)](https://github.com/meta/astryx/commit/72ccb6a9cd18e4112a47755ab12fbfae8e726444) | cixzhang |
-| 2026-12-24 | [spec(Chart): an end label that cannot fit drops only itself (timeScal…](https://github.com/meta/astryx/commit/3eada166ecee0dec499be34330fa74e111951258) | marie-lucas |
-| 2026-12-24 | [fix(CodeBlock): a # inside a word starts no bash or YAML comment (#12…](https://github.com/meta/astryx/commit/6e24118be4f2f1e57e87a480aede2fe8003a1c19) | Guihakka2 |
-| 2026-12-24 | [feat(charts): a legend key sits close to its label, and the filled ke…](https://github.com/meta/astryx/commit/bba5ebbfd1e295c7479e470d6d7bfe319871bbfc) | marie-lucas |
-| 2026-12-24 | [feat(charts): the tooltip card, grid and axis take the guides' paint …](https://github.com/meta/astryx/commit/1a75b8092bb943cca39235c139c82639dc942599) | marie-lucas |
+| 2026-12-25 | [test(ContextMenu): each surface-loading test waits for its loads befo…](https://github.com/meta/astryx/commit/247afecb5fae047b9ad4dfa5957e05c48ad73f65) | cixzhang |
+| 2026-12-25 | [test(FileInput): the audit waits for the status tooltip to open on fo…](https://github.com/meta/astryx/commit/4fb0d1969901e500eef5a283ea127ca19652fd4c) | cixzhang |
+| 2026-12-25 | [fix(charts): a chart page carries only the English its modules name (…](https://github.com/meta/astryx/commit/56d9a45d7b563d00c76ddd844ddfd66697582728) | marie-lucas |
+| 2026-12-25 | [docs(specs): heatmaps on a time axis, with an optional calendar inter…](https://github.com/meta/astryx/commit/60526c99c35dceae67f4eff993675466e98eee44) | marie-lucas |
+| 2026-12-25 | [feat(charts): time-bar slots, groups and group inspection geometry (#…](https://github.com/meta/astryx/commit/0dc04b3161bba8b0f5213f654faaf67ecf6a7350) | marie-lucas |
+| 2026-12-25 | [feat(charts): date text and one-line label fit for time-axis ticks (#…](https://github.com/meta/astryx/commit/22b5e50fa9c6d68745de88419794f05d951981af) | marie-lucas |
+| 2026-12-25 | [perf(charts): find the pointer's nearest x with a sorted index (#15560)](https://github.com/meta/astryx/commit/d8225391756704b77a9bed488f9b5c429ea95e4b) | marie-lucas |
+| 2026-12-25 | [fix(markdown): a table column that declares :--- says so (#5444)](https://github.com/meta/astryx/commit/335d37a8b51e82db13410131ac87a1a7400c5d83) | lexs |
+| 2026-12-25 | [refactor(charts): ChartAxis reads its label metrics through a reusabl…](https://github.com/meta/astryx/commit/013d8cf48370278475ad7ec9486a7e0096a48264) | marie-lucas |
+| 2026-12-25 | [chore(core): the calendar-system internal entry re-exports dateTimeFo…](https://github.com/meta/astryx/commit/d73f656e814eeed55239514a79c45416e6a31c00) | marie-lucas |
 
 [See all commits ↗](https://github.com/meta/astryx/commits)
 

@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 163.6k |
+| ⭐ **Stars** | 163.7k |
 | 🍴 **Forks** | 26.0k |
 | 🐞 **Open issues + PRs** | [1.7k](https://github.com/langgenius/dify/issues) |
-| 💻 **Languages** | Python 57% · TypeScript 40% · JavaScript 1% |
+| 💻 **Languages** | Python 57% · TypeScript 41% · JavaScript 1% |
 | 📜 **License** | Other |
-| 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2023-04-12 |
-| 📦 **Latest release** | [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — 2026-12-11 |
+| 📦 **Latest release** | [1.21.1](https://github.com/langgenius/dify/releases/tag/1.21.1) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 829.0 MB |
+| 💾 **Size** | 837.2 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
+### [1.21.1](https://github.com/langgenius/dify/releases/tag/1.21.1) — v1.21.1
+<sub>2026-12-25 · today</sub>
+
+> **Dify 1.21.1 lets you build and test apps from Claude Code or Codex and choose what each connected MCP agent can access.** Point and Talk turns a spoken or typed request into edits on your workflow canvas. Studio opens faster, and long-running Celery workers get a fix for a Redis memory leak. If you run a rolling deployment, review the worker upgrade order before you start.
+> [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration & Deployment Changes](#user-content-configuration--deployment-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
+> <h2 id="breaking-changes">Breaking Changes</h2>
+> > [!WARNING]
+> > **Upgrade workflow resume workers first and roll them back last.** Graphon 0.10.0 reads older reply checkpoints and writes v4 when a run pauses. Workers on 1.21.0 cannot read v4. Drain old consumers before any upgraded component can save a pause. See the [rollout and rollback steps](#user-content-upgrade-guide). (#48066)
+> * **Custom Web deployments need a new build and start command.** Dify Web now runs as a Vite single-page app with React Router v8 and a Hono server. Replace Next.js or vinext launch scripts with `pnpm -C web run build` and `pnpm -C web run start`. Keep your `NEXT_PUBLIC_*` settings, including `NEXT_PUBLIC_BASE_PATH`. The production server reads `.env*` values literally, so resolve `${VAR}` references before deployment. The official Web image handles the new entry point. (#49098)
+> …
+
 ### [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — v1.21.0
-<sub>2026-12-11 · 13d ago</sub>
+<sub>2026-12-11 · 14d ago</sub>
 
 > **Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.
 > [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -79,31 +90,20 @@
 > Let an Agent decide which workflow branch to take. Enable **Output Routes**, give each route a selection condition, and connect it to the next step—such as resolving a request directly or handing it to a specialist. The read-only `switch` output exposes the chosen route. (#42599)
 > …
 
-### [1.17.1](https://github.com/langgenius/dify/releases/tag/1.17.1) — v1.17.1 - Bug Fixes and Improvements
-<sub>2026-09-10 · 3mo ago</sub>
-
-> > [!WARNING]
-> > **Self-hosted deployments using the bundled Weaviate must complete a manual, staged upgrade before starting 1.17.1.** The bundled Weaviate server moves from `1.27.0` to `1.39.2` — 12 minor versions — and skipping minors **is unsupported**. Pulling and restarting can silently and permanently break vector search. See Upgrade Guide below. Fresh deployments, external Weaviate, and other vector stores are unaffected.
-> **New Features**
-> **Dataset-Scoped Knowledge Base API Keys**
-> - Knowledge base service-API keys were scoped to the whole workspace: one key could read and write every knowledge base in the tenant, so giving an integration access to a single knowledge base meant giving it access to all of them. Keys can now be bound to specific knowledge bases from the knowledge base's API access panel, with a workspace / this-knowledge-base scope selector at creation time. A bound key returns `403` for any other dataset — both documents and retrieval — and for endpoints that carry no dataset ID, such as list-all. Existing keys are unbound and keep their workspace-wide behavior, so nothing changes when you upgrade. (#37569)
-> **Keyboard Movement for Workflow Nodes and Comments**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [ci: run jobs only when their inputs change (#49436)](https://github.com/langgenius/dify/commit/331220fa3bbfd38094a561fbea31b87d741f3561) | hyoban |
-| 2026-12-24 | [docs(api): add scoped agent guide for api tests (#49433)](https://github.com/langgenius/dify/commit/6578d487a51b443908b0a1eb186100761dfeac28) | hyoban |
-| 2026-12-24 | [fix(agent): validate tool file references before returning final outp…](https://github.com/langgenius/dify/commit/dba9af9a684dcf6f8e142ae25329493067b6752c) | Jiayze |
-| 2026-12-24 | [chore(deps): bump ujson from 5.13.0 to 6.0.0 in /api (#49393)](https://github.com/langgenius/dify/commit/c19a9b21e270d8e3003e109906025b1ca5993c76) | dependabot[bot] |
-| 2026-12-24 | [test(api): optimize slow test fixtures, guard repos, and clean up boi…](https://github.com/langgenius/dify/commit/8233852ae6a2fa785ef2c23182ee3d47c8ee5cb4) | hyoban |
-| 2026-12-24 | [fix(web): keep storage help open when Billing usage arrives (#49428)](https://github.com/langgenius/dify/commit/8a414716432b00035be7b6e367565ca5d3d02382) | lyzno1 |
-| 2026-12-24 | [fix(rbac): enforce RBAC checks on workflow run archives and billing (…](https://github.com/langgenius/dify/commit/4a80d04421c8836a009f10db21eaf61ba9f8fdb9) | hjlarry |
-| 2026-12-24 | [fix(api): relay Agent V2 build-chat finalize status codes and log dia…](https://github.com/langgenius/dify/commit/45093237d622c09fb857ff770e410330acb4c4ed) | BeautyyuYanli |
-| 2026-12-24 | [fix(web): show Billing usage while storage usage loads (#49427)](https://github.com/langgenius/dify/commit/62719b2fad56cc9db54f23d872372f9a36086062) | lyzno1 |
-| 2026-12-24 | [chore(i18n): sync translations with en-US (#49423)](https://github.com/langgenius/dify/commit/ef666bdc73195d02c96f88f6392b17d9ef1ed0e4) | github-actions[bot] |
+| 2026-12-25 | [chore(i18n): remove automatic translation and check locale keys in CI…](https://github.com/langgenius/dify/commit/8bb345fd10557838ea94edb6e70b7d4a2e287a35) | hyoban |
+| 2026-12-25 | [fix(i18n): use one Turkish term per concept in tr-TR (#41487)](https://github.com/langgenius/dify/commit/8a322cbe66cb85d422ded4334c47438c4aa7e632) | bakiburakogun |
+| 2026-12-25 | [fix(i18n): correct mistranslated auth and "Custom" labels in id-ID (#…](https://github.com/langgenius/dify/commit/600de3b3f889b25ae289cc5116bc8cd9ce7c79c4) | rasidi3112 |
+| 2026-12-25 | [fix(i18n/zh-Hant): replace remaining Mainland Chinese terms with Taiw…](https://github.com/langgenius/dify/commit/ad35c22d9fe8f847a906b0156aefe57f51ba9ac2) | angting-ai |
+| 2026-12-25 | [fix(i18n): keep the RAG tag as an acronym instead of translating it l…](https://github.com/langgenius/dify/commit/a1e835b49dc7e337d22dc218f7e4748159cee3c7) | zqyuangit |
+| 2026-12-25 | [refactor(web): remove use-context-selector and migrate to React 19 co…](https://github.com/langgenius/dify/commit/1135d23f9bff672b7fc3c7b0c15e9e02bee02a0a) | lyzno1 |
+| 2026-12-25 | [perf(web): download translations of the current locale only on public…](https://github.com/langgenius/dify/commit/807ec8ccf5f448a32f3b5b86b8d7e1961f3ea832) | hyoban |
+| 2026-12-25 | [fix(i18n): complete translations across all locales (#49530)](https://github.com/langgenius/dify/commit/3ed0d2c2f65e96787cd5d43323fe43b6a3b34648) | hyoban |
+| 2026-12-25 | [test(api): extend the integration sandbox worker timeout (#49533)](https://github.com/langgenius/dify/commit/87a86c64533b53808b313ec457c6d86a243fecd2) | hyoban |
+| 2026-12-25 | [refactor: remove log export Web BFF and move downloads to API endpoin…](https://github.com/langgenius/dify/commit/325d0dcaecfd16c8e083b992a648804a9cd9654b) | hjlarry |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

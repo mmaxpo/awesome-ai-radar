@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 99.5k |
+| ⭐ **Stars** | 99.6k |
 | 🍴 **Forks** | 26.8k |
-| 🐞 **Open issues + PRs** | [14.0k](https://github.com/vllm-project/vllm/issues) |
+| 🐞 **Open issues + PRs** | [14.2k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 3% · C++ 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2023-02-09 |
-| 📦 **Latest release** | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — 2026-12-08 |
+| 📦 **Latest release** | [v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 444.9 MB |
+| 💾 **Size** | 446.9 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
+### [v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)
+<sub>2026-12-25 · today</sub>
+
+> **v0.36.0**
+> **Highlights**
+> This release features 1,055 commits from 427 contributors (107 new)!
+> * **New models & multimodal support**: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #60650, #74366); Amazon-FMR Ergo on NVIDIA and AMD MI350X/MI355X with Hopper Humming MXFP4xBlockFP8, fused QK-norm/RoPE/KV-insert, and specialized decode (#71117, #71232, #72370, #72928, #72980, #73069); Molmo3 multimodal (#73788); Cohere Transcribe 2.0 and Sirocco-ASR-v1 (#73094, #71707); SigLIP2 NaFlex embeddings (#72034, #74548); Alpamayo 2 Edge (#67585); OmniEVIE-4B (#71616); Kanana-2-v-decide (#68878) and NemotronForDecision (#69723); Inkling 2 Small on ROCm (#67685); and Nemotron 3 Nano Omni on CPU (#74172).
+> * **Attention, KV cache & speculative decoding**: Native FP8-KV attention on Hopper SM90 via FlashAttention 4 (#63139); NVFP4 KV cache for full attention paired with FP8 for sliding-window layers (#69031); `--attention-backend CAKE` (FlashInfer Cake FMHA) (#71023); Intel XPU `XPU_ATTN` backend and Extensible KV Cache (#69588, #65280); ZAYA1.5-8B-Diffusion self-speculative decoding (#73426), standalone Cohere DSpark drafts (#73757), hierarchical LM heads (#67300), and Nemotron-3.5-Transcribe ReplaySSM (#65520); plus KV cache sizing warmup writing to the null block (#72725, #75342) and bounded-chunk eager vision tower forward for MiniMax-M3 (#77106).
+> * **Major NVIDIA performance wins**: GLM-5.3-Flash full specialized decode on Hopper (+11.8–12.0% E2E throughput, #70003) and grouped CuTeDSL MoE (+4.2% E2E throughput, #73101); Humming WNA16 linear replacing per-forward dequantization (1.1–3.4x E2E throughput, #69020) and replacing legacy `gptq_gemm`/`ExllamaLinearKernel` (#73517); ~3x faster exact Triton top-k/top-p sampler (#66792); Qwen4Exp skinny GEMM and hyperconnection kernels across SM80–SM121 (#71869, #71876, #72187, #73057); Nemotron Shortcut NVFP4 speedups and nonlocal expert skipping (#72056, #73933); Kimi K3 low-latency TP8×DCP8/DCP16 decode (#69998); and Qwen3 DFlash/DSpark fused QK-norm/RoPE/KV writes (#72349).
+> …
+
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · 16d ago</sub>
+<sub>2026-12-08 · 17d ago</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -79,31 +90,20 @@
 > * **Model Runner V2**: a GPU n-gram speculator with variable-length drafts (#40704), Elastic EP (#53934), pipeline parallelism with prefill context parallelism for MLA models (#59139), a stock torch.compile mode (#59079), and MRV2 is now the default on ROCm with the model-specific MRV1 exceptions removed (#56360).
 > …
 
-### [v0.31.0](https://github.com/vllm-project/vllm/releases/tag/v0.31.0)
-<sub>2026-10-05 · 2mo ago</sub>
-
-> **v0.31.0**
-> **Highlights**
-> This release features 717 commits from 307 contributors (96 new)!
-> * **DeepSeek-V4.1-Flash performance**: FlashMLA mega attention with the V4.1 NVFP4 compressed KV cache is now the SM100 default (#56935); DeepGEMM sparse MQA logits for the indexer (#56254) and Mega-Gate fusing the gate GEMM with expert selection (#56266); decoder boundaries fuse the TP all-reduce, mHC input preparation (#57643) and the MoE finalize (#58586); a fused small-batch WO-A with inverse RoPE and MXFP8 quant on SM100/SM103 (#58634); the MXFP8 `wo_b` GEMM fused with the sequence-parallel reduce-scatter (#57428); Engram `wkv` sharded across TP ranks (#58678) and Engram host tables shared across co-located DP replicas by default (#57651); encoder CUDA graphs for the vision tower (#56625); and SWA bounded replay that keeps the sliding-window KV out of prefix caching (#56227).
-> * **Fast restart**: the new `vllm preload` CLI launches the weight-cache daemon that keeps post-quantized weights resident in GPU memory across engine restarts (#56680), now with data parallelism (#57386), MTP draft models (#57312), a `/health` endpoint (#58552) and a readiness wait (#58370). Experimental initialized-engine snapshots (`vllm snapshot create/restore`) use CRIU to restore a fully initialized TP1 engine (#51360).
-> * **Model Runner V2 and speculative decoding**: draft-model speculative decoding (#43091) and custom logits processors (#56497) on Model Runner V2; the new LiLiCorr drafter (#57934); async scheduling for DFlash (#58065) with the context K/V precompute captured in the draft CUDA graph (#57632); DSpark adaptive verification for Gemma4 (#57263) and variable-length decode for Kimi-K3 (#52988); a DCP target with a non-DCP DSpark draft (#56723); and MoE memory now counted during MRV2 profiling, avoiding OOMs on WideEP deployments (#57270, #58411).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [[Platform] Expose UVA availability as a platform hook (#76853)](https://github.com/vllm-project/vllm/commit/bf7d26634f0b7508dd16a639cc4b2f55b69f1c66) | yzeyu71 |
-| 2026-12-24 | [[Perf][MoE] Compute packed SiLU UE8M0 scales from exponent bits (#75832)](https://github.com/vllm-project/vllm/commit/9659832750cc12859f8d46c1043673a367d02eba) | Heisenberg-Yin |
-| 2026-12-24 | [[Perf][MoE] Count expert tokens with masked bins and one-warp tiles (…](https://github.com/vllm-project/vllm/commit/16c850a33ff54cc5c4e07197944305cbabe18330) | Heisenberg-Yin |
-| 2026-12-24 | [[KV Offload] Skip unused key and spec builds for long prefix loads (#…](https://github.com/vllm-project/vllm/commit/501276f969c900bbf522cefccfe7ee47133c6f6e) | guan404ming |
-| 2026-12-24 | [[Rust Frontend] Ban crypto primitives outside OpenSSL in `deny.toml` …](https://github.com/vllm-project/vllm/commit/86cd8a6c37985df2bcf8e125df2e90982b1426de) | BugenZhao |
-| 2026-12-24 | [[CI][Rust Frontend] Triage and enable skipped server tests (#73018)](https://github.com/vllm-project/vllm/commit/9d233f178fb84c3ae668a9f3b350ceb920d5a3e3) | BugenZhao |
-| 2026-12-24 | [[Perf][LoRA] Avoid rebuilding the adapter registry for single-ID chec…](https://github.com/vllm-project/vllm/commit/7e83be08f8a027f7f3ada144ba403fb658e74424) | jiabaoTang |
-| 2026-12-24 | [[CI] Add a two-node NIXL P/D accuracy test over EFA (#76569)](https://github.com/vllm-project/vllm/commit/bc109b11445911c34c08dc0c7217038ad1f1a427) | Namita-aws |
-| 2026-12-24 | [[Rust Frontend][gRPC] Validate data URI media by its header, not a fu…](https://github.com/vllm-project/vllm/commit/599e2f60c195a6df73a0b71ede98e48d7d3f7ab5) | herotai214 |
-| 2026-12-24 | [[Bugfix][KV Offload] Report failed KVCR load submissions (#76790)](https://github.com/vllm-project/vllm/commit/2ba22bad379889f142745218111801ccd9e66cc2) | Viror-Huang |
+| 2026-12-25 | [[KV Offload] Batch manager lookups over ordered key slices (#74370)](https://github.com/vllm-project/vllm/commit/c36c39c4149f140bf1cf887a857140c473ead3f7) | orozery |
+| 2026-12-25 | [[Bugfix][ROCm][GLM-5.3-Flash] Keep the FNUZ NaN byte out of the index…](https://github.com/vllm-project/vllm/commit/4a12e106525fecb72fe8b2bf366873b105bf5caf) | amd-Wang-TianLe |
+| 2026-12-25 | [[Model] Add Ling 3.3 Flash CSA and MLA DSpark support (#77379)](https://github.com/vllm-project/vllm/commit/14ba2347ad3eb3e4a50bf60959fbaf5058b68b85) | zexplorerhj |
+| 2026-12-25 | [[Metrics][EC] Honor collect_stats across ECCPU and ECTiering schedule…](https://github.com/vllm-project/vllm/commit/38360287b4a048aad89c34e0d4056582662b9b52) | grYe99 |
+| 2026-12-25 | [[Bugfix][EC Connector] Skip items that bypass the encoder on the prod…](https://github.com/vllm-project/vllm/commit/40f4930d4b8b3a93e9efb24a68b960705c2c2a9e) | yuk7392 |
+| 2026-12-25 | [[MM][CG] Support ViT encoder CUDA Graph for LLaVA-NeXT (#74543)](https://github.com/vllm-project/vllm/commit/c5b74da384abfc251e8472605dcab28e061c82f4) | yaodong-shen |
+| 2026-12-25 | [[CI][ROCm] Clean up once per file in the Basic Models (Other) unit te…](https://github.com/vllm-project/vllm/commit/9360f07f59b1a2e5fd20f77b9ba204af3ed2d921) | stefankoncarevic |
+| 2026-12-25 | [[CI/Build] Remove PyPI upload step from release pipeline (#77815)](https://github.com/vllm-project/vllm/commit/d9162342dbdaec8fca5f6dba70ec01c506fc1d9d) | khluu |
+| 2026-12-25 | [[Perf][KVConnector] Enable forward-anchored sends for hybrid Mamba mo…](https://github.com/vllm-project/vllm/commit/6b05b3e846e8e88148f806cbf46abe9f263e0cf5) | jiejiesks |
+| 2026-12-25 | [[Bugfix][Attention] Warm up prefill metadata kernels for PCP segments…](https://github.com/vllm-project/vllm/commit/4294943e27536e6e5b42ed2b6bb8f00ef879e82b) | jianzs |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

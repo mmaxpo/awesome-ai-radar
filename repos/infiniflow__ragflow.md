@@ -26,7 +26,7 @@
 | 💻 **Languages** | Go 72% · TypeScript 22% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from 149f74309023be8a1f7e9541243d56ee66153b9b at 2026-12-23 13:12:28+00:00
+> Release nightly created from 9f9262006201dd4d53ee414cdd36c98917c48af0 at 2026-12-24 13:14:02+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · 17d ago</sub>
+<sub>2026-12-07 · 18d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [fix(agent): show plain numbers in the Code component's content (#24175)](https://github.com/infiniflow/ragflow/commit/1b5bc247798ffbc07a191ded6bae27900ad8b8d2) | abhiishek-sharma |
-| 2026-12-24 | [fix(i18n): resolve UI typos (#24180)](https://github.com/infiniflow/ragflow/commit/4f34130ea663b6acbb7ebd7b1ecdc5eeb0d43a96) | JinHai-CN |
-| 2026-12-24 | [reorder migration 29 to 24 (#24176)](https://github.com/infiniflow/ragflow/commit/5294deadffbf87d1f7f8c6d9e98db0541d04dd93) | wangq8 |
-| 2026-12-24 | [feat(web): add 400 missing zh-TW strings for the settings pages (#24156)](https://github.com/infiniflow/ragflow/commit/76aa98b83a1761def3c3b1050a37666035b118ed) | angting-ai |
-| 2026-12-24 | [fix(license) add more commands (#24167)](https://github.com/infiniflow/ragflow/commit/b9af42009aeda087b45b88bbc789d13099aa87bb) | JinHai-CN |
-| 2026-12-24 | [fix migration order (#24173)](https://github.com/infiniflow/ragflow/commit/520c74e0bcca3116fdc650cab1d6695e3f41265e) | JinHai-CN |
-| 2026-12-24 | [fix(service): mask the API token in the api_keys list response (#21093)](https://github.com/infiniflow/ragflow/commit/40e85ad2bf7112a3e3887ff3b77b8ecd7df7ff23) | RerankerGuo |
-| 2026-12-24 | [docs: require CE in CE PR titles (#24168)](https://github.com/infiniflow/ragflow/commit/5dc447731bcac20716eceb98afca1a08bf2628cf) | yuzhichang |
-| 2026-12-24 | [ci: skip PR Assistant on branch updates (#24166)](https://github.com/infiniflow/ragflow/commit/0d23dc0c2bc95434971af2dfbfacf4b869e489fc) | jay77721 |
-| 2026-12-24 | [fix(dao): keep document name, latest log, and root folder lookups ind…](https://github.com/infiniflow/ragflow/commit/2a67cb347e507c889f5a8e9d82361aa8872b63d9) | zlg-codes |
+| 2026-12-25 | [fix(deps): serialize shared native-lib cache updates (#24216)](https://github.com/infiniflow/ragflow/commit/0144bc67f424792933ed0988f17673f5ee7c8ee7) | jay77721 |
+| 2026-12-25 | [fix(model): decision usage email (#24179)](https://github.com/infiniflow/ragflow/commit/74a231f374560cced8070a9be059d4bcc8f49cd7) | Lynn-Inf |
+| 2026-12-25 | [chore(deps): bump pdf_oxide/go from v0.3.78 to v0.3.81 (#24214)](https://github.com/infiniflow/ragflow/commit/e6d7b5613a0b4916bb96015544e906ec9d414297) | jay77721 |
+| 2026-12-25 | [fix(wiki): do not split UTF-8 characters when truncating topic (#24064)](https://github.com/infiniflow/ragflow/commit/2df3f8c8213ed67746080f5d5b703e22c051c4c3) | chiamsun |
+| 2026-12-25 | [docs: remove CE PR title requirement (#24227)](https://github.com/infiniflow/ragflow/commit/f381158bb44ed7dc0e016c9a802ec4dc36211639) | yuzhichang |
+| 2026-12-25 | [feat(cli): add deepdoc admin commands (#24215)](https://github.com/infiniflow/ragflow/commit/7b2d440a60fe2b42568f425900728ccf08c2b905) | JinHai-CN |
+| 2026-12-25 | [feat(web): add 295 missing zh-TW strings for skills, memory, MCP and …](https://github.com/infiniflow/ragflow/commit/cf2ea25899327d22a59fea6e26e296718d648137) | angting-ai |
+| 2026-12-25 | [fix(agent): preserve Categorize routes when deriving the canvas graph…](https://github.com/infiniflow/ragflow/commit/25cf9d87cffb9fbbde2f641637d6bb260419e989) | BlueX888 |
+| 2026-12-25 | [fix(tenant): use the dataset tenant for uploads and retain the login …](https://github.com/infiniflow/ragflow/commit/0648c6ae7b6728bf9d8e719d111828e3e3a4b4bb) | yuzhichang |
+| 2026-12-25 | [feat(agent): add battle.training arena tool (#24119)](https://github.com/infiniflow/ragflow/commit/e727a936a524cb1d96ae6545aa45aea02c53fd52) | piolpro |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

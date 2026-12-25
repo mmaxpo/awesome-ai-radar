@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 135.0k |
-| 🍴 **Forks** | 15.1k |
-| 🐞 **Open issues + PRs** | [2](https://github.com/debpalash/VoiceStudio/issues) |
+| ⭐ **Stars** | 135.5k |
+| 🍴 **Forks** | 15.2k |
+| 🐞 **Open issues + PRs** | [5](https://github.com/debpalash/VoiceStudio/issues) |
 | 💻 **Languages** | Python 55% · TypeScript 28% · Kotlin 5% · Swift 5% · JavaScript 5% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `tts` `voice-cloning` `voice-generation` `voice-ai` `ai` `cuda` `mlx` `huggingface` `transcription` `translate` `workflow` `omnivoice-studio` `dubbing` `audiobook` `elevenlabs-alternative` `local-first` `speech-to-text` `text-to-speech` `voicestudio` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2026-04-09 |
 | 📦 **Latest release** | [v0.6.3](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 257.3 MB |
+| 💾 **Size** | 257.2 MB |
 | 🌐 **Website** | https://voicestudio.sh |
 
 ## 📦 Recent releases
 
 ### [v0.6.3](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3) — v0.6.3 — VoiceStudio
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.6.3-beta.3](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3-beta.3) — v0.6.3-beta.3 — VoiceStudio _(pre-release)_
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.6.3-beta.2](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3-beta.2) — v0.6.3-beta.2 — VoiceStudio _(pre-release)_
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.6.3-beta.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3-beta.1) — v0.6.3-beta.1 — VoiceStudio _(pre-release)_
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.6.2](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.2) — v0.6.2 — VoiceStudio
-<sub>2026-12-22 · yesterday</sub>
+<sub>2026-12-22 · 2d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [Merge pull request #4975 from debpalash/fix/diagnostics-retry-test](https://github.com/debpalash/VoiceStudio/commit/ea68117284227b5daf81edffea1b27483be6d3a8) | debpalash |
-| 2026-12-24 | [Merge remote-tracking branch 'origin/main' into fix/diagnostics-retry…](https://github.com/debpalash/VoiceStudio/commit/e23849bd017e185e4826c11b40e8f7dfdc6ba9d9) | debpalash |
-| 2026-12-24 | [Merge pull request #4973 from debpalash/claude/git-pull-3ee80e](https://github.com/debpalash/VoiceStudio/commit/42d78a5be9431aa5626b5f1ba0670454958627bd) | debpalash |
-| 2026-12-24 | [test(electron): notice when an explicit wait limit is ignored](https://github.com/debpalash/VoiceStudio/commit/4fd35758fcc961691ed8c68dfd7218b62efe14e2) | debpalash |
-| 2026-12-24 | [fix(clone): recording and upload checks exclude each other both ways](https://github.com/debpalash/VoiceStudio/commit/1e357b3d05aea14313ad31e4fd3dd191a670cd59) | debpalash |
-| 2026-12-24 | [test(electron): one place for how long tests wait, above one second](https://github.com/debpalash/VoiceStudio/commit/4077052ade1bd741f6058f2ea519d50f7391399c) | debpalash |
-| 2026-12-24 | [test(diagnostics): allow a slow disk before the first report is sent](https://github.com/debpalash/VoiceStudio/commit/7e0ef7206d8d36f1c4dd15fb61dbb15770321117) | debpalash |
-| 2026-12-24 | [fix(clone): hold ownership steady while a recording starts and stops](https://github.com/debpalash/VoiceStudio/commit/9181654211909c877ec38c3424adddb415c5f0f9) | debpalash |
-| 2026-12-24 | [fix(clone): announce a recording only once it is loaded](https://github.com/debpalash/VoiceStudio/commit/bada835616c28eaa6f393dd97deda507ae3320ed) | debpalash |
-| 2026-12-24 | [fix(clone): make recording and uploading a sample mutually exclusive](https://github.com/debpalash/VoiceStudio/commit/fcf9bb18f578e8cffee9dbde6bc58bd5d81dab88) | debpalash |
+| 2026-12-25 | [Merge pull request #5000 from debpalash/fix/copied-german-lines](https://github.com/debpalash/VoiceStudio/commit/4eaf1e8f0f80777c3c2d48c436b58e37c31069ee) | debpalash |
+| 2026-12-25 | [fix(tts): treat every kind of line break as a line break](https://github.com/debpalash/VoiceStudio/commit/c43bd97d5fb3a4c2864d37599608e1a477da4056) | debpalash |
+| 2026-12-25 | [style: wrap a comment](https://github.com/debpalash/VoiceStudio/commit/69977f1e6e0bd36e6d32e53932b2eb74eaae26a8) | debpalash |
+| 2026-12-25 | [Merge pull request #4999 from Roshan-w/fix/first-of-month-ordinal](https://github.com/debpalash/VoiceStudio/commit/de482f09d9082c925841cbf6a1b40e9721946cb3) | debpalash |
+| 2026-12-25 | [docs(changelog): translation log and German lines](https://github.com/debpalash/VoiceStudio/commit/fb8aabc08889d9245dcea97c1fd0b684b80d6331) | debpalash |
+| 2026-12-25 | [fix(privacy): keep translated text out of the log](https://github.com/debpalash/VoiceStudio/commit/a0c5e073d6af412516ccdd90a4f6681a180c7d21) | debpalash |
+| 2026-12-25 | [docs(changelog): add fragment for #4999](https://github.com/debpalash/VoiceStudio/commit/2d4b69c956d8fb67763515dee5b561ec12ded3e0) | Roshan-w |
+| 2026-12-25 | [fix(tts): read "1 de maio" as "primeiro de maio" too](https://github.com/debpalash/VoiceStudio/commit/141e8cdc7de429fb0517f5a788062f38d72b824d) | Roshan-w |
+| 2026-12-25 | [fix(tts): read "le 1 mai" and "il 1 maggio" as the first of the month](https://github.com/debpalash/VoiceStudio/commit/d64341ea0ee154f07b676821239e226af9b9bcaa) | Roshan-w |
+| 2026-12-25 | [fix(dub): catch copied German lines, where every noun has a capital](https://github.com/debpalash/VoiceStudio/commit/7c4df36cf660e9f3f5eedbd75e8e89cfa6916319) | debpalash |
 
 [See all commits ↗](https://github.com/debpalash/VoiceStudio/commits)
 

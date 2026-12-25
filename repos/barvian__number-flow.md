@@ -19,8 +19,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.0k |
-| 🍴 **Forks** | 172 |
-| 🐞 **Open issues + PRs** | [21](https://github.com/barvian/number-flow/issues) |
+| 🍴 **Forks** | 176 |
+| 🐞 **Open issues + PRs** | [22](https://github.com/barvian/number-flow/issues) |
 | 💻 **Languages** | TypeScript 53% · Astro 20% · MDX 7% · CSS 6% · Svelte 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `accessible` `animation` `odometer` `vue` `react` `svelte` |
@@ -61,7 +61,7 @@
 >   - number-flow@0.6.2
 
 ### [number-flow@0.6.1](https://github.com/barvian/number-flow/releases/tag/number-flow%400.6.1)
-<sub>2026-06-27 · 5mo ago</sub>
+<sub>2026-06-27 · 6mo ago</sub>
 
 > **Patch Changes**
 > - Guard DOM globals in browser (see [#188](https://github.com/barvian/number-flow/issues/188)) ([`a73a383`](https://github.com/barvian/number-flow/commit/a73a38374191c73884a019fe9e6447920c81ab36))

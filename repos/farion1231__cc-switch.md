@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 163.7k |
+| ⭐ **Stars** | 164.0k |
 | 🍴 **Forks** | 10.6k |
-| 🐞 **Open issues + PRs** | [817](https://github.com/farion1231/cc-switch/issues) |
+| 🐞 **Open issues + PRs** | [835](https://github.com/farion1231/cc-switch/issues) |
 | 💻 **Languages** | Rust 64% · TypeScript 35% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-tools` `claude-code` `desktop-app` `open-source` `rust` `tauri` `codex` `mcp` `provider-management` `wsl-support` `opencode` `skills` `skills-management` `hermes` `grok` `grokbuild` `pi` `deepseek-harness` `kimi-code` |
-| 🕒 **Last activity** | 2026-12-23 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2025-08-04 |
 | 📦 **Latest release** | [v4.0.61](https://github.com/farion1231/cc-switch/releases/tag/v4.0.61) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 141.8 MB |
+| 💾 **Size** | 137.5 MB |
 | 🌐 **Website** | https://ccswitch.io |
 
 ## 📦 Recent releases
 
 ### [v4.0.61](https://github.com/farion1231/cc-switch/releases/tag/v4.0.61) — CC Switch v4.0.61
-<sub>2026-12-23 · today</sub>
+<sub>2026-12-23 · yesterday</sub>
 
 > **CC Switch v4.0.61**
 > Claude Code 的聚合模式可以给 Haiku、Sonnet、Opus、Fable 四个档位分别选模型，后台任务和子代理不用再跟着用最贵的那个。
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.0.60](https://github.com/farion1231/cc-switch/releases/tag/v4.0.60) — CC Switch v4.0.60
-<sub>2026-12-21 · 2d ago</sub>
+<sub>2026-12-21 · 3d ago</sub>
 
 > **CC Switch v4.0.60**
 > 切换供应商后，Codex、Claude Desktop 和 Antigravity 的桌面版可以直接在提示里一键重启。会话页能看到新版 OpenClaw 的会话了。
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.0.59](https://github.com/farion1231/cc-switch/releases/tag/v4.0.59) — CC Switch v4.0.59
-<sub>2026-12-19 · 4d ago</sub>
+<sub>2026-12-19 · 5d ago</sub>
 
 > **CC Switch v4.0.59**
 > DeepSeek 的费用现在按高峰、空闲时段分开计算。内置预设换上了 GLM-5.4、Step 5、Qwen4 Max 和 GPT-6.3 Astra，Claude Code 里几家 1M 上下文的模型也不再被当成 200K。
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.0.58](https://github.com/farion1231/cc-switch/releases/tag/v4.0.58) — CC Switch v4.0.58
-<sub>2026-12-18 · 5d ago</sub>
+<sub>2026-12-18 · 6d ago</sub>
 
 > **CC Switch v4.0.58**
 > 这一版的 Codex 和 Grok Build 可以直接接入 Gemini 原生接口。请求日志可以看到每次请求的思考强度，Codex 用了 Fast 模式或按长上下文计价时也会标出来。
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.0.57](https://github.com/farion1231/cc-switch/releases/tag/v4.0.57) — CC Switch v4.0.57
-<sub>2026-12-17 · 6d ago</sub>
+<sub>2026-12-17 · 7d ago</sub>
 
 > **CC Switch v4.0.57**
 > **Kimi For Coding 套餐用户请注意**：`k3` 和 `k3-256k` 将在北京时间 12 月 18 日 20:00 从套餐下线。这一版的 Codex 预设已换成 K3.1 Pro，但不会改动已经添加的供应商。如果你正在用这两个模型，请自己更换，方法见下面的「供应商与预设」。
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [fix(usage): import time to first token from Oh My Pi sessions (#10989)](https://github.com/farion1231/cc-switch/commit/22b5befb94173f54a9e4c50a80aed29a2e1f5006) | RozenScarlet |
+| 2026-12-25 | [fix(codex): enable on-demand tool search for Gemini Native and guard …](https://github.com/farion1231/cc-switch/commit/19359f4c8133e8d214e63e37cbc634eeb8f48f50) | zujianzhao4-coder |
+| 2026-12-25 | [fix(codex): preserve the official mirror WebSocket preference (#8459)](https://github.com/farion1231/cc-switch/commit/ec229fe02b50a10443cd57625005ae00af985cc5) | Ming-Sir-69 |
+| 2026-12-24 | [fix(agy): retain Gemini stream errors and reconcile missing usage (#1…](https://github.com/farion1231/cc-switch/commit/b87db925abab8dfcff6e5cb7df31d9a3523f9be8) | joeylu0805 |
+| 2026-12-24 | [fix(presets): switch OpenCode presets to the new endpoints (#10583)](https://github.com/farion1231/cc-switch/commit/5e9758126352ea714d99920d81bdceb8ab589255) | adamzhang1987 |
 | 2026-12-23 | [docs(release): add v4.0.61 release notes](https://github.com/farion1231/cc-switch/commit/2773c2fee01245384f3eafdd8cf0339f2baf7248) | farion1231 |
 | 2026-12-23 | [chore(release): v4.0.61](https://github.com/farion1231/cc-switch/commit/f77a1f2ca02397031a051c064a26cc074015dfad) | farion1231 |
 | 2026-12-23 | [fix(usage): keep importing after the system clock was set ahead](https://github.com/farion1231/cc-switch/commit/029a67b85f106cc2018134ff12235125e8a1e50f) | farion1231 |
 | 2026-12-23 | [fix(macos): give the tray panel keyboard focus on a second display](https://github.com/farion1231/cc-switch/commit/43276c48a1d9ea91402be06d5bbcadb89e9ebeaa) | farion1231 |
 | 2026-12-23 | [fix(proxy): keep Codex custom tools declared inside a namespace](https://github.com/farion1231/cc-switch/commit/a2ab4f4318b249cc7d41b15788485d23b41cd8c0) | farion1231 |
-| 2026-12-23 | [fix(universal): show the real Codex base URL in the preview](https://github.com/farion1231/cc-switch/commit/bfaf7bf7fb2799ffa53264535302392791de2609) | farion1231 |
-| 2026-12-23 | [fix(universal): stop writing empty model names to client configs](https://github.com/farion1231/cc-switch/commit/12c76c1839f1b44812120fddf0c88fc3719f2190) | farion1231 |
-| 2026-12-23 | [chore(ui): refresh the example models in model inputs](https://github.com/farion1231/cc-switch/commit/cf4696209fab952045489af0c143910bad5bdcc4) | farion1231 |
-| 2026-12-23 | [fix(codex): keep GPT sessions usable after leaving aggregation mode](https://github.com/farion1231/cc-switch/commit/d2317442b5f8717f78a5c319d85fdc64d2290c75) | farion1231 |
-| 2026-12-23 | [fix(dsh): allow install scripts of native dependencies in npm command…](https://github.com/farion1231/cc-switch/commit/061cb31c3b24d67595fb9540ebfdf2215e569566) | sandy-wangzining |
 
 [See all commits ↗](https://github.com/farion1231/cc-switch/commits)
 
