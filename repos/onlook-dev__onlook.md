@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 28.7k |
 | 🍴 **Forks** | 2.3k |
-| 🐞 **Open issues + PRs** | [59](https://github.com/onlook-dev/onlook/issues) |
+| 🐞 **Open issues + PRs** | [61](https://github.com/onlook-dev/onlook/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `react` `typescript` `design` `frontend` `ui` `figma` `cursor` `ide` `design-to-code` `vibe-coding` `ai` `vibecoding` `claude-code` `codex` `design-system` `design-tool` `visual-engineering` `astryx` `styled-components` |
-| 🕒 **Last activity** | 2026-12-24 (yesterday) |
+| 🕒 **Last activity** | 2026-12-24 (2d ago) |
 | 📅 **Created** | 2024-06-25 |
 | 📦 **Latest release** | [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) — 2026-11-19 |
 | 🌿 **Default branch** | `main` |

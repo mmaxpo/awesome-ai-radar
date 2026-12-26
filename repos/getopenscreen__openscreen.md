@@ -21,22 +21,55 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 10.0k |
-| 🍴 **Forks** | 731 |
-| 🐞 **Open issues + PRs** | [116](https://github.com/getopenscreen/openscreen/issues) |
+| 🍴 **Forks** | 735 |
+| 🐞 **Open issues + PRs** | [118](https://github.com/getopenscreen/openscreen/issues) |
 | 💻 **Languages** | TypeScript 48% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `electron` `open-source` `screen-capture` `screen-recorder` `cross-platform` `ffmpeg` `product-demo` `rust` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-03-14 |
-| 📦 **Latest release** | [0.0.0-native.3.0.0.rc.8](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.8) — 2026-12-25 |
+| 📦 **Latest release** | [0.0.0-native.3.0.0.rc.11](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.11) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 325.3 MB |
+| 💾 **Size** | 325.8 MB |
 | 🌐 **Website** | https://getopenscreen.com/ |
 
 ## 📦 Recent releases
 
-### [0.0.0-native.3.0.0.rc.8](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.8) — OpenScreen 3.0.0-rc.8 (Native Preview) _(pre-release)_
+### [0.0.0-native.3.0.0.rc.11](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.11) — OpenScreen 3.0.0-rc.11 (Native Preview) _(pre-release)_
+<sub>2026-12-26 · today</sub>
+
+> ﻿## OpenScreen 3.0.0-rc.11 (Native Preview)
+> Built from commit `3baff9d3a03c38d6404a33464ad32e0858adef6c` (`qa/v3.0.0-rc.11`), Developer ID signed and Apple-notarized on macOS.
+> **Fixes since 3.0.0-rc.10**
+> - **macOS `J11` (P0) — 10-second Voice & Video Reference capture:** Switched `PresenterSampleWriter` to `AVAssetWriterInputPixelBufferAdaptor` with monotonic `systemUptime` timestamps (`movieTimeScale = 600`), explicit 48 kHz mono 16-bit interleaved LinearPCM `audioOut.audioSettings` + sample-accurate audio retiming, serialized `hardwareQueue` teardown/startup, and CFR VideoToolbox muxing (`-fps_mode cfr -r 30 -video_track_timescale 30000 -allow_sw 1`), fixing `-22` and `-12737` errors on virtual cameras and multi-channel audio inputs.
+> - **macOS `J8` (P1) — Native hover tooltips:** Fixed `EditorToolTipContainerView` hover-dwell sync wiping SwiftUI anchors (`hitView !== hostingView`), prioritized exact anchor bounds in `FallbackToolTipOwnerProxy`, and isolated `V4SliderView` accessibility so `"1.0×"` never leaks onto Studio controls.
+> - **Windows `J13` (minor):** Tightened vertical spacing in AI Settings Voice & Lip-Sync so the Sync Mode hint stays cleanly unclipped at `960×680`.
+> …
+
+### [0.0.0-native.3.0.0.rc.10](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.10) — OpenScreen 3.0.0-rc.10 (Native Preview) _(pre-release)_
+<sub>2026-12-26 · today</sub>
+
+> **OpenScreen 3.0.0-rc.10 (Native Preview)**
+> Built from commit \
+> cffe228167439fca478e9832f0b6d89404cd203\ (\qa/v3.0.0-rc.10\), signed and Apple-notarized on macOS.
+> **Fixes since 3.0.0-rc.9**
+> - **Transcript V3 — Restore originals (P0):** Accept isolated metadata clones matching original footage after split or duplicate clips (\openscreen-core\), and fix Windows \ConfirmRestore\ state handling when a stale review plan exists from another project.
+> - **Linux global shortcut fallback (P0):** Fall back cleanly from \org.freedesktop.portal.GlobalShortcuts\ to a GNOME Wayland custom keybinding (\Ctrl+Shift+O\ -> D-Bus \Application.Activate\, cleaned up on shutdown) and X11 \XGrabKey\.
+> …
+
+### [0.0.0-native.3.0.0.rc.9](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.9) — OpenScreen 3.0.0-rc.9 (Native Preview) _(pre-release)_
 <sub>2026-12-25 · today</sub>
+
+> **OpenScreen 3.0.0-rc.9**
+> This native preview is for testers on Windows x64, Apple silicon and Linux x86-64. **Back up your projects and recordings before trying it.** [OpenScreen 2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0) remains the stable release.
+> **Fixed since RC8**
+> - **Voice & Lip-Sync (Windows, macOS, Linux — PR [#1840](https://github.com/getopenscreen/openscreen/pull/1840))**:
+>   - Removed the legacy **Avatar Script Studio** (`dlg.avatar_studio`) and its bottom launch button across all three native platforms.
+>   - Aligned **AI Settings → Voice & Lip-Sync** across Windows, macOS, and Linux with the inline 10-second **My video reference** capture card at the top of the panel.
+> …
+
+### [0.0.0-native.3.0.0.rc.8](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.8) — OpenScreen 3.0.0-rc.8 (Native Preview) _(pre-release)_
+<sub>2026-12-25 · yesterday</sub>
 
 > **OpenScreen 3.0.0-rc.8**
 > This native preview is for testers on Windows x64, Apple silicon and Linux x86-64. **Back up your projects and recordings before trying it.** [OpenScreen 2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0) remains the stable release.
@@ -47,7 +80,7 @@
 > …
 
 ### [0.0.0-native.3.0.0.rc.7](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.7) — OpenScreen 3.0.0-rc.7 (Native Preview) _(pre-release)_
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > **OpenScreen 3.0.0-rc.7**
 > This native preview is for testers on Windows x64, Apple silicon and Linux x86-64. **Back up your projects and recordings before trying it.** [OpenScreen 2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0) remains the stable release.
@@ -57,43 +90,11 @@
 > - Record your voice from the Transcript tab with **Record** or the `V` key.
 > …
 
-### [0.0.0-native.3.0.0.rc.6](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.6) — OpenScreen 3.0.0-rc.6 (Native Preview) _(pre-release)_
-<sub>2026-12-23 · yesterday</sub>
-
-> **OpenScreen 3.0.0-rc.6**
-> This native preview is for testers on Windows x64, Apple silicon and Linux x86-64. **Back up your projects and recordings before trying it.** [OpenScreen 2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0) remains the stable release.
-> **Voice and transcript**
-> - The transcript of a new recording now only reads your microphone. System sound and imported audio tracks stay out of it. Older recordings hold both sounds in one track, so their transcript can still contain system sound.
-> - Passages are now sent for voice generation together instead of one after the other.
-> - A single regenerated word is no longer read too fast.
-> …
-
-### [0.0.0-native.3.0.0.rc.5](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.5) — OpenScreen 3.0.0-rc.5 (Native Preview) _(pre-release)_
-<sub>2026-12-23 · yesterday</sub>
-
-> **OpenScreen 3.0.0-rc.5**
-> This native preview is for testers on Windows x64, Apple silicon and Linux x86-64. **Back up your projects and recordings before trying it.** [OpenScreen 2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0) remains the stable release.
-> **Update if you use RC4**
-> In RC4, deleting a project could also offer to delete videos you had imported into it. RC5 only offers recordings that OpenScreen made and that no other project uses. Deleted recordings go to the trash, and OpenScreen tells you if that fails.
-> **New Transcript panel**
-> - The transcript is now one continuous text on all three systems. Cuts appear struck through, and each one can be restored.
-> …
-
-### [0.0.0-native.3.0.0.rc.4](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.4) — OpenScreen 3.0.0-rc.4 (Native Preview) _(pre-release)_
-<sub>2026-12-22 · 2d ago</sub>
-
-> **OpenScreen 3.0.0-rc.4**
-> This native preview is for testers on Windows x64, Apple silicon and Linux x86-64. **Back up your projects and recordings before trying it.** [OpenScreen 2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0) remains the stable release.
-> **Windows camera fix**
-> - If you choose OBS Virtual Camera, OpenScreen uses it for the floating preview and recording. The preview now opens OBS through DirectShow, including when you restart OpenScreen with OBS saved as your camera.
-> - When your saved camera is unavailable, the recording bar prompts you to select another camera or turn the camera off. This prevents a different camera from opening unexpectedly.
-> This change covers camera selection on Windows. The macOS and Linux packages include the same version update.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [fix(plugin): drop the Codex manifest from the directory edition](https://github.com/getopenscreen/openscreen/commit/8ac78012e3d48314f4f1326e00fda43825574af7) | claude |
 | 2026-12-25 | [fix(plugin): split prose blocks on quote depth, setext headings and f…](https://github.com/getopenscreen/openscreen/commit/26104910bf0b6975deed1b387ffe05508525369b) | claude |
 | 2026-12-25 | [fix(plugin): check music wording per Markdown block](https://github.com/getopenscreen/openscreen/commit/66871aa6288b5a9ded3cd5b8c27d07445fcab6f4) | claude |
 | 2026-12-25 | [fix(plugin): keep the music check inside one list item](https://github.com/getopenscreen/openscreen/commit/b5c107c64dad7f425b6ed97fc2352e48963f5d9a) | claude |
@@ -103,7 +104,6 @@
 | 2026-12-23 | [fix(qa): migrate RC pilot unit tests to Vitest and apply Biome format…](https://github.com/getopenscreen/openscreen/commit/5c8f9994deadc598c2ec29df1e49f9d485088b33) | EtienneLescot |
 | 2026-12-23 | [fix(qa): initialize deriveSha256Checks seen tracking for expectedSha256](https://github.com/getopenscreen/openscreen/commit/a7d4cb0023527458e55fa5999be03671ca6fb483) | EtienneLescot |
 | 2026-12-23 | [fix(qa): align Rusuban Cloud schemas and webcam FFmpeg filtergraph](https://github.com/getopenscreen/openscreen/commit/f723c228d4ea5f5aea74adbbc0ed45b15f9b78f0) | EtienneLescot |
-| 2026-12-23 | [feat(qa): add Refract v2 SSOT starter pack, golden timecode fixture g…](https://github.com/getopenscreen/openscreen/commit/4114c673c83ed5116925ca28986dfd816ccfdabc) | EtienneLescot |
 
 [See all commits ↗](https://github.com/getopenscreen/openscreen/commits)
 

@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 150.8k |
+| ⭐ **Stars** | 150.9k |
 | 🍴 **Forks** | 24.4k |
-| 🐞 **Open issues + PRs** | [112](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
+| 🐞 **Open issues + PRs** | [119](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2024-03-11 |
-| 📦 **Latest release** | [v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13) — 2026-12-15 |
+| 📦 **Latest release** | [v1.3.14](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.14) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 533.4 MB |
+| 💾 **Size** | 533.5 MB |
 
 ## 📦 Recent releases
 
+### [v1.3.14](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.14)
+<sub>2026-12-26 · today</sub>
+
+> [English](#en-v1.3.14) | [中文](#cn-v1.3.14)
+> <h2 id="en-v1.3.14">Highlights</h2>
+> - Added **HotAPI** for script and video generation. Use one API key for both, or set a separate key for video. Text-to-video defaults to MiniMax H3 and also supports Seedance 2.0 Mini, Seedance 2.6 Flash, Seedance 2.6, Wan 3.0, HappyWan, and Berry 1.0. Paid video generation requires confirmation.
+> - Added **Yir, ImagineArt, Pixel Router, and MartLLM** as text-to-video sources. **Jalapeno Cloud** now supports MiniMax H3 and HappyWan alongside Seedance 2.5. Selecting a model fills in its API endpoint and preserves custom proxy URLs.
+> - Added **ClipCloud** as an AI image source. Generate an image for each script segment and turn it into a video clip. Choose a style or let the app pick one based on the video’s aspect ratio.
+> - Added **voiceovers and AI background music via useapi.net**. Choose voices from Kling, Google Vids, MiniMax, or Mureka. Describe the music style to generate an instrumental track for each video. The CLI asks for confirmation before submitting paid audio jobs.
+> …
+
 ### [v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13)
-<sub>2026-12-15 · 10d ago</sub>
+<sub>2026-12-15 · 11d ago</sub>
 
 > [English](#en-v1.3.13) | [中文](#cn-v1.3.13)
 > <h2 id="en-v1.3.13">Highlights</h2>
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12)
-<sub>2026-12-08 · 17d ago</sub>
+<sub>2026-12-08 · 18d ago</sub>
 
 > [English](#en-v1.3.12) | [中文](#cn-v1.3.12)
 > <h2 id="en-v1.3.12">Highlights</h2>
@@ -78,31 +89,20 @@
 > - Improved **long-running video generation feedback** with generation stages, elapsed time, and polling status. Task tracking survives page refreshes and temporary query failures, with protection against duplicate submissions.
 > …
 
-### [v1.3.9](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.9)
-<sub>2026-10-21 · 2mo ago</sub>
-
-> [English](#en-v1.3.9) | [中文](#cn-v1.3.9)
-> <h2 id="en-v1.3.9">Highlights</h2>
-> - Added official **`mpt` pip packaging**. Start the WebUI with `mpt webui` or generate videos with `mpt cli`.
-> - Added **static and slow zoom image effects** for local and AI-generated images. Slow zoom remains the default.
-> - Added Kimi Code subscription access with browser authorization, alongside improvements to the sign-in dialog, status updates, and cancellation.
-> - Added an optional **local SDXL image server** for the OpenAI-compatible image material workflow, with idle GPU offloading.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [feat(webui): refine provider selection and guidance](https://github.com/harry0703/MoneyPrinterTurbo/commit/1e44d3ca3a2708ec7c8470c64b3bcb97a14b67ce) | harry0703 |
-| 2026-12-25 | [fix(subtitle): keep leading decimal points](https://github.com/harry0703/MoneyPrinterTurbo/commit/d2f52ad43cb9cddf834dbfb02aa99284943c02c2) | whoashish115 |
-| 2026-12-25 | [feat(llm): add Scenepond provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/e0ba09fc7d96d0155e8e25daa1b7342f4af83490) | harry0703 |
-| 2026-12-25 | [feat(llm): add Scenepond provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/71d663538c5b6e916363b8e814bc195a91cc4f10) | harry0703 |
-| 2026-12-25 | [feat(video): add MartLLM video source](https://github.com/harry0703/MoneyPrinterTurbo/commit/55dbd3fd5e85c4567bd171ef1ba01f4f0aa01261) | al-global-tech |
-| 2026-12-25 | [fix(material): retry interrupted clip downloads](https://github.com/harry0703/MoneyPrinterTurbo/commit/8c3d38519bc907a53684c13e2931499e2a239947) | samuelxiong630 |
-| 2026-12-25 | [fix(task): preserve repeated topic positions](https://github.com/harry0703/MoneyPrinterTurbo/commit/d9f275243fb85dfcd2274bd02576555fc70286d1) | qiushi-dev |
-| 2026-12-25 | [fix(subtitle): prevent clipping on backgrounds](https://github.com/harry0703/MoneyPrinterTurbo/commit/585d245680515287a369ab64aec8e46d496c5652) | qiushi-dev |
-| 2026-12-25 | [fix(social): truncate captions at word boundaries](https://github.com/harry0703/MoneyPrinterTurbo/commit/15898ff07b9ceec21ea8e8e81f503b24f3440112) | Jivhesh |
-| 2026-12-25 | [fix(subtitle): fill lines before wrapping CJK text](https://github.com/harry0703/MoneyPrinterTurbo/commit/0480bea2babee673d4a38ad76150b7b2ed873920) | Jivhesh |
+| 2026-12-26 | [chore: release v1.3.14](https://github.com/harry0703/MoneyPrinterTurbo/commit/981eb45ad52f296f5ef04fdd34080eba1f539980) | harry0703 |
+| 2026-12-26 | [feat(material): add ClipCloud image source](https://github.com/harry0703/MoneyPrinterTurbo/commit/f19cf20c0ed4afebf1f6270211fd87947223bde4) | alexmrgit |
+| 2026-12-26 | [feat(llm): add Xindu gateway support](https://github.com/harry0703/MoneyPrinterTurbo/commit/a6d25513c1b5d9d5df4307cb960060bd2105a4b6) | honqusafu-eng |
+| 2026-12-26 | [docs: fix HotAPI logo visibility across themes](https://github.com/harry0703/MoneyPrinterTurbo/commit/e16554a8423d8ca416bc764d86d0636586fc026d) | harry0703 |
+| 2026-12-26 | [fix(subtitle): skip incomplete SRT headers](https://github.com/harry0703/MoneyPrinterTurbo/commit/de6f27fd117a772358b3328d622415be14a60d34) | volkan-creator |
+| 2026-12-26 | [fix(subtitle): keep captions on empty updates](https://github.com/harry0703/MoneyPrinterTurbo/commit/b71ef89f3977eb0c7f0317daac94471bfd5f6ab0) | volkan-creator |
+| 2026-12-26 | [fix(bgm): loop music without silent gaps](https://github.com/harry0703/MoneyPrinterTurbo/commit/8f06b7aeaf95e1fcd41e3bc4b85c569da3ec3d81) | clean99 |
+| 2026-12-26 | [feat(tts): add Aniwaffle stereo narration](https://github.com/harry0703/MoneyPrinterTurbo/commit/b82b0ed337dcdd0cf584d63565c7890bdeb4298c) | tarafans |
+| 2026-12-26 | [fix(llm): update the Scenepond gateway URL](https://github.com/harry0703/MoneyPrinterTurbo/commit/24770793ac1b2bf5d0f95ef02ab436512c59160a) | lingozhi |
+| 2026-12-26 | [test(webui): align video provider order](https://github.com/harry0703/MoneyPrinterTurbo/commit/ffcb2ce5a084ff67b2384f9e02cb32f6033741e8) | harry0703 |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

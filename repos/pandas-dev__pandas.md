@@ -30,13 +30,13 @@
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 423.5 MB |
+| 💾 **Size** | 423.2 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 24d ago</sub>
+<sub>2026-11-30 · 25d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [BUG: DataFrame(dict) not copying object str arrays inferred as python…](https://github.com/pandas-dev/pandas/commit/f6b3856d5baf960c829c804278301d07d730e34d) | jbrockmendel |
+| 2026-12-25 | [DEPR: positional option arguments in read_sql, read_sql_query, read_s…](https://github.com/pandas-dev/pandas/commit/519bb2edaac1f3c5648ff6c231cb6679f5aa77f5) | jbrockmendel |
+| 2026-12-25 | [BUG: raise on out-of-range level in DataFrame.unstack (#73218)](https://github.com/pandas-dev/pandas/commit/4c44177ea3590f33c0f786abd6e9bd43ca506019) | jafersathikb48 |
 | 2026-12-25 | [PERF: improve StringArray.isna for common case of mostly strings (#73…](https://github.com/pandas-dev/pandas/commit/20a995914fcdc40759d8acf7c69ef30171283007) | jorisvandenbossche |
 | 2026-12-25 | [DOC: add requirements for listing a project on the ecosystem page (#7…](https://github.com/pandas-dev/pandas/commit/323d0ddb9904a436b50b0b6ba4603d7845109cd6) | rhshadrach |
 | 2026-12-24 | [BUG: arrow-backed Series.dt exposing datetime attributes on durations…](https://github.com/pandas-dev/pandas/commit/cf335f519551a2c0aaa6b05d0ff032b955b0d57c) | jbrockmendel |
@@ -101,9 +104,6 @@
 | 2026-12-24 | [BUG: DataFrame.shift and Series.shift with multiple periods return em…](https://github.com/pandas-dev/pandas/commit/0eeb0be1c205ee18e87ba2a2a668fc74bbdd838a) | rashedrana |
 | 2026-12-24 | [PERF: Don't use bottleneck in certain ops where its slower (#70950)](https://github.com/pandas-dev/pandas/commit/71902be5336ded1cd7015125f47434cd8a1affce) | rhshadrach |
 | 2026-12-23 | [DEPR: setting a 2-D value into a single row (GH#70257) (#71787)](https://github.com/pandas-dev/pandas/commit/7d97a8fb0944640257f9ebc54666623186390387) | jbrockmendel |
-| 2026-12-23 | [DEPR: select_dtypes matching timedelta64 for numeric string specs (GH…](https://github.com/pandas-dev/pandas/commit/ef617333b8a0a59f06411765fb8cf27c9b8bb5e3) | jbrockmendel |
-| 2026-12-23 | [Bump pypa/cibuildwheel from 4.3.5 to 4.4.0 (#73197)](https://github.com/pandas-dev/pandas/commit/08e83311ecba725f0b3d8a00c90f160c0e7abb51) | dependabot[bot] |
-| 2026-12-23 | [Bump peter-evans/create-pull-request from 8.1.3 to 8.1.4 (#73196)](https://github.com/pandas-dev/pandas/commit/0a01fe431006649067ef446b2c3140ecd8389822) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 26.3k |
 | 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [729](https://github.com/jundot/omlx/issues) |
+| 🐞 **Open issues + PRs** | [748](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 83% · Swift 7% · HTML 4% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-12-23 (yesterday) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.9](https://github.com/jundot/omlx/releases/tag/v0.8.9) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 109.3 MB |
+| 💾 **Size** | 109.9 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.9](https://github.com/jundot/omlx/releases/tag/v0.8.9) — 0.8.9
-<sub>2026-12-23 · 2d ago</sub>
+<sub>2026-12-23 · 3d ago</sub>
 
 > **oMLX 0.8.9**
 > oMLX 0.8.9 brings Prefill Accelerator V2, which makes prefill 1.9x faster with the same 10 GB GPU. Muse Glimmer and Qwen4 decode faster, most of all with several requests at once, and long sessions need less memory.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.8](https://github.com/jundot/omlx/releases/tag/v0.8.8) — 0.8.8
-<sub>2026-12-21 · 3d ago</sub>
+<sub>2026-12-21 · 4d ago</sub>
 
 > **oMLX 0.8.8**
 > oMLX 0.8.8 is a short follow-up to 0.8.7. It makes Mistral 5 NemoChonk and Muse Glimmer faster and more stable, cuts NemoChonk Flash memory by 30 GB, and lets one loaded model switch LoRA adapters per request.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7) — 0.8.7
-<sub>2026-12-18 · 6d ago</sub>
+<sub>2026-12-18 · 7d ago</sub>
 
 > > **Hotfix release:** Fixes NemoChonk using too much memory on long prompts in hot cache only mode (#6605), and maps its `reasoning_effort` to the levels the model knows (#6607). The rest of the notes are the same as 0.8.6.
 > **oMLX 0.8.7**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.6](https://github.com/jundot/omlx/releases/tag/v0.8.6) — 0.8.6
-<sub>2026-12-18 · 6d ago</sub>
+<sub>2026-12-18 · 7d ago</sub>
 
 > > **A hotfix, [oMLX 0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7), is out.** It fixes NemoChonk using too much memory on long prompts in hot cache only mode (#6605). The download links below get 0.8.7.
 > **oMLX 0.8.6**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [fix(dflash): keep other requests' prefill out of the verify cost (#7021)](https://github.com/jundot/omlx/commit/396847114fd1b39a91ce0d2ccf8a07c5283b6a6a) | nick-delirium |
+| 2026-12-26 | [perf(deepseek_v41): speed up prefill and drafted decode (#7063)](https://github.com/jundot/omlx/commit/b31eefa8e7eae9f6ad2e7449070f4f7b1b806b5a) | jundot |
+| 2026-12-26 | [perf(muse-glimmer): draft a tree and speed up several requests at onc…](https://github.com/jundot/omlx/commit/f16d82bd68e1a7ebe0e81f420b22d2c1fc677c84) | jundot |
+| 2026-12-26 | [perf(qwen4): speed up long context and a single request (#7061)](https://github.com/jundot/omlx/commit/87e2ae2f3fb8078d8c044bfc5f9368e6ac84d046) | jundot |
+| 2026-12-26 | [perf(qwen4): speed up several requests at once, most on M2 (#6956)](https://github.com/jundot/omlx/commit/2ee9be3a566fa9cdcacc961bb35ba8804640fe3e) | jundot |
+| 2026-12-26 | [perf(scheduler): join waiting requests sooner and stall running ones …](https://github.com/jundot/omlx/commit/2ebfaab8d9697f07170ec1bb68a855dea755f4cc) | jundot |
 | 2026-12-23 | [fix(cuda-helper): pin tokenizers below 1.0 and release 0.1.12 (#6954)](https://github.com/jundot/omlx/commit/dca25f1d6b5a893ea03c25af6f0dd971508b0a38) | jundot |
 | 2026-12-23 | [fix(cluster): name the Mac that has no SSH host key when pairing fails](https://github.com/jundot/omlx/commit/257ec9940d2de38df2386bca353d9fca11b049e7) | jundot |
 | 2026-12-23 | [formula: bump to 0.8.9](https://github.com/jundot/omlx/commit/77e1ba9d6ab69de43ea56142cad7c37ae4f59f23) | github-actions[bot] |
 | 2026-12-23 | [chore: bump version to 0.8.9](https://github.com/jundot/omlx/commit/7053ba8ec993290e17856c317e184a20a4a016f7) | jundot |
-| 2026-12-23 | [feat(prefill): run Muse Glimmer 1.5 on the Prefill Accelerator (#6927)](https://github.com/jundot/omlx/commit/c0a2f81707c437e6f624258a100e5570ed05a9a3) | jundot |
-| 2026-12-23 | [fix(mac): show the bind address in the server status label (#6926)](https://github.com/jundot/omlx/commit/5dbd5502d6d7c1958339655f99ddbf38379075a4) | nonpapfif |
-| 2026-12-23 | [feat(cuda-helper): run layers that do not fit in GPU memory (#6925)](https://github.com/jundot/omlx/commit/c39ce3b259a7b7f3338a309768a6e6a439484697) | jundot |
-| 2026-12-23 | [feat(cluster): let a helper Mac run more layers than its memory holds…](https://github.com/jundot/omlx/commit/7ab06651548396d3ec251dbaa3968eab4d7dee22) | jundot |
-| 2026-12-23 | [perf(cuda-helper): speed up prefill with 2, 3, 5 and 6-bit MoE expert…](https://github.com/jundot/omlx/commit/356a2727e855921422a8f9f6ccaf3ab6f4321d75) | jundot |
-| 2026-12-23 | [fix(qwen4): continue a partial assistant message instead of raising (…](https://github.com/jundot/omlx/commit/a7dc5e279503565c7c42b74311bed0ce4a5e59d7) | zviratko |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

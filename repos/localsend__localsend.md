@@ -14,27 +14,29 @@
 | **Why it's worth a look** | Open-source AirDrop alternative for every platform |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 106.2k |
+| ⭐ **Stars** | 106.4k |
 | 🍴 **Forks** | 6.3k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/localsend/localsend/issues) |
 | 💻 **Languages** | Dart 79% · Rust 18% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `flutter` `file-sharing` `dart` `flutter-apps` |
-| 🕒 **Last activity** | 2026-12-14 (10d ago) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2022-12-16 |
 | 📦 **Latest release** | [v1.19.1](https://github.com/localsend/localsend/releases/tag/v1.19.1) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 23.6 MB |
+| 💾 **Size** | 23.5 MB |
 | 🌐 **Website** | https://localsend.org |
 
 ## 📦 Recent releases
 
 ### [v1.19.1](https://github.com/localsend/localsend/releases/tag/v1.19.1)
-<sub>2026-12-12 · 12d ago</sub>
+<sub>2026-12-12 · 13d ago</sub>
 
 > Contains crucial bug fixes and QoL changes for Android TV.
 > - feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)
@@ -91,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [docs: remove encryption suggestion](https://github.com/localsend/localsend/commit/0ec50e5829e8cdb3e8b53379b25edccbdb42f47d) | Tienisto |
 | 2026-12-14 | [docs: remove BrowserStack mention](https://github.com/localsend/localsend/commit/c9c3e3fc01fbf96a835838b067a30f51787344bc) | Tienisto |
 | 2026-12-14 | [ci: use packaging environment for android signing and winget secrets](https://github.com/localsend/localsend/commit/bbb831df0efb7fc92363fdafcfabd57892665ecd) | Tienisto |
 | 2026-12-14 | [release: 1.19.2+67](https://github.com/localsend/localsend/commit/423195c6ff944d13c6536d66fcf3812b51f89411) | Tienisto |
@@ -100,7 +103,6 @@
 | 2026-12-12 | [docs: remove code signing, unofficial MSIX preview](https://github.com/localsend/localsend/commit/e4794c9b2eded0202d9b1650d5d076de23b003b7) | Tienisto |
 | 2026-12-11 | [Update uk.json (#3852)](https://github.com/localsend/localsend/commit/6220ad62af652cb72d4cac0b466ef505230877f2) | sergd88 |
 | 2026-12-11 | [release: 1.19.1+66 (#3847)](https://github.com/localsend/localsend/commit/e81861cbb444a423a86262b2731c917ba7ed2eaf) | Tienisto |
-| 2026-12-11 | [ci: install unzip on Windows runners before setting up Flutter](https://github.com/localsend/localsend/commit/f3dc15a2b915af901bca13634898b8464577214e) | Tienisto |
 
 [See all commits ↗](https://github.com/localsend/localsend/commits)
 

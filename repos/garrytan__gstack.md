@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 145.7k |
+| ⭐ **Stars** | 145.9k |
 | 🍴 **Forks** | 21.5k |
-| 🐞 **Open issues + PRs** | [74](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [79](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 5% · Go Template 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.114.1.0](https://github.com/garrytan/gstack/releases/tag/v1.114.1.0) — 2026-12-24 |
+| 📦 **Latest release** | [v1.115.0.0](https://github.com/garrytan/gstack/releases/tag/v1.115.0.0) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 344.5 MB |
+| 💾 **Size** | 349.8 MB |
 
 ## 📦 Recent releases
 
+### [v1.115.0.0](https://github.com/garrytan/gstack/releases/tag/v1.115.0.0) — gstack v1.115.0.0
+<sub>2026-12-26 · today</sub>
+
+> **gstack 1.115.0.0**
+> **Includes a security fix. Please update.** Run `/gstack-upgrade`.
+> **Before you update**
+> - **`/qa`, `/qa-only` and `/design-review` are gone.** Upgrading removes them from Claude Code, Codex and every other tool. In our tests, asking the agent directly did about as well or better, for less money. Ask instead:
+>   - "Test <address or command> like a user would. Report what you saw happen; don't fix anything yet."
+>   - "Open <address> at desktop and phone width. Fix what looks wrong, and show me before and after screenshots."
+> …
+
 ### [v1.114.1.0](https://github.com/garrytan/gstack/releases/tag/v1.114.1.0) — gstack v1.114.1.0
-<sub>2026-12-24 · yesterday</sub>
+<sub>2026-12-24 · 2d ago</sub>
 
 > **gstack 1.114.1.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.114.0.0](https://github.com/garrytan/gstack/releases/tag/v1.114.0.0) — gstack v1.114.0.0
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > **gstack 1.114.0.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.113.3.0](https://github.com/garrytan/gstack/releases/tag/v1.113.3.0) — gstack v1.113.3.0
-<sub>2026-12-22 · 2d ago</sub>
+<sub>2026-12-22 · 3d ago</sub>
 
 > **gstack v1.113.3.0**
 > **This is a partial fix.** gstack now refuses to land in several cases where a serious review finding was still open; more changes to these checks will follow.
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.113.1.0](https://github.com/garrytan/gstack/releases/tag/v1.113.1.0) — gstack v1.113.1.0
-<sub>2026-12-18 · 6d ago</sub>
+<sub>2026-12-18 · 7d ago</sub>
 
 > **gstack v1.113.1.0 (regression release)**
 > **Regression release:** `#5613: worked in v1.99.4.0: bin/gstack-settings-hook inline bun -e argv exceeded Windows 32KB CreateProcess limit, breaking ./setup hook registration` (verified: #5613 carries the regression label and commit 5f8995cc2232 references it; v1.99.4.0 (81fb9008351d) is an earlier stable release). Every version since the previous release ships with it.
@@ -78,31 +89,20 @@
 > - Convergence review defaults & non-blocking spend audit: Remove default heuristic convergence stops ($150 cumulative cost, 24h elapsed time, legacy R4/round-count caps, automatic 1.25x/1.20x cost/latency rollback-to-fixed2 triggers, and the unused `stop_risk_escalation` branch) while preserving safety-breach rollback, explicit caller-supplied spending and elapsed-time limits (`GSTACK_OBJECTIVE_MAX_COST_USD`, `GSTACK_OBJECTIVE_MAX_ELAPSED_HOURS`, and explicit `pilot_config` ceilings), and fail-closed churn/oscillation/critical/scope-drift guards. ([#5607](https://github.com/garrytan/gstack/pull/5607))
 > …
 
-### [v1.113.0.0](https://github.com/garrytan/gstack/releases/tag/v1.113.0.0) — gstack v1.113.0.0
-<sub>2026-12-18 · 7d ago</sub>
-
-> **gstack v1.113.0.0**
-> **What's new**
-> - Retired the one-off `measure-journal-read.yml` workflow and redundant `pr-title-sync.yml` workflow while keeping `bin/gstack-pr-title-rewrite.sh` and `crew/scripts/measure-journal-read.ts` intact. ([#5543](https://github.com/garrytan/gstack/pull/5543))
-> - Adaptive Crossfire in `/autoplan`: Replaces the fixed binary Outside Voice inside `/autoplan` with risk- and ambition-adaptive cross-family review (1 seat for small reversible edits, 2 parallel distinct model families for standard features and large narrow migrations with an anti-scope-creep lock, and 3 parallel distinct model families upfront for irreversible-risk changes involving data loss, privacy, security, billing, or external side effects regardless of diff size). ([#5539](https://github.com/garrytan/gstack/pull/5539))
-> - Orthogonal ambition & CLI controls: Added `--ambition narrow|standard|ambitious`, `--crossfire auto|1|2|3|off`, `--seat seat-0|seat-1|seat-2`, `--seat2-model`, `--classify-only`/`--dry-run`, and `gstack-autoplan classify` with strict unknown-flag validation. ([#5539](https://github.com/garrytan/gstack/pull/5539))
-> - Verified-evidence conflict resolution, coverage honesty & "What Actually Changed": Added N-seat union-find reconciliation where verified evidence outweighs unverified disagreement, strongest-dissent preservation, explicit degraded/roster-capped/offline/disabled coverage warnings (zero silent fake panels), and a "What Actually Changed" summary in `gate.json`, `review-record.md`, and owner/captain briefs. ([#5539](https://github.com/garrytan/gstack/pull/5539))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [v1.115.0.0 release (#5873)](https://github.com/garrytan/gstack/commit/5e799b65190b66681baa41d6810e049fb21b4ea0) | garrytan |
-| 2026-12-25 | [Delete the review records that three landing questions replaced (#5870)](https://github.com/garrytan/gstack/commit/5ef8cf210875fe30817ab66435c8a45a49e82842) | garrytan |
-| 2026-12-25 | [Land pull requests that change hundreds of files (#5871)](https://github.com/garrytan/gstack/commit/c21fd6d80cac72c464e3170adbfd51505b6cc410) | garrytan |
-| 2026-12-25 | [Ask three questions before a merge instead of checking review records…](https://github.com/garrytan/gstack/commit/ab586066f7d5bbad440d78f3e0c02d6b455def2e) | garrytan |
-| 2026-12-25 | [Revert "Ask three questions before a merge instead of checking review…](https://github.com/garrytan/gstack/commit/c06a105e08e79fc39c1c8d95381f9bb6fce07d93) | garrytan |
-| 2026-12-25 | [Fix four out-of-date places in the docs (#5863)](https://github.com/garrytan/gstack/commit/6795e6a33687a3d9d1513496a5582e3547c68044) | garrytan |
-| 2026-12-25 | [Ask three questions before a merge instead of checking review records…](https://github.com/garrytan/gstack/commit/e6f8efd02ba3b0f26091ff90bacaae892bd18aa5) | garrytan |
-| 2026-12-25 | [Say which gstack version each README result measured (#5862)](https://github.com/garrytan/gstack/commit/137a2caa804a1f622cfeca17be2b4f87b6cea507) | garrytan |
-| 2026-12-24 | [Notice when a crew wastes money, tell its Captain in dollars, and sta…](https://github.com/garrytan/gstack/commit/5611d0e8462d4458d7eb7e8c04a7bace20eefe23) | garrytan |
-| 2026-12-24 | [Remove /qa, /qa-only and /design-review (#5858)](https://github.com/garrytan/gstack/commit/a4051676e39b4a149c0d04cbd81d724fe41c1891) | garrytan |
+| 2026-12-26 | [Make gstack-team-init --help change nothing (#5895)](https://github.com/garrytan/gstack/commit/3f95fc538dbb572fb262ff79c76ce2d4a8afc40d) | garrytan |
+| 2026-12-26 | [Cut /design-html to one short page (#5856)](https://github.com/garrytan/gstack/commit/9de764319f264ebe90b9933de66a3e8966e00e59) | garrytan |
+| 2026-12-26 | [Build the offline diagram page with es-toolkit 1.54.0 (#5893)](https://github.com/garrytan/gstack/commit/afe4a152d03db8f8705c092d1eb7b9d302d58701) | garrytan |
+| 2026-12-26 | [Say in gstack-doctor when a Mac is locked or asleep (#5896)](https://github.com/garrytan/gstack/commit/3c973aef2055abb9e350e71cae02f93d177fd667) | garrytan |
+| 2026-12-26 | [Let a clone of only the stable branch upgrade itself (#5892)](https://github.com/garrytan/gstack/commit/b90e3aa9c523e8aef60310c1f966c16bf9194847) | garrytan |
+| 2026-12-26 | [The side panel shows you page text before it goes to Claude (#5891)](https://github.com/garrytan/gstack/commit/bbac75df8ca20f8bb4500d7c1814aeb13d4609a9) | garrytan |
+| 2026-12-26 | [README: add the test of the cheaper /review, and describe the side pa…](https://github.com/garrytan/gstack/commit/312177ea16933bbbcf845609bf0e0990e2e5f53a) | garrytan |
+| 2026-12-26 | [Shorter instruction files, here and in the projects gstack writes to …](https://github.com/garrytan/gstack/commit/9cf4c85066ace406a932e370042b5ed6d2719af0) | garrytan |
+| 2026-12-26 | [Track windows a page opens as tabs in headless mode (#5848) (#5888)](https://github.com/garrytan/gstack/commit/759ed4243758be37786b2d61ba9630a17188f624) | garrytan |
+| 2026-12-26 | [Fix two /review faults: a command that always failed, and findings dr…](https://github.com/garrytan/gstack/commit/48ef935e74ee9679feb4396aa1676bb3985bb063) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

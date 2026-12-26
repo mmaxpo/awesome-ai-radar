@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 15.4k |
-| 🍴 **Forks** | 905 |
-| 🐞 **Open issues + PRs** | [183](https://github.com/e2e-inc/e2e/issues) |
-| 💻 **Languages** | TypeScript 95% · Rust 3% |
+| 🍴 **Forks** | 908 |
+| 🐞 **Open issues + PRs** | [187](https://github.com/e2e-inc/e2e/issues) |
+| 💻 **Languages** | TypeScript 90% · Rust 8% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `e2e` `e2e-testing` `end-to-end-testing` `mobile` `mobile-testing` `playwright` `web` `ai-testing` `automation-testing` `qa` `test-automation` `testing` `testing-framework` `testing-tools` `ui-testing` `agentic-testing` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-07-22 |
 | 📦 **Latest release** | [@e2e-dev/core@0.26.1](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/core%400.26.1) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 178.0 MB |
+| 💾 **Size** | 176.5 MB |
 | 🌐 **Website** | https://e2e.com |
 
 ## 📦 Recent releases
 
 ### [@e2e-dev/core@0.26.1](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/core%400.26.1)
-<sub>2026-12-02 · 22d ago</sub>
+<sub>2026-12-02 · 23d ago</sub>
 
 > **Patch Changes**
 > - [#2471](https://github.com/e2e-inc/e2e/pull/2471) [`e914d16`](https://github.com/e2e-inc/e2e/commit/e914d164b5af003848d5db232711f2fa002291ba) Thanks [@michal-e2e](https://github.com/michal-e2e)! - Replay now fills a `unique()` parameter from the correct path even when the path contains pipes, closing braces, or line breaks. Steps whose marked paths contain `|` or `}}`, or end in `}`, get a new cache key. Run once in `read-write` mode to record them again. Until then, `--strict-cache` runs those steps live.
@@ -45,26 +45,26 @@
 > - [#2563](https://github.com/e2e-inc/e2e/pull/2563) [`d1860bf`](https://github.com/e2e-inc/e2e/commit/d1860bf6098e38fbdd5c6416593d03fabef30497) Thanks [@okwasniewski](https://github.com/okwasniewski)! - A test whose timeout arrives while a step waits on the app, a `waitFor` for example, is reported as `timed-out` with the step cancelled. The engine call under the step ends at the test deadline too, and when it ended a moment ahead of the timeout the test was reported as `failed` with `operation timed out` instead. A `beforeAll` or `afterEach` hook and a fixture teardown report their own timeout the same way.
 
 ### [@e2e-dev/limrun@0.2.9](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/limrun%400.2.9)
-<sub>2026-12-02 · 22d ago</sub>
+<sub>2026-12-02 · 23d ago</sub>
 
 > **Patch Changes**
 > - [#2576](https://github.com/e2e-inc/e2e/pull/2576) [`990e0dc`](https://github.com/e2e-inc/e2e/commit/990e0dc38eadd20d3015d58b57b48c87eab7ede9) Thanks [@okwasniewski](https://github.com/okwasniewski)! - Bump agent-device, `@agent-device/revyl`, and `@agent-device/testmu` to 0.21.45. `@e2e-dev/e2b`, `@e2e-dev/limrun`, `@e2e-dev/revyl`, and `@e2e-dev/testmu` match their agent-device to the engine's, so they now need `@e2e-dev/mobile` 0.13.1 or newer, the first release that runs 0.21.45.
 
 ### [@e2e-dev/e2b@0.0.5](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/e2b%400.0.5)
-<sub>2026-12-02 · 22d ago</sub>
+<sub>2026-12-02 · 23d ago</sub>
 
 > **Patch Changes**
 > - [#2576](https://github.com/e2e-inc/e2e/pull/2576) [`990e0dc`](https://github.com/e2e-inc/e2e/commit/990e0dc38eadd20d3015d58b57b48c87eab7ede9) Thanks [@okwasniewski](https://github.com/okwasniewski)! - Bump agent-device, `@agent-device/revyl`, and `@agent-device/testmu` to 0.21.45. `@e2e-dev/e2b`, `@e2e-dev/limrun`, `@e2e-dev/revyl`, and `@e2e-dev/testmu` match their agent-device to the engine's, so they now need `@e2e-dev/mobile` 0.13.1 or newer, the first release that runs 0.21.45.
 
 ### [@e2e-dev/mobile@0.13.1](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/mobile%400.13.1)
-<sub>2026-12-02 · 22d ago</sub>
+<sub>2026-12-02 · 23d ago</sub>
 
 > **Patch Changes**
 > - [#2576](https://github.com/e2e-inc/e2e/pull/2576) [`990e0dc`](https://github.com/e2e-inc/e2e/commit/990e0dc38eadd20d3015d58b57b48c87eab7ede9) Thanks [@okwasniewski](https://github.com/okwasniewski)! - Bump agent-device, `@agent-device/revyl`, and `@agent-device/testmu` to 0.21.45. `@e2e-dev/e2b`, `@e2e-dev/limrun`, `@e2e-dev/revyl`, and `@e2e-dev/testmu` match their agent-device to the engine's, so they now need `@e2e-dev/mobile` 0.13.1 or newer, the first release that runs 0.21.45.
 > - [#2560](https://github.com/e2e-inc/e2e/pull/2560) [`a071cfe`](https://github.com/e2e-inc/e2e/commit/a071cfe91816486021083d34a173f517a007c558) Thanks [@okwasniewski](https://github.com/okwasniewski)! - A device provider whose `acquire` or `release` throws a `ConfigurationError` now fails the run with that error's code (for example `INVALID_CONFIG`, exit code 2) instead of `ENGINE_FAILURE` (exit code 3). The message still names the provider.
 
 ### [@e2e-dev/testmu@0.0.9](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/testmu%400.0.9)
-<sub>2026-12-02 · 22d ago</sub>
+<sub>2026-12-02 · 23d ago</sub>
 
 > **Patch Changes**
 > - [#2576](https://github.com/e2e-inc/e2e/pull/2576) [`990e0dc`](https://github.com/e2e-inc/e2e/commit/990e0dc38eadd20d3015d58b57b48c87eab7ede9) Thanks [@okwasniewski](https://github.com/okwasniewski)! - Bump agent-device, `@agent-device/revyl`, and `@agent-device/testmu` to 0.21.45. `@e2e-dev/e2b`, `@e2e-dev/limrun`, `@e2e-dev/revyl`, and `@e2e-dev/testmu` match their agent-device to the engine's, so they now need `@e2e-dev/mobile` 0.13.1 or newer, the first release that runs 0.21.45.
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [perf(core): mark repeat swipes during cached scroll searches (#4240)](https://github.com/e2e-inc/e2e/commit/8a8edd53d9cba428e384412d3219d12b25a23cac) | okwasniewski |
-| 2026-12-25 | [refactor: remove dead internal code, stale fixtures, and duplicates (…](https://github.com/e2e-inc/e2e/commit/638fd4bf132a68064b7599c6fa005f8973c7a1ca) | okwasniewski |
-| 2026-12-25 | [ci: run Firefox and WebKit tests and testbed in spec workflow (#4286)](https://github.com/e2e-inc/e2e/commit/dccf205a27a3dc386d23e9990d1cfea9365697a8) | okwasniewski |
-| 2026-12-25 | [fix(core): name the broken rule in an invalid hand-edited recording (…](https://github.com/e2e-inc/e2e/commit/624f7811165b56254ff7ad6adbc9cfa07999b0b0) | okwasniewski |
-| 2026-12-25 | [feat(telemetry): add browser, error kind, and CI project_id reporting…](https://github.com/e2e-inc/e2e/commit/4b3677c5a76511b22ca4576a4c86ee8923163af8) | okwasniewski |
-| 2026-12-25 | [fix(web): update e2e-browser to v0.5.8 and isolate WebKit locators (#…](https://github.com/e2e-inc/e2e/commit/93d1acae87e0dc86b0713a7c91380fb0266c8cc1) | okwasniewski |
-| 2026-12-25 | [refactor(dom): remove dead Playwright-era exports and helpers (#4279)](https://github.com/e2e-inc/e2e/commit/cceb6841df6978898fa2c6e0c97cb57768d33556) | okwasniewski |
-| 2026-12-25 | [fix(mobile): show conflicting agent-device versions in doctor (#3367)](https://github.com/e2e-inc/e2e/commit/d51bd16ba67b52caa273f5a12575fc6e21432d94) | michal-e2e |
-| 2026-12-25 | [fix(core,decision): honor assert vision false over executor default (…](https://github.com/e2e-inc/e2e/commit/77760224594f50ac9abcfe428f4bdd2ff951813e) | Unmesh100 |
-| 2026-12-25 | [refactor(web): remove dead CDP page, network, and mouse members (#4277)](https://github.com/e2e-inc/e2e/commit/54e53fdb509451f13f61076750203d8b8b66e744) | okwasniewski |
+| 2026-12-26 | [fix(core): keep billed usage on invalid judgment outputs (#4284)](https://github.com/e2e-inc/e2e/commit/9e9079935f3a5ad91b3570b93bda858c958125c1) | okwasniewski |
+| 2026-12-26 | [fix(mobile): block taps covered by the iOS keyboard and dock (#3350)](https://github.com/e2e-inc/e2e/commit/8929d40a49455ed243f4bd7b99525f4a4a3b1682) | okwasniewski |
+| 2026-12-26 | [ci: speed up spec, benchmark, and mobile workflows (#4281)](https://github.com/e2e-inc/e2e/commit/cb6cb051dde02c7790462e76f4995e1fae578ad5) | okwasniewski |
+| 2026-12-26 | [perf(core): settle replay when the keyboard stays hidden (#4230)](https://github.com/e2e-inc/e2e/commit/059fa24d3e0a5aaf0f5e79c4a499b3d8dd50cbf1) | okwasniewski |
+| 2026-12-26 | [feat(mobile): add native Rust mobile-experimental engine (OSK-23) (#4…](https://github.com/e2e-inc/e2e/commit/7544198e0ed4e180fe2d71d16f683b2d973070e1) | okwasniewski |
+| 2026-12-26 | [fix(dom): read a nested element's own text when it lists itself in ar…](https://github.com/e2e-inc/e2e/commit/3268ced6ba1e41fa039edadf14e1d8b61dbc32b4) | kdy1 |
+| 2026-12-26 | [fix(web): center a fixed target that a transformed smooth-scrolling p…](https://github.com/e2e-inc/e2e/commit/39cb3c320dae0a38ae038fd79fd4f8dfa1f2e6a5) | kdy1 |
+| 2026-12-26 | [fix(web): press once when the page disables a Chromium button in its …](https://github.com/e2e-inc/e2e/commit/8c3a9869a013d7d3d5ea89006eb128b1ec409d71) | kdy1 |
+| 2026-12-26 | [fix(dom): keep the option text of a select inside a label in toHaveTe…](https://github.com/e2e-inc/e2e/commit/7628b7cf4302a07a698fe7efb2d5def14e568fb7) | kdy1 |
+| 2026-12-26 | [fix(web): fill a contenteditable editor that focuses a block inside i…](https://github.com/e2e-inc/e2e/commit/4ff82d198784789e383792b6cb88bafd8788bac7) | kdy1 |
 
 [See all commits ↗](https://github.com/e2e-inc/e2e/commits)
 

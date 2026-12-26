@@ -23,20 +23,31 @@
 | ⭐ **Stars** | 6.1k |
 | 🍴 **Forks** | 254 |
 | 🐞 **Open issues + PRs** | [26](https://github.com/jacklandrin/OnlySwitch/issues) |
-| 💻 **Languages** | Swift 83% · HTML 13% · JavaScript 3% |
+| 💻 **Languages** | Swift 81% · HTML 14% · JavaScript 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `macos` `swiftui` `statusbar` `menubar-app` `notch` `audioplayer` `dark-mode` `pomodoro-timer` `shortcuts` `composable-architecture` `stagemanager` `widgetkit` `widgets` `ai` `ai-agents` `remote-control` `systemmonitor` `claude-code` `codex` `screenshot` |
 | 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2021-11-30 |
-| 📦 **Latest release** | [release_3.9.2](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.2) — 2026-12-19 |
+| 📦 **Latest release** | [release_3.10.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 66.3 MB |
+| 💾 **Size** | 69.6 MB |
 | 🌐 **Website** | https://onlyswitch.click/ |
 
 ## 📦 Recent releases
 
+### [release_3.10.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.0)
+<sub>2026-12-25 · today</sub>
+
+> OnlySwitch 3.10.0 introduces Skywalk and adds new ways to find settings, monitor your Mac, and use your menu bar.
+> - **Skywalk (macOS 26 or later)** lets you ask about the screen by voice or text and get step-by-step guidance. Enable actions to run or resume tasks across apps. Risky steps ask for confirmation, and you approve anything Skywalk saves to memory.
+> - **Settings search** finds settings from the sidebar and jumps to the matching page.
+> - **System Monitor** shows charge, charging status, and estimated time remaining on Macs with a built-in battery.
+> - **A second menu bar row (macOS 15 or later)** gives hidden menu bar icons a separate row.
+> - **Sound Wave** visualizes Apple Music and Spotify playback, with a Dock visualization on macOS 26 or later.
+> …
+
 ### [release_3.9.2](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.2)
-<sub>2026-12-19 · 5d ago</sub>
+<sub>2026-12-19 · 6d ago</sub>
 
 > OnlySwitch 3.9.2 fixes Screen Test and Stream Deck controls and adds more ways to use OnlySwitch Remote.
 > - Screen Test now opens only once, even if you start it repeatedly. You can also end a running test from Remote.
@@ -45,7 +56,7 @@
 > Requires macOS 14 or later on Apple silicon or Intel. Remote interface changes require the corresponding companion app update.
 
 ### [release_3.9.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.1)
-<sub>2026-12-12 · 12d ago</sub>
+<sub>2026-12-12 · 13d ago</sub>
 
 > OnlySwitch 3.9.1 improves status updates and the Customize experience for the companion Remote app.
 > - Keep Customize control status fresh when switching pages or changing layouts.
@@ -54,7 +65,7 @@
 > Requires macOS 14 or later. Supports Apple Silicon and Intel Macs. Remote app UI improvements require the corresponding companion app update.
 
 ### [release_3.9.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.0)
-<sub>2026-12-10 · 14d ago</sub>
+<sub>2026-12-10 · 15d ago</sub>
 
 > OnlySwitch 3.9.0 introduces a customizable Control Center-style OnlyControl dashboard and improves everyday controls.
 > - Add, reorder, and resize OnlyControl modules for switches, media, Sound Mixer, brightness, system stats, and AI usage, with improved content fitting.
@@ -72,31 +83,20 @@
 > - Steadier software dimming. Reduced brightness on displays using software dimming no longer flashes back to full brightness when you switch Spaces or enter and leave full-screen apps. (#240)
 > Requires macOS 14.0 or later. Supports Apple Silicon and Intel Macs.
 
-### [release_3.8.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.8.0)
-<sub>2026-12-06 · 18d ago</sub>
-
-> New features
-> - Stream Deck integration. Toggle Keep Awake, Dark Mode, and Hide Desktop Icons from your Stream Deck. Each key shows the current state, including changes made from the OnlySwitch menu bar or macOS. Requires Stream Deck 7.1 or later and the separately installed OnlySwitch plugin.
-> - Clearer widget states. Built-in and Evolution widgets now show whether each switch is on or off.
-> - Auto-close for Screenshots & Record. Enable this option from the tab’s menu to dismiss the window when you click outside it or successfully copy or open a screenshot. The window stays open by default.
-> - OnlyRemote trackpad support. Use your iPhone or iPad to move the pointer, click, drag, scroll, and perform multi-finger gestures on your Mac. Requires a compatible version of OnlyRemote and Accessibility permission for OnlySwitch.
-> Improvements and fixes
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [feat: let Skywalk ask again when a spoken confirmation is unclear](https://github.com/jacklandrin/OnlySwitch/commit/66cb29c36ab46ecde89f3f8926f959c65dddc339) | jacklandrin |
-| 2026-12-25 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/e6e2f0599248153236d85782b248548469bd4876) | jacklandrin |
-| 2026-12-25 | [feat: confirm Skywalk steps by voice and finish erasing with small mo…](https://github.com/jacklandrin/OnlySwitch/commit/2d405790b57012f826a8b28cb45bc5a19aa4eb15) | jacklandrin |
-| 2026-12-25 | [fix: read Tailscale's status when launched outside a terminal](https://github.com/jacklandrin/OnlySwitch/commit/65aeb892bc74b67e08e6a0633bab5d0eb05c7339) | jacklandrin |
-| 2026-12-25 | [fix: let Skywalk erase under Freeform's open tool popover](https://github.com/jacklandrin/OnlySwitch/commit/a75a0a66456ad907617532fea3baad6eef976ea7) | jacklandrin |
-| 2026-12-25 | [fix: keep small models from going in circles with Skywalk's eraser](https://github.com/jacklandrin/OnlySwitch/commit/4ab9c465681dc4ffa762a5d06e2c81376347c4ca) | jacklandrin |
-| 2026-12-24 | [fix: stop crashing on Apple Music covers](https://github.com/jacklandrin/OnlySwitch/commit/7627fd618a977624552113bc5f0924604366bb41) | jacklandrin |
-| 2026-12-24 | [fix: let local models draw with Skywalk](https://github.com/jacklandrin/OnlySwitch/commit/bc9585582922d91a1f294da7b209d83904ac976e) | jacklandrin |
-| 2026-12-24 | [fix: keep Skywalk runs going when the model is busy and name used-up …](https://github.com/jacklandrin/OnlySwitch/commit/19d649277df7d58053df520b4551065f1b2d1876) | jacklandrin |
-| 2026-12-24 | [feat: let Skywalk erase after a confirmation and see the desktop pet](https://github.com/jacklandrin/OnlySwitch/commit/248b7e9a895d1c0c0d6b13fffff8189ab8edf3fa) | jacklandrin |
+| 2026-12-25 | [fix: refresh settings pages as soon as a value changes](https://github.com/jacklandrin/OnlySwitch/commit/4d0efe22a4b4671be7012322f4f83ef39c5629f2) | jacklandrin |
+| 2026-12-25 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/efdf201ea42f0a43101fffe7b8f8fb92dfe674fd) | jacklandrin |
+| 2026-12-25 | [bump versions](https://github.com/jacklandrin/OnlySwitch/commit/079a7d4e872d45ae48efdc4d5fdd3d7ea259e20b) | jacklandrin |
+| 2026-12-25 | [docs: cover Skywalk and other recent features in the READMEs](https://github.com/jacklandrin/OnlySwitch/commit/21a63c85f8dc557d2b06eccf17a0b3d0528218da) | jacklandrin |
+| 2026-12-25 | [Publish OnlySwitch 3.10.0 launch campaign](https://github.com/jacklandrin/OnlySwitch/commit/184a02b017acfb7b9315f07bdcf015048c97b07b) | jacklandrin |
+| 2026-12-25 | [feat: let Skywalk remember what the user tells it to](https://github.com/jacklandrin/OnlySwitch/commit/b91cc20c263040220302a4dca4583fbfa1650dca) | jacklandrin |
+| 2026-12-25 | [feat: search settings from the Settings sidebar](https://github.com/jacklandrin/OnlySwitch/commit/1a25b0a564cf5023dbd7b585c5a2d7d0aee35009) | jacklandrin |
+| 2026-12-25 | [feat: talk to Skywalk on the Mac through OnlyRemote](https://github.com/jacklandrin/OnlySwitch/commit/2e5473108cf5ba37f9e562bcbe06e6e08aad041f) | jacklandrin |
+| 2026-12-25 | [feat: let Skywalk take up its last run](https://github.com/jacklandrin/OnlySwitch/commit/821c6d6d4fbb06db50e4b3cc453909b7f5d4add5) | jacklandrin |
+| 2026-12-25 | [feat: let Skywalk submit a field, as Return does](https://github.com/jacklandrin/OnlySwitch/commit/4b8ebadfe7c6a12e5b8adae1148ff4f4a2bccd4a) | jacklandrin |
 
 [See all commits ↗](https://github.com/jacklandrin/OnlySwitch/commits)
 

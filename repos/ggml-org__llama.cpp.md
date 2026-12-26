@@ -20,70 +20,70 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 140.7k |
-| 🍴 **Forks** | 27.8k |
-| 🐞 **Open issues + PRs** | [3.4k](https://github.com/ggml-org/llama.cpp/issues) |
+| ⭐ **Stars** | 140.8k |
+| 🍴 **Forks** | 27.9k |
+| 🐞 **Open issues + PRs** | [3.5k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 18% · Python 7% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13710](https://github.com/ggml-org/llama.cpp/releases/tag/b13710) — 2026-12-25 |
+| 📦 **Latest release** | [b13721](https://github.com/ggml-org/llama.cpp/releases/tag/b13721) — 2026-12-26 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 550.7 MB |
+| 💾 **Size** | 551.4 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13710](https://github.com/ggml-org/llama.cpp/releases/tag/b13710) _(pre-release)_
-<sub>2026-12-25 · today</sub>
+### [b13721](https://github.com/ggml-org/llama.cpp/releases/tag/b13721) _(pre-release)_
+<sub>2026-12-26 · today</sub>
 
 > <details open>
-> opencl : add CONV_3D GMEM bin kernel (#32269)
+> sycl: enable XMX ESIMD kernels on Panther Lake and Wildcat Lake (#35073)
 > </details>
 > **Website:**
 > - <https://llama.app>
 > **Attestations:**
 > …
 
-### [b13709](https://github.com/ggml-org/llama.cpp/releases/tag/b13709) _(pre-release)_
-<sub>2026-12-25 · today</sub>
+### [b13718](https://github.com/ggml-org/llama.cpp/releases/tag/b13718) _(pre-release)_
+<sub>2026-12-26 · today</sub>
 
 > <details open>
-> sycl: fix local memory size in SOFT_MAX (#35708)
+> sycl: Add kv_rows support for GGML_OP_FLASH_ATTN_EXT on SYCL (#33487)
 > </details>
 > **Website:**
 > - <https://llama.app>
 > **Attestations:**
 > …
 
-### [b13708](https://github.com/ggml-org/llama.cpp/releases/tag/b13708) _(pre-release)_
-<sub>2026-12-25 · today</sub>
+### [b13717](https://github.com/ggml-org/llama.cpp/releases/tag/b13717) _(pre-release)_
+<sub>2026-12-26 · today</sub>
 
 > <details open>
-> sycl: F16-KV and re-tiled Q8_0 decode arms for fattn-dpas on Xe2 (#32486)
+> sycl: XMX enablement 4/4 - Dense enablement for on-line dequant (#32750)
+> Co-authored-by: cwriter <cwriter@localhost>
+> Co-authored-by: Titaniumtown <titaniumtown@proton.me>
+> </details>
+> **Website:**
+> …
+
+### [b13716](https://github.com/ggml-org/llama.cpp/releases/tag/b13716) _(pre-release)_
+<sub>2026-12-26 · today</sub>
+
+> <details open>
+> sycl: pack short rows into one work-group for contiguous CONCAT along dimension 0 (#35253)
 > </details>
 > **Website:**
 > - <https://llama.app>
 > **Attestations:**
 > …
 
-### [b13707](https://github.com/ggml-org/llama.cpp/releases/tag/b13707) _(pre-release)_
-<sub>2026-12-24 · today</sub>
+### [b13714](https://github.com/ggml-org/llama.cpp/releases/tag/b13714) _(pre-release)_
+<sub>2026-12-25 · today</sub>
 
 > <details open>
-> server : read videos with vllm-d3 in /v1/systemone (#35240)
-> * server : read videos with vllm-d3 in /v1/systemone
-> Assisted-by: Claude Opus 5.5
-> * mtmd : hard-code the vllm-d3 video limits, no new gguf metadata
-> ---------
-> …
-
-### [b13706](https://github.com/ggml-org/llama.cpp/releases/tag/b13706) _(pre-release)_
-<sub>2026-12-24 · today</sub>
-
-> <details open>
-> opencl: support q8_0 get rows (#32204)
+> opencl: optimization of Qwen4 prefill and narrow-batch matmuls on Adreno GPUs (#35464)
 > </details>
 > **Website:**
 > - <https://llama.app>
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [opencl : add CONV_3D GMEM bin kernel (#32269)](https://github.com/ggml-org/llama.cpp/commit/5090ef2882aa8c665218b633b840ef48afd186c0) | kurquhar |
-| 2026-12-25 | [sycl: fix local memory size in SOFT_MAX (#35708)](https://github.com/ggml-org/llama.cpp/commit/4d2408eae12dd2c937c6ee5d3325f2fcbcd9b009) | LyriC-spec |
-| 2026-12-25 | [sycl: F16-KV and re-tiled Q8_0 decode arms for fattn-dpas on Xe2 (#32…](https://github.com/ggml-org/llama.cpp/commit/237d04487aef89b40e1b564bda5843308ac71b48) | anantshri |
-| 2026-12-24 | [server : read videos with vllm-d3 in /v1/systemone (#35240)](https://github.com/ggml-org/llama.cpp/commit/6db905fd7330a1684474c418282effaf8f418a6a) | lllincoln |
-| 2026-12-24 | [opencl: support q8_0 get rows (#32204)](https://github.com/ggml-org/llama.cpp/commit/830f776cda5508e407b4fe307090337060b7b63e) | kurquhar |
-| 2026-12-24 | [opencl : add F32 POOL_2D support (#35763)](https://github.com/ggml-org/llama.cpp/commit/b3c478156041f545dc4f36a036e1a283ccac62b2) | huadeng408 |
-| 2026-12-24 | [ggml-cpu : use fused multiply-add in q4_K_q8_K NEON i8mm path to matc…](https://github.com/ggml-org/llama.cpp/commit/0fd7adf8e96a15903f4d77e452b23c9eddfe1151) | nikhilfujitsu |
-| 2026-12-24 | [ggml-cpu(riscv): use explicit RMM rounding in quantize_row_q8_0 and q…](https://github.com/ggml-org/llama.cpp/commit/307b5013a193e311a028ddb043454fdd5a7e6590) | carlosqwqqwq |
-| 2026-12-24 | [Build: add Haiku support (#33168)](https://github.com/ggml-org/llama.cpp/commit/9c6a37dab2ee86d34a054ec69a984fc26c108d56) | linuxid10t |
-| 2026-12-24 | [mtmd: phonon - space Japanese text, split long text on CJK, Devanagar…](https://github.com/ggml-org/llama.cpp/commit/8d72c26b8e9099e8e009ca94dad708e149171c0a) | davencyw |
+| 2026-12-26 | [sycl: enable XMX ESIMD kernels on Panther Lake and Wildcat Lake (#35073)](https://github.com/ggml-org/llama.cpp/commit/9835ebd03ce75497e8c6ab04397d1ef4a5c47ebe) | Zaire404 |
+| 2026-12-26 | [sycl: remove the buffer reset hook (#35122)](https://github.com/ggml-org/llama.cpp/commit/c0d851d55b9342d1901bf65512dc97f1d2494f7c) | NickM-27 |
+| 2026-12-26 | [sycl: wrap the sequence index in the FA mask scan for shared masks (#…](https://github.com/ggml-org/llama.cpp/commit/525dba5653262812d0a607e9ef1d81a9c74a2fee) | saintorphan |
+| 2026-12-26 | [sycl: Add kv_rows support for GGML_OP_FLASH_ATTN_EXT on SYCL (#33487)](https://github.com/ggml-org/llama.cpp/commit/5595b906da7fe0e9b60bdfa70ad657db6ca9e230) | NickM-27 |
+| 2026-12-26 | [sycl: XMX enablement 4/4 - Dense enablement for on-line dequant (#32750)](https://github.com/ggml-org/llama.cpp/commit/e7f360d90a42e0fc26b1e0b539f67c044a0a7a71) | cwriter |
+| 2026-12-26 | [sycl: pack short rows into one work-group for contiguous CONCAT along…](https://github.com/ggml-org/llama.cpp/commit/b65472f408350f8c84be13c597ea9ef07df9ea6e) | oalterg |
+| 2026-12-25 | [opencl : add F32 POOL_1D support (#35878)](https://github.com/ggml-org/llama.cpp/commit/4e939933079d6188c2669a67558861374011fcf7) | huadeng408 |
+| 2026-12-25 | [opencl: optimization of Qwen4 prefill and narrow-batch matmuls on Adr…](https://github.com/ggml-org/llama.cpp/commit/26d4e0308aaf6f47f3e44d93fd4086f0692ee86a) | wanghqc |
+| 2026-12-25 | [vulkan: cast bfloat16_t to float in flash_attn_cm1.comp (#35710)](https://github.com/ggml-org/llama.cpp/commit/db5c03862e5d07b5e29f439287cf682f4a926af2) | MikeJinhua |
+| 2026-12-25 | [opencl : use subgroups for 128-wide max pooling (#35794)](https://github.com/ggml-org/llama.cpp/commit/0376b39f91ade6d482b3a863771cb18114c6fa9e) | huadeng408 |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

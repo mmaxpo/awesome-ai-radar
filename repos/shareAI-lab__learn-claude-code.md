@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.0k |
+| ⭐ **Stars** | 82.1k |
 | 🍴 **Forks** | 13.0k |
 | 🐞 **Open issues + PRs** | [133](https://github.com/shareAI-lab/learn-claude-code/issues) |
 | 💻 **Languages** | Python 70% · TypeScript 29% |

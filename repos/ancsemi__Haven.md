@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 1.3k |
 | 🍴 **Forks** | 138 |
-| 🐞 **Open issues + PRs** | [14](https://github.com/ancsemi/Haven/issues) |
+| 🐞 **Open issues + PRs** | [15](https://github.com/ancsemi/Haven/issues) |
 | 💻 **Languages** | JavaScript 82% · HTML 9% · CSS 8% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v4.33.0](https://github.com/ancsemi/Haven/releases/tag/v4.33.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v4.34.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.34.0-beta.2) — Haven 4.34.0-beta.2 _(pre-release)_
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > Early access build. It has everything in 4.34.0-beta.1, plus:
 > **Changed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.34.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.34.0-beta.1) — Haven 4.34.0-beta.1 _(pre-release)_
-<sub>2026-12-24 · yesterday</sub>
+<sub>2026-12-24 · 2d ago</sub>
 
 > Early access build. It has everything in 4.33.0, plus:
 > **Added**
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.33.0](https://github.com/ancsemi/Haven/releases/tag/v4.33.0) — Haven 4.33.0
-<sub>2026-12-24 · yesterday</sub>
+<sub>2026-12-24 · 2d ago</sub>
 
 > Updating is recommended for everyone: this release includes the security fixes from 4.32.1.
 > If you run bots: in DMs and group chats a bot now has to send its messages encrypted. A bot that still sends plain text there gets an error that says what to change. Bots in channels are not affected.
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.33.0-beta.4](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.4) — Haven 4.33.0-beta.4 _(pre-release)_
-<sub>2026-12-22 · 2d ago</sub>
+<sub>2026-12-22 · 3d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image. It has the same security fixes as 4.32.1, so please update.
 > Changes since 4.33.0-beta.3:
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.32.1](https://github.com/ancsemi/Haven/releases/tag/v4.32.1) — Haven 4.32.1
-<sub>2026-12-22 · 2d ago</sub>
+<sub>2026-12-22 · 3d ago</sub>
 
 > A security update for every Haven server. Please update when you can.
 > - A round of security fixes across the server, from a full review of the code: game scores, message handling, moderation, roles, sign-in, bots and profiles all got stricter checks.

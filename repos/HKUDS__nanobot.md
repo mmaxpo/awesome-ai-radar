@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 51.0k |
 | 🍴 **Forks** | 8.9k |
-| 🐞 **Open issues + PRs** | [620](https://github.com/HKUDS/nanobot/issues) |
-| 💻 **Languages** | Python 52% · TypeScript 44% |
+| 🐞 **Open issues + PRs** | [625](https://github.com/HKUDS/nanobot/issues) |
+| 💻 **Languages** | Python 54% · TypeScript 42% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-agents` `openclaw` `agent-framework` `chatbot` `chatops` `discord-bot` `llm-agents` `llms` `local-llm` `mcp` `model-context-protocol` `multi-agent` `openai-compatible` `personal-ai-assistant` `python` `self-hosted` `telegram-bot-ai-assistant` `webui` `workflow-automation` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-02-01 |
 | 📦 **Latest release** | [v0.5.1](https://github.com/HKUDS/nanobot/releases/tag/v0.5.1) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 157.0 MB |
+| 💾 **Size** | 158.6 MB |
 | 🌐 **Website** | https://nanobot.wiki |
 
 ## 📦 Recent releases
 
 ### [v0.5.1](https://github.com/HKUDS/nanobot/releases/tag/v0.5.1)
-<sub>2026-12-14 · 10d ago</sub>
+<sub>2026-12-14 · 11d ago</sub>
 
 > This patch reduces repeated work in long conversations and improves recovery when a connection drops.
 > - **Sessions and tools.** nanobot reuses stable prompt content between tool calls and writes less data at recovery checkpoints. The token counter now includes the `cl100k_base` vocabulary for offline use.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.0](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0) — v0.5.0: Brand New Day
-<sub>2026-12-07 · 17d ago</sub>
+<sub>2026-12-07 · 18d ago</sub>
 
 > *Meanwhile, in your workspace…*
 > Last night you left nanobot reviewing a patch and switched chats to plan a release. This morning the review is in. Open **Chats**: the reply is waiting, and neither conversation has moved. Pick up the thread.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [test(webui): measure search alignment after the dialog settles](https://github.com/HKUDS/nanobot/commit/6847c70b0e99da5f46742d0666df1f7e07fe936d) | Re-bin |
+| 2026-12-26 | [fix(webui): move focus to the selected prompt after message navigation](https://github.com/HKUDS/nanobot/commit/ab4a4dd3b3d9de14a00bec8e2e246cd5dd750c6e) | chengyongru |
+| 2026-12-26 | [test(webui): reuse the About pages for wordmark and row geometry checks](https://github.com/HKUDS/nanobot/commit/6f7d8d28bb26eb295215826b45c22d0723c558dd) | Re-bin |
+| 2026-12-26 | [test(webui): wait for the settings fixture before checking theme visi…](https://github.com/HKUDS/nanobot/commit/37e54f9eda5fbbcae68af6c3b77c8414f5aa5e31) | Re-bin |
+| 2026-12-26 | [fix(webui): prevent stale autosaves in untouched settings editors](https://github.com/HKUDS/nanobot/commit/b5bbd68e4786f1e4b43d06f97cb6a004733bff40) | chengyongru |
+| 2026-12-25 | [refactor(webui): separate application state and localize streaming up…](https://github.com/HKUDS/nanobot/commit/336bbab7cd523980757e066eae9d0fc6674c83f1) | chengyongru |
 | 2026-12-25 | [feat(webui): refine reading typography hierarchy, prose measure, and …](https://github.com/HKUDS/nanobot/commit/3ec4fff0c1708c7266233bc504dad4793fe6c43a) | chengyongru |
 | 2026-12-25 | [fix(webui): merge completed background subagent branches back into th…](https://github.com/HKUDS/nanobot/commit/46056356b19367c9d49ecd1658f0badd21d575ed) | chengyongru |
 | 2026-12-25 | [feat(webui): smoothly follow streaming replies after clicking Jump to…](https://github.com/HKUDS/nanobot/commit/68951c79901d6a3a3f71b02d15de1b5a7e7aedb9) | chengyongru |
 | 2026-12-25 | [fix(gateway): clean up WebUI requests when the listener exits before …](https://github.com/HKUDS/nanobot/commit/e415fedf92642ca7d6a2f9e62c478b125a6589fa) | chengyongru |
-| 2026-12-25 | [ fix(ci): include tests that import changed test helpers (#7598)](https://github.com/HKUDS/nanobot/commit/169f495956abb47dd4c5bf1d5b2b7f7489fca4c1) | chengyongru |
-| 2026-12-25 | [fix(providers): preserve transient server errors in Responses streams…](https://github.com/HKUDS/nanobot/commit/06721c282bcad1bc65379ce90fc2dcaecd95c912) | chengyongru |
-| 2026-12-25 | [fix(mcp): avoid registering tools from cancelled discovery (#7599)](https://github.com/HKUDS/nanobot/commit/70c21217ca439ccc1816eecff0f4375445b03748) | chengyongru |
-| 2026-12-25 | [Report Mattermost bot identification failures as failed starts (#7601)](https://github.com/HKUDS/nanobot/commit/462eefc4d7969fbbe1ab4918474d1f694cda18d2) | chengyongru |
-| 2026-12-25 | [fix(agent): keep tool results when later rounds reuse call IDs (#7594)](https://github.com/HKUDS/nanobot/commit/360db528cc8b7a34490ac9f7947fb5754ca61e4e) | chengyongru |
-| 2026-12-25 | [Mark incomplete subagent results when waiting synchronously (#7595)](https://github.com/HKUDS/nanobot/commit/b82259644f2f0d25a1e761954e7d36e88dc43d0f) | chengyongru |
 
 [See all commits ↗](https://github.com/HKUDS/nanobot/commits)
 

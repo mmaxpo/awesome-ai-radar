@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 50.6k |
-| 🍴 **Forks** | 5.4k |
+| 🍴 **Forks** | 5.5k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/anthropics/claude-plugins-official/issues) |
 | 💻 **Languages** | Python 62% · TypeScript 25% · JavaScript 9% · HTML 3% · Shell 1% |
 | 📜 **License** | Apache-2.0 |

@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 12.7k |
+| ⭐ **Stars** | 12.8k |
 | 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [202](https://github.com/ethanplusai/sellbird/issues) |
+| 🐞 **Open issues + PRs** | [203](https://github.com/ethanplusai/sellbird/issues) |
 | 💻 **Languages** | Python 87% · JavaScript 8% · CSS 3% · HTML 2% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai-agent` `autonomous-agent` `claude` `cold-email` `prospecting` `python` `sales-automation` `claude-code` `codex` `email-verification` `harvey` `lead-generation` `outreach` `sellbird` `sales-agent` `grok` `grok-bot` |

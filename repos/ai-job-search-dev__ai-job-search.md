@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 77.1k |
 | 🍴 **Forks** | 24.2k |
-| 🐞 **Open issues + PRs** | [16](https://github.com/ai-job-search-dev/ai-job-search/issues) |
+| 🐞 **Open issues + PRs** | [17](https://github.com/ai-job-search-dev/ai-job-search/issues) |
 | 💻 **Languages** | Python 99% · TeX 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `ai-agents` `career` `claude-code` `cover-letter` `cv` `interview-preparation` `job-application` `job-hunting` `job-search` `latex` `resume` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v2.4.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.4.0)
-<sub>2026-12-21 · 4d ago</sub>
+<sub>2026-12-21 · 5d ago</sub>
 
 > **What's Changed**
 > * fix(scrape): key a hit with no company field as an unnamed employer instead of crashing the batch by @Sujay1709 in https://github.com/ai-job-search-dev/ai-job-search/pull/943
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.3.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.3.0)
-<sub>2026-12-14 · 11d ago</sub>
+<sub>2026-12-14 · 12d ago</sub>
 
 > **What's Changed**
 > * fix(cv-template): keep CV bullets as text in the PDF text layer by @anatolykoptev in https://github.com/ai-job-search-dev/ai-job-search/pull/875
@@ -57,7 +57,7 @@
 > …
 
 ### [v2.2.1](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.1)
-<sub>2026-12-07 · 18d ago</sub>
+<sub>2026-12-07 · 19d ago</sub>
 
 > **What's Changed**
 > * fix(security-guards): refuse a fork-local negation that re-includes a required personal-data rule under another spelling by @MadsLorentzen in https://github.com/ai-job-search-dev/ai-job-search/pull/910
@@ -68,7 +68,7 @@
 > …
 
 ### [v2.2.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.0)
-<sub>2026-11-30 · 25d ago</sub>
+<sub>2026-11-30 · 26d ago</sub>
 
 > **What's Changed**
 > * feat(html-report): render the dashboard from a script instead of hand-written HTML by @loxator in https://github.com/ai-job-search-dev/ai-job-search/pull/796
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [fix(posting-guard): hide text with a zero-alpha colour (part of #785)…](https://github.com/ai-job-search-dev/ai-job-search/commit/af68201ba99f9f03270fa3778e11530cc55540d1) | rajultandi |
 | 2026-12-24 | [fix(posting-guard): catch zero-area clip and clip-path shapes (#785) …](https://github.com/ai-job-search-dev/ai-job-search/commit/3049ea6059fc3c38ec34eb3ea88e25643deffb11) | Tanmay9223 |
 | 2026-12-24 | [fix(posting-guard): hide text in its background's colour (part of #78…](https://github.com/ai-job-search-dev/ai-job-search/commit/be729516645fa83ad4f642dc170872789ccc5d4c) | rajultandi |
 | 2026-12-24 | [fix(posting-guard): hide content-visibility:hidden, filter:opacity(0)…](https://github.com/ai-job-search-dev/ai-job-search/commit/64facc92b78e540e4dc522cad3baadb41354cb26) | rajultandi |
@@ -102,7 +103,6 @@
 | 2026-12-22 | [fix(rank): carry prior_outcome into the apply output Step 5 reports f…](https://github.com/ai-job-search-dev/ai-job-search/commit/74093a1b1c531493f152f8860a33ed685448f473) | houzaifkhan |
 | 2026-12-21 | [ci(latex-smoke): move smoke tests into a Dockerfile (#968)](https://github.com/ai-job-search-dev/ai-job-search/commit/345600c408f22496b67f4f771fdddd55264fa800) | lucacome |
 | 2026-12-21 | [fix(posting-guard): treat a closed dialog as hidden content (#880)](https://github.com/ai-job-search-dev/ai-job-search/commit/79b841ccc8536904698ab07df3bc8fe370bb02ec) | ayobamiseun |
-| 2026-12-20 | [feat: add /story and a Stories discussion form so hired users can sha…](https://github.com/ai-job-search-dev/ai-job-search/commit/54c0e22350adba0f9a3638ebcc398650903d7258) | MadsLorentzen |
 
 [See all commits ↗](https://github.com/ai-job-search-dev/ai-job-search/commits)
 

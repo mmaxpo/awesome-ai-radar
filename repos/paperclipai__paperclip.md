@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.3k |
+| ⭐ **Stars** | 124.5k |
 | 🍴 **Forks** | 20.8k |
-| 🐞 **Open issues + PRs** | [6.9k](https://github.com/paperclipai/paperclip/issues) |
+| 🐞 **Open issues + PRs** | [7.0k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 93% · JavaScript 3% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0) — 2026-12-22 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0)
-<sub>2026-12-22 · 2d ago</sub>
+<sub>2026-12-22 · 3d ago</sub>
 
 > **Paperclip v2026.1221.0**
 > > Released: 2026-12-21
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0)
-<sub>2026-12-14 · 10d ago</sub>
+<sub>2026-12-14 · 11d ago</sub>
 
 > **Paperclip v2026.1214.0**
 > > Released: 2026-12-14
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · 22d ago</sub>
+<sub>2026-12-03 · 23d ago</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -69,7 +69,7 @@
 > …
 
 ### [v2026.1207.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1207.0)
-<sub>2026-12-08 · 17d ago</sub>
+<sub>2026-12-08 · 18d ago</sub>
 
 > **Paperclip v2026.1207.0**
 > > Released: 2026-12-07
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [fix(db): end quarantined standard-trust chats in migration 0582 (#27221)](https://github.com/paperclipai/paperclip/commit/6e6cfcfcb7b7b4749bfc0e450ace16ba6801ca08) | paperclipbugbot |
-| 2026-12-25 | [fix(server): read complete API JSON snapshots in Code Mode (#27219)](https://github.com/paperclipai/paperclip/commit/a09429e8eb2085061861b5162cc49b62f04528ad) | cryppadotta |
-| 2026-12-25 | [test(e2e): wait for onboarding chat history before checking transcrip…](https://github.com/paperclipai/paperclip/commit/11fe660392d57a79071ca6ec94d9907103c0dde9) | cryppadotta |
-| 2026-12-25 | [fix(runner): show how to preserve individual task lookup outcomes (#2…](https://github.com/paperclipai/paperclip/commit/78fe27f733e1589e2f87f66d3dc31685e55507d4) | cryppadotta |
-| 2026-12-25 | [fix(runner): show how to pass lists to Code Mode scripts (#27218)](https://github.com/paperclipai/paperclip/commit/855c89f4f4ec3821c157e00beb00ccdfab2e3851) | cryppadotta |
-| 2026-12-25 | [feat(sidebar): persist sidebar pins on the server so every client sho…](https://github.com/paperclipai/paperclip/commit/fc2ec345e0a8b29aa22fb7cd164a3e4bc60f1f6d) | devinfoley |
-| 2026-12-25 | [fix(server): do not start a second Sentry client when one is already …](https://github.com/paperclipai/paperclip/commit/e21eb1050f61a123a1b18dff84ddb6c47d130214) | paperclipbugbot |
-| 2026-12-25 | [fix(ui): stretch records kanban columns to fill viewport height (#27204)](https://github.com/paperclipai/paperclip/commit/e52ca0646bebcb6c32a51d5de4156b6759769039) | cryppadotta |
-| 2026-12-25 | [test(github): wait for inbound wakeup action settlement before supers…](https://github.com/paperclipai/paperclip/commit/657c3113b3dc80e6bf5ce8d66df318bbac2e5b38) | cryppadotta |
-| 2026-12-25 | [feat(trial,runner,ui): extend generic trial policy, AI proxy env alia…](https://github.com/paperclipai/paperclip/commit/df142a8d827257ecfe972c57b03a2ce57d24c5a6) | devinfoley |
+| 2026-12-26 | [build(deps): bump modal from 0.12.0 to 0.12.1 in /scripts/typecheck-s…](https://github.com/paperclipai/paperclip/commit/02addd8598d34401ba0189cb210de657222c7361) | dependabot[bot] |
+| 2026-12-26 | [build(deps): bump novita-sandbox from 2.1.6 to 2.1.7 in /scripts/type…](https://github.com/paperclipai/paperclip/commit/4ad168188726bc6c5c19c41881ba8e4fa14ee2ee) | dependabot[bot] |
+| 2026-12-26 | [chore(lockfile): refresh pnpm lockfiles (#27257)](https://github.com/paperclipai/paperclip/commit/e5a333da7ff8892436ef071cb2baab2ca7d65bc5) | paperclip-lockfile-bot[bot] |
+| 2026-12-26 | [fix(routines): block agent routine env mutations and enforce run assi…](https://github.com/paperclipai/paperclip/commit/7c7ff810525420bce45ced3405c4cc169fbb3fe3) | cryppadotta |
+| 2026-12-26 | [test(coordination): deflake the private-filtering coordination test (…](https://github.com/paperclipai/paperclip/commit/12c19ade538ed7dd8625bfe90aca8ef16c258413) | devinfoley |
+| 2026-12-26 | [fix(server): honor X-Forwarded-Host in privateHostnameGuard only for …](https://github.com/paperclipai/paperclip/commit/619250324eb762df4a508a1429c10d1b3998a089) | cryppadotta |
+| 2026-12-26 | [fix(plugins): block XML export functions, inheritance, partition atta…](https://github.com/paperclipai/paperclip/commit/133d4ad20ec6237206c1f24e6c86793b9f5ec220) | cryppadotta |
+| 2026-12-26 | [feat(ui): floating Liquid Glass mobile bottom nav (PAP-15014) (#27260)](https://github.com/paperclipai/paperclip/commit/121014cc932f1c2e358f698464b40cec854b9316) | cryppadotta |
+| 2026-12-26 | [feat(ui): enable compact single-line empty composer in chat view (#27…](https://github.com/paperclipai/paperclip/commit/cf1adf28c38c56c4ff7c3811a148635bfea17ab7) | cryppadotta |
+| 2026-12-26 | [build(deps): bump tar from 8.1.10 to 8.1.12 in /scripts/typecheck-san…](https://github.com/paperclipai/paperclip/commit/6c29d0bb2e5688f73b98d1355a652811ba55e926) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

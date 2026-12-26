@@ -23,20 +23,20 @@
 | ⭐ **Stars** | 61.8k |
 | 🍴 **Forks** | 8.1k |
 | 🐞 **Open issues + PRs** | [2.5k](https://github.com/multica-ai/multica/issues) |
-| 💻 **Languages** | Go 51% · TypeScript 40% · MDX 7% |
+| 💻 **Languages** | Go 50% · TypeScript 40% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-01-13 |
 | 📦 **Latest release** | [v0.17.4](https://github.com/multica-ai/multica/releases/tag/v0.17.4) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 528.4 MB |
+| 💾 **Size** | 524.9 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
 ### [v0.17.4](https://github.com/multica-ai/multica/releases/tag/v0.17.4)
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > **Changelog**
 > * 4c9a2c445fcbc8537a190534371cd55bdb2d22e2 MUL-12193 Mask credential name/value pairs in YAML and JSON (#13773) (@multica-team[bot], @forrestchang, and @ldnvnbl)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.17.3](https://github.com/multica-ai/multica/releases/tag/v0.17.3)
-<sub>2026-12-24 · yesterday</sub>
+<sub>2026-12-24 · 2d ago</sub>
 
 > **Changelog**
 > * e9faee601dfcf0cb8acfa8a8ce7d02ec1ed17217 Confirm Desktop quit and allow skipping idle prompts (MUL-12152) (#13721) (@multica-team[bot] and @forrestchang)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.17.2](https://github.com/multica-ai/multica/releases/tag/v0.17.2)
-<sub>2026-12-23 · 2d ago</sub>
+<sub>2026-12-23 · 3d ago</sub>
 
 > **Changelog**
 > * 41d9ea5c439bc66d59310b13bfcace3babc9fa9d MUL-11783: fix(appearance): restore themeable sidebar surface, layered Kbd overrides, and unread-dot sizing (#13401) (@multica-team[bot] and @forrestchang)
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.17.1](https://github.com/multica-ai/multica/releases/tag/v0.17.1)
-<sub>2026-12-21 · 4d ago</sub>
+<sub>2026-12-21 · 5d ago</sub>
 
 > **Changelog**
 > * 6850cd5f3631f0995785971c68b1a642610ec472 MUL-11156 Read documents alongside Chat and Issues and reply from enlarged images (#12706) (@multica-team[bot], @multica-staging[bot], and @forrestchang)
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.17.0](https://github.com/multica-ai/multica/releases/tag/v0.17.0)
-<sub>2026-12-18 · 7d ago</sub>
+<sub>2026-12-18 · 8d ago</sub>
 
 > **Changelog**
 > * 5d67cf187c288c126a9750cd08147e39d9afa325 Guide agent issue reads to use compact and field projections (#13069) (@shihuangzhuizhu)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [fix(redact): mask credentials in agent comments, question cards, run …](https://github.com/multica-ai/multica/commit/fb2b1298ac03a4ec92b30383f6ab9601812c7abe) | multica-team[bot] |
-| 2026-12-25 | [fix(views): align issue status icons and titles across number lengths…](https://github.com/multica-ai/multica/commit/417009050344ea1a4277a3dd7c1b4321da9294aa) | multica-team[bot] |
-| 2026-12-25 | [docs(billing): describe the Business trial as once per person (MUL-12…](https://github.com/multica-ai/multica/commit/581bcc913b5b8b8b37fb0dbce3cfaa3886eb5df4) | multica-team[bot] |
-| 2026-12-25 | [perf(inbox): coalesce the list refresh on new notifications (MUL-1228…](https://github.com/multica-ai/multica/commit/b32fb2d44b23858b34ab374971a7bcca2b1bd2f8) | multica-team[bot] |
-| 2026-12-25 | [feat(server): resolve the client address once and record the request …](https://github.com/multica-ai/multica/commit/355c669d79eed556a3ae1af29b139471ee5e5c74) | multica-team[bot] |
-| 2026-12-25 | [Keep unread Updates visible below long Needs me lists (MUL-12256) (#1…](https://github.com/multica-ai/multica/commit/20798ef04615a0f5a76aadc297d5e63cc1939773) | multica-team[bot] |
-| 2026-12-25 | [fix(editor): keep inline code from stretching prose lines (MUL-12288)…](https://github.com/multica-ai/multica/commit/d96b7fa8ddb300c807de74f0abf167dc3591dc3e) | multica-team[bot] |
-| 2026-12-25 | [fix(projects): stabilize split header clicks and resizing (MUL-12252)…](https://github.com/multica-ai/multica/commit/a7d84d7aa625a44edc85d44e7cdb27a2cdfd9838) | multica-team[bot] |
-| 2026-12-25 | [fix(ui): keep long dialog titles clear of the close button (MUL-12287…](https://github.com/multica-ai/multica/commit/5e5e0a16727a11765cefd9f301cb897a22d5c376) | multica-team[bot] |
-| 2026-12-25 | [chore(changelog): release 0.17.4 (MUL-12282) (#13858)](https://github.com/multica-ai/multica/commit/62f74502cde24882c5cced6ee8d96310112c1274) | multica-team[bot] |
+| 2026-12-26 | [fix(github): preserve merged PRs on webhook timestamp ties (#13178)](https://github.com/multica-ai/multica/commit/62f5ebd493922ad107841ee5450c149d7f3d009a) | chaneray |
+| 2026-12-26 | [MUL-12089: perf(comments): bound default comment list window and weig…](https://github.com/multica-ai/multica/commit/5090dcbb29f377c66c8c64ee3d8d3ed1a11f411f) | multica-team[bot] |
+| 2026-12-26 | [perf(daemon): check running tasks in one WebSocket request instead of…](https://github.com/multica-ai/multica/commit/1ff039024ad084dfeeccc0f2b68bd0fefef704e9) | multica-team[bot] |
+| 2026-12-26 | [docs: sync Preferences groups, squad wakeups, CLI flags, and WeCom no…](https://github.com/multica-ai/multica/commit/4ba109ea9d8ee7cc6fcc54a9cafb99a14ecf637a) | multica-team[bot] |
+| 2026-12-25 | [fix(settings): show loading and error states instead of false empty c…](https://github.com/multica-ai/multica/commit/8398936ae8ac2a9bde52dd9bb63392debbb6ec19) | multica-team[bot] |
+| 2026-12-25 | [feat(issues): search for parents and sub-issues beside the new issue …](https://github.com/multica-ai/multica/commit/131d176e8d3ccb1a61f99e3ba104686525974bfc) | multica-team[bot] |
+| 2026-12-25 | [fix(views): quiet routine markers so exceptions stand out in agents a…](https://github.com/multica-ai/multica/commit/a26d9995c3360daa62fe5f791f6c0cd58d64101b) | multica-team[bot] |
+| 2026-12-25 | [feat(projects): integrate Overview and Activity in-place in ProjectWo…](https://github.com/multica-ai/multica/commit/92bbe9af4178030410b54adc90b72a4e0e65497c) | multica-team[bot] |
+| 2026-12-25 | [feat(web): show desktop open prompt card on unconfirmed browsers (MUL…](https://github.com/multica-ai/multica/commit/25401a4db9110e8c11b95a1887d3789becfd8190) | multica-team[bot] |
+| 2026-12-25 | [fix(inbox): hide action label in compact notification rows to widen t…](https://github.com/multica-ai/multica/commit/022e2326739acaeb7b09ee33bd2183b21c4742d9) | multica-team[bot] |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

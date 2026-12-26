@@ -20,22 +20,32 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 129.6k |
-| 🍴 **Forks** | 16.8k |
+| ⭐ **Stars** | 129.8k |
+| 🍴 **Forks** | 16.9k |
 | 🐞 **Open issues + PRs** | [345](https://github.com/earendil-works/pi/issues) |
 | 💻 **Languages** | TypeScript 93% · Swift 2% · HTML 1% · C# 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2025-08-09 |
-| 📦 **Latest release** | [v1.11.0](https://github.com/earendil-works/pi/releases/tag/v1.11.0) — 2026-12-21 |
+| 📦 **Latest release** | [v1.12.0](https://github.com/earendil-works/pi/releases/tag/v1.12.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 227.5 MB |
+| 💾 **Size** | 237.3 MB |
 
 ## 📦 Recent releases
 
+### [v1.12.0](https://github.com/earendil-works/pi/releases/tag/v1.12.0)
+<sub>2026-12-25 · today</sub>
+
+> **Changed**
+> - Changed the Radius MCP install description
+> - Changed the Google AI Ultra plan's expired sign-in and sign-in errors to say "Please sign in again" instead of "Run /login to sign in again"
+> **Fixed**
+> - Fixed a moderate ReDoS in version range parsing by updating `semver` to 7.8.6 ([GHSA-rfgr-cjwv-66j6](https://github.com/advisories/GHSA-rfgr-cjwv-66j6))
+> - Fixed the `bash` tool's timeout message for a shell that had already exited counting the shell's run time from after the setup that follows `spawn()` instead of from when `spawn()` returned, so slow setup made a shell that ran `sleep 0.2` report "exited with code 3 after 0 seconds" ([#11613](https://github.com/earendil-works/pi/issues/11613))
+
 ### [v1.11.0](https://github.com/earendil-works/pi/releases/tag/v1.11.0)
-<sub>2026-12-21 · 3d ago</sub>
+<sub>2026-12-21 · 4d ago</sub>
 
 > **New Features**
 > - **Decision and image models in `models.json`**: declare them with `"type": "classifier"` or `"type": "image"` on any provider, and adjust built-in ones with `classifierModelOverrides` and `imageModelOverrides`. See [Declare decision and image models](https://github.com/earendil-works/pi/blob/v1.11.0/packages/coding-agent/docs/models.md#declare-decision-and-image-models) and [Use decision models](https://github.com/earendil-works/pi/blob/v1.11.0/packages/coding-agent/docs/models.md#use-decision-models).
@@ -46,7 +56,7 @@
 > …
 
 ### [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0)
-<sub>2026-12-11 · 13d ago</sub>
+<sub>2026-12-11 · 14d ago</sub>
 
 > **New Features**
 > - **GPT-6.3 Astra**: available on the `openai` and `openai-codex` providers. See [Providers](https://github.com/earendil-works/pi/blob/v1.10.0/packages/coding-agent/docs/providers.md).
@@ -57,7 +67,7 @@
 > …
 
 ### [v1.9.1](https://github.com/earendil-works/pi/releases/tag/v1.9.1)
-<sub>2026-12-10 · 14d ago</sub>
+<sub>2026-12-10 · 15d ago</sub>
 
 > **New Features**
 > - Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more [here](https://earendil.com/posts/radius/).
@@ -68,7 +78,7 @@
 > …
 
 ### [v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0)
-<sub>2026-12-09 · 15d ago</sub>
+<sub>2026-12-09 · 16d ago</sub>
 
 > **New Features**
 > - **Google AI Ultra plan sign-in**: `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See [Google AI Ultra plan](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan).
@@ -78,31 +88,20 @@
 > - Added Google AI Ultra plan sign-in: `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See [subscriptions.md](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan) ([#12614](https://github.com/earendil-works/pi/pull/12614))
 > …
 
-### [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0)
-<sub>2026-12-03 · 21d ago</sub>
-
-> **New Features**
-> - **[MCP 2026-07-28](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#protocol-versions):** Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `"protocol": "2026-07-28"` is set.
-> - **[mcp.json schema](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#configure-servers):** Add `"$schema": "https://pi.dev/schemas/mcp.schema.json"` to `mcp.json` for editor validation and completion.
-> - **[Unloaded llama.cpp models in `/model`](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/llama-cpp.md):** When the router autoloads models, `/model` lists models from the Hugging Face cache and `--models-dir`, not only presets.
-> - **[OpenRouter `/images` models](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/codemode.md#generate-images):** Codemode image generation supports OpenRouter image models that are served only on `POST /images`.
-> - **[`pi.appendUsage()`](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/extensions.md#piappendusagerecord):** Extensions can record model usage that the session's messages do not carry, such as a subagent's; the footer's cost and session stats count it.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [fix(pi-roam): the transcript keeps its end when WebKit puts back a po…](https://github.com/earendil-works/pi/commit/b0f6168147972926192fbf500d320666c042328c) | mitsuhiko |
-| 2026-12-25 | [fix(pi-roam): the figures' messages test says the session's cost](https://github.com/earendil-works/pi/commit/af101c22c96c41e673428eeed7bb6e101bf0c227) | mitsuhiko |
-| 2026-12-25 | [feat(pi-roam): the composer's cost is the session's, subagents includ…](https://github.com/earendil-works/pi/commit/51d8c1cc136602a6367d6e378a53d70a8c5cab5a) | mitsuhiko |
-| 2026-12-25 | [feat(durable): give programs up to 1 MiB of bash output](https://github.com/earendil-works/pi/commit/8e9c39d9de21c9747e45179a88910686451dd0e9) | mitsuhiko |
-| 2026-12-25 | [fix(roam): pass git review timeout in seconds, not milliseconds](https://github.com/earendil-works/pi/commit/0f7525ae679119d8ba19d2ccb91bb46e2cb4e275) | mitsuhiko |
-| 2026-12-25 | [fix(pi-roam): bump elanor-react to 0.3.3 (#13667)](https://github.com/earendil-works/pi/commit/d9d73d7184490a9048d9e6ad14c549c4c7bc9be0) | rwachtler |
-| 2026-12-25 | [fix(pi-roam): Back puts a transcript standing on its end at its new end](https://github.com/earendil-works/pi/commit/cd9c7cd4bcb93a318d99a7d6e2ccc9cea3aac6c7) | mitsuhiko |
-| 2026-12-25 | [fix(pi-roam): a layout's clamp of the transcript's position doesn't l…](https://github.com/earendil-works/pi/commit/0b0535f99b73449a03e86ea8476d157d6fe1149a) | mitsuhiko |
-| 2026-12-25 | [fix(ci): previews find the CI run's packages when it uploads more tha…](https://github.com/earendil-works/pi/commit/1bcdb950505f964c114d7a682b1b390e1d38ddae) | badlogic |
-| 2026-12-25 | [docs(pi-roam): an app gets on Home only by a tile, with a recipe; pro…](https://github.com/earendil-works/pi/commit/55314cefd9aca034a219fe19d35a6cc7ca984d2d) | badlogic |
+| 2026-12-26 | [docs(pi-roam): an apply loads the new page code by itself, nobody rel…](https://github.com/earendil-works/pi/commit/32ce1851c8520a089e300bfad3570d29b02f0fe4) | badlogic |
+| 2026-12-26 | [feat(pi-roam): a widget fills its pane, without the bar of versions](https://github.com/earendil-works/pi/commit/99807607b652a36197568751315ed14405b5c9d4) | badlogic |
+| 2026-12-26 | [feat(pi-roam): a machine's port forwards are people's to see and clos…](https://github.com/earendil-works/pi/commit/09062d6db9f4ba47febe4885626e47c4ee970a6a) | badlogic |
+| 2026-12-26 | [feat(pi-roam): Port forward tools hold only the agents' switches; a m…](https://github.com/earendil-works/pi/commit/0899ff70521d902e5a9915ff2dfd1aeaa12b9d1c) | badlogic |
+| 2026-12-26 | [feat(pi-roam): a tool whose name its set has, or named by its verb al…](https://github.com/earendil-works/pi/commit/84b488e7f260173b2e6678a556642b27e8ef410c) | badlogic |
+| 2026-12-26 | [feat(pi-roam): every tool set is named as one, its make says it makes…](https://github.com/earendil-works/pi/commit/86c399e04aa972c16193549674edd3830a7e25f4) | badlogic |
+| 2026-12-26 | [docs(pi-roam): an agent's tools come from a set: the rule, a recipe w…](https://github.com/earendil-works/pi/commit/cf5bf3b9ed2209732cc17a057b8325682a22aa5a) | badlogic |
+| 2026-12-26 | [feat(pi-roam): "Agents in here can change this", in every tool set an…](https://github.com/earendil-works/pi/commit/9280f69becdcf8ddf036bb58796d53a034db08fe) | badlogic |
+| 2026-12-26 | [feat(pi-roam): where a tool set is missing, its own make, config and …](https://github.com/earendil-works/pi/commit/a0cba069c4dd9dc13e30197b1f27d7d2ebd781b9) | badlogic |
+| 2026-12-26 | [feat(pi-roam): the agents' session, project, instructions and MCP ser…](https://github.com/earendil-works/pi/commit/84c2e9fee50dd836ec2c39256fb4fe9bd343d01b) | badlogic |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 110.5k |
+| ⭐ **Stars** | 110.6k |
 | 🍴 **Forks** | 11.7k |
-| 🐞 **Open issues + PRs** | [18](https://github.com/D4Vinci/Scrapling/issues) |
+| 🐞 **Open issues + PRs** | [17](https://github.com/D4Vinci/Scrapling/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `crawler` `crawling` `crawling-python` `playwright` `python` `scraping` `selectors` `stealth` `web-scraper` `web-scraping` `web-scraping-python` `webscraping` `xpath` `automation` `ai` `ai-scraping` `data` `data-extraction` `mcp` `mcp-server` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.5.4](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.4) — Release v0.5.4
-<sub>2026-12-13 · 11d ago</sub>
+<sub>2026-12-13 · 12d ago</sub>
 
 > **A maintenance update with faster browser fetching and parsing, less blocking, security fixes, and a batch of bug fixes across fetchers, spiders, and the shell 🚀**
 > > [!NOTE]
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.3](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.3) — Release v0.5.3
-<sub>2026-12-06 · 18d ago</sub>
+<sub>2026-12-06 · 19d ago</sub>
 
 > **A maintenance update with safer browser state files, optional IP checks, Python 3.14 support, and fixes for parsing and crawling 🚀**
 > > [!NOTE]
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.5.2](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.2) — Release v0.5.2
-<sub>2026-11-29 · 25d ago</sub>
+<sub>2026-11-29 · 26d ago</sub>
 
 > **A maintenance update to fix and improve a lot of stuff, with some security patches on top 🚀**
 > > [!NOTE]

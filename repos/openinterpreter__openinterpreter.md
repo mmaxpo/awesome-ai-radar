@@ -26,7 +26,7 @@
 | 💻 **Languages** | Rust 97% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `coding-agent` `deepseek` `kimi` `qwen` `rust` `acp` `python` |
-| 🕒 **Last activity** | 2026-12-22 (3d ago) |
+| 🕒 **Last activity** | 2026-12-22 (4d ago) |
 | 📅 **Created** | 2023-07-14 |
 | 📦 **Latest release** | [rust-v0.0.71](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [rust-v0.0.71](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71) — Open Interpreter 0.0.71
-<sub>2026-12-07 · 18d ago</sub>
+<sub>2026-12-07 · 19d ago</sub>
 
 > **Open Interpreter 0.0.71**
 > **Models**
@@ -44,7 +44,7 @@
 > - Standard 0.0.71 Open Interpreter archives omit `llama-server` and GGUF model files. The optional llama.cpp engine download is not enabled in 0.0.71 because no release manifest is published for it. To use local GGUF models, supply a compatible `llama-server`.
 
 ### [rust-v0.0.70](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.70) — Open Interpreter 0.0.70
-<sub>2026-12-04 · 21d ago</sub>
+<sub>2026-12-04 · 22d ago</sub>
 
 > **Open Interpreter 0.0.70**
 > **Models**
@@ -54,7 +54,7 @@
 > - Retain the admission claim across a cold runtime reopen and keep it out of the pending dispatch queue.
 
 ### [rust-v0.0.65](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65) — Open Interpreter 0.0.65
-<sub>2026-11-28 · 27d ago</sub>
+<sub>2026-11-28 · 28d ago</sub>
 
 > **Open Interpreter 0.0.65**
 > **Models**
@@ -65,7 +65,7 @@
 > …
 
 ### [rust-v0.0.64](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.64) — Open Interpreter 0.0.64
-<sub>2026-11-26 · 28d ago</sub>
+<sub>2026-11-26 · 29d ago</sub>
 
 > **Open Interpreter 0.0.64**
 > **Models**

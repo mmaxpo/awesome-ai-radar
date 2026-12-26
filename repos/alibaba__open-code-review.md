@@ -20,20 +20,31 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.1k |
-| 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [329](https://github.com/alibaba/open-code-review/issues) |
+| ⭐ **Stars** | 61.5k |
+| 🍴 **Forks** | 4.8k |
+| 🐞 **Open issues + PRs** | [348](https://github.com/alibaba/open-code-review/issues) |
 | 💻 **Languages** | Go 69% · JavaScript 11% · TypeScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
 | 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2026-05-18 |
-| 📦 **Latest release** | [v1.15.1](https://github.com/alibaba/open-code-review/releases/tag/v1.15.1) — 2026-12-23 |
+| 📦 **Latest release** | [v1.15.2](https://github.com/alibaba/open-code-review/releases/tag/v1.15.2) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 62.9 MB |
 | 🌐 **Website** | https://open-codereview.ai |
 
 ## 📦 Recent releases
+
+### [v1.15.2](https://github.com/alibaba/open-code-review/releases/tag/v1.15.2)
+<sub>2026-12-25 · today</sub>
+
+> **🚀 Features**
+> - feat(config): allow unsetting LLM and provider request overrides (#2459)
+> - feat(dsh): add a DeepSeek Harness bundle with OCR health checks (#2218)
+> - feat(llm): make SDK retry limit configurable (#1120)
+> - feat(llm): add Claude Opus 5.6 and Sonnet 5.6 to model suggestions (#2437)
+> **🐛 Bug Fixes**
+> …
 
 ### [v1.15.1](https://github.com/alibaba/open-code-review/releases/tag/v1.15.1)
 <sub>2026-12-23 · 2d ago</sub>
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.15.0](https://github.com/alibaba/open-code-review/releases/tag/v1.15.0)
-<sub>2026-12-22 · 2d ago</sub>
+<sub>2026-12-22 · 3d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(ci): run OCR reviews on Node 24 with Debian Trixie (#1563)
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.14.17](https://github.com/alibaba/open-code-review/releases/tag/v1.14.17)
-<sub>2026-12-21 · 4d ago</sub>
+<sub>2026-12-21 · 5d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(pages): restore homepage rendering and catch blank production builds (#2380)
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.14.16](https://github.com/alibaba/open-code-review/releases/tag/v1.14.16)
-<sub>2026-12-19 · 5d ago</sub>
+<sub>2026-12-19 · 6d ago</sub>
 
 > **🚀 Features**
 > - feat(agent): group review files using diff evidence and file relationships (#2316)
@@ -77,21 +88,13 @@
 > - fix(gitlab_ci): send old_line for unchanged line_range endpoints (#2299)
 > **Full Changelog**: https://github.com/alibaba/open-code-review/compare/v1.14.15...v1.14.16
 
-### [v1.14.15](https://github.com/alibaba/open-code-review/releases/tag/v1.14.15)
-<sub>2026-12-17 · 7d ago</sub>
-
-> **🐛 Bug Fixes**
-> - fix(tool): coerce string-typed line arguments in file_read (#1900)
-> **📖 Documentation**
-> - docs(readme): refresh and localize highlights screenshots (#2321)
-> - docs(cli): clarify how to check for rejected comment submissions (#2320)
-> - docs(i18n): add Indonesian review and diagnostics guides (#2315)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [fix(session): avoid resolving findings during running reviews (#2430)](https://github.com/alibaba/open-code-review/commit/428089487c36fb6a6212076958ef53b389d25ff9) | RIYA1001 |
+| 2026-12-25 | [fix(session): align the Windows file information buffer for summary c…](https://github.com/alibaba/open-code-review/commit/34ec8f6de71538073f11cd65c97cc8081ec9ccf7) | zsan425 |
+| 2026-12-25 | [fix(review): recheck the token budget after waiting for a worker slot…](https://github.com/alibaba/open-code-review/commit/e5fa828b46402260be812065b284e84211358f4e) | zsan425 |
 | 2026-12-25 | [feat(config): allow unsetting LLM and provider request overrides (#2459)](https://github.com/alibaba/open-code-review/commit/34f6eda725bd3eb32a703e9f43a393cd2affd764) | lizhengfeng101 |
 | 2026-12-24 | [feat(dsh): add a DeepSeek Harness bundle with OCR health checks (#2218)](https://github.com/alibaba/open-code-review/commit/c11be7a982bf241a14957c265e4fdeb242b280e6) | iluv7 |
 | 2026-12-24 | [feat(llm): make SDK retry limit configurable (#1120)](https://github.com/alibaba/open-code-review/commit/f9f7e1143c04e687d55e067c9219589834907d80) | gorquan |
@@ -99,9 +102,6 @@
 | 2026-12-24 | [ci(build): limit cross-compilation to two parallel jobs (#2439)](https://github.com/alibaba/open-code-review/commit/c46e4de3d729b4ae30c4d49db3f8234fe34876bc) | lizhengfeng101 |
 | 2026-12-24 | [feat(llm): add Claude Opus 5.6 and Sonnet 5.6 to model suggestions (#…](https://github.com/alibaba/open-code-review/commit/b43abae4bd8be5fdf39858b191e3a17a6ec08a11) | Trainingcqy |
 | 2026-12-24 | [fix(ci): cancel OCR reviews when a PR is closed or merged (#2435)](https://github.com/alibaba/open-code-review/commit/647728e4db12ec7b74e60d0a04622d416e5c8024) | lizhengfeng101 |
-| 2026-12-24 | [test: scrub the host Git view environment before running unit tests (…](https://github.com/alibaba/open-code-review/commit/5fb92c9132a6f937630e866a61cb54597f76ac1c) | wzxsdf |
-| 2026-12-23 | [fix(scan): record the git branch in saved sessions (#2239)](https://github.com/alibaba/open-code-review/commit/a5f10efa1469f3e59fde8b6326e674a8eafb448c) | OUAO-FRANK |
-| 2026-12-23 | [perf(review): discourage unnecessary searches after the evidence chec…](https://github.com/alibaba/open-code-review/commit/a4057fb8d401866eeb54b7317802fcff27d78b5c) | lizhengfeng101 |
 
 [See all commits ↗](https://github.com/alibaba/open-code-review/commits)
 

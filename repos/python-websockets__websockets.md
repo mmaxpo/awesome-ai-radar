@@ -14,19 +14,17 @@
 | **Why it's worth a look** | WebSocket servers and clients for Python (asyncio) |
 | **Added** | 2026-11-11 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 5.8k |
-| 🍴 **Forks** | 630 |
+| 🍴 **Forks** | 628 |
 | 🐞 **Open issues + PRs** | [6](https://github.com/python-websockets/websockets/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `python` `python3` `websocket` `websockets` `websocket-client` `websocket-server` `websocket-library` |
-| 🕒 **Last activity** | 2026-12-19 (6d ago) |
+| 🕒 **Last activity** | 2026-12-19 (7d ago) |
 | 📅 **Created** | 2013-03-30 |
 | 📦 **Latest release** | [17.4](https://github.com/python-websockets/websockets/releases/tag/17.4) — 2026-10-30 |
 | 🌿 **Default branch** | `main` |

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 156.9k |
+| ⭐ **Stars** | 157.0k |
 | 🍴 **Forks** | 14.1k |
-| 🐞 **Open issues + PRs** | [236](https://github.com/github/spec-kit/issues) |
+| 🐞 **Open issues + PRs** | [248](https://github.com/github/spec-kit/issues) |
 | 💻 **Languages** | Python 98% · Shell 1% · PowerShell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `copilot` `development` `engineering` `prd` `spec` `spec-driven` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-24 (yesterday) |
 | 📅 **Created** | 2025-08-21 |
 | 📦 **Latest release** | [v1.5.1](https://github.com/github/spec-kit/releases/tag/v1.5.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.5.1](https://github.com/github/spec-kit/releases/tag/v1.5.1) — Spec Kit - 1.5.1
-<sub>2026-12-15 · 9d ago</sub>
+<sub>2026-12-15 · 10d ago</sub>
 
 > **Install**
 > ```bash
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.0](https://github.com/github/spec-kit/releases/tag/v1.5.0) — Spec Kit - 1.5.0
-<sub>2026-12-09 · 15d ago</sub>
+<sub>2026-12-09 · 16d ago</sub>
 
 > **Install**
 > ```bash
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.4.9](https://github.com/github/spec-kit/releases/tag/v1.4.9) — Spec Kit - 1.4.9
-<sub>2026-12-08 · 16d ago</sub>
+<sub>2026-12-08 · 17d ago</sub>
 
 > **Install**
 > ```bash
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.4.8](https://github.com/github/spec-kit/releases/tag/v1.4.8) — Spec Kit - 1.4.8
-<sub>2026-12-04 · 20d ago</sub>
+<sub>2026-12-04 · 21d ago</sub>
 
 > **Install**
 > ```bash

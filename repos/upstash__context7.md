@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 66.9k |
+| ⭐ **Stars** | 67.0k |
 | 🍴 **Forks** | 3.4k |
-| 🐞 **Open issues + PRs** | [96](https://github.com/upstash/context7/issues) |
+| 🐞 **Open issues + PRs** | [101](https://github.com/upstash/context7/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `mcp` `mcp-server` `vibe-coding` |
@@ -30,18 +30,18 @@
 | 📅 **Created** | 2025-03-26 |
 | 📦 **Latest release** | [mcpb-v4.9.20](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.20) — 2026-12-25 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 53.4 MB |
+| 💾 **Size** | 53.3 MB |
 | 🌐 **Website** | https://context7.com |
 
 ## 📦 Recent releases
 
 ### [mcpb-v4.9.20](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.20) — context7.mcpb 4.9.20
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > MCP Bundle for [@upstash/context7-mcp@4.9.20](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.20)
 
 ### [@upstash/context7-mcp@4.9.20](https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.20)
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > **Patch Changes**
 > - bcba361: Show the native sign-in prompt in the Claude Code CLI (2.1.349 and later) when an anonymous caller reaches the hosted monthly limit.
@@ -52,7 +52,7 @@
 > …
 
 ### [ctx7@0.13.9](https://github.com/upstash/context7/releases/tag/ctx7%400.13.9)
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > **Patch Changes**
 > - d7181a5: The find-docs and context7-cli skills and the CLI rule run a `ctx7` installed outside the project first, then the project's package manager (`pnpm dlx`, `bunx` or `npx`), so lookups also work in projects that do not allow npm.
@@ -60,12 +60,12 @@
 > - abd1e4b: The experimental `grep-code` tool accepts up to 100 lines for `-A`, `-B` and `-C`, and `ctx7 code -C` accepts up to 100 for a grep, instead of 10. The API must accept more than 10 lines first: Context7 Cloud and any custom `CONTEXT7_API_URL`.
 
 ### [mcpb-v4.9.19](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.19) — context7.mcpb 4.9.19
-<sub>2026-12-22 · 2d ago</sub>
+<sub>2026-12-22 · 3d ago</sub>
 
 > MCP Bundle for [@upstash/context7-mcp@4.9.19](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.19)
 
 ### [@upstash/context7-mcp@4.9.19](https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.19)
-<sub>2026-12-22 · 2d ago</sub>
+<sub>2026-12-22 · 3d ago</sub>
 
 > **Patch Changes**
 > - abb51f9: Show the native sign-in button in Claude Code Desktop when an anonymous caller reaches the monthly limit.

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 21.8k |
-| 🍴 **Forks** | 3.0k |
-| 🐞 **Open issues + PRs** | [7](https://github.com/JuneYaooo/rea-video/issues) |
+| ⭐ **Stars** | 22.0k |
+| 🍴 **Forks** | 3.1k |
+| 🐞 **Open issues + PRs** | [10](https://github.com/JuneYaooo/rea-video/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai-video` `aigc-detection` `claude-code` `codex` `ffmpeg` `prompt-engineering` `remotion` `reverse-engineering` `short-video` `shot-detection` `subtitles` `video-analysis` `video-breakdown` `video-editing` `video-generation` `vlm` `videomd` |
-| 🕒 **Last activity** | 2026-12-24 (yesterday) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2026-10-29 |
 | 📦 **Latest release** | [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0) — 2026-11-11 |
 | 🌿 **Default branch** | `main` |
@@ -50,6 +50,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [Let Codex hear the whole video when agy cannot](https://github.com/JuneYaooo/rea-video/commit/4a71890a2bf7bcb446997f25d1e86001f626aa46) | JuneYaooo |
 | 2026-12-24 | [Tag English lines in H3 dialogue as English](https://github.com/JuneYaooo/rea-video/commit/f5226aeb83968d03dc2f6a557e119accb34c44e9) | JuneYaooo |
 | 2026-12-24 | [generation: tag H3 dialogue with the language it is spoken in](https://github.com/JuneYaooo/rea-video/commit/6e0ab9246d1061e1279e27eedcc753efc39a2651) | ZERLB |
 | 2026-12-24 | [Add --asr-lang es: Spanish speech recognition](https://github.com/JuneYaooo/rea-video/commit/a0772e64abd7466d5c08abeb0c54600120590efe) | ZERLB |
@@ -59,7 +60,6 @@
 | 2026-12-22 | [Use UTF-8 with agent readers](https://github.com/JuneYaooo/rea-video/commit/3bed5e3fe47b2c3184e589d4f8b4c8d393df9315) | JuneYaooo |
 | 2026-12-22 | [Cache Gemini answers and wait out rate limits](https://github.com/JuneYaooo/rea-video/commit/f217d46201f1ecc4e6373b608b1a53db65029c7b) | JuneYaooo |
 | 2026-12-22 | [Skip finished jobs in remake-run](https://github.com/JuneYaooo/rea-video/commit/05c2972c11608623104c618ecd438b9dc0174343) | JuneYaooo |
-| 2026-12-22 | [Let image review choose between AI video and avatar](https://github.com/JuneYaooo/rea-video/commit/bddc7a0e828dd9b6083506da8c51dfb4bfabd390) | JuneYaooo |
 
 [See all commits ↗](https://github.com/JuneYaooo/rea-video/commits)
 

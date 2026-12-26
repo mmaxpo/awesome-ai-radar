@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 236.2k |
-| 🍴 **Forks** | 32.6k |
+| ⭐ **Stars** | 236.5k |
+| 🍴 **Forks** | 32.7k |
 | 🐞 **Open issues + PRs** | [4.0k](https://github.com/anomalyco/opencode/issues) |
 | 💻 **Languages** | Rust 46% · TypeScript 31% · MDX 20% · JavaScript 2% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2025-04-30 |
 | 📦 **Latest release** | [v2.6.7](https://github.com/anomalyco/opencode/releases/tag/v2.6.7) — 2026-12-22 |
 | 🌿 **Default branch** | `dev` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [cli-rs-v0.1.0-preview.9](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9) — opencode-native 0.1.0-preview.9 _(pre-release)_
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. The macOS, Windows and Linux arm64/musl downloads are built and signed/verified in CI, but we have not interactively tested every platform yet. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -47,7 +47,7 @@
 > …
 
 ### [cli-rs-v0.1.0-preview.8](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.8) — opencode-native 0.1.0-preview.8 _(pre-release)_
-<sub>2026-12-22 · 2d ago</sub>
+<sub>2026-12-22 · 3d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.6.7](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)
-<sub>2026-12-22 · 3d ago</sub>
+<sub>2026-12-22 · 4d ago</sub>
 
 > **Highlights**
 > - **Persistent mode on more models**: The `Persistent` variant is now available on Responses API models that support it, keeping the agent working through a task to a verified result. ([#74258](https://github.com/anomalyco/opencode/pull/74258))
@@ -69,7 +69,7 @@
 > …
 
 ### [cli-rs-v0.1.0-preview.7](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7) — opencode-native 0.1.0-preview.7 _(pre-release)_
-<sub>2026-12-21 · 3d ago</sub>
+<sub>2026-12-21 · 4d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.6.6](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)
-<sub>2026-12-20 · 5d ago</sub>
+<sub>2026-12-20 · 6d ago</sub>
 
 > **Highlights**
 > - **GUI plugins on Web and remote servers**: Experimental GUI plugins now work in OpenCode Web and with remote servers in Desktop, isolated per server while your host server's plugins stay loaded. ([#73679](https://github.com/anomalyco/opencode/pull/73679), [#73713](https://github.com/anomalyco/opencode/pull/73713))
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [fix(core): read only recent user messages for trigger compaction (#76…](https://github.com/anomalyco/opencode/commit/cb809c34099e2242d71ac6196bf372b024f5506b) | opencodejr[bot] |
-| 2026-12-25 | [fix(desktop): keep readable prose aligned and tighten table detection…](https://github.com/anomalyco/opencode/commit/2b6fbdf18b0f65b3a5026aebc717a3bf419064fa) | neriousy |
-| 2026-12-25 | [fix(desktop): scale Ctrl+wheel zoom immediately per notch (#76146)](https://github.com/anomalyco/opencode/commit/bd20c389414c3eca26dcaf7583e6701df2bf8e6b) | neriousy |
-| 2026-12-25 | [fix(pty): keep the program's cursor shape in terminal checkpoints (#7…](https://github.com/anomalyco/opencode/commit/ed1e84abcafeac695685ce6f9a42bbbdd42ead4b) | opencodejr[bot] |
-| 2026-12-25 | [fix(process-daemon): SIGKILL a PTY child that survives the SIGHUP of …](https://github.com/anomalyco/opencode/commit/371df757f506a14f817f5ff2ebb46105b1ab7d3d) | opencodejr[bot] |
-| 2026-12-25 | [fix(util): respect case-insensitive environment overrides on Windows …](https://github.com/anomalyco/opencode/commit/674e1301b3acca1885ec9994291db50188ea75ca) | Rishav5505 |
-| 2026-12-25 | [fix(tui): hide a disposed plugin slot in the native sidebar (#75893)](https://github.com/anomalyco/opencode/commit/68c4a66a44749c7f3014bfa0b3a4584fbde8f6a3) | opencodejr[bot] |
-| 2026-12-25 | [fix(desktop): bring back a section with no open tabs on Add to sectio…](https://github.com/anomalyco/opencode/commit/fe8458b1c53105c8a0808ca148994026a1775201) | opencodejr[bot] |
-| 2026-12-25 | [fix(core): skip native compactions from another credential when bound…](https://github.com/anomalyco/opencode/commit/95d80be0d60353cf0d5650cbadd5b6f21e47bfe5) | opencodejr[bot] |
-| 2026-12-25 | [fix(desktop): show maker logos for MiMo, Muse, Nemotron and other mod…](https://github.com/anomalyco/opencode/commit/18f2f6ebb6baee400ad564185ceab92e6400ec3b) | opencodejr[bot] |
+| 2026-12-26 | [fix(core): continue turns after location reload (#76358)](https://github.com/anomalyco/opencode/commit/749499592f03a9d566f94e3a5feadb7f13cef7a8) | neriousy |
+| 2026-12-26 | [fix(cli-rs): reload local plugins when symlink targets change (#76382)](https://github.com/anomalyco/opencode/commit/ad929999f7b55d06b5fdb91aa8f1930ed752d1ff) | simonklee |
+| 2026-12-26 | [fix(core): refresh Claude Agent model catalog after Claude Code upgra…](https://github.com/anomalyco/opencode/commit/48471e4970c477bcf9774dc006764efb05b7bf47) | neriousy |
+| 2026-12-26 | [fix(core): load disk and MCP skills before external plugins (#76371)](https://github.com/anomalyco/opencode/commit/6b0543969a35796b8dbdb5f743969f13644ae825) | neriousy |
+| 2026-12-26 | [fix(core): report missing session directory before spawning Claude Co…](https://github.com/anomalyco/opencode/commit/c5db31e3c8a010421d55b104d3befb3cded6e6f2) | neriousy |
+| 2026-12-26 | [fix(cli-rs): resolve a TUI plugin's entry from its directory's real p…](https://github.com/anomalyco/opencode/commit/d269e018b63f88a500da36ce01fa4a122088e4e6) | opencodejr[bot] |
+| 2026-12-26 | [fix(core): cache decoded session history across steps (#76317)](https://github.com/anomalyco/opencode/commit/f21569a9d40e0cc0ca1b826b50a77bb1dbd2ad9d) | neriousy |
+| 2026-12-26 | [fix(ai): end Anthropic replies at message_stop (#75889)](https://github.com/anomalyco/opencode/commit/ccc677e3ffc5d03e7ae2c90d35320df7d9f48a44) | opencodejr[bot] |
+| 2026-12-26 | [fix(ai): omit Google Interactions native metadata for unsigned steps …](https://github.com/anomalyco/opencode/commit/d61c1913939383a86744bcd491cfd2e1984373c6) | opencodejr[bot] |
+| 2026-12-26 | [fix(core): match globs that start with ./ (#76150)](https://github.com/anomalyco/opencode/commit/ee01719992414e18ac0970169a449c4c974356d2) | opencodejr[bot] |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

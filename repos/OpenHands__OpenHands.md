@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 96.3k |
+| ⭐ **Stars** | 96.4k |
 | 🍴 **Forks** | 13.0k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/OpenHands/OpenHands/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `artificial-intelligence` `llm` `chatgpt` `claude-ai` `cli` `developer-tools` `gpt` `openai` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2024-03-13 |
 | 📦 **Latest release** | [v1.60.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 759.4 MB |
+| 💾 **Size** | 758.3 MB |
 | 🌐 **Website** | https://openhands.dev |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.59.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0)
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > **1.59.0 (2026-12-23)**
 > **What's Changed**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.58.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0)
-<sub>2026-12-21 · 3d ago</sub>
+<sub>2026-12-21 · 4d ago</sub>
 
 > **1.58.0 (2026-12-21)**
 > **What's Changed**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.57.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0)
-<sub>2026-12-18 · 6d ago</sub>
+<sub>2026-12-18 · 7d ago</sub>
 
 > **1.57.0 (2026-12-18)**
 > **What's Changed**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.56.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0)
-<sub>2026-12-18 · 6d ago</sub>
+<sub>2026-12-18 · 7d ago</sub>
 
 > **1.56.0 (2026-12-18)**
 > **What's Changed**
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [fix(chat): keep Send in step with text Canvas writes into the compose…](https://github.com/OpenHands/OpenHands/commit/14d2b52a126625ca2c11dda0b296820d2cf5b231) | enyst |
+| 2026-12-25 | [fix(factories): draw a time series bucket without a value as a gap (#…](https://github.com/OpenHands/OpenHands/commit/b5851a57246df046ea0f029a8d678ef32cac0b00) | enyst |
+| 2026-12-25 | [fix(factories): label Add cards entries with the size they are added …](https://github.com/OpenHands/OpenHands/commit/f26f86c327881ba14b3f1bff3a47c949a065a69f) | enyst |
 | 2026-12-25 | [docs(verify-openhands): map maintenance 2026-12-24 (#21067)](https://github.com/OpenHands/OpenHands/commit/d463dc71e113bb6deb7b2c3faccbaed837616d57) | enyst |
 | 2026-12-25 | [test(settings): move misplaced router editor tests into the MetaProfi…](https://github.com/OpenHands/OpenHands/commit/6f10f3d7455cde7e6c8a8e6320eb697a9faa1c47) | ArinSrini |
 | 2026-12-25 | [chore(deps): bump @microlink/react-json-view from 1.31.58 to 1.31.59 …](https://github.com/OpenHands/OpenHands/commit/b2060e86e57121885dd2564b2a52a48d89a25427) | dependabot[bot] |
@@ -101,9 +104,6 @@
 | 2026-12-24 | [fix(settings): preserve typed custom classifier in model router edito…](https://github.com/OpenHands/OpenHands/commit/9af6a0b67e51ffde998e596289cc35e97142d814) | sandiyochristan |
 | 2026-12-24 | [chore(main): release 1.60.0 (#21038)](https://github.com/OpenHands/OpenHands/commit/1c8c6af540273c37ba3d576f98e2f6e8802b894c) | openhands-release-bot[bot] |
 | 2026-12-24 | [fix(automations): hold Save and Create until agent fields stream in (…](https://github.com/OpenHands/OpenHands/commit/68ed2f1c3766521b794680eb4563956fc6c78d32) | enyst |
-| 2026-12-24 | [chore: bump agent-server to 1.73.1, automation to 2.4.0, extensions t…](https://github.com/OpenHands/OpenHands/commit/364245b7086bbcbe0c615bdb8ffb846fbaa212e8) | openhands-release-bot[bot] |
-| 2026-12-24 | [feat(factories): sample compact table cards (3/3 of the sample card s…](https://github.com/OpenHands/OpenHands/commit/23d9f411025a0b222ed8219c1f88e2ec7c8132bc) | jpshackelford |
-| 2026-12-24 | [feat(factories): sample change chip on Metric cards (2/3 of the sampl…](https://github.com/OpenHands/OpenHands/commit/8aca120728e029b22fbf69fd7ac1dd8ac636fe9f) | jpshackelford |
 
 [See all commits ↗](https://github.com/OpenHands/OpenHands/commits)
 

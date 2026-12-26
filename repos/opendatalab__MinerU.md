@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 85.7k |
+| ⭐ **Stars** | 85.8k |
 | 🍴 **Forks** | 7.0k |
-| 🐞 **Open issues + PRs** | [11](https://github.com/opendatalab/MinerU/issues) |
+| 🐞 **Open issues + PRs** | [12](https://github.com/opendatalab/MinerU/issues) |
 | 💻 **Languages** | Python 98% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `extract-data` `layout-analysis` `ocr` `parser` `pdf` `pdf-converter` `python` `document-analysis` `pdf-parser` `pdf-extractor-llm` `pdf-extractor-pretrain` `pdf-extractor-rag` `ai4science` `docx` `pptx` `xlsx` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2024-02-29 |
-| 📦 **Latest release** | [mineru-4.5.2-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.2-released) — 2026-12-25 |
+| 📦 **Latest release** | [mineru-4.5.4-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.4-released) — 2026-12-26 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 225.4 MB |
+| 💾 **Size** | 230.3 MB |
 | 🌐 **Website** | https://opendatalab.github.io/MinerU/ |
 
 ## 📦 Recent releases
 
-### [mineru-4.5.2-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.2-released) — MinerU 4.5.2
+### [mineru-4.5.4-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.4-released) — MinerU 4.5.4
+<sub>2026-12-26 · today</sub>
+
+> 带噪点的扫描件现在能更快地生成切图，结果包也更小。本版还修复了文档库并发入库和目录监听恢复时可能遗漏文件的问题。
+> - **扫描件切图。** 各档位生成的切图统一使用有损 WebP（`quality=90`、`method=0`）。在用户提供的 36 页合成扫描件上，本地测试中切图处理耗时从 2.56 秒降至 0.28 秒，默认结果包合计从 7.12 MB 降至 1.16 MB。实际收益取决于页面内容。有损压缩可能改变细线和色彩边缘的像素。[#5927](https://github.com/opendatalab/MinerU/issues/5927)
+> - **文档库。** 多个刷新任务同时发现同一新文件时，文档库会一并保存文件哈希和首次解析任务。目录监听因错误中断后会自动重连，恢复时补扫一次，找回中断期间的变更。[#5935](https://github.com/opendatalab/MinerU/pull/5935) [#5934](https://github.com/opendatalab/MinerU/pull/5934)
+> - **Word 和网页。** 保留 Word 注音对应的正文和 HTML 中直接嵌套的子列表。表格中的空链接或无效链接不再中断 DOCX 导出。本版要求 `docvortex>=0.9.5,<0.10`。[DocVortex 0.9.5](https://github.com/myhloli/DocVortex/releases/tag/v0.9.5)
+> ---
+> MinerU now encodes crops from noisy scans faster and produces smaller result packages. This release also fixes cases where Doclib could miss files during concurrent refreshes or after a folder watch was interrupted.
+> …
+
+### [mineru-4.5.3-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.3-released)
 <sub>2026-12-25 · today</sub>
+
+> 修复 Basic 和 Standard 解析盖章表格时，印章所在区域的文字被图片替换、格线被遮掉的问题。
+> - **盖章表格。** 印章位于表内或压住表格边缘时，MinerU 会将检测到的印章单独输出，保留原始裁图和印章识别结果。对于能与正文区分的红章，表格识别时会淡化印色，减少章文混入单元格的情况。[#5926](https://github.com/opendatalab/MinerU/issues/5926)
+> - **跨页续表。** 与表格重叠的印章不再打断原本可以合并的续表。阅读版合并表格，逐页结果保留印章的原始位置和顺序。此版本要求 `docvortex>=0.9.3,<0.10`。
+> - **公式识别。** 嵌套的 LaTeX 环境在公式首尾被截断时，按嵌套顺序补齐缺失的标签，并正确区分 `align` 和 `align*`。[#5924](https://github.com/opendatalab/MinerU/pull/5924)
+> ---
+> Fixed an issue in Basic and Standard where an image could replace text and obscure grid lines beneath a stamp in a table.
+> …
+
+### [mineru-4.5.2-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.2-released) — MinerU 4.5.2
+<sub>2026-12-25 · yesterday</sub>
 
 > 改进命令行表格显示，方便在窄终端中区分文件，也方便将完整路径保存到文件。
 > - **终端显示。** 资源列表和服务状态等表格统一采用无边框布局，改善中英文混排时的列对齐。列表中的长路径从左侧省略，优先显示文件名。详情、监控目录和规则中的长字段会换行显示。
@@ -47,7 +69,7 @@
 > …
 
 ### [mineru-4.5.1-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.1-released) — MinerU 4.5.1
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > 改进 Advanced 档的 PDF 版面识别。
 > - **标题。** 使用 PDF 文本层解析时，如果标题被拆成多个页眉片段，MinerU 会核对每个片段的可见文字和位置，确认后将它们合并为标题。
@@ -58,7 +80,7 @@
 > …
 
 ### [mineru-4.5.0-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.0-released) — MinerU 4.5.0
-<sub>2026-12-24 · yesterday</sub>
+<sub>2026-12-24 · 2d ago</sub>
 
 > 拍歪的合同、从屏幕上拍下的表格、整张展开的三折页，都可以直接交给 MinerU。4.5 会自动校正倾斜和透视变形，识别折页分界，还能从宽幅原图中识别小字。解析完成后，在 WebUI 里点击一段文字，就能回到原图核对。
 > **覆盖更多真实场景，解析精度依然稳定**
@@ -68,41 +90,20 @@
 > | --- | ---: | ---: |
 > …
 
-### [mineru-4.4.6-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.6-released) — MinerU 4.4.6
-<sub>2026-12-13 · 12d ago</sub>
-
-> - **小尺寸 PDF 渲染**。默认 200 DPI 下，如果常规放大后页面长边仍不足 1600 像素，MinerU 会根据矢量内容或整页扫描图的实际分辨率，将符合条件的页面等比放大到长边 1600 像素。已达标页面的分辨率和 Flash 的解析路径保持不变。
-> - **Apple 芯片上的 OCR**。PP-OCRv6 文字检测在 MPS 上复用 Metal 内核，减少处理不同尺寸图片时的重复编译。macOS arm64 的 PyTorch 最低版本升至 `2.14.0`，其他平台的 Torch 扩展仍支持 `2.7.0` 起的版本。
-> - **升级说明**。DocVortex 依赖更新为 `>=0.8.8,<0.9`。`MINERU_PDF_MAX_UPSCALE_DPI` 和 `DOCVORTEX_PDF_MAX_UPSCALE_DPI` 不再生效。如需保留 320 DPI 上限，可在底层 Python 渲染调用中传入 `max_upscale_dpi=320`。
-> ---
-> - **Small PDF pages**. At the default 200 DPI, pages that still fall short of 1600 pixels on the long edge after regular upscaling can reach that target when vector content or the resolution of a full-page scan supports it. Larger page images keep their resolution. Flash routing is unchanged.
-> - **OCR on Apple silicon**. PP-OCRv6 text detection reuses Metal kernels on MPS to reduce recompilation across image sizes. The minimum PyTorch version rises to `2.14.0` on macOS arm64 and stays at `2.7.0` for the Torch extra on other platforms.
-> …
-
-### [mineru-4.4.5-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.5-released) — MinerU 4.4.5
-<sub>2026-12-12 · 13d ago</sub>
-
-> - 修复部分 Linux 和 macOS 环境下 `mineru server start` 启动失败的问题。若日志或锁文件先在 `umask 0002` 下创建了默认目录 `~/.mineru`，Doclib 现在会在保护或写入本机凭证前移除该目录的组写权限和其他用户写权限。
-> - 仅自动调整当前用户拥有的默认目录。显式指定 `MINERU_HOME` 或 `MINERU_CONFIG`、默认目录是符号链接，或仅通过环境变量提供凭证且没有配置文件时，保留原目录权限。凭证文件的权限检查保持不变。
-> ---
-> - Fixed a `mineru server start` failure on Linux and macOS when logs or locks created the default `~/.mineru` directory under `umask 0002`. Doclib now removes group and other write permissions from that directory before protecting or storing local credentials.
-> - Automatic permission changes apply only to the current user's default directory. Doclib leaves directory permissions unchanged for explicit `MINERU_HOME` or `MINERU_CONFIG` paths, a symlinked default directory, and environment-only credentials with no config file. Credential file checks remain in place.
-> [#5874](https://github.com/opendatalab/MinerU/pull/5874) · [Full changelog](https://github.com/opendatalab/MinerU/compare/mineru-4.4.4-released...mineru-4.4.5-released)
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [Merge pull request #5925 from opendatalab/dev](https://github.com/opendatalab/MinerU/commit/430521fba26f5997bb8ed1fd0e884c395b0c43b4) | myhloli |
-| 2026-12-25 | [Merge pull request #5924 from Md-javid/fix/latex-environment-order](https://github.com/opendatalab/MinerU/commit/483d5621193b65c48c55441c73b24eea250ebabb) | myhloli |
-| 2026-12-25 | [refactor(mfr): match LaTeX environment boundaries with a stack](https://github.com/opendatalab/MinerU/commit/c4e5bfdd7cd172cb222def9d7d802bcad6851500) | myhloli |
-| 2026-12-25 | [Merge pull request #5923 from opendatalab/master](https://github.com/opendatalab/MinerU/commit/390eec4177e1bd89e7a812335a24573926dc692f) | myhloli |
-| 2026-12-25 | [chore: sync recent releases in issue templates](https://github.com/opendatalab/MinerU/commit/1bc95ef66ddfa5c3b1cfcc8bdda97a56035c116e) | github-actions[bot] |
-| 2026-12-25 | [Merge pull request #5922 from myhloli/codex/release-4-5-2](https://github.com/opendatalab/MinerU/commit/a7dec389669e4da6ee7bbac4f1cfd7e610d9a2c7) | myhloli |
-| 2026-12-25 | [chore(release): prepare MinerU 4.5.2](https://github.com/opendatalab/MinerU/commit/e199cb0aea2935a32470a6e043188d31b64389cb) | myhloli |
-| 2026-12-25 | [Merge pull request #5921 from opendatalab/dev](https://github.com/opendatalab/MinerU/commit/fb0228bcdca6a7e15eb4921941eb9b16013e7b2a) | myhloli |
-| 2026-12-25 | [Merge pull request #5920 from myhloli/dev](https://github.com/opendatalab/MinerU/commit/2e86455b9e915303927da9039ec5a1ec2e817eca) | myhloli |
-| 2026-12-25 | [refactor(cli): unify borderless table layout and preserve paths](https://github.com/opendatalab/MinerU/commit/2eb5a8e53fc6c995ce8a74930cf490c9ea87b459) | myhloli |
+| 2026-12-26 | [chore: sync recent releases in issue templates](https://github.com/opendatalab/MinerU/commit/fbf5f21a14ecf328239016a24c4d764c626b4967) | github-actions[bot] |
+| 2026-12-26 | [Merge pull request #5939 from myhloli/codex/release-4-5-4](https://github.com/opendatalab/MinerU/commit/5bcc2aec23fb6db3852de0529af02f90fbbc7015) | myhloli |
+| 2026-12-26 | [chore(release): prepare MinerU 4.5.4](https://github.com/opendatalab/MinerU/commit/d6df2a4ac5b472bc6a83570e626a36b8751b71d3) | myhloli |
+| 2026-12-26 | [Merge pull request #5938 from opendatalab/dev](https://github.com/opendatalab/MinerU/commit/69820687d76b478febd61707161d9b24b30eb7d6) | myhloli |
+| 2026-12-26 | [build(deps): require DocVortex 0.9.5 for DOCX and HTML fixes](https://github.com/opendatalab/MinerU/commit/c8b025b3a2469b6343dd7e90d1b49e5f86e4f3e5) | myhloli |
+| 2026-12-26 | [Merge pull request #5937 from opendatalab/dev](https://github.com/opendatalab/MinerU/commit/3ff53369ad39160c271390e6c90068fe0aa53018) | myhloli |
+| 2026-12-26 | [Merge pull request #5936 from myhloli/dev](https://github.com/opendatalab/MinerU/commit/3160f4546e4a80a15f4c23ca93c2770d4841f92d) | myhloli |
+| 2026-12-26 | [perf(pdf): use fast WebP Q90 crops from DocVortex 0.9.4](https://github.com/opendatalab/MinerU/commit/0ff999302e5d5c37cf743dc1fd2c6cc3e8cb5377) | myhloli |
+| 2026-12-26 | [Merge pull request #5934 from Md-javid/fix/doclib-watch-recovery](https://github.com/opendatalab/MinerU/commit/ec08c32787f4d875c3727d1eb7ede76ca5e655da) | myhloli |
+| 2026-12-26 | [Merge pull request #5935 from Md-javid/fix/doclib-concurrent-refresh](https://github.com/opendatalab/MinerU/commit/3f529afaba407c8d95a682234291401cd26d53fd) | myhloli |
 
 [See all commits ↗](https://github.com/opendatalab/MinerU/commits)
 

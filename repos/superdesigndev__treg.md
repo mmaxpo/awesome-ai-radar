@@ -22,41 +22,41 @@
 |---|---|
 | ⭐ **Stars** | 11.3k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [698](https://github.com/superdesigndev/treg/issues) |
+| 🐞 **Open issues + PRs** | [697](https://github.com/superdesigndev/treg/issues) |
 | 💻 **Languages** | Python 84% · HTML 5% · JavaScript 3% · Go 2% · Vue 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `dsh-plugin` `agents` `api-keys` `cli` `credentials` `developer-tools` `mcp` `proxy` `python` `registry` `secrets` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v1.4.0](https://github.com/superdesigndev/treg/releases/tag/v1.4.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 171.6 MB |
+| 💾 **Size** | 172.7 MB |
 | 🌐 **Website** | https://treg.to |
 
 ## 📦 Recent releases
 
 ### [v1.4.0](https://github.com/superdesigndev/treg/releases/tag/v1.4.0) — treg 1.4.0
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > _No notes._
 
 ### [v1.3.3](https://github.com/superdesigndev/treg/releases/tag/v1.3.3) — treg 1.3.3
-<sub>2026-12-21 · 4d ago</sub>
+<sub>2026-12-21 · 5d ago</sub>
 
 > _No notes._
 
 ### [v1.3.1](https://github.com/superdesigndev/treg/releases/tag/v1.3.1) — treg 1.3.1
-<sub>2026-12-19 · 6d ago</sub>
+<sub>2026-12-19 · 7d ago</sub>
 
 > _No notes._
 
 ### [v1.3.0](https://github.com/superdesigndev/treg/releases/tag/v1.3.0) — treg 1.3.0
-<sub>2026-12-17 · 7d ago</sub>
+<sub>2026-12-17 · 8d ago</sub>
 
 > _No notes._
 
 ### [v1.2.0](https://github.com/superdesigndev/treg/releases/tag/v1.2.0) — treg 1.2.0
-<sub>2026-12-16 · 9d ago</sub>
+<sub>2026-12-16 · 10d ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [Merge pull request #3132 from superdesigndev/cadro/retire-membership-…](https://github.com/superdesigndev/treg/commit/4fc6da0277b61d81e151dbeb6fbd150a3a677041) | AnnaSuSu |
-| 2026-12-25 | [fix(auth): retire OAuth grants on membership end and enforce team SSO…](https://github.com/superdesigndev/treg/commit/540bd3e68dc84c9e74ac62fcd7c428a08942d65a) | AnnaSuSu |
-| 2026-12-25 | [Merge pull request #3134 from superdesigndev/cadro/dashboard-key-rota…](https://github.com/superdesigndev/treg/commit/dde1bf98b8f1eb0f0732a1e79646190f9148d7be) | AnnaSuSu |
-| 2026-12-25 | [Merge pull request #3133 from superdesigndev/cadro/go-cli-org-oauth-r…](https://github.com/superdesigndev/treg/commit/6a6026223e268bda4a7196ee7368347a51a4278f) | AnnaSuSu |
-| 2026-12-25 | [Merge pull request #3131 from superdesigndev/cadro/disabled-key-rotat…](https://github.com/superdesigndev/treg/commit/581bce827e53f1c4bcf4b86bafc3198d5c3a2542) | AnnaSuSu |
-| 2026-12-25 | [fix(dashboard): clear stale org credentials, rotate agents by key ID,…](https://github.com/superdesigndev/treg/commit/00e2e5a6573a428d7a0c46554be520210c9e8dd5) | AnnaSuSu |
-| 2026-12-25 | [fix(cli): isolate org overrides and env tokens, harden whoami, upload…](https://github.com/superdesigndev/treg/commit/cfc412f4a2ceabf07d4fe441d2b88b236f6c6c5d) | AnnaSuSu |
-| 2026-12-25 | [fix(auth): enforce disabled key rotation rules, SSO proof consistency…](https://github.com/superdesigndev/treg/commit/7dcce2d94e1a4e4c41a01d946d40d896f74467fd) | AnnaSuSu |
-| 2026-12-25 | [Merge pull request #3108 from superdesigndev/public-skills-search](https://github.com/superdesigndev/treg/commit/9df1d3637cb6968b4a27a90d9ad0aae7bd449234) | stonexer |
-| 2026-12-25 | [Merge pull request #3130 from superdesigndev/chore/remove-workbench-s…](https://github.com/superdesigndev/treg/commit/02cf66303414995c8ccfbbd2b18ee748758b9835) | WorksOnMyVM |
+| 2026-12-26 | [Merge pull request #3109 from superdesigndev/fix/apollo-unmatched-charge](https://github.com/superdesigndev/treg/commit/413d7c3fc80df0002818c91011b520984ae5324d) | WorksOnMyVM |
+| 2026-12-26 | [Merge pull request #3142 from superdesigndev/feat/catalog-usage-bands](https://github.com/superdesigndev/treg/commit/bcddccb23db7c4e46c5b26a16929ab42e59d1661) | stonexer |
+| 2026-12-26 | [Merge pull request #3081 from superdesigndev/feat/callrecord-partitio…](https://github.com/superdesigndev/treg/commit/cfac2595c926fbec3e3d9949279f3471283c723c) | WorksOnMyVM |
+| 2026-12-26 | [test(catalog): expect banded counts in catalog_get and the API snapshot](https://github.com/superdesigndev/treg/commit/afb235a63b791d07afcfc8298eb586b160b49143) | stonexer |
+| 2026-12-26 | [docs(dashboard): the shelf orders by usage_rank](https://github.com/superdesigndev/treg/commit/b3b60fabfcbf7ecbe3598f4b256e5ec2cd2f2945) | stonexer |
+| 2026-12-26 | [feat(catalog): publish call counts as bands and a usage rank](https://github.com/superdesigndev/treg/commit/b2ac110ad70ba00e2e19d78715f3d5cf44d87b67) | stonexer |
+| 2026-12-26 | [Merge pull request #3141 from superdesigndev/perf/parse-once](https://github.com/superdesigndev/treg/commit/36c9155b4d5453123c19666b44f278294a4d3b2d) | stonexer |
+| 2026-12-26 | [perf(boot): parse the catalog once while the server starts](https://github.com/superdesigndev/treg/commit/ba687313eed7b8632010252b67a2adefb42e2844) | stonexer |
+| 2026-12-26 | [perf(tests): do not read a local .env while building settings](https://github.com/superdesigndev/treg/commit/f99bbd206432efa0b99f670f10222303e0712c3c) | stonexer |
+| 2026-12-26 | [perf(catalog): parse fx.yaml once in the catalog validator](https://github.com/superdesigndev/treg/commit/d2057e445dca8d5cfcddb5ab4afe954f50b739e7) | stonexer |
 
 [See all commits ↗](https://github.com/superdesigndev/treg/commits)
 

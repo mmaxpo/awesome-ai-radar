@@ -21,71 +21,71 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.9k |
-| 🍴 **Forks** | 750 |
-| 🐞 **Open issues + PRs** | [178](https://github.com/BuilderIO/agent-native/issues) |
+| 🍴 **Forks** | 751 |
+| 🐞 **Open issues + PRs** | [186](https://github.com/BuilderIO/agent-native/issues) |
 | 💻 **Languages** | TypeScript 87% · MDX 9% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `react` `agent-native` `typescript` `agent-framework` `agentic-ai` `ai-agents` `framework` `generative-ui` `mcp` `open-source` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-03-12 |
-| 📦 **Latest release** | [@agent-native/otel@0.1.71](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/otel%400.1.71) — 2026-12-24 |
+| 📦 **Latest release** | [@agent-native/toolkit@0.248.0](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/toolkit%400.248.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1092.1 MB |
+| 💾 **Size** | 1163.3 MB |
 | 🌐 **Website** | https://www.agent-native.com |
 
 ## 📦 Recent releases
 
-### [clips-nightly-v0.1.589-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.589-0) — Clips Nightly v0.1.589-0 _(pre-release)_
+### [@agent-native/toolkit@0.248.0](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/toolkit%400.248.0)
 <sub>2026-12-25 · today</sub>
 
-> Auto-updating nightly build of the Clips menu-bar app.
-> The in-app updater fetches its manifest from the `clips-nightly-latest`
-> release — this versioned release is the immutable source of the
-> signed bundles it downloads.
+> **Patch Changes**
+> - 01926b2: Let apps show the Extensions settings page only to people who already have an extension, with `useAgentSettingsTabs({ extensionTools: "existing" })`. Mark the switches that turn on extension creation as deprecated. Existing extensions keep working.
+> - Release all public npm packages with a patch version bump.
+> - Updated dependencies
+>   - @agent-native/agentkit@0.248.0
+>   - @agent-native/design-system@0.248.0
 
-### [@agent-native/otel@0.1.71](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/otel%400.1.71)
-<sub>2026-12-24 · today</sub>
+### [@agent-native/scheduling@0.4.29](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/scheduling%400.4.29)
+<sub>2026-12-25 · today</sub>
+
+> **Patch Changes**
+> - Release all public npm packages with a patch version bump.
+> - Updated dependencies [01926b2]
+> - Updated dependencies
+>   - @agent-native/toolkit@0.248.0
+
+### [@agent-native/otel@0.1.72](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/otel%400.1.72)
+<sub>2026-12-25 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
 
-### [@agent-native/design-system-react@0.247.0](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/design-system-react%400.247.0)
-<sub>2026-12-24 · today</sub>
+### [@agent-native/creative-context@0.8.105](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/creative-context%400.8.105)
+<sub>2026-12-25 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
 
-### [@agent-native/design-system@0.247.0](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/design-system%400.247.0)
-<sub>2026-12-24 · today</sub>
+### [@agent-native/agentkit@0.248.0](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/agentkit%400.248.0)
+<sub>2026-12-25 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
-
-### [@agent-native/dispatch@0.43.28](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/dispatch%400.43.28)
-<sub>2026-12-24 · today</sub>
-
-> **Patch Changes**
-> - Release all public npm packages with a patch version bump.
-> - Updated dependencies [4664b7a]
-> - Updated dependencies [c6e05e1]
-> - Updated dependencies [7993d03]
-> - Updated dependencies [f771170]
-> …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [Add six new app pictures to the comparisons and reviews (#12072)](https://github.com/BuilderIO/agent-native/commit/43f75a3460644f6df6a4d07a87a3fd5d5caef938) | steve8708 |
-| 2026-12-25 | [Add clips for OpenDesign, JSON Crack and Univer Split Rows (#12071)](https://github.com/BuilderIO/agent-native/commit/c4acbc3e69ba076447f62f86b717201588037d9f) | steve8708 |
-| 2026-12-25 | [Keep NoteCraft open when searching all pages (#12070)](https://github.com/BuilderIO/agent-native/commit/27170e5cb97d60dfbb5d8d248a534345aac18b5f) | steve8708 |
-| 2026-12-25 | [Report unsaved GridCraft macro drafts when listing workbook windows (…](https://github.com/BuilderIO/agent-native/commit/ac1857ddda3c6af361a8f08604fdc31a3da7753e) | steve8708 |
-| 2026-12-25 | [Update OpenPencil Mountain Weather picture with readable panels (#12068)](https://github.com/BuilderIO/agent-native/commit/0dc5f6a3f9c4cb2d4f4b058646ef3c065284ff18) | steve8708 |
-| 2026-12-25 | [Update seven status labels on the calendar guides (#12066)](https://github.com/BuilderIO/agent-native/commit/3d9ec46ef5390939162011870aa05b0da9296806) | steve8708 |
-| 2026-12-25 | [Update the GenOffice Docs speed note (#12064)](https://github.com/BuilderIO/agent-native/commit/cc2e9f8e1e426679f59771e029b5209c575bce93) | steve8708 |
-| 2026-12-25 | [Update five Performance labels on the Google Docs guide (#12052)](https://github.com/BuilderIO/agent-native/commit/a1524abd5c7b7ba9ac1024395bf3e0c538ad32ac) | steve8708 |
-| 2026-12-25 | [Update the ComfyUI guide wording (#12065)](https://github.com/BuilderIO/agent-native/commit/1191d25b7fffa5406c6d5ec32760e6131401c8f8) | steve8708 |
-| 2026-12-25 | [Update the Ente Photos compatibility note on the Google Photos guide …](https://github.com/BuilderIO/agent-native/commit/95bc93259ab45968a69b0af37086b5bf6a991768) | steve8708 |
+| 2026-12-26 | [Remove retired Builder deepseek-v4-pro model (#10302)](https://github.com/BuilderIO/agent-native/commit/8fefdc3c353ab3861617cf610ac2079fb492d0d8) | builder-io-integration[bot] |
+| 2026-12-26 | [Keep long grade notes inside the window (#12259)](https://github.com/BuilderIO/agent-native/commit/b644e33ce647856557bfcae0cda93a848df88327) | steve8708 |
+| 2026-12-26 | [Correct two LightCraft marks and the Windows sources for Claude Code …](https://github.com/BuilderIO/agent-native/commit/f1ff4f233cfbff36377237ef16c2d6ef3b3a25da) | steve8708 |
+| 2026-12-26 | [Add speed grades for drawDB and ChartDB (#12257)](https://github.com/BuilderIO/agent-native/commit/dc4114a8d29809c15231a605e5ee4c940226eb09) | steve8708 |
+| 2026-12-26 | [test(core): give semantic PGlite setup hook its own 120s budget (#12260)](https://github.com/BuilderIO/agent-native/commit/5b5d3449ec41459bd5928e0de48108cff40e9aa6) | steve8708 |
+| 2026-12-26 | [Shorten the speed notes for Squoosh and MAZANOKE (#12256)](https://github.com/BuilderIO/agent-native/commit/5c5b01780a4339cbc4b64e29a45f5e1f1dba9574) | steve8708 |
+| 2026-12-26 | [Keep a grade's note open when the page scrolls under the mouse (#12252)](https://github.com/BuilderIO/agent-native/commit/b4fbf892f3fb3a7190b456a457b0b09fbb7a4850) | steve8708 |
+| 2026-12-26 | [Update four guide notes on Typora, AppFlowy, Word and Pixelmator (#12…](https://github.com/BuilderIO/agent-native/commit/6a741e5b7fc4ef78adfd76898459d18b3dd5b7ec) | steve8708 |
+| 2026-12-26 | [Add speed grades for FigCraft and OpenPencil (#12251)](https://github.com/BuilderIO/agent-native/commit/01d59824222172a5e6bdb21dd65f9a5e48eadc91) | steve8708 |
+| 2026-12-26 | [Add speed grades for Squoosh and MAZANOKE (#12249)](https://github.com/BuilderIO/agent-native/commit/0b06656da70a9ed1821829a1196b697bc0c8299a) | steve8708 |
 
 [See all commits ↗](https://github.com/BuilderIO/agent-native/commits)
 

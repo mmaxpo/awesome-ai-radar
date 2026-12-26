@@ -26,7 +26,7 @@
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `ai` `botpress` `chatgpt` `gpt` `llm` `openai` `prompt` `ai-agents` `ai-customer-support` `customer-service` `customer-support` `helpdesk` `human-handoff` |
-| 🕒 **Last activity** | 2026-12-23 (yesterday) |
+| 🕒 **Last activity** | 2026-12-23 (2d ago) |
 | 📅 **Created** | 2016-11-16 |
 | 📦 **Latest release** | [v12.30.9](https://github.com/botpress/botpress/releases/tag/v12.30.9) — 2023-06-22 |
 | 🌿 **Default branch** | `master` |

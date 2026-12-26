@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 153.0k |
+| ⭐ **Stars** | 153.1k |
 | 🍴 **Forks** | 18.5k |
 | 🐞 **Open issues + PRs** | [6.0k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2023-01-17 |
 | 📦 **Latest release** | [v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) — 2026-12-23 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 110.1 MB |
+| 💾 **Size** | 110.2 MB |
 | 🌐 **Website** | https://www.comfy.org/ |
 
 ## 📦 Recent releases
 
 ### [v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0)
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > **What's Changed**
 > * Optimize resident quantized weights for GEMM by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/17861
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0)
-<sub>2026-12-15 · 10d ago</sub>
+<sub>2026-12-15 · 11d ago</sub>
 
 > **Highlights**
 > * ACE Music V1 Flash
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
-<sub>2026-12-09 · 15d ago</sub>
+<sub>2026-12-09 · 16d ago</sub>
 
 > **Highlights**
 > * Ideogram 4.6
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)
-<sub>2026-12-02 · 23d ago</sub>
+<sub>2026-12-02 · 24d ago</sub>
 
 > **What's Changed**
 > * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [Add RAVU as one of the standard upscaling methods. (#18674)](https://github.com/Comfy-Org/ComfyUI/commit/42fcf290e59d10fc02f0ffeda9a2be8232402b88) | comfyanonymous |
 | 2026-12-25 | [[Partner Nodes] fix: poll Topaz, HitPaw and HappyWan videos for 4h (#…](https://github.com/Comfy-Org/ComfyUI/commit/9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935) | bigcat88 |
 | 2026-12-24 | [Update readme with some new models. (#18673)](https://github.com/Comfy-Org/ComfyUI/commit/f9d2c1082613bce3cbf0c41a8285bc6a91a9f9a6) | comfyanonymous |
 | 2026-12-24 | [perf(assets): skip the total count when include_total=false (#18344)](https://github.com/Comfy-Org/ComfyUI/commit/934c2c68a64adcc0e4b7dce23a1fb3f203704556) | jaeone94 |
@@ -103,7 +104,6 @@
 | 2026-12-23 | [Make portable smaller by removing images from some templates. (#18661)](https://github.com/Comfy-Org/ComfyUI/commit/c7f421e4e2c63c4823047c0a51b123ce9a714f80) | comfyanonymous |
 | 2026-12-23 | [[Partner Nodes] feat(BFL): update Flux Video Upscale to V2 (#18647)](https://github.com/Comfy-Org/ComfyUI/commit/0044fea85e9e7d1bfadddbcae4140d52c21fbdcc) | bigcat88 |
 | 2026-12-23 | [[Partner Nodes] feat(Pruna): add P-Video-2 Pro Replace and Lipsync (#…](https://github.com/Comfy-Org/ComfyUI/commit/28a70744d558912422f95af3962b3240b442bc52) | bigcat88 |
-| 2026-12-23 | [Register asset management feature flags (#18343)](https://github.com/Comfy-Org/ComfyUI/commit/a115f14c9b02efc525a7bcff50909d4993256a23) | jaeone94 |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

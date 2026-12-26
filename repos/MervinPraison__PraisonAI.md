@@ -22,21 +22,31 @@
 |---|---|
 | ⭐ **Stars** | 10.6k |
 | 🍴 **Forks** | 1.8k |
-| 🐞 **Open issues + PRs** | [187](https://github.com/MervinPraison/PraisonAI/issues) |
-| 💻 **Languages** | Python 76% · TypeScript 15% · Rust 7% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [180](https://github.com/MervinPraison/PraisonAI/issues) |
+| 💻 **Languages** | Python 76% · TypeScript 15% · Rust 6% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `aiagents` `framework` `ai-agent-framework` `ai-agents` `multi-agent` `multi-agent-system` `multi-agents` `ai-agent-sdk` `ai-agents-sdk` `openclaw` `air-gapped` `llm` `on-premise` `private-ai` `python` `regulated-industries` `self-hosted` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2024-03-19 |
-| 📦 **Latest release** | [v4.10.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.10.0) — 2026-12-25 |
+| 📦 **Latest release** | [v4.12.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.12.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 156.1 MB |
+| 💾 **Size** | 167.6 MB |
 | 🌐 **Website** | https://praison.ai |
 
 ## 📦 Recent releases
 
-### [v4.10.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.10.0) — PraisonAI v4.10.0
+### [v4.12.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.12.0) — PraisonAI v4.12.0
 <sub>2026-12-25 · today</sub>
+
+> Release v4.12.0
+
+### [v4.11.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.11.0) — PraisonAI v4.11.0
+<sub>2026-12-25 · today</sub>
+
+> Release v4.11.0
+
+### [v4.10.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.10.0) — PraisonAI v4.10.0
+<sub>2026-12-25 · yesterday</sub>
 
 > Release v4.10.0
 > Upgrade with `pip install -U praisonai`. Packages: praisonai 4.10.0, praisonaiagents 1.10.0, and 0.3.13 of the seven smaller packages.
@@ -47,39 +57,29 @@
 > …
 
 ### [v4.9.12](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.12) — PraisonAI v4.9.12
-<sub>2026-12-21 · 3d ago</sub>
+<sub>2026-12-21 · 4d ago</sub>
 
 > Release v4.9.12
 
 ### [v4.9.11](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.11) — PraisonAI v4.9.11
-<sub>2026-12-21 · 3d ago</sub>
+<sub>2026-12-21 · 4d ago</sub>
 
 > Release v4.9.11
-
-### [v4.9.10](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.10) — PraisonAI v4.9.10
-<sub>2026-12-21 · 4d ago</sub>
-
-> Release v4.9.10
-
-### [v4.9.9](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.9) — PraisonAI v4.9.9
-<sub>2026-12-21 · 4d ago</sub>
-
-> Release v4.9.9
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [docs: auto-update feature parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/6a4eae1c6e01cae39d9c448594efd32744b18886) | MervinPraison |
-| 2026-12-25 | [fix(agent): count MCP tools in async context management (#8217)](https://github.com/MervinPraison/PraisonAI/commit/bb09069dac1f40bcff9836d0a181d69bd34eec52) | leninworld |
-| 2026-12-25 | [docs: auto-update feature parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/e09bd049a737f13e3fb4779c2f0adcc69e182265) | MervinPraison |
-| 2026-12-25 | [docs: auto-update documentation parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/ddda23a2824294e99b49b0bdee26f2fa0d4bbdcf) | MervinPraison |
-| 2026-12-25 | [fix(code): tools use the selected workspace; ACP sessions stay apart …](https://github.com/MervinPraison/PraisonAI/commit/876c2cdf19051ac26078c010b0440312a467fe5e) | MervinPraison |
-| 2026-12-25 | [fix(gateway): running chats answer before a restart, settings take ef…](https://github.com/MervinPraison/PraisonAI/commit/6b162a8989f6c317e5bade25227e4f779b2c6c9d) | MervinPraison |
-| 2026-12-25 | [fix(recipe): recipes run their own agents, use the input and report f…](https://github.com/MervinPraison/PraisonAI/commit/5e9fcfb0e202c545844ed3d3084e0550c70759cd) | MervinPraison |
-| 2026-12-25 | [fix(agents): shared agents, cancelled workflows and nested steps (#8261)](https://github.com/MervinPraison/PraisonAI/commit/c05e6b13801f427c303d423cec7310257310c94f) | MervinPraison |
-| 2026-12-25 | [fix(cli): vector stores, videos and the other capability commands wor…](https://github.com/MervinPraison/PraisonAI/commit/92af90aabd59ab7966e42ecd6c6afdcaaeeef24d) | MervinPraison |
-| 2026-12-25 | [fix(cli): options after the prompt, YAML event output, project rules …](https://github.com/MervinPraison/PraisonAI/commit/09aad0240285926248031359a3784626b33cac0a) | MervinPraison |
+| 2026-12-26 | [fix(ts): the n8n listener answers this machine, or callers with its t…](https://github.com/MervinPraison/PraisonAI/commit/389c7b9874818f0474454964b48e5e665d5da3c5) | Leebana |
+| 2026-12-26 | [feat(desktop): open the system terminal in the workspace folder (#8532)](https://github.com/MervinPraison/PraisonAI/commit/afaad05a73448b3d868b70932f309aeb45be669d) | praisonai-triage-agent[bot] |
+| 2026-12-26 | [fix: close gaps found while reviewing recent changes (#8545)](https://github.com/MervinPraison/PraisonAI/commit/3a2771828499750827b887ef16aafc3d35aa2d20) | Leebana |
+| 2026-12-26 | [test(ts): compile the samples of the documentation in a check (#8505)](https://github.com/MervinPraison/PraisonAI/commit/203126bb0ac6c4e95669f02bbc5adf674c515c9d) | Leebana |
+| 2026-12-26 | [docs: auto-update documentation parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/86f54e34fb7be656c29dd8665d0a2d8a8a6df179) | MervinPraison |
+| 2026-12-26 | [fix(ts): learn keeps a place for each user, agent and storePath (#8509)](https://github.com/MervinPraison/PraisonAI/commit/77cc3950e51ceed8d1957729f350d6c605060948) | Leebana |
+| 2026-12-26 | [docs: auto-update feature parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/20d380e4c137ec58c38f9ba9173c81e808c21c38) | MervinPraison |
+| 2026-12-26 | [feat(bot): apply channel debounce and ack settings and debounce Whats…](https://github.com/MervinPraison/PraisonAI/commit/bcedec15ceb430b89ea65b4abe17555675aa2dc7) | Leebana |
+| 2026-12-26 | [fix(ts): agents answer in React Native again, tried on an Android emu…](https://github.com/MervinPraison/PraisonAI/commit/7898eeb9c886ccb455bcfa3e26246bc0de0ba076) | Leebana |
+| 2026-12-26 | [fix(agents): report a failed model call as a failed background, subag…](https://github.com/MervinPraison/PraisonAI/commit/432bc59d561119e2a0e8c08812eeef1fe3db2340) | Leebana |
 
 [See all commits ↗](https://github.com/MervinPraison/PraisonAI/commits)
 

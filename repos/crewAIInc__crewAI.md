@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.2k |
-| 🍴 **Forks** | 9.6k |
+| ⭐ **Stars** | 62.3k |
+| 🍴 **Forks** | 9.7k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/crewAIInc/crewAI/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2023-10-27 |
 | 📦 **Latest release** | [1.15.54](https://github.com/crewAIInc/crewAI/releases/tag/1.15.54) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 311.1 MB |
+| 💾 **Size** | 310.9 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
 ### [1.15.54](https://github.com/crewAIInc/crewAI/releases/tag/1.15.54)
-<sub>2026-12-19 · 6d ago</sub>
+<sub>2026-12-19 · 7d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [1.15.53](https://github.com/crewAIInc/crewAI/releases/tag/1.15.53)
-<sub>2026-12-18 · 6d ago</sub>
+<sub>2026-12-18 · 7d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52)
-<sub>2026-12-11 · 13d ago</sub>
+<sub>2026-12-11 · 14d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51)
-<sub>2026-12-08 · 16d ago</sub>
+<sub>2026-12-08 · 17d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50)
-<sub>2026-12-04 · 20d ago</sub>
+<sub>2026-12-04 · 21d ago</sub>
 
 > **What's Changed**
 > **Features**

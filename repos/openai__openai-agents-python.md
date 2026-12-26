@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 31.6k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [15](https://github.com/openai/openai-agents-python/issues) |
+| 🐞 **Open issues + PRs** | [17](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2025-03-11 |
 | 📦 **Latest release** | [v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 208.5 MB |
+| 💾 **Size** | 210.0 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
 ### [v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0)
-<sub>2026-12-24 · yesterday</sub>
+<sub>2026-12-24 · 2d ago</sub>
 
 > **[0.30.0](https://github.com/openai/openai-agents-python/compare/v0.29.0...v0.30.0) (2026-12-24)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.29.0](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)
-<sub>2026-12-21 · 3d ago</sub>
+<sub>2026-12-21 · 4d ago</sub>
 
 > **[0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)
-<sub>2026-12-18 · 6d ago</sub>
+<sub>2026-12-18 · 7d ago</sub>
 
 > **[0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18)**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) — OpenAI Agents SDK v1.0.0-alpha.7 _(pre-release)_
-<sub>2026-12-14 · 10d ago</sub>
+<sub>2026-12-14 · 11d ago</sub>
 
 > **OpenAI Agents SDK for Python v1.0.0-alpha.7**
 > Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arrive. The experimental Temporal adapter adds specialists, concurrent children and searchable tool catalogs.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)
-<sub>2026-12-09 · 15d ago</sub>
+<sub>2026-12-09 · 16d ago</sub>
 
 > **[0.27.0](https://github.com/openai/openai-agents-python/compare/v0.26.2...v0.27.0) (2026-12-09)**
 > **Features**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [fix(examples): cue Twilio callers when phone audio is ready (#7027)](https://github.com/openai/openai-agents-python/commit/9df823344a055f074ff9758cf97e3887b0f0c586) | seratch |
+| 2026-12-26 | [fix: defer manual compaction for pending tool calls and MCP approvals…](https://github.com/openai/openai-agents-python/commit/a5c9c90380becbdc8f5a882e08f911b6a845918f) | seratch |
 | 2026-12-25 | [fix: derive missing token totals in Responses usage (#7021)](https://github.com/openai/openai-agents-python/commit/fa042d96fbb2aac9211b34fe4e1d1c3f4d92ad2f) | seratch |
 | 2026-12-25 | [fix: reject unsafe resume after cancelling server-managed function ca…](https://github.com/openai/openai-agents-python/commit/28adceafc3f9c15b35b9bc66da69467b89221c22) | seratch |
 | 2026-12-25 | [fix: verify Blaxel Drive mounts and protect shared attachments (#7019)](https://github.com/openai/openai-agents-python/commit/11479bb96864f9e4ff8595a1d7dace59710e6d81) | seratch |
@@ -102,8 +104,6 @@
 | 2026-12-25 | [Ask callers to check tool side effects before starting a new run (#7010)](https://github.com/openai/openai-agents-python/commit/0cedc81482a9243cc1ba78969a80a49930415419) | tibo-openai |
 | 2026-12-25 | [Report uncertain Realtime tool output delivery without promising a re…](https://github.com/openai/openai-agents-python/commit/86187011c05fd86ae791f32aa43b23c2268c21f9) | tibo-openai |
 | 2026-12-25 | [docs: document the initialized AdvancedSQLiteSession schema (#7011)](https://github.com/openai/openai-agents-python/commit/6097b303fd4c074a6255172150eb99ecd07c598a) | seratch |
-| 2026-12-24 | [release: 0.30.0 (#6911)](https://github.com/openai/openai-agents-python/commit/46167fb392dda864984e2097f4157a9cef588588) | openai-sdks[bot] |
-| 2026-12-24 | [fix: respect Redis client encoding when reading and popping session h…](https://github.com/openai/openai-agents-python/commit/8f1db06eb22b21241bdb89de847eb65f8a8b7131) | seratch |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

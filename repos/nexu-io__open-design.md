@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 113.5k |
+| ⭐ **Stars** | 113.6k |
 | 🍴 **Forks** | 12.7k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/nexu-io/open-design/issues) |
 | 💻 **Languages** | TypeScript 72% · HTML 21% · CSS 4% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-design` `byok` `design-systems` `claude-design` `hermes-agent` `agent-skills` `desktop-app` `figma-alternative` `prototyping` `ui-generator` `claude-code-for-design` `codex-design` `cursor-design` `deepseek-harness` `dsh-plugin` `dsh` `deepseek` `desktop-apps` `local-first` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-04-28 |
 | 📦 **Latest release** | [open-design-v0.27.4](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1913.8 MB |
+| 💾 **Size** | 1915.3 MB |
 | 🌐 **Website** | https://open-design.ai |
 
 ## 📦 Recent releases
 
+### [desktop-next-v1.0.0-beta.3](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.3) — OpenDesign 1.0.0-beta.3 _(pre-release)_
+<sub>2026-12-26 · today</sub>
+
+> **OpenDesign 1.0.0-beta.3**
+> **What’s new**
+> - **First Windows beta** — Tested only on virtual machines so far, with no results yet from physical PCs. Please report any problems.
+> - **Downloads** — When quitting or switching accounts, the default is to wait for downloads to finish. Cancel interrupted downloads even offline, or reconnect to resume supported files.
+> - **Project recovery** — If your session expires, sign back in with the same account so OpenDesign can try to reopen your Studio project.
+> - **Updates** — Manual checks now explain network, disk space and verification errors. If OpenDesign recorded an unfinished update, the next normal launch offers **Retry** or **Later**.
+> …
+
 ### [desktop-next-v1.0.0-beta.2](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.2) — OpenDesign 1.0.0-beta.2 _(pre-release)_
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > New OpenDesign desktop app (beta)
 > - This beta is available for Mac only and requires macOS 13 or later. If your Mac has Apple silicon, download the file with arm64 in its name. If it has an Intel processor, choose the file with x64 in its name. We haven’t tested the Intel version on an Intel Mac yet. Please let us know if you run into any problems.
@@ -47,12 +58,12 @@
 > …
 
 ### [desktop-next-updates](https://github.com/nexu-io/open-design/releases/tag/desktop-next-updates) — Desktop Next Updates _(pre-release)_
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > These files are for automatic updates. To install OpenDesign, download the installer from the separate desktop beta release.
 
 ### [desktop-next-v1.0.0-beta.1](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.1) — OpenDesign 1.0.0-beta.1 _(pre-release)_
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > New OpenDesign desktop app (beta)
 > - This beta is available for Mac only and requires macOS 13 or later. If your Mac has Apple silicon, download the file with arm64 in its name. If it has an Intel processor, choose the file with x64 in its name. We haven’t tested the Intel version on an Intel Mac yet. Please let us know if you run into any problems.
@@ -63,7 +74,7 @@
 > …
 
 ### [open-design-v0.27.4](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4) — Open Design 0.27.4
-<sub>2026-12-09 · 15d ago</sub>
+<sub>2026-12-09 · 16d ago</sub>
 
 > **Summary**
 > - channel: stable
@@ -71,17 +82,6 @@
 > - R2 metadata: https://releases.open-design.ai/stable/latest/metadata.json
 > - E2E report: https://releases.open-design.ai/stable/versions/0.27.4/report.zip
 > - mac signed/notarized: true
-> …
-
-### [open-design-v0.27.3](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.3) — Open Design 0.27.3 — More Cloud Models, Smoother Desktop
-<sub>2026-12-02 · 22d ago</sub>
-
-> **🌟 Codename: *More Cloud Models, Smoother Desktop***
-> Open Design 0.27.3 expands the Cloud image and video catalog, restores previews in the design library, and addresses desktop issues when signing in or quitting.
-> **🔥 Highlights**
-> - **More Cloud image models in the picker.** The image picker shows all nine supported Cloud image models, including Seedream 5.5, Seedream 5.0 Flash, and GPT Image 2.6 Flare and Sunburst. The Agent also looks up the workspace's Cloud catalog when you request a model by name. [#9593](https://github.com/nexu-io/open-design/pull/9593) · [#9645](https://github.com/nexu-io/open-design/pull/9645)
-> - **More Cloud video choices and clearer duration limits.** Seedance 2.5, Seedance 2.5 Flash, and Wan 2.7 appear in the Cloud catalog when available to your workspace. Open Design checks the selected model's supported duration before submitting the request. [#9572](https://github.com/nexu-io/open-design/pull/9572) · [#9669](https://github.com/nexu-io/open-design/pull/9669)
-> - **Copy a Motion brief from GitHub.** Browse 40 references in the English and Chinese Motion galleries, then copy a brief to give the Agent a starting point. [#9465](https://github.com/nexu-io/open-design/pull/9465)
 > …
 
 ## 🔨 Latest commits

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 116.3k |
+| ⭐ **Stars** | 116.4k |
 | 🍴 **Forks** | 14.8k |
 | 🐞 **Open issues + PRs** | [1.6k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2526.7 MB |
+| 💾 **Size** | 2526.4 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [chore(deps): bump hono to 4.13.28 (#55864)](https://github.com/supabase/supabase/commit/98246072d25f51d0f61ce7e229fab00fab4fb0c0) | supabase-vercel-tedd[bot] |
 | 2026-12-25 | [fix(studio): avoid upload filename collisions after numbered copies a…](https://github.com/supabase/supabase/commit/dd9aa24556068555582554a3aa6943fd8bf35767) | tcoreal |
 | 2026-12-25 | [chore(deps): bump es-toolkit to 1.54.0 (#55835)](https://github.com/supabase/supabase/commit/63971ebcd2869a6f876dd502a2ca4e349fdbd781) | supabase-vercel-tedd[bot] |
 | 2026-12-25 | [chore(www): bump MCP server card to 0.23.0 (#55843)](https://github.com/supabase/supabase/commit/27202a3e3c78781dc371a74a15cba91310307c0a) | claude[bot] |
@@ -103,7 +104,6 @@
 | 2026-12-24 | [docs(billing): fix the active payment method step and add Pay now to …](https://github.com/supabase/supabase/commit/2bf71395751145a14768f871608816fbf0c554b3) | Heman10x-NGU |
 | 2026-12-24 | [docs(database): name the services that hold their own connection pool…](https://github.com/supabase/supabase/commit/2a745048f1853f72eb7c355338de877f43bcfc5f) | nrichers |
 | 2026-12-23 | [chore(deps): bump axios to 1.22.0 (#55805)](https://github.com/supabase/supabase/commit/4248a88e81a62cf66d924617cc4a5e4aeeb4b0c2) | supabase-vercel-tedd[bot] |
-| 2026-12-23 | [feat: Display a different status for refunded invoices (#55750)](https://github.com/supabase/supabase/commit/d8f8ed650dd3bb17b083f28f0e96fa68e6960cbf) | danielmx-dev |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

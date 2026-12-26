@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 26.0k |
-| 🍴 **Forks** | 404 |
-| 🐞 **Open issues + PRs** | [248](https://github.com/experientiallabs/experiential/issues) |
+| ⭐ **Stars** | 26.1k |
+| 🍴 **Forks** | 407 |
+| 🐞 **Open issues + PRs** | [249](https://github.com/experientiallabs/experiential/issues) |
 | 💻 **Languages** | Python 71% · Rust 16% · TypeScript 12% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-25 (yesterday) |
 | 📅 **Created** | 2026-06-24 |
 | 📦 **Latest release** | [exp-code-desktop-v0.2.1](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.2.1) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [sdk-0.8.0rc1](https://github.com/experientiallabs/experiential/releases/tag/sdk-0.8.0rc1) — Experiential 0.8.0rc1 _(pre-release)_
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > **Experiential 0.8.0rc1** is a release candidate for [#1638](https://github.com/experientiallabs/experiential/pull/1638). It packages commit `6730832007` with only the project and lockfile version changed.
 > This breaking release focuses on serving, capture, trace preparation, environment builds and evaluation. It removes the legacy optimization workflow. Check the [release scope](https://github.com/experientiallabs/experiential/blob/sdk-0.8.0rc1/docs/release-scope.md) before upgrading. The native gateway requirement remains `exp-gateway-native==0.3.226`.
@@ -47,7 +47,7 @@
 > …
 
 ### [exp-code-desktop-v0.2.1](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.2.1) — Exp Desktop 0.2.1
-<sub>2026-12-21 · 4d ago</sub>
+<sub>2026-12-21 · 5d ago</sub>
 
 > Exp Desktop 0.2.1
 > **What's new**
@@ -58,7 +58,7 @@
 > …
 
 ### [exp-code-desktop-v0.2.0](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.2.0) — Exp Desktop 0.2.0
-<sub>2026-12-20 · 4d ago</sub>
+<sub>2026-12-20 · 5d ago</sub>
 
 > Exp Desktop 0.2.0
 > Choose an installer for your computer. Exp Desktop includes the exp-code agent and its runtime.
@@ -69,12 +69,12 @@
 > …
 
 ### [exp-code-v0.1.17](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.17) — exp-code 0.1.17
-<sub>2026-12-16 · 8d ago</sub>
+<sub>2026-12-16 · 9d ago</sub>
 
 > exp-code 0.1.17: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 
 ### [exp-code-v0.1.16](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.16) — exp-code 0.1.16
-<sub>2026-12-12 · 12d ago</sub>
+<sub>2026-12-12 · 13d ago</sub>
 
 > exp-code 0.1.16: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 

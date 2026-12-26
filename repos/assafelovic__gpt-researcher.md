@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 31.3k |
 | 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [159](https://github.com/assafelovic/gpt-researcher/issues) |
-| 💻 **Languages** | Python 70% · TypeScript 21% · JavaScript 4% · CSS 3% |
+| 🐞 **Open issues + PRs** | [9](https://github.com/assafelovic/gpt-researcher/issues) |
+| 💻 **Languages** | Python 74% · TypeScript 18% · JavaScript 4% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `python` `agent` `automation` `research` `search` `webscraping` `llms` `deepresearch` `mcp` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-19 (6d ago) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2023-05-12 |
-| 📦 **Latest release** | [v3.8.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.1) — 2026-12-16 |
+| 📦 **Latest release** | [v3.9.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.9.0) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 58.4 MB |
+| 💾 **Size** | 58.9 MB |
 | 🌐 **Website** | https://gptr.dev |
 
 ## 📦 Recent releases
 
+### [v3.9.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.9.0) — v3.9.0 - Security fixes and more reliable multi-agent reports
+<sub>2026-12-26 · today</sub>
+
+> **Security**
+> **Please upgrade if you run the web UI.** This release fixes two security problems.
+> - **Script injection through chat replies.** The web UI served by the FastAPI backend displayed chat replies as raw HTML, so a web page found by the chat's search could run script in the page and, by default, start commands on the host. Chat replies and history entries are now sanitised, and local MCP commands from the browser are blocked by default. See [GHSA-xf9m-f693-q3pw](https://github.com/assafelovic/gpt-researcher/security/advisories/GHSA-xf9m-f693-q3pw). Thanks to @amanverma-wsu, @swarnpriya, @gaopeng32 and @basavesh for the report.
+> - **Template injection in PDF export.** md2pdf 2.0 to 4.0 ran report text as a template ([GHSA-frgf-vm55-4hj8](https://github.com/jmaupetit/md2pdf/security/advisories/GHSA-frgf-vm55-4hj8)). md2pdf is removed. PDFs are now rendered directly with WeasyPrint, with the same look. Thanks to @zuraiz-anjum for the report.
+> You can now report vulnerabilities privately from the repository's Security tab.
+> **Before you upgrade**
+> …
+
 ### [v3.8.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.1) — v3.8.1 - Performance and bug fixes
-<sub>2026-12-16 · 9d ago</sub>
+<sub>2026-12-16 · 10d ago</sub>
 
 > **What's Changed**
 > * ci: remove the dead AWS ECR build and Terraform deploy workflows by @assafelovic in https://github.com/assafelovic/gpt-researcher/pull/2276
@@ -58,7 +69,7 @@
 > …
 
 ### [v3.7.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.7.0) — Jev update and many bug fixes and improvements
-<sub>2026-09-26 · 2mo ago</sub>
+<sub>2026-09-26 · 3mo ago</sub>
 
 > **Smarter context, no embeddings required**
 > GPT Researcher now picks the context it sends to the LLM by **usefulness, not similarity**.
@@ -79,31 +90,20 @@
 > * chore: remove the dead poetry dependency block, test the declared Python floor by @assafelovic in https://github.com/assafelovic/gpt-researcher/pull/2075
 > …
 
-### [v3.6.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.6.0)
-<sub>2026-07-18 · 5mo ago</sub>
-
-> Introducing a super stable version with enhanced improvements across security, stability and performance. We're also introducing a collaboration with Langchain with the latest deep agents framework here - https://github.com/assafelovic/gpt-researcher/tree/main/deep_agents
-> Thank you and welcome to all the new contributors!
-> **What's Changed**
-> * security: sanitize untrusted content, add SECURITY.md, pin brotli by @assafelovic in https://github.com/assafelovic/gpt-researcher/pull/1820
-> * Fix silently dropped token limits, real usage-based cost tracking, and research pipeline robustness by @assafelovic in https://github.com/assafelovic/gpt-researcher/pull/1861
-> * Add Deep Agents example: GPT Researcher as the research engine in a LangChain deep agent by @assafelovic in https://github.com/assafelovic/gpt-researcher/pull/1857
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [Merge pull request #2511 from wangentong50-cmyk/fix/editor-plan-date-…](https://github.com/assafelovic/gpt-researcher/commit/972de01cdb27dd5008f165d54cf813189b2a2d2e) | assafelovic |
-| 2026-12-19 | [Merge pull request #2513 from wangentong50-cmyk/fix/resource-report-l…](https://github.com/assafelovic/gpt-researcher/commit/a6c4dda6ee62ea8ba37f555400552da22c292c80) | assafelovic |
-| 2026-12-19 | [Merge pull request #2512 from wangentong50-cmyk/fix/report-format-lan…](https://github.com/assafelovic/gpt-researcher/commit/ffbd2880f167d7f370ffadb217570f69983c8590) | assafelovic |
-| 2026-12-19 | [Merge pull request #2520 from wangentong50-cmyk/fix-subtopic-custom-p…](https://github.com/assafelovic/gpt-researcher/commit/825ebdb312e05e0e5e3c3e25c22375700dbbb9b7) | assafelovic |
-| 2026-12-19 | [Merge pull request #2509 from wangentong50-cmyk/fix-research-id-colli…](https://github.com/assafelovic/gpt-researcher/commit/9dd5b71117ad1da70f71c273ee27848c2725a196) | assafelovic |
-| 2026-12-19 | [Merge pull request #2500 from wangentong50-cmyk/fix/retriever-plugin-…](https://github.com/assafelovic/gpt-researcher/commit/bb8dec9f5822ef89cba3a8b06c1326b1efe593cd) | assafelovic |
-| 2026-12-19 | [Merge pull request #2503 from wangentong50-cmyk/fix-empty-vector-stor…](https://github.com/assafelovic/gpt-researcher/commit/ce34601976b53b87b18d1f486f9595358112283d) | assafelovic |
-| 2026-12-19 | [fix(report): honor custom_prompt for subtopic reports](https://github.com/assafelovic/gpt-researcher/commit/a6a60ba393df82c3808a38157943d4c230ff345c) | wangentong50-cmyk |
-| 2026-12-18 | [fix(prompts): only ask for source URLs in web resource reports](https://github.com/assafelovic/gpt-researcher/commit/779ec5cf8912458770c946996c04233b899a732c) | wangentong50-cmyk |
-| 2026-12-18 | [test(report): regression tests for report_format/language prompts (#2…](https://github.com/assafelovic/gpt-researcher/commit/dbc8df936640fc16ee92196c8119800a27d6a7b1) | wangentong50-cmyk |
+| 2026-12-26 | [Merge pull request #2623 from assafelovic/release/3.9.0](https://github.com/assafelovic/gpt-researcher/commit/5a97acc4c0b66c6f5036210a5dfb7ccb4771303a) | assafelovic |
+| 2026-12-26 | [fix(vision): leave room for reasoning when describing charts](https://github.com/assafelovic/gpt-researcher/commit/77f9c94b6923efa1fca37c6b303ff78cb055b402) | assafelovic |
+| 2026-12-26 | [Merge research cache, image understanding and PDF tables](https://github.com/assafelovic/gpt-researcher/commit/7a1046edd33806cb488966a033b26caa5db2c76c) | assafelovic |
+| 2026-12-26 | [Merge stop button, startup key check and MiniMax-M4](https://github.com/assafelovic/gpt-researcher/commit/4382333f2b02b632d9c883ffe3e6072443f05f0f) | assafelovic |
+| 2026-12-26 | [Merge cost budget, context observer event and citation verifier](https://github.com/assafelovic/gpt-researcher/commit/6d71cfb8eef6ba8ca3df63f26c973baee40771e0) | assafelovic |
+| 2026-12-26 | [fix(multi-agents): say which findings stopped a requested layout](https://github.com/assafelovic/gpt-researcher/commit/f4c2dde5762381713105814cff954af846d9a15b) | assafelovic |
+| 2026-12-26 | [Merge release head 8b1a8bbb into triage/F](https://github.com/assafelovic/gpt-researcher/commit/752e5537a3ea3e76f03c05b9531015644f5b0cd2) | assafelovic |
+| 2026-12-26 | [fix(citations): make the citation verifier safe and linear on untrust…](https://github.com/assafelovic/gpt-researcher/commit/2c1621f79f9ea2d92873b857015e1f38cb5691e3) | assafelovic |
+| 2026-12-26 | [feat(pdf): optional Markdown layout for numeric PDF tables](https://github.com/assafelovic/gpt-researcher/commit/6dac531c42cafd4dc2e085932e97f335b24444f9) | assafelovic |
+| 2026-12-26 | [feat(minimax): add MiniMax-M4 and use documented output limits](https://github.com/assafelovic/gpt-researcher/commit/f50600244155f68ae79cbd8dd1feda663c566383) | assafelovic |
 
 [See all commits ↗](https://github.com/assafelovic/gpt-researcher/commits)
 

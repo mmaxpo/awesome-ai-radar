@@ -23,10 +23,10 @@
 | ⭐ **Stars** | 75.3k |
 | 🍴 **Forks** | 12.2k |
 | 🐞 **Open issues + PRs** | [26](https://github.com/asgeirtj/system_prompts_leaks/issues) |
-| 💻 **Languages** | Python 53% · JavaScript 45% · HTML 1% |
+| 💻 **Languages** | JavaScript 95% · HTML 2% · Shell 1% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | `ai` `anthropic` `chatbot` `chatgpt` `claude` `claude-code` `codex` `gemini` `generative-ai` `google` `llm` `openai` `prompt-engineering` `ai-agents` `system-prompts` `cursor` `grok` `ai-prompts` `prompt` `system-prompt` |
-| 🕒 **Last activity** | 2026-12-23 (2d ago) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2025-05-03 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -40,6 +40,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [Update .gitattributes](https://github.com/asgeirtj/system_prompts_leaks/commit/cf1f57535147f21b67978bb049f93fea4f7d1632) | asgeirtj |
 | 2026-12-23 | [Add ChatGPT Skydive system prompt](https://github.com/asgeirtj/system_prompts_leaks/commit/b0a3126c7ca92fad7a1fe1ee44acaab8292ed563) | asgeirtj |
 | 2026-12-22 | [Update claude-code agents (2.1.355)](https://github.com/asgeirtj/system_prompts_leaks/commit/5fe085091e4d77bd1aa6dd9da86a46351119eb9a) | asgeirtj |
 | 2026-12-22 | [Update claude-code skills (2.1.355)](https://github.com/asgeirtj/system_prompts_leaks/commit/186090685a441ba8b7cbd453c3decd735eb9ab34) | asgeirtj |
@@ -49,7 +50,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-22 | [Add official Claude Opus 5.6 and Sonnet 5.6 system prompts (December …](https://github.com/asgeirtj/system_prompts_leaks/commit/3775ff3c1b48077e5f997d20455ea10f0d17ee6f) | asgeirtj |
 | 2026-12-22 | [Add Claude Opus 5.6 and Sonnet 5.6 system prompts (claude.ai)](https://github.com/asgeirtj/system_prompts_leaks/commit/5174aba19bfa6201da7a7d394ba28573bee59cd1) | asgeirtj |
 | 2026-12-20 | [Update Claude Science skills](https://github.com/asgeirtj/system_prompts_leaks/commit/458e7ece122c924e38b5066abe90cf78eb37a348) | asgeirtj |
-| 2026-12-20 | [Update claude-code agents (2.1.353)](https://github.com/asgeirtj/system_prompts_leaks/commit/36b42c43bbf03df4112e0c9705159d74f30dbbbb) | asgeirtj |
 
 [See all commits ↗](https://github.com/asgeirtj/system_prompts_leaks/commits)
 

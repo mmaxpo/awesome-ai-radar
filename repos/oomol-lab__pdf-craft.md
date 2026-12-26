@@ -24,7 +24,7 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `document` `ocr` `pdf` `deepseek-ocr` `book-digitization` `deepseek-ocr-2` `document-processing` `ebook` `epub` `epub-translation` `markdown` `pdf-converter` `pdf-parser` `pdf-to-epub` `pdf-to-markdown` `pdf-translation` `python` `scanned-pdf` `text-extraction` `translation` |
-| 🕒 **Last activity** | 2026-12-18 (7d ago) |
+| 🕒 **Last activity** | 2026-12-18 (8d ago) |
 | 📅 **Created** | 2025-02-12 |
 | 📦 **Latest release** | [v2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1)
-<sub>2026-12-12 · 13d ago</sub>
+<sub>2026-12-12 · 14d ago</sub>
 
 > **PDF Craft v2.7.1**
 > PDF Craft 2.7.1 fixes a security issue in PDF write-back by removing local
@@ -45,7 +45,7 @@
 > …
 
 ### [v2.7.0](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.0)
-<sub>2026-12-01 · 24d ago</sub>
+<sub>2026-12-01 · 25d ago</sub>
 
 > **PDF Craft v2.7.0**
 > PDF Craft 2.7.0 adds two remote OCR backends for scanned PDFs, contributed by
@@ -78,7 +78,7 @@
 > …
 
 ### [v2.6.5](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.6.5)
-<sub>2026-10-26 · 1mo ago</sub>
+<sub>2026-10-26 · 2mo ago</sub>
 
 > **PDF Craft v2.6.5**
 > PDF Craft 2.6.5 adds translation-size previews and operation-scoped resource

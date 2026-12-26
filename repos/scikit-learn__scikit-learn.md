@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 68.7k |
-| 🍴 **Forks** | 27.8k |
+| 🍴 **Forks** | 27.9k |
 | 🐞 **Open issues + PRs** | [2.2k](https://github.com/scikit-learn/scikit-learn/issues) |
 | 💻 **Languages** | Python 92% · Cython 6% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
-| 🕒 **Last activity** | 2026-12-24 (yesterday) |
+| 🕒 **Last activity** | 2026-12-24 (2d ago) |
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — Scikit-learn 1.10.0
-<sub>2026-12-10 · 15d ago</sub>
+<sub>2026-12-10 · 16d ago</sub>
 
 > We're happy to announce the 1.10.0 release.
 > You can read the release highlights under https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_10_0.html and the long version of the change log under https://scikit-learn.org/stable/whats_new/v1.10.html

@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 61.1k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [565](https://github.com/MemPalace/mempalace/issues) |
+| 🐞 **Open issues + PRs** | [571](https://github.com/MemPalace/mempalace/issues) |
 | 💻 **Languages** | Python 95% · JavaScript 2% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chromadb` `llm` `mcp` `memory` `python` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-04-05 |
 | 📦 **Latest release** | [v3.12.1](https://github.com/MemPalace/mempalace/releases/tag/v3.12.1) — 2026-12-25 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 37.9 MB |
+| 💾 **Size** | 38.4 MB |
 | 🌐 **Website** | http://mempalaceofficial.com/ |
 
 ## 📦 Recent releases
 
 ### [v3.12.1](https://github.com/MemPalace/mempalace/releases/tag/v3.12.1) — v3.12.1 — new installs work again
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > MemPalace 3.12.1 fixes new installs. 3.12.0 set no upper limit on `tokenizers`, so on Python 3.11 and newer a fresh install picks tokenizers 1.0, and every command that embeds text fails, including mining and search. Nothing else changes from 3.12.0.
 > **Bug fixes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [fix(hooks): enforce editor routing and bounded daemon submission (#2636)](https://github.com/MemPalace/mempalace/commit/8246b2eaad376a312a203ff258a6e0c8bbf8b94d) | milla-jovovich |
-| 2026-12-25 | [Merge develop into PR #2636 for exact-base validation](https://github.com/MemPalace/mempalace/commit/9704bd146c0bed2a1695624497393c9699ff2f7b) | milla-jovovich |
-| 2026-12-25 | [fix(hooks): require proven completion and wing-scoped transcript dedu…](https://github.com/MemPalace/mempalace/commit/9ee9097387e8b830a10cf136702b6a9f339e92c0) | milla-jovovich |
-| 2026-12-25 | [Merge develop into PR #3248 for exact-base validation](https://github.com/MemPalace/mempalace/commit/c24400775b06ff6f01c067090fb3925a4c761eca) | milla-jovovich |
-| 2026-12-25 | [docs: explain SQLite exact search costs before large imports (#3247)](https://github.com/MemPalace/mempalace/commit/11fd4601813644d27bb4dee07e2113990ccaf14f) | milla-jovovich |
-| 2026-12-25 | [Merge develop into PR #3247 for exact-base validation](https://github.com/MemPalace/mempalace/commit/576b60a93ceec15ce342aca06f20af8e127117e7) | milla-jovovich |
-| 2026-12-25 | [test(locking): verify exclusive succession after writer death (#3246)](https://github.com/MemPalace/mempalace/commit/cd28dc52a40fb318a86522d79c6395482277c1ef) | milla-jovovich |
-| 2026-12-25 | [Merge develop into PR #3246 for exact-base validation](https://github.com/MemPalace/mempalace/commit/72e09c1bb262cba7fa3c20265faba5c62a0c1c68) | milla-jovovich |
-| 2026-12-25 | [fix(hallways): preserve legacy records and count compatibility (#2271)](https://github.com/MemPalace/mempalace/commit/f02bf49997ce7590679020f653d1001baae8f126) | milla-jovovich |
-| 2026-12-25 | [Merge develop into PR #2271 for exact-base validation](https://github.com/MemPalace/mempalace/commit/aeed0e8b932ce37c8b2e0dc60e8f1666ff705862) | milla-jovovich |
+| 2026-12-25 | [Merge pull request #3288 from MemPalace/docs/changelog-3.13.0-missing](https://github.com/MemPalace/mempalace/commit/8815db887bd3c6a078cc9bcdffacecf5f898b408) | domiscd |
+| 2026-12-25 | [Merge pull request #3291 from MemPalace/fix/exchange-timestamps](https://github.com/MemPalace/mempalace/commit/ee9c165b11df30471d1b9e5a1b717bd122168214) | domiscd |
+| 2026-12-25 | [Merge pull request #3275 from MemPalace/fix/short-session-verbatim](https://github.com/MemPalace/mempalace/commit/ae485c0c6cf12726e8fd266fd9d2ea48550f7614) | domiscd |
+| 2026-12-25 | [Merge pull request #3226 from whoashish115/fix/aider-history-markers](https://github.com/MemPalace/mempalace/commit/b0249adf6928935226ec8090b0812c94a475a56e) | domiscd |
+| 2026-12-25 | [Merge pull request #3249 from Wrestle7/fix/replay-closed-fact-alongsi…](https://github.com/MemPalace/mempalace/commit/ce33524b0269ff6e3351f229a596f5bcc1148499) | domiscd |
+| 2026-12-25 | [docs(changelog): cover the fixes merged for 3.13.0](https://github.com/MemPalace/mempalace/commit/30f736003f01edb25e9688f33e22d3716f466a2a) | domiscd |
+| 2026-12-25 | [Merge develop into fix/exchange-timestamps](https://github.com/MemPalace/mempalace/commit/cb61d6c54547226afee8b9ee52f48553fa4b2ae4) | domiscd |
+| 2026-12-25 | [Merge pull request #3262 from MemPalace/fix/moved-drawer-mine-collision](https://github.com/MemPalace/mempalace/commit/a375a5f40525823420749530d09deb10b3b993f9) | domiscd |
+| 2026-12-25 | [Merge pull request #3311 from MemPalace/fix/tunnel-write-bad-record](https://github.com/MemPalace/mempalace/commit/8cf788f5de361b0aebe8244086936aa7bd1eb512) | domiscd |
+| 2026-12-25 | [Merge pull request #3261 from MemPalace/fix/cursor-mine-parser-python](https://github.com/MemPalace/mempalace/commit/f8046f1927c9ec7a5e2baa7877303265d8987464) | domiscd |
 
 [See all commits ↗](https://github.com/MemPalace/mempalace/commits)
 

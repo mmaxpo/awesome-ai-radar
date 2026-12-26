@@ -22,26 +22,37 @@
 |---|---|
 | ⭐ **Stars** | 36.5k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [127](https://github.com/NandhaKishorM/laya/issues) |
-| 💻 **Languages** | Python 48% · Rust 11% · Java 11% · C# 10% · TypeScript 7% |
+| 🐞 **Open issues + PRs** | [108](https://github.com/NandhaKishorM/laya/issues) |
+| 💻 **Languages** | Python 49% · Rust 11% · Java 11% · C# 10% · TypeScript 7% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `calibration` `classification` `decision-model` `huggingface` `jev` `modernbert` `multilingual` `nlp` `python` `pytorch` `routing` `typed-decisions` `zero-shot` |
-| 🕒 **Last activity** | 2026-12-22 (2d ago) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-09-18 |
-| 📦 **Latest release** | [v0.6.0](https://github.com/NandhaKishorM/laya/releases/tag/v0.6.0) — 2026-12-09 |
+| 📦 **Latest release** | [v0.7.0](https://github.com/NandhaKishorM/laya/releases/tag/v0.7.0) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 26.8 MB |
+| 💾 **Size** | 27.6 MB |
 | 🌐 **Website** | https://huggingface.co/convaiinnovations/laya |
 
 ## 📦 Recent releases
 
+### [v0.7.0](https://github.com/NandhaKishorM/laya/releases/tag/v0.7.0)
+<sub>2026-12-26 · today</sub>
+
+> **What's Changed**
+> * fix(agno): forward task and lang_guess to remote decisions by @xqnode in https://github.com/NandhaKishorM/laya/pull/1685
+> * feat(dotnet): language detection diagnostics and the batch sort report by @kevin-gatimu in https://github.com/NandhaKishorM/laya/pull/1634
+> * feat(rust): language detection diagnostics and the batch sort report by @kevin-gatimu in https://github.com/NandhaKishorM/laya/pull/1635
+> * feat(dotnet): prediction hooks on the engine by @kevin-gatimu in https://github.com/NandhaKishorM/laya/pull/1636
+> * feat(rust): prediction hooks on the engine by @kevin-gatimu in https://github.com/NandhaKishorM/laya/pull/1637
+> …
+
 ### [v0.6.0](https://github.com/NandhaKishorM/laya/releases/tag/v0.6.0)
-<sub>2026-12-09 · 15d ago</sub>
+<sub>2026-12-09 · 16d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.13...v0.6.0
 
 ### [v0.5.13](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.13)
-<sub>2026-12-07 · 17d ago</sub>
+<sub>2026-12-07 · 18d ago</sub>
 
 > **What's Changed**
 > * fix(verify): --record stamps the revision its hashes were measured at by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1607
@@ -52,12 +63,12 @@
 > …
 
 ### [v0.5.12](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.12)
-<sub>2026-12-02 · 22d ago</sub>
+<sub>2026-12-02 · 23d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.11...v0.5.12
 
 ### [v0.5.11](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.11)
-<sub>2026-12-02 · 22d ago</sub>
+<sub>2026-12-02 · 23d ago</sub>
 
 > **What's Changed**
 > * fix(agent): read the checkpoint config and calibration as utf-8-sig by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1612
@@ -67,25 +78,20 @@
 > * fix(ts): an empty probabilities object has no option-count bucket, as Python does by @leninworld in https://github.com/NandhaKishorM/laya/pull/1545
 > …
 
-### [v0.5.10](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.10)
-<sub>2026-11-30 · 24d ago</sub>
-
-> **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.9...v0.5.10
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [README: a simpler laya architecture animation](https://github.com/NandhaKishorM/laya/commit/94d7f2cbfff46b796ca8bd487179f02a952cd4dd) | NandhaKishorM |
-| 2026-12-22 | [laya-cpp: lang_detect.json has 107 rows since #1747](https://github.com/NandhaKishorM/laya/commit/a4d46ef68406cf183af3c7824a3b2191bc5f9a66) | NandhaKishorM |
-| 2026-12-22 | [laya-ts: skip the structured.json rows past 2^53 that #1741 added](https://github.com/NandhaKishorM/laya/commit/f6c626569943e77d8d7109134888640211789723) | NandhaKishorM |
-| 2026-12-22 | [laya-java: option_stability.json as #1737 and #1739 recorded it under…](https://github.com/NandhaKishorM/laya/commit/6393eb3c1b67f80d7ad5e2090661639fa35b9738) | NandhaKishorM |
-| 2026-12-22 | [README: animate how laya itself decides](https://github.com/NandhaKishorM/laya/commit/19521e9c7667c70fbd847af0773afaf152c98fe5) | NandhaKishorM |
-| 2026-12-22 | [Ignore the SHA-256 digests gitleaks reads as keys in the revision-pro…](https://github.com/NandhaKishorM/laya/commit/017aaeccf50f8d7cc7fba3af1288655a36447bc3) | NandhaKishorM |
-| 2026-12-22 | [Merge pull request #1755 from bujishx/validate-shortlist-shape](https://github.com/NandhaKishorM/laya/commit/c71bed874a4f2972b89e0bf48ac34d4733ae2b76) | NandhaKishorM |
-| 2026-12-22 | [Merge pull request #1753 from kevin-gatimu/ci/parity-speedup](https://github.com/NandhaKishorM/laya/commit/1cfb90d145d334a192ec3bcc07ce47aedd3a606c) | NandhaKishorM |
-| 2026-12-22 | [Merge pull request #1752 from arcusbuilds/perf/resident-16bit-weights](https://github.com/NandhaKishorM/laya/commit/fdb97a192df49f8368c3d98483785ac6b35f4e62) | NandhaKishorM |
-| 2026-12-22 | [Merge pull request #1751 from kevin-gatimu/fix/ts-predict-batch-error…](https://github.com/NandhaKishorM/laya/commit/3899a0bc2832e21424f7c4936e142a2f48e79702) | NandhaKishorM |
+| 2026-12-26 | [chore(release): laya 0.7.0](https://github.com/NandhaKishorM/laya/commit/e61e9238bb45e4b75543104b429bff61e9ef8170) | NandhaKishorM |
+| 2026-12-26 | [Merge pull request #1783 from NandhaKishorM/laya-shield](https://github.com/NandhaKishorM/laya/commit/dbca5e3d82dadd846ca28988093c4710e20c2153) | NandhaKishorM |
+| 2026-12-26 | [Merge pull request #1782 from GoldArowana/fix/shortlist-cache-f32-b02…](https://github.com/NandhaKishorM/laya/commit/e7d4dfdef93b4db9d86e520c56e4da86a76b9f6f) | NandhaKishorM |
+| 2026-12-26 | [Merge pull request #1781 from GoldArowana/fix/batch-confidence-types-…](https://github.com/NandhaKishorM/laya/commit/97523d73297c01633a7cb38951ee53bb34fbd8ce) | NandhaKishorM |
+| 2026-12-26 | [Merge pull request #1780 from xinpingzh/fix/ts-router-load-lifecycle](https://github.com/NandhaKishorM/laya/commit/b43cc3e20a82bbaaf96dc5bdd68bf4501d2eb9f9) | NandhaKishorM |
+| 2026-12-26 | [Merge pull request #1779 from PerryLink/fix/vega-expected-score-1757](https://github.com/NandhaKishorM/laya/commit/00093e4b090ba7f774fc2f13bf46de73b4c26f7b) | NandhaKishorM |
+| 2026-12-26 | [Merge pull request #1778 from PerryLink/fix/java-router-predict-budgets](https://github.com/NandhaKishorM/laya/commit/ebdc3f661b61f3600225a9edffae20664fbc2e33) | NandhaKishorM |
+| 2026-12-26 | [Merge pull request #1777 from xqnode/fix/ts-router-decide-batch-call-…](https://github.com/NandhaKishorM/laya/commit/528dfc423414ff502ce1266ce5e0004f36bcd6ec) | NandhaKishorM |
+| 2026-12-26 | [Merge pull request #1774 from dante01yoon/claude/java-agent-config-py…](https://github.com/NandhaKishorM/laya/commit/318db694f7ff4d603bb7fff0f2851e563da11cef) | NandhaKishorM |
+| 2026-12-26 | [Merge pull request #1772 from dante01yoon/claude/java-calibration-box…](https://github.com/NandhaKishorM/laya/commit/c6a62848c163029cbc370a8922ef7cdb3ee40af5) | NandhaKishorM |
 
 [See all commits ↗](https://github.com/NandhaKishorM/laya/commits)
 

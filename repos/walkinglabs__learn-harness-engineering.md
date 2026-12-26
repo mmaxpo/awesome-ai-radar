@@ -18,9 +18,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 27.5k |
+| ⭐ **Stars** | 27.6k |
 | 🍴 **Forks** | 3.2k |
-| 🐞 **Open issues + PRs** | [24](https://github.com/walkinglabs/learn-harness-engineering/issues) |
+| 🐞 **Open issues + PRs** | [25](https://github.com/walkinglabs/learn-harness-engineering/issues) |
 | 💻 **Languages** | TypeScript 83% · Shell 8% · JavaScript 5% · Python 3% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `harness` `harness-engineering` `harness-framework` `llm` `ai` `ai-agent` `agentic` `agentic-ai` `dsh-plugin` `dsh` `ai-agents` |

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 16.0k |
 | 🍴 **Forks** | 1.5k |
-| 🐞 **Open issues + PRs** | [351](https://github.com/Unstructured-IO/unstructured/issues) |
+| 🐞 **Open issues + PRs** | [348](https://github.com/Unstructured-IO/unstructured/issues) |
 | 💻 **Languages** | HTML 84% · Python 15% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `document-parsing` `machine-learning` `nlp` `ocr` `information-retrieval` `data-pipelines` `ml` `preprocessing` `pdf-to-text` `natural-language-processing` `pdf` `pdf-to-json` `document-image-analysis` `donut` `document-image-processing` `document-parser` `docx` `langchain` `llm` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2022-09-26 |
 | 📦 **Latest release** | [0.27.40](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.40) — 2026-12-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 239.3 MB |
+| 💾 **Size** | 239.4 MB |
 | 🌐 **Website** | https://www.unstructured.io/ |
 
 ## 📦 Recent releases
 
 ### [0.27.40](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.40)
-<sub>2026-12-20 · 4d ago</sub>
+<sub>2026-12-20 · 5d ago</sub>
 
 > **What's Changed**
 > **Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [0.27.39](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39)
-<sub>2026-12-02 · 23d ago</sub>
+<sub>2026-12-02 · 24d ago</sub>
 
 > **What's Changed**
 > **Other changes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [docs(text_type): describe under_non_alpha_ratio by the letter proport…](https://github.com/Unstructured-IO/unstructured/commit/96c6483842c22d4774edb636dd6cb5b219838d28) | chrikrah |
-| 2026-12-25 | [fix(cleaners): find all forms of IPv6 address in extract_ip_address (…](https://github.com/Unstructured-IO/unstructured/commit/72d8f563aade22bed64230505b68b81aa01c90fb) | Talha089 |
-| 2026-12-25 | [fix(docx): keep the equations in Word documents (#4999)](https://github.com/Unstructured-IO/unstructured/commit/1a5a9fcbb83215e8b736205291f1399e65bad5a2) | rajultandi |
-| 2026-12-25 | [fix(embed): restore Bedrock and Hugging Face encoder construction (#4…](https://github.com/Unstructured-IO/unstructured/commit/7897aff47a52106cb4dadda61239630cdf868eb5) | cragwolfe |
-| 2026-12-25 | [fix(cleaners): keep the query string in extracted image URLs (#5002)](https://github.com/Unstructured-IO/unstructured/commit/a3559d3dc24ca2cef59d65498780e9a4fc7b1fa3) | ud-ai-journey |
-| 2026-12-25 | [fix(email): join soft-wrapped lines of format=flowed text (#5004)](https://github.com/Unstructured-IO/unstructured/commit/102acc490949f65e243ddab778595bc97200dcfa) | kkschauhan |
-| 2026-12-25 | [fix: preserve HTML image payloads from parameterized data URLs (#4784)](https://github.com/Unstructured-IO/unstructured/commit/6e15f8ba9a4a1b7024d59cb75782aae8b4a9148b) | Afloat16 |
-| 2026-12-25 | [fix(sorting): retain positive extents when shrinking thin boxes (#4705)](https://github.com/Unstructured-IO/unstructured/commit/ce2e72fed73c71362e651e9adce04ecc2e4e4433) | Afloat16 |
-| 2026-12-25 | [fix: accept binary upload streams through the partition API SDK (#4792)](https://github.com/Unstructured-IO/unstructured/commit/8e7ba75a2fd10a59a430aca453398d56a12ca074) | Afloat16 |
-| 2026-12-25 | [perf: avoid per-element copies of metadata field names (#4769)](https://github.com/Unstructured-IO/unstructured/commit/0142813357d1485e58ba0adcf38749e2450cae0b) | Afloat16 |
+| 2026-12-26 | [fix(docx): count the pages a table spans in page_number (#4993)](https://github.com/Unstructured-IO/unstructured/commit/385b316ec2b8da4c7ae5fedbf467aa1c46f094df) | DavitGamtenadze |
+| 2026-12-26 | [fix(html): leave ruby text out of the paragraph text (#4837)](https://github.com/Unstructured-IO/unstructured/commit/e35e4b14a7c7a219f51a59649a45b2263681f8d8) | gagan-baghel |
+| 2026-12-26 | [fix(email): drop empty quoted lines of format=flowed text (#5031)](https://github.com/Unstructured-IO/unstructured/commit/1274e1421743309aae8cd7a84576c94b41b145c2) | kkschauhan |
+| 2026-12-26 | [fix(text): keep `*`, `·` and `∙` inside a short line of plain text (#…](https://github.com/Unstructured-IO/unstructured/commit/560dbf24858b690b65b064fc881f120673ca4e5f) | zain2983 |
+| 2026-12-26 | [fix(csv): keep numbers with a decimal comma in one cell of semicolon-…](https://github.com/Unstructured-IO/unstructured/commit/82a78e7703cd628817a6d2ad6910e28cb5b0836e) | himavanthkar |
+| 2026-12-26 | [fix: clean up and detect temp files when the temp dir is a relative p…](https://github.com/Unstructured-IO/unstructured/commit/4c4b1e369cd59ffbdabf0c46d74e33cafa5e5af5) | sekolak |
+| 2026-12-26 | [fix(docx): honor hidden radical degrees (#5014)](https://github.com/Unstructured-IO/unstructured/commit/6f34e7fd5cb298f147bc43c46efedb8a87997b40) | Tuhin-SnapD |
+| 2026-12-26 | [fix(msg): use the plain-text body when the HTML body is empty (#5009)](https://github.com/Unstructured-IO/unstructured/commit/085c0df7dddd23b820c78e45dcd025c84a87cb1a) | AHKSammich |
+| 2026-12-26 | [fix: recognize media type parameters on uploaded files (#4928)](https://github.com/Unstructured-IO/unstructured/commit/4f6e05d12747a7fad558ed69819ab0cf75b04eb0) | dsmolchanov |
+| 2026-12-26 | [fix(lang): honor `languages=[""]` in `partition()` for files other th…](https://github.com/Unstructured-IO/unstructured/commit/a9fa3eaf4fac3984ed869e33bf905bc9d30bb3cc) | AHKSammich |
 
 [See all commits ↗](https://github.com/Unstructured-IO/unstructured/commits)
 

@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 14.8k |
 | 🍴 **Forks** | 2.9k |
-| 🐞 **Open issues + PRs** | [103](https://github.com/llmware-ai/llmware/issues) |
+| 🐞 **Open issues + PRs** | [104](https://github.com/llmware-ai/llmware/issues) |
 | 💻 **Languages** | Python 53% · Jupyter Notebook 47% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `parsing` `retrieval-augmented-generation` `agents` `generative-ai-tools` `llamacpp` `llm` `small-specialized-models` `onnx` `openvino` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-25 (yesterday) |
 | 📅 **Created** | 2023-09-29 |
 | 📦 **Latest release** | [v0.4.7](https://github.com/llmware-ai/llmware/releases/tag/v0.4.7) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1275.2 MB |
+| 💾 **Size** | 1275.1 MB |
 | 🌐 **Website** | https://llmware-ai.github.io/llmware/ |
 
 ## 📦 Recent releases

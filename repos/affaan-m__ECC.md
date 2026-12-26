@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 328.5k |
-| 🍴 **Forks** | 47.9k |
-| 🐞 **Open issues + PRs** | [260](https://github.com/affaan-m/ECC/issues) |
+| ⭐ **Stars** | 329.3k |
+| 🍴 **Forks** | 48.0k |
+| 🐞 **Open issues + PRs** | [280](https://github.com/affaan-m/ECC/issues) |
 | 💻 **Languages** | JavaScript 76% · Python 11% · Rust 10% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm` `mcp` `productivity` |
-| 🕒 **Last activity** | 2026-12-23 (yesterday) |
+| 🕒 **Last activity** | 2026-12-23 (2d ago) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v2.2.3](https://github.com/affaan-m/ECC/releases/tag/v2.2.3) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |

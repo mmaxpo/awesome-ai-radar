@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 8.7k |
-| 🍴 **Forks** | 905 |
+| ⭐ **Stars** | 8.8k |
+| 🍴 **Forks** | 909 |
 | 🐞 **Open issues + PRs** | [245](https://github.com/vastsa/PI-Desktop/issues) |
 | 💻 **Languages** | TypeScript 50% · JavaScript 30% · Rust 15% · CSS 3% · HTML 2% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `pi-desktop` `ai-agent` `coding-agent` `desktop-app` `electron` `global` `i18n` `local-first` `mcp` `pi-agent` `plugins` `react` `rust` `typescript` `pi` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2023-03-22 |
-| 📦 **Latest release** | [v0.25.1](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.1) — 2026-12-21 |
+| 📦 **Latest release** | [v0.25.2-beta.6](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.6) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 246.7 MB |
+| 💾 **Size** | 245.0 MB |
 | 🌐 **Website** | https://www.aiuo.net |
 
 ## 📦 Recent releases
 
+### [v0.25.2-beta.6](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.6) _(pre-release)_
+<sub>2026-12-25 · today</sub>
+
+> **What's Changed**
+> * fix(goals): recover manual resume when Agent Host is unavailable by @Linuxdazhao in https://github.com/vastsa/PI-Desktop/pull/2891
+> * fix(host-core): preserve the actual Bash stderr tail beyond capture limits by @caulif in https://github.com/vastsa/PI-Desktop/pull/3165
+> * fix(google): prevent unsupported THINKING_LEVEL_MINIMAL on Gemini Pro models by @XingLiu0923 in https://github.com/vastsa/PI-Desktop/pull/3171
+> * fix(agent-runtime): stop retrying deterministic client request errors by @XingLiu0923 in https://github.com/vastsa/PI-Desktop/pull/3169
+> * perf(host-core): 限制 Read 和 Grep 为大文件生成行锚点标签时的内存占用 by @caulif in https://github.com/vastsa/PI-Desktop/pull/3182
+> …
+
 ### [v0.25.2-beta.5](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.5) _(pre-release)_
-<sub>2026-12-24 · today</sub>
+<sub>2026-12-24 · yesterday</sub>
 
 > **What's Changed**
 > * fix(i18n): describe shared sidecar OOM as runtime-wide interruption by @skyler-developer in https://github.com/vastsa/PI-Desktop/pull/3136
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.25.2-beta.4](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.4) _(pre-release)_
-<sub>2026-12-24 · yesterday</sub>
+<sub>2026-12-24 · 2d ago</sub>
 
 > **What's Changed**
 > * fix(goals): keep accepted continuations active when deadline cleanup fails by @Linuxdazhao in https://github.com/vastsa/PI-Desktop/pull/2884
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.25.2-beta.3](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.3) _(pre-release)_
-<sub>2026-12-23 · 2d ago</sub>
+<sub>2026-12-23 · 3d ago</sub>
 
 > **What's Changed**
 > * fix(agent-runtime): send thought signature sentinel for unsigned Gemini 3+ tool calls by @XingLiu0923 in https://github.com/vastsa/PI-Desktop/pull/3090
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.25.2-beta.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.2) _(pre-release)_
-<sub>2026-12-22 · 3d ago</sub>
+<sub>2026-12-22 · 4d ago</sub>
 
 > **What's Changed**
 > * feat(webui): show the session context card on the LAN WebUI by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/3069
@@ -79,31 +90,20 @@
 > * fix(agent-runtime): count pending system updates before compaction by @zszz3 in https://github.com/vastsa/PI-Desktop/pull/3076
 > …
 
-### [v0.25.1](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.1)
-<sub>2026-12-21 · 3d ago</sub>
-
-> **What's Changed**
-> * feat(ci): add stateful incremental and sharded PR reviews by @vastsa in https://github.com/vastsa/PI-Desktop/pull/3010
-> * fix(computer-use): judge elevation by integrity RID in list and bind by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/3006
-> * feat(file-manager): vendor pi.file-manager 0.14.0-pi.4 (upstream ffabf503) by @vastsa in https://github.com/vastsa/PI-Desktop/pull/3016
-> * fix(agent-runtime): count projected system updates before compaction by @gentlelius in https://github.com/vastsa/PI-Desktop/pull/3014
-> * feat(scheduling): decouple async background Bash tasks and cross-turn subagents by @vastsa in https://github.com/vastsa/PI-Desktop/pull/3012
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [Merge pull request #3185 from vastsa/fix/model-context-scrub-ui](https://github.com/vastsa/PI-Desktop/commit/b07a10221f0b3c6c3c38fc72dda4a5360920ffd9) | vastsa |
-| 2026-12-25 | [fix(models): retry failed context scrub saves](https://github.com/vastsa/PI-Desktop/commit/f0987685d433ec33038e3e3d765882379f54746f) | vastsa |
-| 2026-12-25 | [fix(models): stabilize composer context scrub UI and drag](https://github.com/vastsa/PI-Desktop/commit/663e04b8626d08314a9aee0310710c062be19abc) | v_wyxgwang |
-| 2026-12-25 | [feat(models): adjust per-model context budgets from the composer (#3184)](https://github.com/vastsa/PI-Desktop/commit/f7905a9e6afd68322e34db88a366d27f4e9967af) | vastsa |
-| 2026-12-25 | [docs(models): register the context preference decision](https://github.com/vastsa/PI-Desktop/commit/cb4cc8ae02780d9760e54fd121c1b47560d641a3) | vastsa |
-| 2026-12-25 | [test(models): synchronize keyboard input with picker focus](https://github.com/vastsa/PI-Desktop/commit/2b172c2a56d4914fdacaac119f0bd331377bcf11) | vastsa |
-| 2026-12-25 | [feat(models): adjust per-model context budgets from the composer](https://github.com/vastsa/PI-Desktop/commit/942969798f7cabbcbae5ffcb2220f42f658a2e31) | vastsa |
-| 2026-12-25 | [Merge pull request #3134 from vastsa/pi/issue-3128-51491501995-1](https://github.com/vastsa/PI-Desktop/commit/759c30bbd9bad640272e0b530e042392b2779e5c) | vastsa |
-| 2026-12-25 | [Merge remote-tracking branch 'origin/main' into pi/issue-3128-5149150…](https://github.com/vastsa/PI-Desktop/commit/3d26478db48100c835a1da017ad04ad1478aa58f) | github-actions[bot] |
-| 2026-12-25 | [fix(work-panel): preserve explicit collapse across session switches](https://github.com/vastsa/PI-Desktop/commit/65d56d651af3f3ca6f12032d46456adb92ed4aca) | github-actions[bot] |
+| 2026-12-26 | [Merge pull request #3193 from hobbescalvin414-tech/fix/local-image-fi…](https://github.com/vastsa/PI-Desktop/commit/daeb6ddb21b251070aa2278a9fbf0ad7871a3dda) | vastsa |
+| 2026-12-26 | [Merge branch 'main' into fix/local-image-file-urls](https://github.com/vastsa/PI-Desktop/commit/8464d9df997135a9f4c4c5b6b52d2db76f9d3848) | vastsa |
+| 2026-12-26 | [Merge pull request #3176 from XingLiu0923/fix/gemini-tool-schema-requ…](https://github.com/vastsa/PI-Desktop/commit/0d08e7cf7f20112d3ec0d480ada3c09f2bba6ca1) | vastsa |
+| 2026-12-26 | [Merge branch 'main' into fix/gemini-tool-schema-required-ref-loops](https://github.com/vastsa/PI-Desktop/commit/63a3d18b83cc7f0e65a85ec586aad8541b326d81) | vastsa |
+| 2026-12-26 | [fix(chat): preserve local file URL images in assistant replies](https://github.com/vastsa/PI-Desktop/commit/5787054cae7943077e725914d8c01f752f5b057d) | hid12301689 |
+| 2026-12-26 | [Merge pull request #3188 from hobbescalvin414-tech/fix/copy-final-answer](https://github.com/vastsa/PI-Desktop/commit/fa3ede25527159e936c261171c87870a10c52783) | vastsa |
+| 2026-12-26 | [fix(agent-runtime): relax required-only $ref loops in Google tool sch…](https://github.com/vastsa/PI-Desktop/commit/e6e4ad4e1e690e793739cbd54158df8f87564977) | XingLiu0923 |
+| 2026-12-26 | [Merge branch 'main' into fix/copy-final-answer](https://github.com/vastsa/PI-Desktop/commit/05855d6eabc94215189df9517bc5ce560df761e3) | vastsa |
+| 2026-12-26 | [Merge pull request #3173 from YankongLi/fix/ssh-multi-device-host-reuse](https://github.com/vastsa/PI-Desktop/commit/19b0c77b0fbfcbeb0dfcc097019c06ef981153fd) | vastsa |
+| 2026-12-26 | [Merge branch 'main' into fix/copy-final-answer](https://github.com/vastsa/PI-Desktop/commit/6313eaad11d25cc3bc433cf43960547277b06f52) | vastsa |
 
 [See all commits ↗](https://github.com/vastsa/PI-Desktop/commits)
 

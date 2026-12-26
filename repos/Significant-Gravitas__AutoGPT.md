@@ -22,21 +22,59 @@
 |---|---|
 | ⭐ **Stars** | 188.7k |
 | 🍴 **Forks** | 45.8k |
-| 🐞 **Open issues + PRs** | [773](https://github.com/Significant-Gravitas/AutoGPT/issues) |
+| 🐞 **Open issues + PRs** | [760](https://github.com/Significant-Gravitas/AutoGPT/issues) |
 | 💻 **Languages** | Python 69% · TypeScript 29% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `openai` `python` `artificial-intelligence` `autonomous-agents` `agentic-ai` `agents` `llm` `claude` `gpt` `ai-agents` `automation` `mcp` `no-code` `self-hosted` `workflow-automation` `agentic-workflow` `ai-agent-builder` `mcp-client` `n8n-alternative` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2023-03-16 |
-| 📦 **Latest release** | [autogpt-platform-beta-v0.12.21](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.21) — 2026-12-25 |
+| 📦 **Latest release** | [autogpt-platform-beta-v0.12.24](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.24) — 2026-12-26 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 751.0 MB |
+| 💾 **Size** | 752.0 MB |
 | 🌐 **Website** | https://agpt.co |
 
 ## 📦 Recent releases
 
-### [autogpt-platform-beta-v0.12.21](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.21) — 🚀 AutoGPT Platform v0.12.21
+### [autogpt-platform-beta-v0.12.24](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.24) — 🚀 AutoGPT Platform v0.12.24
+<sub>2026-12-26 · today</sub>
+
+> **🧩 In this release**
+> **Otto**
+> - **A chat can work in several folders on your computer**, where the Local PC preview is turned on for you. Pick up to four when you start a chat with your own computer, and add or remove one later from the chat's folder badge. The first folder stays. Moving a file from one folder to another isn't possible yet (#18354, @BillSchumacher)
+> - **Deleting a chat also deletes its saved session file.** The same goes for the chats of somebody who is removed from an organization or a team (#18610, @kcze)
+> - When your inbox shows that you use QuickBooks or Zendesk, Otto can suggest connecting it, where that connection is set up (#18608, #18696, @ntindle)
+> **API**
+> …
+
+### [autogpt-platform-beta-v0.12.23](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.23) — 🚀 AutoGPT Platform v0.12.23
 <sub>2026-12-25 · today</sub>
+
+> **🧩 In this release**
+> **Organizations and teams**
+> - **A team's workflows can be run from Otto's page and an expert's page.** Their cards had no Run button and no details. A card whose workflow can't be loaded says so now (#18680, @ntindle)
+> - Those pages show only the workflows, and the runs, of the organization and team you have open (#17714, @ULLAS-7)
+> - An organization's picture is only ever one it uploaded itself (#17175, @HhH666-ux)
+> **Otto and memory**
+> …
+
+### [autogpt-platform-beta-v0.12.22](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.22) — 🚀 AutoGPT Platform v0.12.22
+<sub>2026-12-25 · today</sub>
+
+> **🧩 In this release**
+> **Organizations and teams**
+> - **A run that waited for a review keeps the "ask me first" setting it started with.** Switching it off in the meantime no longer lets the rest of that run go on without asking; switching it on counts when the run continues. In a team, a workflow inside another one now follows the team's setting (#18666, @ntindle)
+> - **Older versions of a team's workflow can be run and scheduled now**, by everybody who may run the workflow. So can a workflow the team has archived: archiving hides it, it doesn't take it away (#18672, @ntindle)
+> - Presets and triggers can be made for an older version of a team's workflow, too (#18674, @ntindle)
+> - Saving a workflow's settings changes them for all its versions at once, or not at all, also when two people save at the same moment (#18663, @ntindle)
+> …
+
+### [preview-seed-fixture](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture) — Preview seed fixture (rolling) _(pre-release)_
+<sub>2026-08-06 · 4mo ago</sub>
+
+> Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@18ce122c5d88 (migration head: 20261225120000_run_human_in_the_loop_safe_mode). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d <db> --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.
+
+### [autogpt-platform-beta-v0.12.21](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.21) — 🚀 AutoGPT Platform v0.12.21
+<sub>2026-12-25 · yesterday</sub>
 
 > **🧩 In this release**
 > **Organizations and teams**
@@ -46,58 +84,20 @@
 > **Otto and AutoPilot**
 > …
 
-### [autogpt-platform-beta-v0.12.20](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.20) — 🚀 AutoGPT Platform v0.12.20
-<sub>2026-12-25 · today</sub>
-
-> **🧩 In this release**
-> **Organizations and teams**
-> - More groundwork for experts that belong to a team: members can chat with one, in a chat that only they see. It isn't open to anybody on AutoGPT Cloud yet (#18529, @ntindle)
-> **Otto and AutoPilot**
-> - When an expert's reply breaks off in the middle, Otto hears that the task failed. It no longer takes the half-written text for the finished answer (#18630, @ntindle)
-> - While an expert still works on a task, Otto knows that it has to ask again for the result, and tells you so instead of promising to report back by itself (#18369, @BillSchumacher)
-> …
-
-### [autogpt-platform-beta-v0.12.19](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.19) — 🚀 AutoGPT Platform v0.12.19
-<sub>2026-12-25 · today</sub>
-
-> **🧩 In this release**
-> **Otto and AutoPilot**
-> - Every task Otto gives an expert has its own name now, so with several tasks in one chat it gets the answer to the one it asks for. It also hears about every file the expert saved, whichever step saved it (#18617, @ntindle)
-> - Approval cards that wait for you stay answerable after a reload, instead of saying "Answered elsewhere" (#18623, @ntindle)
-> - Long chats that use memory go on from exactly what was sent before, so less has to be read again on every turn (#17966, @Pwuts)
-> - When a step's line in the chat is cut off, hovering over it shows all of it, for example a long command (#18379, @BillSchumacher)
-> …
-
-### [preview-seed-fixture](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture) — Preview seed fixture (rolling) _(pre-release)_
-<sub>2026-08-06 · 4mo ago</sub>
-
-> Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@c89096c4fe27 (migration head: 20261223130500_expert_workflow_library_agent_index). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d <db> --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.
-
-### [autogpt-platform-beta-v0.12.18](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.18) — 🚀 AutoGPT Platform v0.12.18
-<sub>2026-12-24 · today</sub>
-
-> **🧩 In this release**
-> **Organizations and teams**
-> - More groundwork for experts that belong to a team: whoever manages a team's experts can give them the team's or the organization's logins, and take them away again. You can't see team experts in the app yet (#18512, @ntindle)
-> **Otto and AutoPilot**
-> - When Otto hands a task to one of your experts, it gets back the expert's saved answer to that task, and nothing else you and the expert wrote in the same chat (#18594, @ntindle)
-> - A step that Stop cuts off shows as "Interrupted" instead of "Nothing found" (#17328, @harmehak0173)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [fix(backend/library): choose the right library entry when a workflow …](https://github.com/Significant-Gravitas/AutoGPT/commit/a4ee3ebca41ed67b5023ba0b0a24ade1053591ee) | ntindle |
-| 2026-12-25 | [test(backend/copilot): keep a gate test from failing by chance (#18662)](https://github.com/Significant-Gravitas/AutoGPT/commit/4885a2f464adb7f8264479ad2cf2c8e9ff87bc1c) | ntindle |
-| 2026-12-25 | [fix(backend/copilot): keep a finished reply whole when it is stopped …](https://github.com/Significant-Gravitas/AutoGPT/commit/7b372508658a097789a198390d3d41738b374448) | ntindle |
-| 2026-12-25 | [fix(backend/copilot): hold a rejected shell command, not every one af…](https://github.com/Significant-Gravitas/AutoGPT/commit/1648ae7f04b222782072820b93457eefcee5f2b1) | ntindle |
-| 2026-12-25 | [fix(backend/copilot): never give the text of a turn that broke off as…](https://github.com/Significant-Gravitas/AutoGPT/commit/2f1b0c73c2411c0a6a66ebfb342b5cca1976ca25) | ntindle |
-| 2026-12-25 | [feat(platform): a member chats with a team's expert (#18529)](https://github.com/Significant-Gravitas/AutoGPT/commit/8175c4afc20ff2c84120307bf1e926873650633f) | ntindle |
-| 2026-12-25 | [chore(platform): bump version to 0.12.19 (#18635)](https://github.com/Significant-Gravitas/AutoGPT/commit/32be7ac3fab91a0af1b6008cc16792830984be57) | autogpt-batch-bot[bot] |
-| 2026-12-25 | [fix(backend/copilot): accept wait_for_result when polling a sub-sessi…](https://github.com/Significant-Gravitas/AutoGPT/commit/e769b0bf30ce5d42ced5730b64fa224aa035de5f) | BillSchumacher |
-| 2026-12-25 | [feat(backend/copilot): show the approval gate what npm and nested scr…](https://github.com/Significant-Gravitas/AutoGPT/commit/ee357e016e0d27e755e10c81af27c0d3860eb214) | ntindle |
-| 2026-12-25 | [perf(blocks): import heavy vendor SDKs only when their blocks run (#1…](https://github.com/Significant-Gravitas/AutoGPT/commit/eed171624e7f625a23964ea880b644f42d70e722) | BillSchumacher |
+| 2026-12-26 | [fix(backend): delete a chat's Otto session file with the chat (#18610)](https://github.com/Significant-Gravitas/AutoGPT/commit/b609ffe4f9abbab9ab34183fecfb71715ccf090f) | kcze |
+| 2026-12-26 | [fix(platform/copilot): keep a login that stops working in the swap an…](https://github.com/Significant-Gravitas/AutoGPT/commit/5702700adcdbd391c4bd911d178db80ded10f0d7) | ntindle |
+| 2026-12-26 | [fix(backend): stop the QuickBooks document pattern backtracking on lo…](https://github.com/Significant-Gravitas/AutoGPT/commit/a2096d5faca1d9b5f86f5d7cf4661ee289fd2929) | ntindle |
+| 2026-12-26 | [fix(classic): let Battleship solutions import the given classes relat…](https://github.com/Significant-Gravitas/AutoGPT/commit/39c62d5947bc88666dc8d5e341ece4e29414176a) | akshit9162 |
+| 2026-12-26 | [fix(classic): grade pytest challenges with the tests the agent was gi…](https://github.com/Significant-Gravitas/AutoGPT/commit/a6ed500938acc550671965f9f324dbf6e1ed6ce7) | akshit9162 |
+| 2026-12-26 | [feat(backend): one-off to delete the old Otto transcript folder (#18694)](https://github.com/Significant-Gravitas/AutoGPT/commit/d199291a866234a45462d811031d82e727b41bdf) | ntindle |
+| 2026-12-26 | [fix(classic): keep every attempt in benchmark report.json (#18664)](https://github.com/Significant-Gravitas/AutoGPT/commit/78c4f8f9d72f5b6aec000906004b2911199251dd) | wangentong50-cmyk |
+| 2026-12-26 | [fix(classic): compare the utilities amount as a number in the AnswerQ…](https://github.com/Significant-Gravitas/AutoGPT/commit/b63839c7dcdd2b62dfa650a8cc3ab1361bd477ca) | wangentong50-cmyk |
+| 2026-12-26 | [fix(classic): run FileOrganizer and TicTacToe solutions with the eval…](https://github.com/Significant-Gravitas/AutoGPT/commit/51cf5101af40ef2fa5fdfe9a6f5cb1d8fb5007a7) | akshit9162 |
+| 2026-12-26 | [fix(classic): grade PasswordGenerator and ThreeSum on what the task a…](https://github.com/Significant-Gravitas/AutoGPT/commit/f28817e45e6f260fbf5fa2b6eb1b9ac4638bfab8) | akshit9162 |
 
 [See all commits ↗](https://github.com/Significant-Gravitas/AutoGPT/commits)
 

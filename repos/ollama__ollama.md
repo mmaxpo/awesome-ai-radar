@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 191.4k |
+| ⭐ **Stars** | 191.5k |
 | 🍴 **Forks** | 19.9k |
 | 🐞 **Open issues + PRs** | [5.4k](https://github.com/ollama/ollama/issues) |
 | 💻 **Languages** | Go 80% · C 14% · TypeScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `llm` `llms` `go` `golang` `ollama` `mistral` `gemma` `deepseek` `qwen` `gpt-oss` `glm` `minimax` `muse` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 104.6 MB |
+| 💾 **Size** | 104.5 MB |
 | 🌐 **Website** | https://ollama.com |
 
 ## 📦 Recent releases
 
 ### [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26)
-<sub>2026-12-24 · yesterday</sub>
+<sub>2026-12-24 · 2d ago</sub>
 
 > **What's Changed**
 > * More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25)
-<sub>2026-12-19 · 6d ago</sub>
+<sub>2026-12-19 · 7d ago</sub>
 
 > **What's Changed**
 > * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24)
-<sub>2026-12-17 · 7d ago</sub>
+<sub>2026-12-17 · 8d ago</sub>
 
 > **MolmoWeb2**
 > Ai2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23)
-<sub>2026-12-14 · 10d ago</sub>
+<sub>2026-12-14 · 11d ago</sub>
 
 > **Nemotron 3.5 Decision 8B**
 > NVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22)
-<sub>2026-12-05 · 19d ago</sub>
+<sub>2026-12-05 · 20d ago</sub>
 
 > **Conversation paging**
 > Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [anthropic: report context limits on /v1/messages (#20774)](https://github.com/ollama/ollama/commit/74d2531df97827c4dad9e3fd1d4954eadd41d9c4) | jmorganca |
-| 2026-12-24 | [agent: retry once when the reviewer returns an invalid decision (#20884)](https://github.com/ollama/ollama/commit/9ef70666839af1083103b6ec298d7420e6954d16) | jmorganca |
-| 2026-12-24 | [llama.cpp: link CoreGraphics so GGUF models load on macOS 14 (#20870)](https://github.com/ollama/ollama/commit/e26e8ad74e547a85e3c723c7410cee2ffe87cedf) | jmorganca |
-| 2026-12-24 | [llama.cpp: version bump b13665 (#20866)](https://github.com/ollama/ollama/commit/b8b7ca56deb92cb2ed7a8c8d75af81860f0675c5) | jmorganca |
-| 2026-12-24 | [parsers: new improved version of Muse Glimmer tool calling (#20855)](https://github.com/ollama/ollama/commit/3446ba3fe637efbf449393ff65d6b4a3fe2568ca) | jmorganca |
-| 2026-12-24 | [ci: skip standalone macOS MLX tests for isolated CLI changes (#20861)](https://github.com/ollama/ollama/commit/560452d9a7327206f9aba4184b9f829482719391) | ParthSareen |
-| 2026-12-24 | [feat(cli): handle split escape sequences and unify permission footer …](https://github.com/ollama/ollama/commit/49ce212444620392f977b8da54f826dd9be0ecc6) | ParthSareen |
-| 2026-12-23 | [cmd: improve input, rendering, and text selection in ollama run -x (#…](https://github.com/ollama/ollama/commit/53b80f29d0f1da87a0443f1e8517a5ac85bbc2eb) | ParthSareen |
-| 2026-12-23 | [integration: use the default temperature for Qwen 3.5 2B chat tests (…](https://github.com/ollama/ollama/commit/4594b8afa0b82a8ba7eccb87d53c16a7a65ef0af) | jaingaurav |
-| 2026-12-23 | [cmd: save and load chats as JSON in ollama run -x (#20819)](https://github.com/ollama/ollama/commit/fa9062af170a183195d5fa8109d86b1473b0e837) | ParthSareen |
+| 2026-12-26 | [anthropic: use end_turn for unknown stop reasons (#20588)](https://github.com/ollama/ollama/commit/09eb4b80afb0ea8b8cb321362421c0c16d0451f9) | milennalim |
+| 2026-12-26 | [launch: give the Codex restore timeout test more time (#20924)](https://github.com/ollama/ollama/commit/12b2a416aff74a63b27467fe20642a5bb45de75c) | jmorganca |
+| 2026-12-26 | [llm: fix memory undercounting in ollama ps (#20886)](https://github.com/ollama/ollama/commit/8fa434fadb4748be20cd46e109f0e10dfbb4fa1b) | jmorganca |
+| 2026-12-26 | [ci: run Go tests on Windows and speed up the macOS jobs](https://github.com/ollama/ollama/commit/0ccd08e265d37033fda91397c1e577f6e49b5d9e) | jmorganca |
+| 2026-12-26 | [mlx, mlxrunner: do less work per test case](https://github.com/ollama/ollama/commit/d9616f65a943befbf8ab1ff21174377e6cc0f10c) | jmorganca |
+| 2026-12-26 | [launch: speed up tests that run fake commands](https://github.com/ollama/ollama/commit/f81e7520c1b3a3fd71f00ee03fd0e3e95b3a72d4) | jmorganca |
+| 2026-12-26 | [test: replace fixed waits with fake clocks and shared fixtures](https://github.com/ollama/ollama/commit/76a3f1be9f4ccc16176e3d2bb1d012da474dc70d) | jmorganca |
+| 2026-12-26 | [agent, llm, parser: make tests pass on Windows](https://github.com/ollama/ollama/commit/1ebb70356e1be955d7aa1df56080c86614e5ee58) | jmorganca |
+| 2026-12-25 | [server, tests: share mock runners and GGUF fixtures](https://github.com/ollama/ollama/commit/57ee644feeb2761deb76026181c0e0aa714bff8b) | jmorganca |
+| 2026-12-25 | [server, parsers, launch: simplify helpers and remove duplicate tests](https://github.com/ollama/ollama/commit/a13a460bc076cc4e47d97479f01bdc670121a131) | jmorganca |
 
 [See all commits ↗](https://github.com/ollama/ollama/commits)
 

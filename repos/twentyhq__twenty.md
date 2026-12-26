@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 62.7k |
 | 🍴 **Forks** | 10.6k |
-| 🐞 **Open issues + PRs** | [177](https://github.com/twentyhq/twenty/issues) |
+| 🐞 **Open issues + PRs** | [159](https://github.com/twentyhq/twenty/issues) |
 | 💻 **Languages** | TypeScript 83% · MDX 15% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2022-12-01 |
 | 📦 **Latest release** | [twenty/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.75.0) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4370.1 MB |
+| 💾 **Size** | 4387.6 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
 ### [twenty/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.75.0)
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Add the Icon field type on the server ([#34001](https://github.com/twentyhq/twenty/pull/34001)) by @bosiraphael
@@ -47,7 +47,7 @@
 > …
 
 ### [sdk/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.75.0)
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Add the Icon field type on the server ([#34001](https://github.com/twentyhq/twenty/pull/34001)) by @bosiraphael
@@ -58,7 +58,7 @@
 > …
 
 ### [twenty/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.74.0)
-<sub>2026-12-18 · 6d ago</sub>
+<sub>2026-12-18 · 7d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Require direction on calls and role on call participants at creation ([#33698](https://github.com/twentyhq/twenty/pull/33698)) by @ehconitin
@@ -69,7 +69,7 @@
 > …
 
 ### [sdk/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.74.0)
-<sub>2026-12-18 · 6d ago</sub>
+<sub>2026-12-18 · 7d ago</sub>
 
 > **✨ New features**
 > - feat(sdk): let apps read their workspace subscription ([#33771](https://github.com/twentyhq/twenty/pull/33771)) by @etiennejouan
@@ -80,7 +80,7 @@
 > …
 
 ### [twenty/v2.73.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.73.0)
-<sub>2026-12-16 · 8d ago</sub>
+<sub>2026-12-16 · 9d ago</sub>
 
 > **⚠️ Breaking changes**
 > - Bump postal-mime to 4.2.1 to fix CVE-2026-125756 ([#33162](https://github.com/twentyhq/twenty/pull/33162)) by @BOHEUS
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [Link the generated client's types on first use to speed up logic func…](https://github.com/twentyhq/twenty/commit/94f90b3f82938992b4fdc4b3be25a1d84c67123d) | charlesBochet |
-| 2026-12-25 | [i18n - docs translations (#34418)](https://github.com/twentyhq/twenty/commit/0839aa751db1b3aa43291d18c4b389b01287e130) | twenty-pr[bot] |
-| 2026-12-25 | [i18n - translations (#34417)](https://github.com/twentyhq/twenty/commit/fa965047620723cde119932b8fea9ac33a3c21b2) | twenty-pr[bot] |
-| 2026-12-25 | [i18n - translations (#34415)](https://github.com/twentyhq/twenty/commit/f4868c9a6411f954f3240c84004da27ee2240f5a) | twenty-pr[bot] |
-| 2026-12-25 | [Compute install approvals with the shared grants algebra (#34200)](https://github.com/twentyhq/twenty/commit/9ab8882d93095a514a430b5631cc20a08ea855fc) | FelixMalfait |
-| 2026-12-25 | [Use one grants shape and one comparison for role permissions (#34197)](https://github.com/twentyhq/twenty/commit/51370fd40f94fbf6df81ec197feb35bec80d72f1) | FelixMalfait |
-| 2026-12-25 | [Resolve the applications a caller can use in one place (#34192)](https://github.com/twentyhq/twenty/commit/06be52dfea9311366c0ec6d44e55954300259380) | FelixMalfait |
-| 2026-12-25 | [docs(data): document phone and email categories (#34409)](https://github.com/twentyhq/twenty/commit/666128fa9381e61562992d0d007c994d749ba30d) | mintlify[bot] |
-| 2026-12-25 | [chore: sync AI model catalog (#34411)](https://github.com/twentyhq/twenty/commit/b13090257c5fe5c3c13c3402af63759497cfe5ee) | twenty-pr[bot] |
-| 2026-12-25 | [Rename 2 server files to the singular suffix in src/modules/messaging…](https://github.com/twentyhq/twenty/commit/8f63c87b5020110e55736877a9e60ae6bebed922) | twenty-pr-author[bot] |
+| 2026-12-26 | [Remove the deprecated exportRecords subscription (#34376)](https://github.com/twentyhq/twenty/commit/921a02c3046080e5492e8592d3bac893d17dc89f) | FelixMalfait |
+| 2026-12-25 | [Bump @nestjs/cli to 12.1.0 and drop the minimatch 11.0.9 resolution (…](https://github.com/twentyhq/twenty/commit/75c1d469ff675f4ad24eae6a8db27b14163def11) | mabdullahabaid |
+| 2026-12-25 | [Refresh verdaccio to 6.11.5 (#34426)](https://github.com/twentyhq/twenty/commit/40aef234a5cb2f93b1a5f0a681ac91677e793768) | mabdullahabaid |
+| 2026-12-25 | [Refresh axios to 1.22.0 (#34271)](https://github.com/twentyhq/twenty/commit/83269f046107be4f8e23739aa9227f3d0c89963e) | mabdullahabaid |
+| 2026-12-25 | [i18n - translations (#34422)](https://github.com/twentyhq/twenty/commit/e479d8cd45aaaedac709aa7331f6a05dd2174926) | twenty-pr[bot] |
+| 2026-12-25 | [Name the record tools taking objectName in the standard AI skills (#3…](https://github.com/twentyhq/twenty/commit/af19cdd5f995c93d27d888b198548ee00ff95168) | FelixMalfait |
+| 2026-12-25 | [i18n - translations (#34420)](https://github.com/twentyhq/twenty/commit/5c03f9947e5be2f039b4c49d0462be2594e4d144) | twenty-pr[bot] |
+| 2026-12-25 | [Stop page layout loading from blocking the server (#34419)](https://github.com/twentyhq/twenty/commit/493f840a7d366db1683cf7cebbf79dd0a5c56f0d) | charlesBochet |
+| 2026-12-25 | [Convert morph relation values to join columns when updating multiple …](https://github.com/twentyhq/twenty/commit/a2f892bcca1f75d6cecbf3e4d9348d2f8be521bb) | FelixMalfait |
+| 2026-12-25 | [Define permission flags once on the server and render them all from d…](https://github.com/twentyhq/twenty/commit/3f5641f92e38291dd92a6896ae9e772b453c0221) | FelixMalfait |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

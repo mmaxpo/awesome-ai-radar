@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.2k |
+| ⭐ **Stars** | 124.3k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [118](https://github.com/sherlock-project/sherlock/issues) |
+| 🐞 **Open issues + PRs** | [127](https://github.com/sherlock-project/sherlock/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `osint` `reconnaissance` `linux` `cli` `sherlock` `python3` `redteam` `tools` `information-gathering` `hacktoberfest` `python` `cybersecurity` `cti` `forensics` `infosec` `pentesting` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2018-12-24 |
 | 📦 **Latest release** | [v0.16.2](https://github.com/sherlock-project/sherlock/releases/tag/v0.16.2) — 2026-09-08 |
 | 🌿 **Default branch** | `master` |
@@ -67,6 +67,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [Merge pull request #3393 from rakeshsinghrawat107/remove/splits-io](https://github.com/sherlock-project/sherlock/commit/d6e51463ba69a6f6c9f97fe3054e689f8e3b1a3a) | ppfeister |
+| 2026-12-26 | [Add Splits.io to removed sites](https://github.com/sherlock-project/sherlock/commit/da5842c6ee1727bd25d6b037d8e40819d70a52f7) | rakeshsinghrawat107 |
+| 2026-12-26 | [Remove Splits.io from data.json](https://github.com/sherlock-project/sherlock/commit/12ee1892a174d26a97718151e79139ed4e2654be) | rakeshsinghrawat107 |
 | 2026-12-24 | [Merge pull request #3383 from sherlock-project/site-health-check](https://github.com/sherlock-project/sherlock/commit/27c8b92a817767c85a62943fefe798a7b71a67c8) | sdushantha |
 | 2026-12-24 | [Run the site health check at 11:00 UTC](https://github.com/sherlock-project/sherlock/commit/d09a46776478a2a081b8117f5ca7ebf6b071d62c) | sdushantha |
 | 2026-12-23 | [Add daily site health check](https://github.com/sherlock-project/sherlock/commit/d4e6f43406109e83b37986ec4c5f4c8c47bb6bc6) | sdushantha |
@@ -74,9 +77,6 @@
 | 2026-12-23 | [Merge pull request #3381 from sherlock-project/improve-actions](https://github.com/sherlock-project/sherlock/commit/a860e538e9d02b862442cc752df2bbfb31f172e2) | sdushantha |
 | 2026-12-23 | [Stop testing on Python 3.10, which is end-of-life](https://github.com/sherlock-project/sherlock/commit/be9242a61e51bf3db44bb1cbfbeabe36fba62191) | sdushantha |
 | 2026-12-23 | [Reduce CI test matrix and run live tests once](https://github.com/sherlock-project/sherlock/commit/76dea2af2fd7f1624448b1b56e6725c3c04a7349) | sdushantha |
-| 2026-12-23 | [Merge pull request #3291 from hakarrr/hakarrr-patch-b3](https://github.com/sherlock-project/sherlock/commit/d8fff1a3f107366b12cccfea9ae72827ffc6787e) | sdushantha |
-| 2026-12-23 | [Merge pull request #3292 from hakarrr/hakarrr-patch-b4](https://github.com/sherlock-project/sherlock/commit/ab125e09d7b11c97c84fb1a838a84d82fa3eb7e8) | sdushantha |
-| 2026-12-23 | [Merge pull request #3300 from hakarrr/sanitize-xlsx-report-cells](https://github.com/sherlock-project/sherlock/commit/d456169b018d271254375c34e9e60cb1e71915f5) | sdushantha |
 
 [See all commits ↗](https://github.com/sherlock-project/sherlock/commits)
 

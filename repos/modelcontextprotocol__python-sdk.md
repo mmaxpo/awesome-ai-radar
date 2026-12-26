@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.2k |
+| ⭐ **Stars** | 25.3k |
 | 🍴 **Forks** | 4.3k |
-| 🐞 **Open issues + PRs** | [209](https://github.com/modelcontextprotocol/python-sdk/issues) |
+| 🐞 **Open issues + PRs** | [212](https://github.com/modelcontextprotocol/python-sdk/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `mcp` `mcp-server` `mcp-client` |
-| 🕒 **Last activity** | 2026-12-23 (2d ago) |
+| 🕒 **Last activity** | 2026-12-23 (3d ago) |
 | 📅 **Created** | 2024-09-24 |
 | 📦 **Latest release** | [v2.4.1](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.4.1](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1) — v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging
-<sub>2026-12-21 · 3d ago</sub>
+<sub>2026-12-21 · 4d ago</sub>
 
 > **⚡ Bounded JSON decoding, elicitation lists, and Rich logging**
 > `mcp` 2.4.1 tightens request parsing and logging bounds on the `2.x` line and refreshes the getting-started documentation.
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.4.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0) — v2.4.0 - New OAuth client, Skills, extensions API, and middleware
-<sub>2026-12-18 · 6d ago</sub>
+<sub>2026-12-18 · 7d ago</sub>
 
 > **🔐 New OAuth client, Skills, extensions API, and middleware**
 > `mcp` 2.4.0 introduces a batteries-included OAuth client (`mcp.client.oauth`), provisional Agent Skills support, public extension points for custom protocol methods and middleware, and Python 3.15 support while dropping Python 3.10.

@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1762.5 MB |
+| 💾 **Size** | 1762.6 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
 
 ### [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — PyTorch 2.16.0 Release
-<sub>2026-12-17 · 7d ago</sub>
+<sub>2026-12-17 · 8d ago</sub>
 
 > **PyTorch 2.16.0 Release Notes**
 > - [Highlights](#highlights)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [[Testcase Refactoring] Split test_c10d_spawn_gloo by hardware classif…](https://github.com/pytorch/pytorch/commit/183d682b30d86306043fc9b5c2a1b605028dfb39) | twthighd |
-| 2026-12-25 | [[XPU][Refactor] Launch cpp_wrapper and AOTI kernels with the static l…](https://github.com/pytorch/pytorch/commit/4e3e20da50388942137d47d0a3cd2511acf3fbc2) | etaf |
-| 2026-12-25 | [[XPU][Refactor] Move the static launcher's kernel load/submit code in…](https://github.com/pytorch/pytorch/commit/87eaae5dbb1cf35b856ac88573d3e65e80a9066c) | etaf |
-| 2026-12-25 | [[MPS] Fix `index_copy_` silently skipping writes to strided singleton…](https://github.com/pytorch/pytorch/commit/6bf32918becea946354450fe5f9b549864239daf) | Isalia20 |
-| 2026-12-25 | [[Titan][inductor] Extend scatter_upon_const_tensor to single-index sc…](https://github.com/pytorch/pytorch/commit/896f17bf9aab95083004405e684908b2dbb49c53) | felipemello1 |
-| 2026-12-25 | [[Testcase Refactoring] Classify test/test_ops.py for the test-case li…](https://github.com/pytorch/pytorch/commit/c06a39457507b1157856a98e9d2f5b0ce6b8e1ba) | can-gaa-hou |
-| 2026-12-25 | [[Testcase Refactoring] Classify test/test_torch.py for the test-case …](https://github.com/pytorch/pytorch/commit/f2bba69e265f9895bb4529f0e9244f481d8e23ea) | can-gaa-hou |
-| 2026-12-25 | [[Testcase Refactoring] Classify test/test_torch.py for the test-case …](https://github.com/pytorch/pytorch/commit/caf7d44327321e0a0aeda3ecbf83c6bb5ef0c7a8) | can-gaa-hou |
-| 2026-12-25 | [[Testcase Refactoring] Classify test/test_torch.py for the test-case …](https://github.com/pytorch/pytorch/commit/3ed2fb4e11c9176ddfd3afd19a92537e0276c8e5) | can-gaa-hou |
-| 2026-12-25 | [[Testcase Refactoring] Classify test/test_torch.py for the test-case …](https://github.com/pytorch/pytorch/commit/892bd9705364f3a5a606f6710174fabc236c35f9) | can-gaa-hou |
+| 2026-12-26 | [[Testcase Refactoring] Add hw_classification labels to flight recorde…](https://github.com/pytorch/pytorch/commit/e96e6a9e618ed8432e4f1ac8290841d2270f6e28) | zjq-86 |
+| 2026-12-26 | [[Testcase Refactoring] Split test_functional_differentials by hardwar…](https://github.com/pytorch/pytorch/commit/49ce6559a1a31e42acdd94e9320db4ef73dced76) | twthighd |
+| 2026-12-26 | [[Testcase Refactoring][FSDP] Decouple ignored-module tests from accel…](https://github.com/pytorch/pytorch/commit/b97eaadf2d2a4851eb9e742bc3c60075c4fd6b11) | danieldale2026 |
+| 2026-12-26 | [[Testcase Refactoring] Add hardware classification for test_compute_c…](https://github.com/pytorch/pytorch/commit/5d7c368c376af66161a0158de810b5dbd1a67d06) | kurt739910017 |
+| 2026-12-26 | [[Testcase Refactoring][FSDP] Decouple optimizer state tests from acce…](https://github.com/pytorch/pytorch/commit/71b970bc905ec13a544318cee900b5d488f9fcfc) | danieldale2026 |
+| 2026-12-26 | [[Testcase Refactoring] Switch test_functional_api to the shared with_…](https://github.com/pytorch/pytorch/commit/b528a3f63e2df8a18e5ef38418b0dc5873468bcc) | twthighd |
+| 2026-12-26 | [[compile] add fake impl for cudnn_ctc_loss (#205670)](https://github.com/pytorch/pytorch/commit/c74fdfee9ad3063705ff80ea2736b6be2f304b24) | khushi-411 |
+| 2026-12-26 | [[dynamo] Only look at submodules to find nested graphs (#211179)](https://github.com/pytorch/pytorch/commit/cdc2404c7f911c9c3b23eddf093e23501ec5f08f) | bobrenjc93 |
+| 2026-12-26 | [[dynamo] Cache the encoded source locations of instructions (#211169)](https://github.com/pytorch/pytorch/commit/e66161b4756f32ad77c86d5ec984bae2141c5d0f) | bobrenjc93 |
+| 2026-12-26 | [[aot_autograd] Don't import networkx before it's needed (#211168)](https://github.com/pytorch/pytorch/commit/13ad733645822ab20161fccf9f589d4e2851a994) | bobrenjc93 |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

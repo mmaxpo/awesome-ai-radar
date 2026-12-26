@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 85.2k |
+| ⭐ **Stars** | 85.3k |
 | 🍴 **Forks** | 8.0k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/unslothai/unsloth/issues) |
 | 💻 **Languages** | Python 74% · TypeScript 23% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llms` `gemma` `unsloth` `llm` `deepseek` `text-to-speech` `tts` `qwen` `agent` `openai` `reinforcement-learning` `self-hosted` `ui` `image-generation` `stable-diffusion` `chatgpt` `ai` `python` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2023-11-29 |
 | 📦 **Latest release** | [v0.1.942-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.942-beta) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1245.0 MB |
+| 💾 **Size** | 1327.5 MB |
 | 🌐 **Website** | https://unsloth.ai |
 
 ## 📦 Recent releases
 
 ### [v0.1.942-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.942-beta) — Git in Chat + New Side Panel + Folders
-<sub>2026-12-24 · yesterday</sub>
+<sub>2026-12-24 · 2d ago</sub>
 
 > You can now work in your own folders, then commit, push and browse your Git history without leaving the chat. A new side panel keeps your files, changes and side chats next to the conversation, and Activity brings everything about a chat together in one place. There's lots more coming!
 > https://github.com/user-attachments/assets/d40b20e3-50e7-42ea-ba3c-2f58d82fb4de
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.1.941-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.941-beta) — Git in Chat + New Side Panel + Folders _(pre-release)_
-<sub>2026-12-23 · yesterday</sub>
+<sub>2026-12-23 · 2d ago</sub>
 
 > You can now work in your own folders, then commit, push and browse your Git history without leaving the chat. A new side panel keeps your files, changes and side chats next to the conversation, and Activity brings everything about a chat together in one place. There's lots more coming!
 > https://github.com/user-attachments/assets/d40b20e3-50e7-42ea-ba3c-2f58d82fb4de
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.1.940-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta) — Compaction Improvements
-<sub>2026-12-21 · 3d ago</sub>
+<sub>2026-12-21 · 4d ago</sub>
 
 > You can now choose auto-compaction thresholds, and compaction has greately improved allowing graceful recovery across running tool calls, file edits and reasoning,. Also connect Claude Desktop and Claude CLI to your local model via Unsloth
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.1.939-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.939-beta) — Meta Muse Glimmer 1.5
-<sub>2026-12-19 · 6d ago</sub>
+<sub>2026-12-19 · 7d ago</sub>
 
 > Run Meta's new **[Muse Glimmer 1.5](https://unsloth.ai/docs/models/muse-glimmer)** locally in Unsloth, a 30B vision model for coding and AI agents with a 1M+ token context window.
 > We also support Mistral 5's **NemoChonk Nano**, a 95B MoE model with just 6.7B active parameters.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.1.937-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.937-beta) — Connect Apps + Christmas Themes 🎄
-<sub>2026-12-18 · 6d ago</sub>
+<sub>2026-12-18 · 7d ago</sub>
 
 > Connect 26 apps directly to Unsloth, including GitHub, Notion, Linear, Google Workspace and Telegram.
 > You can also @mention skills in chat and choose from 11 Christmas and Winter themes.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [Studio: keep a Compare's system prompt and settings in that Compare (…](https://github.com/unslothai/unsloth/commit/584e438cf947a63e499c8da7d8d0861db7cb4e3a) | NilayYadav |
-| 2026-12-25 | [Studio: Ryzen AI PCs with 64 GB under Linux load LTX-2.5, LTX-2.3 and…](https://github.com/unslothai/unsloth/commit/b7a5d540533b30151dbc6a729b49ccd76b512992) | danielhanchen |
-| 2026-12-25 | [load_in_fp8 = "block" trains in the same kernels as an FP8 repository…](https://github.com/unslothai/unsloth/commit/e41cf9cf5c36dea10f60be8e4cf7aea867768093) | danielhanchen |
-| 2026-12-25 | [Studio: count the writing speed of every engine like llama.cpp does (…](https://github.com/unslothai/unsloth/commit/67c1a8d2f94c67667eb6efeecfc9e623d9073bf5) | danielhanchen |
-| 2026-12-25 | [UNSLOTH_PARALLEL=auto trains Gemma 4 and Qwen4 MoE models with expert…](https://github.com/unslothai/unsloth/commit/66d9ccba6fbe40ba8d160d9964708cd3c82255e8) | danielhanchen |
-| 2026-12-25 | [Keep the running model when the picked local model was deleted, accep…](https://github.com/unslothai/unsloth/commit/f2e54eb66db1f60f2fdeabfe0189b37a9ecfbd77) | danielhanchen |
-| 2026-12-25 | [Studio on Windows: with a Radeon, replies stay fast while other chats…](https://github.com/unslothai/unsloth/commit/d8560dc3ff3bbec32af7b6127773281ab855ed5a) | danielhanchen |
-| 2026-12-25 | [FastModel: models that load on flash attention replay CUDA graphs whi…](https://github.com/unslothai/unsloth/commit/3df15cfa8a468dd8a23db1f4ca611d9a91aa10ff) | danielhanchen |
-| 2026-12-25 | [Chat templates: keep one copy of the Gemma 4 thinking template and th…](https://github.com/unslothai/unsloth/commit/a248543c05e2c1d317e0e2c9a306b0c5b75226cf) | danielhanchen |
-| 2026-12-25 | [Context parallel: faster steps, checkpointing keeps the layers that f…](https://github.com/unslothai/unsloth/commit/a1accc5cc4dcc34fa8e13840f7f99e16e5b023b7) | danielhanchen |
+| 2026-12-26 | [Studio: Cancel during a model load stops between two layers (#26865)](https://github.com/unslothai/unsloth/commit/359220d6f8cbff9cc501e94889a4e489a2d41500) | danielhanchen |
+| 2026-12-26 | [Small flash-attn for Windows ARM64, and kernel wheels that run on lat…](https://github.com/unslothai/unsloth/commit/f7c9ac841f3e76c954bbf6dd0346b349697b44fd) | danielhanchen |
+| 2026-12-26 | [Studio: an update removes the Unsloth and PyTorch versions it replace…](https://github.com/unslothai/unsloth/commit/72648fc365bb9778cf960edbda27ec3b8fe98aaf) | danielhanchen |
+| 2026-12-26 | [Studio: make the Word, PDF or Excel file people ask chat for (#26721)](https://github.com/unslothai/unsloth/commit/6f72a58cf7a9f5d9269012d33c61794c0e1ee54e) | NilayYadav |
+| 2026-12-26 | [Studio: send a queued photo or document after leaving the chat (#26741)](https://github.com/unslothai/unsloth/commit/2a877d875e44d445160f96f74d4f4fcf9bbc6ef4) | NilayYadav |
+| 2026-12-26 | [Studio: refuse network share paths from tool calls before touching th…](https://github.com/unslothai/unsloth/commit/2d76ae139eef67f50c5468fdf2db8f0c85012719) | danielhanchen |
+| 2026-12-26 | [Bump the npm-oxc-validator group in /studio/backend/core/data_recipe/…](https://github.com/unslothai/unsloth/commit/844db7a8a0eb9cdb1a99762612a5e1bf70b51b84) | dependabot[bot] |
+| 2026-12-26 | [Studio on Windows without PyTorch: an AMD GPU shows its memory use, l…](https://github.com/unslothai/unsloth/commit/991eb52594de636cd208e43455f1891ea3e404fc) | mr-codastic |
+| 2026-12-26 | [T4, V100 and RTX 20: packed rows need less memory, and Qwen3 4B QLoRA…](https://github.com/unslothai/unsloth/commit/0554fd1b37d04ffe2b8caaa345abeaf51e7f266f) | danielhanchen |
+| 2026-12-26 | [Studio: keep saved memory away from inference only API keys (#26991)](https://github.com/unslothai/unsloth/commit/57daf163c066352931fbbbe298f05a7b69385d35) | danielhanchen |
 
 [See all commits ↗](https://github.com/unslothai/unsloth/commits)
 

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 78.1k |
 | 🍴 **Forks** | 11.0k |
-| 🐞 **Open issues + PRs** | [513](https://github.com/tesseract-ocr/tesseract/issues) |
+| 🐞 **Open issues + PRs** | [512](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 95% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2014-08-12 |
 | 📦 **Latest release** | [5.5.6](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 55.3 MB |
+| 💾 **Size** | 55.4 MB |
 | 🌐 **Website** | https://tesseract-ocr.github.io/ |
 
 ## 📦 Recent releases
 
 ### [5.5.6](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6)
-<sub>2026-12-19 · 5d ago</sub>
+<sub>2026-12-19 · 6d ago</sub>
 
 > **What's Changed**
 > This release fixes many crashes, memory errors, endless loops and long run times with crafted images, model files or parameter values. Most of them were found by a security scan and by OSS-Fuzz. All users should update.
@@ -47,7 +47,7 @@
 > …
 
 ### [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5)
-<sub>2026-11-26 · 28d ago</sub>
+<sub>2026-11-26 · 29d ago</sub>
 
 > **What's Changed**
 > This release fixes nine security advisories and many crashes, endless loops and timeouts with crafted images or model files.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [CI: run nightly builds from one gated workflow and save runner time (…](https://github.com/tesseract-ocr/tesseract/commit/ca358dea5d40c8a24e0738ec808f948db42df7c6) | stweil |
-| 2026-12-24 | [Detect NEON dot product and i8mm instructions on Windows ARM64 (#4838)](https://github.com/tesseract-ocr/tesseract/commit/c96141d36dcc34fc3da28d7d31abca9f36f721be) | hasanainshuja |
-| 2026-12-21 | [CI: Use UCRT64 instead of MINGW64 for the MSYS2 build (#4824)](https://github.com/tesseract-ocr/tesseract/commit/86c6c547f9377e4e0211509ba9f40203d2e413e6) | stweil |
-| 2026-12-21 | [autotools: remove unset RVV_CXXFLAGS from Makefile.am (#4823)](https://github.com/tesseract-ocr/tesseract/commit/ce4c7f5f78c6e3e51a4c52f57915411e62c17201) | stweil |
-| 2026-12-21 | [riscv: declare DotProduct asm clobbers and check compiler support (#4…](https://github.com/tesseract-ocr/tesseract/commit/4a503512ac747a6d3a4f7b874c2cd798a00a9f17) | carlosqwqqwq |
-| 2026-12-19 | [Create new release 5.5.6](https://github.com/tesseract-ocr/tesseract/commit/fd17c671c51d6f752f5497345b8cd789297042a6) | stweil |
-| 2026-12-19 | [viewer: ignore messages which are not valid events](https://github.com/tesseract-ocr/tesseract/commit/f791267da799b2e7f20589ae071728e0e4a75e13) | stweil |
-| 2026-12-19 | [Fix crash in the equation detection for a partition without usable blobs](https://github.com/tesseract-ocr/tesseract/commit/39783ba9fc58bd36e9c8c4ad9caf46bdfc975e1f) | stweil |
-| 2026-12-19 | [lstm: limit the nesting depth of the networks in a model](https://github.com/tesseract-ocr/tesseract/commit/a11ff032c8596e5b42ea1ab595285d1b2af999af) | stweil |
-| 2026-12-19 | [osd: don't score pseudo-scripts which have no score](https://github.com/tesseract-ocr/tesseract/commit/9c96f74eb9e2fbc8f29aa4ff26999d2dce624fed) | stweil |
+| 2026-12-25 | [Remove error handling which cannot fail from Trie](https://github.com/tesseract-ocr/tesseract/commit/a924623e6fde8a75bbbec4c642c9eea509b231e1) | stweil |
+| 2026-12-25 | [Remove unused colour code from ColPartition and ImageFind](https://github.com/tesseract-ocr/tesseract/commit/332bc188cc257c92030dc8cc09e115722e8640d0) | stweil |
+| 2026-12-25 | [Make constructors with one argument explicit](https://github.com/tesseract-ocr/tesseract/commit/b1292d17c8c355c421ecebee20055ca78027b2d5) | stweil |
+| 2026-12-25 | [Remove redundant conditions and assignments](https://github.com/tesseract-ocr/tesseract/commit/c0b4615035653006997877d87072480ebe28fb13) | stweil |
+| 2026-12-25 | [Handle self-assignment in C_OUTLINE::operator=](https://github.com/tesseract-ocr/tesseract/commit/c0b43830d5e69e137f31548a7feeb2297c2f8594) | stweil |
+| 2026-12-25 | [Fix buffer overflow in ScrollView::AddEscapeChars](https://github.com/tesseract-ocr/tesseract/commit/253218a5199a68e8493b0a425a581d75220ef8f8) | stweil |
+| 2026-12-25 | [Fix out-of-bounds read in ParamsEditor::GetFirstWords](https://github.com/tesseract-ocr/tesseract/commit/b80a7382ab3f8cb938f7f0b74156a03d3050e79d) | stweil |
+| 2026-12-25 | [Fix truth labels for training with upside-down images](https://github.com/tesseract-ocr/tesseract/commit/41445d0200555d54363ff78d2a5c647bcb714965) | stweil |
+| 2026-12-25 | [Fix null pointer dereference for null pages in lstmf files](https://github.com/tesseract-ocr/tesseract/commit/052fb69f306b1db25922e197bd4e9f7aff3cec7b) | stweil |
+| 2026-12-25 | [Fix buffer overflows in the legacy training tools](https://github.com/tesseract-ocr/tesseract/commit/44533a96b2e2fb44a9daccdfdfca9da957259111) | stweil |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 

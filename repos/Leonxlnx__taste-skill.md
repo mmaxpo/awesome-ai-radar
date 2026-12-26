@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 133.4k |
+| ⭐ **Stars** | 133.7k |
 | 🍴 **Forks** | 9.1k |
 | 🐞 **Open issues + PRs** | [60](https://github.com/Leonxlnx/taste-skill/issues) |
 | 💻 **Languages** | JavaScript 55% · HTML 37% · CSS 8% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `frontend` `agent-skills` `ai-agents` `anti-slop` `cursor` `design-system` `landing-page` `ui-design` `web-design` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-02-19 |
 | 📦 **Latest release** | [v2.6.0](https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 191.9 MB |
+| 💾 **Size** | 193.5 MB |
 | 🌐 **Website** | https://tasteskill.dev |
 
 ## 📦 Recent releases
 
 ### [v2.6.0](https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0) — tasteskill v2.6
-<sub>2026-12-17 · 7d ago</sub>
+<sub>2026-12-17 · 8d ago</sub>
 
 > Taste Skill 2.6 helps your coding agent turn a brief into a working website, portfolio or dashboard. It uses the project’s own stack and checks the result in a browser.
 > **[Try the two demos](https://github.com/Leonxlnx/taste-skill/releases/download/v2.6.0/taste-demos-2.6.0.zip)** · Unzip and open either HTML file. Line up two printing inks in Ink Club or turn the wheels on the Orbit desk calendar. Both examples work offline.
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-25 | [Merge pull request #306 from Leonxlnx/cursor/remove-brandpush-sponsor…](https://github.com/Leonxlnx/taste-skill/commit/033b4aa63209158a6a8dd90c8a20bc2e782efbca) | Leonxlnx |
+| 2026-12-25 | [Remove expired BrandPush.co company sponsor](https://github.com/Leonxlnx/taste-skill/commit/e11c7ec9ed1dea5bb04f877ab17e8effd012221a) | cursoragent |
 | 2026-12-17 | [Refresh the 2.6 showcase and harden the full kit (#267)](https://github.com/Leonxlnx/taste-skill/commit/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb) | Leonxlnx |
 | 2026-12-17 | [Show the launch sites at desktop and phone widths in all five READMEs](https://github.com/Leonxlnx/taste-skill/commit/afcbaa76bd66271372cd6883996dd0157ed86d7d) | Leonxlnx |
 | 2026-12-17 | [Keep shared shader parsing in the library, outside CLI discovery](https://github.com/Leonxlnx/taste-skill/commit/8c8be5a24a8a75e803079bdc9424bafc6dd89e0b) | Leonxlnx |
@@ -102,8 +104,6 @@
 | 2026-12-17 | [Harden full-kit rendering and pass browser values separately (#254)](https://github.com/Leonxlnx/taste-skill/commit/e557b3788871fac6e369a490f6aa6d1f255f31a2) | Leonxlnx |
 | 2026-12-17 | [Check Arabic copy and per-hit exceptions (#214)](https://github.com/Leonxlnx/taste-skill/commit/c4c01466fe5571c1d3febe31f7a757c599fdad29) | Leonxlnx |
 | 2026-12-17 | [Keep uninstall coverage for unrelated skill names (#247)](https://github.com/Leonxlnx/taste-skill/commit/7f92589ee2b49ae44e0a5590057e82c3e27cc6bd) | Leonxlnx |
-| 2026-12-17 | [Merge upstream main and retain the Arabic phrase rule for review](https://github.com/Leonxlnx/taste-skill/commit/c3f84f6b2cc7a465ca5474276e4499898d1cf581) | mlubbad |
-| 2026-12-17 | [Merge main and adapt the gallery and script checks to 2.6.0](https://github.com/Leonxlnx/taste-skill/commit/71baed1b60449973371fc25c744b66a9f892969e) | vibecodooor |
 
 [See all commits ↗](https://github.com/Leonxlnx/taste-skill/commits)
 

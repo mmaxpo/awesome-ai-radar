@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.1k |
+| ⭐ **Stars** | 81.2k |
 | 🍴 **Forks** | 5.4k |
-| 🐞 **Open issues + PRs** | [419](https://github.com/colbymchenry/codegraph/issues) |
+| 🐞 **Open issues + PRs** | [426](https://github.com/colbymchenry/codegraph/issues) |
 | 💻 **Languages** | TypeScript 74% · Rust 18% · JavaScript 5% · Svelte 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 77.5 MB |
+| 💾 **Size** | 79.6 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
 
 ### [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7)
-<sub>2026-11-30 · 24d ago</sub>
+<sub>2026-11-30 · 25d ago</sub>
 
 > **[1.6.7] - 2026-11-30**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.6](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.6)
-<sub>2026-11-30 · 25d ago</sub>
+<sub>2026-11-30 · 26d ago</sub>
 
 > **[1.6.6] - 2026-11-30**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5)
-<sub>2026-11-28 · 27d ago</sub>
+<sub>2026-11-28 · 28d ago</sub>
 
 > **[1.6.5] - 2026-11-28**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [fix(db): a first index no longer fails with "database is locked" when…](https://github.com/colbymchenry/codegraph/commit/7d75b3d9f181d0079e6d4ca65928808035dc10a0) | colbymchenry |
-| 2026-12-24 | [fix(cli): init no longer fails with "database is locked" when a serve…](https://github.com/colbymchenry/codegraph/commit/494b061c6c691c5b8fec7851b66b0d009d44a498) | colbymchenry |
-| 2026-12-24 | [fix(kernel): hand the native tables to JavaScript in buffers V8 owns …](https://github.com/colbymchenry/codegraph/commit/decc07ca0b31b9f32f68953aabff4ed97c85ddbf) | colbymchenry |
-| 2026-12-13 | [feat(kernel): the name matcher's shared predicates in the native kern…](https://github.com/colbymchenry/codegraph/commit/6b9839fe13e62d8ea2836f49dbd043b0ef05b398) | colbymchenry |
-| 2026-12-13 | [feat(kernel): Rust's module system in the native kernel, part one (th…](https://github.com/colbymchenry/codegraph/commit/5d600332b11007508b91815873800c67d9809845) | colbymchenry |
-| 2026-12-13 | [feat(kernel): the supertypes a Dart, Swift, Objective-C or Scala type…](https://github.com/colbymchenry/codegraph/commit/8f74bea3579680d242261505e394c77a7984e0dd) | colbymchenry |
-| 2026-12-13 | [feat(kernel): JavaScript's case-insensitive matching for non-ASCII ch…](https://github.com/colbymchenry/codegraph/commit/c9c56429b2c59b3050bae5273d9b42be6aff8f22) | colbymchenry |
-| 2026-12-12 | [feat(kernel): a Ruby class's ancestry, its mixins and the class metho…](https://github.com/colbymchenry/codegraph/commit/f8a1f579ede613c4094e3eb74b95253d25b8137a) | colbymchenry |
-| 2026-12-12 | [feat(kernel): the supertypes a class's head names, in the native kern…](https://github.com/colbymchenry/codegraph/commit/115a1d29d3125623283f3c850affb3f3c919e81b) | colbymchenry |
-| 2026-12-12 | [feat(kernel): whether a call or a Go name is written bare, in the nat…](https://github.com/colbymchenry/codegraph/commit/dea33e16e849db6fc201508d382584c95935c893) | colbymchenry |
+| 2026-12-26 | [fix(ruby): finding a class's mixins no longer rereads every declarati…](https://github.com/colbymchenry/codegraph/commit/84310cbbaf200b5d0edafdd5601946fac363cc84) | colbymchenry |
+| 2026-12-26 | [fix(resolution): long lines of short comments or unfinished regex ope…](https://github.com/colbymchenry/codegraph/commit/49541cba3d6fdbb8463c959637864803907bfb2d) | colbymchenry |
+| 2026-12-26 | [fix(cpp): declarations below a multi-line CUDA launch bound or Metal …](https://github.com/colbymchenry/codegraph/commit/c08900042a7cde55c2e9fa014ba3bdb2809040c5) | colbymchenry |
+| 2026-12-26 | [fix(c): calls behind feature guards no longer depend on the order of …](https://github.com/colbymchenry/codegraph/commit/80f9911d200bb0b7fcf47bd90927d95d13f24321) | colbymchenry |
+| 2026-12-26 | [fix(liquid): a malformed translation of a section's name no longer st…](https://github.com/colbymchenry/codegraph/commit/be785ab090f56656bcf3b809abca8bb132355452) | colbymchenry |
+| 2026-12-26 | [fix(installer): a config that is JSON but not an object no longer bre…](https://github.com/colbymchenry/codegraph/commit/091070b83d585693fbf2b232d3b1c1a0318a9e42) | colbymchenry |
+| 2026-12-25 | [fix(cobol): CRLF files no longer lose the code below a SQL include wi…](https://github.com/colbymchenry/codegraph/commit/9d95e003003289cb82bb40d25e3cf44fb1aafd69) | colbymchenry |
+| 2026-12-25 | [fix(swift): CRLF files no longer lose code around a string continued …](https://github.com/colbymchenry/codegraph/commit/d1dba8b8a7e9d562d2060f4f6e4a877b87ca4cfd) | colbymchenry |
+| 2026-12-25 | [fix(resolution): CRLF line endings no longer change what a call links…](https://github.com/colbymchenry/codegraph/commit/839577cc72e6166a0ca7f6b5440a68c6edfc4bb6) | colbymchenry |
+| 2026-12-25 | [fix(resolution): a build folder that can't be entered no longer ends …](https://github.com/colbymchenry/codegraph/commit/7e146f14258673120bc8bbe4c52489c9c3fbb6c3) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

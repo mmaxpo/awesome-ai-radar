@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 13.6k |
+| ⭐ **Stars** | 13.7k |
 | 🍴 **Forks** | 2.1k |
 | 🐞 **Open issues + PRs** | [8](https://github.com/FareedKhan-dev/kimi-k3-in-c/issues) |
 | 💻 **Languages** | C 69% · Python 23% · Shell 4% · Makefile 3% · CMake 2% |

@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 81% · TypeScript 15% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 131.4 MB |
+| 💾 **Size** | 131.3 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [fix(subagents): normalize non-finite subagent step tool args (#9776)](https://github.com/bytedance/deer-flow/commit/71fdc186f90a825f689a4752362e13bccaa1339d) | PHLIH |
-| 2026-12-25 | [fix(extensions): avoid premature truncation of completed run evidence…](https://github.com/bytedance/deer-flow/commit/66625ffdbcd1f726883ddb01c504315fe8d3eb44) | furina1365 |
-| 2026-12-25 | [fix(tools): reject over-long acceptance_criteria instead of truncatin…](https://github.com/bytedance/deer-flow/commit/39b0d82d858e99b00b8171e238dd76437bd97eca) | Yeti11H |
-| 2026-12-25 | [feat(channels): add opt-in DingTalk private notifications for schedul…](https://github.com/bytedance/deer-flow/commit/819b7a178e6b040d845fa5d814007e68b5838701) | yan-debuger |
-| 2026-12-25 | [fix(task-continuity): find single Han characters in archived history …](https://github.com/bytedance/deer-flow/commit/62f3189a270121304b38bd64dc31c39bd46b2268) | xypw |
-| 2026-12-25 | [feat(guardrails): persist task-tool subagent guardrail events (#9729)](https://github.com/bytedance/deer-flow/commit/5984169070f51c01ac52bcbe5910e931cd120f61) | hoodies-gent |
-| 2026-12-25 | [feat(sandbox): make AIO sandbox readiness probe timing configurable (…](https://github.com/bytedance/deer-flow/commit/94b2a055335191637d92cdc43d8bbc1e77f03ef8) | yong326 |
-| 2026-12-25 | [docs(website): describe automatic production releases (#9782)](https://github.com/bytedance/deer-flow/commit/d0e7135e65cd03f6d444cbf6603f19b2f68f849d) | YukoOshima |
-| 2026-12-25 | [chore(github): declare the extension-api label (#9793)](https://github.com/bytedance/deer-flow/commit/245bf9372c788cb1d3aa3d0851de1953dda77246) | ggnnggez |
-| 2026-12-25 | [fix(vercel-deploy): match framework packages and dependency keys in d…](https://github.com/bytedance/deer-flow/commit/c7434b232afd2ff89116e80240914c553e634791) | 57-H |
+| 2026-12-26 | [fix(agents): drop stale progress hints after tool recovery (#9784)](https://github.com/bytedance/deer-flow/commit/3a38f85015e094ac3a674385208929d5f0a97c30) | chaneray |
+| 2026-12-26 | [fix(batches): respect outage pauses and resumes during SQLite lease r…](https://github.com/bytedance/deer-flow/commit/9e62330c920c62519910a37b94dcf725cf342e7b) | Capybara0618 |
+| 2026-12-26 | [fix(sandbox): verify remote Pods before cold adoption (#9263)](https://github.com/bytedance/deer-flow/commit/92f380b9e4401173f3a0f9bf431c9385091ceb7f) | StormTian |
+| 2026-12-26 | [fix(agents): mark refused str_replace placeholder as a blocked write …](https://github.com/bytedance/deer-flow/commit/48d4b7eaa8ffa85875fedf03dabb4c23038b2984) | Zguigo00 |
+| 2026-12-26 | [fix(frontend): include reported subagent usage in streaming chat tota…](https://github.com/bytedance/deer-flow/commit/53d66663edba77954d1c006e9d9a656911928335) | zmjj-kk |
+| 2026-12-26 | [fix(mcp): retry only selected missing deployment servers without bloc…](https://github.com/bytedance/deer-flow/commit/40c0d6a471a050cd57e3a0d0324bec997fdb33e9) | furina1365 |
+| 2026-12-26 | [fix(skills): send a personal access token from claude-to-deerflow (#9…](https://github.com/bytedance/deer-flow/commit/b1bb164aa4745256bd72323905caa99c64f394a5) | thejesh23 |
+| 2026-12-26 | [fix(gateway): make AgentRuns.wait return after the run outcome is com…](https://github.com/bytedance/deer-flow/commit/449c46f9922b582229e6add0e715ecdd51b5ad7b) | gorkemhayan |
+| 2026-12-26 | [fix(mcp): wake session waiters when reset cancels an owner before sta…](https://github.com/bytedance/deer-flow/commit/6cb5cc0e4dca3e617241b9a06462371dc859284e) | zHaooJ |
+| 2026-12-25 | [fix(backend): align stateless /wait reused and store-backed responses…](https://github.com/bytedance/deer-flow/commit/93c3d29c89f694bf036f25ca760ed9dbea6a8cd8) | abzzyyxcpht |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

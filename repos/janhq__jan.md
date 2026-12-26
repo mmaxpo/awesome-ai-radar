@@ -20,7 +20,7 @@
 |---|---|
 | ⭐ **Stars** | 46.9k |
 | 🍴 **Forks** | 3.4k |
-| 🐞 **Open issues + PRs** | [653](https://github.com/janhq/jan/issues) |
+| 🐞 **Open issues + PRs** | [657](https://github.com/janhq/jan/issues) |
 | 💻 **Languages** | Rust 57% · TypeScript 40% · Python 1% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `llamacpp` `localai` `self-hosted` `gpt` `tauri` `chatgpt` `llm` `open-source` |

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 99.6k |
 | 🍴 **Forks** | 26.8k |
-| 🐞 **Open issues + PRs** | [14.2k](https://github.com/vllm-project/vllm/issues) |
+| 🐞 **Open issues + PRs** | [14.4k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 3% · C++ 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 446.9 MB |
+| 💾 **Size** | 447.3 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > **v0.36.0**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · 17d ago</sub>
+<sub>2026-12-08 · 18d ago</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [[KV Offload] Batch manager lookups over ordered key slices (#74370)](https://github.com/vllm-project/vllm/commit/c36c39c4149f140bf1cf887a857140c473ead3f7) | orozery |
-| 2026-12-25 | [[Bugfix][ROCm][GLM-5.3-Flash] Keep the FNUZ NaN byte out of the index…](https://github.com/vllm-project/vllm/commit/4a12e106525fecb72fe8b2bf366873b105bf5caf) | amd-Wang-TianLe |
-| 2026-12-25 | [[Model] Add Ling 3.3 Flash CSA and MLA DSpark support (#77379)](https://github.com/vllm-project/vllm/commit/14ba2347ad3eb3e4a50bf60959fbaf5058b68b85) | zexplorerhj |
-| 2026-12-25 | [[Metrics][EC] Honor collect_stats across ECCPU and ECTiering schedule…](https://github.com/vllm-project/vllm/commit/38360287b4a048aad89c34e0d4056582662b9b52) | grYe99 |
-| 2026-12-25 | [[Bugfix][EC Connector] Skip items that bypass the encoder on the prod…](https://github.com/vllm-project/vllm/commit/40f4930d4b8b3a93e9efb24a68b960705c2c2a9e) | yuk7392 |
-| 2026-12-25 | [[MM][CG] Support ViT encoder CUDA Graph for LLaVA-NeXT (#74543)](https://github.com/vllm-project/vllm/commit/c5b74da384abfc251e8472605dcab28e061c82f4) | yaodong-shen |
-| 2026-12-25 | [[CI][ROCm] Clean up once per file in the Basic Models (Other) unit te…](https://github.com/vllm-project/vllm/commit/9360f07f59b1a2e5fd20f77b9ba204af3ed2d921) | stefankoncarevic |
-| 2026-12-25 | [[CI/Build] Remove PyPI upload step from release pipeline (#77815)](https://github.com/vllm-project/vllm/commit/d9162342dbdaec8fca5f6dba70ec01c506fc1d9d) | khluu |
-| 2026-12-25 | [[Perf][KVConnector] Enable forward-anchored sends for hybrid Mamba mo…](https://github.com/vllm-project/vllm/commit/6b05b3e846e8e88148f806cbf46abe9f263e0cf5) | jiejiesks |
-| 2026-12-25 | [[Bugfix][Attention] Warm up prefill metadata kernels for PCP segments…](https://github.com/vllm-project/vllm/commit/4294943e27536e6e5b42ed2b6bb8f00ef879e82b) | jianzs |
+| 2026-12-26 | [[Core][LoRA] Add lora_version to prefix-cache keys (#77789)](https://github.com/vllm-project/vllm/commit/8215411643d993d06e1fbcc9b0806f58b68cdfef) | jeejeelee |
+| 2026-12-26 | [[Spec Decode] Allow platform-provided draft_lm_head_quantization form…](https://github.com/vllm-project/vllm/commit/9d49a78b231fb8d2a278f59806f1d506927d3a46) | zhaomingyu13 |
+| 2026-12-26 | [[Bugfix][Multimodal] Clone shared-storage encoder outputs before cach…](https://github.com/vllm-project/vllm/commit/6786b9c974ff095886eeeef97f28dfa667cea14a) | Woolgathererer |
+| 2026-12-26 | [[Docs][KV Connector] Add a Mooncake P/D compatibility matrix (#76812)](https://github.com/vllm-project/vllm/commit/3e9433c5c4168e9d7b0772d3d1e7ff9cff3e8a0a) | yiz-liu |
+| 2026-12-26 | [[Recipes] GLM-5.3-Flash: add Hygon BW1100 8x channel FP8 W8A8 (#77814)](https://github.com/vllm-project/vllm/commit/9eb61b757553a0823ccc1ddb46b26a1ab7812898) | yiminghub2024 |
+| 2026-12-26 | [[Rust Frontend] Avoid cloning decoded images before Rust preprocessin…](https://github.com/vllm-project/vllm/commit/20a55dfe0f4bf30a7a519990d9515922264f5772) | Woolgathererer |
+| 2026-12-26 | [[Bugfix][CuMem] Retry the host backup copy in wake_up (#64465)](https://github.com/vllm-project/vllm/commit/89353a379f439ce2ea8daa0c12ed00c741290b37) | fuhefei |
+| 2026-12-25 | [[CI][ROCm] Run the ShardQ builder route test on ROCM_AITER_MLA_SPARSE…](https://github.com/vllm-project/vllm/commit/0e94d321cae600b177156c72d74fcf8dc887780a) | stefankoncarevic |
+| 2026-12-25 | [[HYV4][Cleanup] Remove unreachable HPC iHC ops (#76801)](https://github.com/vllm-project/vllm/commit/a29e776ce1705c3976f375441aec6cb2afed8f1f) | jeejeelee |
+| 2026-12-25 | [[Bugfix][KV Offload] Drain remaining FS completions on failed wait an…](https://github.com/vllm-project/vllm/commit/803475050de5cdd7eb517a4882c818f0cdff911d) | theBestCastle97 |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

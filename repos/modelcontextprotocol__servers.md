@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 93.2k |
 | 🍴 **Forks** | 12.1k |
-| 🐞 **Open issues + PRs** | [15](https://github.com/modelcontextprotocol/servers/issues) |
-| 💻 **Languages** | TypeScript 52% · JavaScript 27% · Python 21% |
+| 🐞 **Open issues + PRs** | [14](https://github.com/modelcontextprotocol/servers/issues) |
+| 💻 **Languages** | TypeScript 52% · JavaScript 26% · Python 21% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-21 (4d ago) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2024-11-19 |
-| 📦 **Latest release** | [v2.9.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0) — 2026-12-18 |
+| 📦 **Latest release** | [v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 36.1 MB |
+| 💾 **Size** | 35.9 MB |
 | 🌐 **Website** | https://modelcontextprotocol.io |
 
 ## 📦 Recent releases
 
+### [v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)
+<sub>2026-12-25 · today</sub>
+
+> **Packages**
+> | Package | Version | Registry | In this release |
+> | --- | --- | --- | --- |
+> | `@modelcontextprotocol/server-everything` | `2.5.1` | npm | **published** |
+> | `@modelcontextprotocol/server-filesystem` | `2.6.0` | npm | **published** |
+> | `@modelcontextprotocol/server-memory` | `2.2.4` | npm | unchanged |
+> …
+
 ### [v2.9.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0)
-<sub>2026-12-18 · 7d ago</sub>
+<sub>2026-12-18 · 8d ago</sub>
 
 > **Packages**
 > | Package | Version | Registry | In this release |
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.8.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0)
-<sub>2026-12-11 · 14d ago</sub>
+<sub>2026-12-11 · 15d ago</sub>
 
 > **Packages**
 > | Package | Version | Registry | In this release |
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.7.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0)
-<sub>2026-12-05 · 20d ago</sub>
+<sub>2026-12-05 · 21d ago</sub>
 
 > **Packages**
 > | Package | Version | Registry | In this release |
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.6.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0)
-<sub>2026-11-27 · 28d ago</sub>
+<sub>2026-11-27 · 29d ago</sub>
 
 > **Security fixes**
 > v2.6.0 fixes eight vulnerabilities in three servers, and completes two fixes that v2.5.0 left open. Upgrade `mcp-server-git` to 2026.11.27,
@@ -79,31 +90,20 @@
 > | `mcp-server-git` | through 2026.11.18 | 2026.11.27 |
 > …
 
-### [v2.5.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0)
-<sub>2026-11-18 · 1mo ago</sub>
-
-> **Security fixes**
-> v2.5.0 fixes eight vulnerabilities in three servers. Upgrade `mcp-server-git` to 2026.11.18,
-> `@modelcontextprotocol/server-filesystem` to 2.4.0 and `@modelcontextprotocol/server-everything` to 2.3.1.
-> | Package | Affected | Fixed in |
-> | --- | --- | --- |
-> | `mcp-server-git` | through 2026.11.11 | 2026.11.18 |
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [Merge pull request #5987 from modelcontextprotocol/v2/chore/5982-rele…](https://github.com/modelcontextprotocol/servers/commit/27190e142ff46b7795382ebdb54bff916d751726) | cliffhall |
-| 2026-12-18 | [Merge pull request #5986 from modelcontextprotocol/v2/chore/5982-pyth…](https://github.com/modelcontextprotocol/servers/commit/db3385c1c1363deffc241427eb9e9c2393fcb9fa) | cliffhall |
-| 2026-12-18 | [chore: stamp Python CalVer versions for 2026.12.18](https://github.com/modelcontextprotocol/servers/commit/96867ca8cc426bd3360556fd00c33b80744cc886) | github-actions[bot] |
-| 2026-12-18 | [Merge pull request #5953 from modelcontextprotocol/changeset-release/…](https://github.com/modelcontextprotocol/servers/commit/07364d30498b58a2e7849c4ec5b2babf4bf9fe53) | cliffhall |
-| 2026-12-18 | [chore: version packages](https://github.com/modelcontextprotocol/servers/commit/7a4445c996fc1f9387c42d7411b3c86c5751f1f3) | github-actions[bot] |
-| 2026-12-18 | [Merge pull request #5983 from modelcontextprotocol/v2/chore/5982-rele…](https://github.com/modelcontextprotocol/servers/commit/27317c4206347d2c40279c70e08d891fab2a2779) | cliffhall |
-| 2026-12-18 | [chore(deps): override semver@^5 to ^5.7.3](https://github.com/modelcontextprotocol/servers/commit/80fae70f60adf2e64ee5950462aa1e283f765e82) | cliffhall |
-| 2026-12-18 | [chore(deps): bump root semver devDependency to ^7.8.6](https://github.com/modelcontextprotocol/servers/commit/3bd55e69a199234b84408030aaab8b7882b755f4) | cliffhall |
-| 2026-12-18 | [Merge pull request #5981 from modelcontextprotocol/v2/fix/ghsa-rppc-7…](https://github.com/modelcontextprotocol/servers/commit/403b3795cd55fdc8c61df2730af44fe6530d53f7) | cliffhall |
-| 2026-12-18 | [Merge pull request #5979 from modelcontextprotocol/v2/fix/ghsa-3vc8-q…](https://github.com/modelcontextprotocol/servers/commit/dff284732346a5c01b7c7a287243e5d303742219) | cliffhall |
+| 2026-12-25 | [Merge pull request #6032 from modelcontextprotocol/v2/chore/6025-rele…](https://github.com/modelcontextprotocol/servers/commit/aeb33c4a7f9761f1428760579209344cbb7cb997) | cliffhall |
+| 2026-12-25 | [Merge pull request #6033 from modelcontextprotocol/v2/fix/ghsa-wmqp-m…](https://github.com/modelcontextprotocol/servers/commit/94c3b53cb280bf5800a0c0f1e8187588b9b115a3) | cliffhall |
+| 2026-12-25 | [fix(git): GHSA-wmqp-mjqx-wrvr review round 2](https://github.com/modelcontextprotocol/servers/commit/f1278b679c7ed6784542c8da2f566423b7e7c4f2) | cliffhall |
+| 2026-12-25 | [fix(git): GHSA-wmqp-mjqx-wrvr review findings](https://github.com/modelcontextprotocol/servers/commit/b936de8df09a1a88162399dc2faf5c7e68cf82d1) | cliffhall |
+| 2026-12-25 | [fix(git): GHSA-wmqp-mjqx-wrvr](https://github.com/modelcontextprotocol/servers/commit/f026f78705eb5c4e5cac725d157a55148d51cd9c) | cliffhall |
+| 2026-12-25 | [Merge pull request #6031 from modelcontextprotocol/v2/chore/6025-pyth…](https://github.com/modelcontextprotocol/servers/commit/c0a8b073b569230e06cc103c79c268865f63cd3c) | cliffhall |
+| 2026-12-25 | [chore: stamp Python CalVer versions for 2026.12.25](https://github.com/modelcontextprotocol/servers/commit/e545ba9b4db03ca2169ccf3693fe4617fff1cad6) | github-actions[bot] |
+| 2026-12-25 | [Merge pull request #6003 from modelcontextprotocol/changeset-release/…](https://github.com/modelcontextprotocol/servers/commit/dc4a7f4dcf7d9983d6154c7a4969009ad370a9c1) | cliffhall |
+| 2026-12-25 | [chore: version packages](https://github.com/modelcontextprotocol/servers/commit/8e7e92bcaab4308c5482b98274935d276ab7424f) | github-actions[bot] |
+| 2026-12-25 | [Merge pull request #6030 from modelcontextprotocol/v2/chore/6021-hono…](https://github.com/modelcontextprotocol/servers/commit/eaa8814988cbcbcb4e508ad01995ef7a28472fcf) | cliffhall |
 
 [See all commits ↗](https://github.com/modelcontextprotocol/servers/commits)
 

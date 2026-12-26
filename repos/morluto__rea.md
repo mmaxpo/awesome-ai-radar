@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 510.4k |
-| 🍴 **Forks** | 121.4k |
-| 🐞 **Open issues + PRs** | [1.2k](https://github.com/morluto/rea/issues) |
+| ⭐ **Stars** | 511.2k |
+| 🍴 **Forks** | 121.5k |
+| 🐞 **Open issues + PRs** | [1.1k](https://github.com/morluto/rea/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 5% · Python 2% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `security` `java` `cpp` `rust` `react` `html` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 396.4 MB |
+| 💾 **Size** | 406.4 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
 ### [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — rea-agents: v7.2.0
-<sub>2026-12-17 · 8d ago</sub>
+<sub>2026-12-17 · 9d ago</sub>
 
 > **[7.2.0](https://github.com/morluto/rea/compare/rea-agents-7.1.0...rea-agents-7.2.0) (2026-12-16)**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — rea-agents: v7.1.0
-<sub>2026-12-09 · 15d ago</sub>
+<sub>2026-12-09 · 16d ago</sub>
 
 > **[7.1.0](https://github.com/morluto/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-09)**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
-<sub>2026-11-30 · 25d ago</sub>
+<sub>2026-11-30 · 26d ago</sub>
 
 > **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [fix(mcp): honor cancellation before retained summary projection (#24367)](https://github.com/morluto/rea/commit/b0839cb375af7603108c8bc018f66c6c52704409) | vincentkoc |
-| 2026-12-25 | [feat(swf): extract streaming audio blocks by timeline and frame (#24320)](https://github.com/morluto/rea/commit/499c7e72f64a2b7904f9c1d3f02da6f747552702) | vincentkoc |
-| 2026-12-25 | [fix(cli): keep unselected columns out of CSV and TSV metadata (#24014)](https://github.com/morluto/rea/commit/5a07abf138a717702f3fadcfbefdc9d89aaca22a) | ShuaixinHuang |
-| 2026-12-25 | [feat(nettrace): decode recorded runtime exception payloads (#24305)](https://github.com/morluto/rea/commit/8d4c81c882f4320709e9ac0aeaee15e3d46a4cd3) | vincentkoc |
-| 2026-12-25 | [fix(romfs): report measured bounds for a volume name cut at EOF (#24344)](https://github.com/morluto/rea/commit/bb6dbea801aa089e683438ddbd1dbd17651af87f) | XiaoBinGan |
-| 2026-12-25 | [test(nix): verify installed WAV and SVG extraction through CLI and MC…](https://github.com/morluto/rea/commit/9001c224312bd4243d242392997a9cf99213241a) | vincentkoc |
-| 2026-12-25 | [fix(dos-mz): report measured bounds for truncated images and relocati…](https://github.com/morluto/rea/commit/8314543eb91f3b3868f4cc17a7a34b6c34323137) | XiaoBinGan |
-| 2026-12-25 | [fix(pe): reject short import reads before caching the window (#24369)](https://github.com/morluto/rea/commit/870ea7ec31742f2e7e4d22714bb415a7740263f3) | 2SinceJuly |
-| 2026-12-25 | [fix(wxapkg): report the minimum extent of a truncated index or data r…](https://github.com/morluto/rea/commit/5c98f47603ad804e0197cc66c82837e998d48f7c) | xu91102 |
-| 2026-12-25 | [test(nix): exercise Home Manager package switches and rollback (#24334)](https://github.com/morluto/rea/commit/18504000cc9b3f90a631c1f4f5e8b8a938193d22) | vincentkoc |
+| 2026-12-26 | [perf(cli): isolate managed output schemas from unrelated tool familie…](https://github.com/morluto/rea/commit/81b32fe1321cf7b84378c32f51620e970307d22f) | vincentkoc |
+| 2026-12-26 | [test(javascript): distinguish Electron roots and consolidate observat…](https://github.com/morluto/rea/commit/13d6c277e75d8eb8e5a8fb5d944d95af5e9d57c9) | morluto |
+| 2026-12-26 | [test(process): share supervised output and project real snapshots (#2…](https://github.com/morluto/rea/commit/487ef8b2061625fee1e3ebf006e5e77cd7f3f141) | morluto |
+| 2026-12-26 | [test(il2cpp): reuse schema checks and verify native report identity (…](https://github.com/morluto/rea/commit/a21f91987949ed382ce2b91a96370f5cd2e5e3bb) | morluto |
+| 2026-12-26 | [test(captures): verify heap recovery through the selected decoder (#2…](https://github.com/morluto/rea/commit/ba3be75900d99db43ae1e6bb8702f570ff9b63c3) | morluto |
+| 2026-12-26 | [fix(contracts): distinguish literal class filters from recorded exclu…](https://github.com/morluto/rea/commit/d790678d5eb87f441effa531dd42b2fb0e34423b) | vincentkoc |
+| 2026-12-26 | [perf(composition): start managed sessions without loading desktop pro…](https://github.com/morluto/rea/commit/895c74ddfb4c4528957e712ac1d66d351c315e42) | vincentkoc |
+| 2026-12-26 | [fix(hopper): distinguish Python availability from startup script erro…](https://github.com/morluto/rea/commit/037d35b1e93208dfe32de3e3e6fa63a10be1e44f) | vincentkoc |
+| 2026-12-26 | [test(javascript): bound abandoned analysis work and share cancellatio…](https://github.com/morluto/rea/commit/5ed48a8a27be98db9ccd25339a784a16b256df5c) | morluto |
+| 2026-12-26 | [refactor(swf): return control flow from AVM2 catch segments (#25165)](https://github.com/morluto/rea/commit/3827b939196622d1a253933cd8109262589e2562) | vincentkoc |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

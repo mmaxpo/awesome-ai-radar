@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 70.2k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [429](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [428](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 349.3 MB |
+| 💾 **Size** | 356.0 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 21d ago</sub>
+<sub>2026-12-04 · 22d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [Merge pull request #2679 from ZloyS/denis/find-imagery-kind-show](https://github.com/bilawalsidhu/gods-eye-view/commit/94f7fa3926d23718a23f2efffb9a4f0e5ce5e786) | ZloyS |
-| 2026-12-25 | [docs: changelog for #2679](https://github.com/bilawalsidhu/gods-eye-view/commit/ca2875ce0b591f600a6d4f33b7cae1091144f046) | ZloyS |
-| 2026-12-25 | [feat(voice): find_imagery switches the imagery kind and the display p…](https://github.com/bilawalsidhu/gods-eye-view/commit/ffb18edf0136d3a5c393ede5bf8448bfc2561f6d) | ZloyS |
-| 2026-12-25 | [Merge pull request #2676 from bilawalsidhu/perf/overlay-line-runs](https://github.com/bilawalsidhu/gods-eye-view/commit/77cdafc8527e92d7bbc5dbd3c3df07b61b6cf1a6) | samehkhamis |
-| 2026-12-25 | [fix(render): a run of one point is left out when a line's long segmen…](https://github.com/bilawalsidhu/gods-eye-view/commit/259672a84a4cf959ed816f97e922a2554d0632cf) | samehkhamis |
-| 2026-12-25 | [fix(render): a long segment in a line in runs keeps its height; both …](https://github.com/bilawalsidhu/gods-eye-view/commit/73aced9340abe542b7b15709a5f82edcd865e5a1) | samehkhamis |
-| 2026-12-25 | [docs(changelog): #2676](https://github.com/bilawalsidhu/gods-eye-view/commit/78be6a20594edec1e0e462119ec79109da265ceb) | samehkhamis |
-| 2026-12-25 | [perf(render): a line in runs over the surface holds one copy of each …](https://github.com/bilawalsidhu/gods-eye-view/commit/31ac8ac2d3a00cef2b8508fe7c9bd27fb955d3c5) | samehkhamis |
-| 2026-12-24 | [Merge pull request #2674 from ZloyS/denis/imagery-followups](https://github.com/bilawalsidhu/gods-eye-view/commit/c732a7f1c81a1cfe6bdaa82307105db32fe8bc8a) | ZloyS |
-| 2026-12-24 | [fix(ui): a checkbox that is not partly ticked keeps its markup](https://github.com/bilawalsidhu/gods-eye-view/commit/fae2d56a3426a3fbf8279110de5899046c52dbec) | ZloyS |
+| 2026-12-26 | [Merge pull request #2691 from ZloyS/denis/named-places-right](https://github.com/bilawalsidhu/gods-eye-view/commit/f8feec1088fe86fca8c780962bcd380f05446b5e) | ZloyS |
+| 2026-12-26 | [docs: changelog number](https://github.com/bilawalsidhu/gods-eye-view/commit/6ed5e05a7587f555298fa4989a29074d3becc9e9) | ZloyS |
+| 2026-12-26 | [style(search): format the Nominatim provider](https://github.com/bilawalsidhu/gods-eye-view/commit/212241fe870b7269bf47b838946f08559fd683c9) | ZloyS |
+| 2026-12-26 | [fix(omnibar): a layer the line names stays first, with its workflow's…](https://github.com/bilawalsidhu/gods-eye-view/commit/ccb5a86898befa72f1819075478c49abbf8127f2) | ZloyS |
+| 2026-12-26 | [fix(search): a landmark in the city typed keeps its name, and a busin…](https://github.com/bilawalsidhu/gods-eye-view/commit/cd5e772267c73805eca758797e3d038e56b23dc6) | ZloyS |
+| 2026-12-26 | [docs: named places and workflow setup](https://github.com/bilawalsidhu/gods-eye-view/commit/fa791bdecb2daaebe8b37ebfea69fccdac224de4) | ZloyS |
+| 2026-12-26 | [fix(workflows): a name alone opens Setup, a view runs as its rectangl…](https://github.com/bilawalsidhu/gods-eye-view/commit/e1cfbae0e5cfe5fbdb7c4cf144143b6c3eebe1be) | ZloyS |
+| 2026-12-26 | [fix(search): a district and its city beat a business that borrows the…](https://github.com/bilawalsidhu/gods-eye-view/commit/3be303ef9655663779022e99af9476c04e6d1310) | ZloyS |
+| 2026-12-26 | [fix(data): straits kept as a sliver on the map use an approximate area](https://github.com/bilawalsidhu/gods-eye-view/commit/580fbb80012970523e88961d7bbff8f48ea10307) | ZloyS |
+| 2026-12-26 | [Merge pull request #2690 from ZloyS/denis/offline-edge-cases](https://github.com/bilawalsidhu/gods-eye-view/commit/dd93f7393a736d1ff1813be892fff1aed60b38d4) | ZloyS |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

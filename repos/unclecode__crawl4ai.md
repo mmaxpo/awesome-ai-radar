@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 89.4k |
+| ⭐ **Stars** | 89.5k |
 | 🍴 **Forks** | 9.4k |
-| 🐞 **Open issues + PRs** | [441](https://github.com/unclecode/crawl4ai/issues) |
+| 🐞 **Open issues + PRs** | [445](https://github.com/unclecode/crawl4ai/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `crawler` `data-extraction` `llm` `markdown` `mcp` `open-source` `playwright` `python` `rag` `scraper` `web-crawler` `web-crawling` `web-scraping` `crawl4ai-cloud` |
-| 🕒 **Last activity** | 2026-12-24 (today) |
+| 🕒 **Last activity** | 2026-12-25 (today) |
 | 📅 **Created** | 2024-05-09 |
 | 📦 **Latest release** | [v0.9.7](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.7) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 148.9 MB |
+| 💾 **Size** | 149.1 MB |
 | 🌐 **Website** | https://crawl4ai.com/signin/?ref=github-about |
 
 ## 📦 Recent releases
