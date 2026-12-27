@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 31.6k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [17](https://github.com/openai/openai-agents-python/issues) |
+| 🐞 **Open issues + PRs** | [14](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2025-03-11 |
 | 📦 **Latest release** | [v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 210.0 MB |
+| 💾 **Size** | 215.8 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
 ### [v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0)
-<sub>2026-12-24 · 2d ago</sub>
+<sub>2026-12-24 · 3d ago</sub>
 
 > **[0.30.0](https://github.com/openai/openai-agents-python/compare/v0.29.0...v0.30.0) (2026-12-24)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.29.0](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)
-<sub>2026-12-21 · 4d ago</sub>
+<sub>2026-12-21 · 5d ago</sub>
 
 > **[0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)
-<sub>2026-12-18 · 7d ago</sub>
+<sub>2026-12-18 · 8d ago</sub>
 
 > **[0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18)**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) — OpenAI Agents SDK v1.0.0-alpha.7 _(pre-release)_
-<sub>2026-12-14 · 11d ago</sub>
+<sub>2026-12-14 · 12d ago</sub>
 
 > **OpenAI Agents SDK for Python v1.0.0-alpha.7**
 > Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arrive. The experimental Temporal adapter adds specialists, concurrent children and searchable tool catalogs.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)
-<sub>2026-12-09 · 16d ago</sub>
+<sub>2026-12-09 · 17d ago</sub>
 
 > **[0.27.0](https://github.com/openai/openai-agents-python/compare/v0.26.2...v0.27.0) (2026-12-09)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [fix(examples): cue Twilio callers when phone audio is ready (#7027)](https://github.com/openai/openai-agents-python/commit/9df823344a055f074ff9758cf97e3887b0f0c586) | seratch |
-| 2026-12-26 | [fix: defer manual compaction for pending tool calls and MCP approvals…](https://github.com/openai/openai-agents-python/commit/a5c9c90380becbdc8f5a882e08f911b6a845918f) | seratch |
-| 2026-12-25 | [fix: derive missing token totals in Responses usage (#7021)](https://github.com/openai/openai-agents-python/commit/fa042d96fbb2aac9211b34fe4e1d1c3f4d92ad2f) | seratch |
-| 2026-12-25 | [fix: reject unsafe resume after cancelling server-managed function ca…](https://github.com/openai/openai-agents-python/commit/28adceafc3f9c15b35b9bc66da69467b89221c22) | seratch |
-| 2026-12-25 | [fix: verify Blaxel Drive mounts and protect shared attachments (#7019)](https://github.com/openai/openai-agents-python/commit/11479bb96864f9e4ff8595a1d7dace59710e6d81) | seratch |
-| 2026-12-25 | [fix: honor immediate stream cancellation from tracing processors (#7014)](https://github.com/openai/openai-agents-python/commit/e5a888ceded8764b2186fd73dd65f072955cc588) | seratch |
-| 2026-12-25 | [fix: remove persistent reasoning timing records in remove_all_tools (…](https://github.com/openai/openai-agents-python/commit/e14fbf837d8b86edc937b1650b3555c23162f6cb) | seratch |
-| 2026-12-25 | [Ask callers to check tool side effects before starting a new run (#7010)](https://github.com/openai/openai-agents-python/commit/0cedc81482a9243cc1ba78969a80a49930415419) | tibo-openai |
-| 2026-12-25 | [Report uncertain Realtime tool output delivery without promising a re…](https://github.com/openai/openai-agents-python/commit/86187011c05fd86ae791f32aa43b23c2268c21f9) | tibo-openai |
-| 2026-12-25 | [docs: document the initialized AdvancedSQLiteSession schema (#7011)](https://github.com/openai/openai-agents-python/commit/6097b303fd4c074a6255172150eb99ecd07c598a) | seratch |
+| 2026-12-27 | [fix: honor sampling overrides on default GPT-6 Luna (#7045)](https://github.com/openai/openai-agents-python/commit/9c8584efba4d7831eff264f18b88fd894dc15f38) | seratch |
+| 2026-12-27 | [fix: restore pending approvals for declared custom handoff targets (#…](https://github.com/openai/openai-agents-python/commit/5df9ecb8524f73762e8a25bb8e4a5e78ccb21aff) | seratch |
+| 2026-12-27 | [fix: approval resume after a previous program completes (#7048)](https://github.com/openai/openai-agents-python/commit/b97127127864ceb09fb3b13c8ea66ea5a3e6d3c8) | seratch |
+| 2026-12-27 | [fix: keep agent tool resume checkpoints out of tool_use_behavior call…](https://github.com/openai/openai-agents-python/commit/fe31d448727972960c03f63e3fe72750923a7f84) | seratch |
+| 2026-12-27 | [feat: support remote run input queues and steering (#7024)](https://github.com/openai/openai-agents-python/commit/853f1dfa234da0667c2b00bec50449b0fa314844) | seratch |
+| 2026-12-27 | [fix: skill discovery for SKILL.md files with a UTF-8 BOM (#7038)](https://github.com/openai/openai-agents-python/commit/2b8d54441a8180d9d76a849782df1e070fc5ae3f) | seratch |
+| 2026-12-27 | [feat: use GPT-6 Luna as the default model (#7036)](https://github.com/openai/openai-agents-python/commit/a09667fbdf96b02e14a3a5a1ab6bba7d3152de87) | seratch |
+| 2026-12-26 | [docs: fix page and translation URLs in the sitemap (#7034)](https://github.com/openai/openai-agents-python/commit/8ec3798eb41d2718f0e8156e828a8e6ee92a5f25) | markstuart-oai |
+| 2026-12-26 | [docs: explain session recovery, retries, and tracing in 0.30.0 (#7033)](https://github.com/openai/openai-agents-python/commit/06725da291f97ef1c869cc7c877867d589a41a6b) | markstuart-oai |
+| 2026-12-26 | [fix(voice): stream speech at Hindi and Bengali sentence boundaries (#…](https://github.com/openai/openai-agents-python/commit/30bc09d458b9fd4e054bc43d135377fe986746e0) | markstuart-oai |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

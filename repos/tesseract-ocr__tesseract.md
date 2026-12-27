@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 78.1k |
 | 🍴 **Forks** | 11.0k |
-| 🐞 **Open issues + PRs** | [512](https://github.com/tesseract-ocr/tesseract/issues) |
+| 🐞 **Open issues + PRs** | [511](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 95% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-25 (yesterday) |
 | 📅 **Created** | 2014-08-12 |
 | 📦 **Latest release** | [5.5.6](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [5.5.6](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6)
-<sub>2026-12-19 · 6d ago</sub>
+<sub>2026-12-19 · 7d ago</sub>
 
 > **What's Changed**
 > This release fixes many crashes, memory errors, endless loops and long run times with crafted images, model files or parameter values. Most of them were found by a security scan and by OSS-Fuzz. All users should update.
@@ -47,7 +47,7 @@
 > …
 
 ### [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5)
-<sub>2026-11-26 · 29d ago</sub>
+<sub>2026-11-26 · 1mo ago</sub>
 
 > **What's Changed**
 > This release fixes nine security advisories and many crashes, endless loops and timeouts with crafted images or model files.
@@ -58,7 +58,7 @@
 > …
 
 ### [5.5.4](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.4)
-<sub>2026-10-28 · 1mo ago</sub>
+<sub>2026-10-28 · 2mo ago</sub>
 
 > **What's Changed**
 > This release fixes 17 security advisories and several smaller issues.
@@ -80,7 +80,7 @@
 > …
 
 ### [5.5.2](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.2)
-<sub>2025-12-26 · 12mo ago</sub>
+<sub>2025-12-26 · 1y ago</sub>
 
 > **What's Changed**
 > * Simplify code for osdetect by @stweil in https://github.com/tesseract-ocr/tesseract/pull/4436

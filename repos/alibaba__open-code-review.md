@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.5k |
+| ⭐ **Stars** | 62.1k |
 | 🍴 **Forks** | 4.8k |
 | 🐞 **Open issues + PRs** | [348](https://github.com/alibaba/open-code-review/issues) |
 | 💻 **Languages** | Go 69% · JavaScript 11% · TypeScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-05-18 |
-| 📦 **Latest release** | [v1.15.2](https://github.com/alibaba/open-code-review/releases/tag/v1.15.2) — 2026-12-25 |
+| 📦 **Latest release** | [v1.15.3](https://github.com/alibaba/open-code-review/releases/tag/v1.15.3) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 62.9 MB |
+| 💾 **Size** | 62.7 MB |
 | 🌐 **Website** | https://open-codereview.ai |
 
 ## 📦 Recent releases
 
+### [v1.15.3](https://github.com/alibaba/open-code-review/releases/tag/v1.15.3)
+<sub>2026-12-27 · today</sub>
+
+> **🚀 Features**
+> - feat(dsh): add OCR reviews and previews to DeepSeek Harness (#2466)
+> **🐛 Bug Fixes**
+> - fix(gitlab): support inclusive IoU for incremental comments (#2502)
+> - fix(acp): accept review object encoded as a JSON string (#2504)
+> - fix(session): match overlapping LLM responses to their requests (#2377)
+> …
+
 ### [v1.15.2](https://github.com/alibaba/open-code-review/releases/tag/v1.15.2)
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > **🚀 Features**
 > - feat(config): allow unsetting LLM and provider request overrides (#2459)
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.15.1](https://github.com/alibaba/open-code-review/releases/tag/v1.15.1)
-<sub>2026-12-23 · 2d ago</sub>
+<sub>2026-12-23 · 3d ago</sub>
 
 > **🚀 Features**
 > - feat(telemetry): honour OTEL_METRICS_EXPORTER=none (#2121)
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.15.0](https://github.com/alibaba/open-code-review/releases/tag/v1.15.0)
-<sub>2026-12-22 · 3d ago</sub>
+<sub>2026-12-22 · 4d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(ci): run OCR reviews on Node 24 with Debian Trixie (#1563)
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.14.17](https://github.com/alibaba/open-code-review/releases/tag/v1.14.17)
-<sub>2026-12-21 · 5d ago</sub>
+<sub>2026-12-21 · 6d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(pages): restore homepage rendering and catch blank production builds (#2380)
@@ -79,29 +90,20 @@
 > **Other Changes**
 > …
 
-### [v1.14.16](https://github.com/alibaba/open-code-review/releases/tag/v1.14.16)
-<sub>2026-12-19 · 6d ago</sub>
-
-> **🚀 Features**
-> - feat(agent): group review files using diff evidence and file relationships (#2316)
-> **🐛 Bug Fixes**
-> - fix(gitlab_ci): send old_line for unchanged line_range endpoints (#2299)
-> **Full Changelog**: https://github.com/alibaba/open-code-review/compare/v1.14.15...v1.14.16
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [fix(scan): pass caller context to session branch lookup (#2425)](https://github.com/alibaba/open-code-review/commit/a2341f696a816c08ad55c31fec07fe29a4d3286f) | beiryu |
+| 2026-12-27 | [fix(gitlab): support inclusive IoU for incremental comments (#2502)](https://github.com/alibaba/open-code-review/commit/6678704e617c22fdfd339dddf45b8a8d2fe8e99e) | ff66ccff |
+| 2026-12-27 | [chore(pages): remove the unused WhySection and Font Awesome (#2496)](https://github.com/alibaba/open-code-review/commit/8cea9731111f005290ac47fd44c8f06951d51dc4) | sisantaChhatoi |
+| 2026-12-27 | [fix(acp): accept review object encoded as a JSON string (#2504)](https://github.com/alibaba/open-code-review/commit/58ae94458b1e1587c64f32c68f269b867dc8aee7) | Beehtrix |
+| 2026-12-27 | [feat(dsh): add OCR reviews and previews to DeepSeek Harness (#2466)](https://github.com/alibaba/open-code-review/commit/09d4261b9b9dd281754b5788e87b668e3f3749a7) | iluv7 |
+| 2026-12-27 | [docs: add blank line around fenced code block in AGENTS.md (#2423)](https://github.com/alibaba/open-code-review/commit/28234b3646da3c9176e197c66e18c485e344ab1e) | GhaziTrueAlpha |
+| 2026-12-27 | [fix(session): match overlapping LLM responses to their requests (#2377)](https://github.com/alibaba/open-code-review/commit/c5534e745c3a272d9578fcd5c276f85455949941) | Hanaroku152 |
 | 2026-12-25 | [fix(session): avoid resolving findings during running reviews (#2430)](https://github.com/alibaba/open-code-review/commit/428089487c36fb6a6212076958ef53b389d25ff9) | RIYA1001 |
-| 2026-12-25 | [fix(session): align the Windows file information buffer for summary c…](https://github.com/alibaba/open-code-review/commit/34ec8f6de71538073f11cd65c97cc8081ec9ccf7) | zsan425 |
-| 2026-12-25 | [fix(review): recheck the token budget after waiting for a worker slot…](https://github.com/alibaba/open-code-review/commit/e5fa828b46402260be812065b284e84211358f4e) | zsan425 |
-| 2026-12-25 | [feat(config): allow unsetting LLM and provider request overrides (#2459)](https://github.com/alibaba/open-code-review/commit/34f6eda725bd3eb32a703e9f43a393cd2affd764) | lizhengfeng101 |
-| 2026-12-24 | [feat(dsh): add a DeepSeek Harness bundle with OCR health checks (#2218)](https://github.com/alibaba/open-code-review/commit/c11be7a982bf241a14957c265e4fdeb242b280e6) | iluv7 |
-| 2026-12-24 | [feat(llm): make SDK retry limit configurable (#1120)](https://github.com/alibaba/open-code-review/commit/f9f7e1143c04e687d55e067c9219589834907d80) | gorquan |
-| 2026-12-24 | [fix(ci): cancel outstanding checks when a PR is closed or merged (#2441)](https://github.com/alibaba/open-code-review/commit/49033af08d487c45ebbfeebf0566df84146e4b99) | lizhengfeng101 |
-| 2026-12-24 | [ci(build): limit cross-compilation to two parallel jobs (#2439)](https://github.com/alibaba/open-code-review/commit/c46e4de3d729b4ae30c4d49db3f8234fe34876bc) | lizhengfeng101 |
-| 2026-12-24 | [feat(llm): add Claude Opus 5.6 and Sonnet 5.6 to model suggestions (#…](https://github.com/alibaba/open-code-review/commit/b43abae4bd8be5fdf39858b191e3a17a6ec08a11) | Trainingcqy |
-| 2026-12-24 | [fix(ci): cancel OCR reviews when a PR is closed or merged (#2435)](https://github.com/alibaba/open-code-review/commit/647728e4db12ec7b74e60d0a04622d416e5c8024) | lizhengfeng101 |
+| 2026-12-25 | [fix(session): align the Windows file information buffer for summary c…](https://github.com/alibaba/open-code-review/commit/34ec8f6de71538073f11cd65c97cc8081ec9ccf7) | byzsan |
+| 2026-12-25 | [fix(review): recheck the token budget after waiting for a worker slot…](https://github.com/alibaba/open-code-review/commit/e5fa828b46402260be812065b284e84211358f4e) | byzsan |
 
 [See all commits ↗](https://github.com/alibaba/open-code-review/commits)
 

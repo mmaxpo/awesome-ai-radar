@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 81% · TypeScript 15% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 131.3 MB |
+| 💾 **Size** | 131.9 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [fix(agents): drop stale progress hints after tool recovery (#9784)](https://github.com/bytedance/deer-flow/commit/3a38f85015e094ac3a674385208929d5f0a97c30) | chaneray |
-| 2026-12-26 | [fix(batches): respect outage pauses and resumes during SQLite lease r…](https://github.com/bytedance/deer-flow/commit/9e62330c920c62519910a37b94dcf725cf342e7b) | Capybara0618 |
-| 2026-12-26 | [fix(sandbox): verify remote Pods before cold adoption (#9263)](https://github.com/bytedance/deer-flow/commit/92f380b9e4401173f3a0f9bf431c9385091ceb7f) | StormTian |
-| 2026-12-26 | [fix(agents): mark refused str_replace placeholder as a blocked write …](https://github.com/bytedance/deer-flow/commit/48d4b7eaa8ffa85875fedf03dabb4c23038b2984) | Zguigo00 |
-| 2026-12-26 | [fix(frontend): include reported subagent usage in streaming chat tota…](https://github.com/bytedance/deer-flow/commit/53d66663edba77954d1c006e9d9a656911928335) | zmjj-kk |
-| 2026-12-26 | [fix(mcp): retry only selected missing deployment servers without bloc…](https://github.com/bytedance/deer-flow/commit/40c0d6a471a050cd57e3a0d0324bec997fdb33e9) | furina1365 |
-| 2026-12-26 | [fix(skills): send a personal access token from claude-to-deerflow (#9…](https://github.com/bytedance/deer-flow/commit/b1bb164aa4745256bd72323905caa99c64f394a5) | thejesh23 |
-| 2026-12-26 | [fix(gateway): make AgentRuns.wait return after the run outcome is com…](https://github.com/bytedance/deer-flow/commit/449c46f9922b582229e6add0e715ecdd51b5ad7b) | gorkemhayan |
-| 2026-12-26 | [fix(mcp): wake session waiters when reset cancels an owner before sta…](https://github.com/bytedance/deer-flow/commit/6cb5cc0e4dca3e617241b9a06462371dc859284e) | zHaooJ |
-| 2026-12-25 | [fix(backend): align stateless /wait reused and store-backed responses…](https://github.com/bytedance/deer-flow/commit/93c3d29c89f694bf036f25ca760ed9dbea6a8cd8) | abzzyyxcpht |
+| 2026-12-27 | [feat(summarization): label the source of decisions and preferences ac…](https://github.com/bytedance/deer-flow/commit/317f7affa32da3d861b20790e6eaaae2c0441a05) | Jiayze |
+| 2026-12-27 | [fix(sandbox): encode in-place overwrites before truncating local file…](https://github.com/bytedance/deer-flow/commit/dbba24cc9099c9d05b35b309a00e0c4c5c83ccd7) | yakumo-hx |
+| 2026-12-27 | [ci: pilot documentation-only backend test optimization (#9886)](https://github.com/bytedance/deer-flow/commit/c3016d95d9ecfff55a639fbe56fc62be44387f63) | zhfeng |
+| 2026-12-27 | [fix(gateway): omit uncopied artifact paths from historical branches (…](https://github.com/bytedance/deer-flow/commit/e7340a2398c88f1a0fae432a7d5a7552a4750025) | haotianqi666 |
+| 2026-12-27 | [fix(jina): reject Reader envelopes with only undefined content (#9685)](https://github.com/bytedance/deer-flow/commit/5da126982437b74374d189a3b62fbf40a053957a) | felix-windsor |
+| 2026-12-27 | [fix(scheduler-ui): keep UTC and saved timezone aliases selectable (#9…](https://github.com/bytedance/deer-flow/commit/a8bb4bfbb3e9f0f14901c41ecbf7d68523cfcfa2) | Hyacehila |
+| 2026-12-27 | [docs(blog): ten more upload formats with the OpenDocKit extension (EN…](https://github.com/bytedance/deer-flow/commit/4cff83875eb971469a3f2e4d1b424594b93ef1f1) | hyeonsang010716 |
+| 2026-12-27 | [fix(summarization): count reasoning_content replayed by DeepSeek, MiM…](https://github.com/bytedance/deer-flow/commit/b69b156f89f6674421e7da8d35477c5e4fddab2f) | guosh996 |
+| 2026-12-27 | [fix(agents): replay dynamic request context under Responses continuat…](https://github.com/bytedance/deer-flow/commit/399b0f1881f0317c8a08b7831021b670cdf57bc7) | Loveca |
+| 2026-12-27 | [fix(memory): refill seats freed by a correction instead of evicting a…](https://github.com/bytedance/deer-flow/commit/985a7cb2e27e84e541e806f14393b05b367d4239) | hyeonsang010716 |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

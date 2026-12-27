@@ -14,7 +14,7 @@
 | **Why it's worth a look** | Terminal emulator that looks like an old CRT screen |
 | **Added** | 2026-11-11 |
 
-💤 **Quiet** — no activity for 6mo
+💤 **Quiet** — no activity for 7mo
 
 ## 📊 At a glance
 
@@ -26,7 +26,7 @@
 | 💻 **Languages** | QML 68% · C++ 16% · GLSL 9% · QMake 3% · Shell 2% |
 | 📜 **License** | — |
 | 🏷 **Topics** | `retro` `qml` `qt` `macos` `linux` `terminal` |
-| 🕒 **Last activity** | 2026-05-31 (6mo ago) |
+| 🕒 **Last activity** | 2026-05-31 (7mo ago) |
 | 📅 **Created** | 2013-11-22 |
 | 📦 **Latest release** | [2.0.0-beta2](https://github.com/Swordfish90/cool-retro-term/releases/tag/2.0.0-beta2) — 2026-05-31 |
 | 🌿 **Default branch** | `master` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [2.0.0-beta2](https://github.com/Swordfish90/cool-retro-term/releases/tag/2.0.0-beta2)
-<sub>2026-05-31 · 6mo ago</sub>
+<sub>2026-05-31 · 7mo ago</sub>
 
 > * Fix some crashes on resize on Linux
 > * Add tab management shortcuts

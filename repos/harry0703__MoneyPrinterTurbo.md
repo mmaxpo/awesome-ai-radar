@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 150.9k |
+| ⭐ **Stars** | 151.0k |
 | 🍴 **Forks** | 24.4k |
-| 🐞 **Open issues + PRs** | [119](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
+| 🐞 **Open issues + PRs** | [111](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2024-03-11 |
 | 📦 **Latest release** | [v1.3.14](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.14) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 533.5 MB |
+| 💾 **Size** | 533.4 MB |
 
 ## 📦 Recent releases
 
 ### [v1.3.14](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.14)
-<sub>2026-12-26 · today</sub>
+<sub>2026-12-26 · yesterday</sub>
 
 > [English](#en-v1.3.14) | [中文](#cn-v1.3.14)
 > <h2 id="en-v1.3.14">Highlights</h2>
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13)
-<sub>2026-12-15 · 11d ago</sub>
+<sub>2026-12-15 · 12d ago</sub>
 
 > [English](#en-v1.3.13) | [中文](#cn-v1.3.13)
 > <h2 id="en-v1.3.13">Highlights</h2>
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12)
-<sub>2026-12-08 · 18d ago</sub>
+<sub>2026-12-08 · 19d ago</sub>
 
 > [English](#en-v1.3.12) | [中文](#cn-v1.3.12)
 > <h2 id="en-v1.3.12">Highlights</h2>
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [chore: release v1.3.14](https://github.com/harry0703/MoneyPrinterTurbo/commit/981eb45ad52f296f5ef04fdd34080eba1f539980) | harry0703 |
-| 2026-12-26 | [feat(material): add ClipCloud image source](https://github.com/harry0703/MoneyPrinterTurbo/commit/f19cf20c0ed4afebf1f6270211fd87947223bde4) | alexmrgit |
-| 2026-12-26 | [feat(llm): add Xindu gateway support](https://github.com/harry0703/MoneyPrinterTurbo/commit/a6d25513c1b5d9d5df4307cb960060bd2105a4b6) | honqusafu-eng |
-| 2026-12-26 | [docs: fix HotAPI logo visibility across themes](https://github.com/harry0703/MoneyPrinterTurbo/commit/e16554a8423d8ca416bc764d86d0636586fc026d) | harry0703 |
-| 2026-12-26 | [fix(subtitle): skip incomplete SRT headers](https://github.com/harry0703/MoneyPrinterTurbo/commit/de6f27fd117a772358b3328d622415be14a60d34) | volkan-creator |
-| 2026-12-26 | [fix(subtitle): keep captions on empty updates](https://github.com/harry0703/MoneyPrinterTurbo/commit/b71ef89f3977eb0c7f0317daac94471bfd5f6ab0) | volkan-creator |
-| 2026-12-26 | [fix(bgm): loop music without silent gaps](https://github.com/harry0703/MoneyPrinterTurbo/commit/8f06b7aeaf95e1fcd41e3bc4b85c569da3ec3d81) | clean99 |
-| 2026-12-26 | [feat(tts): add Aniwaffle stereo narration](https://github.com/harry0703/MoneyPrinterTurbo/commit/b82b0ed337dcdd0cf584d63565c7890bdeb4298c) | tarafans |
-| 2026-12-26 | [fix(llm): update the Scenepond gateway URL](https://github.com/harry0703/MoneyPrinterTurbo/commit/24770793ac1b2bf5d0f95ef02ab436512c59160a) | lingozhi |
-| 2026-12-26 | [test(webui): align video provider order](https://github.com/harry0703/MoneyPrinterTurbo/commit/ffcb2ce5a084ff67b2384f9e02cb32f6033741e8) | harry0703 |
+| 2026-12-27 | [Merge pull request #2021 from liugedragon/fix/stream-range-length-dd022](https://github.com/harry0703/MoneyPrinterTurbo/commit/98991622a1cc6d4d8c9edeeee20549311016386e) | harry0703 |
+| 2026-12-27 | [Merge pull request #2020 from Seenfinity/feat/voight-provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/1ca62445375d57efb25f0b97719eca5904b83ae7) | harry0703 |
+| 2026-12-27 | [Merge pull request #2019 from lorenzespinosa/fix/studiorouter-webui-s…](https://github.com/harry0703/MoneyPrinterTurbo/commit/4846d6c33e1c8f51b1516ddd52767cdadfdf66e3) | harry0703 |
+| 2026-12-27 | [Merge pull request #2018 from Kelpy2004/fix/pause-leading-decimal](https://github.com/harry0703/MoneyPrinterTurbo/commit/ec17ab2f7e09c23b1db4b185daa9d5ee12bd1b44) | harry0703 |
+| 2026-12-27 | [Merge pull request #2016 from liugedragon/fix/social-canonical-tags-d…](https://github.com/harry0703/MoneyPrinterTurbo/commit/f7049b7281872b53108835e23fe654b4a170a25e) | harry0703 |
+| 2026-12-27 | [Merge pull request #2014 from liugedragon/fix/project-close-staged-asset](https://github.com/harry0703/MoneyPrinterTurbo/commit/8252b943ad341f263018edc2fb72ec6b62236bb7) | harry0703 |
+| 2026-12-27 | [fix(api): report the current stream length on HTTP 416](https://github.com/harry0703/MoneyPrinterTurbo/commit/d107ff7b70e32b80e01f23510d4e6c6ae3271932) | liugedragon |
+| 2026-12-27 | [feat(llm): add Voight provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/b7aefb218c21dbb3136954c8182a051b34837d45) | Seenfinity |
+| 2026-12-27 | [fix(webui): start confirmed Studio Router jobs](https://github.com/harry0703/MoneyPrinterTurbo/commit/fc9ffcf234bb9863ef7090f62758320627f432dd) | lorenzespinosa |
+| 2026-12-27 | [fix(voice): accept pause lengths without a leading zero](https://github.com/harry0703/MoneyPrinterTurbo/commit/1a2adca3d0d22eb926c0e6cba662b01578bd681a) | Kelpy2004 |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

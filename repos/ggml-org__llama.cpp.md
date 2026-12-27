@@ -20,70 +20,70 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 140.8k |
-| 🍴 **Forks** | 27.9k |
+| ⭐ **Stars** | 140.9k |
+| 🍴 **Forks** | 28.0k |
 | 🐞 **Open issues + PRs** | [3.5k](https://github.com/ggml-org/llama.cpp/issues) |
-| 💻 **Languages** | C++ 55% · C 18% · Python 7% · TypeScript 6% · Cuda 5% |
+| 💻 **Languages** | C++ 56% · C 18% · Python 7% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13721](https://github.com/ggml-org/llama.cpp/releases/tag/b13721) — 2026-12-26 |
+| 📦 **Latest release** | [b13729](https://github.com/ggml-org/llama.cpp/releases/tag/b13729) — 2026-12-27 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 551.4 MB |
+| 💾 **Size** | 552.2 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13721](https://github.com/ggml-org/llama.cpp/releases/tag/b13721) _(pre-release)_
-<sub>2026-12-26 · today</sub>
+### [b13729](https://github.com/ggml-org/llama.cpp/releases/tag/b13729) _(pre-release)_
+<sub>2026-12-27 · today</sub>
 
 > <details open>
-> sycl: enable XMX ESIMD kernels on Panther Lake and Wildcat Lake (#35073)
-> </details>
-> **Website:**
-> - <https://llama.app>
-> **Attestations:**
+> vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl (#34121)
+> * vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl
+> Assisted-by: Claude Opus 5.5
+> Assisted-by: OpenAI Codex (GPT-6)
+> * vulkan: keep single-token IQ2 and IQ3 mat-vec on the dequant path on AMD
 > …
 
-### [b13718](https://github.com/ggml-org/llama.cpp/releases/tag/b13718) _(pre-release)_
-<sub>2026-12-26 · today</sub>
+### [b13728](https://github.com/ggml-org/llama.cpp/releases/tag/b13728) _(pre-release)_
+<sub>2026-12-27 · today</sub>
 
 > <details open>
-> sycl: Add kv_rows support for GGML_OP_FLASH_ATTN_EXT on SYCL (#33487)
-> </details>
-> **Website:**
-> - <https://llama.app>
-> **Attestations:**
-> …
-
-### [b13717](https://github.com/ggml-org/llama.cpp/releases/tag/b13717) _(pre-release)_
-<sub>2026-12-26 · today</sub>
-
-> <details open>
-> sycl: XMX enablement 4/4 - Dense enablement for on-line dequant (#32750)
+> SYCL: copy same-device tensors with a plain memcpy (#35865)
 > Co-authored-by: cwriter <cwriter@localhost>
-> Co-authored-by: Titaniumtown <titaniumtown@proton.me>
 > </details>
 > **Website:**
+> - <https://llama.app>
 > …
 
-### [b13716](https://github.com/ggml-org/llama.cpp/releases/tag/b13716) _(pre-release)_
-<sub>2026-12-26 · today</sub>
+### [b13727](https://github.com/ggml-org/llama.cpp/releases/tag/b13727) _(pre-release)_
+<sub>2026-12-27 · today</sub>
 
 > <details open>
-> sycl: pack short rows into one work-group for contiguous CONCAT along dimension 0 (#35253)
+> sycl: decode IQ4_NL/IQ4_XS codes with bit logic instead of a table (#35201)
 > </details>
 > **Website:**
 > - <https://llama.app>
 > **Attestations:**
 > …
 
-### [b13714](https://github.com/ggml-org/llama.cpp/releases/tag/b13714) _(pre-release)_
-<sub>2026-12-25 · today</sub>
+### [b13726](https://github.com/ggml-org/llama.cpp/releases/tag/b13726) _(pre-release)_
+<sub>2026-12-27 · today</sub>
 
 > <details open>
-> opencl: optimization of Qwen4 prefill and narrow-batch matmuls on Adreno GPUs (#35464)
+> opencl : avoid direct clCreateBufferWithProperties call in Conv3D_GMEM (#35899)
+> </details>
+> **Website:**
+> - <https://llama.app>
+> **Attestations:**
+> …
+
+### [b13725](https://github.com/ggml-org/llama.cpp/releases/tag/b13725) _(pre-release)_
+<sub>2026-12-27 · today</sub>
+
+> <details open>
+> common : fix --moe-cache-fit giving up early (#35961)
 > </details>
 > **Website:**
 > - <https://llama.app>
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [sycl: enable XMX ESIMD kernels on Panther Lake and Wildcat Lake (#35073)](https://github.com/ggml-org/llama.cpp/commit/9835ebd03ce75497e8c6ab04397d1ef4a5c47ebe) | Zaire404 |
-| 2026-12-26 | [sycl: remove the buffer reset hook (#35122)](https://github.com/ggml-org/llama.cpp/commit/c0d851d55b9342d1901bf65512dc97f1d2494f7c) | NickM-27 |
-| 2026-12-26 | [sycl: wrap the sequence index in the FA mask scan for shared masks (#…](https://github.com/ggml-org/llama.cpp/commit/525dba5653262812d0a607e9ef1d81a9c74a2fee) | saintorphan |
-| 2026-12-26 | [sycl: Add kv_rows support for GGML_OP_FLASH_ATTN_EXT on SYCL (#33487)](https://github.com/ggml-org/llama.cpp/commit/5595b906da7fe0e9b60bdfa70ad657db6ca9e230) | NickM-27 |
-| 2026-12-26 | [sycl: XMX enablement 4/4 - Dense enablement for on-line dequant (#32750)](https://github.com/ggml-org/llama.cpp/commit/e7f360d90a42e0fc26b1e0b539f67c044a0a7a71) | cwriter |
-| 2026-12-26 | [sycl: pack short rows into one work-group for contiguous CONCAT along…](https://github.com/ggml-org/llama.cpp/commit/b65472f408350f8c84be13c597ea9ef07df9ea6e) | oalterg |
-| 2026-12-25 | [opencl : add F32 POOL_1D support (#35878)](https://github.com/ggml-org/llama.cpp/commit/4e939933079d6188c2669a67558861374011fcf7) | huadeng408 |
-| 2026-12-25 | [opencl: optimization of Qwen4 prefill and narrow-batch matmuls on Adr…](https://github.com/ggml-org/llama.cpp/commit/26d4e0308aaf6f47f3e44d93fd4086f0692ee86a) | wanghqc |
-| 2026-12-25 | [vulkan: cast bfloat16_t to float in flash_attn_cm1.comp (#35710)](https://github.com/ggml-org/llama.cpp/commit/db5c03862e5d07b5e29f439287cf682f4a926af2) | MikeJinhua |
-| 2026-12-25 | [opencl : use subgroups for 128-wide max pooling (#35794)](https://github.com/ggml-org/llama.cpp/commit/0376b39f91ade6d482b3a863771cb18114c6fa9e) | huadeng408 |
+| 2026-12-27 | [CUDA: use strided batched GEMM for MUL_MAT broadcast across dim 3 (#3…](https://github.com/ggml-org/llama.cpp/commit/3c13a6e30951f860e91391cc898ed1407daa3c73) | ServeurpersoCom |
+| 2026-12-27 | [sycl: overlap K/V staging with compute in the DPAS decode FA kernel (…](https://github.com/ggml-org/llama.cpp/commit/b9ecced53a90bd349b6769a10e58b0aaeb853ca3) | oalterg |
+| 2026-12-27 | [vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and…](https://github.com/ggml-org/llama.cpp/commit/a7309679fed956cbe27856a5e013835b8c658db5) | Cinderella-Man |
+| 2026-12-27 | [SYCL: copy same-device tensors with a plain memcpy (#35865)](https://github.com/ggml-org/llama.cpp/commit/3aac6b7107c80316abaf2920ec48f579485fca27) | cwriter |
+| 2026-12-27 | [sycl: decode IQ4_NL/IQ4_XS codes with bit logic instead of a table (#…](https://github.com/ggml-org/llama.cpp/commit/cda1baf93966fbd8e9a773ff14061cc2c0ffbbff) | NeonDrift1 |
+| 2026-12-27 | [opencl : avoid direct clCreateBufferWithProperties call in Conv3D_GME…](https://github.com/ggml-org/llama.cpp/commit/5ddea817bd72a4963cc769c8c81ca11a7e0a6b40) | kurquhar |
+| 2026-12-26 | [common : fix --moe-cache-fit giving up early (#35961)](https://github.com/ggml-org/llama.cpp/commit/3bc92c8914db251f1eab3c01feddd2162ec3a71c) | sanmai |
+| 2026-12-26 | [sycl: use DPAS for F16 KV decode on Xe2 at head size 128 (#35447)](https://github.com/ggml-org/llama.cpp/commit/69018f9521668d3f3d025e188628626a324084f9) | oalterg |
+| 2026-12-26 | [vulkan: use one subgroup reduction per token in GATED_DELTA_NET (#35618)](https://github.com/ggml-org/llama.cpp/commit/a08d6ab729313aececdd998b2c803edce9600b87) | jeffbolznv |
+| 2026-12-26 | [models(granite): skip residual scale = 1.0f (#35790)](https://github.com/ggml-org/llama.cpp/commit/358311e5fea241d3d7ab045218a7d758f88ca475) | taronaeo |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

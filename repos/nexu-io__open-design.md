@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 113.6k |
+| ⭐ **Stars** | 113.7k |
 | 🍴 **Forks** | 12.7k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/nexu-io/open-design/issues) |
 | 💻 **Languages** | TypeScript 72% · HTML 21% · CSS 4% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-design` `byok` `design-systems` `claude-design` `hermes-agent` `agent-skills` `desktop-app` `figma-alternative` `prototyping` `ui-generator` `claude-code-for-design` `codex-design` `cursor-design` `deepseek-harness` `dsh-plugin` `dsh` `deepseek` `desktop-apps` `local-first` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-04-28 |
-| 📦 **Latest release** | [open-design-v0.27.4](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4) — 2026-12-09 |
+| 📦 **Latest release** | [desktop-next-v1.0.0-beta.4](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.4) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1915.3 MB |
+| 💾 **Size** | 1915.8 MB |
 | 🌐 **Website** | https://open-design.ai |
 
 ## 📦 Recent releases
 
+### [desktop-next-v1.0.0-beta.4](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.4) — OpenDesign 1.0.0-beta.4 _(pre-release)_
+<sub>2026-12-27 · today</sub>
+
+> **OpenDesign 1.0.0-beta.4**
+> **What’s new**
+> - Open Studio projects in separate windows with **New Window**. Choose **Continue Last Project** to reopen your last project after OpenDesign checks that your account still has access.
+> - On Mac, OpenDesign keeps running in the background when you close the last window, so your downloads continue. Click the Dock icon to return to the same window. To quit OpenDesign completely, choose **OpenDesign → Quit** or press **⌘Q**.
+> - OpenDesign checks for unsent text before you close a project, switch accounts or restart for an update. You can cancel and return to your work.
+> - If a Studio page fails to load, you can retry it. After a session expires, signing back in with the same account lets OpenDesign try to restore your open projects.
+> …
+
 ### [desktop-next-v1.0.0-beta.3](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.3) — OpenDesign 1.0.0-beta.3 _(pre-release)_
-<sub>2026-12-26 · today</sub>
+<sub>2026-12-26 · yesterday</sub>
 
 > **OpenDesign 1.0.0-beta.3**
 > **What’s new**
@@ -47,7 +58,7 @@
 > …
 
 ### [desktop-next-v1.0.0-beta.2](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.2) — OpenDesign 1.0.0-beta.2 _(pre-release)_
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > New OpenDesign desktop app (beta)
 > - This beta is available for Mac only and requires macOS 13 or later. If your Mac has Apple silicon, download the file with arm64 in its name. If it has an Intel processor, choose the file with x64 in its name. We haven’t tested the Intel version on an Intel Mac yet. Please let us know if you run into any problems.
@@ -58,12 +69,12 @@
 > …
 
 ### [desktop-next-updates](https://github.com/nexu-io/open-design/releases/tag/desktop-next-updates) — Desktop Next Updates _(pre-release)_
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > These files are for automatic updates. To install OpenDesign, download the installer from the separate desktop beta release.
 
 ### [desktop-next-v1.0.0-beta.1](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.1) — OpenDesign 1.0.0-beta.1 _(pre-release)_
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > New OpenDesign desktop app (beta)
 > - This beta is available for Mac only and requires macOS 13 or later. If your Mac has Apple silicon, download the file with arm64 in its name. If it has an Intel processor, choose the file with x64 in its name. We haven’t tested the Intel version on an Intel Mac yet. Please let us know if you run into any problems.
@@ -71,17 +82,6 @@
 > - You can keep this app and the older one (Open Design, with a space) installed together. The beta won’t replace the version you use now or change its data.
 > - This version doesn’t bring over projects stored locally in the older app. Sign in to see your cloud projects.
 > - Sign in with your email address or GitHub. If you normally use Google, enter exactly the same email address, use the six-digit code sent to your inbox, and set a password. You’ll be back in your existing account with your projects and credits. If you’ve set a password before, you’ll be asked for it instead. If the page asks for your name, the email address is probably different, so stop there. Follow the same steps if you use Apple and shared your email address. If you chose “Hide My Email,” you can’t access your existing account in this beta yet. Please keep using the older app. Entering your real email address would create a new account. You can use “Forgot password,” but it will sign you out everywhere else.
-> …
-
-### [open-design-v0.27.4](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4) — Open Design 0.27.4
-<sub>2026-12-09 · 16d ago</sub>
-
-> **Summary**
-> - channel: stable
-> - version: 0.27.4
-> - R2 metadata: https://releases.open-design.ai/stable/latest/metadata.json
-> - E2E report: https://releases.open-design.ai/stable/versions/0.27.4/report.zip
-> - mac signed/notarized: true
 > …
 
 ## 🔨 Latest commits

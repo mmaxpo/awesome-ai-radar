@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 114.2k |
-| 🍴 **Forks** | 7.8k |
-| 🐞 **Open issues + PRs** | [401](https://github.com/tt-a1i/archify/issues) |
+| ⭐ **Stars** | 114.5k |
+| 🍴 **Forks** | 7.9k |
+| 🐞 **Open issues + PRs** | [404](https://github.com/tt-a1i/archify/issues) |
 | 💻 **Languages** | JavaScript 91% · TypeScript 3% · CSS 2% · Astro 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `architecture-diagram` `developer-tools` `system-design` `agent-skills` `codex` `opencode` `deepseek-harness` `dsh-plugin` `coding-agents` `diagrams` `diagrams-as-code` `software-architecture` `ai-agents` `claude-code` `claude-skills` `flowchart` `llm` `mermaid` `visualization` `code-analysis` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-04-15 |
 | 📦 **Latest release** | [v3.4.0](https://github.com/tt-a1i/archify/releases/tag/v3.4.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1669.2 MB |
+| 💾 **Size** | 1676.2 MB |
 | 🌐 **Website** | https://archify.si |
 
 ## 📦 Recent releases
 
 ### [v3.4.0](https://github.com/tt-a1i/archify/releases/tag/v3.4.0)
-<sub>2026-12-18 · 7d ago</sub>
+<sub>2026-12-18 · 8d ago</sub>
 
 > **What's Changed**
 > * seo(website): surface canonical Claude Code/Codex install and align ZH compare by @tt-a1i in https://github.com/tt-a1i/archify/pull/1639
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.5](https://github.com/tt-a1i/archify/releases/tag/v3.3.5)
-<sub>2026-12-06 · 19d ago</sub>
+<sub>2026-12-06 · 20d ago</sub>
 
 > **What's Changed**
 > * release: publish v3.3.4 stable update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1551
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.4](https://github.com/tt-a1i/archify/releases/tag/v3.3.4)
-<sub>2026-12-01 · 24d ago</sub>
+<sub>2026-12-01 · 25d ago</sub>
 
 > **Highlights**
 > - **Lighter default for one-page Explainers (`offer` mode):** Agents answer in chat first and suggest a one-page Explainer at most once per conversation for complex flows, diagnoses, comparisons, or reports; switch anytime with `[archify explainer: on-demand]`, `proactive`, or `always-on`.
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.3](https://github.com/tt-a1i/archify/releases/tag/v3.3.3)
-<sub>2026-11-30 · 25d ago</sub>
+<sub>2026-11-30 · 26d ago</sub>
 
 > **What's Changed**
 > * chore: sync main (v3.3.2 promotion and CI fixes) back into dev by @tt-a1i in https://github.com/tt-a1i/archify/pull/1496
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [docs(sponsors): refresh Modelflare README sponsor banners (main) (#2214)](https://github.com/tt-a1i/archify/commit/877e195f61f44bb814edae533819acb0fe8ef92e) | tt-a1i |
+| 2026-12-27 | [docs(sponsors): update Modelflare README sponsor banners (main) (#2211)](https://github.com/tt-a1i/archify/commit/ab678e7194050b6ee8bdf7d834b04c43b83b4ffb) | tt-a1i |
 | 2026-12-26 | [feat(website,seo): add Eraser.io, Lucidchart & AI UML bilingual pages…](https://github.com/tt-a1i/archify/commit/61a8366a3cb50b2c6c69a0b9570adce324bcce15) | tt-a1i |
 | 2026-12-26 | [fix(website,seo): unclip wide benchmark tables on desktop and tighten…](https://github.com/tt-a1i/archify/commit/3e0ecf78bfc4be91b0dc0069c35d8527f4ead3be) | tt-a1i |
 | 2026-12-26 | [feat(website,seo): add C4 alternative, AI flowchart & AI ER diagram b…](https://github.com/tt-a1i/archify/commit/9618be67c2a4753ed02b1f89bae6203d8b67c00a) | tt-a1i |
@@ -102,8 +104,6 @@
 | 2026-12-25 | [fix(website): tighten .article-footer spacing on desktop and mobile (…](https://github.com/tt-a1i/archify/commit/9a57bf7c53b9cb9b5b2e9ebcca116c3afd493c30) | tt-a1i |
 | 2026-12-25 | [feat(website,seo): add diagram-design, D2 & PlantUML comparison pages…](https://github.com/tt-a1i/archify/commit/718cbb964558033915d88327b381ed73a4061538) | tt-a1i |
 | 2026-12-25 | [feat(website,seo): add 3 bilingual landing page pairs (cursor, exampl…](https://github.com/tt-a1i/archify/commit/63fa85f63fefa58b99d2cea0fc4591d7192e57d6) | tt-a1i |
-| 2026-12-24 | [feat(website,seo): technical SEO fixes, 5-tool Docker benchmark & 3 b…](https://github.com/tt-a1i/archify/commit/0505cd876896e4b5dafcd68d802ec53d9802b5ac) | tt-a1i |
-| 2026-12-24 | [docs(readme): elevate Shift+E Direct Edit, add /mermaid-editor CTA, f…](https://github.com/tt-a1i/archify/commit/4bf4068aa8f610657cc484e6fdc7b42d51cc4053) | tt-a1i |
 
 [See all commits ↗](https://github.com/tt-a1i/archify/commits)
 

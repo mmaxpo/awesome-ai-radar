@@ -20,23 +20,50 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 188.7k |
+| ⭐ **Stars** | 188.8k |
 | 🍴 **Forks** | 45.8k |
-| 🐞 **Open issues + PRs** | [760](https://github.com/Significant-Gravitas/AutoGPT/issues) |
-| 💻 **Languages** | Python 69% · TypeScript 29% |
+| 🐞 **Open issues + PRs** | [752](https://github.com/Significant-Gravitas/AutoGPT/issues) |
+| 💻 **Languages** | Python 70% · TypeScript 29% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `openai` `python` `artificial-intelligence` `autonomous-agents` `agentic-ai` `agents` `llm` `claude` `gpt` `ai-agents` `automation` `mcp` `no-code` `self-hosted` `workflow-automation` `agentic-workflow` `ai-agent-builder` `mcp-client` `n8n-alternative` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2023-03-16 |
-| 📦 **Latest release** | [autogpt-platform-beta-v0.12.24](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.24) — 2026-12-26 |
+| 📦 **Latest release** | [autogpt-platform-beta-v0.12.26](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.26) — 2026-12-27 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 752.0 MB |
+| 💾 **Size** | 752.9 MB |
 | 🌐 **Website** | https://agpt.co |
 
 ## 📦 Recent releases
 
-### [autogpt-platform-beta-v0.12.24](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.24) — 🚀 AutoGPT Platform v0.12.24
+### [preview-seed-fixture](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture) — Preview seed fixture (rolling) _(pre-release)_
+<sub>2026-08-06 · 4mo ago</sub>
+
+> Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@473e123ae3e1 (migration head: 20261227060100_routines_of_hired_team_experts). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d <db> --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.
+
+### [autogpt-platform-beta-v0.12.26](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.26) — 🚀 AutoGPT Platform v0.12.26
+<sub>2026-12-27 · today</sub>
+
+> **🧩 In this release**
+> **Blocks and connections**
+> Each of these works where its connection is set up. Otto can use them too.
+> - **Outlook:** 15 blocks for mail and calendar, for work, school and personal Outlook.com accounts (#18582, @ntindle)
+> - **Xero:** find, create and email invoices, and look up bills, contacts and payments (#18562, @ntindle)
+> - **Square:** customers, items, payments, sales summaries and invoices. No block charges a card or refunds a payment (#18580, @ntindle)
+> …
+
+### [autogpt-platform-beta-v0.12.25](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.25) — 🚀 AutoGPT Platform v0.12.25
 <sub>2026-12-26 · today</sub>
+
+> **🧩 In this release**
+> **Free trial**
+> - **If your prepaid card is refused, you can start your trial with another card.** Trials don't accept prepaid cards. One paid through Link was only refused after checkout, and that used the trial up. Onboarding and billing now say why the card was refused and let you try again (#18725, @ntindle)
+> ---
+> **🛠️ For self-hosters and developers**
+> - One small database change, which runs with the usual migrations. Trials that a prepaid card stopped before they began can be started again (#18725)
+> …
+
+### [autogpt-platform-beta-v0.12.24](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.24) — 🚀 AutoGPT Platform v0.12.24
+<sub>2026-12-26 · yesterday</sub>
 
 > **🧩 In this release**
 > **Otto**
@@ -47,7 +74,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.12.23](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.23) — 🚀 AutoGPT Platform v0.12.23
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > **🧩 In this release**
 > **Organizations and teams**
@@ -57,47 +84,20 @@
 > **Otto and memory**
 > …
 
-### [autogpt-platform-beta-v0.12.22](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.22) — 🚀 AutoGPT Platform v0.12.22
-<sub>2026-12-25 · today</sub>
-
-> **🧩 In this release**
-> **Organizations and teams**
-> - **A run that waited for a review keeps the "ask me first" setting it started with.** Switching it off in the meantime no longer lets the rest of that run go on without asking; switching it on counts when the run continues. In a team, a workflow inside another one now follows the team's setting (#18666, @ntindle)
-> - **Older versions of a team's workflow can be run and scheduled now**, by everybody who may run the workflow. So can a workflow the team has archived: archiving hides it, it doesn't take it away (#18672, @ntindle)
-> - Presets and triggers can be made for an older version of a team's workflow, too (#18674, @ntindle)
-> - Saving a workflow's settings changes them for all its versions at once, or not at all, also when two people save at the same moment (#18663, @ntindle)
-> …
-
-### [preview-seed-fixture](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture) — Preview seed fixture (rolling) _(pre-release)_
-<sub>2026-08-06 · 4mo ago</sub>
-
-> Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@18ce122c5d88 (migration head: 20261225120000_run_human_in_the_loop_safe_mode). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d <db> --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.
-
-### [autogpt-platform-beta-v0.12.21](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.21) — 🚀 AutoGPT Platform v0.12.21
-<sub>2026-12-25 · yesterday</sub>
-
-> **🧩 In this release**
-> **Organizations and teams**
-> - When a team's library has a workflow more than once, the right one is used: your own first, then the team's. Saving a change to a team's workflow no longer fails when you also have it in your own library (#18655, @ntindle)
-> - Asking Otto to run a marketplace workflow that a teammate already added works now: you get it in your own library (#18655, @ntindle)
-> - **"Ask me first" on a workflow holds for every version of it, and a team's setting counts for its members.** If a team switched it off for a workflow, that now also counts for members who don't have the workflow in their own library (#18655, @ntindle)
-> **Otto and AutoPilot**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [fix(backend): delete a chat's Otto session file with the chat (#18610)](https://github.com/Significant-Gravitas/AutoGPT/commit/b609ffe4f9abbab9ab34183fecfb71715ccf090f) | kcze |
-| 2026-12-26 | [fix(platform/copilot): keep a login that stops working in the swap an…](https://github.com/Significant-Gravitas/AutoGPT/commit/5702700adcdbd391c4bd911d178db80ded10f0d7) | ntindle |
-| 2026-12-26 | [fix(backend): stop the QuickBooks document pattern backtracking on lo…](https://github.com/Significant-Gravitas/AutoGPT/commit/a2096d5faca1d9b5f86f5d7cf4661ee289fd2929) | ntindle |
-| 2026-12-26 | [fix(classic): let Battleship solutions import the given classes relat…](https://github.com/Significant-Gravitas/AutoGPT/commit/39c62d5947bc88666dc8d5e341ece4e29414176a) | akshit9162 |
-| 2026-12-26 | [fix(classic): grade pytest challenges with the tests the agent was gi…](https://github.com/Significant-Gravitas/AutoGPT/commit/a6ed500938acc550671965f9f324dbf6e1ed6ce7) | akshit9162 |
-| 2026-12-26 | [feat(backend): one-off to delete the old Otto transcript folder (#18694)](https://github.com/Significant-Gravitas/AutoGPT/commit/d199291a866234a45462d811031d82e727b41bdf) | ntindle |
-| 2026-12-26 | [fix(classic): keep every attempt in benchmark report.json (#18664)](https://github.com/Significant-Gravitas/AutoGPT/commit/78c4f8f9d72f5b6aec000906004b2911199251dd) | wangentong50-cmyk |
-| 2026-12-26 | [fix(classic): compare the utilities amount as a number in the AnswerQ…](https://github.com/Significant-Gravitas/AutoGPT/commit/b63839c7dcdd2b62dfa650a8cc3ab1361bd477ca) | wangentong50-cmyk |
-| 2026-12-26 | [fix(classic): run FileOrganizer and TicTacToe solutions with the eval…](https://github.com/Significant-Gravitas/AutoGPT/commit/51cf5101af40ef2fa5fdfe9a6f5cb1d8fb5007a7) | akshit9162 |
-| 2026-12-26 | [fix(classic): grade PasswordGenerator and ThreeSum on what the task a…](https://github.com/Significant-Gravitas/AutoGPT/commit/f28817e45e6f260fbf5fa2b6eb1b9ac4638bfab8) | akshit9162 |
+| 2026-12-27 | [fix(backend/copilot): tell an open chat which workflows its team's ex…](https://github.com/Significant-Gravitas/AutoGPT/commit/de2c06ff11e5e180f18366ca4517dc7ace696444) | ntindle |
+| 2026-12-27 | [feat(backend): add Kimi K3.2 Flash to the LLM catalog (#18682)](https://github.com/Significant-Gravitas/AutoGPT/commit/3cede7098b85ac41b049d801cf6614c2d3ecc458) | ntindle |
+| 2026-12-27 | [fix(platform): refuse memory saves the provider would lose, and match…](https://github.com/Significant-Gravitas/AutoGPT/commit/ae604ad970529b98c696c147f86ea4b2fb103418) | ntindle |
+| 2026-12-27 | [feat(backend/copilot): let Otto find and run tools behind gateway MCP…](https://github.com/Significant-Gravitas/AutoGPT/commit/c11443598a2974694fe8507b5d9c74e4660959df) | ntindle |
+| 2026-12-27 | [fix(platform): keep the reason in a Local PC chat whose computer isn'…](https://github.com/Significant-Gravitas/AutoGPT/commit/182016ee8c0e301deab9d311d60eabc3d52f13a9) | ntindle |
+| 2026-12-27 | [ci(platform): ping Alert at most once a week, and let the team ask fo…](https://github.com/Significant-Gravitas/AutoGPT/commit/ad5556a79474724c19f6461022a293b3a80b44a8) | ntindle |
+| 2026-12-27 | [fix(backend/admin): count upcoming scheduled runs in each schedule's …](https://github.com/Significant-Gravitas/AutoGPT/commit/9dcef9344c75605846822c3144cd15fad6af2429) | haranishi |
+| 2026-12-27 | [fix(copilot): keep a chat on someone's computer to the person who sta…](https://github.com/Significant-Gravitas/AutoGPT/commit/cacf2fed58b921c6320b3310075edf56ad57524a) | ntindle |
+| 2026-12-27 | [fix(frontend): send signed-out visitors of the Files page to log in (…](https://github.com/Significant-Gravitas/AutoGPT/commit/1a0a9ef9c24abdf5c33fe3df877e20ac54fa6c02) | ntindle |
+| 2026-12-27 | [feat(backend): let MCP clients share a run and stop sharing it (#18357)](https://github.com/Significant-Gravitas/AutoGPT/commit/939668439cad535920961a8ab06eaaff789725a2) | ntindle |
 
 [See all commits ↗](https://github.com/Significant-Gravitas/AutoGPT/commits)
 

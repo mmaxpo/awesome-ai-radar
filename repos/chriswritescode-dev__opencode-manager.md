@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 1.1k |
 | 🍴 **Forks** | 137 |
-| 🐞 **Open issues + PRs** | [22](https://github.com/chriswritescode-dev/opencode-manager/issues) |
+| 🐞 **Open issues + PRs** | [23](https://github.com/chriswritescode-dev/opencode-manager/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `web` `mobile` `ai-agents` `ai-coding` `coding-agent` `developer-tools` `docker` `llm` `opencode` `pwa` `react` `remote-development` `self-hosted` `terminal` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2025-11-24 |
 | 📦 **Latest release** | [v1.2.1](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.2.1) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 40.0 MB |
+| 💾 **Size** | 40.1 MB |
 | 🌐 **Website** | https://opencodemanager.app |
 
 ## 📦 Recent releases
 
 ### [v1.2.1](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.2.1) — OpenCode Manager v1.2.1
-<sub>2026-12-26 · today</sub>
+<sub>2026-12-26 · yesterday</sub>
 
 > **Highlights**
 > - **Background session popups** on desktop and mobile when another session needs permission, asks a question, or finishes. Includes inline replies, dictation, queued popups with a “more” badge, muted and automated session filtering, and mobile bottom sheets.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.2.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.2.0) — OpenCode Manager v1.2.0
-<sub>2026-12-22 · 4d ago</sub>
+<sub>2026-12-22 · 5d ago</sub>
 
 > **Highlights**
 > - **Two-surface mobile/PWA experience**: swipe session drawer, morphing composer with inline permission and form docks, session details sheet, media/files/links browser, unified dictation/TTS, and iOS PWA fixes.

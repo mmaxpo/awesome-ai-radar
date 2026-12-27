@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 105.7k |
+| ⭐ **Stars** | 105.8k |
 | 🍴 **Forks** | 10.4k |
 | 🐞 **Open issues + PRs** | [41](https://github.com/fastapi/fastapi/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `json` `openapi` `api` `framework` `async` `pydantic` `json-schema` `fastapi` `rest` `web` `sse` `streaming` `websockets` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-25 (yesterday) |
 | 📅 **Created** | 2018-12-08 |
 | 📦 **Latest release** | [0.168.5](https://github.com/fastapi/fastapi/releases/tag/0.168.5) — 2026-12-25 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [0.168.5](https://github.com/fastapi/fastapi/releases/tag/0.168.5)
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > This release includes significant **performance improvements** for applications with many routes. ⚡
@@ -47,7 +47,7 @@
 > …
 
 ### [0.168.4](https://github.com/fastapi/fastapi/releases/tag/0.168.4)
-<sub>2026-12-21 · 4d ago</sub>
+<sub>2026-12-21 · 5d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Fixes**
@@ -57,7 +57,7 @@
 > * 🔨 Get rid of `pull_request_target` trigger in GH workflows. PR [#16895](https://github.com/fastapi/fastapi/pull/16895) by [@YuriiMotov](https://github.com/YuriiMotov).
 
 ### [0.168.3](https://github.com/fastapi/fastapi/releases/tag/0.168.3)
-<sub>2026-12-17 · 8d ago</sub>
+<sub>2026-12-17 · 9d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Fixes**
@@ -66,7 +66,7 @@
 > * 🔧 Remove MicroAuth from FastAPI sponsors. PR [#16973](https://github.com/fastapi/fastapi/pull/16973) by [@tiangolo](https://github.com/tiangolo).
 
 ### [0.168.2](https://github.com/fastapi/fastapi/releases/tag/0.168.2)
-<sub>2026-12-17 · 8d ago</sub>
+<sub>2026-12-17 · 9d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Features**
@@ -77,7 +77,7 @@
 > …
 
 ### [0.168.1](https://github.com/fastapi/fastapi/releases/tag/0.168.1)
-<sub>2026-12-14 · 11d ago</sub>
+<sub>2026-12-14 · 12d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Docs**

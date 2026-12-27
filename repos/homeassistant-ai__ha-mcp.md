@@ -21,22 +21,66 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.6k |
-| 🍴 **Forks** | 454 |
-| 🐞 **Open issues + PRs** | [1](https://github.com/homeassistant-ai/ha-mcp/issues) |
+| 🍴 **Forks** | 453 |
+| 🐞 **Open issues + PRs** | [2](https://github.com/homeassistant-ai/ha-mcp/issues) |
 | 💻 **Languages** | Python 97% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `claude` `hacs` `home-assistant` `home-automation` `llm` `mcp` `model-context-protocol` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2025-09-14 |
 | 📦 **Latest release** | [v10.0.0](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0) — 2026-12-26 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 81.9 MB |
+| 💾 **Size** | 82.7 MB |
 | 🌐 **Website** | https://homeassistant-ai.github.io/ha-mcp/ |
 
 ## 📦 Recent releases
 
-### [v10.0.0](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0)
+### [v10.0.1.dev4261](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.1.dev4261) — Dev Build 10.0.1.dev4261 _(pre-release)_
+<sub>2026-12-27 · today</sub>
+
+> **HA-MCP — Manage Home Assistant with AI 10.0.1 (development pre-release)**
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@eb24c5c, ahead of the 10.0.1 stable release. Carries the ha-mcp-dev 10.0.1.dev4261 server.
+> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
+> Changes since the previous pre-release:
+> - docs: make the README and landing page easier for newcomers (#3536)
+> **Other installs**
+> …
+
+### [v10.0.1.dev4259](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.1.dev4259) — Dev Build 10.0.1.dev4259 _(pre-release)_
 <sub>2026-12-26 · today</sub>
+
+> **HA-MCP — Manage Home Assistant with AI 10.0.1 (development pre-release)**
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@b17aced, ahead of the 10.0.1 stable release. Carries the ha-mcp-dev 10.0.1.dev4259 server.
+> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
+> Changes since the previous pre-release:
+> - docs(skills): fix approval gate and story ids in two skills (#3537)
+> **Other installs**
+> …
+
+### [v10.0.1.dev4256](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.1.dev4256) — Dev Build 10.0.1.dev4256 _(pre-release)_
+<sub>2026-12-26 · today</sub>
+
+> **HA-MCP — Manage Home Assistant with AI 10.0.1 (development pre-release)**
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@cf69692, ahead of the 10.0.1 stable release. Carries the ha-mcp-dev 10.0.1.dev4256 server.
+> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
+> Changes since the previous pre-release:
+> - fix(settings): remove five settings that have no effect (#3535)
+> - docs: update contributors list [contributors-updated] (#3534)
+> …
+
+### [v10.0.0.dev4253](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4253) — Dev Build 10.0.0.dev4253 _(pre-release)_
+<sub>2026-12-26 · today</sub>
+
+> **HA-MCP — Manage Home Assistant with AI 10.0.0 (development pre-release)**
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@e65ee6b, ahead of the 10.0.0 stable release. Carries the ha-mcp-dev 10.0.0.dev4253 server.
+> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
+> Changes since the previous pre-release:
+> - chore(internal): machine-translate locale updates
+> **Other installs**
+> …
+
+### [v10.0.0](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0)
+<sub>2026-12-26 · yesterday</sub>
 
 > **Added**
 > - **settings**: Add a search to the Server Settings tab
@@ -46,64 +90,20 @@
 > - Require the best-practices key on ha_call_service and ha_manage_pipeline
 > …
 
-### [v10.0.0.dev4248](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4248) — Dev Build 10.0.0.dev4248 _(pre-release)_
-<sub>2026-12-25 · today</sub>
-
-> **HA-MCP — Manage Home Assistant with AI 10.0.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@25d4589, ahead of the 10.0.0 stable release. Carries the ha-mcp-dev 10.0.0.dev4248 server.
-> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
-> Changes since the previous pre-release:
-> - feat(settings): add a search to the Server Settings tab (#3512)
-> **Other installs**
-> …
-
-### [v10.0.0.dev4246](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4246) — Dev Build 10.0.0.dev4246 _(pre-release)_
-<sub>2026-12-25 · today</sub>
-
-> **HA-MCP — Manage Home Assistant with AI 10.0.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@7e85cc4, ahead of the 10.0.0 stable release. Carries the ha-mcp-dev 10.0.0.dev4246 server.
-> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
-> Changes since the previous pre-release:
-> - fix(internal): write every stated tool count with the tool catalog (#3531)
-> **Other installs**
-> …
-
-### [v10.0.0.dev4242](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4242) — Dev Build 10.0.0.dev4242 _(pre-release)_
-<sub>2026-12-25 · today</sub>
-
-> **HA-MCP — Manage Home Assistant with AI 10.0.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@abcab6d, ahead of the 10.0.0 stable release. Carries the ha-mcp-dev 10.0.0.dev4242 server.
-> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
-> Changes since the previous pre-release:
-> - fix: correct HA-MCP's own hints and put back the ones cut with their sentences (#3530)
-> - refactor(component): read the frontend's own pages instead of its code (#2632) (#3529)
-> …
-
-### [v10.0.0.dev4236](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4236) — Dev Build 10.0.0.dev4236 _(pre-release)_
-<sub>2026-12-25 · today</sub>
-
-> **HA-MCP — Manage Home Assistant with AI 10.0.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@96500c2, ahead of the 10.0.0 stable release. Carries the ha-mcp-dev 10.0.0.dev4236 server.
-> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
-> Changes since the previous pre-release:
-> - feat: add ha_call_assist for device control through Home Assistant's Assist tools (#3525)
-> **Other installs**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [chore(addon): publish version 10.0.0 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/ca654a5651ec6b8dc84b6904a7163c1c714cc115) | github-actions[bot] |
-| 2026-12-26 | [chore(addon): sync changelog for Home Assistant add-on [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/c259606ef954e6b304b8b13a022c95c5af31d53d) | github-actions[bot] |
-| 2026-12-26 | [10.0.0](https://github.com/homeassistant-ai/ha-mcp/commit/ff11674ce929a8519835e9fd2d0055e5be76f127) | semantic-release |
-| 2026-12-25 | [chore(addon): publish dev addon version 10.0.0.dev4248 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/cabefaee8965e5e63bec2fb5505bfcb254f003b3) | github-actions[bot] |
-| 2026-12-25 | [feat(settings): add a search to the Server Settings tab (#3512)](https://github.com/homeassistant-ai/ha-mcp/commit/25d4589f508a20b5583b616887ccfe884bd8de06) | Patch76 |
-| 2026-12-25 | [chore(addon): publish dev addon version 10.0.0.dev4246 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/ab16f7e76cc2376dbf3a68a2400c59d815c7b750) | github-actions[bot] |
-| 2026-12-25 | [fix(internal): write every stated tool count with the tool catalog (#…](https://github.com/homeassistant-ai/ha-mcp/commit/7e85cc49f4d4a1517ab66ea2276569b24bca2c41) | kingpanther13 |
-| 2026-12-25 | [chore(internal): sync ratchet baselines after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/a532d908f2d8abf8229c7f833409e3a9e24c113a) | github-actions[bot] |
-| 2026-12-25 | [chore(addon): publish dev addon version 10.0.0.dev4242 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/2edb77c615fa7a14508b92f575dfd22ce56ce4ef) | github-actions[bot] |
-| 2026-12-25 | [chore(internal): sync tool docs after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/758e5855c22fb1c586c98a147f91afba8e191bcc) | github-actions[bot] |
+| 2026-12-27 | [chore(addon): publish dev addon version 10.0.1.dev4261 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/4a2c4fba5c36f1c833d78d9566f3400a12f3f06b) | github-actions[bot] |
+| 2026-12-27 | [docs: make the README and landing page easier for newcomers (#3536)](https://github.com/homeassistant-ai/ha-mcp/commit/eb24c5cd4c08c4a23164fe53f810b59a445dbe8d) | Patch76 |
+| 2026-12-26 | [chore(addon): publish dev addon version 10.0.1.dev4259 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/99960a3d17071ea00559506be5ba232bc70b245b) | github-actions[bot] |
+| 2026-12-26 | [docs(skills): fix approval gate and story ids in two skills (#3537)](https://github.com/homeassistant-ai/ha-mcp/commit/b17acede9259f51a88324b92220237029becfe3d) | sergeykad |
+| 2026-12-26 | [chore(addon): publish dev addon version 10.0.1.dev4256 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/a36b23ab10afe6721e02f6646547f2f32fc5e084) | github-actions[bot] |
+| 2026-12-26 | [chore(internal): sync tool docs after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/b21d82b1700e08cc0a447b3c67fec8b2aa5c7549) | github-actions[bot] |
+| 2026-12-26 | [fix(settings): remove five settings that have no effect (#3535)](https://github.com/homeassistant-ai/ha-mcp/commit/cf696920c65793a3e00071c5bf9d9b94639fe9dd) | Patch76 |
+| 2026-12-26 | [docs: update contributors list [contributors-updated] (#3534)](https://github.com/homeassistant-ai/ha-mcp/commit/6196cdf3dd25fe0c5c345c32fc9b649d01c7d96d) | Patch76 |
+| 2026-12-26 | [chore(addon): publish dev addon version 10.0.0.dev4253 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/605a7b4c310c2b9eed0b22d2f4c67a89dc6cc47d) | github-actions[bot] |
+| 2026-12-26 | [chore(internal): machine-translate locale updates](https://github.com/homeassistant-ai/ha-mcp/commit/e65ee6b2b576c4fb2d1ae84e2b3d10ea7fb9343e) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/homeassistant-ai/ha-mcp/commits)
 

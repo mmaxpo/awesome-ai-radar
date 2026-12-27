@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 61.9k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [50](https://github.com/Imbad0202/academic-research-skills/issues) |
+| 🐞 **Open issues + PRs** | [52](https://github.com/Imbad0202/academic-research-skills/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `academic-writing` `ai-research` `claude` `claude-code` `literature-review` `peer-review` `prompt-engineering` `academic-pipeline` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-02-26 |
 | 📦 **Latest release** | [v3.24.7](https://github.com/Imbad0202/academic-research-skills/releases/tag/v3.24.7) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 29.8 MB |
+| 💾 **Size** | 30.7 MB |
 | 🌐 **Website** | https://buymeacoffee.com/crucify020v |
 
 ## 📦 Recent releases
 
 ### [v3.24.7](https://github.com/Imbad0202/academic-research-skills/releases/tag/v3.24.7) — v3.24.7 — PyYAML 6.0.5, corrected citation checks, and import repairs
-<sub>2026-12-22 · 4d ago</sub>
+<sub>2026-12-22 · 5d ago</sub>
 
 > > **If you run the Python scripts, update PyYAML yourself.** Versions before 6.0.5 have CVE-2026-142207, which lets a crafted YAML file use excessive CPU time. Updating ARS does not update PyYAML, and the scripts do not check the installed version. Run `python3 -m pip install --upgrade "PyYAML>=6.0.5"`, which needs Python 3.10 or later (#1344).
 > >
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.24.6](https://github.com/Imbad0202/academic-research-skills/releases/tag/v3.24.6) — v3.24.6 — Gemini 4 Neon before Gemini 4 Argon retires, an opt-in retraction chec…
-<sub>2026-12-13 · 13d ago</sub>
+<sub>2026-12-13 · 14d ago</sub>
 
 > > **Model-currency, citation-resolver, formatter, and reviewer repairs, one opt-in check, and a share rule and two writing-quality prompts for the writers; no new skill or mode, and the prompt-level changes are unmeasured:** Gemini 4 Neon replaces Gemini 4 Argon as the recommended Google cross-model verifier, because Google retires `gemini-4-argon` on 2026-12-15 and then routes its requests to `gemini-4-carbon` at Carbon rates. Neon is provisional, with no smoke or bakeoff run, and is preferred on cost and latency, not on shown verification accuracy. ARS sends no request under `gemini-4-argon`: a setup that still names it falls back to single-model verification (#1235). The panel-claim audit's Google judge also moves to Neon, and no Neon run has been scored (#1219). GPT-6.3 Astra replaces GPT-6.2 Astra as the recommended OpenAI id. It passed the entry-gate smoke on the ChatGPT-subscription citation transport. No API-route smoke or Promotion Bakeoff is recorded, so it remains provisional on both transports, and its system card has not been audited for ARS (#1263). `scripts/check_manuscript_retractions.py check --list <file>` looks up only the DOIs in a list file the user writes, in OpenAlex and Crossref, and reports retracted, disputed, and reinstated DOIs as an advisory attachment to the Editorial Decision Letter. In a review, the user first sees the DOIs the check would send (`--dry-run`) and says when to run it. It does not read the manuscript, it was tested on synthetic fixtures and not run live, and no effect on review quality is claimed (#1108, #1140). The report and paper writers state a share only when the source reports it, or when the source's counts show that the denominator is the whole group the sentence names and the numerator counts all and only its members that meet the condition. When the text needs a share the source does not support, they report the source's figures and add `[MATERIAL GAP: ...]` (#1244). The Writing Quality Check gains two non-blocking §D entries, for an unstated relationship between adjacent statements and for a paragraph that does no work for this paper (#1246). Two held-out sets for the #1244 argument-map work are seeded, an argument-dependency set (#1247, #1251) and a focus and connection set (#1244), and no subject has been run on them. The revision token audit now sees a sign change of a number written right after `≤`, `≥`, `≈`, or `≠`, but not right after ASCII `<` or `>`, and a swap that both of its readings cancel, such as `x≤-1, y≥1` to `x≤1, y≥-1`, is still reported as conserved (#1244). The Pi wrapper packages `sr-screener` as its fifth skill; one synthetic batch ran end to end with the reviewers in separate Pi processes; subagent dispatch inside one Pi session is untested, and without isolated subagents only `quick` mode applies (#1223, #1224). OpenAlex, Crossref, and Semantic Scholar report an HTTP 200 body that parses as JSON but is not an object, and a DOI response without its record field, as unavailable rather than as a miss; a 404 is still a miss (#1184 items 2–4 and 19–21). The exact-title gate treats a typeset dash or quotation mark as the ASCII punctuation it stands for (#1201). The formatter selects the PDF bibliography backend from the generated LaTeX, keeps uncited entries in LaTeX and PDF output in `full` mode, corrects year placement for journal articles and books in MLA 9, IEEE, Vancouver, and Chicago Notes-Bibliography, keeps reference numbers when converting between IEEE and Vancouver unless they do not follow first appearance, and, for APA 7 LaTeX output, loads `xeCJK` only when the paper contains CJK text (#1187, #1192, #1193, #1194, #1198). These formatter rules are prompt-level. Other changes to the E4 and Devil's Advocate reviewer prompts, the author-letter checker, the committee-correspondence gate, source verification, the run ledger, the reviewer contract check on Windows, the write-scope guard launcher, Pipeline Stage 5, the review-panel provenance carrier, the CI manifest lint, and the top-journals reference, and the removal of seven unused helpers, are described in the entries below (#1195, #1209, #1210, #1215, #1123, #1141, #1137, #1142, #1229, #1211, #1204, #1025, #1130, #1184, #1222, #1208, #1231).
 > **Added**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [fix(disclosure): follow the current ICLR and NeurIPS AI-use policies …](https://github.com/Imbad0202/academic-research-skills/commit/5eb1e98ca6b98bbf47069ef25896ec1c675ea070) | Zaious |
 | 2026-12-26 | [fix(pipeline): clarify manuscript review routing and integrity gates …](https://github.com/Imbad0202/academic-research-skills/commit/6a7d523c596c1ed0c40e9058d6f541864d992774) | pinjun99 |
 | 2026-12-26 | [fix(sr-screener): number workflow scripts in a bracketed work folder …](https://github.com/Imbad0202/academic-research-skills/commit/6f12df77fdcbf386c30df16974a9154719d571a1) | TanmayShah29 |
 | 2026-12-26 | [docs(academic-paper): define roadmap-free author revision path (#1267…](https://github.com/Imbad0202/academic-research-skills/commit/8c6cf29b929bc714c94248b74abc3a10d5bb28b7) | flipcyde101 |
@@ -103,7 +104,6 @@
 | 2026-12-26 | [fix(commands): run the read-mark and cache commands from the plugin f…](https://github.com/Imbad0202/academic-research-skills/commit/672c6c4a1278f25f7880b99274ab7331bc06bd51) | Imbad0202 |
 | 2026-12-25 | [docs(routing): align two statements about [direct-mode] in the clarif…](https://github.com/Imbad0202/academic-research-skills/commit/ad71031f8f5095a07526de73c65ce26b6b468c2b) | Imbad0202 |
 | 2026-12-25 | [docs(prompts): remove dead names and plans that did not happen (#1371)](https://github.com/Imbad0202/academic-research-skills/commit/8f7de0bde38beef44945fea96c72f13b655a6287) | Imbad0202 |
-| 2026-12-25 | [feat(claim-audit): label source-role centrality for side points and s…](https://github.com/Imbad0202/academic-research-skills/commit/76e8db18706b185cff674daea7f60ab3dc1a178f) | flipcyde101 |
 
 [See all commits ↗](https://github.com/Imbad0202/academic-research-skills/commits)
 

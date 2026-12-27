@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 77.9k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [279](https://github.com/Fission-AI/OpenSpec/issues) |
+| 🐞 **Open issues + PRs** | [282](https://github.com/Fission-AI/OpenSpec/issues) |
 | 💻 **Languages** | TypeScript 98% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `spec` `ai` `context-engineering` `engineering` `planning` `prd` `sdlc` `spec-driven-development` `specification` `sdd` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2025-08-05 |
 | 📦 **Latest release** | [v2.4.2](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.2) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 15.0 MB |
+| 💾 **Size** | 14.9 MB |
 | 🌐 **Website** | https://openspec.dev/ |
 
 ## 📦 Recent releases
 
 ### [v2.4.2](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.2)
-<sub>2026-12-21 · 4d ago</sub>
+<sub>2026-12-21 · 5d ago</sub>
 
 > **Patch Changes**
 > - [#2454](https://github.com/Fission-AI/OpenSpec/pull/2454) [`328b4e8`](https://github.com/Fission-AI/OpenSpec/commit/328b4e85e589e988889e50b5f796b5a7359eec56) Thanks [@ChrisPaliqaw](https://github.com/ChrisPaliqaw)! - The Explore skill is less than half its previous length: about 1,400 words instead of 3,300. Most of the advice on how to think, the example dialogues and the repeated guardrails are gone.
@@ -44,7 +44,7 @@
 >   Run `openspec update` after upgrading to refresh your installed skills.
 
 ### [v2.4.1](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.1) — v2.4.1 - Safer skill updates
-<sub>2026-12-12 · 13d ago</sub>
+<sub>2026-12-12 · 14d ago</sub>
 
 > **What's New in v2.4.1**
 > OpenSpec protects your edits to global skills and remembers when your team wants to keep skills in the repo.
@@ -55,7 +55,7 @@
 > …
 
 ### [v2.4.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.0) — v2.4.0 - Presets, dedicated store checkouts
-<sub>2026-12-11 · 14d ago</sub>
+<sub>2026-12-11 · 15d ago</sub>
 
 > **What's New in v2.4.0**
 > OpenSpec now lets you share one setup across many projects with presets, and lets parallel agent sessions each work in their own store checkout.
@@ -66,7 +66,7 @@
 > …
 
 ### [v2.3.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.3.0) — v2.3.0 - Lifecycle Actions
-<sub>2026-12-02 · 23d ago</sub>
+<sub>2026-12-02 · 24d ago</sub>
 
 > **What's New in v2.3.0**
 > OpenSpec now supports lifecycle actions, letting you extend your agent's workflow with reusable actions at specific checkpoints.

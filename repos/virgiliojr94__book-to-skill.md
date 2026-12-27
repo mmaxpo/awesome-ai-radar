@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 40.9k |
+| ⭐ **Stars** | 41.1k |
 | 🍴 **Forks** | 4.4k |
 | 🐞 **Open issues + PRs** | [30](https://github.com/virgiliojr94/book-to-skill/issues) |
 | 💻 **Languages** | Python 90% · JavaScript 6% · CSS 2% · HTML 2% |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v2.2.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.2.0) — v2.2.0 — Book-to-Skill Studio
-<sub>2026-12-20 · 6d ago</sub>
+<sub>2026-12-20 · 7d ago</sub>
 
 > **Book-to-Skill Studio**
 > v2.2.0 adds **Book-to-Skill Studio**, an optional local web interface in `ui/`. Upload a book, review the chapters the extractor found, pick your agent (Claude Code, Codex or Gemini CLI) and a model, and follow the conversion live.
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.1.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.1.0)
-<sub>2026-12-03 · 22d ago</sub>
+<sub>2026-12-03 · 23d ago</sub>
 
 > **Added**
 > - Add PD-04 offline runner with dry-run, budget gate and fixture adapter (#372)
@@ -93,6 +93,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [docs: add company sponsors section, SPONSORS.md and sponsor policy (#…](https://github.com/virgiliojr94/book-to-skill/commit/ef3421a7a25f858c45e86119afc33eaba158de8e) | virgiliojr94 |
+| 2026-12-26 | [feat: add offline context-budget report for generated skills (#450)](https://github.com/virgiliojr94/book-to-skill/commit/1a73cfb3a62c045bb8a1cb025688056d7a764786) | sakaintp |
 | 2026-12-26 | [fix(skill): drop the XML-like placeholder from the SKILL.md descripti…](https://github.com/virgiliojr94/book-to-skill/commit/c5eb6e85934d9abd1fdc33fafb266a2c78ef13c8) | dex0shubham |
 | 2026-12-25 | [fix(discovery_tax): reuse the extractor estimate when tiktoken is mis…](https://github.com/virgiliojr94/book-to-skill/commit/73e97b2fb028e8fad11edb2ec8602ce2929742ba) | virgiliojr94 |
 | 2026-12-23 | [docs(generation): state the Search & Read exception to Step 9.5b (#42…](https://github.com/virgiliojr94/book-to-skill/commit/f1ff43e4f0f940a45731b7736efd36a087c4a713) | aryatafvizi |
@@ -101,8 +103,6 @@
 | 2026-12-23 | [docs: scope cost estimate to full conversion (#441)](https://github.com/virgiliojr94/book-to-skill/commit/e7ecd4e312b00800b8a80f23ab8817fea262d81f) | sakaintp |
 | 2026-12-23 | [docs(skill): instruct agent to ask before installing missing extracto…](https://github.com/virgiliojr94/book-to-skill/commit/f1271d470b3548b0213a1466db59de847f478f2d) | Raj-Vaghela |
 | 2026-12-23 | [docs(readme): stop pinning an exact test count (#439)](https://github.com/virgiliojr94/book-to-skill/commit/93622183d3af84e713e8dd211098475d4eff5835) | Tiranex |
-| 2026-12-23 | [fix(pdf): keep page breaks in text extraction for ground_check (#437)](https://github.com/virgiliojr94/book-to-skill/commit/e916be8221d0cd7456febe07d4c1919d6cb3fc84) | diegoazevedo-inov |
-| 2026-12-20 | [docs(skill): stop pointing generated skills at the deleted work direc…](https://github.com/virgiliojr94/book-to-skill/commit/9baabdea8d47218fd7041d11df57949bd5da656e) | virgiliojr94 |
 
 [See all commits ↗](https://github.com/virgiliojr94/book-to-skill/commits)
 

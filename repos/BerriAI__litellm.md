@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 66.2k |
-| 🍴 **Forks** | 14.4k |
-| 🐞 **Open issues + PRs** | [6.5k](https://github.com/BerriAI/litellm/issues) |
+| 🍴 **Forks** | 14.5k |
+| 🐞 **Open issues + PRs** | [6.6k](https://github.com/BerriAI/litellm/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 10% · Rust 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `anthropic` `langchain` `llm` `llmops` `openai` `ai-gateway` `azure-openai` `bedrock` `gateway` `openai-proxy` `vertex-ai` `llm-gateway` `litellm` `mcp-gateway` `rust` `rust-ai` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2023-07-27 |
 | 📦 **Latest release** | [v1.114.3](https://github.com/BerriAI/litellm/releases/tag/v1.114.3) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3888.3 MB |
+| 💾 **Size** | 3891.9 MB |
 | 🌐 **Website** | https://docs.litellm.ai/docs/ |
 
 ## 📦 Recent releases
 
 ### [v1.114.3](https://github.com/BerriAI/litellm/releases/tag/v1.114.3)
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > **Verify this release**
 > ```bash
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.115.1](https://github.com/BerriAI/litellm/releases/tag/v1.115.1)
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > **Verify this release**
 > ```bash
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.108.35](https://github.com/BerriAI/litellm/releases/tag/v1.108.35) — 1.108.35 (LTS)
-<sub>2026-12-23 · 2d ago</sub>
+<sub>2026-12-23 · 3d ago</sub>
 
 > > [!TIP]
 > > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.108.34](https://github.com/BerriAI/litellm/releases/tag/v1.108.34) — 1.108.34 (LTS)
-<sub>2026-12-23 · 3d ago</sub>
+<sub>2026-12-23 · 4d ago</sub>
 
 > > [!TIP]
 > > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.116.0-rc.1](https://github.com/BerriAI/litellm/releases/tag/v1.116.0-rc.1) _(pre-release)_
-<sub>2026-12-23 · 3d ago</sub>
+<sub>2026-12-23 · 4d ago</sub>
 
 > **Verify this release**
 > ```bash
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [fix(nebius): keep uncatalogued models working with drop_params and an…](https://github.com/BerriAI/litellm/commit/4019924ae59f1be812216fd3bb60117639f4e3e5) | devin-ai-integration[bot] |
-| 2026-12-26 | [fix(gemini): return the song again for image detail original on Lyria…](https://github.com/BerriAI/litellm/commit/295a1f19eb87dce950aa611153636f5eac16f797) | devin-ai-integration[bot] |
-| 2026-12-26 | [fix(router): run the context window fallback when a streamed /v1/mess…](https://github.com/BerriAI/litellm/commit/4f4e55df00d2647082044235cbc586b264415727) | ryan-crabbe-berri |
-| 2026-12-26 | [fix(bedrock): keep tool_choice for functions in additional_tools when…](https://github.com/BerriAI/litellm/commit/ba36c1648910a1d6bbd32960a0f79738d892084a) | devin-ai-integration[bot] |
-| 2026-12-26 | [fix(router): keep team-model affinity after admin failover and in mix…](https://github.com/BerriAI/litellm/commit/cd26e3ef3343821f35da96e68d0d5fb3e0340ddf) | devin-ai-integration[bot] |
-| 2026-12-26 | [fix(router): send traffic to a timed-out deployment again after the l…](https://github.com/BerriAI/litellm/commit/7533b3e47582231f28ba2d16f6b0dcbe001bca43) | devin-ai-integration[bot] |
-| 2026-12-26 | [fix(proxy): LDAP dry run lists disabled users past the 200 per-run li…](https://github.com/BerriAI/litellm/commit/5ef4a221469d2b07a1bfc8161ff224a683b44bb9) | devin-ai-integration[bot] |
-| 2026-12-26 | [fix(proxy): check pass-through prompts when a User-Agent tag picks th…](https://github.com/BerriAI/litellm/commit/4aa217e5f3b6ec2a1c9c872ed4a3f1eab9fa9028) | devin-ai-integration[bot] |
-| 2026-12-26 | [fix(ui): wrap long authors in the agent change request list (#61771)](https://github.com/BerriAI/litellm/commit/eb6942fb90c7785ea00d9ab0d75663da139123b3) | devin-ai-integration[bot] |
-| 2026-12-26 | [fix(bedrock): route India OpenAI inference profiles named by ARN to C…](https://github.com/BerriAI/litellm/commit/3edfcaafce9f032076a2c22040e052fd3594504e) | devin-ai-integration[bot] |
+| 2026-12-27 | [fix(token_counter): stop counting replayed reasoning items the provid…](https://github.com/BerriAI/litellm/commit/af0e5fda2e66a4ff370a6217646ecf7d3aa39e63) | devin-ai-integration[bot] |
+| 2026-12-27 | [fix(proxy): save role changes for accounts a custom SSO handler mappe…](https://github.com/BerriAI/litellm/commit/d08f4046fd44cba3e2f2ed6d04e4e5482846f231) | devin-ai-integration[bot] |
+| 2026-12-27 | [fix(caching): serve a cached reply over 1 MB from Redis for as long a…](https://github.com/BerriAI/litellm/commit/6f7d5c18df9530e3d3418f85d7e3ee9984905ed2) | devin-ai-integration[bot] |
+| 2026-12-27 | [fix(mcp): return an older client's first tool list in 60 s again when…](https://github.com/BerriAI/litellm/commit/994d88db415c21b2d55144030f2368f040ca7bb2) | devin-ai-integration[bot] |
+| 2026-12-27 | [fix(langsmith): send traces logged during an upload right after it in…](https://github.com/BerriAI/litellm/commit/6dd16179d2d00f58095505871abbd716118f4c65) | devin-ai-integration[bot] |
+| 2026-12-27 | [fix(proxy): keep repeated unfiltered spend reports fast (#61916)](https://github.com/BerriAI/litellm/commit/dc7f9dc1faba35ec4df45c9f183dc203cffadf95) | devin-ai-integration[bot] |
+| 2026-12-27 | [fix(vertex_ai): transcribe recordings over 30 minutes in full when ke…](https://github.com/BerriAI/litellm/commit/fc121d440e35da5eeff084459cefa50a6cd9842d) | devin-ai-integration[bot] |
+| 2026-12-27 | [fix(spend): keep one team member spend counter across a rolling upgra…](https://github.com/BerriAI/litellm/commit/819232ae407e39a24221efe78a04de401f4ea3e8) | devin-ai-integration[bot] |
+| 2026-12-27 | [fix(bedrock): keep count_tokens from freezing the worker while it fet…](https://github.com/BerriAI/litellm/commit/a996fcccd55514090badfdfc21c93c2b2e7290ca) | devin-ai-integration[bot] |
+| 2026-12-27 | [fix(mcp): keep the session when one tool refuses a token the upstream…](https://github.com/BerriAI/litellm/commit/f8e3423d0045014ea673b37f5dde6723b4ee7dcb) | devin-ai-integration[bot] |
 
 [See all commits ↗](https://github.com/BerriAI/litellm/commits)
 

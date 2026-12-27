@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 62.3k |
 | 🍴 **Forks** | 9.7k |
-| 🐞 **Open issues + PRs** | [1.8k](https://github.com/crewAIInc/crewAI/issues) |
+| 🐞 **Open issues + PRs** | [1.9k](https://github.com/crewAIInc/crewAI/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2023-10-27 |
-| 📦 **Latest release** | [1.15.54](https://github.com/crewAIInc/crewAI/releases/tag/1.15.54) — 2026-12-19 |
+| 📦 **Latest release** | [1.15.55](https://github.com/crewAIInc/crewAI/releases/tag/1.15.55) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 310.9 MB |
+| 💾 **Size** | 311.4 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
+### [1.15.55](https://github.com/crewAIInc/crewAI/releases/tag/1.15.55)
+<sub>2026-12-26 · today</sub>
+
+> **What's Changed**
+> **Features**
+> - Add XLSXSearchTool for semantic search over Excel files
+> - Implement reasoning_effort for GPT-6 Luna when it uses tools
+> - Strengthen the standalone kickoff loop for agents
+> - Allow agents to read the files of an always-on skill
+> …
+
 ### [1.15.54](https://github.com/crewAIInc/crewAI/releases/tag/1.15.54)
-<sub>2026-12-19 · 7d ago</sub>
+<sub>2026-12-19 · 8d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes**
@@ -47,7 +58,7 @@
 > …
 
 ### [1.15.53](https://github.com/crewAIInc/crewAI/releases/tag/1.15.53)
-<sub>2026-12-18 · 7d ago</sub>
+<sub>2026-12-18 · 8d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -58,7 +69,7 @@
 > …
 
 ### [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52)
-<sub>2026-12-11 · 14d ago</sub>
+<sub>2026-12-11 · 15d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -69,7 +80,7 @@
 > …
 
 ### [1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51)
-<sub>2026-12-08 · 17d ago</sub>
+<sub>2026-12-08 · 18d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -79,31 +90,20 @@
 > - Fix separation of arxiv results with the rule.
 > …
 
-### [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50)
-<sub>2026-12-04 · 21d ago</sub>
-
-> **What's Changed**
-> **Features**
-> - Add approval stand-in to specify reason for resumed call
-> **Bug Fixes**
-> - Fix preservation of any-value schemas in strict anyof/oneof
-> - Fix preservation of legacy arxiv ID prefixes in downloads
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-24 | [fix(tracing): hide credentials in the crews, agents and tasks that tr…](https://github.com/crewAIInc/crewAI/commit/d5bde8b3e464faf44c47bf07a30d6aed84b31ff2) | joaomdmoura |
-| 2026-12-24 | [fix(tools): block private URLs in SeleniumScrapingTool (#9262)](https://github.com/crewAIInc/crewAI/commit/2dc53db30480cb902263e0805eedc90f8be94f73) | gangjig |
-| 2026-12-24 | [fix(agents): only build tools from an agent loaded from the repositor…](https://github.com/crewAIInc/crewAI/commit/0c44ea85fa0a9743a0ce9bb72d1a85c7ade0ca2e) | joaomdmoura |
-| 2026-12-24 | [fix(tools): have the database keep NL2SQLTool read-only (#11397)](https://github.com/crewAIInc/crewAI/commit/5ebde953eb4a0e9c9a180ae0f1f125d7272f9040) | joaomdmoura |
-| 2026-12-24 | [fix(files): fetch FileUrl and spreadsheet URLs through the SSRF guard…](https://github.com/crewAIInc/crewAI/commit/80b769d746105c3d593f7cdc0c94446d626dbb5e) | Vidit-Ostwal |
-| 2026-12-24 | [refactor(security): move the SSRF guard to crewai-core and refuse hid…](https://github.com/crewAIInc/crewAI/commit/aa61ef80ff431274559eaf68f0c7169af2d37e60) | Vidit-Ostwal |
-| 2026-12-24 | [fix(checkpoint): keep keys of tools and MCP servers out of checkpoint…](https://github.com/crewAIInc/crewAI/commit/31d70eca25f8a16fd649f126cf851bac710ca2ba) | joaomdmoura |
-| 2026-12-24 | [fix(a2a): check audience and issuer when introspecting oauth2 tokens …](https://github.com/crewAIInc/crewAI/commit/5b99b514926a70d625f3e238bf5bd8b31a472d06) | joaomdmoura |
-| 2026-12-24 | [docs: match the login, telemetry and install docs to recent changes (…](https://github.com/crewAIInc/crewAI/commit/53b9132233724d12cae70ac7db1f203e5eb5ba45) | joaomdmoura |
-| 2026-12-24 | [feat(skills): let an agent read the files of an always-on skill (#11353)](https://github.com/crewAIInc/crewAI/commit/8a8468d9ff91364cafe6c19bd300ce354485125e) | joaomdmoura |
+| 2026-12-27 | [feat(agent): a model in an llm list can carry its note under when (#1…](https://github.com/crewAIInc/crewAI/commit/9c38bd96bf7eeb10bca6ea48ecc2f01ac47fc4df) | joaomdmoura |
+| 2026-12-27 | [fix: keep project files from replacing numpy, and libraries in the de…](https://github.com/crewAIInc/crewAI/commit/3211fe28d465f32cafe4394e0be987a0fd4b9d93) | joaomdmoura |
+| 2026-12-27 | [fix(schema): harden create_model_from_schema against untrusted schema…](https://github.com/crewAIInc/crewAI/commit/f8bfd4758d72a38bde4371687842bea724864f54) | Vidit-Ostwal |
+| 2026-12-27 | [fix(tools): send the SeleniumScrapingTool cookie only to its own site…](https://github.com/crewAIInc/crewAI/commit/3376cf2a132dc282d399468b37966f17aec1d43a) | joaomdmoura |
+| 2026-12-27 | [feat(agent): a model in the llm object can have its own settings (#11…](https://github.com/crewAIInc/crewAI/commit/d9550449d269d6bad6c36ce68df1dbe9e4a3fd63) | joaomdmoura |
+| 2026-12-27 | [fix(planning): a planned chat turn keeps its tool results and can use…](https://github.com/crewAIInc/crewAI/commit/ed94e8a8c205682965544f5edb6b35fb6fc097d9) | joaomdmoura |
+| 2026-12-26 | [[docs-freeze] docs: snapshot and changelog for v1.15.55 (#11548)](https://github.com/crewAIInc/crewAI/commit/6927863361c29d8aee70bffd7865728af3f0c7e4) | joaomdmoura |
+| 2026-12-26 | [feat: bump versions to 1.15.55 (#11546)](https://github.com/crewAIInc/crewAI/commit/47e929c59a4e6e8e9e3d0b28fc5d4f78b49651b5) | joaomdmoura |
+| 2026-12-26 | [chore: update litellm model catalog for v1.15.55 (#11544)](https://github.com/crewAIInc/crewAI/commit/9968cae7a20460d11666b27abdcd57692b6d0310) | joaomdmoura |
+| 2026-12-26 | [fix(memory): give a restored memory its model back (#11542)](https://github.com/crewAIInc/crewAI/commit/b41e71b01df24d7efa013e1f876e454bd8d64a51) | joaomdmoura |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

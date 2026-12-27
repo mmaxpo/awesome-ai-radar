@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 93.2k |
 | 🍴 **Forks** | 12.1k |
-| 🐞 **Open issues + PRs** | [14](https://github.com/modelcontextprotocol/servers/issues) |
+| 🐞 **Open issues + PRs** | [15](https://github.com/modelcontextprotocol/servers/issues) |
 | 💻 **Languages** | TypeScript 52% · JavaScript 26% · Python 21% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-26 (yesterday) |
 | 📅 **Created** | 2024-11-19 |
 | 📦 **Latest release** | [v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.10.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.10.0)
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > **Packages**
 > | Package | Version | Registry | In this release |
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.9.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0)
-<sub>2026-12-18 · 8d ago</sub>
+<sub>2026-12-18 · 9d ago</sub>
 
 > **Packages**
 > | Package | Version | Registry | In this release |
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.8.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0)
-<sub>2026-12-11 · 15d ago</sub>
+<sub>2026-12-11 · 16d ago</sub>
 
 > **Packages**
 > | Package | Version | Registry | In this release |
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.7.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0)
-<sub>2026-12-05 · 21d ago</sub>
+<sub>2026-12-05 · 22d ago</sub>
 
 > **Packages**
 > | Package | Version | Registry | In this release |
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.6.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0)
-<sub>2026-11-27 · 29d ago</sub>
+<sub>2026-11-27 · 1mo ago</sub>
 
 > **Security fixes**
 > v2.6.0 fixes eight vulnerabilities in three servers, and completes two fixes that v2.5.0 left open. Upgrade `mcp-server-git` to 2026.11.27,

@@ -14,11 +14,13 @@
 | **Why it's worth a look** | Open-source AI design agent inside your IDE |
 | **Added** | 2026-11-14 |
 
+💤 **Quiet** — no activity for 6mo
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 7.7k |
+| ⭐ **Stars** | 7.8k |
 | 🍴 **Forks** | 800 |
 | 🐞 **Open issues + PRs** | [74](https://github.com/superdesigndev/superdesign/issues) |
 | 💻 **Languages** | TypeScript 86% · CSS 13% |

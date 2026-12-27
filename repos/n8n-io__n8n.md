@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 215.6k |
+| ⭐ **Stars** | 215.7k |
 | 🍴 **Forks** | 62.0k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/n8n-io/n8n/issues) |
 | 💻 **Languages** | TypeScript 92% · Vue 6% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `automation` `ipaas` `n8n` `workflow` `typescript` `self-hosted` `integrations` `workflow-automation` `cli` `development` `low-code` `data-flow` `integration-framework` `apis` `low-code-platform` `no-code` `ai` `mcp` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2019-06-22 |
 | 📦 **Latest release** | [v2](https://github.com/n8n-io/n8n/releases/tag/v2) — 2026-12-24 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1052.2 MB |
+| 💾 **Size** | 1051.9 MB |
 | 🌐 **Website** | https://n8n.io |
 
 ## 📦 Recent releases
 
 ### [v2](https://github.com/n8n-io/n8n/releases/tag/v2)
-<sub>2026-12-24 · 2d ago</sub>
+<sub>2026-12-24 · 3d ago</sub>
 
 > **[2.50.20](https://github.com/n8n-io/n8n/compare/n8n@2.50.19...n8n@2.50.20) (2026-12-24)**
 > **Bug Fixes**
@@ -45,7 +45,7 @@
 > <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48678?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [n8n@2.50.20](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.20)
-<sub>2026-12-24 · 2d ago</sub>
+<sub>2026-12-24 · 3d ago</sub>
 
 > **[2.50.20](https://github.com/n8n-io/n8n/compare/n8n@2.50.19...n8n@2.50.20) (2026-12-24)**
 > **Bug Fixes**
@@ -54,7 +54,7 @@
 > <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48678?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [beta](https://github.com/n8n-io/n8n/releases/tag/beta) _(pre-release)_
-<sub>2026-12-24 · 2d ago</sub>
+<sub>2026-12-24 · 3d ago</sub>
 
 > **[3.8.2](https://github.com/n8n-io/n8n/compare/n8n@3.8.1...n8n@3.8.2) (2026-12-24)**
 > **Bug Fixes**
@@ -62,7 +62,7 @@
 > <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48677?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [n8n@3.8.2](https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.2) _(pre-release)_
-<sub>2026-12-24 · 2d ago</sub>
+<sub>2026-12-24 · 3d ago</sub>
 
 > **[3.8.2](https://github.com/n8n-io/n8n/compare/n8n@3.8.1...n8n@3.8.2) (2026-12-24)**
 > **Bug Fixes**
@@ -70,7 +70,7 @@
 > <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48677?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [stable](https://github.com/n8n-io/n8n/releases/tag/stable)
-<sub>2026-12-24 · 2d ago</sub>
+<sub>2026-12-24 · 3d ago</sub>
 
 > **[3.7.6](https://github.com/n8n-io/n8n/compare/n8n@3.7.5...n8n@3.7.6) (2026-12-24)**
 > **Bug Fixes**
@@ -82,6 +82,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [chore: Update e2e impact map (#48756)](https://github.com/n8n-io/n8n/commit/e6850bf6a3625196c41cc3d57029926d280a8b18) | n8n-assistant[bot] |
+| 2026-12-26 | [fix(editor): Abort stale WhatsApp credential checks after agent save …](https://github.com/n8n-io/n8n/commit/9afb6e50e2a942f10a6cd2a9fb1f402a9c0e50fd) | Swiftyos |
+| 2026-12-26 | [fix(core): Paginate WhatsApp business account phone numbers during cr…](https://github.com/n8n-io/n8n/commit/f1bb81283907261135d1b7568f76969d8d6e9fa6) | Swiftyos |
 | 2026-12-26 | [chore: Update e2e impact map (#48741)](https://github.com/n8n-io/n8n/commit/869534c3789dd5eae489ba00ddeef7612e8f0443) | n8n-assistant[bot] |
 | 2026-12-25 | [feat(core): Let agents call workflows from other projects as tools (#…](https://github.com/n8n-io/n8n/commit/af2ecf24a5ce86e19e071f9ea6a17fb75439818e) | aaguirre-rdit |
 | 2026-12-25 | [fix(RabbitMQ Node): Pass only queue options and parsed arguments to a…](https://github.com/n8n-io/n8n/commit/016154a4823ee08fdef1b15645a889ef2ee80a74) | flipper |
@@ -89,9 +92,6 @@
 | 2026-12-24 | [feat(core): Transfer Skill availability by default in package exports…](https://github.com/n8n-io/n8n/commit/62e63f5cf7206c79f08f8b34a0fbfaa84bf0d660) | DeveloperTheExplorer |
 | 2026-12-24 | [feat(core): Split Skill content and metadata in format 1 packages (#4…](https://github.com/n8n-io/n8n/commit/52006feb7081d0581095229d7bfdd94697aedac0) | DeveloperTheExplorer |
 | 2026-12-24 | [refactor(core): Load execution ledger metrics from the module on (#48…](https://github.com/n8n-io/n8n/commit/8761c77bcceff50cbb0de88d13b570a4f17c4b2e) | n8n-cat-bot[bot] |
-| 2026-12-24 | [test: Add multi-main leader failover scenarios to the fault harness (…](https://github.com/n8n-io/n8n/commit/d81718b3c5ffa0e6554de6d124af9608e7d5161c) | sovietspaceship |
-| 2026-12-24 | [refactor(core): Load token exchange metrics from the token exchange (…](https://github.com/n8n-io/n8n/commit/e3d4de2abf0cb761b659360540364ac25518b517) | n8n-cat-bot[bot] |
-| 2026-12-24 | [test: Add fault harness scenarios for worker drain and container stop…](https://github.com/n8n-io/n8n/commit/5e82e4d47cf407fb240461ce66532b924ebdaef4) | sovietspaceship |
 
 [See all commits ↗](https://github.com/n8n-io/n8n/commits)
 

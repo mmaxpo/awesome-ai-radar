@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.2k |
+| ⭐ **Stars** | 81.3k |
 | 🍴 **Forks** | 5.4k |
-| 🐞 **Open issues + PRs** | [426](https://github.com/colbymchenry/codegraph/issues) |
+| 🐞 **Open issues + PRs** | [442](https://github.com/colbymchenry/codegraph/issues) |
 | 💻 **Languages** | TypeScript 74% · Rust 18% · JavaScript 5% · Svelte 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 79.6 MB |
+| 💾 **Size** | 81.0 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
 
 ### [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7)
-<sub>2026-11-30 · 25d ago</sub>
+<sub>2026-11-30 · 26d ago</sub>
 
 > **[1.6.7] - 2026-11-30**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.6](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.6)
-<sub>2026-11-30 · 26d ago</sub>
+<sub>2026-11-30 · 27d ago</sub>
 
 > **[1.6.6] - 2026-11-30**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5)
-<sub>2026-11-28 · 28d ago</sub>
+<sub>2026-11-28 · 29d ago</sub>
 
 > **[1.6.5] - 2026-11-28**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [fix(mcp): a lookup right after an edit no longer shows another functi…](https://github.com/colbymchenry/codegraph/commit/b071ed1648e7df89ad18da8f83a5d3e78f3c2e35) | colbymchenry |
+| 2026-12-27 | [fix(resolution): a tsconfig whose extends is not a string or a list n…](https://github.com/colbymchenry/codegraph/commit/0e8a775f83382c94cbd3f71b7cb50076e9f04eb6) | colbymchenry |
+| 2026-12-26 | [fix(kotlin): a call inside a type named like a built-in JavaScript pr…](https://github.com/colbymchenry/codegraph/commit/4e6d5551acfbdb08d7e8f770c67c932ee48814a6) | colbymchenry |
+| 2026-12-26 | [fix(php): a method declared under two spellings in one file no longer…](https://github.com/colbymchenry/codegraph/commit/5eaa5fc781fc460b9f2bc498b2901cda980f61be) | colbymchenry |
+| 2026-12-26 | [fix(luau): a comment after the parameters is no longer shown as the r…](https://github.com/colbymchenry/codegraph/commit/6aca9c76bfff5d38c050d936a5d8cdd242a04fd4) | colbymchenry |
+| 2026-12-26 | [fix(mcp): a session without the shared daemon keeps its index up to d…](https://github.com/colbymchenry/codegraph/commit/9fc1af72bf29517d08ec8e9acb3261e063da1e81) | colbymchenry |
+| 2026-12-26 | [fix(cobol): the pattern for a SQL include reads a long run of blanks …](https://github.com/colbymchenry/codegraph/commit/54e21aefb4396c9caa29100c8c3f130673e4585b) | colbymchenry |
+| 2026-12-26 | [fix(swift): CRLF files no longer lose code around a regex literal ove…](https://github.com/colbymchenry/codegraph/commit/41fdaae16d22388154f185af8f3648f7d3292ad7) | colbymchenry |
 | 2026-12-26 | [fix(ruby): finding a class's mixins no longer rereads every declarati…](https://github.com/colbymchenry/codegraph/commit/84310cbbaf200b5d0edafdd5601946fac363cc84) | colbymchenry |
 | 2026-12-26 | [fix(resolution): long lines of short comments or unfinished regex ope…](https://github.com/colbymchenry/codegraph/commit/49541cba3d6fdbb8463c959637864803907bfb2d) | colbymchenry |
-| 2026-12-26 | [fix(cpp): declarations below a multi-line CUDA launch bound or Metal …](https://github.com/colbymchenry/codegraph/commit/c08900042a7cde55c2e9fa014ba3bdb2809040c5) | colbymchenry |
-| 2026-12-26 | [fix(c): calls behind feature guards no longer depend on the order of …](https://github.com/colbymchenry/codegraph/commit/80f9911d200bb0b7fcf47bd90927d95d13f24321) | colbymchenry |
-| 2026-12-26 | [fix(liquid): a malformed translation of a section's name no longer st…](https://github.com/colbymchenry/codegraph/commit/be785ab090f56656bcf3b809abca8bb132355452) | colbymchenry |
-| 2026-12-26 | [fix(installer): a config that is JSON but not an object no longer bre…](https://github.com/colbymchenry/codegraph/commit/091070b83d585693fbf2b232d3b1c1a0318a9e42) | colbymchenry |
-| 2026-12-25 | [fix(cobol): CRLF files no longer lose the code below a SQL include wi…](https://github.com/colbymchenry/codegraph/commit/9d95e003003289cb82bb40d25e3cf44fb1aafd69) | colbymchenry |
-| 2026-12-25 | [fix(swift): CRLF files no longer lose code around a string continued …](https://github.com/colbymchenry/codegraph/commit/d1dba8b8a7e9d562d2060f4f6e4a877b87ca4cfd) | colbymchenry |
-| 2026-12-25 | [fix(resolution): CRLF line endings no longer change what a call links…](https://github.com/colbymchenry/codegraph/commit/839577cc72e6166a0ca7f6b5440a68c6edfc4bb6) | colbymchenry |
-| 2026-12-25 | [fix(resolution): a build folder that can't be entered no longer ends …](https://github.com/colbymchenry/codegraph/commit/7e146f14258673120bc8bbe4c52489c9c3fbb6c3) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

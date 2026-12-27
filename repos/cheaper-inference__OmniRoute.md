@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 96.6k |
+| ⭐ **Stars** | 96.8k |
 | 🍴 **Forks** | 15.5k |
-| 🐞 **Open issues + PRs** | [750](https://github.com/cheaper-inference/OmniRoute/issues) |
+| 🐞 **Open issues + PRs** | [762](https://github.com/cheaper-inference/OmniRoute/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 8% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `a2a` `ai-agents` `ai-gateway` `anthropic` `claude` `claude-code` `cline` `codex` `copilot` `cursor` `deepseek` `free-ai` `gemini` `llm-gateway` `mcp` `openai` `openai-proxy` `qwen` `token-saver` `kimi` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v3.8.56](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.56) — 2026-12-24 |
 | 🌿 **Default branch** | `release/v3.8.57` |
-| 💾 **Size** | 4530.0 MB |
+| 💾 **Size** | 4540.2 MB |
 | 🌐 **Website** | https://omniroute.online |
 
 ## 📦 Recent releases
 
 ### [v3.8.56](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.56)
-<sub>2026-12-24 · yesterday</sub>
+<sub>2026-12-24 · 2d ago</sub>
 
 > **OmniRoute v3.8.56**
 > _Full per-change ledger: [`CHANGELOG.md` → `[3.8.56]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.56/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.56.md`._
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.8.55](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55)
-<sub>2026-12-06 · 19d ago</sub>
+<sub>2026-12-06 · 20d ago</sub>
 
 > **OmniRoute v3.8.55**
 > _Full per-change ledger: [`CHANGELOG.md` → `[3.8.55]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.55/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.55.md`._
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [Merge PR #24184: fix(providers): keep the Hetzner connection when onl…](https://github.com/cheaper-inference/OmniRoute/commit/9954be33a7af7ca0b139fca4044253a8ab86e3a3) | diegosouzapw |
-| 2026-12-26 | [Merge PR #24180: fix(dashboard): show the real MCP tool and scope cou…](https://github.com/cheaper-inference/OmniRoute/commit/2f8a7faac26bd0a16894afff3a7a5f2fe4910c1a) | diegosouzapw |
-| 2026-12-26 | [Merge PR #24179: fix(proxy): honor a combo's proxy assignment when it…](https://github.com/cheaper-inference/OmniRoute/commit/8ca84ced792c1d3dc9db83f3957c465ca79af084) | diegosouzapw |
-| 2026-12-26 | [Merge PR #24119: fix(dashboard): save the cooldown waits set in Setti…](https://github.com/cheaper-inference/OmniRoute/commit/d4b0bcd4b8f2cb236bea754813a86f0a0dd7a356) | diegosouzapw |
-| 2026-12-26 | [Merge PR #24109: fix(dashboard): keep old spend out of the Costs fore…](https://github.com/cheaper-inference/OmniRoute/commit/2b2443ac03292c92e66aa2c039c1aa3c6383b8d7) | diegosouzapw |
-| 2026-12-26 | [Merge PR #24111: fix(i18n): keep product names untranslated on the CL…](https://github.com/cheaper-inference/OmniRoute/commit/9a2d47d906677ed394d284249b36a4e4d222ea68) | diegosouzapw |
-| 2026-12-26 | [Merge PR #24178: fix(embeddings): use the provider dispatch of chat f…](https://github.com/cheaper-inference/OmniRoute/commit/ab72be1bdaedc360dc7e2deaa1deca2e59578ea9) | diegosouzapw |
-| 2026-12-26 | [Merge PR #24175: docs: match the roadmap table and pull request templ…](https://github.com/cheaper-inference/OmniRoute/commit/3c9b655d9738e4c6bd6caa9663f6b5c33957e9a1) | diegosouzapw |
-| 2026-12-26 | [Merge PR #24177: fix(api): refuse a translator send to a provider wit…](https://github.com/cheaper-inference/OmniRoute/commit/478b45eafea3f130e007d8b46beda69bcc3dc2da) | diegosouzapw |
-| 2026-12-26 | [Merge PR #24123: fix(auto-combo): answer 503 with the reason when nob…](https://github.com/cheaper-inference/OmniRoute/commit/d9dd9c0cdea823d5bd864864910f8cab4b78e51d) | diegosouzapw |
+| 2026-12-27 | [Merge PR #24275: test(combo): deterministic clock for the continuing-…](https://github.com/cheaper-inference/OmniRoute/commit/63b6a8df9f88e1d27e68428e1c02a6feb0755087) | diegosouzapw |
+| 2026-12-27 | [test(combo): give the continuing conversation cases equal prices and …](https://github.com/cheaper-inference/OmniRoute/commit/35550d4c2bb3519d6b33e805cfbee607da12de63) | diegosouzapw |
+| 2026-12-27 | [Merge PR #24251: fix(usage): keep both rows when two chat requests en…](https://github.com/cheaper-inference/OmniRoute/commit/01a96bde58ccc9907b280c2c043110f9c979e627) | diegosouzapw |
+| 2026-12-26 | [Merge PR #24252: ci: give up a stuck git fetch below 1 MB/s for 120s …](https://github.com/cheaper-inference/OmniRoute/commit/0097aaba136878fa2e50ea8a44d9a58b9b8ec541) | diegosouzapw |
+| 2026-12-26 | [Merge PR #24245: fix(routing): apply the Claude Code auto rule to cha…](https://github.com/cheaper-inference/OmniRoute/commit/829c52276182b284f6a95f33cc6140c9d2c1be9d) | diegosouzapw |
+| 2026-12-26 | [ci: give up a stuck git fetch below 1 MB/s for 120s](https://github.com/cheaper-inference/OmniRoute/commit/b975c33841aef20ca820bc66e69f3722bd2a644d) | diegosouzapw |
+| 2026-12-26 | [chore(changelog): add the pull request number to the usage note](https://github.com/cheaper-inference/OmniRoute/commit/83d43f375670814bed0ee8a486d0b471be5200f3) | diegosouzapw |
+| 2026-12-26 | [Merge PR #24231: fix(resilience): exempt breaker-open refusals from t…](https://github.com/cheaper-inference/OmniRoute/commit/6cf6325a7eea883c7fdd73c09375073d6af43ec6) | diegosouzapw |
+| 2026-12-26 | [Merge PR #24125: fix(translator): emit native tool_search_call for Ch…](https://github.com/cheaper-inference/OmniRoute/commit/cc2439271460604a642d446bdf0e609d0d5380fc) | diegosouzapw |
+| 2026-12-26 | [Merge PR #24241: fix(combo): exclude tool-call-only models from auto …](https://github.com/cheaper-inference/OmniRoute/commit/6b0c41717edc5e6040707ee7d581e74298c3fefb) | diegosouzapw |
 
 [See all commits ↗](https://github.com/cheaper-inference/OmniRoute/commits)
 

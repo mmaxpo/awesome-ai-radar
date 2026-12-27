@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.6k |
-| 🍴 **Forks** | 461 |
-| 🐞 **Open issues + PRs** | [154](https://github.com/plasma-umass/scalene/issues) |
+| 🍴 **Forks** | 463 |
+| 🐞 **Open issues + PRs** | [157](https://github.com/plasma-umass/scalene/issues) |
 | 💻 **Languages** | Python 62% · JavaScript 15% · C++ 9% · TypeScript 7% · Lean 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `profiling` `performance-analysis` `cpu-profiling` `profiler` `python-profilers` `gpu-programming` `scalene` `profiles-memory` `performance-cpu` `cpu` `memory-allocation` `gpu` `memory-consumption` |
-| 🕒 **Last activity** | 2026-12-25 (yesterday) |
+| 🕒 **Last activity** | 2026-12-25 (2d ago) |
 | 📅 **Created** | 2019-12-17 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/plasma-umass/scalene/releases/tag/v2.4.0) — 2026-10-23 |
 | 🌿 **Default branch** | `master` |

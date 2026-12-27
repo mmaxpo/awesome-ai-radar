@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 129.8k |
+| ⭐ **Stars** | 129.9k |
 | 🍴 **Forks** | 16.9k |
-| 🐞 **Open issues + PRs** | [345](https://github.com/earendil-works/pi/issues) |
+| 🐞 **Open issues + PRs** | [347](https://github.com/earendil-works/pi/issues) |
 | 💻 **Languages** | TypeScript 93% · Swift 2% · HTML 1% · C# 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v1.12.0](https://github.com/earendil-works/pi/releases/tag/v1.12.0)
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > **Changed**
 > - Changed the Radius MCP install description
@@ -45,7 +45,7 @@
 > - Fixed the `bash` tool's timeout message for a shell that had already exited counting the shell's run time from after the setup that follows `spawn()` instead of from when `spawn()` returned, so slow setup made a shell that ran `sleep 0.2` report "exited with code 3 after 0 seconds" ([#11613](https://github.com/earendil-works/pi/issues/11613))
 
 ### [v1.11.0](https://github.com/earendil-works/pi/releases/tag/v1.11.0)
-<sub>2026-12-21 · 4d ago</sub>
+<sub>2026-12-21 · 5d ago</sub>
 
 > **New Features**
 > - **Decision and image models in `models.json`**: declare them with `"type": "classifier"` or `"type": "image"` on any provider, and adjust built-in ones with `classifierModelOverrides` and `imageModelOverrides`. See [Declare decision and image models](https://github.com/earendil-works/pi/blob/v1.11.0/packages/coding-agent/docs/models.md#declare-decision-and-image-models) and [Use decision models](https://github.com/earendil-works/pi/blob/v1.11.0/packages/coding-agent/docs/models.md#use-decision-models).
@@ -56,7 +56,7 @@
 > …
 
 ### [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0)
-<sub>2026-12-11 · 14d ago</sub>
+<sub>2026-12-11 · 15d ago</sub>
 
 > **New Features**
 > - **GPT-6.3 Astra**: available on the `openai` and `openai-codex` providers. See [Providers](https://github.com/earendil-works/pi/blob/v1.10.0/packages/coding-agent/docs/providers.md).
@@ -67,7 +67,7 @@
 > …
 
 ### [v1.9.1](https://github.com/earendil-works/pi/releases/tag/v1.9.1)
-<sub>2026-12-10 · 15d ago</sub>
+<sub>2026-12-10 · 16d ago</sub>
 
 > **New Features**
 > - Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more [here](https://earendil.com/posts/radius/).
@@ -78,7 +78,7 @@
 > …
 
 ### [v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0)
-<sub>2026-12-09 · 16d ago</sub>
+<sub>2026-12-09 · 17d ago</sub>
 
 > **New Features**
 > - **Google AI Ultra plan sign-in**: `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See [Google AI Ultra plan](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan).
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [fix(pi-roam): the rc-scratch recipe's icon is one of Pi Roam's set](https://github.com/earendil-works/pi/commit/295ba95efc37a1096fe9aea1f6ee518447968008) | badlogic |
+| 2026-12-26 | [fix(pi-roam): workspace changes reach every handler at the commit and…](https://github.com/earendil-works/pi/commit/0410a2813433d3992f8d75ec7f1b4396c5a58634) | badlogic |
+| 2026-12-26 | [feat(pi-roam): plugins are told when workspaces are archived, restore…](https://github.com/earendil-works/pi/commit/be1a6231e9d581232d9b4c8aaafcf7cfddd518d9) | badlogic |
+| 2026-12-26 | [feat(pi-roam): a widget saves a file with pi.download once the person…](https://github.com/earendil-works/pi/commit/3604020428e6bbb4ef59725e088470c505fbfb2e) | badlogic |
+| 2026-12-26 | [feat(pi-roam): a side entry with a tab per piece (tabs: "each") opens…](https://github.com/earendil-works/pi/commit/8af3093bee633776a233e26de5fb3bfd3311e3e6) | badlogic |
 | 2026-12-26 | [docs(pi-roam): an apply loads the new page code by itself, nobody rel…](https://github.com/earendil-works/pi/commit/32ce1851c8520a089e300bfad3570d29b02f0fe4) | badlogic |
 | 2026-12-26 | [feat(pi-roam): a widget fills its pane, without the bar of versions](https://github.com/earendil-works/pi/commit/99807607b652a36197568751315ed14405b5c9d4) | badlogic |
 | 2026-12-26 | [feat(pi-roam): a machine's port forwards are people's to see and clos…](https://github.com/earendil-works/pi/commit/09062d6db9f4ba47febe4885626e47c4ee970a6a) | badlogic |
 | 2026-12-26 | [feat(pi-roam): Port forward tools hold only the agents' switches; a m…](https://github.com/earendil-works/pi/commit/0899ff70521d902e5a9915ff2dfd1aeaa12b9d1c) | badlogic |
 | 2026-12-26 | [feat(pi-roam): a tool whose name its set has, or named by its verb al…](https://github.com/earendil-works/pi/commit/84b488e7f260173b2e6678a556642b27e8ef410c) | badlogic |
-| 2026-12-26 | [feat(pi-roam): every tool set is named as one, its make says it makes…](https://github.com/earendil-works/pi/commit/86c399e04aa972c16193549674edd3830a7e25f4) | badlogic |
-| 2026-12-26 | [docs(pi-roam): an agent's tools come from a set: the rule, a recipe w…](https://github.com/earendil-works/pi/commit/cf5bf3b9ed2209732cc17a057b8325682a22aa5a) | badlogic |
-| 2026-12-26 | [feat(pi-roam): "Agents in here can change this", in every tool set an…](https://github.com/earendil-works/pi/commit/9280f69becdcf8ddf036bb58796d53a034db08fe) | badlogic |
-| 2026-12-26 | [feat(pi-roam): where a tool set is missing, its own make, config and …](https://github.com/earendil-works/pi/commit/a0cba069c4dd9dc13e30197b1f27d7d2ebd781b9) | badlogic |
-| 2026-12-26 | [feat(pi-roam): the agents' session, project, instructions and MCP ser…](https://github.com/earendil-works/pi/commit/84c2e9fee50dd836ec2c39256fb4fe9bd343d01b) | badlogic |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

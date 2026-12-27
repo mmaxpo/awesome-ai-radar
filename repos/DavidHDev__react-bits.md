@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 55.1k |
+| ⭐ **Stars** | 55.2k |
 | 🍴 **Forks** | 2.8k |
 | 🐞 **Open issues + PRs** | [6](https://github.com/DavidHDev/react-bits/issues) |
-| 💻 **Languages** | JavaScript 57% · TypeScript 39% · CSS 4% |
+| 💻 **Languages** | JavaScript 57% · TypeScript 38% · CSS 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `animations` `components` `components-library` `components-react` `javascript` `react` `reactjs` `web` `3d` `component-library` `css-animations` `tailwind` `tailwindcss` `ui-components` `ui-library` `react-components` |
-| 🕒 **Last activity** | 2026-12-25 (yesterday) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2024-08-06 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 590.6 MB |
+| 💾 **Size** | 591.0 MB |
 | 🌐 **Website** | https://reactbits.dev |
 
 ## 📦 Recent releases
@@ -41,6 +41,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [fix white screen issue](https://github.com/DavidHDev/react-bits/commit/7b3b7c299dcb84a213443be19245cbdf9df617a4) | DavidHDev |
+| 2026-12-26 | [Add iOS presets to Glass Surface and fix ripples on tinted glass](https://github.com/DavidHDev/react-bits/commit/43b795261859066fc528b547e0104a1e00524eb3) | DavidHDev |
 | 2026-12-25 | [Turn off the announcement popup](https://github.com/DavidHDev/react-bits/commit/b63089a93961c5466ed1a9eaa6518e51c7586dad) | DavidHDev |
 | 2026-12-25 | [perf improvements](https://github.com/DavidHDev/react-bits/commit/108effa19824344c7715b023c7391f5dda2d8f58) | DavidHDev |
 | 2026-12-25 | [glass improvements](https://github.com/DavidHDev/react-bits/commit/ff32cf8789771687292ac86c10d5740f7c41b1f1) | DavidHDev |
@@ -49,8 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-23 | [Position the advent gift without forcing a layout](https://github.com/DavidHDev/react-bits/commit/cce4edecaebd447b2c44f79d9678b1b0967fd6b3) | DavidHDev |
 | 2026-12-23 | [Run analytics right after the first paint](https://github.com/DavidHDev/react-bits/commit/bb500ab707eac19f9c52a4d973a61c03b6933f83) | DavidHDev |
 | 2026-12-23 | [Paint the prerendered homepage before loading its scripts](https://github.com/DavidHDev/react-bits/commit/473cdc8d8aa7a429a079e059ce1ee5a4670c3dea) | DavidHDev |
-| 2026-12-23 | [Keep the hero dots running at every quality level and recover lost waves](https://github.com/DavidHDev/react-bits/commit/3feae4494cb86d2f6da25ba6a09d5ef9d55e860d) | DavidHDev |
-| 2026-12-23 | [Move hero dots to a worker and trim homepage rendering and catalog data](https://github.com/DavidHDev/react-bits/commit/425dfc3284fd8c3bd86fe29509e11f1b5ba2a8c5) | DavidHDev |
 
 [See all commits ↗](https://github.com/DavidHDev/react-bits/commits)
 

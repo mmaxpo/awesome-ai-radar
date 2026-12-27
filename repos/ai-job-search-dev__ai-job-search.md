@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 77.1k |
+| ⭐ **Stars** | 77.2k |
 | 🍴 **Forks** | 24.2k |
-| 🐞 **Open issues + PRs** | [17](https://github.com/ai-job-search-dev/ai-job-search/issues) |
+| 🐞 **Open issues + PRs** | [18](https://github.com/ai-job-search-dev/ai-job-search/issues) |
 | 💻 **Languages** | Python 99% · TeX 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `ai-agents` `career` `claude-code` `cover-letter` `cv` `interview-preparation` `job-application` `job-hunting` `job-search` `latex` `resume` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-03-18 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.4.0) — 2026-12-21 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 6.6 MB |
+| 💾 **Size** | 6.7 MB |
 
 ## 📦 Recent releases
 
 ### [v2.4.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.4.0)
-<sub>2026-12-21 · 5d ago</sub>
+<sub>2026-12-21 · 6d ago</sub>
 
 > **What's Changed**
 > * fix(scrape): key a hit with no company field as an unnamed employer instead of crashing the batch by @Sujay1709 in https://github.com/ai-job-search-dev/ai-job-search/pull/943
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.3.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.3.0)
-<sub>2026-12-14 · 12d ago</sub>
+<sub>2026-12-14 · 13d ago</sub>
 
 > **What's Changed**
 > * fix(cv-template): keep CV bullets as text in the PDF text layer by @anatolykoptev in https://github.com/ai-job-search-dev/ai-job-search/pull/875
@@ -57,7 +57,7 @@
 > …
 
 ### [v2.2.1](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.1)
-<sub>2026-12-07 · 19d ago</sub>
+<sub>2026-12-07 · 20d ago</sub>
 
 > **What's Changed**
 > * fix(security-guards): refuse a fork-local negation that re-includes a required personal-data rule under another spelling by @MadsLorentzen in https://github.com/ai-job-search-dev/ai-job-search/pull/910
@@ -68,7 +68,7 @@
 > …
 
 ### [v2.2.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.0)
-<sub>2026-11-30 · 26d ago</sub>
+<sub>2026-11-30 · 27d ago</sub>
 
 > **What's Changed**
 > * feat(html-report): render the dashboard from a script instead of hand-written HTML by @loxator in https://github.com/ai-job-search-dev/ai-job-search/pull/796

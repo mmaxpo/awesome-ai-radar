@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 3.0k |
 | 🍴 **Forks** | 156 |
-| 🐞 **Open issues + PRs** | [45](https://github.com/snownico0722/PaperTodo/issues) |
+| 🐞 **Open issues + PRs** | [43](https://github.com/snownico0722/PaperTodo/issues) |
 | 💻 **Languages** | C# 92% · C 5% · JavaScript 1% · HTML 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `avalonedit` `csharp` `markdown` `minimalist` `notes` `todo` `windows` `wpf` `desktop` `note-taking` `productivity` `sticky-notes` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-05-27 |
 | 📦 **Latest release** | [v3.40](https://github.com/snownico0722/PaperTodo/releases/tag/v3.40) — 2026-10-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 106.0 MB |
+| 💾 **Size** | 107.7 MB |
 
 ## 📦 Recent releases
 
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [任务栏收起遵守纸片交互锁和置底穿透状态 [ci]](https://github.com/snownico0722/PaperTodo/commit/c9d3469875854192388d66c2d4f9cda73640ea5a) | snownico0722 |
+| 2026-12-26 | [验证任务栏收起及重新展开的动画与原生窗口状态 [ci]](https://github.com/snownico0722/PaperTodo/commit/9479c6d609779552c3329e8c79f9d2cd68c8bb8a) | snownico0722 |
+| 2026-12-26 | [开启胶囊模式时，点击前台纸片的任务栏按钮收起为胶囊](https://github.com/snownico0722/PaperTodo/commit/7bd2f424ff2dcf320a1438f02acbdc451be05ce0) | snownico0722 |
+| 2026-12-26 | [修复笔记跨空行选择时高亮歪斜，保留文字选区圆角 (#511)](https://github.com/snownico0722/PaperTodo/commit/38e19725dddfb5d997e6cdd6d259076184859625) | snownico0722 |
+| 2026-12-26 | [细化工作区恢复和图片库的错误提示 (#493)](https://github.com/snownico0722/PaperTodo/commit/993a05845fe52f866aea73631259e005cfdeff4f) | snownico0722 |
 | 2026-12-26 | [修复纸片右键菜单分割线左侧多余缩进 (#507)](https://github.com/snownico0722/PaperTodo/commit/a90017f5c7d37201968338ed54747141d21cdf87) | hhelibeb |
 | 2026-12-26 | [合并 #510 优化待办纸片展开并保留编辑状态](https://github.com/snownico0722/PaperTodo/commit/1f21ce706292001f83deec0cd47e3318c718d7b8) | snownico0722 |
 | 2026-12-26 | [保留预览删除和提醒触发时的编辑状态，补齐最小化反馈并精简回归 [ci]](https://github.com/snownico0722/PaperTodo/commit/cfee1f3d6c25cf67bca7c5ed42b20320de4c665c) | snownico0722 |
 | 2026-12-26 | [收展时沿用纸片与胶囊菜单，打开时读取当前命令 [ci]](https://github.com/snownico0722/PaperTodo/commit/27791f900188a0134c24191be062b9d0fe7ee5d6) | snownico0722 |
 | 2026-12-26 | [纸片显示、隐藏和切换胶囊时只刷新关联按钮](https://github.com/snownico0722/PaperTodo/commit/e4b53b3129674940a99474bd2173d3e3b8daedc0) | snownico0722 |
-| 2026-12-26 | [修正待办展开时的行复用、提醒清除和空闲扫选刷新](https://github.com/snownico0722/PaperTodo/commit/870caca770e6b6304d4cb07ac086824e8787880c) | snownico0722 |
-| 2026-12-25 | [perf: 避免展开待办纸片时重复重建行并延后菜单刷新](https://github.com/snownico0722/PaperTodo/commit/ea2e8ca01ad5abb49fc5be960922527235b4a0e2) | 78percent |
-| 2026-12-19 | [合并 #502：精简贴边胶囊的延迟预览与鼠标捕获处理](https://github.com/snownico0722/PaperTodo/commit/083d4af17484553238245f9c2dfd21cfd4fa61e2) | snownico0722 |
-| 2026-12-19 | [refactor(edge): 延迟预览只替换已有胶囊内容，复用鼠标捕获释放逻辑 [ci]](https://github.com/snownico0722/PaperTodo/commit/36ad1a01e3e10a591d5e97629904149586e7ce88) | snownico0722 |
-| 2026-12-19 | [合并 #501：修复切换工作区后残留贴边胶囊及点击崩溃](https://github.com/snownico0722/PaperTodo/commit/7e2311f2daa94ff4ae23f4ca832617a793883fb6) | snownico0722 |
 
 [See all commits ↗](https://github.com/snownico0722/PaperTodo/commits)
 

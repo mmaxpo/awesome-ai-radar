@@ -45,7 +45,7 @@
 > …
 
 ### [v2.1.2-beta-4](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-4) — 2.1.2 BETA 4 _(pre-release)_
-<sub>2026-09-27 · 2mo ago</sub>
+<sub>2026-09-27 · 3mo ago</sub>
 
 > **SwiftBar 2.1.2 beta 4**
 > This beta collects eleven fixes and one new plugin option since beta 3, focused on macOS 26/27 menu behavior and wake-from-sleep false alarms.

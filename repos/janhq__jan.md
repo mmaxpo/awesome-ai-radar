@@ -20,7 +20,7 @@
 |---|---|
 | ⭐ **Stars** | 46.9k |
 | 🍴 **Forks** | 3.4k |
-| 🐞 **Open issues + PRs** | [657](https://github.com/janhq/jan/issues) |
+| 🐞 **Open issues + PRs** | [658](https://github.com/janhq/jan/issues) |
 | 💻 **Languages** | Rust 57% · TypeScript 40% · Python 1% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `llamacpp` `localai` `self-hosted` `gpt` `tauri` `chatgpt` `llm` `open-source` |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v0.8.8](https://github.com/janhq/jan/releases/tag/v0.8.8) — 0.8.8
-<sub>2026-10-28 · 1mo ago</sub>
+<sub>2026-10-28 · 2mo ago</sub>
 
 > **Jan v0.8.8: security fixes, llama.cpp 0.7.0, and Trusted Hosts for the local API**
 > A security update to v0.8.7. We recommend updating. Your data and settings carry over; a few behaviours change, listed under **What you might notice**.

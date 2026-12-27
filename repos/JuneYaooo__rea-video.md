@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 22.0k |
+| ⭐ **Stars** | 22.2k |
 | 🍴 **Forks** | 3.1k |
-| 🐞 **Open issues + PRs** | [10](https://github.com/JuneYaooo/rea-video/issues) |
+| 🐞 **Open issues + PRs** | [11](https://github.com/JuneYaooo/rea-video/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai-video` `aigc-detection` `claude-code` `codex` `ffmpeg` `prompt-engineering` `remotion` `reverse-engineering` `short-video` `shot-detection` `subtitles` `video-analysis` `video-breakdown` `video-editing` `video-generation` `vlm` `videomd` |
-| 🕒 **Last activity** | 2026-12-25 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-10-29 |
 | 📦 **Latest release** | [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0) — 2026-11-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 73.9 MB |
+| 💾 **Size** | 74.7 MB |
 | 🌐 **Website** | https://www.reavideo.ai/ |
 
 ## 📦 Recent releases
@@ -50,16 +50,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [Let Codex hear the whole video when agy cannot](https://github.com/JuneYaooo/rea-video/commit/4a71890a2bf7bcb446997f25d1e86001f626aa46) | JuneYaooo |
-| 2026-12-24 | [Tag English lines in H3 dialogue as English](https://github.com/JuneYaooo/rea-video/commit/f5226aeb83968d03dc2f6a557e119accb34c44e9) | JuneYaooo |
-| 2026-12-24 | [generation: tag H3 dialogue with the language it is spoken in](https://github.com/JuneYaooo/rea-video/commit/6e0ab9246d1061e1279e27eedcc753efc39a2651) | ZERLB |
-| 2026-12-24 | [Add --asr-lang es: Spanish speech recognition](https://github.com/JuneYaooo/rea-video/commit/a0772e64abd7466d5c08abeb0c54600120590efe) | ZERLB |
-| 2026-12-24 | [prosody: measure the speaking rate of Bengali lines](https://github.com/JuneYaooo/rea-video/commit/e12a3d55655224143e541cbf9507d317d5359e47) | ZERLB |
-| 2026-12-24 | [fix(survey): require time contiguity when merging zoom gaps in _windows](https://github.com/JuneYaooo/rea-video/commit/d76c98e3324e0cd7af87937834c9ce040ccf3d61) | lvhaojie456 |
-| 2026-12-22 | [Keep local paths out of packages and accept looser review answers](https://github.com/JuneYaooo/rea-video/commit/80deb2b46c09242aa3bf20fcd2ba65beb84c0345) | JuneYaooo |
-| 2026-12-22 | [Use UTF-8 with agent readers](https://github.com/JuneYaooo/rea-video/commit/3bed5e3fe47b2c3184e589d4f8b4c8d393df9315) | JuneYaooo |
-| 2026-12-22 | [Cache Gemini answers and wait out rate limits](https://github.com/JuneYaooo/rea-video/commit/f217d46201f1ecc4e6373b608b1a53db65029c7b) | JuneYaooo |
-| 2026-12-22 | [Skip finished jobs in remake-run](https://github.com/JuneYaooo/rea-video/commit/05c2972c11608623104c618ecd438b9dc0174343) | JuneYaooo |
+| 2026-12-27 | [Update WeChat group QR code](https://github.com/JuneYaooo/rea-video/commit/eff2aba29565c195d8f03ffad41f097af69e1d46) | JuneYaooo |
+| 2026-12-27 | [Let agents watch clips or read frames by what they can see](https://github.com/JuneYaooo/rea-video/commit/3e83a3864f2785fa9bb54b265934b4b03cabf331) | JuneYaooo |
+| 2026-12-27 | [Polish prompt language detection and assemble help](https://github.com/JuneYaooo/rea-video/commit/5c59cb1bfff42e590bc4ddc3311e842ca54e00a6) | JuneYaooo |
+| 2026-12-27 | [Use stop_motion for stop-motion corrections in both CLI quick starts](https://github.com/JuneYaooo/rea-video/commit/cc0d9f0d9e61b6cfdf784abb4519defc138db597) | wufei-png |
+| 2026-12-27 | [fix(media): recover last video frame when container tail has no frames](https://github.com/JuneYaooo/rea-video/commit/fdc2f23054261f0dd52cd10c299868a16709cbfd) | maxazure |
+| 2026-12-27 | [fix(eval): invalidate cached breakdown when source changes](https://github.com/JuneYaooo/rea-video/commit/662acd799079a1d4f0a22fb038f67303091b040e) | maxazure |
+| 2026-12-27 | [Point reused shots to their source clip in remake guidance](https://github.com/JuneYaooo/rea-video/commit/5011e861ffab3a6843f95ba9eee0fea307569585) | wufei-png |
+| 2026-12-27 | [Document standalone transcription, code remakes and local assembly in…](https://github.com/JuneYaooo/rea-video/commit/3058ca3ae2d63dc60fa1575c15ad3499d0ac76b0) | wufei-png |
+| 2026-12-27 | [Document how to restore Chinese storyboard labels on Linux](https://github.com/JuneYaooo/rea-video/commit/3d6147766a6c486216366df98d303f4da108c277) | wufei-png |
+| 2026-12-27 | [Keep exported eval IDs unique for videos with matching names](https://github.com/JuneYaooo/rea-video/commit/d1979d8d7875a280f3e760289745bd8faf95ee27) | wufei-png |
 
 [See all commits ↗](https://github.com/JuneYaooo/rea-video/commits)
 

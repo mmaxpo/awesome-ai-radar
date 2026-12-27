@@ -14,17 +14,19 @@
 | **Why it's worth a look** | Animated number component for React |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 8.1k |
-| 🍴 **Forks** | 180 |
+| 🍴 **Forks** | 181 |
 | 🐞 **Open issues + PRs** | [23](https://github.com/barvian/number-flow/issues) |
 | 💻 **Languages** | TypeScript 53% · Astro 20% · MDX 7% · CSS 6% · Svelte 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `accessible` `animation` `odometer` `vue` `react` `svelte` |
-| 🕒 **Last activity** | 2026-09-20 (3mo ago) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2024-07-15 |
 | 📦 **Latest release** | [number-flow@0.6.2](https://github.com/barvian/number-flow/releases/tag/number-flow%400.6.2) — 2026-07-18 |
 | 🌿 **Default branch** | `main` |
@@ -70,6 +72,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [fix tweets](https://github.com/barvian/number-flow/commit/41c1be83b2180b28a4e56c42a8fea37f4cdaad63) | barvian |
 | 2026-09-20 | [Update README.md](https://github.com/barvian/number-flow/commit/c5906cf35c86583e756a6b91e043291c10b416e0) | barvian |
 | 2026-07-18 | [Merge pull request #198 from barvian/changeset-release/main](https://github.com/barvian/number-flow/commit/a7b78f5d4d4b1e2cd4cb53d09d7158461bad493a) | barvian |
 | 2026-07-18 | [Version packages](https://github.com/barvian/number-flow/commit/98edee1094209aae36782d69d2b050b84aa50d3a) | github-actions[bot] |
@@ -79,7 +82,6 @@
 | 2026-07-17 | [perf: skip redundant layout measurement to avoid forced reflows](https://github.com/barvian/number-flow/commit/116b054a681e53442262d0210f7f4cb2231d72d8) | anonrig |
 | 2026-07-09 | [add xAI](https://github.com/barvian/number-flow/commit/ebe7341f351813897a388f218bdd268b4cad1f0b) | barvian |
 | 2026-06-30 | [Merge branch 'main' of https://github.com/barvian/number-flow](https://github.com/barvian/number-flow/commit/ac572ea7dd73349c51693f0316bbbabc3cf660fc) | barvian |
-| 2026-06-30 | [fix dark mode code blocks](https://github.com/barvian/number-flow/commit/d7705012c09148ed1ae59959b378b177bf730c8f) | barvian |
 
 [See all commits ↗](https://github.com/barvian/number-flow/commits)
 

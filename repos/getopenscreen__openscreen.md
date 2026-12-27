@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 10.0k |
-| 🍴 **Forks** | 735 |
-| 🐞 **Open issues + PRs** | [118](https://github.com/getopenscreen/openscreen/issues) |
+| ⭐ **Stars** | 10.1k |
+| 🍴 **Forks** | 738 |
+| 🐞 **Open issues + PRs** | [69](https://github.com/getopenscreen/openscreen/issues) |
 | 💻 **Languages** | TypeScript 48% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `electron` `open-source` `screen-capture` `screen-recorder` `cross-platform` `ffmpeg` `product-demo` `rust` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
 | 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2026-03-14 |
-| 📦 **Latest release** | [0.0.0-native.3.0.0.rc.11](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.11) — 2026-12-26 |
+| 📦 **Latest release** | [0.0.0-native.3.0.0.rc.12](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.12) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 325.8 MB |
+| 💾 **Size** | 327.9 MB |
 | 🌐 **Website** | https://getopenscreen.com/ |
 
 ## 📦 Recent releases
 
-### [0.0.0-native.3.0.0.rc.11](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.11) — OpenScreen 3.0.0-rc.11 (Native Preview) _(pre-release)_
+### [0.0.0-native.3.0.0.rc.12](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.12) — OpenScreen 3.0.0-rc.12 (Native Preview) _(pre-release)_
 <sub>2026-12-26 · today</sub>
+
+> **OpenScreen 3.0.0-rc.12 (Native Preview)**
+> Built from commit `6824180489ec1670802d537ba1d178c83785620b` (`qa/v3.0.0-rc.12`), Developer ID signed and Apple-notarized on macOS.
+> **Highlights since 3.0.0-rc.11**
+> - **Live Native V3 MCP Server & 100% v2.5 Tool + Embedded Skills Parity (#1848):** Real-time editing on open Studio projects over loopback HTTP and stdio (`mcp-app.json` Named Pipe / Unix domain socket forwarding) with atomic `Ctrl+Z`/`Cmd+Z` undo, multimodal MCP `image` responses (`getFrames`, `getContactSheet`, `getBeforeAfter`), all 94 MCP tools, and embedded read-only skills (`listSkills`/`getSkill`).
+> - **Unified Pure-Rust ACP Client & OpenDesign-Style Harness Wizard (#1848):** Replaced the legacy multi-provider LLM chat loop across Windows, macOS, and Linux with a single Rust ACP client (`openscreen-acp`), 6-harness onboarding wizard (with first-class isolated **OpenCode + `fal.ai`** flow), ephemeral Live MCP auto-binding, live tool/thinking/permission cards, and explicit shared `fal.ai` key confirmation UX.
+> - **Volume Curve Right-Click Context Menu (#1848):** Fixed right-click inside timeline volume curve lanes across macOS, Linux, and Windows to open the volume menu instead of the clip menu.
+> …
+
+### [0.0.0-native.3.0.0.rc.11](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.11) — OpenScreen 3.0.0-rc.11 (Native Preview) _(pre-release)_
+<sub>2026-12-26 · yesterday</sub>
 
 > ﻿## OpenScreen 3.0.0-rc.11 (Native Preview)
 > Built from commit `3baff9d3a03c38d6404a33464ad32e0858adef6c` (`qa/v3.0.0-rc.11`), Developer ID signed and Apple-notarized on macOS.
@@ -47,7 +58,7 @@
 > …
 
 ### [0.0.0-native.3.0.0.rc.10](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.10) — OpenScreen 3.0.0-rc.10 (Native Preview) _(pre-release)_
-<sub>2026-12-26 · today</sub>
+<sub>2026-12-26 · yesterday</sub>
 
 > **OpenScreen 3.0.0-rc.10 (Native Preview)**
 > Built from commit \
@@ -58,7 +69,7 @@
 > …
 
 ### [0.0.0-native.3.0.0.rc.9](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.9) — OpenScreen 3.0.0-rc.9 (Native Preview) _(pre-release)_
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > **OpenScreen 3.0.0-rc.9**
 > This native preview is for testers on Windows x64, Apple silicon and Linux x86-64. **Back up your projects and recordings before trying it.** [OpenScreen 2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0) remains the stable release.
@@ -69,7 +80,7 @@
 > …
 
 ### [0.0.0-native.3.0.0.rc.8](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.8) — OpenScreen 3.0.0-rc.8 (Native Preview) _(pre-release)_
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > **OpenScreen 3.0.0-rc.8**
 > This native preview is for testers on Windows x64, Apple silicon and Linux x86-64. **Back up your projects and recordings before trying it.** [OpenScreen 2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0) remains the stable release.
@@ -77,17 +88,6 @@
 > - **Transcript (`TS-30`)**: Recording a longer voice take over a selection no longer causes the following word to disappear from the transcript and captions while its audio remains in the export (`follow_voice` now clamps word expansion to each word's containing clip boundaries).
 > - **macOS Transcript & Editor (`J7`, `TS-20`, `TS-15`, `TS-10`)**:
 >   - Dismisses the floating **Cut video** contextual pill reliably on `Escape`, outside clicks, losing focus, or closing the view.
-> …
-
-### [0.0.0-native.3.0.0.rc.7](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.7) — OpenScreen 3.0.0-rc.7 (Native Preview) _(pre-release)_
-<sub>2026-12-24 · yesterday</sub>
-
-> **OpenScreen 3.0.0-rc.7**
-> This native preview is for testers on Windows x64, Apple silicon and Linux x86-64. **Back up your projects and recordings before trying it.** [OpenScreen 2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0) remains the stable release.
-> **Transcript**
-> - Typing and recording follow the same rule. They fill the free time at the cursor, then continue in an inserted clip. The text that follows is never erased.
-> - The text cursor and the playhead are now one position. You can place it anywhere in a silence, letter by letter.
-> - Record your voice from the Transcript tab with **Record** or the `V` key.
 > …
 
 ## 🔨 Latest commits

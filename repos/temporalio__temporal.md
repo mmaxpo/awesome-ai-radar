@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.32.4](https://github.com/temporalio/temporal/releases/tag/v1.32.4)
-<sub>2026-12-18 · 7d ago</sub>
+<sub>2026-12-18 · 8d ago</sub>
 
 > **What's Changed**
 > * Use internode TLS for internal frontend HTTP (#13567) by @veeral-patel in https://github.com/temporalio/temporal/pull/13643
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.31.7](https://github.com/temporalio/temporal/releases/tag/v1.31.7)
-<sub>2026-12-18 · 7d ago</sub>
+<sub>2026-12-18 · 8d ago</sub>
 
 > **What's Changed**
 > * Use internode TLS for internal frontend HTTP (#13567) by @veeral-patel in https://github.com/temporalio/temporal/pull/13642
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.33.0](https://github.com/temporalio/temporal/releases/tag/v1.33.0)
-<sub>2026-12-17 · 8d ago</sub>
+<sub>2026-12-17 · 9d ago</sub>
 
 > **Schema changes**
 > > [!WARNING]
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10)
-<sub>2026-12-08 · 18d ago</sub>
+<sub>2026-12-08 · 19d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.30.x by @tekkaya in https://github.com/temporalio/temporal/pull/13080
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.32.3](https://github.com/temporalio/temporal/releases/tag/v1.32.3)
-<sub>2026-12-07 · 18d ago</sub>
+<sub>2026-12-07 · 19d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.32.x by @tekkaya in https://github.com/temporalio/temporal/pull/13078

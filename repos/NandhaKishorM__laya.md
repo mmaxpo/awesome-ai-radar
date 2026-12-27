@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 36.5k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [108](https://github.com/NandhaKishorM/laya/issues) |
+| 🐞 **Open issues + PRs** | [121](https://github.com/NandhaKishorM/laya/issues) |
 | 💻 **Languages** | Python 49% · Rust 11% · Java 11% · C# 10% · TypeScript 7% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `calibration` `classification` `decision-model` `huggingface` `jev` `modernbert` `multilingual` `nlp` `python` `pytorch` `routing` `typed-decisions` `zero-shot` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.7.0](https://github.com/NandhaKishorM/laya/releases/tag/v0.7.0)
-<sub>2026-12-26 · today</sub>
+<sub>2026-12-26 · yesterday</sub>
 
 > **What's Changed**
 > * fix(agno): forward task and lang_guess to remote decisions by @xqnode in https://github.com/NandhaKishorM/laya/pull/1685
@@ -47,12 +47,12 @@
 > …
 
 ### [v0.6.0](https://github.com/NandhaKishorM/laya/releases/tag/v0.6.0)
-<sub>2026-12-09 · 16d ago</sub>
+<sub>2026-12-09 · 17d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.13...v0.6.0
 
 ### [v0.5.13](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.13)
-<sub>2026-12-07 · 18d ago</sub>
+<sub>2026-12-07 · 19d ago</sub>
 
 > **What's Changed**
 > * fix(verify): --record stamps the revision its hashes were measured at by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1607
@@ -63,12 +63,12 @@
 > …
 
 ### [v0.5.12](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.12)
-<sub>2026-12-02 · 23d ago</sub>
+<sub>2026-12-02 · 24d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.11...v0.5.12
 
 ### [v0.5.11](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.11)
-<sub>2026-12-02 · 23d ago</sub>
+<sub>2026-12-02 · 24d ago</sub>
 
 > **What's Changed**
 > * fix(agent): read the checkpoint config and calibration as utf-8-sig by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1612

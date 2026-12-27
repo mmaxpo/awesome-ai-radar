@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 27.9k |
-| 🍴 **Forks** | 3.0k |
-| 🐞 **Open issues + PRs** | [814](https://github.com/cursor/plugins/issues) |
+| ⭐ **Stars** | 28.0k |
+| 🍴 **Forks** | 3.1k |
+| 🐞 **Open issues + PRs** | [815](https://github.com/cursor/plugins/issues) |
 | 💻 **Languages** | TypeScript 85% · Lean 4% · JavaScript 4% · Mermaid 2% · TLA 2% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 30.1 MB |
+| 💾 **Size** | 30.2 MB |
 
 ## 📦 Recent releases
 

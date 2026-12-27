@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 24.6k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [6](https://github.com/magicuidesign/magicui/issues) |
+| 🐞 **Open issues + PRs** | [10](https://github.com/magicuidesign/magicui/issues) |
 | 💻 **Languages** | MDX 70% · TypeScript 30% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `framer-motion` `nextjs` `react` `tailwindcss` `typescript` `components` `shadcn-ui` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 84.2 MB |
+| 💾 **Size** | 84.5 MB |
 | 🌐 **Website** | https://magicui.design |
 
 ## 📦 Recent releases
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [fix(backlight): restore the YouTube preview glow and smooth image col…](https://github.com/magicuidesign/magicui/commit/e1d111a58d13ec15f094c734f0d8367e8e7ff9d3) | dillionverma |
 | 2026-12-26 | [feat(registry): link the full component reference from llms.txt (#1201)](https://github.com/magicuidesign/magicui/commit/6a1257243bc6eb2e571df203307da8a5a3ce8722) | dillionverma |
 | 2026-12-26 | [fix(animated-grid-pattern): stop square animations for reduced motion…](https://github.com/magicuidesign/magicui/commit/6aee3fce602872f9400d3b018ac19bb4c7e00072) | dillionverma |
 | 2026-12-26 | [test(registry): catch unknown @magicui dependencies before install (#…](https://github.com/magicuidesign/magicui/commit/fed84b7fbe541460e85315d99151f58b7ff3dc1b) | dillionverma |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-25 | [fix(hooks): check registry inputs before formatting staged files (#1194)](https://github.com/magicuidesign/magicui/commit/1be40bcf210e5cef67d8a9c137c8c26956d545e1) | dillionverma |
 | 2026-12-25 | [fix(docs): preserve default exports in manual installs (#1193)](https://github.com/magicuidesign/magicui/commit/878ad0f8e0f7d25b6a429ce9071d173de494a5ac) | dillionverma |
 | 2026-12-25 | [fix(animated-theme-toggler): hydrate the next-themes demo with a save…](https://github.com/magicuidesign/magicui/commit/bd75c6edac27c9093ad980f40d21b85bcafba09c) | dillionverma |
-| 2026-12-24 | [fix(tweet-card): show Community Notes (#1191)](https://github.com/magicuidesign/magicui/commit/278d890b2f76defd6a3313b5c24e82c307f802e5) | gggscript |
 
 [See all commits ↗](https://github.com/magicuidesign/magicui/commits)
 

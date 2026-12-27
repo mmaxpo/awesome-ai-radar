@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 145.9k |
-| 🍴 **Forks** | 21.5k |
-| 🐞 **Open issues + PRs** | [79](https://github.com/garrytan/gstack/issues) |
+| ⭐ **Stars** | 146.0k |
+| 🍴 **Forks** | 21.6k |
+| 🐞 **Open issues + PRs** | [76](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 5% · Go Template 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-03-11 |
 | 📦 **Latest release** | [v1.115.0.0](https://github.com/garrytan/gstack/releases/tag/v1.115.0.0) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 349.8 MB |
+| 💾 **Size** | 349.0 MB |
 
 ## 📦 Recent releases
 
 ### [v1.115.0.0](https://github.com/garrytan/gstack/releases/tag/v1.115.0.0) — gstack v1.115.0.0
-<sub>2026-12-26 · today</sub>
+<sub>2026-12-26 · yesterday</sub>
 
 > **gstack 1.115.0.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.114.1.0](https://github.com/garrytan/gstack/releases/tag/v1.114.1.0) — gstack v1.114.1.0
-<sub>2026-12-24 · 2d ago</sub>
+<sub>2026-12-24 · 3d ago</sub>
 
 > **gstack 1.114.1.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.114.0.0](https://github.com/garrytan/gstack/releases/tag/v1.114.0.0) — gstack v1.114.0.0
-<sub>2026-12-23 · 2d ago</sub>
+<sub>2026-12-23 · 3d ago</sub>
 
 > **gstack 1.114.0.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.113.3.0](https://github.com/garrytan/gstack/releases/tag/v1.113.3.0) — gstack v1.113.3.0
-<sub>2026-12-22 · 3d ago</sub>
+<sub>2026-12-22 · 4d ago</sub>
 
 > **gstack v1.113.3.0**
 > **This is a partial fix.** gstack now refuses to land in several cases where a serious review finding was still open; more changes to these checks will follow.
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.113.1.0](https://github.com/garrytan/gstack/releases/tag/v1.113.1.0) — gstack v1.113.1.0
-<sub>2026-12-18 · 7d ago</sub>
+<sub>2026-12-18 · 8d ago</sub>
 
 > **gstack v1.113.1.0 (regression release)**
 > **Regression release:** `#5613: worked in v1.99.4.0: bin/gstack-settings-hook inline bun -e argv exceeded Windows 32KB CreateProcess limit, breaking ./setup hook registration` (verified: #5613 carries the regression label and commit 5f8995cc2232 references it; v1.99.4.0 (81fb9008351d) is an earlier stable release). Every version since the previous release ships with it.
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [Make gstack-team-init --help change nothing (#5895)](https://github.com/garrytan/gstack/commit/3f95fc538dbb572fb262ff79c76ce2d4a8afc40d) | garrytan |
-| 2026-12-26 | [Cut /design-html to one short page (#5856)](https://github.com/garrytan/gstack/commit/9de764319f264ebe90b9933de66a3e8966e00e59) | garrytan |
-| 2026-12-26 | [Build the offline diagram page with es-toolkit 1.54.0 (#5893)](https://github.com/garrytan/gstack/commit/afe4a152d03db8f8705c092d1eb7b9d302d58701) | garrytan |
-| 2026-12-26 | [Say in gstack-doctor when a Mac is locked or asleep (#5896)](https://github.com/garrytan/gstack/commit/3c973aef2055abb9e350e71cae02f93d177fd667) | garrytan |
-| 2026-12-26 | [Let a clone of only the stable branch upgrade itself (#5892)](https://github.com/garrytan/gstack/commit/b90e3aa9c523e8aef60310c1f966c16bf9194847) | garrytan |
-| 2026-12-26 | [The side panel shows you page text before it goes to Claude (#5891)](https://github.com/garrytan/gstack/commit/bbac75df8ca20f8bb4500d7c1814aeb13d4609a9) | garrytan |
-| 2026-12-26 | [README: add the test of the cheaper /review, and describe the side pa…](https://github.com/garrytan/gstack/commit/312177ea16933bbbcf845609bf0e0990e2e5f53a) | garrytan |
-| 2026-12-26 | [Shorter instruction files, here and in the projects gstack writes to …](https://github.com/garrytan/gstack/commit/9cf4c85066ace406a932e370042b5ed6d2719af0) | garrytan |
-| 2026-12-26 | [Track windows a page opens as tabs in headless mode (#5848) (#5888)](https://github.com/garrytan/gstack/commit/759ed4243758be37786b2d61ba9630a17188f624) | garrytan |
-| 2026-12-26 | [Fix two /review faults: a command that always failed, and findings dr…](https://github.com/garrytan/gstack/commit/48ef935e74ee9679feb4396aa1676bb3985bb063) | garrytan |
+| 2026-12-27 | [Look at the live site again ten minutes after going live (#5925)](https://github.com/garrytan/gstack/commit/e5d29ccd21d36e8a71e18755bb15015ebf4d8794) | garrytan |
+| 2026-12-27 | [Bring /plan-devex-review and /devex-review back (#5924)](https://github.com/garrytan/gstack/commit/34db7fa2473e1a5584b733b066e6e01972c12a36) | garrytan |
+| 2026-12-26 | [The push check recognizes a key split over commits, and a password in…](https://github.com/garrytan/gstack/commit/2479bc402c0965c7c783e20e2a1f306a17a7d007) | garrytan |
+| 2026-12-26 | [Landing a change after many review rounds takes seconds again (#5921)](https://github.com/garrytan/gstack/commit/99206181291fdc9029b9f89998cb4878b8daaffc) | garrytan |
+| 2026-12-26 | [Print the usage counts notice without a stray backslash (#5919)](https://github.com/garrytan/gstack/commit/4bd5047a3f525a3e19987ff280610b6c1d5bc7d7) | garrytan |
+| 2026-12-26 | [Install the tested release from the README's Claude Code and Codex co…](https://github.com/garrytan/gstack/commit/a4adc3c2d9e482af102608e6068821b7418b1869) | garrytan |
+| 2026-12-26 | [Count how gstack is used on new installs, and ask first in Europe (#5…](https://github.com/garrytan/gstack/commit/424d0b7aa29956efc55b86c0cc612a14c65adcf7) | garrytan |
+| 2026-12-26 | [Keep the preferences you give /plan-tune, and correct what several sk…](https://github.com/garrytan/gstack/commit/1c36de1ee1e91239490ce14fe6f938d16dbd899f) | garrytan |
+| 2026-12-26 | [Let DO_NOT_TRACK turn usage counts off, and show what gstack would se…](https://github.com/garrytan/gstack/commit/0a9cd85dd270defecb7d510a47b7c0b024500517) | garrytan |
+| 2026-12-26 | [Remove /plan-devex-review and /devex-review, and clean up dead links …](https://github.com/garrytan/gstack/commit/1192686f0989d6ea2a55bdc7b47c7329ceb26116) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

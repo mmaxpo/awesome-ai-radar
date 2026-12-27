@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 35.2k |
+| ⭐ **Stars** | 35.3k |
 | 🍴 **Forks** | 4.5k |
-| 🐞 **Open issues + PRs** | [950](https://github.com/davila7/claude-code-templates/issues) |
+| 🐞 **Open issues + PRs** | [969](https://github.com/davila7/claude-code-templates/issues) |
 | 💻 **Languages** | Python 38% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 356.7 MB |
+| 💾 **Size** | 357.3 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/c6aefc6bf6b91f0d0719ec07fddc8f9443566109) | github-actions[bot] |
+| 2026-12-26 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/92349f8774110457ef2d4b3fa985d4de4aa73407) | github-actions[bot] |
+| 2026-12-26 | [feat(skills): add family-tree-builder skill (#2336)](https://github.com/davila7/claude-code-templates/commit/987e48be26075318e26fcaac97f6dfd9db62e09b) | davila7 |
 | 2026-12-26 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/cb08c023d4c199525594e5953866ed242fe9a165) | github-actions[bot] |
 | 2026-12-25 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/1c7e268428bedd77ebac16662747a78780ea95f3) | github-actions[bot] |
 | 2026-12-24 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/2d26f609423074c07bcc5efa5c67e76a331f93de) | github-actions[bot] |
@@ -101,9 +104,6 @@
 | 2026-12-24 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/19aabd03dbfbd9f1e4f79ce58fd140dca7338dfa) | github-actions[bot] |
 | 2026-12-24 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/3f5570b1741196ba9bf8b82dc824a3097a6a7d70) | github-actions[bot] |
 | 2026-12-24 | [Add skill: analytics/gtm-setup (external) (#2262)](https://github.com/davila7/claude-code-templates/commit/e06edc5cd4ba070bf120563da0c0497ff49d65f6) | In-Motion-Marketing |
-| 2026-12-24 | [Add plugin: observability/traceroot-observability (external) (#2237)](https://github.com/davila7/claude-code-templates/commit/7f86995e7b9e886638469204adfe32ee2e9fdbb5) | TanZeyu |
-| 2026-12-24 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/edaf2cefa9898c8fba559b3edf0d7a0f7e080d73) | github-actions[bot] |
-| 2026-12-24 | [feat: add ArabyHost hosting and domain plugins (#2260)](https://github.com/davila7/claude-code-templates/commit/661e93e7a05676c85767d7be23002412c5d09497) | arabyhost |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

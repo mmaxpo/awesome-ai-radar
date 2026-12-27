@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 70.2k |
+| ⭐ **Stars** | 70.3k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [428](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [431](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 356.0 MB |
+| 💾 **Size** | 357.1 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 22d ago</sub>
+<sub>2026-12-04 · 23d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.3.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.3.0) — v0.3.0 — Street Level, On Your Phone, in Your Language
-<sub>2026-10-28 · 1mo ago</sub>
+<sub>2026-10-28 · 2mo ago</sub>
 
 > v0.3.0 brings God's Eye View down to the street, into your pocket and into three new languages. Open street-level photos from four providers without leaving the globe, use the app on a phone with a layout built for it, and read the interface in Spanish, Russian or Simplified Chinese. Short share links, a rebuilt voice assistant, your own map files, GNSS interference and aircraft emergencies, ten new camera packs and about thirty new bikeshare systems come with it.
 > **Street Level**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [Merge pull request #2691 from ZloyS/denis/named-places-right](https://github.com/bilawalsidhu/gods-eye-view/commit/f8feec1088fe86fca8c780962bcd380f05446b5e) | ZloyS |
-| 2026-12-26 | [docs: changelog number](https://github.com/bilawalsidhu/gods-eye-view/commit/6ed5e05a7587f555298fa4989a29074d3becc9e9) | ZloyS |
-| 2026-12-26 | [style(search): format the Nominatim provider](https://github.com/bilawalsidhu/gods-eye-view/commit/212241fe870b7269bf47b838946f08559fd683c9) | ZloyS |
-| 2026-12-26 | [fix(omnibar): a layer the line names stays first, with its workflow's…](https://github.com/bilawalsidhu/gods-eye-view/commit/ccb5a86898befa72f1819075478c49abbf8127f2) | ZloyS |
-| 2026-12-26 | [fix(search): a landmark in the city typed keeps its name, and a busin…](https://github.com/bilawalsidhu/gods-eye-view/commit/cd5e772267c73805eca758797e3d038e56b23dc6) | ZloyS |
-| 2026-12-26 | [docs: named places and workflow setup](https://github.com/bilawalsidhu/gods-eye-view/commit/fa791bdecb2daaebe8b37ebfea69fccdac224de4) | ZloyS |
-| 2026-12-26 | [fix(workflows): a name alone opens Setup, a view runs as its rectangl…](https://github.com/bilawalsidhu/gods-eye-view/commit/e1cfbae0e5cfe5fbdb7c4cf144143b6c3eebe1be) | ZloyS |
-| 2026-12-26 | [fix(search): a district and its city beat a business that borrows the…](https://github.com/bilawalsidhu/gods-eye-view/commit/3be303ef9655663779022e99af9476c04e6d1310) | ZloyS |
-| 2026-12-26 | [fix(data): straits kept as a sliver on the map use an approximate area](https://github.com/bilawalsidhu/gods-eye-view/commit/580fbb80012970523e88961d7bbff8f48ea10307) | ZloyS |
-| 2026-12-26 | [Merge pull request #2690 from ZloyS/denis/offline-edge-cases](https://github.com/bilawalsidhu/gods-eye-view/commit/dd93f7393a736d1ff1813be892fff1aed60b38d4) | ZloyS |
+| 2026-12-27 | [Merge pull request #2698 from bilawalsidhu/feat/host-extension-points](https://github.com/bilawalsidhu/gods-eye-view/commit/4c9cf33041d8b527704dae4c3121d8197c163740) | samehkhamis |
+| 2026-12-27 | [fix(extensibility): tighten boundary groups, capture gnss timestamp e…](https://github.com/bilawalsidhu/gods-eye-view/commit/8c8a5659613f405000f8779443e1e5dd4f3c10ab) | samehkhamis |
+| 2026-12-27 | [feat(extensibility): expose host extension points and subpath exports](https://github.com/bilawalsidhu/gods-eye-view/commit/f4f9d81920e2e17ddbab855f1aec5017fc7dae80) | samehkhamis |
+| 2026-12-27 | [Merge pull request #2697 from bilawalsidhu/test/idle-panels-stay-still](https://github.com/bilawalsidhu/gods-eye-view/commit/b299f61916e7b16c4467ee0c8d0f1668a5dbea46) | samehkhamis |
+| 2026-12-27 | [test(ui): the stub boot check leaves the page alone and fails if the …](https://github.com/bilawalsidhu/gods-eye-view/commit/6a179a633a369a40b06795c2677d145f47698d9f) | samehkhamis |
+| 2026-12-26 | [Merge pull request #2695 from bilawalsidhu/weather-frame-readiness](https://github.com/bilawalsidhu/gods-eye-view/commit/7e68da673238b220be35da3ac042ffbfe6b0bbee) | samehkhamis |
+| 2026-12-26 | [Merge remote-tracking branch 'origin/main' into weather-frame-readiness](https://github.com/bilawalsidhu/gods-eye-view/commit/2d02060ac6c4d89467336533919a20a8b8c12b8e) | samehkhamis |
+| 2026-12-26 | [Merge pull request #2696 from bilawalsidhu/fix/context-rail-layout-loop](https://github.com/bilawalsidhu/gods-eye-view/commit/c936091f93980678b05e7e7a2ee782ad86762ec9) | samehkhamis |
+| 2026-12-26 | [fix(ui): the right rail no longer lays itself out over and over while…](https://github.com/bilawalsidhu/gods-eye-view/commit/be6b0995f4a1391fe49790def248f111462253c1) | samehkhamis |
+| 2026-12-26 | [fix(weather): read the view again once it stops, and count only tiles…](https://github.com/bilawalsidhu/gods-eye-view/commit/f5c61372bfef170159cd7577d7937d9c493fe0f2) | samehkhamis |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

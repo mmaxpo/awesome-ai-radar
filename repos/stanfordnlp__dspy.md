@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-25 (yesterday) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1)
-<sub>2026-12-18 · 7d ago</sub>
+<sub>2026-12-18 · 8d ago</sub>
 
 > **DSPy 3.5.1**
 > DSPy 3.5.1 removes `orjson` as a direct dependency and raises the managed Deno runtime minimum to 2.9.9 for an upstream V8 security fix. It also repairs an upgrade-time disk-cache miss introduced by the JSON switch and includes interpreter, adapter, and optimizer fixes.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [refactor(dspy): Skip unused MIPROv2 trial bookkeeping (#11274)](https://github.com/stanfordnlp/dspy/commit/79269142cddf9759a44318f68a89c0717daddf3e) | isaacbmiller |
-| 2026-12-25 | [fix(dspy): Avoid deprecated prefix arguments in MultiChainComparison …](https://github.com/stanfordnlp/dspy/commit/b0ef40ea3b2d587935b02e2205d2f596f02c41eb) | isaacbmiller |
-| 2026-12-25 | [fix(dspy): Decode custom LM engines once after class dispatch (#11272)](https://github.com/stanfordnlp/dspy/commit/1995a15af23ee5b5babb71d964375bf9da91b866) | isaacbmiller |
-| 2026-12-25 | [fix(dspy): call wrapped async tools through acall in Flex sandboxes (…](https://github.com/stanfordnlp/dspy/commit/30a9023ee48ada75ba22f9f4c72ad6534a1c48dc) | isaacbmiller |
-| 2026-12-25 | [fix(dspy): preserve Flex LM-call budget after rejected reservations (…](https://github.com/stanfordnlp/dspy/commit/af872e9d761f7bc0ebdcbd1db8dbe2d03787df2c) | isaacbmiller |
-| 2026-12-25 | [refactor(dspy): share adapter contract tests and exercise native Chat…](https://github.com/stanfordnlp/dspy/commit/0efa7caff8f4150ef170ff7b97637cfabfbfed4b) | isaacbmiller |
-| 2026-12-25 | [refactor(dspy): build sandbox signatures once on the host (#11263)](https://github.com/stanfordnlp/dspy/commit/6e481e5bda23b9b2cfab830a18534b9aa75590ab) | isaacbmiller |
-| 2026-12-25 | [fix(dspy): Match chat compatibility overrides against the routed mode…](https://github.com/stanfordnlp/dspy/commit/1b61c8b6312b20ac0a5761ba00564a02be53b776) | isaacbmiller |
-| 2026-12-25 | [refactor(dspy): let adapters define streaming field boundaries (#11261)](https://github.com/stanfordnlp/dspy/commit/4d574bff3d84cabe23dfb2abc10adac9f371e018) | isaacbmiller |
-| 2026-12-25 | [fix(dspy): share JSON export for nested examples in Predict and Evalu…](https://github.com/stanfordnlp/dspy/commit/2197a19345bce2f46a6c855321912f61821b6d04) | isaacbmiller |
+| 2026-12-26 | [fix(dspy): refuse values the sub-LM can't read in RLM's llm_query (#1…](https://github.com/stanfordnlp/dspy/commit/d6efe94560c759487afc4c7f746f3cd9ad74e128) | michaelisaac-dev |
+| 2026-12-26 | [refactor(dspy): build the generative decision signature once (#11293)](https://github.com/stanfordnlp/dspy/commit/f289e13a2f478d77f690b9f02f2d67f8be7fb008) | isaacbmiller |
+| 2026-12-26 | [fix(dspy): prevent recursion errors after repeated signature edits (#…](https://github.com/stanfordnlp/dspy/commit/aa25b07241b89ac8bd30b65aa03633df7b3a6e64) | isaacbmiller |
+| 2026-12-26 | [refactor(dspy): build each RLM signature once (#11291)](https://github.com/stanfordnlp/dspy/commit/1f958097eb4f9e42731ec79ab4bb303cca13021a) | isaacbmiller |
+| 2026-12-26 | [docs: remove stale TwoStepAdapter scheduled removal (#11290)](https://github.com/stanfordnlp/dspy/commit/6dbed9cb6dc4ea8095f4cabe2c3f9723cd8aea82) | isaacbmiller |
+| 2026-12-26 | [fix(dspy): keep images, audio and files made in RLM and Flex code typ…](https://github.com/stanfordnlp/dspy/commit/4e96a9a2e73945ed365c25d26f35085f3d228977) | michaelisaac-dev |
+| 2026-12-26 | [refactor(dspy): Build GEPA's proposal signature once in prompt order …](https://github.com/stanfordnlp/dspy/commit/5e43dd8765142a5743df38121175fb4d392a5af2) | isaacbmiller |
+| 2026-12-26 | [chore(dspy): update the dspy version in uv.lock at each release (#11286)](https://github.com/stanfordnlp/dspy/commit/e4bbc45b26594ea068fe4aafb0a66ad19d9c4b35) | michaelisaac-dev |
+| 2026-12-26 | [fix(dspy): count LM calls made in worker threads in dspy.track_usage …](https://github.com/stanfordnlp/dspy/commit/fd3cfbc8ef9464fbc9216d143c2b4b0e8f5914e2) | michaelisaac-dev |
+| 2026-12-26 | [feat(dspy): add an execution_timeout option to dspy.PythonInterpreter…](https://github.com/stanfordnlp/dspy/commit/ecbde6d1ff183597a1e36b36b449bc682b868781) | michaelisaac-dev |
 
 [See all commits ↗](https://github.com/stanfordnlp/dspy/commits)
 

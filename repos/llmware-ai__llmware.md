@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 14.8k |
 | 🍴 **Forks** | 2.9k |
-| 🐞 **Open issues + PRs** | [104](https://github.com/llmware-ai/llmware/issues) |
+| 🐞 **Open issues + PRs** | [106](https://github.com/llmware-ai/llmware/issues) |
 | 💻 **Languages** | Python 53% · Jupyter Notebook 47% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `parsing` `retrieval-augmented-generation` `agents` `generative-ai-tools` `llamacpp` `llm` `small-specialized-models` `onnx` `openvino` |
-| 🕒 **Last activity** | 2026-12-25 (yesterday) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2023-09-29 |
 | 📦 **Latest release** | [v0.4.7](https://github.com/llmware-ai/llmware/releases/tag/v0.4.7) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1275.1 MB |
+| 💾 **Size** | 1275.2 MB |
 | 🌐 **Website** | https://llmware-ai.github.io/llmware/ |
 
 ## 📦 Recent releases
@@ -59,6 +59,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [Merge pull request #1332 from llmware-ai/update-models-122626](https://github.com/llmware-ai/llmware/commit/c05f09661e0790b1aabaaf3724bcec9f89d3ae5d) | doberst |
+| 2026-12-26 | [update model classes 122626](https://github.com/llmware-ai/llmware/commit/f1d950765ee3908759ea21b1692f2596626e2f95) | doberst |
 | 2026-12-25 | [Merge pull request #1329 from yushuosun/docs/restore-readme-solution-…](https://github.com/llmware-ai/llmware/commit/23efc454c5b09e836efa43ee0a273e60a42029b2) | doberst |
 | 2026-11-28 | [Fix README links to five runnable solutions](https://github.com/llmware-ai/llmware/commit/c63f19a42b087cb307141ae1a9fca39132eb85d1) | yushuosun |
 | 2026-10-01 | [Merge pull request #1319 from llmware-ai/update-100126-2](https://github.com/llmware-ai/llmware/commit/33b611adeb3378a474b69f12d303d1750babad41) | doberst |
@@ -67,8 +69,6 @@
 | 2026-10-01 | [Update __init__.py](https://github.com/llmware-ai/llmware/commit/9c4f5680d8abdfca126b1ac4040cb1c2ede92691) | doberst |
 | 2026-10-01 | [Merge pull request #1317 from llmware-ai/doberst-patch-1](https://github.com/llmware-ai/llmware/commit/2239cf36a6902bee185b0e29954130521d7a1c9e) | doberst |
 | 2026-10-01 | [Update setup.py](https://github.com/llmware-ai/llmware/commit/738b2ac5e47bf4ed4860e66205f5bdc49e127a87) | doberst |
-| 2026-10-01 | [Merge pull request #1316 from llmware-ai/update-100126-1](https://github.com/llmware-ai/llmware/commit/0b590b610628255f9bd32288bca4e0c532f4066a) | doberst |
-| 2026-10-01 | [add gguf vulkan amd example](https://github.com/llmware-ai/llmware/commit/57ec7249367cfc04c5ff004e373db44d9032e1e8) | doberst |
 
 [See all commits ↗](https://github.com/llmware-ai/llmware/commits)
 

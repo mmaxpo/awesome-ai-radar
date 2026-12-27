@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 329.3k |
-| 🍴 **Forks** | 48.0k |
-| 🐞 **Open issues + PRs** | [280](https://github.com/affaan-m/ECC/issues) |
+| ⭐ **Stars** | 330.0k |
+| 🍴 **Forks** | 48.1k |
+| 🐞 **Open issues + PRs** | [292](https://github.com/affaan-m/ECC/issues) |
 | 💻 **Languages** | JavaScript 76% · Python 11% · Rust 10% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm` `mcp` `productivity` |
-| 🕒 **Last activity** | 2026-12-23 (2d ago) |
+| 🕒 **Last activity** | 2026-12-23 (3d ago) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v2.2.3](https://github.com/affaan-m/ECC/releases/tag/v2.2.3) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.2.0](https://github.com/affaan-m/ECC/releases/tag/v2.2.0) — ECC 2.2.0: Guided Setup, Antigravity 2.0, and the Nasiko CLI Bridge
-<sub>2026-08-28 · 3mo ago</sub>
+<sub>2026-08-28 · 4mo ago</sub>
 
 > ECC 2.2 is here, led by one guided installer for Claude Code, Codex, and Kimi.
 > It also adds native Antigravity 2.0 support and an experimental, opt-in Nasiko

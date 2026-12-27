@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 63.8k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [909](https://github.com/penpot/penpot/issues) |
+| 🐞 **Open issues + PRs** | [913](https://github.com/penpot/penpot/issues) |
 | 💻 **Languages** | Clojure 80% · Rust 5% · TypeScript 5% · JavaScript 4% · SCSS 2% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2015-12-29 |
 | 📦 **Latest release** | [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0) — 2026-12-09 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 448.6 MB |
+| 💾 **Size** | 448.7 MB |
 | 🌐 **Website** | https://penpot.app |
 
 ## 📦 Recent releases
 
 ### [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0)
-<sub>2026-12-09 · 16d ago</sub>
+<sub>2026-12-09 · 17d ago</sub>
 
 > **:boom: Breaking changes & Deprecations**
 > **Make the legacy-db file data backend read-only**
@@ -78,6 +78,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [:zap: Estimate audit consumer lag from the visible frontier](https://github.com/penpot/penpot/commit/e5613dd5bbf72645c6eae7a45cc6e086578217f4) | niwinz |
+| 2026-12-26 | [:fire: Retire the legacy SSE import-binfile RPC](https://github.com/penpot/penpot/commit/f89dacc1d76ae2e5d0acbb1c7979caa891f24e14) | niwinz |
 | 2026-12-25 | [:sparkles: Separate editor saves from recovery and preserve file hist…](https://github.com/penpot/penpot/commit/7d269efb394d2a54f0b4c7faf637c87a1e2d1a45) | niwinz |
 | 2026-12-24 | [:sparkles: Accept duration values for audit consumer pauses](https://github.com/penpot/penpot/commit/7a27d5e1ab79636a59c01a9169dc4074d000a46a) | niwinz |
 | 2026-12-24 | [Merge pull request #13997 from penpot/alotor-component-improvements](https://github.com/penpot/penpot/commit/9546b1947221fbc2259ad275fce96cda15b48a51) | niwinz |
@@ -86,8 +88,6 @@
 | 2026-12-24 | [:zap: Leave the generated component tests out of the CI](https://github.com/penpot/penpot/commit/34a084a1cb10ab618e90e026b40a0424831dc435) | Alotor |
 | 2026-12-24 | [:fire: Drop the keyboard test of the components v2 info dialog](https://github.com/penpot/penpot/commit/522c131557d64d01ea7c37c04f37141bf768c7c6) | Alotor |
 | 2026-12-24 | [:bug: Let the component tests clean up a store never filled](https://github.com/penpot/penpot/commit/0fbeb9fd3f86902548b776f834badd8da9c68b95) | Alotor |
-| 2026-12-24 | [:recycle: Drop the exclamation mark from the new test helpers](https://github.com/penpot/penpot/commit/baf2823e66024e7f138f01b03ec2b62b387621d5) | Alotor |
-| 2026-12-24 | [:sparkles: Let migrated component overrides survive a rollback](https://github.com/penpot/penpot/commit/214582dc98c1505f51a927ba55d3676bbcf48f12) | Alotor |
 
 [See all commits ↗](https://github.com/penpot/penpot/commits)
 

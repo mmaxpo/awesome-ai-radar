@@ -20,84 +20,72 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 37.1k |
+| ⭐ **Stars** | 37.2k |
 | 🍴 **Forks** | 2.8k |
-| 🐞 **Open issues + PRs** | [1.0k](https://github.com/trycua/cua/issues) |
+| 🐞 **Open issues + PRs** | [1.1k](https://github.com/trycua/cua/issues) |
 | 💻 **Languages** | Rust 54% · TypeScript 17% · Python 14% · Swift 9% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `apple` `cua` `lume` `macos` `virtualization` `virtualization-framework` `swift` `ai-agent` `computer-use` `manus` `operator` `agent` `containerization` `windows` `windows-sandbox` `hacktoberfest` `computer-use-agent` `desktop-automation` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2025-01-31 |
-| 📦 **Latest release** | [lume-v0.11.6](https://github.com/trycua/cua/releases/tag/lume-v0.11.6) — 2026-12-26 |
+| 📦 **Latest release** | [cua-spacesd-v0.24.7](https://github.com/trycua/cua/releases/tag/cua-spacesd-v0.24.7) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 856.6 MB |
+| 💾 **Size** | 863.3 MB |
 | 🌐 **Website** | https://cua.ai |
 
 ## 📦 Recent releases
 
-### [lume-v0.11.6](https://github.com/trycua/cua/releases/tag/lume-v0.11.6) — lume: v0.11.6
-<sub>2026-12-26 · today</sub>
+### [cua-spacesd-v0.24.7](https://github.com/trycua/cua/releases/tag/cua-spacesd-v0.24.7) — cua-spacesd 0.24.7
+<sub>2026-12-27 · today</sub>
 
-> **Lume 0.11.6**
-> **Summary**
-> This release includes 1 user-facing change.
-> **Performance**
-> - use cached disk mode with fsync for macOS VMs. ([#10452](https://github.com/trycua/cua/pull/10452))
-> **Contributors**
-> …
+> cua-spacesd 0.24.7 release assets.
 
-### [cua-spaces-v0.45.14](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.45.14) — Cua Spaces v0.45.14
-<sub>2026-12-26 · today</sub>
+### [cua-spaces-v0.45.29](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.45.29) — Cua Spaces v0.45.29
+<sub>2026-12-27 · today</sub>
 
-> **Cua Spaces 0.45.14**
+> **Cua Spaces 0.45.29**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - bundle cua 0.35.7 in Cua Spaces. ([#10440](https://github.com/trycua/cua/pull/10440))
+> - bundle cua 0.35.14 in Cua Spaces. ([#10626](https://github.com/trycua/cua/pull/10626))
 > **Contributors**
 > …
 
-### [cua-sdk-v0.35.7](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.35.7) — cua SDK 0.35.7
-<sub>2026-12-26 · today</sub>
+### [cua-spaces-v0.45.28](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.45.28) — Cua Spaces v0.45.28
+<sub>2026-12-27 · today</sub>
 
-> cua SDK 0.35.7 release assets.
-
-### [cua-spaces-v0.45.13](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.45.13) — Cua Spaces v0.45.13
-<sub>2026-12-26 · today</sub>
-
-> **Cua Spaces 0.45.13**
-> **Summary**
-> This release includes 1 user-facing change.
-> **Performance**
-> - save the index once per delivery. ([#10353](https://github.com/trycua/cua/pull/10353)) Thanks @FredAmartey.
-> **Contributors**
-> …
-
-### [cua-spaces-v0.45.12](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.45.12) — Cua Spaces v0.45.12
-<sub>2026-12-26 · today</sub>
-
-> **Cua Spaces 0.45.12**
+> **Cua Spaces 0.45.28**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - bundle cua 0.35.6 in Cua Spaces. ([#10412](https://github.com/trycua/cua/pull/10412))
+> - use detected host OS in ask-first picker. ([#10630](https://github.com/trycua/cua/pull/10630))
 > **Contributors**
 > …
+
+### [cua-spacesd-v0.24.6](https://github.com/trycua/cua/releases/tag/cua-spacesd-v0.24.6) — cua-spacesd 0.24.6
+<sub>2026-12-27 · today</sub>
+
+> cua-spacesd 0.24.6 release assets.
+
+### [cua-sdk-v0.35.14](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.35.14) — cua SDK 0.35.14
+<sub>2026-12-27 · today</sub>
+
+> cua SDK 0.35.14 release assets.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [feat(cua-driver): turn native Wayland on by default on verified compo…](https://github.com/trycua/cua/commit/cbdcc288c7f1271974d7b0fa298921bb7baaef84) | injaneity |
-| 2026-12-26 | [chore(main): release cua-sdk 0.35.8 (#10472)](https://github.com/trycua/cua/commit/0b66ea17d3eed5700d521739a905ec21f169a295) | cua-release-bot[bot] |
-| 2026-12-26 | [chore(main): release cua-spaces 0.45.15 (#10473)](https://github.com/trycua/cua/commit/ff1dca85853628435a582818c7455732a6913f03) | cua-release-bot[bot] |
-| 2026-12-26 | [fix(cua-cluster): share scarcity-gated host memory pressure via cua-h…](https://github.com/trycua/cua/commit/ccd74011d84a044e9acea51bfd6feb9dfac723bf) | cua-agents[bot] |
-| 2026-12-26 | [fix(cua-driver): reuse macOS virtual display identities (#10469)](https://github.com/trycua/cua/commit/7305a6c4a019473b50259af7f5912647f8867067) | injaneity |
-| 2026-12-26 | [perf(cua-driver): make macOS watch startup non-blocking and cache/bou…](https://github.com/trycua/cua/commit/466794fa9a7a04f9769d2e35315dcbe876229eff) | cua-agents[bot] |
-| 2026-12-26 | [fix(cua-driver): click Wayland elements with the session's own pointe…](https://github.com/trycua/cua/commit/ac0cb2244670e788fcab8075aeedd7e4f32e96a6) | injaneity |
-| 2026-12-26 | [refactor(cua-driver): remove verify_state, run_steps target lookup an…](https://github.com/trycua/cua/commit/113dc74041fa548b734a12bc6fe9c88c92ed06cf) | injaneity |
-| 2026-12-26 | [fix(cua-driver): populate macOS SCShareableContent cache lazily on ca…](https://github.com/trycua/cua/commit/92a579c079465c02750675059ad6cbf9c6943ef0) | cua-agents[bot] |
-| 2026-12-26 | [perf(cua-driver): cache macOS SCShareableContent and gate SkyLight he…](https://github.com/trycua/cua/commit/67f9183081a18250f845bc7518f11199fb97b783) | cua-agents[bot] |
+| 2026-12-27 | [feat(cua-driver)!: reduce the binary to a clap CLI and daemon shell (…](https://github.com/trycua/cua/commit/116adc68e7d2311299e45740f2650f03cc4b0697) | injaneity |
+| 2026-12-27 | [fix(keyvault): avoid SUN_LEN staging overflow and surface reclaim ret…](https://github.com/trycua/cua/commit/a39c9f6cd0ee7c7f3958411af17eee2b5030f96e) | cua-agents[bot] |
+| 2026-12-27 | [chore(main): release cua-spacesd 0.24.8 (#10665)](https://github.com/trycua/cua/commit/3f96ce315762f7e47a43b8159cc581f8839606ea) | cua-release-bot[bot] |
+| 2026-12-27 | [fix(cua-spaces): avoid duplicate sample when starting resources loop …](https://github.com/trycua/cua/commit/dd596c5f2d8f69b18aa08516d2ce310a27dbe730) | cua-agents[bot] |
+| 2026-12-27 | [fix(cua-relay): settle machine joins under the machines lock (#10647)](https://github.com/trycua/cua/commit/54f83700fc0e8e8c7310160ea0585b3c6cd81239) | cua-agents[bot] |
+| 2026-12-27 | [fix(cua-volume): only a new acknowledgement makes writes wait for a m…](https://github.com/trycua/cua/commit/638e048b19b99186c0d95bd3aa6b12661a52871d) | cua-agents[bot] |
+| 2026-12-27 | [chore(main): release cua-spacesd 0.24.7 (#10655)](https://github.com/trycua/cua/commit/bacca039e5c963da7bdaaa1ab12f1a87cfdd1058) | cua-release-bot[bot] |
+| 2026-12-27 | [fix(spaces-web): wait for Settings tabs to settle before measuring la…](https://github.com/trycua/cua/commit/4ab49bfbcd69ddb6b4c3906c020da0fb919d8059) | cua-agents[bot] |
+| 2026-12-27 | [test(spaces-macos): make video surface grace-return tests determinist…](https://github.com/trycua/cua/commit/d68a21fb9c113b81e8cdb47a1da2ba8923ab6192) | cua-agents[bot] |
+| 2026-12-27 | [test(spaces-macos): make ListPushTests deterministic without sleeps (…](https://github.com/trycua/cua/commit/1677d523707d92e434216fb62cb37f1d2270fb0c) | cua-agents[bot] |
 
 [See all commits ↗](https://github.com/trycua/cua/commits)
 

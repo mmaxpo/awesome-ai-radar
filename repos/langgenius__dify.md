@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 163.7k |
+| ⭐ **Stars** | 163.8k |
 | 🍴 **Forks** | 26.0k |
-| 🐞 **Open issues + PRs** | [1.7k](https://github.com/langgenius/dify/issues) |
+| 🐞 **Open issues + PRs** | [1.8k](https://github.com/langgenius/dify/issues) |
 | 💻 **Languages** | Python 57% · TypeScript 40% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.21.1](https://github.com/langgenius/dify/releases/tag/1.21.1) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.21.1](https://github.com/langgenius/dify/releases/tag/1.21.1) — v1.21.1
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > **Dify 1.21.1 lets you build and test apps from Claude Code or Codex and choose what each connected MCP agent can access.** Point and Talk turns a spoken or typed request into edits on your workflow canvas. Studio opens faster, and long-running Celery workers get a fix for a Redis memory leak. If you run a rolling deployment, review the worker upgrade order before you start.
 > [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration & Deployment Changes](#user-content-configuration--deployment-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — v1.21.0
-<sub>2026-12-11 · 15d ago</sub>
+<sub>2026-12-11 · 16d ago</sub>
 
 > **Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.
 > [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [chore(dify-ui): release @langgenius/dify-ui 0.5.1 (#49624)](https://github.com/langgenius/dify/commit/7a81fbaba7b3b04d614dffb52c76acd551216add) | lyzno1 |
+| 2026-12-26 | [feat(dify-ui,dify-ui-docs,web): consolidate TextLink primitive into @…](https://github.com/langgenius/dify/commit/fbae1b0b9cabffb9e96fdf44116c36e3ec1be7e0) | lyzno1 |
+| 2026-12-26 | [test(api): construct AppSlot through the RateLimit initializer (#49550)](https://github.com/langgenius/dify/commit/85d663b363fb1197e08261872549cd51fdb52b78) | hossainzarif23 |
+| 2026-12-26 | [feat(web): integrate Dify native Agent Faces into AppIcon and IconPic…](https://github.com/langgenius/dify/commit/960a5d06444ebace911dd8b6132302f1bc0466de) | lyzno1 |
+| 2026-12-26 | [refactor(web): stop using notifyManager.schedule (#49615)](https://github.com/langgenius/dify/commit/4309d6e93e4b4b55e3871079c78428cc44cffe72) | lyzno1 |
+| 2026-12-26 | [test(api): verify workflow code node inputs with a typed executor (#4…](https://github.com/langgenius/dify/commit/111f59679717bbe5a573f5d5bf9e41b780eb1525) | ShousenZHANG |
 | 2026-12-26 | [feat(dify-ui,dify-ui-docs,web): add CSPProvider and wire runtime CSP …](https://github.com/langgenius/dify/commit/e7a3b7b91235e24366a96a626ffb5d72998fb747) | lyzno1 |
 | 2026-12-26 | [refactor(web): unify IconPickerTrigger affordance and migrate all cal…](https://github.com/langgenius/dify/commit/0d8941b0ea60a137e60384d936a7010c4fd94488) | lyzno1 |
 | 2026-12-26 | [ci(web): shard browser tests across 3 runners (#49608)](https://github.com/langgenius/dify/commit/6c17473eff776ce0f6cfbe4ea40b3fc61be973ec) | lyzno1 |
 | 2026-12-26 | [perf(web): speed up 12 slow unit specs (batch 3) (#49609)](https://github.com/langgenius/dify/commit/e9a28be857e880f0f2b2e97bc1fa0803d44e2da0) | lyzno1 |
-| 2026-12-26 | [perf(web): speed up slowest unit specs (batch 2) and migrate 8 pure s…](https://github.com/langgenius/dify/commit/40e4bec5fe6381d6dbd1f3871e48404c6810f9b0) | lyzno1 |
-| 2026-12-26 | [perf(web): skip non-JS V8 coverage parsing and redundant browser rese…](https://github.com/langgenius/dify/commit/5e5580a960042509049d7c8596a0be25a04ec6c0) | lyzno1 |
-| 2026-12-26 | [perf(web): remove unnecessary timer and suspense waits in slow browse…](https://github.com/langgenius/dify/commit/83d00dbec98c7e60f1555401fac21cfc6fdbb621) | lyzno1 |
-| 2026-12-26 | [perf(web): eliminate decorative grid DOM bloat and real timer waits i…](https://github.com/langgenius/dify/commit/0779abdac9c7658305f71cbddecc71f9990af6da) | lyzno1 |
-| 2026-12-26 | [perf(web): decouple workflow test providers from console service (#49…](https://github.com/langgenius/dify/commit/5be3ff4cff920e78d9408fecb30b2f8f545d6a7e) | lyzno1 |
-| 2026-12-26 | [perf(web): decouple shared utils and i18n hooks from console service …](https://github.com/langgenius/dify/commit/c9fd988bbbdd30a5d95d7ffd464287759afbcf05) | lyzno1 |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

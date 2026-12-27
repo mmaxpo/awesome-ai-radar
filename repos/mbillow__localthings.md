@@ -21,21 +21,21 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.2k |
-| 🍴 **Forks** | 232 |
-| 🐞 **Open issues + PRs** | [114](https://github.com/mbillow/localthings/issues) |
+| 🍴 **Forks** | 234 |
+| 🐞 **Open issues + PRs** | [118](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-06-30 |
 | 📦 **Latest release** | [v0.43.0](https://github.com/mbillow/localthings/releases/tag/v0.43.0) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 9.4 MB |
+| 💾 **Size** | 10.3 MB |
 
 ## 📦 Recent releases
 
 ### [v0.43.0](https://github.com/mbillow/localthings/releases/tag/v0.43.0)
-<sub>2026-12-23 · 3d ago</sub>
+<sub>2026-12-23 · 4d ago</sub>
 
 > **🚀 Highlights**
 > - **Safer diagnostics.** Downloads now redact Wi-Fi passwords, remote-management PINs and other credentials, including inside embedded JSON. See the upgrade notes. Thanks to @Supremumguru! (#1235, #1153, for #1117)
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.42.0](https://github.com/mbillow/localthings/releases/tag/v0.42.0)
-<sub>2026-12-17 · 9d ago</sub>
+<sub>2026-12-17 · 10d ago</sub>
 
 > **🚀 Highlights**
 > - **Family Hub fridges.** The `25K_REF_LCD_FHUB10.0` sets up over Owner-PSK, with an ephemeral source port and per-href reads. Thanks to @Supremumguru and @davewilliamson! (#900, #1081)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0)
-<sub>2026-12-06 · 19d ago</sub>
+<sub>2026-12-06 · 20d ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbar announcements.** `tts.speak`, `media_player.play_media` and announcements play on the soundbar, without the cloud. Samsung's chime always plays first, and clips stop at about 41 s. Thanks to @vmonkey! (#912)
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [Fix triaged issues: AC setpoint restored to a missing href, soundbar …](https://github.com/mbillow/localthings/commit/5a2a323ce95c2112be0d556446bd4f87dc0f0800) | mbillow |
-| 2026-12-25 | [Accept cycle label PRs without proof of each code](https://github.com/mbillow/localthings/commit/750dd936fa00b49858f43d645850fc383a041ed4) | mbillow |
-| 2026-12-25 | [docs: Say re-pairing restored one TV's key, not every appliance's](https://github.com/mbillow/localthings/commit/11286fb7897ee2e2ba8d52a6b75436350be838bb) | mbillow |
-| 2026-12-25 | [Fix Macedonian labels and add the strings it was missing](https://github.com/mbillow/localthings/commit/499c990b6bd65e6e8e7809d76001628ccdfe2490) | mbillow |
-| 2026-12-25 | [Add Macedonian translation (#1263)](https://github.com/mbillow/localthings/commit/4cf0515f8d5bace6522d08ad208667ea7e94ed0b) | Undergrounde |
-| 2026-12-25 | [Add Table_00 cycle labels for WW22N6850QX and DV22N6850HX (#1272)](https://github.com/mbillow/localthings/commit/07349b085c76e141db7f8503fe7bfc149d1094c5) | d01 |
-| 2026-12-25 | [docs(credential-acquisition): iOS re-onboard route for owned-but-keyl…](https://github.com/mbillow/localthings/commit/c9f741df7e5967966709e3308c588423a0fafc18) | brathjens |
-| 2026-12-25 | [Add TCP 8888 support for 2015 SHP/1.0 refrigerators (RF28HMELBSR) (#1…](https://github.com/mbillow/localthings/commit/5238b7e50b3915be9f73c183e6373c91714932f1) | wester911 |
-| 2026-12-25 | [Support sanitizingwash, addRinse and rinse-aid-empty alarm on dishwas…](https://github.com/mbillow/localthings/commit/5ea51a74d53c44127828ab021953c7d5dee682da) | wll1234 |
-| 2026-12-25 | [Check the remote's control permission for the TV actions (#1271)](https://github.com/mbillow/localthings/commit/e67d6a2d7f4a55b7206155e62b05ba5e0b4bf270) | Mitchx-Dev |
+| 2026-12-27 | [Add the Turkish strings merged since the translation branched](https://github.com/mbillow/localthings/commit/eba72276469239094bfa83e10f2c2be8225ff3f4) | mbillow |
+| 2026-12-27 | [Add Turkish translation (#1286)](https://github.com/mbillow/localthings/commit/c02e34f9fe6025c19be09cfa41a73f0102784fee) | must4f4topal |
+| 2026-12-27 | [Read a TV's network connection from networkinfo first (#1292)](https://github.com/mbillow/localthings/commit/e535841b8484709a05ce3d87cb60cc2aad6d86a7) | javiermatv |
+| 2026-12-27 | [Name two washer-dryer stages and the paused diagnosis (#1291)](https://github.com/mbillow/localthings/commit/0224cc88aea8ba98d63051c1d76d531b41ee419e) | javiermatv |
+| 2026-12-27 | [Don't show a system air conditioner's error number zero as an alarm (…](https://github.com/mbillow/localthings/commit/55053403f44d3d0d306541768d1a3cdc09fc3b2b) | javiermatv |
+| 2026-12-27 | [docs(credential-acquisition): Add three iPhone re-onboard results (#1…](https://github.com/mbillow/localthings/commit/a15b8bcd1e43cd264eb958082bb6bd460c6607bc) | damian-w |
+| 2026-12-27 | [Keep a dimmed light's level on a bare turn_on (#1282)](https://github.com/mbillow/localthings/commit/7ac327b1f0bd8bbab6705bf8d6a010168f064bf3) | KrishnDhola |
+| 2026-12-26 | [Shorten the stale wattage docstring](https://github.com/mbillow/localthings/commit/357658aec13deacab5e9e295e23337ce9ec65ce9) | mbillow |
+| 2026-12-26 | [Hide a stale wattage reading while a multi-split head is off (#1278)](https://github.com/mbillow/localthings/commit/2412834a3a2af64f7f8fb111e0a1fb7ae1d0890c) | javiermatv |
+| 2026-12-26 | [Add cycle labels for the DW80B7070AP dishwasher (#1277)](https://github.com/mbillow/localthings/commit/ba162e6e395ffbb6a2d87906df7a38061f636d9f) | javiermatv |
 
 [See all commits ↗](https://github.com/mbillow/localthings/commits)
 

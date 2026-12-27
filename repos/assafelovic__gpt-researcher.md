@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 31.3k |
+| ⭐ **Stars** | 31.4k |
 | 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [9](https://github.com/assafelovic/gpt-researcher/issues) |
+| 🐞 **Open issues + PRs** | [32](https://github.com/assafelovic/gpt-researcher/issues) |
 | 💻 **Languages** | Python 74% · TypeScript 18% · JavaScript 4% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `python` `agent` `automation` `research` `search` `webscraping` `llms` `deepresearch` `mcp` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2023-05-12 |
 | 📦 **Latest release** | [v3.9.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.9.0) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 58.9 MB |
+| 💾 **Size** | 59.0 MB |
 | 🌐 **Website** | https://gptr.dev |
 
 ## 📦 Recent releases
 
 ### [v3.9.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.9.0) — v3.9.0 - Security fixes and more reliable multi-agent reports
-<sub>2026-12-26 · today</sub>
+<sub>2026-12-26 · yesterday</sub>
 
 > **Security**
 > **Please upgrade if you run the web UI.** This release fixes two security problems.
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.8.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.1) — v3.8.1 - Performance and bug fixes
-<sub>2026-12-16 · 10d ago</sub>
+<sub>2026-12-16 · 11d ago</sub>
 
 > **What's Changed**
 > * ci: remove the dead AWS ECR build and Terraform deploy workflows by @assafelovic in https://github.com/assafelovic/gpt-researcher/pull/2276

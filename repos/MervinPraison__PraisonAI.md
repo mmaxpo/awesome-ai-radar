@@ -22,31 +22,31 @@
 |---|---|
 | ⭐ **Stars** | 10.6k |
 | 🍴 **Forks** | 1.8k |
-| 🐞 **Open issues + PRs** | [180](https://github.com/MervinPraison/PraisonAI/issues) |
-| 💻 **Languages** | Python 76% · TypeScript 15% · Rust 6% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [174](https://github.com/MervinPraison/PraisonAI/issues) |
+| 💻 **Languages** | Python 76% · TypeScript 16% · Rust 6% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `aiagents` `framework` `ai-agent-framework` `ai-agents` `multi-agent` `multi-agent-system` `multi-agents` `ai-agent-sdk` `ai-agents-sdk` `openclaw` `air-gapped` `llm` `on-premise` `private-ai` `python` `regulated-industries` `self-hosted` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2024-03-19 |
 | 📦 **Latest release** | [v4.12.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.12.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 167.6 MB |
+| 💾 **Size** | 172.0 MB |
 | 🌐 **Website** | https://praison.ai |
 
 ## 📦 Recent releases
 
 ### [v4.12.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.12.0) — PraisonAI v4.12.0
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > Release v4.12.0
 
 ### [v4.11.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.11.0) — PraisonAI v4.11.0
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > Release v4.11.0
 
 ### [v4.10.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.10.0) — PraisonAI v4.10.0
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > Release v4.10.0
 > Upgrade with `pip install -U praisonai`. Packages: praisonai 4.10.0, praisonaiagents 1.10.0, and 0.3.13 of the seven smaller packages.
@@ -57,12 +57,12 @@
 > …
 
 ### [v4.9.12](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.12) — PraisonAI v4.9.12
-<sub>2026-12-21 · 4d ago</sub>
+<sub>2026-12-21 · 5d ago</sub>
 
 > Release v4.9.12
 
 ### [v4.9.11](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.11) — PraisonAI v4.9.11
-<sub>2026-12-21 · 4d ago</sub>
+<sub>2026-12-21 · 5d ago</sub>
 
 > Release v4.9.11
 
@@ -70,16 +70,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [fix(ts): the n8n listener answers this machine, or callers with its t…](https://github.com/MervinPraison/PraisonAI/commit/389c7b9874818f0474454964b48e5e665d5da3c5) | Leebana |
-| 2026-12-26 | [feat(desktop): open the system terminal in the workspace folder (#8532)](https://github.com/MervinPraison/PraisonAI/commit/afaad05a73448b3d868b70932f309aeb45be669d) | praisonai-triage-agent[bot] |
-| 2026-12-26 | [fix: close gaps found while reviewing recent changes (#8545)](https://github.com/MervinPraison/PraisonAI/commit/3a2771828499750827b887ef16aafc3d35aa2d20) | Leebana |
-| 2026-12-26 | [test(ts): compile the samples of the documentation in a check (#8505)](https://github.com/MervinPraison/PraisonAI/commit/203126bb0ac6c4e95669f02bbc5adf674c515c9d) | Leebana |
-| 2026-12-26 | [docs: auto-update documentation parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/86f54e34fb7be656c29dd8665d0a2d8a8a6df179) | MervinPraison |
-| 2026-12-26 | [fix(ts): learn keeps a place for each user, agent and storePath (#8509)](https://github.com/MervinPraison/PraisonAI/commit/77cc3950e51ceed8d1957729f350d6c605060948) | Leebana |
-| 2026-12-26 | [docs: auto-update feature parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/20d380e4c137ec58c38f9ba9173c81e808c21c38) | MervinPraison |
-| 2026-12-26 | [feat(bot): apply channel debounce and ack settings and debounce Whats…](https://github.com/MervinPraison/PraisonAI/commit/bcedec15ceb430b89ea65b4abe17555675aa2dc7) | Leebana |
-| 2026-12-26 | [fix(ts): agents answer in React Native again, tried on an Android emu…](https://github.com/MervinPraison/PraisonAI/commit/7898eeb9c886ccb455bcfa3e26246bc0de0ba076) | Leebana |
-| 2026-12-26 | [fix(agents): report a failed model call as a failed background, subag…](https://github.com/MervinPraison/PraisonAI/commit/432bc59d561119e2a0e8c08812eeef1fe3db2340) | Leebana |
+| 2026-12-26 | [fix(yaml): one tool that cannot load no longer stops the whole agents…](https://github.com/MervinPraison/PraisonAI/commit/382ca41765894debf479869ab1deb88e1cb964b2) | Leebana |
+| 2026-12-26 | [docs: auto-update documentation parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/a6b963e357f50c94a1cb35f2c6558840e369cfd5) | MervinPraison |
+| 2026-12-26 | [fix(ui): a failed model call ends an AG-UI run with RUN_ERROR (#8597)](https://github.com/MervinPraison/PraisonAI/commit/c904f51f54f6fe9071902f35e19acdd9262ebb89) | Leebana |
+| 2026-12-26 | [fix(cli): show why a command stopped, and exit with 1 (#8596)](https://github.com/MervinPraison/PraisonAI/commit/7f62e2c47c75103116d5540c940ebadceaef9e83) | Leebana |
+| 2026-12-26 | [ci(claude): review pull requests from forks on a timer (#8584)](https://github.com/MervinPraison/PraisonAI/commit/1dc930b06367c86ed5bfd9130c529315239e7ee4) | Leebana |
+| 2026-12-26 | [docs: auto-update feature parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/72f6a094f3aff9a86c3bea9c4d71a2820c949181) | MervinPraison |
+| 2026-12-26 | [feat(yaml): list the command settings that a cli_backend in an agents…](https://github.com/MervinPraison/PraisonAI/commit/52ed7ad8f4ca45d7f25e8bcaa33b8fbb2b2bc437) | Leebana |
+| 2026-12-26 | [feat(agents): send a handoff child's approval request to the parent's…](https://github.com/MervinPraison/PraisonAI/commit/da255143787d13519185b714e9392fca4a3a652c) | Leebana |
+| 2026-12-26 | [docs: auto-update documentation parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/2a1fed08362aa679593a1bf64a46a85cd2675f6b) | MervinPraison |
+| 2026-12-26 | [fix(tools): one missing optional package no longer hides the other to…](https://github.com/MervinPraison/PraisonAI/commit/c921cd5f55a0bbf97f8290e94cc64f526f99d27c) | Leebana |
 
 [See all commits ↗](https://github.com/MervinPraison/PraisonAI/commits)
 

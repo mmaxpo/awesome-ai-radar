@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 9.6k |
 | 🍴 **Forks** | 1.0k |
-| 🐞 **Open issues + PRs** | [3](https://github.com/kyrolabs/awesome-langchain/issues) |
+| 🐞 **Open issues + PRs** | [2](https://github.com/kyrolabs/awesome-langchain/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | `ai` `awesome` `awesome-list` `langchain` `llm` |
-| 🕒 **Last activity** | 2026-12-23 (3d ago) |
+| 🕒 **Last activity** | 2026-12-26 (today) |
 | 📅 **Created** | 2023-02-28 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -40,6 +40,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [Add traceroot to Services (#704)](https://github.com/kyrolabs/awesome-langchain/commit/18d5507ecda5b1b49032155f34394ca154cba159) | TanZeyu |
 | 2026-12-23 | [Trim class names from ClickHouse Loom description](https://github.com/kyrolabs/awesome-langchain/commit/227b5a27abe1e49ebfa75d5488c16dadb573fe2a) | zlareb1 |
 | 2026-12-23 | [Add ClickHouse Loom to Tools > Services](https://github.com/kyrolabs/awesome-langchain/commit/6d0406feeacdbb59578ec29dea623c8f9090b21d) | zlareb1 |
 | 2026-12-03 | [Merge pull request #628 from QThans/add-sourceweft](https://github.com/kyrolabs/awesome-langchain/commit/9dc6262906b684f3c94c39e2d43e8d903fcc4fba) | botbocks |
@@ -49,7 +50,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-03 | [Update README.md](https://github.com/kyrolabs/awesome-langchain/commit/ac335a7d065337ffc0d08b7f5c49ee1eb4c5ecac) | alphasecio |
 | 2026-12-02 | [Add LangChain Examples to Templates](https://github.com/kyrolabs/awesome-langchain/commit/4f5dd4c8b778476440625dd0cc2ed01cbf5b954e) | alphasecio |
 | 2026-12-01 | [Add Content Studio (langchain-ai/design-agent) to Agents](https://github.com/kyrolabs/awesome-langchain/commit/711f6e26ca43f5dbf2fc2d640f49ed72e8f18f1f) | amal-irgashev |
-| 2026-11-14 | [Add SourceWeft to Knowledge Management](https://github.com/kyrolabs/awesome-langchain/commit/0788b0fd15766c0f560adee59bab6a05fe4f2369) | QThans |
 
 [See all commits ↗](https://github.com/kyrolabs/awesome-langchain/commits)
 

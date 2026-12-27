@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 37.6k |
+| ⭐ **Stars** | 38.0k |
 | 🍴 **Forks** | 2.9k |
-| 🐞 **Open issues + PRs** | [743](https://github.com/meta/astryx/issues) |
+| 🐞 **Open issues + PRs** | [737](https://github.com/meta/astryx/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 25% · Objective-C++ 3% · Kotlin 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-01-09 |
 | 📦 **Latest release** | [v0.7.36](https://github.com/meta/astryx/releases/tag/v0.7.36) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1448.1 MB |
+| 💾 **Size** | 1445.6 MB |
 | 🌐 **Website** | http://astryx.atmeta.com |
 
 ## 📦 Recent releases
 
 ### [v0.7.36](https://github.com/meta/astryx/releases/tag/v0.7.36)
-<sub>2026-12-25 · today</sub>
+<sub>2026-12-25 · yesterday</sub>
 
 > **Astryx v0.7.36**
 > Upgrade every Astryx package your app uses to `0.7.36`, then run:
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.7.35](https://github.com/meta/astryx/releases/tag/v0.7.35)
-<sub>2026-12-24 · yesterday</sub>
+<sub>2026-12-24 · 2d ago</sub>
 
 > **Astryx v0.7.35**
 > Upgrade every Astryx package your app uses to `0.7.35`, then run:
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.7.34](https://github.com/meta/astryx/releases/tag/v0.7.34)
-<sub>2026-12-23 · 2d ago</sub>
+<sub>2026-12-23 · 3d ago</sub>
 
 > **Astryx v0.7.34**
 > Upgrade every Astryx package your app uses to `0.7.34`, then run:
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.7.33](https://github.com/meta/astryx/releases/tag/v0.7.33)
-<sub>2026-12-22 · 3d ago</sub>
+<sub>2026-12-22 · 4d ago</sub>
 
 > Upgrade every Astryx package your app uses to `0.7.33`, then run:
 > ```bash
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.7.32](https://github.com/meta/astryx/releases/tag/v0.7.32)
-<sub>2026-12-21 · 4d ago</sub>
+<sub>2026-12-21 · 5d ago</sub>
 
 > **Astryx v0.7.32**
 > Upgrade every Astryx package your app uses to `0.7.32`, then run:
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [test(richtext): ordinary text's direct export is checked by the work …](https://github.com/meta/astryx/commit/678d2cbd43db182d9f7c16eee408276dbf70b493) | cixzhang |
-| 2026-12-26 | [fix(cli): expose built theme variants in component docs (#5103)](https://github.com/meta/astryx/commit/8aef579911e7cc19529ecc8e814404a83f03d765) | jiunshinn |
-| 2026-12-26 | [fix(Avatar): initials follow the rendered box (#6631)](https://github.com/meta/astryx/commit/d8350f66ba78a585a6e7f97c518dd88c0970e17f) | HelloOjasMutreja |
-| 2026-12-26 | [feat(Selector): defer touch-sheet search focus (#11987)](https://github.com/meta/astryx/commit/244b9ed9e23cb1002e7fe96d35023f236acc1fc0) | korkt-kim |
-| 2026-12-26 | [feat(lightbox): host arbitrary React content items (#3937)](https://github.com/meta/astryx/commit/8a5c9b8dceecf0659920b6cfdee8b0ba33ea507e) | jiunshinn |
-| 2026-12-26 | [docs(specs): a component record decides its props, structure and plat…](https://github.com/meta/astryx/commit/91331cd57f26fbdcda29b60b85ed523ae18c1ccc) | cixzhang |
-| 2026-12-26 | [feat(Table): rows virtualization windows rows of different heights (#…](https://github.com/meta/astryx/commit/d4d5939025169db213d713f5607bce94cfa06494) | cixzhang |
-| 2026-12-25 | [feat(Section,StackItem): Section isScrollable and StackItem minWidth …](https://github.com/meta/astryx/commit/e33d17984674e438a08075ba602489f3dc0e50c3) | AKnassa |
-| 2026-12-25 | [fix(cli): upgrade --json reports skipped integration codemods (#15635)](https://github.com/meta/astryx/commit/954143c884f34b30d3c6cbd9334d11b6d336d1cf) | cixzhang |
-| 2026-12-25 | [chore(review): pnpm review:pre runs the comment-provenance baseline c…](https://github.com/meta/astryx/commit/154ce522bc44aa84461694dcf1444b43aae0d6bd) | cixzhang |
+| 2026-12-27 | [chore(react-native lab): web prop types snapshot: Lightbox's media, w…](https://github.com/meta/astryx/commit/875e7efbb96570939f38d0bea7045b8b1c7ac73e) | cixzhang |
+| 2026-12-27 | [docs(specs): Slider, Tooltip, Selector and useScrollableArea list the…](https://github.com/meta/astryx/commit/ee049cfd2b2846ce46bf9e89be9e9b0d0337e2c7) | cixzhang |
+| 2026-12-27 | [fix(Table): a pinned column draws its column divider, so scrolled cel…](https://github.com/meta/astryx/commit/ddd22dcaa45acadccabd36626b2ae8b3c77365f9) | cixzhang |
+| 2026-12-27 | [feat(Table): scrollContainer ('table' or 'page') sets where the rows …](https://github.com/meta/astryx/commit/4b448dfac8d11c6d63106f70193194f2e4032494) | cixzhang |
+| 2026-12-26 | [test(a11y): a browser spec's assertion waits 15 s, and a failing one …](https://github.com/meta/astryx/commit/67e82d7950c4ccc2f2b4245e3ae7760331dd2816) | cixzhang |
+| 2026-12-26 | [ci: a hung ci.yml checkout is cut after two minutes (one in a short j…](https://github.com/meta/astryx/commit/b3e0b18a18182542c6fd3a1793479a757717f6ec) | cixzhang |
+| 2026-12-26 | [docs(AST-050): the way back from a font fallback names --package when…](https://github.com/meta/astryx/commit/20d29dc953b7054dc2b0bbb5aed3f22bccb20f07) | cixzhang |
+| 2026-12-26 | [docs(Typeahead): onChangeQuery lists a clear that empties the text; t…](https://github.com/meta/astryx/commit/3d150c6e6aa0d2b1cdf84c63d0f018ea58153600) | cixzhang |
+| 2026-12-26 | [feat(Typeahead): let an app start and change the typed query (#11526)](https://github.com/meta/astryx/commit/08b9ef26c1f13626f3936530b0f3b93d11cd5c27) | mvanhorn |
+| 2026-12-26 | [fix(Button): keep the browser's Shift-click action on a busy-only lin…](https://github.com/meta/astryx/commit/729353d67668067db10a07045599112e1b6d2ced) | cixzhang |
 
 [See all commits ↗](https://github.com/meta/astryx/commits)
 

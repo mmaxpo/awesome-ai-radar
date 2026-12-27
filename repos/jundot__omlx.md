@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 26.3k |
+| ⭐ **Stars** | 26.4k |
 | 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [748](https://github.com/jundot/omlx/issues) |
+| 🐞 **Open issues + PRs** | [668](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 83% · Swift 7% · HTML 4% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.9](https://github.com/jundot/omlx/releases/tag/v0.8.9) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 109.9 MB |
+| 💾 **Size** | 112.1 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.9](https://github.com/jundot/omlx/releases/tag/v0.8.9) — 0.8.9
-<sub>2026-12-23 · 3d ago</sub>
+<sub>2026-12-23 · 4d ago</sub>
 
 > **oMLX 0.8.9**
 > oMLX 0.8.9 brings Prefill Accelerator V2, which makes prefill 1.9x faster with the same 10 GB GPU. Muse Glimmer and Qwen4 decode faster, most of all with several requests at once, and long sessions need less memory.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.8](https://github.com/jundot/omlx/releases/tag/v0.8.8) — 0.8.8
-<sub>2026-12-21 · 4d ago</sub>
+<sub>2026-12-21 · 5d ago</sub>
 
 > **oMLX 0.8.8**
 > oMLX 0.8.8 is a short follow-up to 0.8.7. It makes Mistral 5 NemoChonk and Muse Glimmer faster and more stable, cuts NemoChonk Flash memory by 30 GB, and lets one loaded model switch LoRA adapters per request.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7) — 0.8.7
-<sub>2026-12-18 · 7d ago</sub>
+<sub>2026-12-18 · 8d ago</sub>
 
 > > **Hotfix release:** Fixes NemoChonk using too much memory on long prompts in hot cache only mode (#6605), and maps its `reasoning_effort` to the levels the model knows (#6607). The rest of the notes are the same as 0.8.6.
 > **oMLX 0.8.7**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.6](https://github.com/jundot/omlx/releases/tag/v0.8.6) — 0.8.6
-<sub>2026-12-18 · 7d ago</sub>
+<sub>2026-12-18 · 8d ago</sub>
 
 > > **A hotfix, [oMLX 0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7), is out.** It fixes NemoChonk using too much memory on long prompts in hot cache only mode (#6605). The download links below get 0.8.7.
 > **oMLX 0.8.6**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.6rc2](https://github.com/jundot/omlx/releases/tag/v0.8.6rc2) — 0.8.6rc2
-<sub>2026-12-13 · 12d ago</sub>
+<sub>2026-12-13 · 14d ago</sub>
 
 > **oMLX 0.8.6rc2**
 > > This is a release candidate. If you need a stable release, please use [oMLX 0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5).
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [fix(dflash): keep other requests' prefill out of the verify cost (#7021)](https://github.com/jundot/omlx/commit/396847114fd1b39a91ce0d2ccf8a07c5283b6a6a) | nick-delirium |
-| 2026-12-26 | [perf(deepseek_v41): speed up prefill and drafted decode (#7063)](https://github.com/jundot/omlx/commit/b31eefa8e7eae9f6ad2e7449070f4f7b1b806b5a) | jundot |
-| 2026-12-26 | [perf(muse-glimmer): draft a tree and speed up several requests at onc…](https://github.com/jundot/omlx/commit/f16d82bd68e1a7ebe0e81f420b22d2c1fc677c84) | jundot |
-| 2026-12-26 | [perf(qwen4): speed up long context and a single request (#7061)](https://github.com/jundot/omlx/commit/87e2ae2f3fb8078d8c044bfc5f9368e6ac84d046) | jundot |
-| 2026-12-26 | [perf(qwen4): speed up several requests at once, most on M2 (#6956)](https://github.com/jundot/omlx/commit/2ee9be3a566fa9cdcacc961bb35ba8804640fe3e) | jundot |
-| 2026-12-26 | [perf(scheduler): join waiting requests sooner and stall running ones …](https://github.com/jundot/omlx/commit/2ebfaab8d9697f07170ec1bb68a855dea755f4cc) | jundot |
-| 2026-12-23 | [fix(cuda-helper): pin tokenizers below 1.0 and release 0.1.12 (#6954)](https://github.com/jundot/omlx/commit/dca25f1d6b5a893ea03c25af6f0dd971508b0a38) | jundot |
-| 2026-12-23 | [fix(cluster): name the Mac that has no SSH host key when pairing fails](https://github.com/jundot/omlx/commit/257ec9940d2de38df2386bca353d9fca11b049e7) | jundot |
-| 2026-12-23 | [formula: bump to 0.8.9](https://github.com/jundot/omlx/commit/77e1ba9d6ab69de43ea56142cad7c37ae4f59f23) | github-actions[bot] |
-| 2026-12-23 | [chore: bump version to 0.8.9](https://github.com/jundot/omlx/commit/7053ba8ec993290e17856c317e184a20a4a016f7) | jundot |
+| 2026-12-27 | [perf(mistral_large5): concentrate Nano expert slots in early layers (…](https://github.com/jundot/omlx/commit/a02638fda6dec3c1f67cf89201887f4e97225f7c) | iggerask |
+| 2026-12-27 | [perf(mistral_large5): share offloaded Nano expert reads across prefil…](https://github.com/jundot/omlx/commit/5b19c5ab866de5383888a68d5dcf3df9ae685b13) | iggerask |
+| 2026-12-27 | [feat(mistral_large5): support Lightning MTP with offloaded Nano exper…](https://github.com/jundot/omlx/commit/7009d0018e89a76aedcf4347a46c0671c15301fa) | iggerask |
+| 2026-12-27 | [perf(mistral_large5): overlap Nano expert reads with attention during…](https://github.com/jundot/omlx/commit/cbb64dc022e7e3ad93db726023e695c47554aa6d) | iggerask |
+| 2026-12-27 | [perf(mistral_large5): A8 prefill for dense projections and routed w1 …](https://github.com/jundot/omlx/commit/a20a439454c8977cf3650c18351882d878b82548) | DT-HJ |
+| 2026-12-27 | [perf(mistral_large5): verify verbatim-copy drafts in windows of up to…](https://github.com/jundot/omlx/commit/32fc62807323fefb16e75653a7fbcd2410f8a2e5) | arfung |
+| 2026-12-27 | [perf(mistral_large5): hand each layer of a decode step to the GPU as …](https://github.com/jundot/omlx/commit/3e5ec08dc14bf061785f0bbb7efd0590dfe47303) | arfung |
+| 2026-12-27 | [fix(mistral_large5): stream the reasoning text without an added newli…](https://github.com/jundot/omlx/commit/868081d0f8788b67da2c8900654d013e9be472b7) | arfung |
+| 2026-12-27 | [perf(mistral_large5): prefill in 8192-token chunks on tensor units (#…](https://github.com/jundot/omlx/commit/78f627332dfaa492dc33e56c356f15f7ea99b49b) | arfung |
+| 2026-12-27 | [perf(mistral_large5): hand each layer of a prefill chunk to the GPU a…](https://github.com/jundot/omlx/commit/1b82866a0ecc53a6e4dd582b57b69380251edb9c) | arfung |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

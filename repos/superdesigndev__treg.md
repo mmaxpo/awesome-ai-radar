@@ -22,41 +22,41 @@
 |---|---|
 | ⭐ **Stars** | 11.3k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [697](https://github.com/superdesigndev/treg/issues) |
+| 🐞 **Open issues + PRs** | [708](https://github.com/superdesigndev/treg/issues) |
 | 💻 **Languages** | Python 84% · HTML 5% · JavaScript 3% · Go 2% · Vue 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `dsh-plugin` `agents` `api-keys` `cli` `credentials` `developer-tools` `mcp` `proxy` `python` `registry` `secrets` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v1.4.0](https://github.com/superdesigndev/treg/releases/tag/v1.4.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 172.7 MB |
+| 💾 **Size** | 172.0 MB |
 | 🌐 **Website** | https://treg.to |
 
 ## 📦 Recent releases
 
 ### [v1.4.0](https://github.com/superdesigndev/treg/releases/tag/v1.4.0) — treg 1.4.0
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > _No notes._
 
 ### [v1.3.3](https://github.com/superdesigndev/treg/releases/tag/v1.3.3) — treg 1.3.3
-<sub>2026-12-21 · 5d ago</sub>
+<sub>2026-12-21 · 6d ago</sub>
 
 > _No notes._
 
 ### [v1.3.1](https://github.com/superdesigndev/treg/releases/tag/v1.3.1) — treg 1.3.1
-<sub>2026-12-19 · 7d ago</sub>
+<sub>2026-12-19 · 8d ago</sub>
 
 > _No notes._
 
 ### [v1.3.0](https://github.com/superdesigndev/treg/releases/tag/v1.3.0) — treg 1.3.0
-<sub>2026-12-17 · 8d ago</sub>
+<sub>2026-12-17 · 9d ago</sub>
 
 > _No notes._
 
 ### [v1.2.0](https://github.com/superdesigndev/treg/releases/tag/v1.2.0) — treg 1.2.0
-<sub>2026-12-16 · 10d ago</sub>
+<sub>2026-12-16 · 11d ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [Merge pull request #3109 from superdesigndev/fix/apollo-unmatched-charge](https://github.com/superdesigndev/treg/commit/413d7c3fc80df0002818c91011b520984ae5324d) | WorksOnMyVM |
-| 2026-12-26 | [Merge pull request #3142 from superdesigndev/feat/catalog-usage-bands](https://github.com/superdesigndev/treg/commit/bcddccb23db7c4e46c5b26a16929ab42e59d1661) | stonexer |
-| 2026-12-26 | [Merge pull request #3081 from superdesigndev/feat/callrecord-partitio…](https://github.com/superdesigndev/treg/commit/cfac2595c926fbec3e3d9949279f3471283c723c) | WorksOnMyVM |
-| 2026-12-26 | [test(catalog): expect banded counts in catalog_get and the API snapshot](https://github.com/superdesigndev/treg/commit/afb235a63b791d07afcfc8298eb586b160b49143) | stonexer |
-| 2026-12-26 | [docs(dashboard): the shelf orders by usage_rank](https://github.com/superdesigndev/treg/commit/b3b60fabfcbf7ecbe3598f4b256e5ec2cd2f2945) | stonexer |
-| 2026-12-26 | [feat(catalog): publish call counts as bands and a usage rank](https://github.com/superdesigndev/treg/commit/b2ac110ad70ba00e2e19d78715f3d5cf44d87b67) | stonexer |
-| 2026-12-26 | [Merge pull request #3141 from superdesigndev/perf/parse-once](https://github.com/superdesigndev/treg/commit/36c9155b4d5453123c19666b44f278294a4d3b2d) | stonexer |
-| 2026-12-26 | [perf(boot): parse the catalog once while the server starts](https://github.com/superdesigndev/treg/commit/ba687313eed7b8632010252b67a2adefb42e2844) | stonexer |
-| 2026-12-26 | [perf(tests): do not read a local .env while building settings](https://github.com/superdesigndev/treg/commit/f99bbd206432efa0b99f670f10222303e0712c3c) | stonexer |
-| 2026-12-26 | [perf(catalog): parse fx.yaml once in the catalog validator](https://github.com/superdesigndev/treg/commit/d2057e445dca8d5cfcddb5ab4afe954f50b739e7) | stonexer |
+| 2026-12-27 | [Merge pull request #3168 from superdesigndev/fix/daily-spend-counter-…](https://github.com/superdesigndev/treg/commit/c16e29745f3c35a0994c8cbb723ce1a0ac37d36b) | unclecode |
+| 2026-12-27 | [fix(money): replace a daily counter day that has not come yet](https://github.com/superdesigndev/treg/commit/17e84fb48a60cdc59ad19d65b240eb7cd7de312a) | unclecode |
+| 2026-12-27 | [fix(money): keep the daily spend counter on the new day at midnight](https://github.com/superdesigndev/treg/commit/4ec0b607d975579d4e91b7e984de225cf0cc22a3) | unclecode |
+| 2026-12-27 | [Merge pull request #3158 from superdesigndev/perf/mcp-tools-list-once](https://github.com/superdesigndev/treg/commit/c399eaf2ed5a2c2b840ed22636d10dbd84a03805) | unclecode |
+| 2026-12-27 | [Merge pull request #3157 from superdesigndev/perf/share-search-judge-…](https://github.com/superdesigndev/treg/commit/cfebe05490ef53e22eef6ecf349ed1e3f28e33c6) | unclecode |
+| 2026-12-27 | [Merge pull request #3161 from superdesigndev/tim/drop-referral-offer](https://github.com/superdesigndev/treg/commit/24381147c971eb5f38a08dfa4306920a76c27e77) | stonexer |
+| 2026-12-27 | [feat(referrals): stop offering the referral link when a team is out o…](https://github.com/superdesigndev/treg/commit/25db54e8f2dd5ac152d58912c7a9599e4703dd0d) | stonexer |
+| 2026-12-27 | [Merge pull request #3159 from superdesigndev/feat/routed-page-columns](https://github.com/superdesigndev/treg/commit/0861bc6a221fd15064c54e184f8fc344b2043502) | stonexer |
+| 2026-12-27 | [refactor(catalog): show only id and price for the providers of a rout…](https://github.com/superdesigndev/treg/commit/2e2b5a56de450ae648ca086658ae880fff813751) | stonexer |
+| 2026-12-27 | [Merge pull request #2744 from mmierzwa/catalog/theswarm](https://github.com/superdesigndev/treg/commit/42abc4f5c1af52a22cf817b8a9809a0e774c70c2) | JayZeeDesign |
 
 [See all commits ↗](https://github.com/superdesigndev/treg/commits)
 

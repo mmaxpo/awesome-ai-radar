@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 16.4k |
 | 🍴 **Forks** | 3.7k |
-| 🐞 **Open issues + PRs** | [106](https://github.com/wkentaro/labelme/issues) |
+| 🐞 **Open issues + PRs** | [107](https://github.com/wkentaro/labelme/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `image-annotation` `python` `computer-vision` `annotations` `deep-learning` `semantic-segmentation` `instance-segmentation` `video-annotation` `classification` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2016-05-09 |
 | 📦 **Latest release** | [v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 71.6 MB |
+| 💾 **Size** | 71.7 MB |
 | 🌐 **Website** | https://labelme.io |
 
 ## 📦 Recent releases
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-26 | [Merge pull request #3263 from wkentaro/test/disconnect-dialog-watchdog](https://github.com/wkentaro/labelme/commit/b711ab09bb938d9d1d1d879419e22ec7fee36ab5) | wkentaro |
+| 2026-12-26 | [Merge pull request #3262 from wkentaro/perf/parse-default-config-once](https://github.com/wkentaro/labelme/commit/dcc694a0343753cb2fa21a7effb83b860dd5209c) | wkentaro |
+| 2026-12-26 | [test: stop the dialog watchdog from hanging the suite](https://github.com/wkentaro/labelme/commit/535e5ce4547ed1712c6b824f3f5b4b966d7d7b97) | wkentaro |
+| 2026-12-26 | [perf(config): parse the default config once per process](https://github.com/wkentaro/labelme/commit/87194db60e6b464b82efcff3601818ffdf563c50) | wkentaro |
 | 2026-12-23 | [Merge pull request #3260 from wkentaro/docs/release-notes-7-12-0](https://github.com/wkentaro/labelme/commit/b952bbfbc440bb7aa17efe882736f4a0e9f8906d) | wkentaro |
 | 2026-12-23 | [Merge pull request #3256 from wkentaro/fix/save-noop-held-move](https://github.com/wkentaro/labelme/commit/04e26cf70ebc9d5496ebb2afe0cb3f24271b82f9) | wkentaro |
 | 2026-12-23 | [Merge pull request #3259 from wkentaro/fix/sparse-complex-tiff](https://github.com/wkentaro/labelme/commit/b683080965e523198932992b6ff9296418f15cd6) | wkentaro |
 | 2026-12-23 | [Merge pull request #3257 from wkentaro/fix/paste-without-image](https://github.com/wkentaro/labelme/commit/edbb06eeada62e772058098624c8e45639305d1d) | wkentaro |
 | 2026-12-23 | [Merge pull request #3258 from wkentaro/fix/damaged-png-message](https://github.com/wkentaro/labelme/commit/93347cc6f493d4b7acb51dc325fea6d124682a7c) | wkentaro |
 | 2026-12-23 | [docs(changelog): say when the other samples set the display range](https://github.com/wkentaro/labelme/commit/c39a0ee95729f8155784880209ba2eebd1819eab) | wkentaro |
-| 2026-12-23 | [docs(changelog): limit the mid-move exception to a moved Shape](https://github.com/wkentaro/labelme/commit/4ff7f6c7f613b61b03d35073782bb8b2ff808639) | wkentaro |
-| 2026-12-23 | [fix(app): skip the Pillow reason when an Image's size is unknown](https://github.com/wkentaro/labelme/commit/884a18d7438295a57c3ee2b208efa6a7b7957ff9) | wkentaro |
-| 2026-12-23 | [test(e2e): show that an Image of unknown size is decoded](https://github.com/wkentaro/labelme/commit/78c2df531f4b53ed0b1398cdbfcb921a20af8381) | wkentaro |
-| 2026-12-23 | [docs(changelog): note that Paste turns off with no Image open](https://github.com/wkentaro/labelme/commit/621184e397eafde7433726dbeb86ab2de0c99c12) | wkentaro |
 
 [See all commits ↗](https://github.com/wkentaro/labelme/commits)
 

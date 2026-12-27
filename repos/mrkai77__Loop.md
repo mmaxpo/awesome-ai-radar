@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 12.2k |
 | 🍴 **Forks** | 294 |
-| 🐞 **Open issues + PRs** | [39](https://github.com/mrkai77/Loop/issues) |
+| 🐞 **Open issues + PRs** | [37](https://github.com/mrkai77/Loop/issues) |
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `macos` `swift` `window-management` `swiftui` `radial-menu` `macos-app` `menu` `productivity` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2023-01-24 |
 | 📦 **Latest release** | [1.4.2](https://github.com/mrkai77/Loop/releases/tag/1.4.2) — 2026-01-26 |
 | 🌿 **Default branch** | `develop` |
@@ -34,7 +34,7 @@
 
 ## 📦 Recent releases
 
-### [prerelease](https://github.com/mrkai77/Loop/releases/tag/prerelease) — 🧪 1.4.3 (1813) _(pre-release)_
+### [prerelease](https://github.com/mrkai77/Loop/releases/tag/prerelease) — 🧪 1.4.3 (1814) _(pre-release)_
 <sub>2025-11-08 · 1y ago</sub>
 
 > **📰 Development News**
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [🐞 Recheck the selected update channel before offering a release (#1242)](https://github.com/mrkai77/Loop/commit/8e391f54effa68657cf6e9a95a38373c05c6128c) | jvanderen1 |
 | 2026-12-26 | [🐞 Drop held keys whose key-up Loop missed (#1243)](https://github.com/mrkai77/Loop/commit/d8a988af381ede2e90e72709d4ddd59f7aebb7f3) | mrkai77 |
 | 2026-12-25 | [♻️ Use millimetre gesture thresholds and steps (#1241)](https://github.com/mrkai77/Loop/commit/432ffb2b3b60f1114ea87c7c9412e5986770dcdc) | mrkai77 |
 | 2026-12-24 | [✨ Desktop switching actions + scope stashes per desktop + fix Move to…](https://github.com/mrkai77/Loop/commit/0a9298d2f136cac4617c0e58fe7b7133bef2b896) | mrkai77 |
@@ -102,7 +103,6 @@
 | 2026-12-20 | [🐞 Keep the newest Loop instance running when launches overlap (#1234)](https://github.com/mrkai77/Loop/commit/596b0829612ca6be03652ba15436b7d1f7d3bc16) | jvanderen1 |
 | 2026-12-19 | [🐞 Stop Fn + Return from leaving a key stuck down (#1232)](https://github.com/mrkai77/Loop/commit/cb246f020fb6450102d75a44e3a96627a5eae4c2) | mrkai77 |
 | 2026-12-17 | [✨ Add Close Window action, separate keypad Enter from Return, fix mod…](https://github.com/mrkai77/Loop/commit/7f514407f702ad4fa3c9674d08b8aecc04389da7) | mrkai77 |
-| 2026-12-16 | [💄 Show settings values in points, with consistent units and formats (…](https://github.com/mrkai77/Loop/commit/d997b787aeee2723d4e45368d8cbdd0e9175e6c4) | mrkai77 |
 
 [See all commits ↗](https://github.com/mrkai77/Loop/commits)
 

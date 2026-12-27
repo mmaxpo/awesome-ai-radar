@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.8k |
+| ⭐ **Stars** | 61.9k |
 | 🍴 **Forks** | 8.1k |
 | 🐞 **Open issues + PRs** | [2.5k](https://github.com/multica-ai/multica/issues) |
 | 💻 **Languages** | Go 50% · TypeScript 40% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-01-13 |
 | 📦 **Latest release** | [v0.17.4](https://github.com/multica-ai/multica/releases/tag/v0.17.4) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 524.9 MB |
+| 💾 **Size** | 524.3 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
 ### [v0.17.4](https://github.com/multica-ai/multica/releases/tag/v0.17.4)
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > **Changelog**
 > * 4c9a2c445fcbc8537a190534371cd55bdb2d22e2 MUL-12193 Mask credential name/value pairs in YAML and JSON (#13773) (@multica-team[bot], @forrestchang, and @ldnvnbl)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.17.3](https://github.com/multica-ai/multica/releases/tag/v0.17.3)
-<sub>2026-12-24 · 2d ago</sub>
+<sub>2026-12-24 · 3d ago</sub>
 
 > **Changelog**
 > * e9faee601dfcf0cb8acfa8a8ce7d02ec1ed17217 Confirm Desktop quit and allow skipping idle prompts (MUL-12152) (#13721) (@multica-team[bot] and @forrestchang)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.17.2](https://github.com/multica-ai/multica/releases/tag/v0.17.2)
-<sub>2026-12-23 · 3d ago</sub>
+<sub>2026-12-23 · 4d ago</sub>
 
 > **Changelog**
 > * 41d9ea5c439bc66d59310b13bfcace3babc9fa9d MUL-11783: fix(appearance): restore themeable sidebar surface, layered Kbd overrides, and unread-dot sizing (#13401) (@multica-team[bot] and @forrestchang)
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.17.1](https://github.com/multica-ai/multica/releases/tag/v0.17.1)
-<sub>2026-12-21 · 5d ago</sub>
+<sub>2026-12-21 · 6d ago</sub>
 
 > **Changelog**
 > * 6850cd5f3631f0995785971c68b1a642610ec472 MUL-11156 Read documents alongside Chat and Issues and reply from enlarged images (#12706) (@multica-team[bot], @multica-staging[bot], and @forrestchang)
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.17.0](https://github.com/multica-ai/multica/releases/tag/v0.17.0)
-<sub>2026-12-18 · 8d ago</sub>
+<sub>2026-12-18 · 9d ago</sub>
 
 > **Changelog**
 > * 5d67cf187c288c126a9750cd08147e39d9afa325 Guide agent issue reads to use compact and field projections (#13069) (@shihuangzhuizhu)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [test: consolidate locale checks and remove redundant test cases (MUL-…](https://github.com/multica-ai/multica/commit/bd50a1e23b91d6bc6cb6ddf7dae4f56645671330) | multica-team[bot] |
+| 2026-12-27 | [docs(cli): sync comment pagination window, comment commands, and daem…](https://github.com/multica-ai/multica/commit/568ef1a0b7d0eee26f6221e893c09ad3d9004760) | multica-team[bot] |
+| 2026-12-26 | [perf(server): skip siblings of issues without a stage in effective_is…](https://github.com/multica-ai/multica/commit/cb0260f685941dfa5aade2f653b6179b91c0cef9) | multica-team[bot] |
+| 2026-12-26 | [perf(server): read supplement capability only for running tasks (MUL-…](https://github.com/multica-ai/multica/commit/c571bcea5b328d5614199bccf1b0638490c47d9b) | multica-team[bot] |
 | 2026-12-26 | [fix(github): preserve merged PRs on webhook timestamp ties (#13178)](https://github.com/multica-ai/multica/commit/62f5ebd493922ad107841ee5450c149d7f3d009a) | chaneray |
 | 2026-12-26 | [MUL-12089: perf(comments): bound default comment list window and weig…](https://github.com/multica-ai/multica/commit/5090dcbb29f377c66c8c64ee3d8d3ed1a11f411f) | multica-team[bot] |
 | 2026-12-26 | [perf(daemon): check running tasks in one WebSocket request instead of…](https://github.com/multica-ai/multica/commit/1ff039024ad084dfeeccc0f2b68bd0fefef704e9) | multica-team[bot] |
 | 2026-12-26 | [docs: sync Preferences groups, squad wakeups, CLI flags, and WeCom no…](https://github.com/multica-ai/multica/commit/4ba109ea9d8ee7cc6fcc54a9cafb99a14ecf637a) | multica-team[bot] |
 | 2026-12-25 | [fix(settings): show loading and error states instead of false empty c…](https://github.com/multica-ai/multica/commit/8398936ae8ac2a9bde52dd9bb63392debbb6ec19) | multica-team[bot] |
 | 2026-12-25 | [feat(issues): search for parents and sub-issues beside the new issue …](https://github.com/multica-ai/multica/commit/131d176e8d3ccb1a61f99e3ba104686525974bfc) | multica-team[bot] |
-| 2026-12-25 | [fix(views): quiet routine markers so exceptions stand out in agents a…](https://github.com/multica-ai/multica/commit/a26d9995c3360daa62fe5f791f6c0cd58d64101b) | multica-team[bot] |
-| 2026-12-25 | [feat(projects): integrate Overview and Activity in-place in ProjectWo…](https://github.com/multica-ai/multica/commit/92bbe9af4178030410b54adc90b72a4e0e65497c) | multica-team[bot] |
-| 2026-12-25 | [feat(web): show desktop open prompt card on unconfirmed browsers (MUL…](https://github.com/multica-ai/multica/commit/25401a4db9110e8c11b95a1887d3789becfd8190) | multica-team[bot] |
-| 2026-12-25 | [fix(inbox): hide action label in compact notification rows to widen t…](https://github.com/multica-ai/multica/commit/022e2326739acaeb7b09ee33bd2183b21c4742d9) | multica-team[bot] |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 
