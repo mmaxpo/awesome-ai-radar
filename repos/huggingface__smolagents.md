@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 31.0k |
 | 🍴 **Forks** | 3.4k |
-| 🐞 **Open issues + PRs** | [656](https://github.com/huggingface/smolagents/issues) |
+| 🐞 **Open issues + PRs** | [660](https://github.com/huggingface/smolagents/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-24 (3d ago) |
+| 🕒 **Last activity** | 2026-12-24 (4d ago) |
 | 📅 **Created** | 2024-12-05 |
 | 📦 **Latest release** | [v1.26.2](https://github.com/huggingface/smolagents/releases/tag/v1.26.2) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.26.2](https://github.com/huggingface/smolagents/releases/tag/v1.26.2)
-<sub>2026-12-24 · 3d ago</sub>
+<sub>2026-12-24 · 4d ago</sub>
 
 > **Bug Fixes 🐛**
 > * Give each `GradioUI` session its own agent by @albertvillanova in https://github.com/huggingface/smolagents/commit/06827ae
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.26.1](https://github.com/huggingface/smolagents/releases/tag/v1.26.1)
-<sub>2026-12-16 · 10d ago</sub>
+<sub>2026-12-16 · 11d ago</sub>
 
 > **Bug Fixes 🐛**
 > * Load tokenizer and processor from the same revision as the model by @albertvillanova in https://github.com/huggingface/smolagents/commit/c20e3af1

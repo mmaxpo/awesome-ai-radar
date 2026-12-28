@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 98% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-23 (3d ago) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2023-11-16 |
 | 📦 **Latest release** | [v1.11.0](https://github.com/VRSEN/agency-swarm/releases/tag/v1.11.0) — 2026-08-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 41.8 MB |
+| 💾 **Size** | 41.9 MB |
 | 🌐 **Website** | https://agency-swarm.ai/ |
 
 ## 📦 Recent releases
@@ -86,6 +86,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [test: live OpenAI tests run on the latest Luna (#905)](https://github.com/VRSEN/agency-swarm/commit/8f70b68e5c5f495cd9951322c2dfc974559ee108) | VRSEN |
 | 2026-12-15 | [docs: fix typo in agents overview (#889)](https://github.com/VRSEN/agency-swarm/commit/a22f094b3b7a35af72f7dfb64da228df210cafa3) | mintlify[bot] |
 | 2026-12-14 | [refactor(streaming): use SDK-native AgencySession persistence (#886)](https://github.com/VRSEN/agency-swarm/commit/325d519c1957c1d55d3835b1fdf8ce2eccd4de44) | nicko-ai |
 | 2026-12-13 | [chore(deps): update openai, datamodel-code-generator, and httpx2 (#885)](https://github.com/VRSEN/agency-swarm/commit/07387de2df2f49213c2e937c84f55a2de8ccef2c) | nicko-ai |
@@ -95,7 +96,6 @@
 | 2026-12-10 | [ci: publish to PyPI with Trusted Publishing, pin Actions, add CodeQL …](https://github.com/VRSEN/agency-swarm/commit/850872887fdf2e4a18fdf47a27722a30be7f2695) | nicko-ai |
 | 2026-12-10 | [refactor: remove deprecated and legacy v1 APIs for v2.0 (#878)](https://github.com/VRSEN/agency-swarm/commit/757603da79f3afd1c8a3c0f4ea958ab99aa6c433) | nicko-ai |
 | 2026-12-07 | [fix(streaming): preserve nested agent response ordering (#869)](https://github.com/VRSEN/agency-swarm/commit/abd133702b0b38bc458c32fdf832795ab7bf73ed) | yhdhaidong |
-| 2026-12-06 | [fix(fastapi): validate log ids and cap file_urls download size (#876)](https://github.com/VRSEN/agency-swarm/commit/8f7a54174b0b5695106a34b4e49cc56b2a6f002b) | VRSEN |
 
 [See all commits ↗](https://github.com/VRSEN/agency-swarm/commits)
 

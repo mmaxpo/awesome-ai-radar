@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 31.4k |
 | 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [32](https://github.com/assafelovic/gpt-researcher/issues) |
+| 🐞 **Open issues + PRs** | [51](https://github.com/assafelovic/gpt-researcher/issues) |
 | 💻 **Languages** | Python 74% · TypeScript 18% · JavaScript 4% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `python` `agent` `automation` `research` `search` `webscraping` `llms` `deepresearch` `mcp` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-27 (yesterday) |
 | 📅 **Created** | 2023-05-12 |
-| 📦 **Latest release** | [v3.9.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.9.0) — 2026-12-26 |
+| 📦 **Latest release** | [v3.9.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.9.1) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 59.0 MB |
 | 🌐 **Website** | https://gptr.dev |
 
 ## 📦 Recent releases
 
+### [v3.9.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.9.1) — v3.9.1 - Fixes for multi-agent reports, MCP and deep research
+<sub>2026-12-27 · yesterday</sub>
+
+> A small follow-up to [3.9.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.9.0). There are no new settings and nothing to change when you upgrade. If you are still on 3.8.1 or earlier, read the 3.9.0 notes first: that release has the security fixes.
+> **Fixes**
+> - **Multi-agent reports:** when a review fails and the report stops, the other sections now stop too. In 3.9.0 they could keep running and making paid model calls. Thanks to @JennyMa11 (#2630).
+> - **MCP in the Python package:** `pip install gpt-researcher` now installs the MCP adapter. Before, it was missing, and MCP searches were silently replaced by Tavily. Thanks to @Dineshsoni02 (#2632).
+> - **Deep research:** a finding could be credited to the wrong source when the model repeated it. Thanks to @hyofeng (#2624).
+> - **Image understanding:** descriptions of charts on long pages now reach the report writer, and each one is labelled as unverified. Thanks to @praffulomg (#2628).
+> …
+
 ### [v3.9.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.9.0) — v3.9.0 - Security fixes and more reliable multi-agent reports
-<sub>2026-12-26 · yesterday</sub>
+<sub>2026-12-26 · 2d ago</sub>
 
 > **Security**
 > **Please upgrade if you run the web UI.** This release fixes two security problems.
@@ -47,7 +58,7 @@
 > …
 
 ### [v3.8.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.1) — v3.8.1 - Performance and bug fixes
-<sub>2026-12-16 · 11d ago</sub>
+<sub>2026-12-16 · 12d ago</sub>
 
 > **What's Changed**
 > * ci: remove the dead AWS ECR build and Terraform deploy workflows by @assafelovic in https://github.com/assafelovic/gpt-researcher/pull/2276
@@ -79,31 +90,20 @@
 > <img width="3200" height="1800" alt="image-1790437831580" src="https://github.com/user-attachments/assets/c2a7b305-2e60-4709-ad9c-8af09e297f9f" />
 > …
 
-### [v3.6.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.6.1) — Major fixes
-<sub>2026-08-24 · 4mo ago</sub>
-
-> **What's Changed**
-> * fix: restore main, add CI, and land 97 queued PRs by @assafelovic in https://github.com/assafelovic/gpt-researcher/pull/2074
-> * fix(readme): restore broken star history chart by @Dessalines39394 in https://github.com/assafelovic/gpt-researcher/pull/2066
-> * docs: document scholarly retriever configuration by @pikaqiu2333 in https://github.com/assafelovic/gpt-researcher/pull/1863
-> * chore(deps): update python-pptx requirement from >=1.0.0 to >=1.0.2 by @dependabot[bot] in https://github.com/assafelovic/gpt-researcher/pull/1927
-> * chore: remove the dead poetry dependency block, test the declared Python floor by @assafelovic in https://github.com/assafelovic/gpt-researcher/pull/2075
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [Merge pull request #2623 from assafelovic/release/3.9.0](https://github.com/assafelovic/gpt-researcher/commit/5a97acc4c0b66c6f5036210a5dfb7ccb4771303a) | assafelovic |
-| 2026-12-26 | [fix(vision): leave room for reasoning when describing charts](https://github.com/assafelovic/gpt-researcher/commit/77f9c94b6923efa1fca37c6b303ff78cb055b402) | assafelovic |
-| 2026-12-26 | [Merge research cache, image understanding and PDF tables](https://github.com/assafelovic/gpt-researcher/commit/7a1046edd33806cb488966a033b26caa5db2c76c) | assafelovic |
-| 2026-12-26 | [Merge stop button, startup key check and MiniMax-M4](https://github.com/assafelovic/gpt-researcher/commit/4382333f2b02b632d9c883ffe3e6072443f05f0f) | assafelovic |
-| 2026-12-26 | [Merge cost budget, context observer event and citation verifier](https://github.com/assafelovic/gpt-researcher/commit/6d71cfb8eef6ba8ca3df63f26c973baee40771e0) | assafelovic |
-| 2026-12-26 | [fix(multi-agents): say which findings stopped a requested layout](https://github.com/assafelovic/gpt-researcher/commit/f4c2dde5762381713105814cff954af846d9a15b) | assafelovic |
-| 2026-12-26 | [Merge release head 8b1a8bbb into triage/F](https://github.com/assafelovic/gpt-researcher/commit/752e5537a3ea3e76f03c05b9531015644f5b0cd2) | assafelovic |
-| 2026-12-26 | [fix(citations): make the citation verifier safe and linear on untrust…](https://github.com/assafelovic/gpt-researcher/commit/2c1621f79f9ea2d92873b857015e1f38cb5691e3) | assafelovic |
-| 2026-12-26 | [feat(pdf): optional Markdown layout for numeric PDF tables](https://github.com/assafelovic/gpt-researcher/commit/6dac531c42cafd4dc2e085932e97f335b24444f9) | assafelovic |
-| 2026-12-26 | [feat(minimax): add MiniMax-M4 and use documented output limits](https://github.com/assafelovic/gpt-researcher/commit/f50600244155f68ae79cbd8dd1feda663c566383) | assafelovic |
+| 2026-12-27 | [Merge pull request #2651 from assafelovic/release/3.9.1](https://github.com/assafelovic/gpt-researcher/commit/4ba90d3d7280a5696f562b0bb24da476171c432f) | assafelovic |
+| 2026-12-27 | [fix(vision): label every image description as unverified](https://github.com/assafelovic/gpt-researcher/commit/879ad46c6f1caa6911fa1aeeebc058740d626698) | assafelovic |
+| 2026-12-27 | [chore: bump the Python package to 0.18.1](https://github.com/assafelovic/gpt-researcher/commit/008878214052663b6115d46440431425bb46a0eb) | assafelovic |
+| 2026-12-27 | [Merge PR #2632 into release/3.9.1](https://github.com/assafelovic/gpt-researcher/commit/d2dabade2d02d48ec1b273a6416ce2a716e4661a) | assafelovic |
+| 2026-12-27 | [Merge PR #2624 into release/3.9.1](https://github.com/assafelovic/gpt-researcher/commit/d1508b8286fa6d7fef6cb112f7330ace18a976d1) | assafelovic |
+| 2026-12-27 | [Merge PR #2642 into release/3.9.1](https://github.com/assafelovic/gpt-researcher/commit/8331f0e78b854cbc3bd62e844392d8c587d5606f) | assafelovic |
+| 2026-12-27 | [Merge PR #2626 into release/3.9.1](https://github.com/assafelovic/gpt-researcher/commit/ec8883b7ec6cb254475719011b0d97a181d6a887) | assafelovic |
+| 2026-12-27 | [Merge PR #2627 into release/3.9.1](https://github.com/assafelovic/gpt-researcher/commit/601a5064f9d9d4797c082ef10c230c8b1a30ab12) | assafelovic |
+| 2026-12-27 | [Merge PR #2628 into release/3.9.1](https://github.com/assafelovic/gpt-researcher/commit/6ff04afbed75f408269cd12d67772a811faf1a85) | assafelovic |
+| 2026-12-27 | [Merge PR #2630 into release/3.9.1](https://github.com/assafelovic/gpt-researcher/commit/c92f40a3dcc87d50cb11418b0b854314a16d393a) | assafelovic |
 
 [See all commits ↗](https://github.com/assafelovic/gpt-researcher/commits)
 

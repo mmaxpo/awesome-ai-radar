@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 6.1k |
-| 🍴 **Forks** | 254 |
+| 🍴 **Forks** | 256 |
 | 🐞 **Open issues + PRs** | [25](https://github.com/jacklandrin/OnlySwitch/issues) |
 | 💻 **Languages** | Swift 80% · HTML 16% · JavaScript 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `macos` `swiftui` `statusbar` `menubar-app` `notch` `audioplayer` `dark-mode` `pomodoro-timer` `shortcuts` `composable-architecture` `stagemanager` `widgetkit` `widgets` `ai` `ai-agents` `remote-control` `systemmonitor` `claude-code` `codex` `screenshot` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2021-11-30 |
 | 📦 **Latest release** | [release_3.10.2](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.2) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 64.1 MB |
+| 💾 **Size** | 65.5 MB |
 | 🌐 **Website** | https://onlyswitch.click/ |
 
 ## 📦 Recent releases
 
 ### [release_3.10.2](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.2)
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > OnlySwitch 3.10.2 improves Only Control in full-screen Spaces and fixes how Hide Windows restores your apps.
 > - **Full-screen apps:** Only Control now opens over other apps in full screen. After you use Hide Windows, the classic popover also continues to open over them.
@@ -45,7 +45,7 @@
 > OnlySwitch supports Apple silicon and Intel Macs running macOS 14 or later. The Stream Deck plugin is unchanged from 3.10.1 and requires Stream Deck 7.1 or later.
 
 ### [release_3.10.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.1)
-<sub>2026-12-26 · today</sub>
+<sub>2026-12-26 · yesterday</sub>
 
 > OnlySwitch 3.10.1 adds continuous conversation to Skywalk and fixes issues with model selection and settings.
 > - **Continuous conversation** is available with Codex and Ollama and is off by default. Once enabled, tap the talk shortcut to start listening and tap again to stop. You can interrupt a spoken reply when echo cancellation is working. Holding the shortcut still works as before.
@@ -56,7 +56,7 @@
 > …
 
 ### [release_3.10.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.0)
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > OnlySwitch 3.10.0 introduces Skywalk and adds new ways to find settings, monitor your Mac, and use your menu bar.
 > - **Skywalk (macOS 26 or later)** lets you ask about the screen by voice or text and get step-by-step guidance. Enable actions to run or resume tasks across apps. Risky steps ask for confirmation, and you approve anything Skywalk saves to memory.
@@ -67,7 +67,7 @@
 > …
 
 ### [release_3.9.2](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.2)
-<sub>2026-12-19 · 7d ago</sub>
+<sub>2026-12-19 · 8d ago</sub>
 
 > OnlySwitch 3.9.2 fixes Screen Test and Stream Deck controls and adds more ways to use OnlySwitch Remote.
 > - Screen Test now opens only once, even if you start it repeatedly. You can also end a running test from Remote.
@@ -76,7 +76,7 @@
 > Requires macOS 14 or later on Apple silicon or Intel. Remote interface changes require the corresponding companion app update.
 
 ### [release_3.9.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.1)
-<sub>2026-12-12 · 14d ago</sub>
+<sub>2026-12-12 · 15d ago</sub>
 
 > OnlySwitch 3.9.1 improves status updates and the Customize experience for the companion Remote app.
 > - Keep Customize control status fresh when switching pages or changing layouts.
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [Merge pull request #247 from al-global-tech/add-martllm](https://github.com/jacklandrin/OnlySwitch/commit/d16beeec6d8beac51564721c50eff66e965c4a62) | jacklandrin |
+| 2026-12-27 | [Support MartLLM in the OpenAI-compatible settings](https://github.com/jacklandrin/OnlySwitch/commit/3032e1a9f940019a72e7b705494dd36623bd4e72) | al-global-tech |
+| 2026-12-27 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/6cfe0556e1b8e97d01c23c5b1f5364e6346d6d15) | jacklandrin |
+| 2026-12-27 | [Merge pull request #246 from jperla/add-trustedrouter](https://github.com/jacklandrin/OnlySwitch/commit/582bb6a5e4131d6d26bc2f14148b0e1325ee1af5) | jacklandrin |
+| 2026-12-27 | [Support TrustedRouter in the OpenAI-compatible settings](https://github.com/jacklandrin/OnlySwitch/commit/5ce81c23694507dd18ca56d92192c45543c2b64d) | jperla |
 | 2026-12-27 | [feat: restore hidden windows in their previous app order](https://github.com/jacklandrin/OnlySwitch/commit/a0d0dfd78d2fa60cc02e26e1e2d95bc0a768f47b) | jacklandrin |
 | 2026-12-27 | [fix: open the panel over other apps' full-screen Spaces](https://github.com/jacklandrin/OnlySwitch/commit/04d408915494ba80569308693a91109fb9375a0b) | jacklandrin |
 | 2026-12-27 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/29da2fdacd6c654e1342493f2c8f4f6d07317ec8) | jacklandrin |
 | 2026-12-26 | [Publish OnlySwitch 3.10.1 launch campaign](https://github.com/jacklandrin/OnlySwitch/commit/dd12d07bb44aef0247823c4ee36763ab2f96ed74) | jacklandrin |
 | 2026-12-26 | [fix: start runs heard in continuous conversation and scroll web pages](https://github.com/jacklandrin/OnlySwitch/commit/df34854c4586ed5248b082df11bc55bd64739352) | jacklandrin |
-| 2026-12-26 | [fix: recognize the beginnings of Skywalk's own words as echo](https://github.com/jacklandrin/OnlySwitch/commit/9aaba65c6573a805af70e5d0982d7580390cd3f5) | jacklandrin |
-| 2026-12-26 | [feat: let the user talk over Skywalk in continuous conversation](https://github.com/jacklandrin/OnlySwitch/commit/2656eca3283acd3e5479198b267d705586aebb6e) | jacklandrin |
-| 2026-12-26 | [feat: let Skywalk give tasks to Orca](https://github.com/jacklandrin/OnlySwitch/commit/e39d056ce884f31904ac6b8b3672baa75424776c) | jacklandrin |
-| 2026-12-26 | [fix: let models be chosen and keys kept on the Model Providers page](https://github.com/jacklandrin/OnlySwitch/commit/49b0f8dad97f56f04c49d05b558c901f2dd22ebb) | jacklandrin |
-| 2026-12-26 | [feat: let Skywalk operate code editors and coding agents](https://github.com/jacklandrin/OnlySwitch/commit/edde482acf243e5bf11990d3500ba60c08efd6a5) | jacklandrin |
 
 [See all commits ↗](https://github.com/jacklandrin/OnlySwitch/commits)
 

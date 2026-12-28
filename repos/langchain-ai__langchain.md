@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 151.2k |
+| ⭐ **Stars** | 151.3k |
 | 🍴 **Forks** | 25.4k |
-| 🐞 **Open issues + PRs** | [883](https://github.com/langchain-ai/langchain/issues) |
+| 🐞 **Open issues + PRs** | [886](https://github.com/langchain-ai/langchain/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `anthropic` `gemini` `langchain` `llm` `openai` `python` `agents` `ai-agents` `chatgpt` `enterprise` `framework` `generative-ai` `multiagent` `open-source` `pydantic` `rag` `deepagents` `langgraph` `typescript` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2022-10-17 |
 | 📦 **Latest release** | [langchain-core==1.9.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7) — 2026-12-26 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [langchain-core==1.9.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7)
-<sub>2026-12-26 · today</sub>
+<sub>2026-12-26 · yesterday</sub>
 
 > Changes since langchain-core==1.9.6
 > release(core): 1.9.7 (#42663)
@@ -45,7 +45,7 @@
 > chore(core): bump mypy to 2.5 (#42538)
 
 ### [langchain-anthropic==1.9.3](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3)
-<sub>2026-12-22 · 4d ago</sub>
+<sub>2026-12-22 · 5d ago</sub>
 
 > Changes since langchain-anthropic==1.9.2
 > release(anthropic): 1.9.3 (#42594)
@@ -53,7 +53,7 @@
 > feat(anthropic): support Claude Opus 5.6 and Sonnet 5.6 (#42592)
 
 ### [langchain-openrouter==0.3.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1)
-<sub>2026-12-21 · 6d ago</sub>
+<sub>2026-12-21 · 7d ago</sub>
 
 > Changes since langchain-openrouter==0.3.0
 > test(openrouter): replace retired audio test model (#42579)
@@ -64,7 +64,7 @@
 > …
 
 ### [langchain-fireworks==1.8.3](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3)
-<sub>2026-12-21 · 6d ago</sub>
+<sub>2026-12-21 · 7d ago</sub>
 
 > Changes since langchain-fireworks==1.8.2
 > release(fireworks): 1.8.3 (#42577)
@@ -73,7 +73,7 @@
 > chore(model-profiles): refresh model profile data (#42529)
 
 ### [langchain-anthropic==1.9.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.2)
-<sub>2026-12-21 · 6d ago</sub>
+<sub>2026-12-21 · 7d ago</sub>
 
 > Changes since langchain-anthropic==1.9.1
 > release(anthropic): 1.9.2 (#42575)

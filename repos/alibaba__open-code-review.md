@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.1k |
+| ⭐ **Stars** | 62.2k |
 | 🍴 **Forks** | 4.8k |
-| 🐞 **Open issues + PRs** | [348](https://github.com/alibaba/open-code-review/issues) |
+| 🐞 **Open issues + PRs** | [345](https://github.com/alibaba/open-code-review/issues) |
 | 💻 **Languages** | Go 69% · JavaScript 11% · TypeScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-05-18 |
-| 📦 **Latest release** | [v1.15.3](https://github.com/alibaba/open-code-review/releases/tag/v1.15.3) — 2026-12-27 |
+| 📦 **Latest release** | [v1.15.4](https://github.com/alibaba/open-code-review/releases/tag/v1.15.4) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 62.7 MB |
+| 💾 **Size** | 63.3 MB |
 | 🌐 **Website** | https://open-codereview.ai |
 
 ## 📦 Recent releases
 
+### [v1.15.4](https://github.com/alibaba/open-code-review/releases/tag/v1.15.4)
+<sub>2026-12-28 · today</sub>
+
+> **🚀 Features**
+> - feat(agent): resolve review groups locally from file relationships and model suggestions (#2468)
+> **🐛 Bug Fixes**
+> - fix(tool): recover unwrapped code_comment submissions (#2471)
+> - fix(plugins): resolve Cursor skills path from the plugin root (#2456)
+> - fix(ci): cancel DSH checks and watch all workflow changes (#2473)
+> …
+
 ### [v1.15.3](https://github.com/alibaba/open-code-review/releases/tag/v1.15.3)
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > **🚀 Features**
 > - feat(dsh): add OCR reviews and previews to DeepSeek Harness (#2466)
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.15.2](https://github.com/alibaba/open-code-review/releases/tag/v1.15.2)
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 3d ago</sub>
 
 > **🚀 Features**
 > - feat(config): allow unsetting LLM and provider request overrides (#2459)
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.15.1](https://github.com/alibaba/open-code-review/releases/tag/v1.15.1)
-<sub>2026-12-23 · 3d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > **🚀 Features**
 > - feat(telemetry): honour OTEL_METRICS_EXPORTER=none (#2121)
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.15.0](https://github.com/alibaba/open-code-review/releases/tag/v1.15.0)
-<sub>2026-12-22 · 4d ago</sub>
+<sub>2026-12-22 · 6d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(ci): run OCR reviews on Node 24 with Debian Trixie (#1563)
@@ -79,31 +90,20 @@
 > - docs(npm): clarify cached hints when updates are disabled (#2262)
 > …
 
-### [v1.14.17](https://github.com/alibaba/open-code-review/releases/tag/v1.14.17)
-<sub>2026-12-21 · 6d ago</sub>
-
-> **🐛 Bug Fixes**
-> - fix(pages): restore homepage rendering and catch blank production builds (#2380)
-> **📖 Documentation**
-> - docs(review): correct the default exclude list and test it against the json (#1541)
-> - docs(i18n): add Indonesian integrations and troubleshooting guides (#2323)
-> **Other Changes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [fix(scan): pass caller context to session branch lookup (#2425)](https://github.com/alibaba/open-code-review/commit/a2341f696a816c08ad55c31fec07fe29a4d3286f) | beiryu |
-| 2026-12-27 | [fix(gitlab): support inclusive IoU for incremental comments (#2502)](https://github.com/alibaba/open-code-review/commit/6678704e617c22fdfd339dddf45b8a8d2fe8e99e) | ff66ccff |
-| 2026-12-27 | [chore(pages): remove the unused WhySection and Font Awesome (#2496)](https://github.com/alibaba/open-code-review/commit/8cea9731111f005290ac47fd44c8f06951d51dc4) | sisantaChhatoi |
-| 2026-12-27 | [fix(acp): accept review object encoded as a JSON string (#2504)](https://github.com/alibaba/open-code-review/commit/58ae94458b1e1587c64f32c68f269b867dc8aee7) | Beehtrix |
-| 2026-12-27 | [feat(dsh): add OCR reviews and previews to DeepSeek Harness (#2466)](https://github.com/alibaba/open-code-review/commit/09d4261b9b9dd281754b5788e87b668e3f3749a7) | iluv7 |
-| 2026-12-27 | [docs: add blank line around fenced code block in AGENTS.md (#2423)](https://github.com/alibaba/open-code-review/commit/28234b3646da3c9176e197c66e18c485e344ab1e) | GhaziTrueAlpha |
-| 2026-12-27 | [fix(session): match overlapping LLM responses to their requests (#2377)](https://github.com/alibaba/open-code-review/commit/c5534e745c3a272d9578fcd5c276f85455949941) | Hanaroku152 |
-| 2026-12-25 | [fix(session): avoid resolving findings during running reviews (#2430)](https://github.com/alibaba/open-code-review/commit/428089487c36fb6a6212076958ef53b389d25ff9) | RIYA1001 |
-| 2026-12-25 | [fix(session): align the Windows file information buffer for summary c…](https://github.com/alibaba/open-code-review/commit/34ec8f6de71538073f11cd65c97cc8081ec9ccf7) | byzsan |
-| 2026-12-25 | [fix(review): recheck the token budget after waiting for a worker slot…](https://github.com/alibaba/open-code-review/commit/e5fa828b46402260be812065b284e84211358f4e) | byzsan |
+| 2026-12-28 | [docs(pages): redesign documentation around user workflows (#2527)](https://github.com/alibaba/open-code-review/commit/e4d87a0e40fe40fe2eb636997ea238ca68c2fadc) | lizhengfeng101 |
+| 2026-12-28 | [fix(analysis): trace analysis tool calls and the analysis run (#2524)](https://github.com/alibaba/open-code-review/commit/7fb0ca8c2b14008e3dc7c7ee7cd455ad980f206e) | sisantaChhatoi |
+| 2026-12-28 | [fix(pages): clamp search selection index when results are empty (#2433)](https://github.com/alibaba/open-code-review/commit/587982a2e1cca084bc5ce8204335990e73606359) | anshpratapsinghtomar02 |
+| 2026-12-28 | [fix(tool): bound oversized lines in file_read_diff output (#1607)](https://github.com/alibaba/open-code-review/commit/45f33d918bc784f00020187563d830871895f5c1) | RerankerGuo |
+| 2026-12-28 | [docs(pages): fix FAQ links to filtering rules in five locales (#2509)](https://github.com/alibaba/open-code-review/commit/4e30678ac36c7c238cea70d741470dc761f62a79) | wycoding |
+| 2026-12-28 | [fix(cli): preserve commit background when a ref also names a path (#2…](https://github.com/alibaba/open-code-review/commit/bca2d784f99e7f96acaca8d09658d9112dd6fd6b) | Renakoni |
+| 2026-12-28 | [docs(integration): link Copilot CLI (#2129)](https://github.com/alibaba/open-code-review/commit/594043f26c1066f29430c7cd3e9062fd016a70f3) | wu21-web |
+| 2026-12-28 | [fix(acp): preserve tool calls in extra choices (#2052)](https://github.com/alibaba/open-code-review/commit/370ae395717a6984fe8d1e7754afd1d6188054a6) | chaojixinren |
+| 2026-12-28 | [fix(tool): recover unwrapped code_comment submissions (#2471)](https://github.com/alibaba/open-code-review/commit/9339d320c27ba6713f70c3f220d14d8e9edb21fe) | lizhengfeng101 |
+| 2026-12-28 | [fix(plugins): resolve Cursor skills path from the plugin root (#2456)](https://github.com/alibaba/open-code-review/commit/cdee9a7acaf3991fa5a8fda0e719509e39185bf5) | thejesh23 |
 
 [See all commits ↗](https://github.com/alibaba/open-code-review/commits)
 

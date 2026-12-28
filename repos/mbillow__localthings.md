@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 2.2k |
-| 🍴 **Forks** | 234 |
-| 🐞 **Open issues + PRs** | [118](https://github.com/mbillow/localthings/issues) |
+| ⭐ **Stars** | 2.3k |
+| 🍴 **Forks** | 242 |
+| 🐞 **Open issues + PRs** | [119](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-06-30 |
-| 📦 **Latest release** | [v0.43.0](https://github.com/mbillow/localthings/releases/tag/v0.43.0) — 2026-12-23 |
+| 📦 **Latest release** | [v0.44.0](https://github.com/mbillow/localthings/releases/tag/v0.44.0) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 10.3 MB |
+| 💾 **Size** | 9.4 MB |
 
 ## 📦 Recent releases
 
+### [v0.44.0](https://github.com/mbillow/localthings/releases/tag/v0.44.0)
+<sub>2026-12-28 · today</sub>
+
+> **🚀 Highlights**
+> - **Dishwashers keep your settings.** Changing one option no longer turns off drying or Storm Wash. (#1318, for #1317)
+> - **Family Hub setpoints.** Fridge and freezer temperature changes work on `25K_REF_LCD_FHUB10.0`. Thanks to @4alvit! (#1114, fixes #1113)
+> - **Smart Monitors turn on.** They wake over Wake-on-LAN, including from standby. Thanks to @sa3eedo12! (#1293)
+> - **Appliances switched on after a rest.** Found within about a minute, instead of up to 30. (#1316, for #1315)
+> - **More 8888 appliances.** 2015 RF28HMELBSR fridges, thanks to @wester911! (#1270) And POWERbot robot vacuums, with commands not yet confirmed on hardware. (#1281, #1294, for #1209, #1289)
+> …
+
 ### [v0.43.0](https://github.com/mbillow/localthings/releases/tag/v0.43.0)
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > **🚀 Highlights**
 > - **Safer diagnostics.** Downloads now redact Wi-Fi passwords, remote-management PINs and other credentials, including inside embedded JSON. See the upgrade notes. Thanks to @Supremumguru! (#1235, #1153, for #1117)
@@ -46,7 +57,7 @@
 > …
 
 ### [v0.42.0](https://github.com/mbillow/localthings/releases/tag/v0.42.0)
-<sub>2026-12-17 · 10d ago</sub>
+<sub>2026-12-17 · 11d ago</sub>
 
 > **🚀 Highlights**
 > - **Family Hub fridges.** The `25K_REF_LCD_FHUB10.0` sets up over Owner-PSK, with an ephemeral source port and per-href reads. Thanks to @Supremumguru and @davewilliamson! (#900, #1081)
@@ -57,7 +68,7 @@
 > …
 
 ### [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0)
-<sub>2026-12-06 · 20d ago</sub>
+<sub>2026-12-06 · 21d ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbar announcements.** `tts.speak`, `media_player.play_media` and announcements play on the soundbar, without the cloud. Samsung's chime always plays first, and clips stop at about 41 s. Thanks to @vmonkey! (#912)
@@ -78,31 +89,20 @@
 > **✨ Added**
 > …
 
-### [v0.39.0](https://github.com/mbillow/localthings/releases/tag/v0.39.0)
-<sub>2026-11-15 · 1mo ago</sub>
-
-> **🚀 Highlights**
-> - **Samsung TVs.** Media player (power, volume, input, sound mode, channel and now-showing), picture mode, Wake-on-LAN, remote, notifications, apps and casting. Not yet run on hardware as merged. Thanks to @benjaml4 and @vmonkey! (#755, #856, part of #388)
-> - **Bespoke Jet Bot Combo.** State, battery, cleaning method, water level, auto empty, station status and more. Writes not yet confirmed on hardware. (#861, fixes #838)
-> - **Samsung FlexDry over 8888.** Both dryers get cycle, Start, Pause and Stop. The lower one also gets dry level, dry time and temperature. Thanks to @NadinMerali! (#866, from #673, fixes #649)
-> - **Range hoods.** Smart ventilate, Do Not Disturb and air quality sensors. Thanks to @sabaatworld! (#828, from #794)
-> - **No more reload loops.** An appliance that answers with only part of its data no longer reloads every 30 s, and new entities appear without a reload. (#850, fixes #807)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [Add the Turkish strings merged since the translation branched](https://github.com/mbillow/localthings/commit/eba72276469239094bfa83e10f2c2be8225ff3f4) | mbillow |
-| 2026-12-27 | [Add Turkish translation (#1286)](https://github.com/mbillow/localthings/commit/c02e34f9fe6025c19be09cfa41a73f0102784fee) | must4f4topal |
-| 2026-12-27 | [Read a TV's network connection from networkinfo first (#1292)](https://github.com/mbillow/localthings/commit/e535841b8484709a05ce3d87cb60cc2aad6d86a7) | javiermatv |
-| 2026-12-27 | [Name two washer-dryer stages and the paused diagnosis (#1291)](https://github.com/mbillow/localthings/commit/0224cc88aea8ba98d63051c1d76d531b41ee419e) | javiermatv |
-| 2026-12-27 | [Don't show a system air conditioner's error number zero as an alarm (…](https://github.com/mbillow/localthings/commit/55053403f44d3d0d306541768d1a3cdc09fc3b2b) | javiermatv |
-| 2026-12-27 | [docs(credential-acquisition): Add three iPhone re-onboard results (#1…](https://github.com/mbillow/localthings/commit/a15b8bcd1e43cd264eb958082bb6bd460c6607bc) | damian-w |
-| 2026-12-27 | [Keep a dimmed light's level on a bare turn_on (#1282)](https://github.com/mbillow/localthings/commit/7ac327b1f0bd8bbab6705bf8d6a010168f064bf3) | KrishnDhola |
-| 2026-12-26 | [Shorten the stale wattage docstring](https://github.com/mbillow/localthings/commit/357658aec13deacab5e9e295e23337ce9ec65ce9) | mbillow |
-| 2026-12-26 | [Hide a stale wattage reading while a multi-split head is off (#1278)](https://github.com/mbillow/localthings/commit/2412834a3a2af64f7f8fb111e0a1fb7ae1d0890c) | javiermatv |
-| 2026-12-26 | [Add cycle labels for the DW80B7070AP dishwasher (#1277)](https://github.com/mbillow/localthings/commit/ba162e6e395ffbb6a2d87906df7a38061f636d9f) | javiermatv |
+| 2026-12-28 | [Bump version to 0.44.0](https://github.com/mbillow/localthings/commit/e36e1ab786f4f3a7889abab818c8d989ea317128) | mbillow |
+| 2026-12-28 | [Keep a dishwasher's drying and Storm Wash settings, and hide boosters…](https://github.com/mbillow/localthings/commit/40647c3114d0b3276f5681c43371d735ce98900c) | mbillow |
+| 2026-12-28 | [Fix triaged issues: cooktop burner timers, late port lookup after an …](https://github.com/mbillow/localthings/commit/1479a473314f003745cd2aeb7611d641ec93387f) | mbillow |
+| 2026-12-28 | [Stop sub-polls racing the monitor wake tests](https://github.com/mbillow/localthings/commit/72e4b8a5860686614704c35d718ce5ba04c2d1df) | mbillow |
+| 2026-12-28 | [Fix two Bulgarian names](https://github.com/mbillow/localthings/commit/24bdfe054671cc66dc821238fdbf425d59938233) | mbillow |
+| 2026-12-28 | [Add the paused state to the water purifier's golden](https://github.com/mbillow/localthings/commit/c95ace9a529cd0d10709215664cd9b1ce5ed2d8e) | mbillow |
+| 2026-12-28 | [Bind the water purifier's diagnosis status (#1296)](https://github.com/mbillow/localthings/commit/4ef8635d24e80ff70f7f7bf5bd6d43ad6af8fc4b) | fli-ck |
+| 2026-12-28 | [Add a Bulgarian translation (#1301)](https://github.com/mbillow/localthings/commit/8a6a7a7d870afc9cdad6e4f0a33548d385479d49) | lachezar-gizdov |
+| 2026-12-28 | [Wake Samsung Smart Monitors from silent and network standby (#1293)](https://github.com/mbillow/localthings/commit/9f61bdb4a336e51e3770f82a1e962e27e3d190fc) | sa3eedo12 |
+| 2026-12-28 | [Turn a TV on with KEY_POWER right after it was turned off (#1309)](https://github.com/mbillow/localthings/commit/799ff1d99ddaa05422c5f404ac2df1616721f025) | javiermatv |
 
 [See all commits ↗](https://github.com/mbillow/localthings/commits)
 

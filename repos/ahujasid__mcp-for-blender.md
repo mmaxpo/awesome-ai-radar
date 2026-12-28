@@ -14,19 +14,19 @@
 | **Why it's worth a look** | MCP server: your agent builds and edits 3D scenes in Blender |
 | **Added** | 2026-11-14 |
 
-↪️ **Moved** — was `ahujasid/blender-mcp` · 🆕 **Active this week**
+↪️ **Moved** — was `ahujasid/blender-mcp`
 
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 41.7k |
+| ⭐ **Stars** | 42.1k |
 | 🍴 **Forks** | 4.0k |
-| 🐞 **Open issues + PRs** | [90](https://github.com/ahujasid/mcp-for-blender/issues) |
+| 🐞 **Open issues + PRs** | [94](https://github.com/ahujasid/mcp-for-blender/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `3d-modeling` `ai` `blender` `blender-addon` `claude` `generative-ai` `llm` `mcp` `model-context-protocol` `python` `blender-mcp` |
-| 🕒 **Last activity** | 2026-12-21 (6d ago) |
+| 🕒 **Last activity** | 2026-12-21 (7d ago) |
 | 📅 **Created** | 2025-03-07 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

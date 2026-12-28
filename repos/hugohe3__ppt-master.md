@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 87.2k |
+| ⭐ **Stars** | 87.4k |
 | 🍴 **Forks** | 6.7k |
 | 🐞 **Open issues + PRs** | [2](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 97% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2025-12-10 |
 | 📦 **Latest release** | [v8.3.0](https://github.com/hugohe3/ppt-master/releases/tag/v8.3.0) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 144.7 MB |
+| 💾 **Size** | 145.9 MB |
 | 🌐 **Website** | https://hugohe3.github.io/ppt-master-examples/ |
 
 ## 📦 Recent releases
 
 ### [v8.3.0](https://github.com/hugohe3/ppt-master/releases/tag/v8.3.0)
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > This feature release restores direct hand-written native SVG authoring with full 10-dimension mental planning and mutable `(Reference)` defaults, adds end-to-end source-to-OOXML data reconciliation, selection-scoped live-preview editing with rollback, visual diagnostics and cross-slide rhythm analysis, compact round-trip native text editing, ink-height OCR calibration, and configurable Google Cloud Vertex AI support for Gemini image generation.
 > **Authoring Workflow, Planning & Visual Craft**
@@ -47,7 +47,7 @@
 > …
 
 ### [v8.2.0](https://github.com/hugohe3/ppt-master/releases/tag/v8.2.0)
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > This feature release streamlines the native-editing profile, closes PPTX-to-SVG roundtrip gaps, upgrades typography and layout spacing verification, strengthens visual restraint and ground-polarity craft across styles, and hardens native chart, table, formula, and PDF/ODP delivery gates — validated across 27 rebuilt/blind-tested gallery decks and 208 test modules (3,095 passing tests).
 > **Two-Route Streamlining, Templates & Visual Craft**
@@ -58,7 +58,7 @@
 > …
 
 ### [v8.1.0](https://github.com/hugohe3/ppt-master/releases/tag/v8.1.0)
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > This feature release upgrades visual storytelling, editable multi-photo composition, native PowerPoint picture/text effects, multilingual typography pairings, built-in scrubbed composition studies, and PPTX layout learning — validated across multi-model image-rich benchmarks (Gemini Neon XHigh, Gemini Helium XHigh, DeepSeek-Flash, and Kimi-K3.2-Flash) in both Chinese and English.
 > **Visual Intent, Composition Studies & PPTX Layout Learning**
@@ -69,7 +69,7 @@
 > …
 
 ### [v8.0.2](https://github.com/hugohe3/ppt-master/releases/tag/v8.0.2)
-<sub>2026-12-22 · 4d ago</sub>
+<sub>2026-12-22 · 5d ago</sub>
 
 > This polish and capability-activation release builds on `v8.0.1` to eliminate cross-genre visual homogenization, unlock full native PowerPoint capabilities in blind runs, enforce readable body typography, and add optical vertical alignment + layout-balance guards — validated across multi-model blind benchmarks (DeepSeek-Flash and Kimi-K3.2-Flash) including photo-rich decks.
 > **Planning, Visual Differentiation & Native Capability Activation**
@@ -80,7 +80,7 @@
 > …
 
 ### [v8.0.1](https://github.com/hugohe3/ppt-master/releases/tag/v8.0.1)
-<sub>2026-12-22 · 4d ago</sub>
+<sub>2026-12-22 · 6d ago</sub>
 
 > This maintenance and polish release hardens `v8.0.0` across authoring craft, Python slide-composition expressiveness, native PowerPoint export fidelity, and Confirm UI ergonomics based on extensive multi-model validation (DeepSeek, GPT-6.3-Astra, Gemini 4 Neon, and Claude Sonnet 5.5).
 > **Authoring Craft, Modular Scripts & Visual Quality Guards**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [chore(release): bump version to 8.3.0](https://github.com/hugohe3/ppt-master/commit/5dbe3a2cd13697d61d062cc7f2fe8850e4fb3444) | hugohe3 |
-| 2026-12-27 | [docs(readme): align v8.x direct native SVG workflow, data reconciliat…](https://github.com/hugohe3/ppt-master/commit/953bec02fd24bd1694306a5214b2f4fa0ea2e0fd) | hugohe3 |
-| 2026-12-27 | [fix(image-gen): harden Gemini Vertex AI config validation, auth class…](https://github.com/hugohe3/ppt-master/commit/804b91ebb1d6783550dba95323dcd8e6e517fdef) | hugohe3 |
-| 2026-12-27 | [feat(image-gen): add Vertex AI support to Gemini backend (#411)](https://github.com/hugohe3/ppt-master/commit/a99baa892598ccfd1bc1d61258a87e252e1f7a9a) | VictoriousRaptor |
-| 2026-12-27 | [fix(source): preserve email autolinks, angle link targets, and nested…](https://github.com/hugohe3/ppt-master/commit/f5cba03fe44d589b6714baad0fcf10583ecd917f) | hugohe3 |
-| 2026-12-27 | [fix(source): remove the extra escapes mammoth 1.13.1 adds to DOCX tex…](https://github.com/hugohe3/ppt-master/commit/0ec856056162284ce54993650913e30e13dd148a) | WodenJay |
-| 2026-12-27 | [test(quick-verify): resolve temporary project root to match resolved …](https://github.com/hugohe3/ppt-master/commit/7dc548021223187b407d8770dc79a48eb53c1b75) | hugohe3 |
-| 2026-12-27 | [fix(tests): make six test modules pass on Windows (#409)](https://github.com/hugohe3/ppt-master/commit/d186a00f2ccd285544f767e5f72f05cfb437c72d) | WodenJay |
-| 2026-12-27 | [docs(mbb-consulting): clarify answer placement and check the storylin…](https://github.com/hugohe3/ppt-master/commit/eb5f0542d713afd676264bbcb15ba70adb0e8c98) | kevindesuyo |
-| 2026-12-27 | [fix(native-table): support run font stacks and multiline CJK fallback…](https://github.com/hugohe3/ppt-master/commit/da75e18ef4fc63c9bb25910f6fc6177bd8f71691) | hugohe3 |
+| 2026-12-28 | [feat(elements): add inline raw-SVG connect shorthand, structural hand…](https://github.com/hugohe3/ppt-master/commit/70c79e6f19d09583291b1c9bf26d406775ce210c) | hugohe3 |
+| 2026-12-28 | [feat(elements): add studio cutout, chart annotations, bindable connec…](https://github.com/hugohe3/ppt-master/commit/b2b44dfd7e3b2ac1b62cd722aec4236e9d4b8e4c) | hugohe3 |
+| 2026-12-28 | [feat(elements): diversify composition recall, surface Morph candidate…](https://github.com/hugohe3/ppt-master/commit/d10fc9e7008c32aaa4fb9e99b57afdfb7b481c7a) | hugohe3 |
+| 2026-12-27 | [fix(images): surface resolved backend first and welcome visual ground…](https://github.com/hugohe3/ppt-master/commit/cd1a7004be45eed9692b63d554f09d381dd6d8eb) | hugohe3 |
+| 2026-12-27 | [feat(prompts): require visual grounding on text-only briefs and bar c…](https://github.com/hugohe3/ppt-master/commit/87372d10e2275f7dbba8147f08f06693c917b3d6) | hugohe3 |
+| 2026-12-27 | [feat(composition-recall,quick-generate): add filtered list previews, …](https://github.com/hugohe3/ppt-master/commit/abdb748e9e85ef6f84de386d61f1fdb31baa67fa) | hugohe3 |
+| 2026-12-27 | [feat(composition-recall,svg-slide): surface silhouette previews and a…](https://github.com/hugohe3/ppt-master/commit/13a2e3bd0de415f586db0a73316192f3ade61ddd) | hugohe3 |
+| 2026-12-27 | [feat(animations): clarify fly-in origin sides and scrolling-strip Mor…](https://github.com/hugohe3/ppt-master/commit/5d14b5011920975b50eccc9b7e7399fa31339d32) | hugohe3 |
+| 2026-12-27 | [feat(composition-recall): group built-in studies by layout method](https://github.com/hugohe3/ppt-master/commit/20cbca93fbe63997e4566d5adb5c7a93edeea905) | hugohe3 |
+| 2026-12-27 | [feat(composition-recall): reuse curated layouts across photo sets](https://github.com/hugohe3/ppt-master/commit/e1286b7566cc0cf3b3f1ce314e504296c334687f) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

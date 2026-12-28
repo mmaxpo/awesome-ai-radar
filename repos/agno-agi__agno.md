@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.3.6](https://github.com/agno-agi/agno/releases/tag/v3.3.6) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 346.2 MB |
+| 💾 **Size** | 352.4 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
 ### [v3.3.6](https://github.com/agno-agi/agno/releases/tag/v3.3.6)
-<sub>2026-12-23 · 3d ago</sub>
+<sub>2026-12-23 · 4d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5)
-<sub>2026-12-18 · 8d ago</sub>
+<sub>2026-12-18 · 9d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4)
-<sub>2026-12-14 · 12d ago</sub>
+<sub>2026-12-14 · 13d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3)
-<sub>2026-12-11 · 15d ago</sub>
+<sub>2026-12-11 · 16d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2)
-<sub>2026-12-08 · 18d ago</sub>
+<sub>2026-12-08 · 19d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [feat: support elicitation and tasks for workflows on the AgentOS MCP …](https://github.com/agno-agi/agno/commit/4028a119b2e581e63675b65bf3155d2cf259ec27) | sannya-singal |
+| 2026-12-28 | [cookbook: serve the MCP link pause agent on AgentOS (#12502)](https://github.com/agno-agi/agno/commit/19f8f8e58d4b5c0639b9d32e2aa12a9fd6db3121) | sannya-singal |
 | 2026-12-23 | [chore: release 3.3.6 (#12611)](https://github.com/agno-agi/agno/commit/9e592534ac610099476f37b0f8a1a7fd3332a54f) | ysolanky |
 | 2026-12-23 | [feat: grant platform roles evaluation access with caller and target c…](https://github.com/agno-agi/agno/commit/288ae699178ff5611db5899a58c299661528f1f4) | ashpreetbedi |
 | 2026-12-23 | [feat: compose evaluation suites and compare local runs (#12613)](https://github.com/agno-agi/agno/commit/c5d6e9bd4b322e6a13b785d7367e0f052cca6b11) | ashpreetbedi |
@@ -102,8 +104,6 @@
 | 2026-12-23 | [fix: preserve read and aread on Super Agent turn contexts (#12610)](https://github.com/agno-agi/agno/commit/c557b940e091a09f1f5f058c71546b4ef09c6bc4) | ashpreetbedi |
 | 2026-12-23 | [test: fix stale integration tests failing on release `3.3.6` (#12621)](https://github.com/agno-agi/agno/commit/3c71d133bb46643803bf32e2cbe62a2f904f2394) | sannya-singal |
 | 2026-12-23 | [fix: make Mnemoverse cookbook feedback opt-in and remove import-time …](https://github.com/agno-agi/agno/commit/920551f658139868bbc939020a4dd140eaabe8fe) | Himanshu040604 |
-| 2026-12-23 | [feat: invoke registered tools without borrowing run context (#12606)](https://github.com/agno-agi/agno/commit/d6fff6b7ac84428f0a853424ff4522851571afc8) | ashpreetbedi |
-| 2026-12-23 | [feat: charge public quotas from request-scoped tools (#12605)](https://github.com/agno-agi/agno/commit/bc0f64c9e84938131fe824410630b5c8c4e8eac1) | ashpreetbedi |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

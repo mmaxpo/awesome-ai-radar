@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 104.1k |
+| ⭐ **Stars** | 104.2k |
 | 🍴 **Forks** | 12.0k |
 | 🐞 **Open issues + PRs** | [2.3k](https://github.com/NationalSecurityAgency/ghidra/issues) |
 | 💻 **Languages** | Java 87% · C++ 6% · HTML 4% · C 2% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `software-analysis` `disassembler` `reverse-engineering` |
-| 🕒 **Last activity** | 2026-12-23 (3d ago) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2019-03-01 |
 | 📦 **Latest release** | [Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) — 2026-10-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 398.9 MB |
+| 💾 **Size** | 399.0 MB |
 
 ## 📦 Recent releases
 
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [GP-0: Fixing gradle buildNatives from a distribution](https://github.com/NationalSecurityAgency/ghidra/commit/c5dfd33d93f7368e8a8b569c18a5d33af834e4f8) | ryanmkurtz |
-| 2026-12-23 | [Merge branch 'GP-0_ryanmkurtz_PR-10626_Kaushik2210_fix_unsigned-divide'](https://github.com/NationalSecurityAgency/ghidra/commit/85f3e33848145aa898853598ed90f9aa3c558fd5) | ryanmkurtz |
-| 2026-12-23 | [GP-0: Deprecating](https://github.com/NationalSecurityAgency/ghidra/commit/82c4669294b368f3d0fd66fc77a0f8fe09ea8fad) | ryanmkurtz |
-| 2026-12-23 | [GP-7711: Improving ClassSearcher performance (file access)](https://github.com/NationalSecurityAgency/ghidra/commit/5cf2bde4c2de5dcbd386e259a25d49e812e56846) | ryanmkurtz |
-| 2026-12-23 | [GP-7711: Improving ClassSearcher performance (regex)](https://github.com/NationalSecurityAgency/ghidra/commit/fbc7c88784cbfc5f658ae83d232fa4b28cd68aa9) | ryanmkurtz |
-| 2026-12-23 | [MathUtilities: fix unsignedDivide/unsignedModulo for large divisors](https://github.com/NationalSecurityAgency/ghidra/commit/53433c6c3df8a5ba0f0560e1ec7d78b2304eb8e8) | Kaushik2210 |
-| 2026-12-22 | [Merge remote-tracking branch 'origin/GP-7670-dragonmacher-mouse-bindi…](https://github.com/NationalSecurityAgency/ghidra/commit/15e05f55ce997b9348a9fa7418f07ca9d87353c7) | ryanmkurtz |
-| 2026-12-22 | [GP-7670 - Actions - Updated to prevent assigning mouse bindings to sh…](https://github.com/NationalSecurityAgency/ghidra/commit/02435d426fc9ddbccb04a1619a84dddba84af354) | dragonmacher |
-| 2026-12-22 | [Merge branch](https://github.com/NationalSecurityAgency/ghidra/commit/bce2f64b47fa702e3903d280f1013c93fc02a562) | ryanmkurtz |
-| 2026-12-22 | [StringUtilities: pad to a full character in toQuotedString](https://github.com/NationalSecurityAgency/ghidra/commit/f115e5e67a746da6eb950a491cb9c4701c4f38b8) | Kaushik2210 |
+| 2026-12-28 | [Merge branch 'GP-0_ryanmkurtz_PR-10655_gua1_macho-repeated-section-na…](https://github.com/NationalSecurityAgency/ghidra/commit/fd9cad40d4a5f598de674a0896efc38d35c0d247) | ryanmkurtz |
+| 2026-12-28 | [GP-0: Some improvements](https://github.com/NationalSecurityAgency/ghidra/commit/58fefe057540142f561219af136507c76df5e827) | ryanmkurtz |
+| 2026-12-28 | [Merge branch 'GP-0_ryanmkurtz_PR-10646_DmTomHL_docs_macos-jdk-path'](https://github.com/NationalSecurityAgency/ghidra/commit/21b7baa3faf2de9ae536a31c6fe232c5e30bc37c) | ryanmkurtz |
+| 2026-12-28 | [GP-0: Small changes](https://github.com/NationalSecurityAgency/ghidra/commit/93db1a4af02f5d7cc640b34817a4876832d074f1) | ryanmkurtz |
+| 2026-12-28 | [GP-0: Only set -XX:TieredStopAtLevel=1 for non-integration tests](https://github.com/NationalSecurityAgency/ghidra/commit/c3ab7982d1d878a50bdfee3a3afa2fab21da6764) | ryanmkurtz |
+| 2026-12-28 | [Merge remote-tracking branch 'origin/GP-0_d-millar_DebuggerGuestTrace…](https://github.com/NationalSecurityAgency/ghidra/commit/a36d0d541220a8a0411475b60348e23ee663a35b) | ryanmkurtz |
+| 2026-12-27 | [Mach-O loader: import files with repeated section names](https://github.com/NationalSecurityAgency/ghidra/commit/9658f84c6916e0eebcda79a32f7aa7080afee09d) | gua1 |
+| 2026-12-24 | [GP-0: override](https://github.com/NationalSecurityAgency/ghidra/commit/a00f98552451218abd6d8ce538c2788d3fcf4abe) | d-millar |
+| 2026-12-24 | [Merge branch 'GP-0_ryanmkurtz_PR-10640_Robotcell_docs_fix-domain-obje…](https://github.com/NationalSecurityAgency/ghidra/commit/289d5544ec93f7a24121c4e8262c28c536c7fcbb) | ryanmkurtz |
+| 2026-12-24 | [Merge branch 'GP-0_ryanmkurtz_PR-10639_Robotcell_docs_fix-tx-manager-…](https://github.com/NationalSecurityAgency/ghidra/commit/16ad8b5d04752b408c68a89db64291178404d86b) | ryanmkurtz |
 
 [See all commits ↗](https://github.com/NationalSecurityAgency/ghidra/commits)
 

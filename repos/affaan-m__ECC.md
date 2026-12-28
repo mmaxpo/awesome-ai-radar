@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 330.0k |
-| 🍴 **Forks** | 48.1k |
-| 🐞 **Open issues + PRs** | [292](https://github.com/affaan-m/ECC/issues) |
+| ⭐ **Stars** | 330.8k |
+| 🍴 **Forks** | 48.2k |
+| 🐞 **Open issues + PRs** | [313](https://github.com/affaan-m/ECC/issues) |
 | 💻 **Languages** | JavaScript 76% · Python 11% · Rust 10% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm` `mcp` `productivity` |
-| 🕒 **Last activity** | 2026-12-23 (3d ago) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v2.2.3](https://github.com/affaan-m/ECC/releases/tag/v2.2.3) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 67.6 MB |
+| 💾 **Size** | 67.3 MB |
 | 🌐 **Website** | https://ecc.tools |
 
 ## 📦 Recent releases
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [feat(cli): expose mcp-inventory through ecc and publish it (#4486)](https://github.com/affaan-m/ECC/commit/1ac9ecb1785281ed310d049b8561e09f8df6888e) | GhaziTrueAlpha |
+| 2026-12-28 | [build(deps): bump softprops/action-gh-release (#4578)](https://github.com/affaan-m/ECC/commit/7959e91ab49718f7e82f63915193404b93ea316a) | dependabot[bot] |
 | 2026-12-23 | [fix(project-detect): count Symfony as a backend for fullstack project…](https://github.com/affaan-m/ECC/commit/88e768f5966094ce7ee163d205ce61c0a566ae31) | shoyann |
 | 2026-12-23 | [fix(taste): read and write config, graph and concat files as UTF-8 (#…](https://github.com/affaan-m/ECC/commit/25f044221f7ee83d5f77d41b92592221516b4401) | Lupin133 |
 | 2026-12-23 | [fix: accept UTF-8 BOM in Claude and OpenCode config readers (#4431)](https://github.com/affaan-m/ECC/commit/c2b761e6b59a08233e5fb8292a9ddd4cf64cbba2) | Akshat-Agrawal18 |
@@ -102,8 +104,6 @@
 | 2026-12-23 | [fix(opencode): preserve nested dir paths and ..-prefixed filenames in…](https://github.com/affaan-m/ECC/commit/fb71ac273ddd59baddd127d96d90dc4b8381f7be) | vicim2020-source |
 | 2026-12-23 | [fix(hooks): price 1h cache writes and current Claude models correctly…](https://github.com/affaan-m/ECC/commit/e742e243f7cd73ce93a1132b435853f3d35e076c) | uKeps |
 | 2026-12-22 | [Merge pull request #4457 from affaan-m/maintainer/python-origin-console](https://github.com/affaan-m/ECC/commit/40de59afeb0e345d880c9847ee7e4abaf77a918e) | haelyra |
-| 2026-12-22 | [fix(install): reject a separate .git path component](https://github.com/affaan-m/ECC/commit/8db6bbbdf0ba002671d49e8df8862d2c53d972f6) | haelyra |
-| 2026-12-22 | [fix(hooks): warn about console.log in directories like javascripts/](https://github.com/affaan-m/ECC/commit/d1bca598cfb1fe27f7825ccc400d872c5ae18215) | z4forzubair |
 
 [See all commits ↗](https://github.com/affaan-m/ECC/commits)
 

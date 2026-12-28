@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 37.2k |
-| 🍴 **Forks** | 908 |
-| 🐞 **Open issues + PRs** | [166](https://github.com/casey/just/issues) |
+| 🍴 **Forks** | 910 |
+| 🐞 **Open issues + PRs** | [168](https://github.com/casey/just/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-25 (2d ago) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2016-06-17 |
 | 📦 **Latest release** | [1.60.0](https://github.com/casey/just/releases/tag/1.60.0) — 2026-12-20 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.60.0](https://github.com/casey/just/releases/tag/1.60.0)
-<sub>2026-12-20 · 7d ago</sub>
+<sub>2026-12-20 · 8d ago</sub>
 
 > **Changed**
 > - Replace `dotenvy` with a recursive descent parser ([#3807](https://github.com/casey/just/pull/3807) by [casey](https://github.com/casey))
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [Include complete alias target path in JSON output (#3828)](https://github.com/casey/just/commit/49b3ff4ba76476d8a8e18cb9fdbca0ab45826de0) | casey |
 | 2026-12-25 | [Don't take completion prefix from arguments after current (#3826)](https://github.com/casey/just/commit/d3ddfb5f461a56d4ff12682e00365f039e536ca8) | casey |
 | 2026-12-25 | [Handle completions with a search dir prefix correctly (#3825)](https://github.com/casey/just/commit/50874795302673d3b7faa28eae6386984e4cd031) | casey |
 | 2026-12-24 | [Fix single-quoted string escape example (#3824)](https://github.com/casey/just/commit/13b12753ba88e0b978f66139e8468e7d8a43672b) | casey |
@@ -103,7 +104,6 @@
 | 2026-12-22 | [Allow modules to be defined inline (#3818)](https://github.com/casey/just/commit/a2c3d495ab336d27ad48fc1012ae535ec6cb043d) | casey |
 | 2026-12-22 | [Store AST on parser (#3817)](https://github.com/casey/just/commit/7b1914ed7d48aae02c006fb7067b5bfb81eee209) | casey |
 | 2026-12-22 | [Store origin on parser (#3816)](https://github.com/casey/just/commit/ed40657e88ae3591540334d153246722ff7cfafa) | casey |
-| 2026-12-22 | [Include `script_interpreter` in JSON dump (#3815)](https://github.com/casey/just/commit/e77fb01486da3ca761107e214710680cd275cf42) | casey |
 
 [See all commits ↗](https://github.com/casey/just/commits)
 

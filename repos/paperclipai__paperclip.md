@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.7k |
+| ⭐ **Stars** | 124.9k |
 | 🍴 **Forks** | 20.8k |
 | 🐞 **Open issues + PRs** | [7.0k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 93% · JavaScript 3% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0) — 2026-12-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 676.0 MB |
+| 💾 **Size** | 677.1 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0)
-<sub>2026-12-22 · 4d ago</sub>
+<sub>2026-12-22 · 5d ago</sub>
 
 > **Paperclip v2026.1221.0**
 > > Released: 2026-12-21
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0)
-<sub>2026-12-14 · 12d ago</sub>
+<sub>2026-12-14 · 13d ago</sub>
 
 > **Paperclip v2026.1214.0**
 > > Released: 2026-12-14
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · 24d ago</sub>
+<sub>2026-12-03 · 25d ago</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -69,7 +69,7 @@
 > …
 
 ### [v2026.1207.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1207.0)
-<sub>2026-12-08 · 19d ago</sub>
+<sub>2026-12-08 · 20d ago</sub>
 
 > **Paperclip v2026.1207.0**
 > > Released: 2026-12-07
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [fix(server): preserve secret preflight error codes and classify as mi…](https://github.com/paperclipai/paperclip/commit/9f49a087ceb499522869d86a4f0e81a3a9cbae5e) | cryppadotta |
-| 2026-12-27 | [fix(native-runtime): retry transient 40P01 deadlocks in API capture r…](https://github.com/paperclipai/paperclip/commit/4f3482e26845faf517b77c88cefbfd636cdb5de6) | cryppadotta |
-| 2026-12-27 | [fix(native-runtime): preserve plugin task settled exit proof and erro…](https://github.com/paperclipai/paperclip/commit/08dc108295c2c017a2082df5cbd50c22c9701517) | cryppadotta |
-| 2026-12-27 | [fix(native-runtime): record which predecessor status left an exact re…](https://github.com/paperclipai/paperclip/commit/50ddda90425bd35891692cb0fc9b3decbc788810) | paperclipbugbot |
-| 2026-12-27 | [fix(heartbeat): keep a resumed native run waiting when its reviewed c…](https://github.com/paperclipai/paperclip/commit/75770b234f0a28286374061ee8c2eb0d83d6cf83) | paperclipbugbot |
-| 2026-12-27 | [fix(server): name the scheduled-retry check in receipt-limit stop rep…](https://github.com/paperclipai/paperclip/commit/14e0591eb23616f36771556e5c9eb1e051c75925) | paperclipbugbot |
-| 2026-12-27 | [feat(inbox): add an employee-only three-column decision inbox (#27403)](https://github.com/paperclipai/paperclip/commit/eebc152edba9a237a9832a079c96e0f6c18e392c) | scotttong |
-| 2026-12-27 | [fix(native-runtime): name retained Runner state evidence when a suspe…](https://github.com/paperclipai/paperclip/commit/e598764b711b8059902f3cd74f53cfd2b0e7cb2c) | paperclipbugbot |
-| 2026-12-27 | [fix(github): settle a follow-up from the run that took it as its obje…](https://github.com/paperclipai/paperclip/commit/c77a4386d5debde5e92ad0639729b8e459a19fb1) | paperclipbugbot |
-| 2026-12-27 | [fix(runner): derive outbound WSS URL from HTTPS PAPERCLIP_PUBLIC_URL …](https://github.com/paperclipai/paperclip/commit/3c55edb9311cd95fb80b2139d16b1073e85250ce) | cryppadotta |
+| 2026-12-28 | [fix(evals): read validated compatibility choices in question resume (…](https://github.com/paperclipai/paperclip/commit/b010c0e0ca16e95742d28791290fcd44366373fb) | cryppadotta |
+| 2026-12-28 | [fix(heartbeat): retry transient 08P01 and socket DB errors in setup a…](https://github.com/paperclipai/paperclip/commit/dd63b26a103f323fad8ad8321acf018e416f1048) | cryppadotta |
+| 2026-12-28 | [fix(native-runtime): allow cold fallback and active reattach lease re…](https://github.com/paperclipai/paperclip/commit/b068a67d86efb26498e54ed828d68f702942503e) | cryppadotta |
+| 2026-12-28 | [fix(server): align plugin task stop/status timeouts, cleanup wait, an…](https://github.com/paperclipai/paperclip/commit/f0bd09ed9bd79f3c39d84617d687f6df3a2ecf41) | cryppadotta |
+| 2026-12-28 | [fix(runner): handle slow warm startup/liveness and preserve restore s…](https://github.com/paperclipai/paperclip/commit/bee1955c0bc15fd6201d14842ad6498f742fee80) | cryppadotta |
+| 2026-12-28 | [fix(server): scope externalChatContinuation to external-chat source r…](https://github.com/paperclipai/paperclip/commit/856aae3c1ef5559ab0ba88861e9fc965954a0fa7) | cryppadotta |
+| 2026-12-28 | [fix(recovery): stop non-retryable preflight retries and stale trustPr…](https://github.com/paperclipai/paperclip/commit/46556b1454b822d0da30e16133b0381a11ca90f8) | cryppadotta |
+| 2026-12-28 | [fix(issues): stop active native runs before board status leaves in_pr…](https://github.com/paperclipai/paperclip/commit/addc4c5fd7f9ab103a9fc7e263805d0edd2711fa) | cryppadotta |
+| 2026-12-28 | [fix(server): remove parallel DB wait race in project context attach a…](https://github.com/paperclipai/paperclip/commit/338b20132403cd71ba20830cbb86c0392d72b8cd) | cryppadotta |
+| 2026-12-28 | [fix(server): retry a deadlocked tool invocation insert under parent l…](https://github.com/paperclipai/paperclip/commit/3243d2888cef392788f6c4b2531db302d5163477) | paperclipbugbot |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

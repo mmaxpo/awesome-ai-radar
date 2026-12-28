@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 23.9k |
+| ⭐ **Stars** | 24.1k |
 | 🍴 **Forks** | 2.0k |
-| 🐞 **Open issues + PRs** | [131](https://github.com/img2threejs/img2threejs/issues) |
-| 💻 **Languages** | Python 97% · JavaScript 3% |
+| 🐞 **Open issues + PRs** | [132](https://github.com/img2threejs/img2threejs/issues) |
+| 💻 **Languages** | Python 96% · JavaScript 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `3d` `ai-agents` `claude-code` `computer-graphics` `generative` `image-to-3d` `procedural-generation` `threejs` `typescript` `webgl` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-07-15 |
-| 📦 **Latest release** | [v2.5.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.0) — 2026-12-16 |
+| 📦 **Latest release** | [v2.5.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.1) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 46.9 MB |
+| 💾 **Size** | 47.5 MB |
 | 🌐 **Website** | https://img2threejs.io |
 
 ## 📦 Recent releases
 
+### [v2.5.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.1)
+<sub>2026-12-28 · today</sub>
+
+> **Highlights**
+> - **Optional action runtime.** One action clock drives a ring that follows a socket and a sound the user explicitly enables. A projected-size triangle budget swaps a static mesh for lighter geometry your application supplies, then restores the original up close. See the [guide and example](https://github.com/img2threejs/img2threejs/blob/v2.5.1/docs/action-runtime.md).
+> - **Weapon prompt.** Attach a weapon reference image and [copy the prompt from the README](https://github.com/img2threejs/img2threejs/blob/v2.5.1/README.md#create-a-weapon-with-an-epic-ultimate).
+> - **Fix.** Instanced clusters now emit the helper their base geometry needs.
+> The runtime is opt-in and does not change reconstruction defaults. The npm installer is versioned separately and is not part of this release.
+> **What's Changed**
+> …
+
 ### [v2.5.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.0)
-<sub>2026-12-16 · 11d ago</sub>
+<sub>2026-12-16 · 12d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -44,7 +55,7 @@
 > **Full Changelog**: https://github.com/img2threejs/img2threejs/compare/v2.5...v2.5.0
 
 ### [v2.5](https://github.com/img2threejs/img2threejs/releases/tag/v2.5)
-<sub>2026-12-16 · 11d ago</sub>
+<sub>2026-12-16 · 12d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -53,7 +64,7 @@
 > **Full Changelog**: https://github.com/img2threejs/img2threejs/compare/v2.4...v2.5
 
 ### [v2.4](https://github.com/img2threejs/img2threejs/releases/tag/v2.4)
-<sub>2026-12-14 · 13d ago</sub>
+<sub>2026-12-14 · 14d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -74,31 +85,20 @@
 > * docs: add PLUGINS.md — installing and using plugins from the pipeline side by @kokorolx in https://github.com/img2threejs/img2threejs/pull/166
 > …
 
-### [v2.0.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.0.0) — 2.0.0: The Plugin Update
-<sub>2026-09-06 · 3mo ago</sub>
-
-> **The Plugin Update.** The plugin ecosystem — domain registry, img2 harness, plugin-served domains — ships as its own major, pulled forward from the original Procedural World bundle.
-> **Breaking**
-> - **`animated-character` is served by the installed [plugin-character](https://github.com/img2threejs/plugin-character)** (`img2 add img2threejs/plugin-character`, harness >= 0.2.3). The in-repo domain module is removed; without the plugin the profile fails loud naming what is available, and an in-flight workspace is refused while the provider is absent, resuming unchanged on reinstall.
-> - **CS2 is extracted into [plugin-cs2](https://github.com/img2threejs/plugin-cs2)** and **a domain is no longer inferred from the target's name** — `detect_cs2_intent` and its 17-keyword table are removed; declare the domain (`--profile cs2`) instead.
-> - Local spec search defaults to `core_3d` rather than `cs2`; `objectClass.cs2` is replaced by `objectClass.domain: "<id>"`; `weapon-v1.4` no longer requires a CS2 marker to pass strict validation.
-> **Added**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [Merge pull request #219 from img2threejs/hoainho/feat-action-runtime-484](https://github.com/img2threejs/img2threejs/commit/6b26892227ab1c708008e729432b14a30f4b9e3d) | hoainho |
+| 2026-12-28 | [chore: set core to 2.5.1 and add its release notes](https://github.com/img2threejs/img2threejs/commit/d97c3e238f8837cb3ce9362339206feb5797002c) | hoainho |
+| 2026-12-28 | [docs: add a copyable weapon ultimate prompt](https://github.com/img2threejs/img2threejs/commit/dd9e17af352c1e4d7674f5f4eba5d1a053985fcc) | hoainho |
+| 2026-12-28 | [Fix detail-budget disposal during geometry construction](https://github.com/img2threejs/img2threejs/commit/111df32cf4cb3ab6a8702796fe81107ec23aa2f4) | hoainho |
+| 2026-12-28 | [Cover action runtime boundaries and preserve release doc gates](https://github.com/img2threejs/img2threejs/commit/c907faccd05281314a25cc2498fdea0db67d50d5) | hoainho |
+| 2026-12-28 | [Add opt-in triangle budgets and synchronized action effects](https://github.com/img2threejs/img2threejs/commit/9dda3659fff98eb271b0672215717eacfa29a756) | hoainho |
 | 2026-12-22 | [Merge pull request #214 from gn01763009/fix/instanced-cluster-helper-…](https://github.com/img2threejs/img2threejs/commit/d4a67955a83f4b8c9a2a4da02fe9443f13c560e4) | hoainho |
 | 2026-12-21 | [test(routing): replay frozen Core with current producer bytes](https://github.com/img2threejs/img2threejs/commit/711c748544709c8993e6ac37a88a5b5d93101135) | gn01763009 |
 | 2026-12-21 | [fix(stage3): emit the helper an instanced-cluster's baseGeometry needs](https://github.com/img2threejs/img2threejs/commit/0ffb3a7e1af4299b5cead0567d7fe8a170244b5c) | gn01763009 |
 | 2026-12-19 | [Merge pull request #212 from img2threejs/hoainho/download-stats](https://github.com/img2threejs/img2threejs/commit/959fb8ee7efb1d6a3fa29c670866517c60c0814f) | hoainho |
-| 2026-12-19 | [fix: prefer the Actions token and show cumulative npm downloads](https://github.com/img2threejs/img2threejs/commit/e3dd6edd980dc795d11a69d792bc751762486a1c) | hoainho |
-| 2026-12-19 | [feat: record all-time download stats and prepare npm CLI 0.3.0](https://github.com/img2threejs/img2threejs/commit/6822e16caeaf67c9a3b57e4a40054bfca2fd76fc) | hoainho |
-| 2026-12-16 | [Merge pull request #211 from img2threejs/hoainho/fix-209-procedural-g…](https://github.com/img2threejs/img2threejs/commit/6717911d843785cbd9c7f5dadc2f1730c4fc4830) | hoainho |
-| 2026-12-16 | [test: bind agent no-proof and mandatory-stop rules to whole clauses](https://github.com/img2threejs/img2threejs/commit/a452a3ffde2b44a0742d5b5a43bc86a4f0496d46) | hoainho |
-| 2026-12-16 | [test: pin agent install rule, restored safeguards and real domain amb…](https://github.com/img2threejs/img2threejs/commit/f4c85c4f0caef3bb0b394a4d87738b1d9fc2037d) | hoainho |
-| 2026-12-16 | [fix: restore standalone procedural guidance after #209](https://github.com/img2threejs/img2threejs/commit/9f751a45d20bd0c038a7d426cdcf367f35f5f0dc) | hoainho |
 
 [See all commits ↗](https://github.com/img2threejs/img2threejs/commits)
 

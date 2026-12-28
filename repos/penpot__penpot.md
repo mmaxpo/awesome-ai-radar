@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 63.8k |
+| ⭐ **Stars** | 63.9k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [913](https://github.com/penpot/penpot/issues) |
-| 💻 **Languages** | Clojure 80% · Rust 5% · TypeScript 5% · JavaScript 4% · SCSS 2% |
+| 🐞 **Open issues + PRs** | [910](https://github.com/penpot/penpot/issues) |
+| 💻 **Languages** | Clojure 81% · Rust 5% · TypeScript 5% · JavaScript 4% · SCSS 2% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2015-12-29 |
 | 📦 **Latest release** | [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0) — 2026-12-09 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 448.7 MB |
+| 💾 **Size** | 449.5 MB |
 | 🌐 **Website** | https://penpot.app |
 
 ## 📦 Recent releases
 
 ### [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0)
-<sub>2026-12-09 · 17d ago</sub>
+<sub>2026-12-09 · 19d ago</sub>
 
 > **:boom: Breaking changes & Deprecations**
 > **Make the legacy-db file data backend read-only**
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [:zap: Estimate audit consumer lag from the visible frontier](https://github.com/penpot/penpot/commit/e5613dd5bbf72645c6eae7a45cc6e086578217f4) | niwinz |
-| 2026-12-26 | [:fire: Retire the legacy SSE import-binfile RPC](https://github.com/penpot/penpot/commit/f89dacc1d76ae2e5d0acbb1c7979caa891f24e14) | niwinz |
-| 2026-12-25 | [:sparkles: Separate editor saves from recovery and preserve file hist…](https://github.com/penpot/penpot/commit/7d269efb394d2a54f0b4c7faf637c87a1e2d1a45) | niwinz |
-| 2026-12-24 | [:sparkles: Accept duration values for audit consumer pauses](https://github.com/penpot/penpot/commit/7a27d5e1ab79636a59c01a9169dc4074d000a46a) | niwinz |
-| 2026-12-24 | [Merge pull request #13997 from penpot/alotor-component-improvements](https://github.com/penpot/penpot/commit/9546b1947221fbc2259ad275fce96cda15b48a51) | niwinz |
-| 2026-12-24 | [:lipstick: Format the plugin file export options](https://github.com/penpot/penpot/commit/e7f3143527ad29b7a33d083f0e5acb273284072d) | niwinz |
-| 2026-12-24 | [:bug: Preserve converted text overrides after a rollback](https://github.com/penpot/penpot/commit/811170d8425191cb1593b30058adcf0c30b87c34) | niwinz |
-| 2026-12-24 | [:zap: Leave the generated component tests out of the CI](https://github.com/penpot/penpot/commit/34a084a1cb10ab618e90e026b40a0424831dc435) | Alotor |
-| 2026-12-24 | [:fire: Drop the keyboard test of the components v2 info dialog](https://github.com/penpot/penpot/commit/522c131557d64d01ea7c37c04f37141bf768c7c6) | Alotor |
-| 2026-12-24 | [:bug: Let the component tests clean up a store never filled](https://github.com/penpot/penpot/commit/0fbeb9fd3f86902548b776f834badd8da9c68b95) | Alotor |
+| 2026-12-28 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/ff0dd2134b9b08e02ba95f6bed42b76fcd8656c0) | niwinz |
+| 2026-12-28 | [Merge remote-tracking branch 'origin/main' into staging](https://github.com/penpot/penpot/commit/17a15597b8ab9a4bda3f61e6928bb32d7dabb27c) | niwinz |
+| 2026-12-28 | [Merge remote-tracking branch 'origin/develop' into develop](https://github.com/penpot/penpot/commit/d7f0f5d72210624cd294af7ba873c4b008575c5c) | niwinz |
+| 2026-12-28 | [:globe_with_meridians: Rehash and validate translations](https://github.com/penpot/penpot/commit/654d259bb7e85b7bf4e922eb5c73732fa8bce7f4) | niwinz |
+| 2026-12-28 | [:arrow_up: Update GitHub Actions (#13905)](https://github.com/penpot/penpot/commit/a98a1cb2e1b665e1edec0c9de6fd2062a157729e) | penpot-renovate[bot] |
+| 2026-12-28 | [:arrow_up: Update DHI base images (#13981)](https://github.com/penpot/penpot/commit/059cf1724541aa2cf1d08af00e2ed3ab4b6dac01) | penpot-renovate[bot] |
+| 2026-12-28 | [:arrow_up: Update dependency pnpm to v12.31.0 (#14035)](https://github.com/penpot/penpot/commit/27163ccb1dbb5484a993934671b1af5c08451ffe) | penpot-renovate[bot] |
+| 2026-12-28 | [:globe_with_meridians: Add translations for: French (Canada)](https://github.com/penpot/penpot/commit/ad346abbd807c9f1bd9b6b96e26a2c109c537380) | Andrey Antukh |
+| 2026-12-28 | [:globe_with_meridians: Add translations for: Hindi](https://github.com/penpot/penpot/commit/94707f34ef62ccef307c0e499b2472038b105eda) | Andrey Antukh |
+| 2026-12-28 | [:globe_with_meridians: Add translations for: Swedish](https://github.com/penpot/penpot/commit/74ad291328e96a90882aa80972f6e9f9ead80e65) | Andrey Antukh |
 
 [See all commits ↗](https://github.com/penpot/penpot/commits)
 

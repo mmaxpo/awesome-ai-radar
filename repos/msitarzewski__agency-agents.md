@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 178.3k |
+| ⭐ **Stars** | 178.6k |
 | 🍴 **Forks** | 29.2k |
-| 🐞 **Open issues + PRs** | [299](https://github.com/msitarzewski/agency-agents/issues) |
-| 💻 **Languages** | Shell 86% · Python 13% |
+| 🐞 **Open issues + PRs** | [296](https://github.com/msitarzewski/agency-agents/issues) |
+| 💻 **Languages** | Shell 87% · Python 13% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2025-10-13 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 5.7 MB |
+| 💾 **Size** | 5.6 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [Merge pull request #1400 from msitarzewski/docs/license-copyright](https://github.com/msitarzewski/agency-agents/commit/fd23acfd643df79c208da537d94a2ba7afc1fe6a) | msitarzewski |
+| 2026-12-28 | [Merge pull request #1398 from kevin9327/fix-antigravity-link](https://github.com/msitarzewski/agency-agents/commit/589a1bbd907d7f78dcd80a4a623fc637fedd67ff) | msitarzewski |
+| 2026-12-27 | [Merge pull request #1397 from msitarzewski/integrate/mcode-1346](https://github.com/msitarzewski/agency-agents/commit/6b6f7029be31e25f07aa6abe4e60eda1094a05c5) | msitarzewski |
+| 2026-12-27 | [Update copyright holder in LICENSE](https://github.com/msitarzewski/agency-agents/commit/df1f31249d881680fb4c0f1796b3ad41e5ff34cb) | msitarzewski |
+| 2026-12-27 | [Fix dead Antigravity link](https://github.com/msitarzewski/agency-agents/commit/a4c069cdc42db50ef2fa506953ea48934ecbe744) | kevin9327 |
+| 2026-12-27 | [fix(install): protect existing MiniMax Code data and skills](https://github.com/msitarzewski/agency-agents/commit/0a604ecf6bd2a1fd9e2c0979c66735c1f01a9e5d) | msitarzewski |
+| 2026-12-27 | [Merge #1346: add MiniMax Code (mcode) skill integration](https://github.com/msitarzewski/agency-agents/commit/67b1d3d1be1216b0016baf1e447da26ab62baeed) | msitarzewski |
 | 2026-12-26 | [Merge pull request #1395 from msitarzewski/docs/sponsor-section](https://github.com/msitarzewski/agency-agents/commit/4f675ffa9dea9397de3e02fc49ac8d2c4c74073e) | msitarzewski |
 | 2026-12-26 | [docs(sponsors): Sustainers choose a project other than The Agency](https://github.com/msitarzewski/agency-agents/commit/fc9a607b8f8945c2a6ad89557545241139c1de2d) | msitarzewski |
 | 2026-12-26 | [docs(sponsors): match the tiers on offer and tighten the policy](https://github.com/msitarzewski/agency-agents/commit/b6506edb5c1d461fbd2fde17e7bb8afa08c11f6e) | msitarzewski |
-| 2026-12-26 | [Merge pull request #1394 from msitarzewski/integrate/trae-1382](https://github.com/msitarzewski/agency-agents/commit/b8426d6313d39f733f139feae19600b8082eff61) | msitarzewski |
-| 2026-12-26 | [Add sponsor section to README and SPONSORS.md](https://github.com/msitarzewski/agency-agents/commit/da69f25aa7454dcab74c79b19313f5860a4d2b38) | msitarzewski |
-| 2026-12-26 | [docs(trae): fix the project install command and note folder trust](https://github.com/msitarzewski/agency-agents/commit/370ae0f88a646c7f04b20cd79777b4618f07879e) | msitarzewski |
-| 2026-12-26 | [Merge #1382: add Trae skill integration](https://github.com/msitarzewski/agency-agents/commit/06bf1086f3b050c85beecad9c312a67c4672b881) | msitarzewski |
-| 2026-12-26 | [Merge pull request #1393 from msitarzewski/fix/install-overlap-messages](https://github.com/msitarzewski/agency-agents/commit/687985bce193e5e3f21a40723bab5cba8a7b0a4b) | msitarzewski |
-| 2026-12-26 | [fix(install): correct the messages after overlapping or interrupted i…](https://github.com/msitarzewski/agency-agents/commit/7504838b727b97af6a58b45624e49fd7de22d9a0) | msitarzewski |
-| 2026-12-25 | [Merge pull request #1390 from msitarzewski/fix/install-preserve-user-…](https://github.com/msitarzewski/agency-agents/commit/da7d0e86cf249f9912e9352c0e882ad52b7d8b54) | msitarzewski |
 
 [See all commits ↗](https://github.com/msitarzewski/agency-agents/commits)
 

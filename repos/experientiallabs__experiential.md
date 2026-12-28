@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 26.3k |
-| 🍴 **Forks** | 411 |
-| 🐞 **Open issues + PRs** | [251](https://github.com/experientiallabs/experiential/issues) |
+| ⭐ **Stars** | 26.5k |
+| 🍴 **Forks** | 414 |
+| 🐞 **Open issues + PRs** | [252](https://github.com/experientiallabs/experiential/issues) |
 | 💻 **Languages** | Python 71% · Rust 16% · TypeScript 12% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-06-24 |
 | 📦 **Latest release** | [exp-code-desktop-v0.2.1](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.2.1) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 140.9 MB |
+| 💾 **Size** | 141.1 MB |
 | 🌐 **Website** | https://experientiallabs.ai |
 
 ## 📦 Recent releases
 
 ### [sdk-0.8.0rc1](https://github.com/experientiallabs/experiential/releases/tag/sdk-0.8.0rc1) — Experiential 0.8.0rc1 _(pre-release)_
-<sub>2026-12-23 · 3d ago</sub>
+<sub>2026-12-23 · 4d ago</sub>
 
 > **Experiential 0.8.0rc1** is a release candidate for [#1638](https://github.com/experientiallabs/experiential/pull/1638). It packages commit `6730832007` with only the project and lockfile version changed.
 > This breaking release focuses on serving, capture, trace preparation, environment builds and evaluation. It removes the legacy optimization workflow. Check the [release scope](https://github.com/experientiallabs/experiential/blob/sdk-0.8.0rc1/docs/release-scope.md) before upgrading. The native gateway requirement remains `exp-gateway-native==0.3.226`.
@@ -47,7 +47,7 @@
 > …
 
 ### [exp-code-desktop-v0.2.1](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.2.1) — Exp Desktop 0.2.1
-<sub>2026-12-21 · 6d ago</sub>
+<sub>2026-12-21 · 7d ago</sub>
 
 > Exp Desktop 0.2.1
 > **What's new**
@@ -58,7 +58,7 @@
 > …
 
 ### [exp-code-desktop-v0.2.0](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.2.0) — Exp Desktop 0.2.0
-<sub>2026-12-20 · 6d ago</sub>
+<sub>2026-12-20 · 7d ago</sub>
 
 > Exp Desktop 0.2.0
 > Choose an installer for your computer. Exp Desktop includes the exp-code agent and its runtime.
@@ -69,12 +69,12 @@
 > …
 
 ### [exp-code-v0.1.17](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.17) — exp-code 0.1.17
-<sub>2026-12-16 · 10d ago</sub>
+<sub>2026-12-16 · 11d ago</sub>
 
 > exp-code 0.1.17: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 
 ### [exp-code-v0.1.16](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.16) — exp-code 0.1.16
-<sub>2026-12-12 · 14d ago</sub>
+<sub>2026-12-12 · 15d ago</sub>
 
 > exp-code 0.1.16: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 
@@ -82,6 +82,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [release: 0.8.1 (#1696)](https://github.com/experientiallabs/experiential/commit/1a89a827b9ca86a91077e53f43b4dd2a620f41b3) | SilenNaihin |
+| 2026-12-28 | [Gateway: per-rung upstream_session_id names the conversation upstream…](https://github.com/experientiallabs/experiential/commit/944ff75457c8c79f44e1a498af3b913d3a13b992) | SilenNaihin |
 | 2026-12-24 | [Gateway: a relayed Alibaba data-inspection verdict is a refusal, not …](https://github.com/experientiallabs/experiential/commit/9f021c49c9b3c68eba74e02769191028fe8e5d70) | SilenNaihin |
 | 2026-12-24 | [Video poller: claim each provider poll atomically (one poll per job p…](https://github.com/experientiallabs/experiential/commit/a60103853592bdd71d26565d9dfc9010520ff32a) | SilenNaihin |
 | 2026-12-24 | [Prepare Experiential 0.8.0 with trace-based builds and evaluation (#1…](https://github.com/experientiallabs/experiential/commit/a90b3d881aaf51136fec3d41a905d816fbeb4aa5) | CameronTaylorFL |
@@ -90,8 +92,6 @@
 | 2026-12-21 | [Gateway: name the limit behind a lane_saturated refusal on the failur…](https://github.com/experientiallabs/experiential/commit/0c14d508d4c9ccd882acb6368fdff2e51bba2b4c) | SilenNaihin |
 | 2026-12-21 | [Exp Desktop 0.2.1: follow-ups from 0.2.0 review and release prep (#1658)](https://github.com/experientiallabs/experiential/commit/158cdd178b54f2c95d95ba705210d1c9d07b878b) | SilenNaihin |
 | 2026-12-21 | [Exp Desktop: macOS bundle is Exp Desktop.app, so the menu bar and Doc…](https://github.com/experientiallabs/experiential/commit/19ebf9a0b3126bb18b403ab1ad7e3f4dcd661606) | SilenNaihin |
-| 2026-12-20 | [Exp Desktop 0.2.0: new name, 19 languages, home screen, steering, cle…](https://github.com/experientiallabs/experiential/commit/8f61f9d58f15182bbc3da4c84fc296ff937eaba8) | SilenNaihin |
-| 2026-12-20 | [Batches and files: a host's typed key refusal answers as written, nev…](https://github.com/experientiallabs/experiential/commit/19de2b867d717b09342dfae116f746dde9e51319) | SilenNaihin |
 
 [See all commits ↗](https://github.com/experientiallabs/experiential/commits)
 

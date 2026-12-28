@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 585 |
+| ⭐ **Stars** | 586 |
 | 🍴 **Forks** | 37 |
-| 🐞 **Open issues + PRs** | [359](https://github.com/cables-gl/cables/issues) |
+| 🐞 **Open issues + PRs** | [361](https://github.com/cables-gl/cables/issues) |
 | 💻 **Languages** | JavaScript 90% · GLSL 9% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2015-06-05 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 514.0 MB |
+| 💾 **Size** | 514.2 MB |
 | 🌐 **Website** | https://cables.gl |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [comment/format](https://github.com/cables-gl/cables/commit/7edd23a7f3685a2b20bc50d0869ef62fafe7b3b6) | pandrr |
+| 2026-12-27 | [small fixes](https://github.com/cables-gl/cables/commit/ced4816e2124bb305ab7c926ae063e922afb3adf) | pandrr |
+| 2026-12-27 | [quaentization/anim switching etc](https://github.com/cables-gl/cables/commit/62039b7518ac0341daae98cd97d9d421958ea221) | pandrr |
+| 2026-12-27 | [quantized shorts](https://github.com/cables-gl/cables/commit/73984294961f1f90830fc8827f5f0c5acd5f71c8) | pandrr |
+| 2026-12-27 | [node.matrix support](https://github.com/cables-gl/cables/commit/52d1a4083792fe2911a13fe18d758ef5cf14c778) | pandrr |
+| 2026-12-27 | [fix scale/offset only](https://github.com/cables-gl/cables/commit/8fc0c08f98ec5a62589fe9f71c4aaec6a340ed23) | pandrr |
+| 2026-12-27 | [normal calc switch tweak](https://github.com/cables-gl/cables/commit/6b947468ec9a8512eb251057bf88c251a16e94ce) | pandrr |
+| 2026-12-27 | [default value](https://github.com/cables-gl/cables/commit/0aa349fef24b7104ea95a7496e9c9b51a4cbb017) | pandrr |
+| 2026-12-27 | [gltf 6 - sgrb conversion](https://github.com/cables-gl/cables/commit/bb89a673e04f491a235b4da7a1d6eda9830c3a81) | pandrr |
 | 2026-12-26 | [gradient color mul](https://github.com/cables-gl/cables/commit/fcc95606679593276b99a57b15912de1ae8e63db) | pandrr |
-| 2026-12-26 | [pcf sampling](https://github.com/cables-gl/cables/commit/d0a93a784a860451161f9f3dde1750e87017d546) | pandrr |
-| 2026-12-26 | [rename tonemap](https://github.com/cables-gl/cables/commit/4354021ed5c64809c0a291669447e84ac1934df0) | pandrr |
-| 2026-12-26 | [tonemap](https://github.com/cables-gl/cables/commit/32d7b03f90b66d8512da766ac4170ad4ab8b3079) | pandrr |
-| 2026-12-26 | [shadows](https://github.com/cables-gl/cables/commit/65bcfc300ec2e373eff9992cac8b18564d9ca695) | pandrr |
-| 2026-12-23 | [jsdoc](https://github.com/cables-gl/cables/commit/9be341834f9fd80b3f0bb62136e58f85eb79f1c7) | pandrr |
-| 2026-12-23 | [Merge branch 'develop' of github.com:cables-gl/cables into develop](https://github.com/cables-gl/cables/commit/a4d4da23ae0eec3cf591ab62e75f9fc4b1172b54) | pandrr |
-| 2026-12-23 | [events...](https://github.com/cables-gl/cables/commit/d81fed83f6d82caecad50625db935b5f127019ef) | pandrr |
-| 2026-12-23 | [ograf docs](https://github.com/cables-gl/cables/commit/add98cd1a2d97a6bd4000c630002220160a4530d) | steam0r |
-| 2026-12-23 | [better checks for node functionality](https://github.com/cables-gl/cables/commit/f21c6e7ecd9eb66e6d7ca3762b1f7e63809eccb2) | pandrr |
 
 [See all commits ↗](https://github.com/cables-gl/cables/commits)
 

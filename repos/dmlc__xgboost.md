@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 29.3k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [485](https://github.com/dmlc/xgboost/issues) |
+| 🐞 **Open issues + PRs** | [492](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 16% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2014-02-06 |
 | 📦 **Latest release** | [v3.5.0](https://github.com/dmlc/xgboost/releases/tag/v3.5.0) — 2026-12-21 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.5.0](https://github.com/dmlc/xgboost/releases/tag/v3.5.0) — Release 3.5.0 stable
-<sub>2026-12-21 · 6d ago</sub>
+<sub>2026-12-21 · 7d ago</sub>
 
 > **Release notes**
 > https://xgboost.readthedocs.io/en/latest/changes/v3.5.0.html
@@ -82,6 +82,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [Preserve full-width array addresses in the C API demos on Win64 (#13045)](https://github.com/dmlc/xgboost/commit/ecb1891b321e26f9db2c9f50144bbda7d76fa24b) | 1akashkalita |
 | 2026-12-27 | [[python] Run every callback when one of them stops the training (#13042)](https://github.com/dmlc/xgboost/commit/50a104ab96d2e88eece16dbe1fa0687c04ccdf6e) | hassaanch23 |
 | 2026-12-23 | [Basic support for ppc64le. (#13019)](https://github.com/dmlc/xgboost/commit/e691f346ecb9f94b60c79525dc9a5b6ded269e1c) | trivialfis |
 | 2026-12-23 | [[R] Fix flaky model compatibility check. (#13012)](https://github.com/dmlc/xgboost/commit/c5592ddfd75581e4215fca27df23dd9a52b2d428) | trivialfis |
@@ -91,7 +92,6 @@
 | 2026-12-21 | [[sycl] Register squared error and squared log objective kernels throu…](https://github.com/dmlc/xgboost/commit/59566b5ddd6ebd4c2b9433e957fc9bf5c545a673) | avolkov-intel |
 | 2026-12-21 | [Bump 3.6.0 dev. (#13011)](https://github.com/dmlc/xgboost/commit/4534bc779b091558ff8119a1ace6faf04566b9fd) | trivialfis |
 | 2026-12-21 | [Deterministic scan by weight (#13003)](https://github.com/dmlc/xgboost/commit/a99f6c6db200893ef236bf6d92e4d8d65b558a99) | trivialfis |
-| 2026-12-19 | [Make radix select deterministic. (#13002)](https://github.com/dmlc/xgboost/commit/0352108b02b9066570cc72bdbeea80ebc800204b) | trivialfis |
 
 [See all commits ↗](https://github.com/dmlc/xgboost/commits)
 

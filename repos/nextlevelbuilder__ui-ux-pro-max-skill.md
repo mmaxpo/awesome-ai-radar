@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 173.5k |
-| 🍴 **Forks** | 18.0k |
-| 🐞 **Open issues + PRs** | [209](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
+| ⭐ **Stars** | 174.4k |
+| 🍴 **Forks** | 18.1k |
+| 🐞 **Open issues + PRs** | [230](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 8% · JavaScript 6% · HTML 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-skills` `antigravity` `claude` `claude-code` `command-line` `copilot` `cursor-ai` `html5` `kiro` `landing-page` `mobile-ui` `react` `tailwindcss` `ui-design` `uikit` `windsurf-ai` `codex` `qoder` `trae` |
@@ -70,6 +70,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [fix(data): match lawyer, salon and other local business requests (#858)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/336a501bafa5d34c3d91f39b45d35636d410252b) | ryrk1020 |
 | 2026-12-27 | [fix(manifests): advertise all 23 stacks and every supported platform …](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/6232af2d96dd32274d7fbbac67c3ae3f3fffc71d) | shuhuNB515 |
 | 2026-12-26 | [chore(ui-styling): drop tracked .coverage database and ignore test ar…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/6ee57c6a2942d0ab868b022229f5a20c306e9f9a) | shuhuNB515 |
 | 2026-12-26 | [fix(ui-styling): name the @config line Tailwind v4 needs for the gene…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/990fab94e83bd0d1d1e7815bbfd1a0599dca398b) | ryrk1020 |
@@ -79,7 +80,6 @@
 | 2026-12-25 | [fix(search): match shorthand hex colors against palette roles (#715)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/91feba57786a35c2b397ce060ed9075f0179b447) | ryrk1020 |
 | 2026-12-25 | [fix(search): 🐞 exclude Chinese power suppliers from retail matches (#…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/320c80e692ff2a57f8a6ad53d3b300f57d0acc38) | t4sh |
 | 2026-12-25 | [fix(cli): refresh only the installed assistants on uipro update (#793)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/ec6f956a4c4aff66d1ff1e6eec879010ef582746) | ryrk1020 |
-| 2026-12-25 | [fix(gallery): keep preview labels readable on every palette (#794)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/5d580c32798bb449a667760551e4aeec8c257093) | ryrk1020 |
 
 [See all commits ↗](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commits)
 

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 13.5k |
+| ⭐ **Stars** | 13.6k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [601](https://github.com/modelscope/DiffSynth-Studio/issues) |
+| 🐞 **Open issues + PRs** | [600](https://github.com/modelscope/DiffSynth-Studio/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-23 (4d ago) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2023-12-07 |
 | 📦 **Latest release** | [v1.1.9](https://github.com/modelscope/DiffSynth-Studio/releases/tag/v1.1.9) — 2025-11-18 |
 | 🌿 **Default branch** | `main` |
@@ -64,6 +64,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [Skill update (#1923)](https://github.com/modelscope/DiffSynth-Studio/commit/cdff3f07f3c8a23f6e883086dec2b73ab999e899) | mi804 |
 | 2026-12-22 | [update README (#1919)](https://github.com/modelscope/DiffSynth-Studio/commit/7e0e5171c47404a6d1fc26f994253f7bd1adf2f3) | Artiprocher |
 | 2026-12-22 | [update docs (#1918)](https://github.com/modelscope/DiffSynth-Studio/commit/23d204846a597847ddb061692439bad5043a6bc5) | Artiprocher |
 | 2026-12-17 | [support downloading datasets from modelscope (#1911)](https://github.com/modelscope/DiffSynth-Studio/commit/7731c85a50dd2c2fed929444baf130762678694b) | Artiprocher |
@@ -73,7 +74,6 @@
 | 2026-12-16 | [fix: align CodecOPSD DiT and VLM masks (#1907)](https://github.com/modelscope/DiffSynth-Studio/commit/e640674b8fab31fff2d8c048903ddec66a009fa8) | Kiteretsu77 |
 | 2026-12-15 | [support specialized quant docs (#1905)](https://github.com/modelscope/DiffSynth-Studio/commit/0d2813ae496718015dd3f33a6f1ef34b7964d1b6) | mi804 |
 | 2026-12-15 | [fix entropack compile via version gate (#1903)](https://github.com/modelscope/DiffSynth-Studio/commit/9cc859179b00fb3a991fc3dceefe7522f746d309) | mi804 |
-| 2026-12-15 | [support compile for entropack (#1902)](https://github.com/modelscope/DiffSynth-Studio/commit/996c757fa8241a88614494b4c448dba619bb425a) | mi804 |
 
 [See all commits ↗](https://github.com/modelscope/DiffSynth-Studio/commits)
 

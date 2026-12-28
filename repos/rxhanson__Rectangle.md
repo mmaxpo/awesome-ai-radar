@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 30.6k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [34](https://github.com/rxhanson/Rectangle/issues) |
+| 🐞 **Open issues + PRs** | [35](https://github.com/rxhanson/Rectangle/issues) |
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-22 (4d ago) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2019-06-21 |
 | 📦 **Latest release** | [v2.0.7](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.7) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 7.0 MB |
+| 💾 **Size** | 7.1 MB |
 | 🌐 **Website** | https://rectangleapp.com |
 
 ## 📦 Recent releases
 
 ### [v2.0.7](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.7)
-<sub>2026-12-22 · 4d ago</sub>
+<sub>2026-12-22 · 5d ago</sub>
 
 > **What's Changed**
 > * Honor footprintBorderWidth when it is set to 0 by @sikhunit10 in https://github.com/rxhanson/Rectangle/pull/2001
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.0.6](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.6)
-<sub>2026-12-16 · 11d ago</sub>
+<sub>2026-12-16 · 12d ago</sub>
 
 > **What's Changed**
 > * Translate the new 2.0.5 Behavior strings for zh-Hans by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1980
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [Fix the WindowAction link in TerminalCommands.md (#2027)](https://github.com/rxhanson/Rectangle/commit/24496c142e80e386df4d09534ab16a4d8c645d56) | ZadhidPowell |
 | 2026-12-22 | [v2.0.7](https://github.com/rxhanson/Rectangle/commit/79a922da41a8ecb19c5844591e19cdd90a9fb67c) | rxhanson |
 | 2026-12-22 | [Translate the Stack All Windows and Choose Apps strings for zh-Hans (…](https://github.com/rxhanson/Rectangle/commit/78d51e5aee7859a84c5bf58d1f3556162832eca9) | AkiyamaKunka |
 | 2026-12-22 | [Point translators to both Xcode string catalogs (#2021)](https://github.com/rxhanson/Rectangle/commit/01cbd52de15c9f561291bce4f89d4087f318e532) | EmerenSolutions |
@@ -103,7 +104,6 @@
 | 2026-12-22 | [Support Choose Apps access on macOS 27.3 (#2022)](https://github.com/rxhanson/Rectangle/commit/f6d1bfd9f4ad0fc775441597980cf7d0313bee24) | rxhanson |
 | 2026-12-21 | [Fix accidental title bar double-clicks when rapidly closing browser t…](https://github.com/rxhanson/Rectangle/commit/438616fbd022a9d4659d59d866c243573f59ce46) | kiteretsu903 |
 | 2026-12-21 | [Prefer the title bar display for windows spanning multiple displays (…](https://github.com/rxhanson/Rectangle/commit/af7cc5faa987ac3cc2ce87bcee4bc33a3467ece5) | kiteretsu903 |
-| 2026-12-21 | [Allow Layout Helper to trigger from URL scheme actions (opt-in) (#2003)](https://github.com/rxhanson/Rectangle/commit/758fc601e6315a094746063c4341ddb21f1678fa) | kiteretsu903 |
 
 [See all commits ↗](https://github.com/rxhanson/Rectangle/commits)
 

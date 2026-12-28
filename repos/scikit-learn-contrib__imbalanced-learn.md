@@ -14,21 +14,23 @@
 | **Why it's worth a look** | Tools for imbalanced datasets (over/under-sampling) |
 | **Added** | 2026-11-11 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 7.1k |
+| ⭐ **Stars** | 7.2k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [133](https://github.com/scikit-learn-contrib/imbalanced-learn/issues) |
+| 🐞 **Open issues + PRs** | [134](https://github.com/scikit-learn-contrib/imbalanced-learn/issues) |
 | 💻 **Languages** | Python 98% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
-| 🕒 **Last activity** | 2026-06-29 (6mo ago) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2014-08-16 |
 | 📦 **Latest release** | [0.14.2](https://github.com/scikit-learn-contrib/imbalanced-learn/releases/tag/0.14.2) — 2026-06-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 22.5 MB |
+| 💾 **Size** | 22.7 MB |
 | 🌐 **Website** | https://imbalanced-learn.org |
 
 ## 📦 Recent releases
@@ -80,6 +82,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [MAINT fix CircleCI artifacts redirector and drop its API token (#1272)](https://github.com/scikit-learn-contrib/imbalanced-learn/commit/1213c19a880ca01416aa528698a41fa9eb07d250) | glemaitre |
+| 2026-12-28 | [chore: Compatibility with scikit-learn 1.10, drop Python 3.10 (#1265)](https://github.com/scikit-learn-contrib/imbalanced-learn/commit/5892c672aee9de7c7429f17e15fc5f726f6ef6b9) | glemaitre |
 | 2026-06-07 | [docs: Update the changelog](https://github.com/scikit-learn-contrib/imbalanced-learn/commit/8504e95f0160f61d1b617ca66f779646d2ee609e) | glemaitre |
 | 2026-06-07 | [chore: Compatibility with scikit-learn 1.9.0 (#1178)](https://github.com/scikit-learn-contrib/imbalanced-learn/commit/38a7e3e06baf6ca69df295295977f535d5aa65ca) | glemaitre |
 | 2026-06-07 | [FIX SMOTENC: clear error for column-dropping categorical encoders (#1…](https://github.com/scikit-learn-contrib/imbalanced-learn/commit/7f97dba29bec5f450079668f6cafc29efae29e2d) | immu4989 |
@@ -88,8 +92,6 @@
 | 2025-12-21 | [DOC add co-author to changelog](https://github.com/scikit-learn-contrib/imbalanced-learn/commit/b899e657277f9a9de98d7ccc21d7ee71b2e00690) | glemaitre |
 | 2025-12-21 | [DOC add entry in changelog for 0.14.1](https://github.com/scikit-learn-contrib/imbalanced-learn/commit/af2a6e02a5dce7b4b8c033e2c5b913b93944554f) | glemaitre |
 | 2025-12-21 | [MAINT compatibility with sklearn 1.8 (#1158)](https://github.com/scikit-learn-contrib/imbalanced-learn/commit/95c9d1a85d6ad115db325bec4fb99371f50989b3) | glemaitre |
-| 2025-12-21 | [Bump the actions group across 1 directory with 3 updates (#1148)](https://github.com/scikit-learn-contrib/imbalanced-learn/commit/3163a678cbb449e14cd4b59d2ae7d3e950c7ab52) | dependabot[bot] |
-| 2025-08-14 | [DOC fix hyperlink changelog](https://github.com/scikit-learn-contrib/imbalanced-learn/commit/5a5f6d76a5f5f1f6f37b391d0322339e23ef7088) | glemaitre |
 
 [See all commits ↗](https://github.com/scikit-learn-contrib/imbalanced-learn/commits)
 

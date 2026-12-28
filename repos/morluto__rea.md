@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 512.2k |
-| 🍴 **Forks** | 121.6k |
+| ⭐ **Stars** | 513.6k |
+| 🍴 **Forks** | 121.8k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/morluto/rea/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 5% · Python 2% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `java` `cpp` `rust` `react` `html` `blood` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 423.8 MB |
+| 💾 **Size** | 431.0 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
 ### [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — rea-agents: v7.2.0
-<sub>2026-12-17 · 10d ago</sub>
+<sub>2026-12-17 · 11d ago</sub>
 
 > **[7.2.0](https://github.com/morluto/rea/compare/rea-agents-7.1.0...rea-agents-7.2.0) (2026-12-16)**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — rea-agents: v7.1.0
-<sub>2026-12-09 · 17d ago</sub>
+<sub>2026-12-09 · 18d ago</sub>
 
 > **[7.1.0](https://github.com/morluto/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-09)**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
-<sub>2026-11-30 · 27d ago</sub>
+<sub>2026-11-30 · 28d ago</sub>
 
 > **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [fix(android): cancel retained package summary validation (#25893)](https://github.com/morluto/rea/commit/7b9362c96a8f9945faf564dbff0157637dddb336) | vincentkoc |
-| 2026-12-27 | [fix(uniffi): cancel retained library summary validation (#25894)](https://github.com/morluto/rea/commit/b406ba8729e5ba75ce8c1235afe157adcf563fd5) | vincentkoc |
-| 2026-12-27 | [fix(ci): run Chrome verification for shared fixture changes (#25818)](https://github.com/morluto/rea/commit/cbe48bbb42d94c5e56f428aaa307e0b1e653eb43) | vincentkoc |
-| 2026-12-27 | [fix(apple): cancel privacy inspection waiting for archive cleanup (#2…](https://github.com/morluto/rea/commit/b6d8377ed9122660aad9af57670537f588a36a01) | vincentkoc |
-| 2026-12-27 | [fix(devicetree): cancel retained summary validation (#25885)](https://github.com/morluto/rea/commit/126cc14671cac65d62378f58234b8dba0a0437eb) | vincentkoc |
-| 2026-12-27 | [fix(delphi-map): preserve malformed entry point provenance (#25805)](https://github.com/morluto/rea/commit/68a0be9f0ccb509e0a5ca9cde8ab317e42ca6dde) | vincentkoc |
-| 2026-12-27 | [feat(model): let callers raise the model report budget (#25846)](https://github.com/morluto/rea/commit/2c7ffb7e5c905896cea10e075860d20e81c878a0) | N0zoM1z0 |
-| 2026-12-27 | [fix(mcp): preserve cancellation when a journal page fails to close (#…](https://github.com/morluto/rea/commit/efd0f25999b0d1fa8275244f977ea4735c042673) | vincentkoc |
-| 2026-12-27 | [fix(mcp): cancel safetensors header and index projection (#25821)](https://github.com/morluto/rea/commit/1764d254852aedfb00774747037622074fe619cf) | vincentkoc |
-| 2026-12-27 | [fix(mcp): cancel Cargo manifest inventory (#25816)](https://github.com/morluto/rea/commit/a2d0789b8f1a5c100ce56d51304a157de668ab04) | vincentkoc |
+| 2026-12-28 | [perf(ci): narrow website deployment checkout (#26204)](https://github.com/morluto/rea/commit/8a9f9c6c437ef6f9dee88272b18d4a3f4d71f2e2) | vincentkoc |
+| 2026-12-28 | [test: check function comparison identity rules without an MCP client …](https://github.com/morluto/rea/commit/3fb9ebe85d2e903227b7e9604890a20ee285238c) | morluto |
+| 2026-12-28 | [perf(ci): balance compiler and packaged tests across macOS jobs (#26190)](https://github.com/morluto/rea/commit/36775ab49fabf47fd6df3cab22bc7b2ebfa0645a) | vincentkoc |
+| 2026-12-28 | [perf(ci): narrow Windows build checkouts to native cache inputs (#26188)](https://github.com/morluto/rea/commit/0cdda8a74cec5fa4b948295589727154f8f708ee) | vincentkoc |
+| 2026-12-28 | [perf(ci): reuse incremental TypeScript state on Windows (#26185)](https://github.com/morluto/rea/commit/e416aa11635a12dee083c38c50a875d1f433f529) | vincentkoc |
+| 2026-12-28 | [perf(ci): keep only the published pages portable tests read (#26184)](https://github.com/morluto/rea/commit/84ca4a8d0b09b9a9c79599b1f8d0168c9c7f1ca4) | vincentkoc |
+| 2026-12-28 | [perf(ci): skip coverage packages for passing fast reports (#26186)](https://github.com/morluto/rea/commit/022471168d80728e0ed64348e527f75df21c50ce) | vincentkoc |
+| 2026-12-28 | [perf(ci): trim publication checkouts to required inputs (#26183)](https://github.com/morluto/rea/commit/d894bf81d5771fe16346e1bcdca22d46e0847986) | vincentkoc |
+| 2026-12-28 | [perf(ci): check out the tests assigned to each fast ARM64 shard (#26176)](https://github.com/morluto/rea/commit/511ae563f07a714d12e9ffe3babcf14bad15d2f0) | vincentkoc |
+| 2026-12-28 | [perf(ci): skip npm package checks for isolated Nix tests (#26182)](https://github.com/morluto/rea/commit/a674b1019303a38b55ff1715ac2f27883a9531b5) | vincentkoc |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

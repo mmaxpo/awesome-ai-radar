@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.3k |
+| ⭐ **Stars** | 124.4k |
 | 🍴 **Forks** | 11.0k |
-| 🐞 **Open issues + PRs** | [132](https://github.com/thedotmack/claude-mem/issues) |
+| 🐞 **Open issues + PRs** | [134](https://github.com/thedotmack/claude-mem/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 29% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2025-08-31 |
-| 📦 **Latest release** | [v17.21.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.21.0) — 2026-12-27 |
+| 📦 **Latest release** | [v18.0.1](https://github.com/thedotmack/claude-mem/releases/tag/v18.0.1) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1253.2 MB |
+| 💾 **Size** | 1281.1 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
+### [v18.0.1](https://github.com/thedotmack/claude-mem/releases/tag/v18.0.1)
+<sub>2026-12-28 · today</sub>
+
+> **Memory comes back by itself on macOS**
+> A worker that has been running for a long time on a Mac can lose its connection to the keychain. From then on it can't read your Claude login, and nothing is saved, even though you are still signed in.
+> - **The next prompt in Claude Code now replaces that worker**, and saving resumes. This happens at most once per outage, and only when macOS confirms the connection is gone. Work from the outage is not sent again.
+> - **The notice gives the right steps.** In this case `npx claude-mem restart` doesn't help, because the old worker starts the new one. The notice now says to run `npx claude-mem stop`, then `npx claude-mem start`.
+> - In Codex, the worker is replaced when a file is read, not on the prompt.
+> - If you set `CLAUDE_MEM_WORKER_AUTOSTART=false`, your worker is left alone and the notice tells you what to do.
+> …
+
+### [v18.0.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.0.0)
+<sub>2026-12-28 · today</sub>
+
+> **Personal AI: type `/me`**
+> Claude-Mem has always remembered your work. Now it can know you: your stories, the people who matter to you, and what you like and how that changed. It lives in a folder of plain files on your own computer, and you decide what it may look at. (#8320)
+> - **Open it** with `/me` in Claude Code, `$claude-mem:me` in Codex, or `npx claude-mem me` in a terminal. Your page opens at `http://localhost:<port>/me`. Until you start yours, it shows an example, and its first story has the film.
+> - **Nothing is read until you say so.** There are 35 parts of a life to open, close or lock, and one line answers all of them: "everyday, no family, never money". The private side opens only when you name a part.
+> - **It works from what you already have.** With your yes, Claude goes through the old mail, chats, pages and folders you choose, and writes down what it finds with dates. A new taste sits beside the old one instead of replacing it.
+> - **Your stories have pictures.** Your own photos come first. For the rest you choose free Unsplash photos, simple drawings, your ChatGPT plan through Codex, or your own image key. Only a few plain words for each scene leave your computer.
+> …
+
 ### [v17.21.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.21.0)
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > **Endless Mode: long sessions stay small**
 > A coding agent sends every tool call and result again on every request. Endless Mode takes finished tool work out of the conversation once claude-mem has written an observation for it, and leaves that observation's one-line timeline entry in its place. It is off until you turn it on. (#8222)
@@ -47,7 +69,7 @@
 > …
 
 ### [v17.20.9](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.9)
-<sub>2026-12-26 · today</sub>
+<sub>2026-12-26 · yesterday</sub>
 
 > **New sessions no longer wait behind background work**
 > On a large database with many branches and worktrees, the worker could sit at full CPU and new sessions could start without memory. @desmond-rai measured why in #8154. This release fixes most of it:
@@ -58,7 +80,7 @@
 > …
 
 ### [v17.20.8](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.8)
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > **A stuck worker is replaced right away**
 > - **claude-mem no longer goes quiet after it ends a stuck worker.** It ended the worker, then took the one it had just killed for a running worker and didn't start a new one. Nothing was saved until something else started a worker. The replacement now starts straight away. (#8131, reported and traced by @Mingbling1 in #8128)
@@ -68,38 +90,20 @@
 > **Right project, right filters**
 > …
 
-### [v17.20.7](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.7)
-<sub>2026-12-25 · yesterday</sub>
-
-> **Long turns no longer stall the worker**
-> - **Saving an event stays fast however long the turn gets.** claude-mem keeps a searchable archive of each turn, and adding one event read every row the turn already had. In a turn with tens of thousands of events, such as one prompt running many subagents, the worker stopped answering and events were skipped. The archive now has an index for that lookup: with 70,000 rows in the turn, one event takes 0.16 ms instead of 155 ms. (#8124, reported and diagnosed by @Mingbling1 in #8123)
-> - The index is built once, on the first event saved after updating. That took about a second on a 2 GB test database.
-
-### [v17.20.6](https://github.com/thedotmack/claude-mem/releases/tag/v17.20.6)
-<sub>2026-12-25 · yesterday</sub>
-
-> **Saving keeps up on a busy Windows PC**
-> - **claude-mem no longer starts git for every event.** The worker looked up the project of each event by starting git and waiting for it. On a busy Windows PC those waits piled up, hooks gave up and events were not saved. It now asks git once per folder and asks again when the folder's repository changes. My Work also opens with far fewer git starts. (#8122 by @LuckVd, reported by @Gekkeloetje in #8121 and @Lamona1226 in #8119)
-> **Setup uploads nothing unless you choose it**
-> - In browser setup, recent conversations and every detected tool now start unticked. The page shows in full what an upload would send and who receives it, and the product-improvement choice starts off. Setup finishes without uploading anything. (#8120)
-> **Cloud Sync**
-> - On a Mac, Claude Desktop and Codex Desktop can show a small panel after a compaction during a Cloud Sync trial with no card saved. **Not now** hides it, it shows at most three times per trial, and `CLAUDE_MEM_CLOUD_SYNC_PANEL=off` turns it off. On Windows it is off unless you turn it on. (#7747, #7748 by @ajsai47)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [fix(mcp): find linked tool calls from every observation in a batch (#…](https://github.com/thedotmack/claude-mem/commit/711a9b2bb8d471a726ae573437159955fb708ded) | JennyMa11 |
-| 2026-12-27 | [fix(my-work): keep an active subagent visible when its observation le…](https://github.com/thedotmack/claude-mem/commit/fb21ed0a45fb1acac29036903e6107fd8b3c7bd1) | JennyMa11 |
-| 2026-12-27 | [fix(export): validate project filters before writing memory archives …](https://github.com/thedotmack/claude-mem/commit/8bd35c0218f50c2fd15f39e92efcc487d1ee6a94) | liugedragon |
-| 2026-12-27 | [fix(viewer): let the IME handle project picker keys during compositio…](https://github.com/thedotmack/claude-mem/commit/4bf89f99de5ab821df557014aff2cd1b6c16ee62) | liugedragon |
-| 2026-12-27 | [fix(my-work): do not decide a suggestion when the browser cancels the…](https://github.com/thedotmack/claude-mem/commit/6a489ebb959711b1a163b11935d4b194cead4b3f) | HEOJUNFO |
-| 2026-12-27 | [fix(opencode): honor known subagent settings across failed session lo…](https://github.com/thedotmack/claude-mem/commit/318585f3b9a121c79ff03c1ada592a64ce7ded7a) | JennyMa11 |
-| 2026-12-27 | [fix(recovery): resolve task IDs before replaying work-state writes (#…](https://github.com/thedotmack/claude-mem/commit/47f0a6febaf91814435cefbc7b5b041c864f64ad) | JennyMa11 |
-| 2026-12-27 | [fix(cli): accept a UTF-8 BOM in top-of-mind graph files (#8255)](https://github.com/thedotmack/claude-mem/commit/a373c913c4a882f99bfeb9cbb811a29c242e7f85) | liugedragon |
-| 2026-12-27 | [fix(recovery): account for earlier work-state entries in a limited pr…](https://github.com/thedotmack/claude-mem/commit/b89cee069f9fb4ab53c792c628cab7b5112f584e) | JennyMa11 |
-| 2026-12-27 | [fix(my-work): preserve rule sources across Markdown breaks in archive…](https://github.com/thedotmack/claude-mem/commit/f6846f6cc6f7b1cc8a17367659de8ce352874b5b) | liugedragon |
+| 2026-12-28 | [fix(observer): scope conversation memories to the Stop commit (#8334)](https://github.com/thedotmack/claude-mem/commit/e0af0bc03beaad9caff43e99c33436a1cb299b6a) | junnhwan |
+| 2026-12-28 | [fix(context): keep work-state lists separate across projects at Sessi…](https://github.com/thedotmack/claude-mem/commit/f742f40c979a2cbbd0107a1b946d14e9e0d10327) | junnhwan |
+| 2026-12-28 | [fix(worker): guard the transcript segment read against foreign browse…](https://github.com/thedotmack/claude-mem/commit/4325c494503d2f3ab68e6eb1dadfd10d2b2c9cad) | DeryFerd |
+| 2026-12-28 | [fix(worker): guard semantic context cwd resolution against foreign br…](https://github.com/thedotmack/claude-mem/commit/9e9dd678c8b89e1488f3e06ec51644e199aebfe5) | DeryFerd |
+| 2026-12-28 | [fix(search): preserve relevance order across repeated day and file he…](https://github.com/thedotmack/claude-mem/commit/b997cf7f3b64baa51048b0a3183f8be502b8a97f) | wzxsdf |
+| 2026-12-28 | [fix(search): return 400 for missing or blank by-file paths (#8327)](https://github.com/thedotmack/claude-mem/commit/df8c69ac5950a4aa1adc073674b213c6ce90d031) | wzxsdf |
+| 2026-12-28 | [fix(timeline): reject impossible calendar dates before looking up mem…](https://github.com/thedotmack/claude-mem/commit/a498da76787a76cda1495e22b0c4bd04a47b7b58) | wzxsdf |
+| 2026-12-28 | [chore: promote 18.0.1 for auto-update](https://github.com/thedotmack/claude-mem/commit/d69d07d0104c006dbd0ec8fa1dc3341dc03f7870) | thedotmack |
+| 2026-12-28 | [docs: changelog for 18.0.1](https://github.com/thedotmack/claude-mem/commit/7ffc0abd6b9fb8bd1de0b9ad67a204e222d05a4a) | thedotmack |
+| 2026-12-28 | [chore: bump version to 18.0.1](https://github.com/thedotmack/claude-mem/commit/8c2eb9badc2a66b34d69ab1a4b3a9459cdc4b7f1) | thedotmack |
 
 [See all commits ↗](https://github.com/thedotmack/claude-mem/commits)
 

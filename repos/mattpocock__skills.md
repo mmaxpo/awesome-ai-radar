@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 358.3k |
-| 🍴 **Forks** | 30.3k |
-| 🐞 **Open issues + PRs** | [237](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 359.1k |
+| 🍴 **Forks** | 30.4k |
+| 🐞 **Open issues + PRs** | [228](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 67% · JavaScript 33% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-23 (3d ago) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2)
-<sub>2026-10-29 · 1mo ago</sub>
+<sub>2026-10-29 · 2mo ago</sub>
 
 > **Patch Changes**
 > - [#1194](https://github.com/mattpocock/skills/pull/1194) [`b645f47`](https://github.com/mattpocock/skills/commit/b645f47de3e17ed3bf60586c9bebb8092e0f79fd) Thanks [@mattpocock](https://github.com/mattpocock)! - `ask-matt` now reads a skill's `SKILL.md` before stating what it does or recommending a step be skipped, instead of trusting its own one-line summaries ([#614](https://github.com/mattpocock/skills/issues/614)).
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [implement: call tdd before changing behaviour (#1654)](https://github.com/mattpocock/skills/commit/a4351dd7ce7ab86cc94a183efb05abaccbae2470) | mattpocock |
+| 2026-12-27 | [improve-codebase-architecture: drop Mermaid's loose security level (#…](https://github.com/mattpocock/skills/commit/7abba51febbd2ba636a1b9198192ab673f650af2) | mattpocock |
+| 2026-12-27 | [Revert "grilling: stop after the summary; act only on an explicit req…](https://github.com/mattpocock/skills/commit/5f1b898d6bba14deb58e3055ae5333753333b245) | mattpocock |
+| 2026-12-27 | [grilling: stop after the summary; act only on an explicit request (#1…](https://github.com/mattpocock/skills/commit/368d722bf705427c51418c802a20b1bf33ddb449) | mattpocock |
+| 2026-12-27 | [Out of scope: a step before grilling's first round (#1650)](https://github.com/mattpocock/skills/commit/c00d7366b32ef2322bdf338c32962d7599c189d9) | mattpocock |
 | 2026-12-23 | [docs: add internal aihero.dev links to 6 skill docs (#1643)](https://github.com/mattpocock/skills/commit/688f28b1fffc493a91d0d92f4a41ec1a8a853194) | joelhooks |
 | 2026-12-23 | [domain-modeling: qualify generic nouns (#1642)](https://github.com/mattpocock/skills/commit/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280) | mattpocock |
 | 2026-12-19 | [GitLab template: glab mr note create (#1629)](https://github.com/mattpocock/skills/commit/6634aff3416b6cd9cc6ac825ab68349096ff35eb) | mattpocock |
 | 2026-12-18 | [wizard: re-prompt on an undecodable .env value instead of wiping it (…](https://github.com/mattpocock/skills/commit/349eb107553f051004ac8fb48323ba4e0e804193) | mattpocock |
 | 2026-12-17 | [wayfinder: a map isn't done until Not yet specified is empty (#1621)](https://github.com/mattpocock/skills/commit/61703f8f71d668e40369940cc95e0d758d02e67b) | mattpocock |
-| 2026-12-17 | [wayfinder: research tickets always block a grilling ticket (#1620)](https://github.com/mattpocock/skills/commit/58a9c78923dc201690c7e39e61d7bde3f393cb5c) | mattpocock |
-| 2026-12-16 | [setup-matt-pocock-skills: remove the symlink line (#1616)](https://github.com/mattpocock/skills/commit/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3) | mattpocock |
-| 2026-12-15 | [Rename the chief-of-staff skill to ea (#1612)](https://github.com/mattpocock/skills/commit/4cf254eb8ad1036500595515332f8b3030c25cce) | mattpocock |
-| 2026-12-15 | [out-of-scope: list #1386 under grilling question metadata (#1609)](https://github.com/mattpocock/skills/commit/295a2de07ad67c3a37665d2784377a030dcffac4) | mattpocock |
-| 2026-12-15 | [implement: review all commits made in this session (#1608)](https://github.com/mattpocock/skills/commit/830563b137a12139f022e76a3cdea95617620e44) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

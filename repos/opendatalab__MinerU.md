@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.7k |
+| ⭐ **Stars** | 87.9k |
 | 🍴 **Forks** | 7.1k |
-| 🐞 **Open issues + PRs** | [12](https://github.com/opendatalab/MinerU/issues) |
+| 🐞 **Open issues + PRs** | [40](https://github.com/opendatalab/MinerU/issues) |
 | 💻 **Languages** | Python 98% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `extract-data` `layout-analysis` `ocr` `parser` `pdf` `pdf-converter` `python` `document-analysis` `pdf-parser` `pdf-extractor-llm` `pdf-extractor-pretrain` `pdf-extractor-rag` `ai4science` `docx` `pptx` `xlsx` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2024-02-29 |
 | 📦 **Latest release** | [mineru-4.5.6-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.6-released) — 2026-12-26 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 234.9 MB |
+| 💾 **Size** | 233.7 MB |
 | 🌐 **Website** | https://opendatalab.github.io/MinerU/ |
 
 ## 📦 Recent releases
 
 ### [mineru-4.5.6-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.6-released) — MinerU 4.5.6
-<sub>2026-12-26 · today</sub>
+<sub>2026-12-26 · yesterday</sub>
 
 > 图片、表格、图表和代码现在可以连同题注、脚注一起定位。只需要主体时，文档库截图和结构化导出仍保留原来的裁切范围。
 > - **原文定位。** 在 WebUI 中选中整组内容可以看到说明文字覆盖的范围。多张子图共用一段图注时，仍可单独点击各张子图或图注。页眉恢复了显示 GitHub 星标数的 Shields.io 缓存徽章，离线时保留项目链接。
@@ -47,7 +47,7 @@
 > …
 
 ### [mineru-4.5.5-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.5-released) — MinerU 4.5.5
-<sub>2026-12-26 · today</sub>
+<sub>2026-12-26 · yesterday</sub>
 
 > - **Apple 芯片 Mac。** 修复了使用 MPS 和 `safetensors 0.8.x` 时，首次加载版面模型可能卡住的问题。使用 Python 3.11 至 3.13 的用户现在也能在并行加载前完成预热，避免文档入库或解析服务启动时失去响应。[#5941](https://github.com/opendatalab/MinerU/issues/5941)
 > - **文档库。** 在监听目录内重命名子文件夹，或将整个文件夹移入、移出监听目录时，文档库会同步更新其中的文件记录，无需手动重新扫描。[#5940](https://github.com/opendatalab/MinerU/pull/5940)
@@ -58,7 +58,7 @@
 > …
 
 ### [mineru-4.5.4-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.4-released) — MinerU 4.5.4
-<sub>2026-12-26 · yesterday</sub>
+<sub>2026-12-26 · 2d ago</sub>
 
 > 带噪点的扫描件现在能更快地生成切图，结果包也更小。本版还修复了文档库并发入库和目录监听恢复时可能遗漏文件的问题。
 > - **扫描件切图。** 各档位生成的切图统一使用有损 WebP（`quality=90`、`method=0`）。在用户提供的 36 页合成扫描件上，本地测试中切图处理耗时从 2.56 秒降至 0.28 秒，默认结果包合计从 7.12 MB 降至 1.16 MB。实际收益取决于页面内容。有损压缩可能改变细线和色彩边缘的像素。[#5927](https://github.com/opendatalab/MinerU/issues/5927)
@@ -69,7 +69,7 @@
 > …
 
 ### [mineru-4.5.3-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.3-released)
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > 修复 Basic 和 Standard 解析盖章表格时，印章所在区域的文字被图片替换、格线被遮掉的问题。
 > - **盖章表格。** 印章位于表内或压住表格边缘时，MinerU 会将检测到的印章单独输出，保留原始裁图和印章识别结果。对于能与正文区分的红章，表格识别时会淡化印色，减少章文混入单元格的情况。[#5926](https://github.com/opendatalab/MinerU/issues/5926)
@@ -80,7 +80,7 @@
 > …
 
 ### [mineru-4.5.2-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.2-released) — MinerU 4.5.2
-<sub>2026-12-25 · 2d ago</sub>
+<sub>2026-12-25 · 3d ago</sub>
 
 > 改进命令行表格显示，方便在窄终端中区分文件，也方便将完整路径保存到文件。
 > - **终端显示。** 资源列表和服务状态等表格统一采用无边框布局，改善中英文混排时的列对齐。列表中的长路径从左侧省略，优先显示文件名。详情、监控目录和规则中的长字段会换行显示。

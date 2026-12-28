@@ -30,13 +30,13 @@
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 423.1 MB |
+| 💾 **Size** | 423.7 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 26d ago</sub>
+<sub>2026-11-30 · 27d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [CI: Update pixi.lock (#73311)](https://github.com/pandas-dev/pandas/commit/e398c4f39b69f77267604d3497d8a5d25175c459) | github-actions[bot] |
 | 2026-12-25 | [BUG: DataFrame(dict) not copying object str arrays inferred as python…](https://github.com/pandas-dev/pandas/commit/f6b3856d5baf960c829c804278301d07d730e34d) | jbrockmendel |
 | 2026-12-25 | [DEPR: positional option arguments in read_sql, read_sql_query, read_s…](https://github.com/pandas-dev/pandas/commit/519bb2edaac1f3c5648ff6c231cb6679f5aa77f5) | jbrockmendel |
 | 2026-12-25 | [BUG: raise on out-of-range level in DataFrame.unstack (#73218)](https://github.com/pandas-dev/pandas/commit/4c44177ea3590f33c0f786abd6e9bd43ca506019) | jafersathikb48 |
@@ -103,7 +104,6 @@
 | 2026-12-24 | [BUG: Index.sort_values ignoring a list passed as ascending (#73022)](https://github.com/pandas-dev/pandas/commit/7634578d73b02ac220c17062d241825f558c7dad) | jbrockmendel |
 | 2026-12-24 | [BUG: DataFrame.shift and Series.shift with multiple periods return em…](https://github.com/pandas-dev/pandas/commit/0eeb0be1c205ee18e87ba2a2a668fc74bbdd838a) | rashedrana |
 | 2026-12-24 | [PERF: Don't use bottleneck in certain ops where its slower (#70950)](https://github.com/pandas-dev/pandas/commit/71902be5336ded1cd7015125f47434cd8a1affce) | rhshadrach |
-| 2026-12-23 | [DEPR: setting a 2-D value into a single row (GH#70257) (#71787)](https://github.com/pandas-dev/pandas/commit/7d97a8fb0944640257f9ebc54666623186390387) | jbrockmendel |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

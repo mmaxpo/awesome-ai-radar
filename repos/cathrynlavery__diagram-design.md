@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 84.3k |
+| ⭐ **Stars** | 84.4k |
 | 🍴 **Forks** | 5.7k |
 | 🐞 **Open issues + PRs** | [39](https://github.com/cathrynlavery/diagram-design/issues) |
 | 💻 **Languages** | HTML 52% · Python 48% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `claude-code` `codex` `data-visualization` `diagrams` `drawio` `mermaid` `svg` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-26 (yesterday) |
 | 📅 **Created** | 2026-04-16 |
 | 📦 **Latest release** | [v2.6.286](https://github.com/cathrynlavery/diagram-design/releases/tag/v2.6.286) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.6.286](https://github.com/cathrynlavery/diagram-design/releases/tag/v2.6.286) — Diagram Design v2.6.286 — Install in Claude Desktop
-<sub>2026-12-26 · today</sub>
+<sub>2026-12-26 · yesterday</sub>
 
 > **Install Diagram Design in Claude Desktop**
 > You can now get from GitHub to your first diagram without opening a terminal. Both options work on Claude’s free plan.

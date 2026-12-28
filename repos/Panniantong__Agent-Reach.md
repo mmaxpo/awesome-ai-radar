@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 125.8k |
-| 🍴 **Forks** | 11.4k |
-| 🐞 **Open issues + PRs** | [276](https://github.com/Panniantong/Agent-Reach/issues) |
+| ⭐ **Stars** | 128.1k |
+| 🍴 **Forks** | 11.6k |
+| 🐞 **Open issues + PRs** | [299](https://github.com/Panniantong/Agent-Reach/issues) |
 | 💻 **Languages** | Python 98% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-infrastructure` `ai-agent` `ai-search` `automation` `bilibili` `claude-code` `cli` `cursor` `free-api` `llm-tools` `mcp` `python` `reddit-scraper` `twitter-scraper` `web-scraper` `xiaohongshu` `youtube-transcript` |
-| 🕒 **Last activity** | 2026-12-24 (2d ago) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-02-24 |
 | 📦 **Latest release** | [v1.6.3](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.3) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.6.3](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.3)
-<sub>2026-12-22 · 5d ago</sub>
+<sub>2026-12-22 · 6d ago</sub>
 
 > 中文：
 > - YouTube 字幕不再默认先抢机器翻译，避免频繁触发限流；点开播放列表里的视频链接，也只读你给的那一条，避免为展开整个列表而超时或拿错字幕。
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.2](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2)
-<sub>2026-12-12 · 15d ago</sub>
+<sub>2026-12-12 · 16d ago</sub>
 
 > 中文：
 > - 修好了几处安全问题：B站只打开真正的 B站短链接，不会再被借道去打开你电脑上的文件或内网地址；B站登录只用 Agent Reach 自己存的那一份，不会去读你自己浏览器里的登录。感谢一位私下报告问题的安全研究者。
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [docs: add @iamneopan X badge and contact links across all 7 READMEs (…](https://github.com/Panniantong/Agent-Reach/commit/6b0b283ef90c6078ba1e49d84bfd8b1b24b05722) | Panniantong |
+| 2026-12-28 | [docs: update contact and collaboration section in READMEs (#1215)](https://github.com/Panniantong/Agent-Reach/commit/57b2161a271a80f80e36611718e0ce4c14a08823) | Panniantong |
 | 2026-12-24 | [docs: add five README translations and a seven-language switcher (#1172)](https://github.com/Panniantong/Agent-Reach/commit/af15a76c4a1debb6246e5d99cef1af0535bd56e3) | AICodeLion |
 | 2026-12-24 | [docs: move official website & PyPI notice down from README hero (#1171)](https://github.com/Panniantong/Agent-Reach/commit/135bde802b2d3a06861356f57600473724211656) | Panniantong |
 | 2026-12-22 | [feat(plugin): add Claude Code plugin and marketplace manifests (#1154)](https://github.com/Panniantong/Agent-Reach/commit/1571cbd75eab08709e5ae3781d9e14a2b0ffd893) | Panniantong |
@@ -102,8 +104,6 @@
 | 2026-12-22 | [release: prepare 1.6.3](https://github.com/Panniantong/Agent-Reach/commit/527e551eec102a32f497ae2db838ce6b9cd1a130) | Panniantong |
 | 2026-12-22 | [Merge pull request #958 from hieuthahn/fix/youtube-subtitle-translate…](https://github.com/Panniantong/Agent-Reach/commit/3a4a385cdc17b758beb48949872102bb22de8e01) | Panniantong |
 | 2026-12-22 | [Merge pull request #1026 from cvas22/fix/web-read-404](https://github.com/Panniantong/Agent-Reach/commit/84d9cecdf6ccce81226f64a86dc4b2fd4cc8b5c5) | Panniantong |
-| 2026-12-22 | [Merge pull request #945 from remote-controlled-man/codex/prflow-4c859…](https://github.com/Panniantong/Agent-Reach/commit/ecfe56abd5c991a5b01249f78b08345ce38e1498) | Panniantong |
-| 2026-12-22 | [Merge branch 'main' into fix/youtube-subtitle-translated-429](https://github.com/Panniantong/Agent-Reach/commit/7f5b248a1e0d5fe8f5a33125c55c77cd988b87e7) | Panniantong |
 
 [See all commits ↗](https://github.com/Panniantong/Agent-Reach/commits)
 

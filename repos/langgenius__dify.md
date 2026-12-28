@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 163.8k |
+| ⭐ **Stars** | 163.9k |
 | 🍴 **Forks** | 26.0k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/langgenius/dify/issues) |
-| 💻 **Languages** | Python 57% · TypeScript 40% · JavaScript 1% |
+| 💻 **Languages** | Python 57% · TypeScript 41% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.21.1](https://github.com/langgenius/dify/releases/tag/1.21.1) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 843.6 MB |
+| 💾 **Size** | 850.4 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.21.1](https://github.com/langgenius/dify/releases/tag/1.21.1) — v1.21.1
-<sub>2026-12-25 · 2d ago</sub>
+<sub>2026-12-25 · 3d ago</sub>
 
 > **Dify 1.21.1 lets you build and test apps from Claude Code or Codex and choose what each connected MCP agent can access.** Point and Talk turns a spoken or typed request into edits on your workflow canvas. Studio opens faster, and long-running Celery workers get a fix for a Redis memory leak. If you run a rolling deployment, review the worker upgrade order before you start.
 > [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration & Deployment Changes](#user-content-configuration--deployment-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — v1.21.0
-<sub>2026-12-11 · 16d ago</sub>
+<sub>2026-12-11 · 17d ago</sub>
 
 > **Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.
 > [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [chore(dify-ui): release @langgenius/dify-ui 0.5.1 (#49624)](https://github.com/langgenius/dify/commit/7a81fbaba7b3b04d614dffb52c76acd551216add) | lyzno1 |
-| 2026-12-26 | [feat(dify-ui,dify-ui-docs,web): consolidate TextLink primitive into @…](https://github.com/langgenius/dify/commit/fbae1b0b9cabffb9e96fdf44116c36e3ec1be7e0) | lyzno1 |
-| 2026-12-26 | [test(api): construct AppSlot through the RateLimit initializer (#49550)](https://github.com/langgenius/dify/commit/85d663b363fb1197e08261872549cd51fdb52b78) | hossainzarif23 |
-| 2026-12-26 | [feat(web): integrate Dify native Agent Faces into AppIcon and IconPic…](https://github.com/langgenius/dify/commit/960a5d06444ebace911dd8b6132302f1bc0466de) | lyzno1 |
-| 2026-12-26 | [refactor(web): stop using notifyManager.schedule (#49615)](https://github.com/langgenius/dify/commit/4309d6e93e4b4b55e3871079c78428cc44cffe72) | lyzno1 |
-| 2026-12-26 | [test(api): verify workflow code node inputs with a typed executor (#4…](https://github.com/langgenius/dify/commit/111f59679717bbe5a573f5d5bf9e41b780eb1525) | ShousenZHANG |
-| 2026-12-26 | [feat(dify-ui,dify-ui-docs,web): add CSPProvider and wire runtime CSP …](https://github.com/langgenius/dify/commit/e7a3b7b91235e24366a96a626ffb5d72998fb747) | lyzno1 |
-| 2026-12-26 | [refactor(web): unify IconPickerTrigger affordance and migrate all cal…](https://github.com/langgenius/dify/commit/0d8941b0ea60a137e60384d936a7010c4fd94488) | lyzno1 |
-| 2026-12-26 | [ci(web): shard browser tests across 3 runners (#49608)](https://github.com/langgenius/dify/commit/6c17473eff776ce0f6cfbe4ea40b3fc61be973ec) | lyzno1 |
-| 2026-12-26 | [perf(web): speed up 12 slow unit specs (batch 3) (#49609)](https://github.com/langgenius/dify/commit/e9a28be857e880f0f2b2e97bc1fa0803d44e2da0) | lyzno1 |
+| 2026-12-28 | [docs(web): note React Compiler is enabled in web/AGENTS.md (#49782)](https://github.com/langgenius/dify/commit/d37a0064d11d5fb757db547f48146ba9ab045bdd) | hyoban |
+| 2026-12-28 | [fix: seek to the bookmarked page in long agent conversations (#49749)](https://github.com/langgenius/dify/commit/cbacad7eef6caa861dda6292dd8825c17563e0f8) | iamjoel |
+| 2026-12-28 | [test(api): isolate archive deletion audit logs from ambient context (…](https://github.com/langgenius/dify/commit/cb3a4801cae02ca002fd4e4e473edfb03d96d98b) | hyoban |
+| 2026-12-28 | [refactor(api): default bundle archive maintenance to the shared sessi…](https://github.com/langgenius/dify/commit/863a110aed394e89222a9daaa12ac3930249803a) | Mattenhaim |
+| 2026-12-28 | [refactor(api): construct connection projection models directly (#49770)](https://github.com/langgenius/dify/commit/bd28300a55a70e15e57313646a34cdb54daf4983) | helo060228 |
+| 2026-12-28 | [feat(observability): align API and workflow request/trace correlation…](https://github.com/langgenius/dify/commit/8bde963ed1ffe653c04fcbc980f53e8fb5c87487) | zyssyz123 |
+| 2026-12-28 | [chore(web): ban direct sessionStorage access in lint (#49757)](https://github.com/langgenius/dify/commit/59bbccaa06b23ffe56217a00dce158bc640de818) | lyzno1 |
+| 2026-12-28 | [fix(agent): treat final-answer action variants consistently with is_f…](https://github.com/langgenius/dify/commit/3adc39e7bc5bf46a8c86472f57eb6fbb207c866d) | xiaodu55 |
+| 2026-12-28 | [ci: remove E2E GitHub API polling and switch paths-filter to git diff…](https://github.com/langgenius/dify/commit/0d37103769fdbc9e1baddb34425dcb271a126ff0) | hyoban |
+| 2026-12-28 | [refactor(api): construct KnowledgeFsBinding directly from AgentKnowle…](https://github.com/langgenius/dify/commit/5599cbbd63e8a0a26472cce0b123d2636f077f47) | helo060228 |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

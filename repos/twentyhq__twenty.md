@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.8k |
+| ⭐ **Stars** | 62.9k |
 | 🍴 **Forks** | 10.6k |
-| 🐞 **Open issues + PRs** | [161](https://github.com/twentyhq/twenty/issues) |
-| 💻 **Languages** | TypeScript 83% · MDX 15% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [191](https://github.com/twentyhq/twenty/issues) |
+| 💻 **Languages** | TypeScript 84% · MDX 15% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2022-12-01 |
 | 📦 **Latest release** | [twenty/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.75.0) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4397.9 MB |
+| 💾 **Size** | 4470.8 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
 ### [twenty/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.75.0)
-<sub>2026-12-23 · 3d ago</sub>
+<sub>2026-12-23 · 4d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Add the Icon field type on the server ([#34001](https://github.com/twentyhq/twenty/pull/34001)) by @bosiraphael
@@ -47,7 +47,7 @@
 > …
 
 ### [sdk/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.75.0)
-<sub>2026-12-23 · 3d ago</sub>
+<sub>2026-12-23 · 4d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Add the Icon field type on the server ([#34001](https://github.com/twentyhq/twenty/pull/34001)) by @bosiraphael
@@ -58,7 +58,7 @@
 > …
 
 ### [twenty/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.74.0)
-<sub>2026-12-18 · 8d ago</sub>
+<sub>2026-12-18 · 9d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Require direction on calls and role on call participants at creation ([#33698](https://github.com/twentyhq/twenty/pull/33698)) by @ehconitin
@@ -69,7 +69,7 @@
 > …
 
 ### [sdk/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.74.0)
-<sub>2026-12-18 · 8d ago</sub>
+<sub>2026-12-18 · 9d ago</sub>
 
 > **✨ New features**
 > - feat(sdk): let apps read their workspace subscription ([#33771](https://github.com/twentyhq/twenty/pull/33771)) by @etiennejouan
@@ -80,7 +80,7 @@
 > …
 
 ### [twenty/v2.73.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.73.0)
-<sub>2026-12-16 · 10d ago</sub>
+<sub>2026-12-16 · 11d ago</sub>
 
 > **⚠️ Breaking changes**
 > - Bump postal-mime to 4.2.1 to fix CVE-2026-125756 ([#33162](https://github.com/twentyhq/twenty/pull/33162)) by @BOHEUS
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [i18n - docs translations (#34471)](https://github.com/twentyhq/twenty/commit/275f5006881483f0a525e38d33436d2a551c9745) | twenty-pr[bot] |
-| 2026-12-27 | [i18n - translations (#34470)](https://github.com/twentyhq/twenty/commit/dc821008edd7fc6f3d89631b85b72b13c9d982e1) | twenty-pr[bot] |
-| 2026-12-27 | [Name app permissions from the server's definitions on consent screens…](https://github.com/twentyhq/twenty/commit/cad91ae4b1042d8955ab42788825f4499e13f6cb) | FelixMalfait |
-| 2026-12-27 | [i18n - translations (#34463)](https://github.com/twentyhq/twenty/commit/9b25a9f9f171f06f99fd33b082e8702dc659076f) | twenty-pr[bot] |
-| 2026-12-27 | [Make logic function Lambda memory configurable (#34462)](https://github.com/twentyhq/twenty/commit/1b6abde08e1e9c6f5a74b221ccfea205c9c80602) | charlesBochet |
-| 2026-12-27 | [Check the action on agents and views instead of one flag (#34465)](https://github.com/twentyhq/twenty/commit/acc146d349c2ec052f4e666bae70ef763ff992f6) | FelixMalfait |
-| 2026-12-27 | [Check the action on workflows and functions instead of one flag (#34464)](https://github.com/twentyhq/twenty/commit/a680d9b52fd67645f30f36351962ed51d15e8983) | FelixMalfait |
-| 2026-12-27 | [Offer shared inboxes in the workflow email step (#34461)](https://github.com/twentyhq/twenty/commit/d397d164bd9b600d855e98f3535beb464b8dbf52) | FelixMalfait |
-| 2026-12-27 | [Let agent settings allow apps and show what each one brings (#34460)](https://github.com/twentyhq/twenty/commit/b15744a8273635df7907ccdb006a58ebe124bf7d) | FelixMalfait |
-| 2026-12-27 | [Fix flaky workflow run identity test (#34457)](https://github.com/twentyhq/twenty/commit/8c5a615cdd6227c2a55de3431946071d387d9856) | FelixMalfait |
+| 2026-12-28 | [Publish trigger rows for HTTP routes and workflow webhooks (#34521)](https://github.com/twentyhq/twenty/commit/24a94fc1279f30be7f994c71e0765cc2e6d53c7c) | FelixMalfait |
+| 2026-12-28 | [Show record avatars in the breadcrumb history menu (#34557)](https://github.com/twentyhq/twenty/commit/68309615a2c64356fb008a7abe76d6edc7f812df) | bosiraphael |
+| 2026-12-28 | [Evaluate conditional availability with the expression language (#34530)](https://github.com/twentyhq/twenty/commit/70ec5428487aa5012e9a9270739bcb930e2f6398) | FelixMalfait |
+| 2026-12-28 | [i18n - translations (#34554)](https://github.com/twentyhq/twenty/commit/499b41ab70b93cdcd47742d0d28e9667210a55ca) | twenty-pr[bot] |
+| 2026-12-28 | [Publish trigger rows for workflow triggers (#34512)](https://github.com/twentyhq/twenty/commit/ed2a56507c9708d82a8e55ffac70cb42fe164799) | FelixMalfait |
+| 2026-12-28 | [i18n - translations (#34552)](https://github.com/twentyhq/twenty/commit/3a2d3ceaa907f1a12468f23956687e752ea2ade2) | twenty-pr[bot] |
+| 2026-12-28 | [i18n - docs translations (#34553)](https://github.com/twentyhq/twenty/commit/74f07870c29cef494ff5814d13b0df5d7f6fc537) | twenty-pr[bot] |
+| 2026-12-28 | [Describe installed applications as code in the workspace custom appli…](https://github.com/twentyhq/twenty/commit/5a459c9f36b494803f0b7544f2a6e26ad4ed4fbc) | prastoin |
+| 2026-12-28 | [i18n - translations (#34551)](https://github.com/twentyhq/twenty/commit/3505d473908b5ba6a52852cd36b212e641aacc00) | twenty-pr[bot] |
+| 2026-12-28 | [Keep the example query out of the export error message text (#33881)](https://github.com/twentyhq/twenty/commit/4fa5a3b8d5bc64cb8f31ef56340d4e0a1920c01b) | BOHEUS |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

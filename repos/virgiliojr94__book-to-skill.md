@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 41.1k |
+| ⭐ **Stars** | 41.2k |
 | 🍴 **Forks** | 4.4k |
 | 🐞 **Open issues + PRs** | [30](https://github.com/virgiliojr94/book-to-skill/issues) |
 | 💻 **Languages** | Python 90% · JavaScript 6% · CSS 2% · HTML 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `context-engineering` `document-processing` `edtech` `knowledge-base` `knowledge-management` `llm` `pdf-to-markdown` `rag` `self-study` `study-tools` `book-to-skill` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-05-01 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.2.0) — 2026-12-20 |
 | 🌿 **Default branch** | `master` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v2.2.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.2.0) — v2.2.0 — Book-to-Skill Studio
-<sub>2026-12-20 · 7d ago</sub>
+<sub>2026-12-20 · 8d ago</sub>
 
 > **Book-to-Skill Studio**
 > v2.2.0 adds **Book-to-Skill Studio**, an optional local web interface in `ui/`. Upload a book, review the chapters the extractor found, pick your agent (Claude Code, Codex or Gemini CLI) and a model, and follow the conversion live.
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.1.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.1.0)
-<sub>2026-12-03 · 23d ago</sub>
+<sub>2026-12-03 · 24d ago</sub>
 
 > **Added**
 > - Add PD-04 offline runner with dry-run, budget gate and fixture adapter (#372)
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [deps: update pypdf requirement (#457)](https://github.com/virgiliojr94/book-to-skill/commit/263b0dfa0409ebd077659d126eb2e7769aa338c5) | dependabot[bot] |
 | 2026-12-26 | [docs: add company sponsors section, SPONSORS.md and sponsor policy (#…](https://github.com/virgiliojr94/book-to-skill/commit/ef3421a7a25f858c45e86119afc33eaba158de8e) | virgiliojr94 |
 | 2026-12-26 | [feat: add offline context-budget report for generated skills (#450)](https://github.com/virgiliojr94/book-to-skill/commit/1a73cfb3a62c045bb8a1cb025688056d7a764786) | sakaintp |
 | 2026-12-26 | [fix(skill): drop the XML-like placeholder from the SKILL.md descripti…](https://github.com/virgiliojr94/book-to-skill/commit/c5eb6e85934d9abd1fdc33fafb266a2c78ef13c8) | dex0shubham |
@@ -102,7 +103,6 @@
 | 2026-12-23 | [ci: bump the github-actions group with 2 updates (#435)](https://github.com/virgiliojr94/book-to-skill/commit/e255f9b681f8d5f58621fcf5da89d69c89c00522) | dependabot[bot] |
 | 2026-12-23 | [docs: scope cost estimate to full conversion (#441)](https://github.com/virgiliojr94/book-to-skill/commit/e7ecd4e312b00800b8a80f23ab8817fea262d81f) | sakaintp |
 | 2026-12-23 | [docs(skill): instruct agent to ask before installing missing extracto…](https://github.com/virgiliojr94/book-to-skill/commit/f1271d470b3548b0213a1466db59de847f478f2d) | Raj-Vaghela |
-| 2026-12-23 | [docs(readme): stop pinning an exact test count (#439)](https://github.com/virgiliojr94/book-to-skill/commit/93622183d3af84e713e8dd211098475d4eff5835) | Tiranex |
 
 [See all commits ↗](https://github.com/virgiliojr94/book-to-skill/commits)
 

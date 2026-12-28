@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 35.3k |
 | 🍴 **Forks** | 4.5k |
-| 🐞 **Open issues + PRs** | [969](https://github.com/davila7/claude-code-templates/issues) |
+| 🐞 **Open issues + PRs** | [983](https://github.com/davila7/claude-code-templates/issues) |
 | 💻 **Languages** | Python 38% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 357.3 MB |
+| 💾 **Size** | 359.3 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [chore: Update star history chart](https://github.com/davila7/claude-code-templates/commit/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130) | github-actions[bot] |
+| 2026-12-28 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/65d117bf7911250e068f3232c5aec997721c6dbe) | github-actions[bot] |
+| 2026-12-27 | [Hide component share-card downloads under 100 and lift the stats row …](https://github.com/davila7/claude-code-templates/commit/50d0f4d4e49cb0fafac41a5246d27612c6403138) | davila7 |
+| 2026-12-27 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/0645e61d3031d4fcfae5474626a34ee7ccbff841) | github-actions[bot] |
+| 2026-12-27 | [feat(skills): add move-my-stack-to-cloudflare, a Cloudflare migration…](https://github.com/davila7/claude-code-templates/commit/7e6af71ff3e3eb9f567839d7be44f525bfc2e919) | davila7 |
+| 2026-12-27 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/f840c3981da4ed9cfc5acb2067cecfd32144fb1f) | github-actions[bot] |
+| 2026-12-27 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/2dd3ed981d5462fc4ac2937b654efea6757ad3ed) | github-actions[bot] |
+| 2026-12-27 | [Add skill: marketing/get-quoted (external) (#2263)](https://github.com/davila7/claude-code-templates/commit/c2788592b8440a01164c271dbc940ee149c0ab4b) | In-Motion-Marketing |
+| 2026-12-27 | [feat(mcps): add supaseo-mcp GEO/SEO technical audit server (#2226)](https://github.com/davila7/claude-code-templates/commit/89f717a251b4e23873edc02847f20a19b998a8bd) | Learnmore-smart |
 | 2026-12-27 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/c6aefc6bf6b91f0d0719ec07fddc8f9443566109) | github-actions[bot] |
-| 2026-12-26 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/92349f8774110457ef2d4b3fa985d4de4aa73407) | github-actions[bot] |
-| 2026-12-26 | [feat(skills): add family-tree-builder skill (#2336)](https://github.com/davila7/claude-code-templates/commit/987e48be26075318e26fcaac97f6dfd9db62e09b) | davila7 |
-| 2026-12-26 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/cb08c023d4c199525594e5953866ed242fe9a165) | github-actions[bot] |
-| 2026-12-25 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/1c7e268428bedd77ebac16662747a78780ea95f3) | github-actions[bot] |
-| 2026-12-24 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/2d26f609423074c07bcc5efa5c67e76a331f93de) | github-actions[bot] |
-| 2026-12-24 | [Add AgentDrives MCP to devtools (#2158)](https://github.com/davila7/claude-code-templates/commit/ff3d812a54bd0df883172fa12423ca2d43fd5ccf) | agentdrives-bot |
-| 2026-12-24 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/19aabd03dbfbd9f1e4f79ce58fd140dca7338dfa) | github-actions[bot] |
-| 2026-12-24 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/3f5570b1741196ba9bf8b82dc824a3097a6a7d70) | github-actions[bot] |
-| 2026-12-24 | [Add skill: analytics/gtm-setup (external) (#2262)](https://github.com/davila7/claude-code-templates/commit/e06edc5cd4ba070bf120563da0c0497ff49d65f6) | In-Motion-Marketing |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

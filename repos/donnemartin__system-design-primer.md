@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 381.6k |
+| ⭐ **Stars** | 381.8k |
 | 🍴 **Forks** | 59.6k |
 | 🐞 **Open issues + PRs** | [669](https://github.com/donnemartin/system-design-primer/issues) |
 | 💻 **Languages** | Python 98% · Shell 2% |

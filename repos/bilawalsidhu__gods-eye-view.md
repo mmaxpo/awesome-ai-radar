@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 70.3k |
+| ⭐ **Stars** | 70.4k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [431](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [434](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 357.1 MB |
+| 💾 **Size** | 362.5 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 23d ago</sub>
+<sub>2026-12-04 · 24d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [Merge pull request #2698 from bilawalsidhu/feat/host-extension-points](https://github.com/bilawalsidhu/gods-eye-view/commit/4c9cf33041d8b527704dae4c3121d8197c163740) | samehkhamis |
-| 2026-12-27 | [fix(extensibility): tighten boundary groups, capture gnss timestamp e…](https://github.com/bilawalsidhu/gods-eye-view/commit/8c8a5659613f405000f8779443e1e5dd4f3c10ab) | samehkhamis |
-| 2026-12-27 | [feat(extensibility): expose host extension points and subpath exports](https://github.com/bilawalsidhu/gods-eye-view/commit/f4f9d81920e2e17ddbab855f1aec5017fc7dae80) | samehkhamis |
-| 2026-12-27 | [Merge pull request #2697 from bilawalsidhu/test/idle-panels-stay-still](https://github.com/bilawalsidhu/gods-eye-view/commit/b299f61916e7b16c4467ee0c8d0f1668a5dbea46) | samehkhamis |
-| 2026-12-27 | [test(ui): the stub boot check leaves the page alone and fails if the …](https://github.com/bilawalsidhu/gods-eye-view/commit/6a179a633a369a40b06795c2677d145f47698d9f) | samehkhamis |
-| 2026-12-26 | [Merge pull request #2695 from bilawalsidhu/weather-frame-readiness](https://github.com/bilawalsidhu/gods-eye-view/commit/7e68da673238b220be35da3ac042ffbfe6b0bbee) | samehkhamis |
-| 2026-12-26 | [Merge remote-tracking branch 'origin/main' into weather-frame-readiness](https://github.com/bilawalsidhu/gods-eye-view/commit/2d02060ac6c4d89467336533919a20a8b8c12b8e) | samehkhamis |
-| 2026-12-26 | [Merge pull request #2696 from bilawalsidhu/fix/context-rail-layout-loop](https://github.com/bilawalsidhu/gods-eye-view/commit/c936091f93980678b05e7e7a2ee782ad86762ec9) | samehkhamis |
-| 2026-12-26 | [fix(ui): the right rail no longer lays itself out over and over while…](https://github.com/bilawalsidhu/gods-eye-view/commit/be6b0995f4a1391fe49790def248f111462253c1) | samehkhamis |
-| 2026-12-26 | [fix(weather): read the view again once it stops, and count only tiles…](https://github.com/bilawalsidhu/gods-eye-view/commit/f5c61372bfef170159cd7577d7937d9c493fe0f2) | samehkhamis |
+| 2026-12-28 | [Merge pull request #2668 from bilawalsidhu/german/keyless-local-place…](https://github.com/bilawalsidhu/gods-eye-view/commit/f8bde6dbaab36daaf89fc9da035642ae72adbfc4) | gekh |
+| 2026-12-28 | [docs(locations): the picked-place ranges serve a search without bound…](https://github.com/bilawalsidhu/gods-eye-view/commit/b094f18f84e7c485a2614c1f20d80dcdf413b456) | gekh |
+| 2026-12-28 | [fix(search): a city or country without bounds is seen whole, not from…](https://github.com/bilawalsidhu/gods-eye-view/commit/0abdea692bc60ec62dff6b1abfa29339b33466e1) | gekh |
+| 2026-12-28 | [fix(search): an okina does not cut a Latin place name in two](https://github.com/bilawalsidhu/gods-eye-view/commit/f022fba8c4d06ad6c11c91a3bc036b4afd636318) | gekh |
+| 2026-12-28 | [fix(search): a slow second request does not cost a nearby place alrea…](https://github.com/bilawalsidhu/gods-eye-view/commit/37879f47eed285ad24ec2cc2c0c3df20d23f30c3) | gekh |
+| 2026-12-28 | [fix(search): a local name beside another script is found by its Latin…](https://github.com/bilawalsidhu/gods-eye-view/commit/bceb4df6ad63018841cf0f90ea3289b583ea05da) | gekh |
+| 2026-12-28 | [fix(search): the local-names request counts its time from the start o…](https://github.com/bilawalsidhu/gods-eye-view/commit/6686ba29502abcfa1315fdcdb6031bd4604c6dc8) | gekh |
+| 2026-12-28 | [fix(search): over another country too, a local place name finds the p…](https://github.com/bilawalsidhu/gods-eye-view/commit/131b92bf331ca678327185f1bbbdb7083cbf59ce) | gekh |
+| 2026-12-28 | [fix(search): a country with several names on the map is found by any …](https://github.com/bilawalsidhu/gods-eye-view/commit/d05411ae981e9c08066a2e98777fcdb45457dff8) | gekh |
+| 2026-12-28 | [fix(tools): a place chosen without the local names is not kept for te…](https://github.com/bilawalsidhu/gods-eye-view/commit/4ce904f6e9304751ec22b2d0bb7277183791b600) | gekh |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

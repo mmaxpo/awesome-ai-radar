@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 67.0k |
+| ⭐ **Stars** | 67.2k |
 | 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [181](https://github.com/Gathin23/cleanyourtv/issues) |
+| 🐞 **Open issues + PRs** | [167](https://github.com/Gathin23/cleanyourtv/issues) |
 | 💻 **Languages** | Python 49% · Java 46% · Shell 2% · Kotlin 2% · PowerShell 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `adb` `android-tv` `claude-code` `debloat` `launcher` `xiaomi` `android-tv-launcher` `bloatware-removal` `google-tv` `smart-tv` `sony-bravia` `tcl` `adblock` `apple-tv` `fire-tv` `privacy` `vibe-coding` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-10-17 |
 | 📦 **Latest release** | [v3.8.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 113.2 MB |
+| 💾 **Size** | 116.7 MB |
 | 🌐 **Website** | https://cleanyour.tv |
 
 ## 📦 Recent releases
 
 ### [v3.8.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0) — CleanYourTV 3.8: the holiday edition
-<sub>2026-12-21 · 5d ago</sub>
+<sub>2026-12-21 · 6d ago</sub>
 
 > Thirteen days, **117 pull requests from 56 people**. CleanYourTV 3.8 is the **holiday edition**: the Christmas and New Year themes now bring a festive skin with them, fairy lights that light with your Wi-Fi signal, a tree or a star for Settings, and snow or confetti over the first Home of the day.
 > Since v3.7.0: **552 TV models** (from 542), **150 brands** (from 148), **43 add-ons** (from 41), **310 projects in the showcase** (from 301), the README in **20 languages** (from 17), **117 pull requests from 56 people**. No binaries, as always: build the launcher with `launcher/build-and-install.sh`.
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.7.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.7.0) — CleanYourTV 3.7: 36 languages and 542 TV models
-<sub>2026-12-08 · 18d ago</sub>
+<sub>2026-12-08 · 19d ago</sub>
 
 > Eighteen days, **434 pull requests from 170 people**. CleanYourTV 3.7 speaks **36 languages**: Japanese, Greek, Slovenian, Slovak and Hungarian join the launcher. The lists now cover **542 TV models from 148 brands**.
 > Since v3.6.0: **542 TV models** (from 504), **148 brands** (from 138), **36 languages** (from 31), **35 themes** (from 33), **41 add-ons** (from 39), **301 projects in the showcase** (from 268), **434 pull requests from 170 people**. No binaries, as always: build the launcher with `launcher/build-and-install.sh`.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [Merge PR #4815: launcher: install scripts match the whole helper comp…](https://github.com/Gathin23/cleanyourtv/commit/0b7a4da4a9a55f29d5ab21090e84406cbc2d2fe6) | Gathin23 |
-| 2026-12-27 | [Merge PR #4480: examples: a MiTV-ASTP0 upgrade needs its input keys r…](https://github.com/Gathin23/cleanyourtv/commit/199b3deda89d4f776f0d074f21f90c172fa5b0cf) | Gathin23 |
-| 2026-12-27 | [Merge PR #3713: tools: the theme push names the launcher the TV repor…](https://github.com/Gathin23/cleanyourtv/commit/16f904ca248186cb7aa84db2bde7889f91545364) | Gathin23 |
-| 2026-12-27 | [Merge PR #3156: Launcher: the typeface checker, so a trim cannot lose…](https://github.com/Gathin23/cleanyourtv/commit/2c759d84d4e03bb908c7fc78fef3f7ae793b27fb) | Gathin23 |
-| 2026-12-26 | [press: Bloomberg (23 Dec) on the press page and first in the Featured…](https://github.com/Gathin23/cleanyourtv/commit/b329a1d756f80663e97d2de29ab593e5b81fff66) | Gathin23 |
-| 2026-12-26 | [Merge PR #5202: SHOWCASE: DisplayX row, current screenshot](https://github.com/Gathin23/cleanyourtv/commit/3fec8ad83ab18090aa54b6e74e224f738ab8a088) | Gathin23 |
-| 2026-12-25 | [Merge main: the row as merged, with DisplayX's current screenshot](https://github.com/Gathin23/cleanyourtv/commit/a9286b40e6268e970c2f8268cbb45ce378f4140c) | vanshwason |
-| 2026-12-25 | [Round BS: fixes folded in on merge, tables and cards regenerated](https://github.com/Gathin23/cleanyourtv/commit/d91ee8b08864e39164218bc880ddebe323ac41c1) | Gathin23 |
-| 2026-12-25 | [SHOWCASE: DisplayX row, current screenshot](https://github.com/Gathin23/cleanyourtv/commit/19d60ad81c468f3385b3b2a33ea08e383182fede) | vanshwason |
-| 2026-12-25 | [Merge PR #5209: examples: TCL 65C655 Pro (Turkey) as another unit of …](https://github.com/Gathin23/cleanyourtv/commit/b6eb003973583e65b40f9f58de2f7f511b1185c4) | Gathin23 |
+| 2026-12-27 | [Merge PR #5267: SHOWCASE: Tordroid CleanYourTV, row updated for 3.8.0…](https://github.com/Gathin23/cleanyourtv/commit/eb7624ec0eaea2a2d255b114655594d25deb7d63) | Gathin23 |
+| 2026-12-27 | [Round BT: fixes folded in on merge, tables and cards regenerated](https://github.com/Gathin23/cleanyourtv/commit/a9476eba40a6c16230ac5f87807ba60b773c3f38) | Gathin23 |
+| 2026-12-27 | [Merge PR #5288: tools: subset_font.py refuses --verify-outlines witho…](https://github.com/Gathin23/cleanyourtv/commit/b55ece3581fac523abdcaa2958de69880409b9dd) | Gathin23 |
+| 2026-12-27 | [Merge PR #5287: docs: the Philips 50PUF7099 note lists the three buil…](https://github.com/Gathin23/cleanyourtv/commit/f92e3ea0e188392df2b68cb473601b5bfe304a0a) | Gathin23 |
+| 2026-12-27 | [Merge PR #5286: SHOWCASE: drop three rows whose repositories are gone](https://github.com/Gathin23/cleanyourtv/commit/231523844f75907bd95322330edcb876e29357ae) | Gathin23 |
+| 2026-12-27 | [Merge PR #5285: Launcher: fill in the missing Polish strings](https://github.com/Gathin23/cleanyourtv/commit/858d667532bef60fb99455ba4be468560285bd10) | Gathin23 |
+| 2026-12-27 | [Merge PR #5284: Launcher: count the Hisense JuUI 9 stock home window …](https://github.com/Gathin23/cleanyourtv/commit/2ebb6e9fa8af1265cc8ef904b96f7f30ae1b8f11) | Gathin23 |
+| 2026-12-27 | [Merge PR #5283: philips-google-tv-ta1: keep eum, the Source panel nee…](https://github.com/Gathin23/cleanyourtv/commit/0f56739a34d52f176b3ade179e3c5dd250b03d01) | Gathin23 |
+| 2026-12-27 | [Merge PR #5282: examples: add Telia TV box (SDMC DV8919X-LT, Amlogic …](https://github.com/Gathin23/cleanyourtv/commit/2be7e6aaa2298b8de460c31ea2d768cf54581560) | Gathin23 |
+| 2026-12-27 | [Merge PR #5281: docs: the Fire OS 7 AFTSSS build binds the helper and…](https://github.com/Gathin23/cleanyourtv/commit/9083e1888b1e23b8d710a9c764d1249355590d44) | Gathin23 |
 
 [See all commits ↗](https://github.com/Gathin23/cleanyourtv/commits)
 

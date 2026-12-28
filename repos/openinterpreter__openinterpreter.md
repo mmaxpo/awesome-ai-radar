@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/openinterpreter/openinterpreter)
 
-> A coding agent for open models like Kimi K3.1 and GLM 5.3
+> Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.
 
 ## 📝 Notes
 
@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 69.1k |
 | 🍴 **Forks** | 6.0k |
-| 🐞 **Open issues + PRs** | [47](https://github.com/openinterpreter/openinterpreter/issues) |
+| 🐞 **Open issues + PRs** | [53](https://github.com/openinterpreter/openinterpreter/issues) |
 | 💻 **Languages** | Rust 97% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `coding-agent` `deepseek` `kimi` `qwen` `rust` `acp` `python` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2023-07-14 |
 | 📦 **Latest release** | [rust-v0.0.71](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 427.8 MB |
-| 🌐 **Website** | http://openinterpreter.com/ |
+| 🌐 **Website** | https://www.openinterpreter.com/ |
 
 ## 📦 Recent releases
 
 ### [rust-v0.0.71](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71) — Open Interpreter 0.0.71
-<sub>2026-12-07 · 20d ago</sub>
+<sub>2026-12-07 · 21d ago</sub>
 
 > **Open Interpreter 0.0.71**
 > **Models**
@@ -44,7 +44,7 @@
 > - Standard 0.0.71 Open Interpreter archives omit `llama-server` and GGUF model files. The optional llama.cpp engine download is not enabled in 0.0.71 because no release manifest is published for it. To use local GGUF models, supply a compatible `llama-server`.
 
 ### [rust-v0.0.70](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.70) — Open Interpreter 0.0.70
-<sub>2026-12-04 · 23d ago</sub>
+<sub>2026-12-04 · 24d ago</sub>
 
 > **Open Interpreter 0.0.70**
 > **Models**
@@ -54,7 +54,7 @@
 > - Retain the admission claim across a cold runtime reopen and keep it out of the pending dispatch queue.
 
 ### [rust-v0.0.65](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65) — Open Interpreter 0.0.65
-<sub>2026-11-28 · 29d ago</sub>
+<sub>2026-11-28 · 1mo ago</sub>
 
 > **Open Interpreter 0.0.65**
 > **Models**

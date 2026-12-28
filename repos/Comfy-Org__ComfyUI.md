@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 153.3k |
-| 🍴 **Forks** | 18.5k |
+| ⭐ **Stars** | 153.6k |
+| 🍴 **Forks** | 18.6k |
 | 🐞 **Open issues + PRs** | [6.0k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2023-01-17 |
 | 📦 **Latest release** | [v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) — 2026-12-23 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0)
-<sub>2026-12-23 · 3d ago</sub>
+<sub>2026-12-23 · 4d ago</sub>
 
 > **What's Changed**
 > * Optimize resident quantized weights for GEMM by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/17861
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0)
-<sub>2026-12-15 · 12d ago</sub>
+<sub>2026-12-15 · 13d ago</sub>
 
 > **Highlights**
 > * ACE Music V1 Flash
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
-<sub>2026-12-09 · 17d ago</sub>
+<sub>2026-12-09 · 18d ago</sub>
 
 > **Highlights**
 > * Ideogram 4.6
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)
-<sub>2026-12-02 · 25d ago</sub>
+<sub>2026-12-02 · 26d ago</sub>
 
 > **What's Changed**
 > * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [[Partner Nodes] fix(Tencent): return GLB from Hy3D 3D Part and add Po…](https://github.com/Comfy-Org/ComfyUI/commit/f0c5e28f8d8e083bff003c144175964b94e40eaf) | bigcat88 |
+| 2026-12-28 | [[Partner Nodes] feat(Google): move Nano Banana nodes to Comfy Router …](https://github.com/Comfy-Org/ComfyUI/commit/f62c5509f4d076c5981c37f3c1289c53bced039a) | bigcat88 |
+| 2026-12-28 | [Make ImageFlip work with masks. (#18708)](https://github.com/Comfy-Org/ComfyUI/commit/b893c8950700d42762c6ce08dbd7acf659a384be) | comfyanonymous |
+| 2026-12-27 | [Bump comfyui-frontend-package to 1.62.4 (#18692)](https://github.com/Comfy-Org/ComfyUI/commit/798b234e81e0ef4de497c88937c9bacc536d6986) | comfy-pr-bot |
 | 2026-12-27 | [Switch lanczos to use pytorch code when present instead of pillow. (#…](https://github.com/Comfy-Org/ComfyUI/commit/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed) | comfyanonymous |
 | 2026-12-25 | [Add RAVU as one of the standard upscaling methods. (#18674)](https://github.com/Comfy-Org/ComfyUI/commit/42fcf290e59d10fc02f0ffeda9a2be8232402b88) | comfyanonymous |
 | 2026-12-25 | [[Partner Nodes] fix: poll Topaz, HitPaw and HappyWan videos for 4h (#…](https://github.com/Comfy-Org/ComfyUI/commit/9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935) | bigcat88 |
 | 2026-12-24 | [Update readme with some new models. (#18673)](https://github.com/Comfy-Org/ComfyUI/commit/f9d2c1082613bce3cbf0c41a8285bc6a91a9f9a6) | comfyanonymous |
 | 2026-12-24 | [perf(assets): skip the total count when include_total=false (#18344)](https://github.com/Comfy-Org/ComfyUI/commit/934c2c68a64adcc0e4b7dce23a1fb3f203704556) | jaeone94 |
 | 2026-12-24 | [Skip frontend prereleases without dist.zip (#17462)](https://github.com/Comfy-Org/ComfyUI/commit/d51e0b502e359624dcd56175097055a8d8080158) | christian-byrne |
-| 2026-12-24 | [feat: Support SDForcer (CORE-824) (#18610)](https://github.com/Comfy-Org/ComfyUI/commit/25c0ed2844592eb4cf4a49513dd3822c0d4991e5) | kijai |
-| 2026-12-24 | [[Partner Nodes] feat(ByteDance): add 480p to Seedance 2.6 Flash (#18659)](https://github.com/Comfy-Org/ComfyUI/commit/d4cc7afb428f4ccb51ba8392c7e107e53a308e72) | bigcat88 |
-| 2026-12-23 | [Make portable smaller by removing images from some templates. (#18661)](https://github.com/Comfy-Org/ComfyUI/commit/c7f421e4e2c63c4823047c0a51b123ce9a714f80) | comfyanonymous |
-| 2026-12-23 | [[Partner Nodes] feat(BFL): update Flux Video Upscale to V2 (#18647)](https://github.com/Comfy-Org/ComfyUI/commit/0044fea85e9e7d1bfadddbcae4140d52c21fbdcc) | bigcat88 |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

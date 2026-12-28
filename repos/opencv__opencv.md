@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 92.2k |
 | 🍴 **Forks** | 57.2k |
-| 🐞 **Open issues + PRs** | [3.1k](https://github.com/opencv/opencv/issues) |
+| 🐞 **Open issues + PRs** | [3.2k](https://github.com/opencv/opencv/issues) |
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `opencv` `c-plus-plus` `computer-vision` `deep-learning` `image-processing` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-26 (yesterday) |
 | 📅 **Created** | 2012-07-19 |
 | 📦 **Latest release** | [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — 2026-11-06 |
 | 🌿 **Default branch** | `5.x` |

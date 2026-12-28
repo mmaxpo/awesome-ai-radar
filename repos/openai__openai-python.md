@@ -22,35 +22,35 @@
 |---|---|
 | ⭐ **Stars** | 32.5k |
 | 🍴 **Forks** | 5.2k |
-| 🐞 **Open issues + PRs** | [77](https://github.com/openai/openai-python/issues) |
+| 🐞 **Open issues + PRs** | [86](https://github.com/openai/openai-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `openai` `python` |
-| 🕒 **Last activity** | 2026-12-26 (yesterday) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2020-10-25 |
 | 📦 **Latest release** | [v3.76.1](https://github.com/openai/openai-python/releases/tag/v3.76.1) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 34.3 MB |
+| 💾 **Size** | 34.5 MB |
 | 🌐 **Website** | https://pypi.org/project/openai/ |
 
 ## 📦 Recent releases
 
 ### [v3.76.1](https://github.com/openai/openai-python/releases/tag/v3.76.1)
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > **[3.76.1](https://github.com/openai/openai-python/compare/v3.76.0...v3.76.1) (2026-12-23)**
 > **Bug Fixes**
 > * **api:** remove source fields from project rate limits ([#4549](https://github.com/openai/openai-python/issues/4549)) ([bd0b6f5](https://github.com/openai/openai-python/commit/bd0b6f51b859466393fbefa0a4ec46d689efd795))
 
 ### [v3.76.0](https://github.com/openai/openai-python/releases/tag/v3.76.0)
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > **[3.76.0](https://github.com/openai/openai-python/compare/v3.75.0...v3.76.0) (2026-12-23)**
 > **Features**
 > * **api:** show which project rate limits inherit organization defaults ([#4547](https://github.com/openai/openai-python/issues/4547)) ([11629a3](https://github.com/openai/openai-python/commit/11629a3033f0bbaaf8249eccd5c2a6c0be7eaab7))
 
 ### [v3.75.0](https://github.com/openai/openai-python/releases/tag/v3.75.0)
-<sub>2026-12-22 · 4d ago</sub>
+<sub>2026-12-22 · 5d ago</sub>
 
 > **[3.75.0](https://github.com/openai/openai-python/compare/v3.74.1...v3.75.0) (2026-12-22)**
 > **Features**
@@ -61,7 +61,7 @@
 > …
 
 ### [v3.74.1](https://github.com/openai/openai-python/releases/tag/v3.74.1)
-<sub>2026-12-18 · 8d ago</sub>
+<sub>2026-12-18 · 9d ago</sub>
 
 > **[3.74.1](https://github.com/openai/openai-python/compare/v3.74.0...v3.74.1) (2026-12-18)**
 > **Performance Improvements**
@@ -72,7 +72,7 @@
 > …
 
 ### [v3.74.0](https://github.com/openai/openai-python/releases/tag/v3.74.0)
-<sub>2026-12-18 · 8d ago</sub>
+<sub>2026-12-18 · 9d ago</sub>
 
 > **[3.74.0](https://github.com/openai/openai-python/compare/v3.73.0...v3.74.0) (2026-12-18)**
 > **Features**
@@ -84,6 +84,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [feat(api): expand model listing, agent, media, and admin APIs (#4546)](https://github.com/openai/openai-python/commit/0804861b046b819b56c0ad619a0db4ca06c7a235) | dpiet-oai |
 | 2026-12-24 | [feat(api): support organization profiles and policy settings (#4551)](https://github.com/openai/openai-python/commit/feea9da036222246eecef6fcdd8778c57734be6b) | jbeckwith-oai |
 | 2026-12-23 | [chore(deps-dev): bump the python-maintenance group with 5 updates (#4…](https://github.com/openai/openai-python/commit/3e432ed070623e8b2ea7e131d06b297ca0d36b73) | dependabot[bot] |
 | 2026-12-23 | [release: 3.76.1 (#4550)](https://github.com/openai/openai-python/commit/81c165b9793f72bc6d5f1d55ba318b2adde8a27f) | openai-sdks[bot] |
@@ -93,7 +94,6 @@
 | 2026-12-22 | [release: 3.75.0 (#4506)](https://github.com/openai/openai-python/commit/503fa93a58608ea946c4eb141d5f2ede717910b5) | openai-sdks[bot] |
 | 2026-12-22 | [feat(api): support image edits by saved request ID or image reference…](https://github.com/openai/openai-python/commit/309c25535c453c73124d7e5fa7e1cd10e0ebe759) | marcuswood-oai |
 | 2026-12-22 | [feat: set a deadline for server-directed 429 retries (#4544)](https://github.com/openai/openai-python/commit/e492c7123e5eb0b198130307a176d25fc107c85f) | markstuart-oai |
-| 2026-12-21 | [ci: run CodeQL with read-only permissions on pull requests (#4541)](https://github.com/openai/openai-python/commit/2bdd5f620922cc96a54fd478bc6730db1496d8eb) | dpiet-oai |
 
 [See all commits ↗](https://github.com/openai/openai-python/commits)
 

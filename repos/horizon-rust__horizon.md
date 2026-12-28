@@ -22,88 +22,84 @@
 |---|---|
 | ⭐ **Stars** | 16.2k |
 | 🍴 **Forks** | 2.7k |
-| 🐞 **Open issues + PRs** | [463](https://github.com/horizon-rust/horizon/issues) |
+| 🐞 **Open issues + PRs** | [438](https://github.com/horizon-rust/horizon/issues) |
 | 💻 **Languages** | Rust 87% · Python 10% · Java 2% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `game-engine` `linux` `minecraft` `reimplementation` `rust` `vulkan` `wgpu` `gamedev` `minecraft-java` `voxel` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-10-03 |
-| 📦 **Latest release** | [launcher@0.2.140](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.140) — 2026-12-27 |
+| 📦 **Latest release** | [launcher@0.2.148](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.148) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 881.8 MB |
+| 💾 **Size** | 896.9 MB |
 | 🌐 **Website** | https://playhorizon.dev |
 
 ## 📦 Recent releases
 
-### [launcher@0.2.140](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.140) — Horizon launcher 0.2.140
-<sub>2026-12-27 · today</sub>
+### [launcher@0.2.148](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.148) — Horizon launcher 0.2.148
+<sub>2026-12-28 · today</sub>
 
-> **Mac players:** the launcher asks you to sign in with Microsoft once more after this update. After that, macOS stops asking for your keychain password at every launcher update. If you use a Tailscale key, enter it once more too.
 > **New**
-> - Add individual instances and the launcher to Steam on Linux (#29795, fixes #29791)
+> - Carry Tectonic world pack with config and overlays (#30563, fixes #12432)
 > **Fixed**
-> - An advancement waiting for a mod's own trigger stays outside (#29323, fixes #29322)
-> - Keep the last working native build when an update fails (#29332, fixes #28998)
+> - Check native mods after older source archives expire (#30569)
+> - The Wardrobe sends a change made while another is on its way (#30487, fixes #30424)
+> - Signing out the account that plays selects the next one (#30491)
 > …
 
-### [launcher@0.2.139](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.139) — Horizon launcher 0.2.139
-<sub>2026-12-26 · today</sub>
+### [launcher@0.2.147](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.147) — Horizon launcher 0.2.147
+<sub>2026-12-28 · today</sub>
+
+> **New**
+> - Apply Tectonic snow and monument offsets (#29834)
+> **Fixed**
+> - Recover from a failed native patch start (#30461, fixes #30421)
+> - Read a test rerun from its own statements only (#30103, fixes #29997)
+> - Explain native mod trials and keep update choices through retries (#30502)
+> …
+
+### [launcher@0.2.146](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.146) — Horizon launcher 0.2.146
+<sub>2026-12-28 · today</sub>
 
 > **Fixed**
-> - Name the patching steps on the mod build card (#29160, fixes #29146)
+> - Avoid black windows on X11 without a compositor (#30390, fixes #30272)
+> - Check native patch targets across Nightlies (#30438)
 > **Contributors**
-> Thanks to @ThribhuwanR.
+> Thanks to @NikitaMGrimm, @rdbtCVS.
 > Your launcher updates itself. New here? On Linux take the .AppImage below, make it executable and run it; on Windows and macOS download the archive, extract it and run `horizon-launcher` (Horizon.app on macOS). Website: https://playhorizon.dev
-> ---
 > …
 
-### [launcher@0.2.138](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.138) — Horizon launcher 0.2.138
-<sub>2026-12-26 · today</sub>
+### [nightly](https://github.com/horizon-rust/horizon/releases/tag/nightly) — Nightly 2026-12-28 · a397cae _(pre-release)_
+<sub>2026-12-28 · today</sub>
 
+> <h1>Want to play? Download the <a href="https://playhorizon.dev">Horizon launcher</a>.</h1><h1>Do NOT run the files below. They will not work on their own.</h1><p>The launcher installs this version and keeps it up to date. You need your own copy of Minecraft: Java Edition. The files below are what the launcher installs, and the dedicated server for people who host one.</p>
+> Nightly 2026-12-28 · a397cae: main (a397cae), built from `nightly/build-2026-12-28-2` (a397caeaceaf33013856fcc42e439022effa5edb).
+> Source: commit a397caeaceaf33013856fcc42e439022effa5edb, kept for good as the tag `nightly-source/2026-12-28-a397cae`; horizon-source.tar.gz is its tree. Native mods built for this Nightly pin that commit.
+> The launcher installs it by itself; your worlds stay as they are. A Nightly can include pull requests the Team picked before they are merged (below). Report bugs with the version the game shows ("Nightly <date> · <commit>").
 > **Fixed**
-> - Skip preparation files and reuse the Windows client on Play (#29117, fixes #29105)
-> **Contributors**
-> Thanks to @CocofireHD.
-> Your launcher updates itself. New here? On Linux take the .AppImage below, make it executable and run it; on Windows and macOS download the archive, extract it and run `horizon-launcher` (Horizon.app on macOS). Website: https://playhorizon.dev
-> ---
+> - Keep published revision 6 special model parts readable (#30306, fixes #30248)
 > …
 
-### [launcher@0.2.137](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.137) — Horizon launcher 0.2.137
-<sub>2026-12-26 · yesterday</sub>
+### [sdk-a397caeaceaf33013856fcc42e439022effa5edb](https://github.com/horizon-rust/horizon/releases/tag/sdk-a397caeaceaf33013856fcc42e439022effa5edb) — Mod SDK a397caeace _(pre-release)_
+<sub>2026-12-28 · today</sub>
 
-> **Fixed**
-> - A WebAssembly mod can turn a registry entry into a key (#29061, fixes #29055)
-> **Contributors**
-> Thanks to @Online5277.
-> Your launcher updates itself. New here? On Linux take the .AppImage below, make it executable and run it; on Windows and macOS download the archive, extract it and run `horizon-launcher` (Horizon.app on macOS). Website: https://playhorizon.dev
-> ---
-> …
-
-### [launcher@0.2.136](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.136) — Horizon launcher 0.2.136
-<sub>2026-12-26 · yesterday</sub>
-
-> **Fixed**
-> - Translations from Crowdin (#28514)
-> **Contributors**
-> Thanks to @NikitaMGrimm.
-> Your launcher updates itself. New here? On Linux take the .AppImage below, make it executable and run it; on Windows and macOS download the archive, extract it and run `horizon-launcher` (Horizon.app on macOS). Website: https://playhorizon.dev
-> ---
-> …
+> Exact-build SDK for a397caeaceaf33013856fcc42e439022effa5edb; sdk.json inventories every asset and SHA256SUMS is signed for sdk-a397caeaceaf33013856fcc42e439022effa5edb.
+> **Changes since `sdk-0ee5716f88bfaa425dfff7755b64244b5e99f17d`**
+> No change notes for this comparison.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [bug(ci): link SDL on macOS and compile the Windows SDK's C++ SDL sour…](https://github.com/horizon-rust/horizon/commit/d586e2fccfb674c6a275b197afe5a36ec8d92580) | rdbtCVS |
-| 2026-12-27 | [test(launcher): turn the exit error into text in the Windows process …](https://github.com/horizon-rust/horizon/commit/77fdef92ba2350b3113eadf60330a56718239d7b) | NikitaMGrimm |
-| 2026-12-27 | [bug(launcher): release the Steam profile lock when the edit ends (#29…](https://github.com/horizon-rust/horizon/commit/11a607afde1b6937671fa700d7f59b997d16c7f3) | reichshabeck |
-| 2026-12-27 | [tooling(ci): build the Windows SDK's SDL with its own EGL definitions…](https://github.com/horizon-rust/horizon/commit/f7e14f6a545f8590450be38450859ef92eeb6a77) | rdbtCVS |
-| 2026-12-27 | [bug(entities): tick projectiles when no ordered pass has set the wait…](https://github.com/horizon-rust/horizon/commit/f3ccbed8a74da516cb7b3d8941d1e643541cec67) | rdbtCVS |
-| 2026-12-27 | [bug(saves): mark pickup-off only on cured villagers (#29837)](https://github.com/horizon-rust/horizon/commit/9d32655170358a1c0b7713331299213737e38f17) | rdbtCVS |
-| 2026-12-27 | [tooling(build): split four large crates so release builds finish 1.4 …](https://github.com/horizon-rust/horizon/commit/dc8643a492c0580531acdc96b45fb7088b3210be) | kwent-theking |
-| 2026-12-27 | [bug(modding): let the SDK build compile load_resources without an unf…](https://github.com/horizon-rust/horizon/commit/1fd8cab007619a18b75b108a09fea878247e04f3) | rdbtCVS |
-| 2026-12-27 | [tooling(ci): install SDL3 build dependencies for Linux nightlies and …](https://github.com/horizon-rust/horizon/commit/8a310de7e5c4bf08ed2840957fccd520fd7d92cb) | rdbtCVS |
-| 2026-12-27 | [perf(server): stagger routine region autosaves using checkpoint write…](https://github.com/horizon-rust/horizon/commit/e304f83d7bb4aeb2f9db9ee2c4583cf5fedd4559) | Thijs226 |
+| 2026-12-28 | [feature(ui): PvP & HUD settings get pages, a search and descriptions …](https://github.com/horizon-rust/horizon/commit/380ca7fd56f43f2b07c1a39011245de1366b4b6a) | fluxxy33 |
+| 2026-12-28 | [tooling(ci): pr_ready --merge counts only each part's own result file…](https://github.com/horizon-rust/horizon/commit/7f53f1828211de2f62bad98ea1c4c7eb6b2051b5) | Thijs226 |
+| 2026-12-28 | [perf(settings): migrate old block entity cache off values to the curr…](https://github.com/horizon-rust/horizon/commit/7af0aa1439ffe1acc32ca5b8cc4fe379c779eb68) | veroes21 |
+| 2026-12-28 | [perf(items): cache unchanged dynamic item model states (#29554)](https://github.com/horizon-rust/horizon/commit/3c0619c168355b2aaf46e6903a0c61e70a5140a2) | veroes21 |
+| 2026-12-28 | [tooling: a quoted marker is no boundary of a port issue's generated p…](https://github.com/horizon-rust/horizon/commit/a6fc99d68caa808e9a809e14874c39f495dd5361) | ThribhuwanR |
+| 2026-12-28 | [bug(mods): use the water registry id for declared waterlogged blocks …](https://github.com/horizon-rust/horizon/commit/d3eca735547347030afc4da02772bbe82428acec) | sshyamg |
+| 2026-12-28 | [bug(ctl): refuse line breaks in MCP values and control-socket lines (…](https://github.com/horizon-rust/horizon/commit/b01614c56ec9a3b6f92a24ba8575bccc8c594eae) | Thijs226 |
+| 2026-12-28 | [bug(polytone): stop reading an expression where it passes its token l…](https://github.com/horizon-rust/horizon/commit/4718ab3490d9a18701fbfe7fb6a3b88fe03c2dc6) | ThribhuwanR |
+| 2026-12-28 | [tooling: fail world checks when server shutdown fails or times out (#…](https://github.com/horizon-rust/horizon/commit/526ee534d7db5f19f1a31c575c7304b0e0d09fba) | sshyamg |
+| 2026-12-28 | [perf(startup): check block tables' states without building them (#30669)](https://github.com/horizon-rust/horizon/commit/d68555415837611199fdfdda0d5fa5f5ff849fc0) | kwent-theking |
 
 [See all commits ↗](https://github.com/horizon-rust/horizon/commits)
 

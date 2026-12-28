@@ -14,21 +14,23 @@
 | **Why it's worth a look** | Build a ChatGPT-like LLM in PyTorch step by step |
 | **Added** | 2026-11-15 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 110.6k |
 | 🍴 **Forks** | 17.1k |
-| 🐞 **Open issues + PRs** | [25](https://github.com/rasbt/LLMs-from-scratch/issues) |
+| 🐞 **Open issues + PRs** | [23](https://github.com/rasbt/LLMs-from-scratch/issues) |
 | 💻 **Languages** | Jupyter Notebook 72% · Python 28% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `gpt` `large-language-models` `llm` `python` `pytorch` `ai` `artificial-intelligence` `language-model` `deep-learning` `machine-learning` `from-scratch` `generative-ai` `transformers` `attention-mechanism` `finetuning` `instruction-tuning` `natural-language-processing` `pretraining` `tokenizer` |
-| 🕒 **Last activity** | 2026-12-17 (10d ago) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2023-07-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 17.5 MB |
+| 💾 **Size** | 17.4 MB |
 | 🌐 **Website** | https://amzn.to/4fqvn0D |
 
 ## 📦 Recent releases
@@ -39,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-27 | [docs: use HTTPS for Manning links and remove double slash in image UR…](https://github.com/rasbt/LLMs-from-scratch/commit/656b1a9b5127056133a8730bd94537b0c52ce320) | Robotcell |
+| 2026-12-27 | [Preserve the caller’s gradient mode during cached text streaming (#1136)](https://github.com/rasbt/LLMs-from-scratch/commit/3326dba682ae022959af9238e60c3b19d82e2960) | Lanqiao-Luca |
+| 2026-12-27 | [fix(openai): move run_chatgpt off gpt-4-turbo before it shuts down (#…](https://github.com/rasbt/LLMs-from-scratch/commit/25b1b6e17746561d1b52cdb8f73aa63389ea5d18) | SebConejo |
+| 2026-12-27 | [Load checkpoints on the available device in the ch05 and ch07 chat UI…](https://github.com/rasbt/LLMs-from-scratch/commit/804498219166448c8b5ce7f83db8855a56ec91cb) | Jivhesh |
+| 2026-12-27 | [Fix LinearWithLoRA dtype mismatch for BF16 layers (#1177)](https://github.com/rasbt/LLMs-from-scratch/commit/463bf1d879ecbb62a9a538105155e68c036375ff) | ldx-ckz |
+| 2026-12-27 | [Use the chapter 7 prompt format in the ch07 chat UI (#1170)](https://github.com/rasbt/LLMs-from-scratch/commit/d85e891a6e7ecf742b756bfc6507141250a78aae) | Jivhesh |
 | 2026-12-17 | [Fix --debug false selecting the tiny Gutenberg pretraining model (#1150)](https://github.com/rasbt/LLMs-from-scratch/commit/5c086406c49b09a1186f2a68c6db92d343b038ef) | luxiaoyu070 |
 | 2026-12-17 | [Avoid a duplicated BOS token in the Tiny Aya chat prompt (#1133)](https://github.com/rasbt/LLMs-from-scratch/commit/a5a40a02f2fc036faec7968989a1ffca62f8fca0) | MohammadHijjawi97 |
 | 2026-12-17 | [fix: use non base tokenizer for Qwen3 instruct (#1149)](https://github.com/rasbt/LLMs-from-scratch/commit/9f3448c2feb169cfcfff068724392ac53aba59d7) | casinca |
 | 2026-12-17 | [Share KV across layers in the Gemma 4 notebooks with and without a KV…](https://github.com/rasbt/LLMs-from-scratch/commit/e5030afcbe34730c2f99337662df503004bf01c7) | Pranavv-dev |
-| 2026-12-15 | [Disable dropout in the ch05 app_own.py chat UI (#1152)](https://github.com/rasbt/LLMs-from-scratch/commit/60c236a9b400251e7ce379e852b3de3e98a96c9b) | NotAFlightRisk |
-| 2026-12-10 | [MHA improvements (#1148)](https://github.com/rasbt/LLMs-from-scratch/commit/a661ecd21c7fcead2150eedc782cc5430709d3d2) | rasbt |
-| 2026-12-10 | [Use the turn-start token in the Gemma 4 chat template (#1132)](https://github.com/rasbt/LLMs-from-scratch/commit/5803a3f48db991fdc210ec94ce4cad66503058b4) | MohammadHijjawi97 |
-| 2026-12-10 | [Add missing asserts to package tests (#1131)](https://github.com/rasbt/LLMs-from-scratch/commit/8546995a54b76ffd4c066d0a15bb9f86d4cf5c32) | cvas22 |
-| 2026-12-10 | [Fix typos in comments and docs (#1146)](https://github.com/rasbt/LLMs-from-scratch/commit/c25e7b6d53cb7db26f8eb3d8ade0177bcee11e30) | JayPokale |
-| 2026-12-05 | [Use default RoPE for the sliding-window layers in Olmo 3 (#1130)](https://github.com/rasbt/LLMs-from-scratch/commit/b5b9b92639fe58c3469ea5b8298abc4d6d170ee8) | MohammadHijjawi97 |
 
 [See all commits ↗](https://github.com/rasbt/LLMs-from-scratch/commits)
 

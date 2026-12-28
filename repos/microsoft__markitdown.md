@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 204.7k |
+| ⭐ **Stars** | 205.0k |
 | 🍴 **Forks** | 15.8k |
 | 🐞 **Open issues + PRs** | [1.0k](https://github.com/microsoft/markitdown/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `langchain` `openai` `autogen-extension` `autogen` `markdown` `microsoft-office` `pdf` |
-| 🕒 **Last activity** | 2026-12-14 (13d ago) |
+| 🕒 **Last activity** | 2026-12-14 (14d ago) |
 | 📅 **Created** | 2024-11-13 |
 | 📦 **Latest release** | [v0.1.10](https://github.com/microsoft/markitdown/releases/tag/v0.1.10) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
@@ -33,7 +33,7 @@
 ## 📦 Recent releases
 
 ### [v0.1.10](https://github.com/microsoft/markitdown/releases/tag/v0.1.10) — Version 0.1.10
-<sub>2026-12-03 · 24d ago</sub>
+<sub>2026-12-03 · 25d ago</sub>
 
 > **What's Changed**
 > * feat(doc-intel): expose models, features, query fields, and structured output by @chienyuanchang in https://github.com/microsoft/markitdown/pull/1913
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Have the omath code use defusedxml. (#3056)](https://github.com/microsoft/markitdown/commit/3ad018d01cdd2227f8e0942c18b199df547503b5) | Adam Fourney |
-| 2026-12-03 | [Bumped the mcp version. (#2958)](https://github.com/microsoft/markitdown/commit/06dd724d5ea980f03a25de87a02f5d25c68addd3) | Adam Fourney |
-| 2026-12-02 | [Update the CU dep to >= 1.2.0b3 for YAML frontmatter (#2957)](https://github.com/microsoft/markitdown/commit/71e81487f3ee23ac68026153e58ee102cc9d1ab7) | Adam Fourney |
-| 2026-12-02 | [Add configurable resource limits to PDF conversion (#2951)](https://github.com/microsoft/markitdown/commit/946451657e8d93bb1fa6dacea90cae47e6a083d3) | Adam Fourney |
-| 2026-12-02 | [Cleanup and consolidate tests. (#2950)](https://github.com/microsoft/markitdown/commit/2b754d73edee2a26cca28f8cd2b7e6aef8da5e92) | Adam Fourney |
-| 2026-12-02 | [Add configurable OCR image and PDF rendering limits (#2948)](https://github.com/microsoft/markitdown/commit/0e2273166dde97046edaa7e3226e1e967938dbef) | Adam Fourney |
-| 2026-12-01 | [Add configurable archive expansion limits (#2947)](https://github.com/microsoft/markitdown/commit/34539c81911751f5118891b4b7958411f7ff2b9a) | Adam Fourney |
+| 2026-12-14 | [Have the omath code use defusedxml. (#3056)](https://github.com/microsoft/markitdown/commit/3ad018d01cdd2227f8e0942c18b199df547503b5) | afourney |
+| 2026-12-03 | [Bumped the mcp version. (#2958)](https://github.com/microsoft/markitdown/commit/06dd724d5ea980f03a25de87a02f5d25c68addd3) | afourney |
+| 2026-12-02 | [Update the CU dep to >= 1.2.0b3 for YAML frontmatter (#2957)](https://github.com/microsoft/markitdown/commit/71e81487f3ee23ac68026153e58ee102cc9d1ab7) | afourney |
+| 2026-12-02 | [Add configurable resource limits to PDF conversion (#2951)](https://github.com/microsoft/markitdown/commit/946451657e8d93bb1fa6dacea90cae47e6a083d3) | afourney |
+| 2026-12-02 | [Cleanup and consolidate tests. (#2950)](https://github.com/microsoft/markitdown/commit/2b754d73edee2a26cca28f8cd2b7e6aef8da5e92) | afourney |
+| 2026-12-02 | [Add configurable OCR image and PDF rendering limits (#2948)](https://github.com/microsoft/markitdown/commit/0e2273166dde97046edaa7e3226e1e967938dbef) | afourney |
+| 2026-12-01 | [Add configurable archive expansion limits (#2947)](https://github.com/microsoft/markitdown/commit/34539c81911751f5118891b4b7958411f7ff2b9a) | afourney |
 | 2026-11-07 | [fix: match ExifTool directories case-insensitively on Windows (#2837)](https://github.com/microsoft/markitdown/commit/ed178952a6672abdfd35b5f9e76a80b6cefc086e) | Yasser-Ameur |
-| 2026-11-06 | [Override default SpeechRecognition endpoint (#2846)](https://github.com/microsoft/markitdown/commit/3ae4f03dd6a7fbf0420e0f29393f175e72f123fd) | Adam Fourney |
-| 2026-11-06 | [Clarify hosted service requirements in README (#2845)](https://github.com/microsoft/markitdown/commit/1dccd8318c87c4ac9f1595102b3c11e53f6f8105) | Adam Fourney |
+| 2026-11-06 | [Override default SpeechRecognition endpoint (#2846)](https://github.com/microsoft/markitdown/commit/3ae4f03dd6a7fbf0420e0f29393f175e72f123fd) | afourney |
+| 2026-11-06 | [Clarify hosted service requirements in README (#2845)](https://github.com/microsoft/markitdown/commit/1dccd8318c87c4ac9f1595102b3c11e53f6f8105) | afourney |
 
 [See all commits ↗](https://github.com/microsoft/markitdown/commits)
 

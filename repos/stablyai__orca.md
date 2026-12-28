@@ -20,23 +20,39 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 216.1k |
-| 🍴 **Forks** | 14.1k |
-| 🐞 **Open issues + PRs** | [14.3k](https://github.com/stablyai/orca/issues) |
+| ⭐ **Stars** | 219.2k |
+| 🍴 **Forks** | 14.3k |
+| 🐞 **Open issues + PRs** | [14.7k](https://github.com/stablyai/orca/issues) |
 | 💻 **Languages** | TypeScript 96% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `openclaw` `runtime` `swarm` `ade` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-03-17 |
 | 📦 **Latest release** | [v1.4.324](https://github.com/stablyai/orca/releases/tag/v1.4.324) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6423.7 MB |
+| 💾 **Size** | 6601.0 MB |
 | 🌐 **Website** | https://orca.dev |
 
 ## 📦 Recent releases
 
-### [v1.4.324](https://github.com/stablyai/orca/releases/tag/v1.4.324)
+### [android-v0.0.86](https://github.com/stablyai/orca/releases/tag/android-v0.0.86) — Orca Mobile Android android-v0.0.86 _(pre-release)_
+<sub>2026-12-28 · today</sub>
+
+> **Faster connections, send tasks to bots, and reply quoting**
+> Connect faster on startup and over Relay with background push prefetching, send tasks straight to a bot in a new chat, quote whole replies or passages, and switch Claude Code and OpenCode views in one tap.
+> **New in this release**
+> - 🚀 **Faster startup & Relay connections:** Wakes on push alerts to prefetch host state, removes startup Keychain and host-catalog waterfalls, speeds up Web Shell boot, and hedges stalled Relay opens for quicker reconnects.
+> - 🤖 **Send tasks to a bot in a new chat:** Kick off a bot directly from a task in a new chat, and switch between Claude Code and OpenCode views in one tap.
+> - 💬 **Quote replies & live turn status:** Quote a whole reply or selected passage, and see a live status line at the bottom of a running chat turn showing what the agent is doing and for how long.
+> …
+
+### [mobile-ios-symbols-v0.0.85](https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.85) — Orca Mobile iOS symbols mobile-ios-symbols-v0.0.85 _(pre-release)_
 <sub>2026-12-27 · today</sub>
+
+> Source maps and debug symbols for Orca Mobile iOS crash reports. Install the app from the App Store or TestFlight.
+
+### [v1.4.324](https://github.com/stablyai/orca/releases/tag/v1.4.324)
+<sub>2026-12-27 · yesterday</sub>
 
 > **GitHub tasks to bots, more obvious agent-controlled browser tabs, saving videos on Android**
 > Kick off a bot to work on a GitHub issue or pull request straight from the **Tasks** page. You can also spot browser tabs an agent is driving at a glance and save workspace videos to your Android gallery.
@@ -47,7 +63,7 @@
 > …
 
 ### [android-v0.0.85](https://github.com/stablyai/orca/releases/tag/android-v0.0.85) — Orca Mobile Android android-v0.0.85 _(pre-release)_
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > Thank you so much for using Orca and for your continued support! ❤️
 > **The short version**
@@ -58,46 +74,24 @@
 > …
 
 ### [mobile-ios-symbols-v0.0.84](https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.84) — Orca Mobile iOS symbols mobile-ios-symbols-v0.0.84 _(pre-release)_
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > Source maps and debug symbols for Orca Mobile iOS crash reports. Install the app from the App Store or TestFlight.
-
-### [android-v0.0.84](https://github.com/stablyai/orca/releases/tag/android-v0.0.84) — Orca Mobile Android android-v0.0.84 _(pre-release)_
-<sub>2026-12-25 · yesterday</sub>
-
-> **Pin bots on Home, Enter key in terminal, and live workflow progress**
-> Keep favorite bots, group chats, and folders pinned at the top of Home, tap Enter directly from the phone terminal toolbar, and follow live workflow progress and agents right inside chat.
-> **New in this release**
-> - 📌 **Pin bots, group chats, and folders:** Pin your most-used bots, group chats, and folders to the top of Home, with collapsible Pinned sections for quick access.
-> - ⌨️ **Enter in the terminal toolbar:** Replaces History with a dedicated **Enter** button right in the phone terminal toolbar for faster command entry.
-> - ⚡ **Live workflow progress in chat:** Follow workflow phases, progress bars, and active agents directly in chat, and tap finished agents or workflows (`N done`) to open them anytime.
-> …
-
-### [v1.4.323](https://github.com/stablyai/orca/releases/tag/v1.4.323)
-<sub>2026-12-25 · yesterday</sub>
-
-> **Pinned bots, clearer “Needs You” badges, Claude subagent tracking**
-> Pin your favorite bots, see which ones need you and track Claude subagents in ultramode. Codex chats with large images scroll more smoothly, and remote terminals open faster when the server is busy.
-> > 💡 **Tip** — Press **⌘⇧T** on Mac or **Ctrl+Shift+T** on Windows and Linux to reopen a closed chat.
-> >
-> > **Missing Claude Opus 5.6?** Run `claude update` in a terminal.
-> **New in this release**
-> …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [fix(agent-sessions): keep each conversation's own saved launch settin…](https://github.com/stablyai/orca/commit/990ede1f44e71364088cdfbd205131121ea37bb6) | brennanb2025 |
-| 2026-12-27 | [fix(agent-hooks): start WSL hook relays at startup for distros with l…](https://github.com/stablyai/orca/commit/e7841e5d5179d97f7df36f212070ea4da0eaabe8) | brennanb2025 |
-| 2026-12-27 | [fix(ssh): stop retrying a server build that never starts on a host (#…](https://github.com/stablyai/orca/commit/b7cef53d024f1911aa07c356d5a609d3f9f711e1) | nwparker |
-| 2026-12-27 | [fix(chat): keep work open while reading and smooth turn transitions (…](https://github.com/stablyai/orca/commit/f9ea96cc1e142b5b2a1dbeccf6afc85becf8e594) | nwparker |
-| 2026-12-27 | [fix(daemon): keep waiting for a running macOS terminal host until the…](https://github.com/stablyai/orca/commit/aa1092ee419b6216166e42db663ab1b2c4fb9975) | innocarpe |
-| 2026-12-27 | [fix(chat): avoid freezing on long replies that start with bold italic…](https://github.com/stablyai/orca/commit/06ed02959aa40888ead38db6961a06667a1de08c) | nwparker |
-| 2026-12-27 | [fix(history): recover saved Claude messages behind title-only transcr…](https://github.com/stablyai/orca/commit/e2d224cefc7269441d4e53202308567052d615e9) | Quan-030 |
-| 2026-12-27 | [fix(agent-hooks): let WSL hooks read rotated Windows endpoint.cmd aft…](https://github.com/stablyai/orca/commit/f27113748b24832988f9ecfbbc8f6afbade45285) | brennanb2025 |
-| 2026-12-27 | [fix(editor): recover unsaved text when a paired desktop renames a loc…](https://github.com/stablyai/orca/commit/11d1b0e052666926cd41a08c4cc66831ff9fedb9) | Laxenade |
-| 2026-12-27 | [fix(pdf): restore keyboard focus in Find (#86520)](https://github.com/stablyai/orca/commit/43b6fc393a639ace9fa24724944d0a036aa64fde) | kuldeeprajput-dev |
+| 2026-12-28 | [test(wsl): keep the checkpoint time limit out of the moved chat test …](https://github.com/stablyai/orca/commit/fe42c47349c8ee2179b59425808812b3d249569f) | nwparker |
+| 2026-12-28 | [fix(bots): don't show raw Discord and Lark refs in a look's steps (#8…](https://github.com/stablyai/orca/commit/cf6ce400c7885de14e8e380b7ec7cad593879d1b) | yohangwak |
+| 2026-12-28 | [fix(bots): list Telegram and Feishu/Lark workspaces as automation ref…](https://github.com/stablyai/orca/commit/4d468e5b311cc88928995466b5d9b474a307de36) | qybaihe |
+| 2026-12-28 | [fix(source-control): stage what you typed in another window, too (#89…](https://github.com/stablyai/orca/commit/89454c5434e7ff41857947dd283fb8bf4c33d3c3) | RickyYii |
+| 2026-12-28 | [fix(mobile): resume paired chats without waiting for browser setup (#…](https://github.com/stablyai/orca/commit/6cf5e3cb635271ef27b5ca0346a849ea749f4afe) | AmoabaKelvin |
+| 2026-12-28 | [Reuse successful older-host reply checks when compiler inputs match i…](https://github.com/stablyai/orca/commit/a970791dcd6c620ad429be6305e8d14e372bbbd2) | nwparker |
+| 2026-12-28 | [fix(checks): rerun every failed workflow when GitHub refuses one (#89…](https://github.com/stablyai/orca/commit/8669913b1f50c9a9df2e2f8efdf1154be6add39b) | RickyYii |
+| 2026-12-28 | [fix(mobile): let an automation return to its custom schedule while ed…](https://github.com/stablyai/orca/commit/23d9386f15e61ad09fe321cc164d387bd2d1f6e3) | SeungWoonSong |
+| 2026-12-28 | [fix(orchestration): keep Codex worker reports working when a login sh…](https://github.com/stablyai/orca/commit/d6182f326bc9f59d2e4b9118bd935a622c7d8eca) | ArcueidMP |
+| 2026-12-28 | [fix(mobile): post a project board comment once when its reply is lost…](https://github.com/stablyai/orca/commit/5af367ad413a88372122e2fe387507d9a4203bfd) | HamzaQaz |
 
 [See all commits ↗](https://github.com/stablyai/orca/commits)
 

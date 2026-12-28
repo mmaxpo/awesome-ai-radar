@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 215.7k |
+| ⭐ **Stars** | 215.8k |
 | 🍴 **Forks** | 62.0k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/n8n-io/n8n/issues) |
 | 💻 **Languages** | TypeScript 92% · Vue 6% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `automation` `ipaas` `n8n` `workflow` `typescript` `self-hosted` `integrations` `workflow-automation` `cli` `development` `low-code` `data-flow` `integration-framework` `apis` `low-code-platform` `no-code` `ai` `mcp` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2019-06-22 |
 | 📦 **Latest release** | [v2](https://github.com/n8n-io/n8n/releases/tag/v2) — 2026-12-24 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1051.9 MB |
+| 💾 **Size** | 1050.0 MB |
 | 🌐 **Website** | https://n8n.io |
 
 ## 📦 Recent releases
 
 ### [v2](https://github.com/n8n-io/n8n/releases/tag/v2)
-<sub>2026-12-24 · 3d ago</sub>
+<sub>2026-12-24 · 4d ago</sub>
 
 > **[2.50.20](https://github.com/n8n-io/n8n/compare/n8n@2.50.19...n8n@2.50.20) (2026-12-24)**
 > **Bug Fixes**
@@ -45,7 +45,7 @@
 > <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48678?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [n8n@2.50.20](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.20)
-<sub>2026-12-24 · 3d ago</sub>
+<sub>2026-12-24 · 4d ago</sub>
 
 > **[2.50.20](https://github.com/n8n-io/n8n/compare/n8n@2.50.19...n8n@2.50.20) (2026-12-24)**
 > **Bug Fixes**
@@ -54,7 +54,7 @@
 > <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48678?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [beta](https://github.com/n8n-io/n8n/releases/tag/beta) _(pre-release)_
-<sub>2026-12-24 · 3d ago</sub>
+<sub>2026-12-24 · 4d ago</sub>
 
 > **[3.8.2](https://github.com/n8n-io/n8n/compare/n8n@3.8.1...n8n@3.8.2) (2026-12-24)**
 > **Bug Fixes**
@@ -62,7 +62,7 @@
 > <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48677?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [n8n@3.8.2](https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.2) _(pre-release)_
-<sub>2026-12-24 · 3d ago</sub>
+<sub>2026-12-24 · 4d ago</sub>
 
 > **[3.8.2](https://github.com/n8n-io/n8n/compare/n8n@3.8.1...n8n@3.8.2) (2026-12-24)**
 > **Bug Fixes**
@@ -70,7 +70,7 @@
 > <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48677?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [stable](https://github.com/n8n-io/n8n/releases/tag/stable)
-<sub>2026-12-24 · 3d ago</sub>
+<sub>2026-12-24 · 4d ago</sub>
 
 > **[3.7.6](https://github.com/n8n-io/n8n/compare/n8n@3.7.5...n8n@3.7.6) (2026-12-24)**
 > **Bug Fixes**
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [chore: Update e2e impact map (#48756)](https://github.com/n8n-io/n8n/commit/e6850bf6a3625196c41cc3d57029926d280a8b18) | n8n-assistant[bot] |
-| 2026-12-26 | [fix(editor): Abort stale WhatsApp credential checks after agent save …](https://github.com/n8n-io/n8n/commit/9afb6e50e2a942f10a6cd2a9fb1f402a9c0e50fd) | Swiftyos |
-| 2026-12-26 | [fix(core): Paginate WhatsApp business account phone numbers during cr…](https://github.com/n8n-io/n8n/commit/f1bb81283907261135d1b7568f76969d8d6e9fa6) | Swiftyos |
-| 2026-12-26 | [chore: Update e2e impact map (#48741)](https://github.com/n8n-io/n8n/commit/869534c3789dd5eae489ba00ddeef7612e8f0443) | n8n-assistant[bot] |
-| 2026-12-25 | [feat(core): Let agents call workflows from other projects as tools (#…](https://github.com/n8n-io/n8n/commit/af2ecf24a5ce86e19e071f9ea6a17fb75439818e) | aaguirre-rdit |
-| 2026-12-25 | [fix(RabbitMQ Node): Pass only queue options and parsed arguments to a…](https://github.com/n8n-io/n8n/commit/016154a4823ee08fdef1b15645a889ef2ee80a74) | flipper |
-| 2026-12-25 | [chore: Update e2e impact map (#48708)](https://github.com/n8n-io/n8n/commit/06cd6372c4a502112bb95f6bad34e3853d2e1c6d) | n8n-assistant[bot] |
-| 2026-12-24 | [feat(core): Transfer Skill availability by default in package exports…](https://github.com/n8n-io/n8n/commit/62e63f5cf7206c79f08f8b34a0fbfaa84bf0d660) | DeveloperTheExplorer |
-| 2026-12-24 | [feat(core): Split Skill content and metadata in format 1 packages (#4…](https://github.com/n8n-io/n8n/commit/52006feb7081d0581095229d7bfdd94697aedac0) | DeveloperTheExplorer |
-| 2026-12-24 | [refactor(core): Load execution ledger metrics from the module on (#48…](https://github.com/n8n-io/n8n/commit/8761c77bcceff50cbb0de88d13b570a4f17c4b2e) | n8n-cat-bot[bot] |
+| 2026-12-28 | [chore: Update LIGO code owners (no-changelog) (#48853)](https://github.com/n8n-io/n8n/commit/c098e091d85d5ac00887bb59d40610fb23cc987a) | geemanjs |
+| 2026-12-28 | [perf(core): Limit SQLite publication claims to one row (#48852)](https://github.com/n8n-io/n8n/commit/fd9e4167a8332443a7d2f7710b4638b54405823c) | n8n-cat-bot[bot] |
+| 2026-12-28 | [build: Compile with tsrs --fast in place of tsc (#48610)](https://github.com/n8n-io/n8n/commit/1f2e2b200964a9d717bde7254eac814aa3f4df3c) | alexgrozav |
+| 2026-12-28 | [ci: Fail PRs that add a feature folder to the editor shell (no-change…](https://github.com/n8n-io/n8n/commit/049fa15acfa0fcd293af8c6d4c100d8b3c2f3034) | alexgrozav |
+| 2026-12-28 | [fix(editor): Default to Claude.ai in the MCP OAuth dialog (#48821)](https://github.com/n8n-io/n8n/commit/19b0b924e7852d84812369bc82d6459054a40f8f) | n8n-cat-bot[bot] |
+| 2026-12-28 | [feat(n8n Node): Add the rate limit, security policy and OpenTelemetry…](https://github.com/n8n-io/n8n/commit/72c8549e149992441c0e2a62a07c1e389d9c0c0c) | garfik |
+| 2026-12-28 | [ci: Enable auto-merge of base image refresh PRs after the smoke test …](https://github.com/n8n-io/n8n/commit/470ac1ca4bfec934cd3b89bd6847be712f68fdaf) | luigigubello |
+| 2026-12-28 | [ci: Open the Python patch and minor PRs of the base image refresh (no…](https://github.com/n8n-io/n8n/commit/e2d313f64d6d65aa29dcea94eeff064445667f81) | luigigubello |
+| 2026-12-28 | [ci: Set the hours of the base image refresh gates in the workflow (no…](https://github.com/n8n-io/n8n/commit/57fe5a502bbbd613cbcf094b62b14253d4b3155e) | luigigubello |
+| 2026-12-28 | [ci: Show the added findings in the base image refresh PR bodies (no-c…](https://github.com/n8n-io/n8n/commit/267166c011b0dac0fccb3347c824e3d0e1bb379f) | luigigubello |
 
 [See all commits ↗](https://github.com/n8n-io/n8n/commits)
 

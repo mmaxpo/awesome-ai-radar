@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.3k |
+| ⭐ **Stars** | 81.4k |
 | 🍴 **Forks** | 5.4k |
-| 🐞 **Open issues + PRs** | [442](https://github.com/colbymchenry/codegraph/issues) |
+| 🐞 **Open issues + PRs** | [455](https://github.com/colbymchenry/codegraph/issues) |
 | 💻 **Languages** | TypeScript 74% · Rust 18% · JavaScript 5% · Svelte 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 81.0 MB |
+| 💾 **Size** | 80.9 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
 
 ### [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7)
-<sub>2026-11-30 · 26d ago</sub>
+<sub>2026-11-30 · 27d ago</sub>
 
 > **[1.6.7] - 2026-11-30**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.6](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.6)
-<sub>2026-11-30 · 27d ago</sub>
+<sub>2026-11-30 · 28d ago</sub>
 
 > **[1.6.6] - 2026-11-30**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5)
-<sub>2026-11-28 · 29d ago</sub>
+<sub>2026-11-28 · 1mo ago</sub>
 
 > **[1.6.5] - 2026-11-28**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [fix(mcp): a lookup right after an edit no longer shows another functi…](https://github.com/colbymchenry/codegraph/commit/b071ed1648e7df89ad18da8f83a5d3e78f3c2e35) | colbymchenry |
-| 2026-12-27 | [fix(resolution): a tsconfig whose extends is not a string or a list n…](https://github.com/colbymchenry/codegraph/commit/0e8a775f83382c94cbd3f71b7cb50076e9f04eb6) | colbymchenry |
-| 2026-12-26 | [fix(kotlin): a call inside a type named like a built-in JavaScript pr…](https://github.com/colbymchenry/codegraph/commit/4e6d5551acfbdb08d7e8f770c67c932ee48814a6) | colbymchenry |
-| 2026-12-26 | [fix(php): a method declared under two spellings in one file no longer…](https://github.com/colbymchenry/codegraph/commit/5eaa5fc781fc460b9f2bc498b2901cda980f61be) | colbymchenry |
-| 2026-12-26 | [fix(luau): a comment after the parameters is no longer shown as the r…](https://github.com/colbymchenry/codegraph/commit/6aca9c76bfff5d38c050d936a5d8cdd242a04fd4) | colbymchenry |
-| 2026-12-26 | [fix(mcp): a session without the shared daemon keeps its index up to d…](https://github.com/colbymchenry/codegraph/commit/9fc1af72bf29517d08ec8e9acb3261e063da1e81) | colbymchenry |
-| 2026-12-26 | [fix(cobol): the pattern for a SQL include reads a long run of blanks …](https://github.com/colbymchenry/codegraph/commit/54e21aefb4396c9caa29100c8c3f130673e4585b) | colbymchenry |
-| 2026-12-26 | [fix(swift): CRLF files no longer lose code around a regex literal ove…](https://github.com/colbymchenry/codegraph/commit/41fdaae16d22388154f185af8f3648f7d3292ad7) | colbymchenry |
-| 2026-12-26 | [fix(ruby): finding a class's mixins no longer rereads every declarati…](https://github.com/colbymchenry/codegraph/commit/84310cbbaf200b5d0edafdd5601946fac363cc84) | colbymchenry |
-| 2026-12-26 | [fix(resolution): long lines of short comments or unfinished regex ope…](https://github.com/colbymchenry/codegraph/commit/49541cba3d6fdbb8463c959637864803907bfb2d) | colbymchenry |
+| 2026-12-28 | [fix(resolution): track module configuration files read by workers (#3…](https://github.com/colbymchenry/codegraph/commit/7bea4a0e7d0097f55dbcce3d48a6e8b05ee60a4b) | colbymchenry |
+| 2026-12-28 | [fix(sync): keep indexed sources when Git cannot list their directory …](https://github.com/colbymchenry/codegraph/commit/69ee0301ea20d3eef0391a1c6212bb14b5b5c211) | colbymchenry |
+| 2026-12-28 | [fix(init): match question marks literally in ignored repository sugge…](https://github.com/colbymchenry/codegraph/commit/51d160b4d40d1c1975d172d29bfbd52882c5591b) | colbymchenry |
+| 2026-12-28 | [fix(db): keep the existing index when a rebuild cannot verify it (#3930)](https://github.com/colbymchenry/codegraph/commit/41ad9d5293f31cc3f4f6e6dea66589cb7f1ed0a9) | colbymchenry |
+| 2026-12-28 | [fix(sync): keep indexed files when folder access is denied (#3926)](https://github.com/colbymchenry/codegraph/commit/0044a8f4e2c191deae9180f4737d53dbf4526eb1) | colbymchenry |
+| 2026-12-28 | [fix(sync): restore inferred calls after read access returns (#3923)](https://github.com/colbymchenry/codegraph/commit/6d5d01a7d872a8459c7dc5694b329eec56e7195d) | colbymchenry |
+| 2026-12-28 | [fix(sync): keep calls from unreadable files bound to the right defini…](https://github.com/colbymchenry/codegraph/commit/70b2c85c8f333dc721a6e87b118b784967beeecb) | colbymchenry |
+| 2026-12-28 | [fix(sync): update unchanged JSON templates when a Shopify theme marke…](https://github.com/colbymchenry/codegraph/commit/18f594fa14876a095fc5481fb95836c2a7f89ac9) | colbymchenry |
+| 2026-12-28 | [fix(mcp): preserve existing files when updating the writer record (#3…](https://github.com/colbymchenry/codegraph/commit/15091feda065b84e59cbaf7714251282332e3d1e) | colbymchenry |
+| 2026-12-27 | [fix(cli): protect active indexes while removing a project (#3918)](https://github.com/colbymchenry/codegraph/commit/e46b4652a9170a9868f60cf2a6df35751426707a) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 44.1k |
+| ⭐ **Stars** | 44.2k |
 | 🍴 **Forks** | 3.8k |
 | 🐞 **Open issues + PRs** | [2.1k](https://github.com/volcengine/OpenViking/issues) |
 | 💻 **Languages** | Python 45% · TypeScript 22% · JavaScript 19% · Rust 8% · CSS 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` `magpie-plugin` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-01-05 |
 | 📦 **Latest release** | [openviking-superagent@0.6.0](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.6.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 490.3 MB |
+| 💾 **Size** | 490.5 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
 ### [openviking-superagent@0.6.0](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.6.0) — OpenViking SuperAgent 0.6.0
-<sub>2026-12-24 · 2d ago</sub>
+<sub>2026-12-24 · 4d ago</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):
@@ -47,7 +47,7 @@
 > …
 
 ### [openviking-superagent-windows@0.6.0-windows-preview-b8340cc3dbd1](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.6.0-windows-preview-b8340cc3dbd1) — OpenViking SuperAgent Windows preview 0.6.0-windows-preview-b8340cc3dbd1 _(pre-release)_
-<sub>2026-12-24 · 2d ago</sub>
+<sub>2026-12-24 · 4d ago</sub>
 
 > Windows x64 preview of OpenViking SuperAgent, built for `openviking-superagent@0.6.0` from b8340cc3dbd13414f71f79cd7104233f03887222.
 > Install the current Windows preview:
@@ -58,12 +58,12 @@
 > …
 
 ### [cli@0.5.8](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.8)
-<sub>2026-12-24 · 3d ago</sub>
+<sub>2026-12-24 · 4d ago</sub>
 
 > _No notes._
 
 ### [v0.6.0](https://github.com/volcengine/OpenViking/releases/tag/v0.6.0)
-<sub>2026-12-24 · 3d ago</sub>
+<sub>2026-12-24 · 4d ago</sub>
 
 > **中文**
 > v0.6.0 将 OpenViking SuperAgent 合入主仓库，新增 `viking://buckets` 命名空间并把会话图片持久化到记忆，Compile 统一为一条先规划、再校验的流水线，同时减少检索、存储与 PostgreSQL 链路的冗余 I/O，并移除一批旧接口。
@@ -74,7 +74,7 @@
 > …
 
 ### [python-sdk@0.1.26](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.26)
-<sub>2026-12-24 · 3d ago</sub>
+<sub>2026-12-24 · 4d ago</sub>
 
 > _No notes._
 
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [fix(superagent): preserve delivered Lark card text in OpenViking sess…](https://github.com/volcengine/OpenViking/commit/a5b735a42162cab72f94c22707ffca692018f30f) | nexw |
-| 2026-12-26 | [docs: switch to Halant, Inter and Noto Sans SC (#9944)](https://github.com/volcengine/OpenViking/commit/ee7cc82811f2b6b5026355364f20e9888783de93) | ZaynJarvis |
-| 2026-12-26 | [docs: refine reading typography (#9942)](https://github.com/volcengine/OpenViking/commit/c8b5f84098fab7402e3a3bce34e916d3289c1950) | ZaynJarvis |
-| 2026-12-26 | [docs: hide the VikingBot chat widget (#9931)](https://github.com/volcengine/OpenViking/commit/c5223ededa274ec73caa443c0628e4b1ba3411e4) | ZaynJarvis |
-| 2026-12-26 | [fix(studio): 删除用户请求受理后清理本地身份 (#9899)](https://github.com/volcengine/OpenViking/commit/53036e05178ff30be6b9de484dca1fb0e63dd710) | axiomoth |
-| 2026-12-26 | [fix(superagent): prevent OV timer state loss on reload (#9903)](https://github.com/volcengine/OpenViking/commit/cfd88760bfde7248e5dfa793d04def8ad1d5d79e) | nocvalight |
-| 2026-12-26 | [fix(docs): point search and the VikingBot widget at studio.openviking…](https://github.com/volcengine/OpenViking/commit/4b4cbd7a1767a1a4678f88e278777365d86258e7) | ZaynJarvis |
-| 2026-12-26 | [fix(studio): 切换用户收到 401 时仅清理被拒绝的本地用户密钥 (#9911)](https://github.com/volcengine/OpenViking/commit/f14cc08ef0d4b373b4d6502a5c0e7478841eb095) | axiomoth |
-| 2026-12-25 | [fix(superagent): 修复邮箱连接状态与收件统计，区分邮件和微信渠道卡片 (#9901)](https://github.com/volcengine/OpenViking/commit/69fc7fe414cca1a2ff204a01df1ea93939b020a6) | axiomoth |
-| 2026-12-25 | [fix(superagent): 修复 Windows 控制台重启后残留黑窗并提示找不到批处理文件的问题 (#9902)](https://github.com/volcengine/OpenViking/commit/8f87827a03bed046c4319c375844b3cbf969d73a) | axiomoth |
+| 2026-12-28 | [fix(superagent): support legacy OV timer writes with opt-in timestamp…](https://github.com/volcengine/OpenViking/commit/fc456f29bea9ac9fa9edade85d97f51561dc093a) | nocvalight |
+| 2026-12-28 | [refactor(vectordb): 删除已废弃的数据面 update/update_data 写入链路 (#10064)](https://github.com/volcengine/OpenViking/commit/9e40e7418bb077893f6d54f87decc5f4f8f24341) | qin-ptr |
+| 2026-12-28 | [Revert "feat(metadata): 扩展向量索引 description 隔离维护内部与外部元信息 (#9794)" (#10…](https://github.com/volcengine/OpenViking/commit/9921abd5eb7025e5126b59600db0fd9facd90b4f) | qin-ctx |
+| 2026-12-28 | [fix(content): ov write的 create mode 在写锁内刷新 stat，拒绝重复创建 (#10058)](https://github.com/volcengine/OpenViking/commit/2d829d54ca710c69b8a6d6aa52747e9278ae0263) | hezhang-1216 |
+| 2026-12-28 | [feat(metadata): 扩展向量索引 description 隔离维护内部与外部元信息 (#9794)](https://github.com/volcengine/OpenViking/commit/6422f7849135968d1ba4ff36d920b857fbaae683) | qin-ctx |
+| 2026-12-28 | [fix(zcode): keep user prompts before trailing system messages (#10022)](https://github.com/volcengine/OpenViking/commit/1c690b3fa6375e133109474f51b87af4e695eb48) | Kiko0301 |
+| 2026-12-28 | [refactor(bot): 删除未接入主线的 openviking_mount 挂载与 FUSE 演示代码 (#10044)](https://github.com/volcengine/OpenViking/commit/bbd0f73e6d0c3cc398d3e5e64f3ab8037203c3c3) | qin-ptr |
+| 2026-12-28 | [fix(studio): keep usage details aligned as metric cards resize (#9509)](https://github.com/volcengine/OpenViking/commit/f5b5c9d0babe9184746e6e8bafc4cfe2ae81de12) | hoobnn |
+| 2026-12-28 | [fix(windows): 统一修复编码、CRLF、文件句柄与 DirectBackend 兼容问题 (#10045)](https://github.com/volcengine/OpenViking/commit/0e1833b9a9bf878c2da87b6b7c875b2622d8d955) | qin-ptr |
+| 2026-12-28 | [fix(snapshot): match history for shortened UTF-8 filenames (#9990)](https://github.com/volcengine/OpenViking/commit/2294a9b7947b047759f811d0db8fbc4a7bd17b9b) | Quan-030 |
 
 [See all commits ↗](https://github.com/volcengine/OpenViking/commits)
 

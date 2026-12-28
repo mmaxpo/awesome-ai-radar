@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 51.0k |
+| ⭐ **Stars** | 51.1k |
 | 🍴 **Forks** | 8.9k |
-| 🐞 **Open issues + PRs** | [621](https://github.com/HKUDS/nanobot/issues) |
-| 💻 **Languages** | Python 54% · TypeScript 43% |
+| 🐞 **Open issues + PRs** | [631](https://github.com/HKUDS/nanobot/issues) |
+| 💻 **Languages** | Python 53% · TypeScript 43% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-agents` `openclaw` `agent-framework` `chatbot` `chatops` `discord-bot` `llm-agents` `llms` `local-llm` `mcp` `model-context-protocol` `multi-agent` `openai-compatible` `personal-ai-assistant` `python` `self-hosted` `telegram-bot-ai-assistant` `webui` `workflow-automation` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-02-01 |
 | 📦 **Latest release** | [v0.5.1](https://github.com/HKUDS/nanobot/releases/tag/v0.5.1) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 159.5 MB |
+| 💾 **Size** | 160.0 MB |
 | 🌐 **Website** | https://nanobot.wiki |
 
 ## 📦 Recent releases
 
 ### [v0.5.1](https://github.com/HKUDS/nanobot/releases/tag/v0.5.1)
-<sub>2026-12-14 · 12d ago</sub>
+<sub>2026-12-14 · 13d ago</sub>
 
 > This patch reduces repeated work in long conversations and improves recovery when a connection drops.
 > - **Sessions and tools.** nanobot reuses stable prompt content between tool calls and writes less data at recovery checkpoints. The token counter now includes the `cl100k_base` vocabulary for offline use.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.0](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0) — v0.5.0: Brand New Day
-<sub>2026-12-07 · 19d ago</sub>
+<sub>2026-12-07 · 20d ago</sub>
 
 > *Meanwhile, in your workspace…*
 > Last night you left nanobot reviewing a patch and switched chats to plan a release. This morning the review is in. Open **Chats**: the reply is waiting, and neither conversation has moved. Pick up the thread.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [fix(triggers): run local triggers in isolated subagents like schedule…](https://github.com/HKUDS/nanobot/commit/aa76482f67ffac0294b3ec54cde4f17031370674) | shakewingo |
-| 2026-12-27 | [feat(webui): streamline confirmations, editors and connection panels …](https://github.com/HKUDS/nanobot/commit/a1673d93b7e875eaffabd6073adb9c209d9c12b3) | chengyongru |
-| 2026-12-27 | [feat(webui): make MCP tool descriptions expandable and simplify skill…](https://github.com/HKUDS/nanobot/commit/76f7fb245808b692eddd06364c7ebf03337ede89) | chengyongru |
-| 2026-12-27 | [feat(webui): highlight matching text when jumping to a search result …](https://github.com/HKUDS/nanobot/commit/6bc7762c4d2c1c4136a1d67a819e2ce5bd1b2b47) | wilenWang |
-| 2026-12-27 | [refactor: remove verified dead code across Python, WebUI, TUI, and lo…](https://github.com/HKUDS/nanobot/commit/e16bc43e6e3f42013a082c879dc423fcf29ce9e7) | chengyongru |
-| 2026-12-26 | [feat(webui): refine light glass, LCD dark palette, unified typography…](https://github.com/HKUDS/nanobot/commit/490831489f589cd9207f455ffa21d904082d0913) | chengyongru |
-| 2026-12-26 | [test(webui): measure search alignment after the dialog settles](https://github.com/HKUDS/nanobot/commit/6847c70b0e99da5f46742d0666df1f7e07fe936d) | Re-bin |
-| 2026-12-26 | [fix(webui): move focus to the selected prompt after message navigation](https://github.com/HKUDS/nanobot/commit/ab4a4dd3b3d9de14a00bec8e2e246cd5dd750c6e) | chengyongru |
-| 2026-12-26 | [test(webui): reuse the About pages for wordmark and row geometry checks](https://github.com/HKUDS/nanobot/commit/6f7d8d28bb26eb295215826b45c22d0723c558dd) | Re-bin |
-| 2026-12-26 | [test(webui): wait for the settings fixture before checking theme visi…](https://github.com/HKUDS/nanobot/commit/37e54f9eda5fbbcae68af6c3b77c8414f5aa5e31) | Re-bin |
+| 2026-12-28 | [fix(webui): avoid outlining entire messages on keyboard search jumps …](https://github.com/HKUDS/nanobot/commit/b641a9e5d439cb49910bd9634c5873d62b7ca89c) | chengyongru |
+| 2026-12-28 | [fix(webui): match top bar label weights and center the icon-only back…](https://github.com/HKUDS/nanobot/commit/4055d92a336d2cb0044447574e981f0ba585a415) | chengyongru |
+| 2026-12-28 | [fix(tui): harden Ctrl+C and bare exit handling, add /help and /edit, …](https://github.com/HKUDS/nanobot/commit/42564f4239a09b76a9856a3c36868417bb6cf2d5) | chengyongru |
+| 2026-12-28 | [fix(tui): paste plain text on Ctrl+V, fix Windows Unicode clipboard, …](https://github.com/HKUDS/nanobot/commit/86726beb90b1147c5125c3ea8cf46fa1422c76bc) | chengyongru |
+| 2026-12-28 | [fix(webui): use logical RTL layout, mirrored chevrons, and RTL-aware …](https://github.com/HKUDS/nanobot/commit/0a1aa63d9846a0181f4d9f25bd1dff91a8872f67) | chengyongru |
+| 2026-12-28 | [fix(webui): guard unsaved settings drafts across tabs, dialogs, unloa…](https://github.com/HKUDS/nanobot/commit/326292a4b371a00e6452ae4539820f4ce83bbf7d) | chengyongru |
+| 2026-12-28 | [fix(webui): add locale-aware CJK font stacks and scope Open Sans Fall…](https://github.com/HKUDS/nanobot/commit/8d4479f8d2ed01b63baa47ee48ce028f7686965e) | chengyongru |
+| 2026-12-28 | [fix(webui): distinguish channel QR error/expiry states and complete s…](https://github.com/HKUDS/nanobot/commit/7f56a873f2091f642f25c4467820c9fd080e170a) | chengyongru |
+| 2026-12-28 | [fix(webui): keep active conversation title visible when active dialog…](https://github.com/HKUDS/nanobot/commit/db33766f8179dbf35a1cf4eccfaead59dc1dab7b) | chengyongru |
+| 2026-12-28 | [fix(webui): hide and guard archive action for unsent new-chat drafts …](https://github.com/HKUDS/nanobot/commit/021b791b2fa6a19946a2ddc07eb4255893290401) | chengyongru |
 
 [See all commits ↗](https://github.com/HKUDS/nanobot/commits)
 

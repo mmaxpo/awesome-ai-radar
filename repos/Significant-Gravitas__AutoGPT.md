@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 188.8k |
 | 🍴 **Forks** | 45.8k |
-| 🐞 **Open issues + PRs** | [752](https://github.com/Significant-Gravitas/AutoGPT/issues) |
-| 💻 **Languages** | Python 70% · TypeScript 29% |
+| 🐞 **Open issues + PRs** | [763](https://github.com/Significant-Gravitas/AutoGPT/issues) |
+| 💻 **Languages** | Python 70% · TypeScript 28% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `openai` `python` `artificial-intelligence` `autonomous-agents` `agentic-ai` `agents` `llm` `claude` `gpt` `ai-agents` `automation` `mcp` `no-code` `self-hosted` `workflow-automation` `agentic-workflow` `ai-agent-builder` `mcp-client` `n8n-alternative` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2023-03-16 |
-| 📦 **Latest release** | [autogpt-platform-beta-v0.12.26](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.26) — 2026-12-27 |
+| 📦 **Latest release** | [autogpt-platform-beta-v0.12.27](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.27) — 2026-12-28 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 752.9 MB |
+| 💾 **Size** | 753.1 MB |
 | 🌐 **Website** | https://agpt.co |
 
 ## 📦 Recent releases
@@ -38,10 +38,21 @@
 ### [preview-seed-fixture](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture) — Preview seed fixture (rolling) _(pre-release)_
 <sub>2026-08-06 · 4mo ago</sub>
 
-> Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@473e123ae3e1 (migration head: 20261227060100_routines_of_hired_team_experts). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d <db> --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.
+> Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@460c7fbf598f (migration head: 20261228120000_routine_permissions). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d <db> --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.
+
+### [autogpt-platform-beta-v0.12.27](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.27) — 🚀 AutoGPT Platform v0.12.27
+<sub>2026-12-28 · today</sub>
+
+> **🧩 In this release**
+> **Organizations**
+> For accounts that have organizations turned on:
+> - **About your company.** An owner or admin writes what the company does, once, in the organization's settings. Otto and every expert read it from the first message of each chat there, so nobody has to explain it again. An organization's old description becomes this text, so have a look at yours. Chats that are already open learn of a change with your next message (#18766, #18781, @ntindle)
+> Where approvals are enforced too:
+> - **A team's expert can do work on a schedule.** Whoever manages the team's experts sets up a routine and picks which of the team's connections it may use. A run reads, does research and writes its result. It sends, posts and changes nothing, and once it has read from one of the team's accounts, the web is closed to it (#18760, #18773, #18774, @ntindle)
+> …
 
 ### [autogpt-platform-beta-v0.12.26](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.26) — 🚀 AutoGPT Platform v0.12.26
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > **🧩 In this release**
 > **Blocks and connections**
@@ -52,7 +63,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.12.25](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.25) — 🚀 AutoGPT Platform v0.12.25
-<sub>2026-12-26 · today</sub>
+<sub>2026-12-26 · yesterday</sub>
 
 > **🧩 In this release**
 > **Free trial**
@@ -63,7 +74,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.12.24](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.24) — 🚀 AutoGPT Platform v0.12.24
-<sub>2026-12-26 · yesterday</sub>
+<sub>2026-12-26 · 2d ago</sub>
 
 > **🧩 In this release**
 > **Otto**
@@ -73,31 +84,20 @@
 > **API**
 > …
 
-### [autogpt-platform-beta-v0.12.23](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.23) — 🚀 AutoGPT Platform v0.12.23
-<sub>2026-12-25 · yesterday</sub>
-
-> **🧩 In this release**
-> **Organizations and teams**
-> - **A team's workflows can be run from Otto's page and an expert's page.** Their cards had no Run button and no details. A card whose workflow can't be loaded says so now (#18680, @ntindle)
-> - Those pages show only the workflows, and the runs, of the organization and team you have open (#17714, @ULLAS-7)
-> - An organization's picture is only ever one it uploaded itself (#17175, @HhH666-ux)
-> **Otto and memory**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [fix(backend/copilot): tell an open chat which workflows its team's ex…](https://github.com/Significant-Gravitas/AutoGPT/commit/de2c06ff11e5e180f18366ca4517dc7ace696444) | ntindle |
-| 2026-12-27 | [feat(backend): add Kimi K3.2 Flash to the LLM catalog (#18682)](https://github.com/Significant-Gravitas/AutoGPT/commit/3cede7098b85ac41b049d801cf6614c2d3ecc458) | ntindle |
-| 2026-12-27 | [fix(platform): refuse memory saves the provider would lose, and match…](https://github.com/Significant-Gravitas/AutoGPT/commit/ae604ad970529b98c696c147f86ea4b2fb103418) | ntindle |
-| 2026-12-27 | [feat(backend/copilot): let Otto find and run tools behind gateway MCP…](https://github.com/Significant-Gravitas/AutoGPT/commit/c11443598a2974694fe8507b5d9c74e4660959df) | ntindle |
-| 2026-12-27 | [fix(platform): keep the reason in a Local PC chat whose computer isn'…](https://github.com/Significant-Gravitas/AutoGPT/commit/182016ee8c0e301deab9d311d60eabc3d52f13a9) | ntindle |
-| 2026-12-27 | [ci(platform): ping Alert at most once a week, and let the team ask fo…](https://github.com/Significant-Gravitas/AutoGPT/commit/ad5556a79474724c19f6461022a293b3a80b44a8) | ntindle |
-| 2026-12-27 | [fix(backend/admin): count upcoming scheduled runs in each schedule's …](https://github.com/Significant-Gravitas/AutoGPT/commit/9dcef9344c75605846822c3144cd15fad6af2429) | haranishi |
-| 2026-12-27 | [fix(copilot): keep a chat on someone's computer to the person who sta…](https://github.com/Significant-Gravitas/AutoGPT/commit/cacf2fed58b921c6320b3310075edf56ad57524a) | ntindle |
-| 2026-12-27 | [fix(frontend): send signed-out visitors of the Files page to log in (…](https://github.com/Significant-Gravitas/AutoGPT/commit/1a0a9ef9c24abdf5c33fe3df877e20ac54fa6c02) | ntindle |
-| 2026-12-27 | [feat(backend): let MCP clients share a run and stop sharing it (#18357)](https://github.com/Significant-Gravitas/AutoGPT/commit/939668439cad535920961a8ab06eaaff789725a2) | ntindle |
+| 2026-12-28 | [feat(platform): managers see what a team's expert needs and put it ri…](https://github.com/Significant-Gravitas/AutoGPT/commit/0de156f0ccd2f84cda08ad979c37db78a2aa5fc0) | ntindle |
+| 2026-12-28 | [fix(backend/copilot): keep a timing test from failing on a busy CI ru…](https://github.com/Significant-Gravitas/AutoGPT/commit/f0d1ea2036054620ad447122bc2d7c06418e6b53) | ntindle |
+| 2026-12-28 | [feat(platform): a team reads the runs of its expert's routines (#18776)](https://github.com/Significant-Gravitas/AutoGPT/commit/7a0a897d2820c61e1970544a303c4f3463aa3051) | ntindle |
+| 2026-12-27 | [feat(platform): a team expert's routines run, and read without anybod…](https://github.com/Significant-Gravitas/AutoGPT/commit/317788adc7cf3d5bca30f4026ba9e66f9d52c75f) | ntindle |
+| 2026-12-27 | [dx(classic): replace Poetry with uv (#18772)](https://github.com/Significant-Gravitas/AutoGPT/commit/d3769e3e8c283de288a0fa70fa22055ec53cc1bf) | ntindle |
+| 2026-12-27 | [fix(classic): tell the agent exactly what a stop has interrupted in a…](https://github.com/Significant-Gravitas/AutoGPT/commit/ccd128280d6aecedf82adf5b2421b4754f06daec) | ntindle |
+| 2026-12-27 | [ci(platform): give the held post more time, and say when to rotate th…](https://github.com/Significant-Gravitas/AutoGPT/commit/8c5592e4236f3db24c4d9c05e1cfbeeceec14899) | ntindle |
+| 2026-12-27 | [feat(backend/copilot): tell an open chat when the company's text chan…](https://github.com/Significant-Gravitas/AutoGPT/commit/aba7008b530df4b61c0d7f53ee9d189a88ac99ad) | ntindle |
+| 2026-12-27 | [feat(platform): let a company say what it does, for Otto and every ex…](https://github.com/Significant-Gravitas/AutoGPT/commit/9fc03b3c25570e4d2c7a6e3cd552f09ac2f45019) | ntindle |
+| 2026-12-27 | [feat(backend): keep when a team expert's routine runs next, and check…](https://github.com/Significant-Gravitas/AutoGPT/commit/e6928ac2ac5ae4862d4390ccb23a864834e6a30d) | ntindle |
 
 [See all commits ↗](https://github.com/Significant-Gravitas/AutoGPT/commits)
 

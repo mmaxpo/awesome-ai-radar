@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 186.9 MB |
+| 💾 **Size** | 187.0 MB |
 | 🌐 **Website** | https://dspy.ai |
 
 ## 📦 Recent releases
 
 ### [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1)
-<sub>2026-12-18 · 8d ago</sub>
+<sub>2026-12-18 · 9d ago</sub>
 
 > **DSPy 3.5.1**
 > DSPy 3.5.1 removes `orjson` as a direct dependency and raises the managed Deno runtime minimum to 2.9.9 for an upstream V8 security fix. It also repairs an upgrade-time disk-cache miss introduced by the JSON switch and includes interpreter, adapter, and optimizer fixes.
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [fix(rlm): include OutputField descriptions in action system prompt (#…](https://github.com/stanfordnlp/dspy/commit/c4e2fbddae79fc6aa7a13b61095af98494dbb090) | dbreunig |
+| 2026-12-27 | [fix(dspy): pair tool results in a History with their calls in any ord…](https://github.com/stanfordnlp/dspy/commit/a2b11f7e0ba3a27d6ee8b63539a3756daa97a3a1) | michaelisaac-dev |
 | 2026-12-26 | [fix(dspy): refuse values the sub-LM can't read in RLM's llm_query (#1…](https://github.com/stanfordnlp/dspy/commit/d6efe94560c759487afc4c7f746f3cd9ad74e128) | michaelisaac-dev |
 | 2026-12-26 | [refactor(dspy): build the generative decision signature once (#11293)](https://github.com/stanfordnlp/dspy/commit/f289e13a2f478d77f690b9f02f2d67f8be7fb008) | isaacbmiller |
 | 2026-12-26 | [fix(dspy): prevent recursion errors after repeated signature edits (#…](https://github.com/stanfordnlp/dspy/commit/aa25b07241b89ac8bd30b65aa03633df7b3a6e64) | isaacbmiller |
@@ -102,8 +104,6 @@
 | 2026-12-26 | [fix(dspy): keep images, audio and files made in RLM and Flex code typ…](https://github.com/stanfordnlp/dspy/commit/4e96a9a2e73945ed365c25d26f35085f3d228977) | michaelisaac-dev |
 | 2026-12-26 | [refactor(dspy): Build GEPA's proposal signature once in prompt order …](https://github.com/stanfordnlp/dspy/commit/5e43dd8765142a5743df38121175fb4d392a5af2) | isaacbmiller |
 | 2026-12-26 | [chore(dspy): update the dspy version in uv.lock at each release (#11286)](https://github.com/stanfordnlp/dspy/commit/e4bbc45b26594ea068fe4aafb0a66ad19d9c4b35) | michaelisaac-dev |
-| 2026-12-26 | [fix(dspy): count LM calls made in worker threads in dspy.track_usage …](https://github.com/stanfordnlp/dspy/commit/fd3cfbc8ef9464fbc9216d143c2b4b0e8f5914e2) | michaelisaac-dev |
-| 2026-12-26 | [feat(dspy): add an execution_timeout option to dspy.PythonInterpreter…](https://github.com/stanfordnlp/dspy/commit/ecbde6d1ff183597a1e36b36b449bc682b868781) | michaelisaac-dev |
 
 [See all commits ↗](https://github.com/stanfordnlp/dspy/commits)
 

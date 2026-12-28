@@ -21,21 +21,21 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 9.8k |
-| 🍴 **Forks** | 783 |
+| 🍴 **Forks** | 789 |
 | 🐞 **Open issues + PRs** | [2.4k](https://github.com/ranxianglei/billion-context/issues) |
 | 💻 **Languages** | TypeScript 95% · JavaScript 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-08-06 |
 | 📦 **Latest release** | [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219) — 2026-12-06 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 117.4 MB |
+| 💾 **Size** | 119.1 MB |
 
 ## 📦 Recent releases
 
 ### [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219)
-<sub>2026-12-06 · 21d ago</sub>
+<sub>2026-12-06 · 22d ago</sub>
 
 > **What's Changed**
 > * [PR] kernel: Remove crush tool result rewriter (owner directive) — mark config keys as INERT, synchronously remove invariant- | kernel: 移除 crush 工具结果重写器（owner 指令）— 配置键 INERT 化，invariant-judge 豁免同步删除 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7966
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.1.218](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.218)
-<sub>2026-11-29 · 27d ago</sub>
+<sub>2026-11-29 · 29d ago</sub>
 
 > **Changes since v0.1.217**
 > - docs: regenerate configuration.ja.md after the desc_ja typo fix (docs-sync drift, 402bdcfc8)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.1.217](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.217)
-<sub>2026-11-28 · 29d ago</sub>
+<sub>2026-11-28 · 1mo ago</sub>
 
 > **What's Changed**
 > * [PR] fix(diagnostics): register the attribution topic the banner already reports to by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7054
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [Merge pull request #9574 from ranxianglei/2026-12-27_9572-gate-coverage](https://github.com/ranxianglei/billion-context/commit/a1ced1cce320539540ad80c8ce7d953413780218) | ranxianglei |
-| 2026-12-27 | [test(ws-delta): #9572 评审 minor 落地——注释精确化,回显/身体契约归 #9382 套件(零断言变化)](https://github.com/ranxianglei/billion-context/commit/6049013d473fe868549797c827703e54b6d01e49) | ranxianglei |
-| 2026-12-27 | [test(ws-delta): #9572 egress 让位门禁的差分钉——OFF 腿阳性对照 + ON 腿让位/接管断言](https://github.com/ranxianglei/billion-context/commit/d50e167bb8587e6f7afce51326de775bd5d08644) | ranxianglei |
-| 2026-12-27 | [Merge pull request #9562 from ranxianglei/2026-12-27_9559-scattered-r…](https://github.com/ranxianglei/billion-context/commit/8fddef101eca96e746dac4bbc85503a28e9f3172) | ranxianglei |
-| 2026-12-27 | [Merge pull request #9571 from ranxianglei/2026-12-27_9533-res-rows-in…](https://github.com/ranxianglei/billion-context/commit/6aa4154d09a39ece7b9cae401f75a1abe16dbce1) | ranxianglei |
-| 2026-12-27 | [docs(egress): correct #8841/#9533 comments per review](https://github.com/ranxianglei/billion-context/commit/301a38ca1fae593b92b259247f78ab949e20acb7) | ranxianglei |
-| 2026-12-27 | [refactor(lane): #4804 锚定签名改为中立 LaneArgs 事实 + egress 门禁 (#9559)](https://github.com/ranxianglei/billion-context/commit/b6afd681d73f219614ae0746ef654b7065eca2dd) | ranxianglei |
-| 2026-12-27 | [ci: 空提交重触发正文守卫(close-object-guard / model-report-guard 所需声明已补进 PR 正文)](https://github.com/ranxianglei/billion-context/commit/0850ff4fee0806b572cbc012e4e2981a66f66c1a) | ranxianglei |
-| 2026-12-27 | [test(4079): pin the fuse duplication profile log line — the test name…](https://github.com/ranxianglei/billion-context/commit/c2c698099de868fdbeaef41d15333a9b29077024) | ranxianglei |
-| 2026-12-27 | [fix(responses): 恢复 #4804 WS 增量续传的锚定前缀渲染;归因 3 个零散红并按各自裁定 pin (#9559)](https://github.com/ranxianglei/billion-context/commit/25c1599787d33a7148f166aa02712e8bbda1fb30) | ranxianglei |
+| 2026-12-28 | [Merge pull request #9669 from ranxianglei/2026-12-28_eg5527-preamble](https://github.com/ranxianglei/billion-context/commit/bebc73ae2fa32879ac5903f5f34349874c4147da) | ranxianglei |
+| 2026-12-28 | [fix(eg): #5527 keep the Responses preamble tool declarations across t…](https://github.com/ranxianglei/billion-context/commit/2477f751310920e6d850b0c3b14a5fcdd0fb2ab1) | ranxianglei |
+| 2026-12-28 | [Merge pull request #9665 from ranxianglei/2026-12-28_egstore-harness](https://github.com/ranxianglei/billion-context/commit/8627715da0554168abfe41882468262531913ce4) | ranxianglei |
+| 2026-12-28 | [test(eg): #9538 #9526 point the harness comments at the real classifi…](https://github.com/ranxianglei/billion-context/commit/995f538c210fb2fb3a256fe377752fbafed9cff2) | ranxianglei |
+| 2026-12-28 | [test(eg): #9538 stop bending the headerless-zombie row — its eg-plane…](https://github.com/ranxianglei/billion-context/commit/f56559b5eccf6deb9ec5f90af9cec006c4f8fc87) | bili |
+| 2026-12-28 | [test(eg): #9538 #9526 run both legacy harnesses on the egress plane w…](https://github.com/ranxianglei/billion-context/commit/20ebfa5aa91b92bf8403884151949e32c9301539) | ranxianglei |
+| 2026-12-28 | [merge continuity store-enable branch (PR #9544 work)](https://github.com/ranxianglei/billion-context/commit/93901dd6978f31f115bc8decd5839dd235ecfcdb) | ranxianglei |
+| 2026-12-28 | [Merge pull request #9662 from ranxianglei/2026-12-28_sessionstore-ena…](https://github.com/ranxianglei/billion-context/commit/d8d9291b9ecfe40d0062e720aa904601de400a0b) | ranxianglei |
+| 2026-12-28 | [Merge pull request #9664 from ranxianglei/test/9656-armed-gate-forger…](https://github.com/ranxianglei/billion-context/commit/fb921898756cfcfab990ceabd8d74b71d9299abb) | ranxianglei |
+| 2026-12-28 | [test(egress): 恢复 #9657 中误删的 armed 门禁防伪测试](https://github.com/ranxianglei/billion-context/commit/cc233972e25c3f0a47deb42f180a0c5e04688e70) | bili-agent |
 
 [See all commits ↗](https://github.com/ranxianglei/billion-context/commits)
 

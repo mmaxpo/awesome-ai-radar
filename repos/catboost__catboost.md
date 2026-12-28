@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 9.3k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [782](https://github.com/catboost/catboost/issues) |
+| 🐞 **Open issues + PRs** | [783](https://github.com/catboost/catboost/issues) |
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-26 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1702.0 MB |
+| 💾 **Size** | 1702.1 MB |
 | 🌐 **Website** | https://catboost.ai |
 
 ## 📦 Recent releases
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [Use Y_NO_UNIQUE_ADDRESS instead [[no_unique_address]] for Windows builds](https://github.com/catboost/catboost/commit/7077bc9bdbf4acd7ecd63e92445d1071edda261e) | yuri-pechatnov |
+| 2026-12-28 | [YTFLOW: Allow empty deleters to share storage in ref-counted wrappers](https://github.com/catboost/catboost/commit/9310a6e1652ab58ef3b8e2010644d1ed7b6a7b3d) | yuri-pechatnov |
+| 2026-12-28 | [Make CatBoost LDA projections deterministic for ranking and regression](https://github.com/catboost/catboost/commit/5ba3991ce6f08be1051f997a24990deff20c05b1) | tobo |
+| 2026-12-27 | [Document 'data_can_be_none' parameter.](https://github.com/catboost/catboost/commit/cc36e44a460d93822706207be228269092286392) | andrey-khropov |
 | 2026-12-26 | [Doxygenize](https://github.com/catboost/catboost/commit/546c4a72d443e7b9d2ab59f3ce80fd5e57c4d3ed) | andrey-khropov |
 | 2026-12-25 | [Выбор уровня сжатия LZ4 HC и повторное использование контекстов Zstd](https://github.com/catboost/catboost/commit/7cf1498695812c7baf2f6db3e5e45baef5c591ef) | iajwjw |
 | 2026-12-25 | [Do not use a default value handler in SetFlag / StoreTrue / StoreFalse](https://github.com/catboost/catboost/commit/7d03c023dc8aebfb7a95e6be769eabd9fa7b1cb9) | georgthegreat |
 | 2026-12-25 | [use a bit faster visit](https://github.com/catboost/catboost/commit/3b0d70d0f0241f581c28b0166758949d9d508e60) | ilnurkh |
 | 2026-12-25 | [Intermediate changes](https://github.com/catboost/catboost/commit/7bb706857c24ca0e7bf7be642ae0e676e5180961) | robot-piglet |
 | 2026-12-25 | [ability to visit elements without double type checks](https://github.com/catboost/catboost/commit/f2895050e6c7541fe64451575d546908ec162462) | ilnurkh |
-| 2026-12-25 | [Apply default values before the options from the command line](https://github.com/catboost/catboost/commit/c14945eabf4d68712fdefb7f6924b66a42bb2d0d) | georgthegreat |
-| 2026-12-25 | [Убрать копирование первой строки CSV в TLinesSplitter::ConsumeLine](https://github.com/catboost/catboost/commit/83fa602b93ad31ee1cdb259c92fed34eaa3a51ff) | pnv1 |
-| 2026-12-25 | [Intermediate changes](https://github.com/catboost/catboost/commit/d378ec9277323a46c0fd2ec73ca3de7acbcd2d75) | robot-piglet |
-| 2026-12-25 | [Поддержать отдельную cgroup для серверных JVM javac и JStyle](https://github.com/catboost/catboost/commit/63af456c1186c3cf55fcd1e2c41e50e48e6758a9) | IlyaNiklyaev |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

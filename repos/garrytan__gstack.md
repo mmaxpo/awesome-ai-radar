@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 146.0k |
+| ⭐ **Stars** | 146.2k |
 | 🍴 **Forks** | 21.6k |
 | 🐞 **Open issues + PRs** | [76](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 5% · Go Template 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.115.0.0](https://github.com/garrytan/gstack/releases/tag/v1.115.0.0) — 2026-12-26 |
+| 📦 **Latest release** | [v1.116.0.0](https://github.com/garrytan/gstack/releases/tag/v1.116.0.0) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 349.0 MB |
+| 💾 **Size** | 350.3 MB |
 
 ## 📦 Recent releases
 
+### [v1.116.0.0](https://github.com/garrytan/gstack/releases/tag/v1.116.0.0) — gstack v1.116.0.0
+<sub>2026-12-27 · today</sub>
+
+> **gstack 1.116.0.0**
+> **Includes a security fix. Please update.** Run `/gstack-upgrade`.
+> **Before you update**
+> - **New installs now count how gstack is used, without your name or an ID for you or your computer.** If you already have gstack, nothing changes: your setting stays as it was, and an update never switches it on.
+>   - On a new install, setup shows what is sent and how to turn it off. The first counts go out a day later at the earliest. In a European time zone, on UTC or without a time zone, setup asks first, and no answer means no.
+>   - Turn it off with `~/.claude/skills/gstack/bin/gstack-config set telemetry off`, or set `DO_NOT_TRACK=1`. `gstack-telemetry-sync --show` in the same folder prints what would be sent. [What is sent, and what never is](https://github.com/garrytan/gstack/blob/v1.116.0.0/docs/privacy.md). ([#5917](https://github.com/garrytan/gstack/pull/5917), [#5916](https://github.com/garrytan/gstack/pull/5916))
+> …
+
 ### [v1.115.0.0](https://github.com/garrytan/gstack/releases/tag/v1.115.0.0) — gstack v1.115.0.0
-<sub>2026-12-26 · yesterday</sub>
+<sub>2026-12-26 · 2d ago</sub>
 
 > **gstack 1.115.0.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.114.1.0](https://github.com/garrytan/gstack/releases/tag/v1.114.1.0) — gstack v1.114.1.0
-<sub>2026-12-24 · 3d ago</sub>
+<sub>2026-12-24 · 4d ago</sub>
 
 > **gstack 1.114.1.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.114.0.0](https://github.com/garrytan/gstack/releases/tag/v1.114.0.0) — gstack v1.114.0.0
-<sub>2026-12-23 · 3d ago</sub>
+<sub>2026-12-23 · 4d ago</sub>
 
 > **gstack 1.114.0.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.113.3.0](https://github.com/garrytan/gstack/releases/tag/v1.113.3.0) — gstack v1.113.3.0
-<sub>2026-12-22 · 4d ago</sub>
+<sub>2026-12-22 · 5d ago</sub>
 
 > **gstack v1.113.3.0**
 > **This is a partial fix.** gstack now refuses to land in several cases where a serious review finding was still open; more changes to these checks will follow.
@@ -78,31 +89,20 @@
 > **Known limits**
 > …
 
-### [v1.113.1.0](https://github.com/garrytan/gstack/releases/tag/v1.113.1.0) — gstack v1.113.1.0
-<sub>2026-12-18 · 8d ago</sub>
-
-> **gstack v1.113.1.0 (regression release)**
-> **Regression release:** `#5613: worked in v1.99.4.0: bin/gstack-settings-hook inline bun -e argv exceeded Windows 32KB CreateProcess limit, breaking ./setup hook registration` (verified: #5613 carries the regression label and commit 5f8995cc2232 references it; v1.99.4.0 (81fb9008351d) is an earlier stable release). Every version since the previous release ships with it.
-> **What's new**
-> - Cross-branch review continuity: Added `lib/review-task-continuity.ts` and the `bin/gstack-review-continuity` CLI with thin wiring into `lib/branch-review-rounds.ts`, `bin/gstack-review-plan`, and `bin/gstack-review-dispatch` so verified work items retain prior review rounds, findings, costs, blockers, holds (`ship_hold` / `stop_owner_hold`), and test receipts across branch renames without duplicating review ledgers. ([#5621](https://github.com/garrytan/gstack/pull/5621))
-> - A Failed Evaluation Is an Engineering Lead (ETHOS.md Principle 12): Added Principle 12 to `ETHOS.md` (including "How They Work Together") and a compact Ethos line in `agents-digest/gstack-AGENTS.md` (staying under its 2,048-byte budget with +0 bytes added to `sections/preamble.md`), framing failed evaluations as engineering leads while separating shipping readiness from goal validity, preserving original failure records, keeping fixes in scope, prohibiting check weakening or unverified shipping, and keeping explicit human decisions binding. ([#5614](https://github.com/garrytan/gstack/pull/5614))
-> - Convergence review defaults & non-blocking spend audit: Remove default heuristic convergence stops ($150 cumulative cost, 24h elapsed time, legacy R4/round-count caps, automatic 1.25x/1.20x cost/latency rollback-to-fixed2 triggers, and the unused `stop_risk_escalation` branch) while preserving safety-breach rollback, explicit caller-supplied spending and elapsed-time limits (`GSTACK_OBJECTIVE_MAX_COST_USD`, `GSTACK_OBJECTIVE_MAX_ELAPSED_HOURS`, and explicit `pilot_config` ceilings), and fail-closed churn/oscillation/critical/scope-drift guards. ([#5607](https://github.com/garrytan/gstack/pull/5607))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [Look at the live site again ten minutes after going live (#5925)](https://github.com/garrytan/gstack/commit/e5d29ccd21d36e8a71e18755bb15015ebf4d8794) | garrytan |
-| 2026-12-27 | [Bring /plan-devex-review and /devex-review back (#5924)](https://github.com/garrytan/gstack/commit/34db7fa2473e1a5584b733b066e6e01972c12a36) | garrytan |
-| 2026-12-26 | [The push check recognizes a key split over commits, and a password in…](https://github.com/garrytan/gstack/commit/2479bc402c0965c7c783e20e2a1f306a17a7d007) | garrytan |
-| 2026-12-26 | [Landing a change after many review rounds takes seconds again (#5921)](https://github.com/garrytan/gstack/commit/99206181291fdc9029b9f89998cb4878b8daaffc) | garrytan |
-| 2026-12-26 | [Print the usage counts notice without a stray backslash (#5919)](https://github.com/garrytan/gstack/commit/4bd5047a3f525a3e19987ff280610b6c1d5bc7d7) | garrytan |
-| 2026-12-26 | [Install the tested release from the README's Claude Code and Codex co…](https://github.com/garrytan/gstack/commit/a4adc3c2d9e482af102608e6068821b7418b1869) | garrytan |
-| 2026-12-26 | [Count how gstack is used on new installs, and ask first in Europe (#5…](https://github.com/garrytan/gstack/commit/424d0b7aa29956efc55b86c0cc612a14c65adcf7) | garrytan |
-| 2026-12-26 | [Keep the preferences you give /plan-tune, and correct what several sk…](https://github.com/garrytan/gstack/commit/1c36de1ee1e91239490ce14fe6f938d16dbd899f) | garrytan |
-| 2026-12-26 | [Let DO_NOT_TRACK turn usage counts off, and show what gstack would se…](https://github.com/garrytan/gstack/commit/0a9cd85dd270defecb7d510a47b7c0b024500517) | garrytan |
-| 2026-12-26 | [Remove /plan-devex-review and /devex-review, and clean up dead links …](https://github.com/garrytan/gstack/commit/1192686f0989d6ea2a55bdc7b47c7329ceb26116) | garrytan |
+| 2026-12-28 | [$gstack-review in Codex repairs the serious bugs it finds (#5949)](https://github.com/garrytan/gstack/commit/02281892935757bbb16d7a8b1ab6a279b01f538d) | garrytan |
+| 2026-12-28 | [The daily model check no longer goes quiet while an older update is w…](https://github.com/garrytan/gstack/commit/a6c82ef453bdbd9e29f25f62fbb87707055d4ee3) | garrytan |
+| 2026-12-28 | [Weekly jobs can finish green again: slow test files, one long test, t…](https://github.com/garrytan/gstack/commit/a7af9aec75430c0e04bc680a9e63fbe65a70e9b0) | garrytan |
+| 2026-12-28 | [The daily model check skips Google's live and transcribe models (#5945)](https://github.com/garrytan/gstack/commit/0c2737435fd0c7635693b5de16dad79ef3ea3b15) | garrytan |
+| 2026-12-28 | [/captain counts a day's money once (#5943)](https://github.com/garrytan/gstack/commit/126c6751e6440617cd1bc82ec811ef0270712652) | garrytan |
+| 2026-12-28 | [The daily model check notices new model families (#5942)](https://github.com/garrytan/gstack/commit/18899acb00958c6dc54c44c1ee623e3eee99e5b9) | garrytan |
+| 2026-12-27 | [Bring the README up to 1.116.0.0 (#5939)](https://github.com/garrytan/gstack/commit/09b19ebef0fdc27fa24251459a1b30035416491e) | garrytan |
+| 2026-12-27 | [v1.116.0.0 release (#5938)](https://github.com/garrytan/gstack/commit/bde2664762177ed618a15366be6f36ec8f3d49ce) | garrytan |
+| 2026-12-27 | [Tidy up the pre-push hook, browser skills and gstack-safe-git (#5935)](https://github.com/garrytan/gstack/commit/2f597b5fe3d82bbce115983b1faab588e7223aa4) | garrytan |
+| 2026-12-27 | [Files behind redirects: one path for download and scrape (#5937)](https://github.com/garrytan/gstack/commit/c085d63f44d8d8d79f79098db73b8b09c10b6108) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

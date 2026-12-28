@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 57.8k |
-| 🍴 **Forks** | 6.9k |
-| 🐞 **Open issues + PRs** | [166](https://github.com/JustVugg/colibri/issues) |
-| 💻 **Languages** | C 55% · Python 30% · Cuda 8% · Shell 3% · HTML 2% |
+| ⭐ **Stars** | 57.9k |
+| 🍴 **Forks** | 7.0k |
+| 🐞 **Open issues + PRs** | [127](https://github.com/JustVugg/colibri/issues) |
+| 💻 **Languages** | C 50% · Python 27% · Cuda 8% · C++ 8% · HTML 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-07-01 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/JustVugg/colibri/releases/tag/v2.4.0) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 79.4 MB |
+| 💾 **Size** | 82.0 MB |
 | 🌐 **Website** | https://justvugg.github.io/colibri |
 
 ## 📦 Recent releases
 
 ### [v2.4.0](https://github.com/JustVugg/colibri/releases/tag/v2.4.0) — colibri v2.4.0
-<sub>2026-12-06 · 20d ago</sub>
+<sub>2026-12-06 · 21d ago</sub>
 
 > colibri 2.4.0: Qwen4-35B-A3B with CUDA, Vulkan and on the CPU, and pictures on the GPU. 13 pull requests, 11 of them from 4 contributors. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.4.0/CHANGELOG.md).
 > Measured on an RTX PRO 4000 Blackwell (24 GB) with an i5-13500 and 62 GB of RAM.
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.3.0](https://github.com/JustVugg/colibri/releases/tag/v2.3.0) — colibri v2.3.0
-<sub>2026-12-03 · 23d ago</sub>
+<sub>2026-12-03 · 25d ago</sub>
 
 > colibri 2.3.0: everything since 2.2.0 (2026-11-22), 189 pull requests, 144 of them from 23 contributors. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.3.0/CHANGELOG.md).
 > colibri is a hierarchical inference engine: what fits stays on the card and in RAM, the rest streams from the SSD, and the CPU computes beside the GPU. This release made every level of that hierarchy faster.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [Merge pull request #3286 from JustVugg/dev](https://github.com/JustVugg/colibri/commit/3f367b9bd0b426db1856948c0df94219e1b1a0b7) | JustVugg |
-| 2026-12-06 | [Merge pull request #3283 from JustVugg/batch/2026-12-06-kvplan](https://github.com/JustVugg/colibri/commit/4ef6dc7c3dd425964d14d1f8e4591f81d16d0ff0) | JustVugg |
-| 2026-12-06 | [Merge pull request #3282 from JustVugg/batch/2026-12-06-qwen4](https://github.com/JustVugg/colibri/commit/3232a46dee2153aff837aa29e8ce4d0d64086eab) | JustVugg |
-| 2026-12-06 | [colibri 2.4.0](https://github.com/JustVugg/colibri/commit/5ef1c8a974367011c4b3c05238d31fdbefe8d818) | JustVugg |
-| 2026-12-06 | [CHANGELOG: the KV plan's fixes for small cards (#3249, #3247)](https://github.com/JustVugg/colibri/commit/9adabbf1befdb48c424f0997575bf734cc18090a) | JustVugg |
-| 2026-12-06 | [qwen36: a card short of its experts keeps room for 2048-row prompt ch…](https://github.com/JustVugg/colibri/commit/4f5ac6c687fa29d4c71bd05fd4990b364f717ff6) | JustVugg |
-| 2026-12-06 | [Vulkan: the frame governor at 1500 ms, a level back under half of it …](https://github.com/JustVugg/colibri/commit/81d6f752651fff0b9c8ee24caae6d9c96566829d) | JustVugg |
-| 2026-12-06 | [qwen36: planned places only from the room past every expert (#3247)](https://github.com/JustVugg/colibri/commit/95682ac5e06ff3a3db425f59d2fd1dcbf9d4d6ea) | JustVugg |
-| 2026-12-06 | [CUDA: the trunk is placed against the KV mirrors at their least, not …](https://github.com/JustVugg/colibri/commit/906f329a0ea8ce584971a032067cd4e476cd4b3c) | JustVugg |
-| 2026-12-06 | [batch: the loader's ABI tripwire counts the two vision entries (76 ex…](https://github.com/JustVugg/colibri/commit/75568d85a0b056305d2202162cfb22cdd0edf69d) | JustVugg |
+| 2026-12-28 | [Merge pull request #3644 from JustVugg/dev](https://github.com/JustVugg/colibri/commit/250de8cee0a18a2fb5c4fb6ce5cf5a0d8532b5ca) | JustVugg |
+| 2026-12-28 | [Merge pull request #3641 from JustVugg/release/2.5.0](https://github.com/JustVugg/colibri/commit/db94e336f967309e16c40a5bfccea81757460bfb) | JustVugg |
+| 2026-12-28 | [ci: the macOS gate gets 75 minutes](https://github.com/JustVugg/colibri/commit/67bfd034f0cd22dbb90f0e53158f317f553f0641) | JustVugg |
+| 2026-12-27 | [ui: /doc/extract reads a small body before it refuses](https://github.com/JustVugg/colibri/commit/8b2ad2888d2648b85b5501633444d429a737f6bc) | JustVugg |
+| 2026-12-27 | [colibri 2.5.0](https://github.com/JustVugg/colibri/commit/073b17e87ee70eab7cfaf973df33ff0f0a0b3114) | JustVugg |
+| 2026-12-27 | [Merge pull request #3634 from JustVugg/batch/2026-12-27-contrib](https://github.com/JustVugg/colibri/commit/eafb64f2b89bc019d9f141d10d5fddb9efbd221f) | JustVugg |
+| 2026-12-27 | [test_installer_feed: the saved folder is the same folder, whatever it…](https://github.com/JustVugg/colibri/commit/645ce500165af4decbbeb0d3ddcc19cda1258843) | JustVugg |
+| 2026-12-27 | [Merge dev into batch/2026-12-27-contrib](https://github.com/JustVugg/colibri/commit/b643acd141feece1223e9a6a5b9cd8d09e5d7c8b) | JustVugg |
+| 2026-12-27 | [Merge pull request #3633 from JustVugg/fix/2026-12-27-issues](https://github.com/JustVugg/colibri/commit/a90e4ee183891afcb8e17ee46029deedb5b88bd1) | JustVugg |
+| 2026-12-27 | [Merge pull request #2922 from mrighini/sycl/dnnl-attn](https://github.com/JustVugg/colibri/commit/8301bd22931112ea16f0402f2d47ff02ea19f4f2) | JustVugg |
 
 [See all commits ↗](https://github.com/JustVugg/colibri/commits)
 

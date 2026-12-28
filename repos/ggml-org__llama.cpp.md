@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 140.9k |
+| ⭐ **Stars** | 141.0k |
 | 🍴 **Forks** | 28.0k |
 | 🐞 **Open issues + PRs** | [3.5k](https://github.com/ggml-org/llama.cpp/issues) |
-| 💻 **Languages** | C++ 56% · C 18% · Python 7% · TypeScript 6% · Cuda 5% |
+| 💻 **Languages** | C++ 55% · C 17% · Python 7% · TypeScript 6% · Cuda 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13729](https://github.com/ggml-org/llama.cpp/releases/tag/b13729) — 2026-12-27 |
+| 📦 **Latest release** | [b13754](https://github.com/ggml-org/llama.cpp/releases/tag/b13754) — 2026-12-28 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 552.2 MB |
+| 💾 **Size** | 553.3 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13729](https://github.com/ggml-org/llama.cpp/releases/tag/b13729) _(pre-release)_
-<sub>2026-12-27 · today</sub>
+### [b13754](https://github.com/ggml-org/llama.cpp/releases/tag/b13754) _(pre-release)_
+<sub>2026-12-28 · today</sub>
 
 > <details open>
-> vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl (#34121)
-> * vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl
-> Assisted-by: Claude Opus 5.5
-> Assisted-by: OpenAI Codex (GPT-6)
-> * vulkan: keep single-token IQ2 and IQ3 mat-vec on the dequant path on AMD
-> …
-
-### [b13728](https://github.com/ggml-org/llama.cpp/releases/tag/b13728) _(pre-release)_
-<sub>2026-12-27 · today</sub>
-
-> <details open>
-> SYCL: copy same-device tensors with a plain memcpy (#35865)
-> Co-authored-by: cwriter <cwriter@localhost>
+> CUDA: refactor MMVQ kernel configuration (#36068)
+> Assisted-by: Antigravity
 > </details>
 > **Website:**
 > - <https://llama.app>
 > …
 
-### [b13727](https://github.com/ggml-org/llama.cpp/releases/tag/b13727) _(pre-release)_
-<sub>2026-12-27 · today</sub>
+### [b13753](https://github.com/ggml-org/llama.cpp/releases/tag/b13753) _(pre-release)_
+<sub>2026-12-28 · today</sub>
 
 > <details open>
-> sycl: decode IQ4_NL/IQ4_XS codes with bit logic instead of a table (#35201)
-> </details>
-> **Website:**
-> - <https://llama.app>
-> **Attestations:**
+> convert : use ReLU for DistilBERT classification (#35946)
+> * convert : use ReLU for DistilBERT classification
+> Record the activation for checkpoints with a pre-classifier and load it for rank pooling. Preserve explicit overrides and the fallback for older GGUF files.
+> Assisted-by: OpenAI Codex
+> * tests : drop the DistilBERT conversion test
 > …
 
-### [b13726](https://github.com/ggml-org/llama.cpp/releases/tag/b13726) _(pre-release)_
-<sub>2026-12-27 · today</sub>
+### [b13752](https://github.com/ggml-org/llama.cpp/releases/tag/b13752) _(pre-release)_
+<sub>2026-12-28 · today</sub>
 
 > <details open>
-> opencl : avoid direct clCreateBufferWithProperties call in Conv3D_GMEM (#35899)
+> convert, quantize : force plamo2 ssm_out to BF16/F32 (#36123)
+> The input of the Mamba output projection of PLaMo 2 grows past 1e10, which the matmul cannot take as a half float: with F16 or quantized ssm_out weights the output is NaN.
+> Store ssm_out as BF16 when the output type is BF16 and as F32 otherwise, and do not quantize it in llama-quantize.
+> Assisted-by: Claude
 > </details>
-> **Website:**
-> - <https://llama.app>
-> **Attestations:**
 > …
 
-### [b13725](https://github.com/ggml-org/llama.cpp/releases/tag/b13725) _(pre-release)_
-<sub>2026-12-27 · today</sub>
+### [b13751](https://github.com/ggml-org/llama.cpp/releases/tag/b13751) _(pre-release)_
+<sub>2026-12-28 · today</sub>
 
 > <details open>
-> common : fix --moe-cache-fit giving up early (#35961)
+> jinja : support dotted attribute paths in filters (#36069)
+> Assisted-by: Claude Opus 5.6
 > </details>
 > **Website:**
 > - <https://llama.app>
-> **Attestations:**
+> …
+
+### [b13749](https://github.com/ggml-org/llama.cpp/releases/tag/b13749) _(pre-release)_
+<sub>2026-12-28 · today</sub>
+
+> <details open>
+> jinja : fix capitalize and title across string parts (#36066)
+> Assisted-by: Antigravity
+> </details>
+> **Website:**
+> - <https://llama.app>
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [CUDA: use strided batched GEMM for MUL_MAT broadcast across dim 3 (#3…](https://github.com/ggml-org/llama.cpp/commit/3c13a6e30951f860e91391cc898ed1407daa3c73) | ServeurpersoCom |
-| 2026-12-27 | [sycl: overlap K/V staging with compute in the DPAS decode FA kernel (…](https://github.com/ggml-org/llama.cpp/commit/b9ecced53a90bd349b6769a10e58b0aaeb853ca3) | oalterg |
-| 2026-12-27 | [vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and…](https://github.com/ggml-org/llama.cpp/commit/a7309679fed956cbe27856a5e013835b8c658db5) | Cinderella-Man |
-| 2026-12-27 | [SYCL: copy same-device tensors with a plain memcpy (#35865)](https://github.com/ggml-org/llama.cpp/commit/3aac6b7107c80316abaf2920ec48f579485fca27) | cwriter |
-| 2026-12-27 | [sycl: decode IQ4_NL/IQ4_XS codes with bit logic instead of a table (#…](https://github.com/ggml-org/llama.cpp/commit/cda1baf93966fbd8e9a773ff14061cc2c0ffbbff) | NeonDrift1 |
-| 2026-12-27 | [opencl : avoid direct clCreateBufferWithProperties call in Conv3D_GME…](https://github.com/ggml-org/llama.cpp/commit/5ddea817bd72a4963cc769c8c81ca11a7e0a6b40) | kurquhar |
-| 2026-12-26 | [common : fix --moe-cache-fit giving up early (#35961)](https://github.com/ggml-org/llama.cpp/commit/3bc92c8914db251f1eab3c01feddd2162ec3a71c) | sanmai |
-| 2026-12-26 | [sycl: use DPAS for F16 KV decode on Xe2 at head size 128 (#35447)](https://github.com/ggml-org/llama.cpp/commit/69018f9521668d3f3d025e188628626a324084f9) | oalterg |
-| 2026-12-26 | [vulkan: use one subgroup reduction per token in GATED_DELTA_NET (#35618)](https://github.com/ggml-org/llama.cpp/commit/a08d6ab729313aececdd998b2c803edce9600b87) | jeffbolznv |
-| 2026-12-26 | [models(granite): skip residual scale = 1.0f (#35790)](https://github.com/ggml-org/llama.cpp/commit/358311e5fea241d3d7ab045218a7d758f88ca475) | taronaeo |
+| 2026-12-28 | [ui: clarify voice setup and dictate over selected text (#36114)](https://github.com/ggml-org/llama.cpp/commit/5f59ddd5a9cb3592db9e183886185ed4dc95ba6c) | allozaur |
+| 2026-12-28 | [model : scale the input of ssm_out in plamo2 (#35798)](https://github.com/ggml-org/llama.cpp/commit/2da0b02475e852c933bc6613ca86b9a2161440ee) | kangtegong |
+| 2026-12-28 | [CUDA: refactor MMVQ kernel configuration (#36068)](https://github.com/ggml-org/llama.cpp/commit/8899c49721efad3d456942684fbf2efc0af18694) | JohannesGaessler |
+| 2026-12-28 | [convert : use ReLU for DistilBERT classification (#35946)](https://github.com/ggml-org/llama.cpp/commit/7bda1fc7d53a33c32e48bb8c7b800ef1b99ef9df) | Deimos2002 |
+| 2026-12-28 | [convert, quantize : force plamo2 ssm_out to BF16/F32 (#36123)](https://github.com/ggml-org/llama.cpp/commit/252282aaaa6bd9c04b2c07d3c9f6963640cb0643) | kangtegong |
+| 2026-12-28 | [jinja : support dotted attribute paths in filters (#36069)](https://github.com/ggml-org/llama.cpp/commit/126f6a93c9b2d0350522780dc2dd9430c2822c9c) | Arsen302 |
+| 2026-12-28 | [convert : merge LoRA halves of shared-input tensors for Qwen linear a…](https://github.com/ggml-org/llama.cpp/commit/22cfa6a0b68a93452940757570a724d744102515) | wolfiesch |
+| 2026-12-28 | [jinja : fix capitalize and title across string parts (#36066)](https://github.com/ggml-org/llama.cpp/commit/92f5e5c9b83623cd51aa3b82ab283db2950c01a2) | nawazish2 |
+| 2026-12-28 | [models : fix M3.1 GGUF compatibility when indexer metadata is absent …](https://github.com/ggml-org/llama.cpp/commit/b95d4dc4cb72b8a12559b8a853e03345957bcd19) | rfwarn |
+| 2026-12-28 | [jinja : parse float filter strings like jinja2 (#35831)](https://github.com/ggml-org/llama.cpp/commit/6a1e889f728c662bff50916d71152465b059c69f) | frogscooper |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

@@ -24,7 +24,7 @@
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `python` `appletv` `youtube` `sponsorblock` `chromecast` `roku` `tizen-tv` `androidtv` `samsungtv` |
-| 🕒 **Last activity** | 2026-12-07 (19d ago) |
+| 🕒 **Last activity** | 2026-12-07 (20d ago) |
 | 📅 **Created** | 2022-01-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/dmunozv04/iSponsorBlockTV/releases/tag/v2.11.0) — 2026-08-21 |
 | 🌿 **Default branch** | `main` |
@@ -65,7 +65,7 @@
 > **Full Changelog**: https://github.com/dmunozv04/iSponsorBlockTV/compare/v2.8.1...v2.9.0
 
 ### [v2.8.1](https://github.com/dmunozv04/iSponsorBlockTV/releases/tag/v2.8.1) — v2.8.1: WARNING: YouTube is revoking old screen IDs, your device might have stop…
-<sub>2026-05-01 · 7mo ago</sub>
+<sub>2026-05-01 · 8mo ago</sub>
 
 > **Warning**
 > YouTube has changed the screen ID format from 26 characters to 64 hex digits. Since the 15th April 2026 YouTube apps have started generating new IDs and revoking the old ones, breaking a paired iSponsorBlockTV.
@@ -76,7 +76,7 @@
 > …
 
 ### [v2.8.0](https://github.com/dmunozv04/iSponsorBlockTV/releases/tag/v2.8.0) — v2.8.0: WARNING: YouTube is revoking old screen IDs, your device might have stop…
-<sub>2026-05-01 · 7mo ago</sub>
+<sub>2026-05-01 · 8mo ago</sub>
 
 > **Warning**
 > YouTube has changed the screen ID format from 26 characters to 64 hex digits. Since the 15th April 2026 YouTube apps have started generating new IDs and revoking the old ones, breaking a paired iSponsorBlockTV.

@@ -24,7 +24,7 @@
 | 💻 **Languages** | C# 73% · SCSS 11% · HTML 7% · JavaScript 5% · TypeScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `syntax-highlighting` `developer-tools` `windows` `windows-11` `fluent-design` `fluent` `csharp` `windows-10` `mica` `winui` `cross-platform` `desktop` `desktop-app` `desktop-application` `extensible` `linux` `macos` `blazor` `typescript` |
-| 🕒 **Last activity** | 2026-09-29 (2mo ago) |
+| 🕒 **Last activity** | 2026-09-29 (3mo ago) |
 | 📅 **Created** | 2021-09-29 |
 | 📦 **Latest release** | [v2.0.9.0](https://github.com/DevToys-app/DevToys/releases/tag/v2.0.9.0) — 2026-01-08 |
 | 🌿 **Default branch** | `main` |

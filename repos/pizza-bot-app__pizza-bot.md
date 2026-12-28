@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 594 |
-| 🍴 **Forks** | 80 |
-| 🐞 **Open issues + PRs** | [31](https://github.com/pizza-bot-app/pizza-bot/issues) |
-| 💻 **Languages** | TypeScript 92% · JavaScript 5% · CSS 4% |
+| 🍴 **Forks** | 82 |
+| 🐞 **Open issues + PRs** | [27](https://github.com/pizza-bot-app/pizza-bot/issues) |
+| 💻 **Languages** | TypeScript 93% · JavaScript 3% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agentic-ai` `ai-agents` `amazon-bedrock` `deepagents` `electron` `human-in-the-loop` `langgraph` `local-first` `mcp` `typescript` `langchain` |
-| 🕒 **Last activity** | 2026-12-23 (3d ago) |
+| 🕒 **Last activity** | 2026-12-27 (today) |
 | 📅 **Created** | 2026-06-26 |
-| 📦 **Latest release** | [v1.5.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.5.0) — 2026-12-13 |
+| 📦 **Latest release** | [v2.0.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v2.0.0) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 23.6 MB |
+| 💾 **Size** | 24.4 MB |
 | 🌐 **Website** | https://github.com/pizza-bot-app/pizza-bot/releases |
 
 ## 📦 Recent releases
 
+### [v2.0.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v2.0.0) — Pizza Bot OSS 2.0.0
+<sub>2026-12-27 · today</sub>
+
+> **Upgrading from 1.x?** Read [Upgrading from 1.x](https://github.com/pizza-bot-app/pizza-bot#upgrading-from-1x) first. Automations were off by default in 1.x. Unless you had turned them on, any schedule or webhook that is still enabled starts firing after the upgrade. To keep one paused, disable it under **Routines**. Upgrade the backend and every client together.
+> **Highlights**
+> - **Agents you design.** Give each agent its own instructions, model, tools, skills, and approvals. Pizza Bot delegates to agents, or you can message one directly. Each keeps its own notes, which you can read and edit. (#223, #257, #321)
+> - **Todos that agents work on.** Assign a Todo to an agent and it works in background check-ins, posts updates, and asks you questions on the Todo itself. (#257, #328, #331)
+> - **Graphs.** Describe a workflow and Pizza Bot drafts a graph of tool, model, agent, decision, and human steps. You review it, edit it, and watch it run live. Plugins can ship graphs too. (#222, #247, #346, #381)
+> - **Routines.** Automations are now called Routines, and there is no longer one switch that turns them all off. You can still disable any schedule or webhook individually. A schedule or webhook can start a conversation with any agent, or run a graph. (#334, #356, #367)
+> …
+
 ### [v1.5.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.5.0) — Pizza Bot OSS 1.5.0
-<sub>2026-12-13 · 14d ago</sub>
+<sub>2026-12-13 · 15d ago</sub>
 
 > **Highlights**
 > - **Four new model providers.** You can use [TrustedRouter](https://trustedrouter.com), [LLMTR](https://llmtr.com), Morse, and Atlara as model providers. TrustedRouter lists its privacy presets, like `trustedrouter/zdr`, as models, and **Advanced request JSON** can set a privacy floor such as `{"min_privacy": 2}`. Thanks to @jperla, @knowhycodata, @danruif, and @sachinkrgarg for their first contributions! (#261, #274, #285, #298)
@@ -79,31 +90,20 @@
 > * Allow pasting of JSON to configure MCP by @igorfil in https://github.com/pizza-bot-app/pizza-bot/pull/116
 > …
 
-### [v1.1.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.1.0) — Pizza Bot OSS 1.1.0
-<sub>2026-09-19 · 3mo ago</sub>
-
-> **What's Changed**
-> * fix: stop unrelated advisories and a Windows flake from blocking merges by @JoeDo in https://github.com/pizza-bot-app/pizza-bot/pull/78
-> * docs: point container users at building the image by @JoeDo in https://github.com/pizza-bot-app/pizza-bot/pull/79
-> * docs: describe the published image as pullable by @JoeDo in https://github.com/pizza-bot-app/pizza-bot/pull/80
-> * fix: reject unrecognized protocol commands instead of answering 204 by @quinnypig in https://github.com/pizza-bot-app/pizza-bot/pull/84
-> * fix: stop killing the sidecar while it is still starting up by @JoeDo in https://github.com/pizza-bot-app/pizza-bot/pull/86
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [feat(providers): UberLLM is now MartLLM](https://github.com/pizza-bot-app/pizza-bot/commit/d5a24f3a84447cb62fb014c140a38bc8726843d1) | al-global-tech |
-| 2026-12-21 | [Merge pull request #392 from robpalumbowow/feat/hopscotch-provider](https://github.com/pizza-bot-app/pizza-bot/commit/6649b99188949f406f429c5ef8e2662abf93cde3) | JoeDo |
-| 2026-12-21 | [feat(providers): add Hopscotch as a model provider](https://github.com/pizza-bot-app/pizza-bot/commit/1105f24d093700b8e9e6260cb81762b02df415b8) | robpalumbowow |
-| 2026-12-21 | [Merge pull request #374 from kiqicc/fix/mcp-electron-node-mode](https://github.com/pizza-bot-app/pizza-bot/commit/d2c7a43770166a41c4d44478e9a0318cb53c8571) | JoeDo |
-| 2026-12-21 | [fix(desktop): trust the shell's MCP runtime flag on any sidecar runtime](https://github.com/pizza-bot-app/pizza-bot/commit/19062b6e35b43093355715416d77186c8763f159) | JoeDo |
-| 2026-12-21 | [fix(desktop): pass Electron fallback flag for stdio MCP servers](https://github.com/pizza-bot-app/pizza-bot/commit/cf6bde3bca0bb693de99d88c6dc23ed31c2910b3) | kiqicc |
-| 2026-12-21 | [Merge pull request #375 from pcaarvalho/add-scrokroad-provider](https://github.com/pizza-bot-app/pizza-bot/commit/bf90f19d2f37b60f334a734ef5dd34433296ff21) | JoeDo |
-| 2026-12-20 | [feat(providers): add Scrokroad as a model provider](https://github.com/pizza-bot-app/pizza-bot/commit/e5f7b583f71dc434956dc06b2bc504d524593f4a) | pcaarvalho |
-| 2026-12-19 | [Merge pull request #353 from FlowSeven/feat/add-infer-provider](https://github.com/pizza-bot-app/pizza-bot/commit/8d0aaf5895a5c3ba32efbeafbe75ef286e501a30) | JoeDo |
-| 2026-12-19 | [feat(providers): add Infer as a model provider](https://github.com/pizza-bot-app/pizza-bot/commit/7093f62975abbf983be4d288b2993e9651269fdd) | tarunspandit |
+| 2026-12-27 | [Merge pull request #423 from pizza-bot-app/chore/retire-next-branch](https://github.com/pizza-bot-app/pizza-bot/commit/c7dda5634055a4962d541f641c7b65557106620d) | JoeDo-aws |
+| 2026-12-27 | [chore: retire the next branch](https://github.com/pizza-bot-app/pizza-bot/commit/4b1ac4db5278ee8955fa9fbee3b254738918af72) | JoeDo |
+| 2026-12-27 | [Merge pull request #412 from FiendSaws/feat/add-bf16-provider](https://github.com/pizza-bot-app/pizza-bot/commit/da3fe0d7d696265bb8bc7fdf856de23a9a4c80ac) | JoeDo |
+| 2026-12-27 | [Merge branch 'main' into feat/add-bf16-provider](https://github.com/pizza-bot-app/pizza-bot/commit/8223abe89ef7e8c0ce3158edf20944e9bdd860e0) | JoeDo |
+| 2026-12-27 | [Merge pull request #420 from sunsiyuan/add-haryai](https://github.com/pizza-bot-app/pizza-bot/commit/5880be39abe4689611e01cb396a2574a2ec57788) | JoeDo |
+| 2026-12-27 | [Merge branch 'main' into add-haryai](https://github.com/pizza-bot-app/pizza-bot/commit/759485537fdd4805d1c218c0a4e782051bfffce8) | JoeDo |
+| 2026-12-27 | [Merge pull request #419 from sn3hhaa/feat/add-gmicloud-provider](https://github.com/pizza-bot-app/pizza-bot/commit/4e53a9db8ef021285fbfccb8b00a0415ced1ddfe) | JoeDo |
+| 2026-12-27 | [Merge branch 'main' into feat/add-gmicloud-provider](https://github.com/pizza-bot-app/pizza-bot/commit/e3b75a3daa528201762e530e9b115f346f07d2de) | JoeDo |
+| 2026-12-27 | [Merge pull request #422 from pizza-bot-app/release/v2.0.0](https://github.com/pizza-bot-app/pizza-bot/commit/307c4c8d35466141dd7a846acd1d52e1ce2ec7f8) | JoeDo-aws |
+| 2026-12-27 | [fix(web): stack the status bar popovers and keep them on screen](https://github.com/pizza-bot-app/pizza-bot/commit/3413ea1949869c4c47f919187996abf733f3a87f) | JoeDo |
 
 [See all commits ↗](https://github.com/pizza-bot-app/pizza-bot/commits)
 

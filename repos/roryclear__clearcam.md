@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `object-detection` `tinygrad` `selfhosted` `nvr` `rtsp` `yolov9` `cctv` `clip` `ai` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2025-01-04 |
 | 📦 **Latest release** | [0.2.8](https://github.com/roryclear/clearcam/releases/tag/0.2.8) — 2026-08-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 91.2 MB |
+| 💾 **Size** | 91.1 MB |
 | 🌐 **Website** | https://clearcam.org |
 
 ## 📦 Recent releases
@@ -70,16 +70,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [revert](https://github.com/roryclear/clearcam/commit/d03b66ac32042e41a320dcd6301272a41c0aad7f) | roryclear |
+| 2026-12-28 | [clip doesnt need self.embeddings](https://github.com/roryclear/clearcam/commit/da5d9c69f28cdf4556b582fbf223f563138206bc) | roryclear |
+| 2026-12-28 | [init faces](https://github.com/roryclear/clearcam/commit/d3026b5079f6ff018209963aa18bae78d0acf3fa) | roryclear |
+| 2026-12-28 | [tinygrad 0.15.0 (#212)](https://github.com/roryclear/clearcam/commit/7ba62108fd3973a95785e59b2c59880b23056999) | roryclear |
+| 2026-12-27 | [Paddle3 (#211)](https://github.com/roryclear/clearcam/commit/deba70299423265df0d6732afca909e3bd3905bd) | roryclear |
 | 2026-12-23 | [Paddle2 (#209)](https://github.com/roryclear/clearcam/commit/de9cdc014cf4e54fcb1fe8e0067ca07cba165f3a) | roryclear |
 | 2026-12-23 | [Paddle (#208)](https://github.com/roryclear/clearcam/commit/0d1fedd4e754475afe9e50e3b4243d55ca0f66ad) | roryclear |
 | 2026-12-18 | [higher tol in test](https://github.com/roryclear/clearcam/commit/1ce752df9628656fe7a52d8a7899ba080d82152e) | roryclear |
 | 2026-11-30 | [test blaze and ada face too](https://github.com/roryclear/clearcam/commit/f178cafaec7a745755b9cd0fbb25999e27a7b298) | roryclear |
 | 2026-11-30 | [Cleanclip (#206)](https://github.com/roryclear/clearcam/commit/22a058496258e44f1ad732603ccc25f77e3fccf7) | roryclear |
-| 2026-11-29 | [move if](https://github.com/roryclear/clearcam/commit/7bff757814bbb3b7b170eba595dc9f7836f0c595) | roryclear |
-| 2026-11-29 | [fix: write embeddings.pkl atomically in clip_latest_img (#204)](https://github.com/roryclear/clearcam/commit/404867873b0b7bcac1a16ab62db5f42336aa99b7) | mlubbad |
-| 2026-11-29 | [fix test](https://github.com/roryclear/clearcam/commit/0e8f9f4a044266944ebeb30f062ce7eb056a294f) | roryclear |
-| 2026-11-28 | [Face clean (#205)](https://github.com/roryclear/clearcam/commit/200a61952cddae2c613193e6b99f5c860c19d5cb) | roryclear |
-| 2026-11-26 | [Cv2 resize (#203)](https://github.com/roryclear/clearcam/commit/8004677f929d44ee06083ada41e32f6d0e0cfd71) | roryclear |
 
 [See all commits ↗](https://github.com/roryclear/clearcam/commits)
 

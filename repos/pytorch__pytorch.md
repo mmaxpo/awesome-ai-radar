@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 106.4k |
+| ⭐ **Stars** | 106.5k |
 | 🍴 **Forks** | 30.4k |
-| 🐞 **Open issues + PRs** | [19.7k](https://github.com/pytorch/pytorch/issues) |
+| 🐞 **Open issues + PRs** | [19.9k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1761.1 MB |
+| 💾 **Size** | 1763.8 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
 
 ### [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — PyTorch 2.16.0 Release
-<sub>2026-12-17 · 9d ago</sub>
+<sub>2026-12-17 · 10d ago</sub>
 
 > **PyTorch 2.16.0 Release Notes**
 > - [Highlights](#highlights)
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — PyTorch 2.15.0 Release
-<sub>2026-10-28 · 1mo ago</sub>
+<sub>2026-10-28 · 2mo ago</sub>
 
 > **PyTorch 2.15.0 Release Notes**
 > - [Highlights](#highlights)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [[aot_autograd] Don't import Inductor's lowerings in the partitioner (…](https://github.com/pytorch/pytorch/commit/46732ab04d80d52c377974c6cdcfb906fb889a84) | bobrenjc93 |
-| 2026-12-27 | [[dynamo] Compile the expression of a source once (#211239)](https://github.com/pytorch/pytorch/commit/d19a859247051cf4d5d625267f183717b9fab84b) | bobrenjc93 |
-| 2026-12-27 | [[dynamo] Don't import torch.distributed.tensor.experimental in every …](https://github.com/pytorch/pytorch/commit/aac45eb560e5211ad55f00d58bca63fefba031bb) | bobrenjc93 |
-| 2026-12-27 | [[partitioner] Don't search the list of inputs for every node (#211237)](https://github.com/pytorch/pytorch/commit/50ee84d60a045df8272a376b9e5389eddbd06316) | bobrenjc93 |
-| 2026-12-27 | [[dynamo] Don't use a regex to skip the frames of nn.Module (#211236)](https://github.com/pytorch/pytorch/commit/4fa23d9c962bdaed459a81f709e7dc6750b1c032) | bobrenjc93 |
-| 2026-12-27 | [[dynamo] Check once per inlined call if a function allows nested grap…](https://github.com/pytorch/pytorch/commit/537b07d8d33a85f817495d4235e91008c4ecb7f2) | bobrenjc93 |
-| 2026-12-27 | [[symbolic shapes] Don't format skipped guards for a disabled log (#21…](https://github.com/pytorch/pytorch/commit/99bbb47698fbd3a88aa70075a0808153806c3ed3) | bobrenjc93 |
-| 2026-12-27 | [[dynamo] Don't parse source files for a disabled log (#211233)](https://github.com/pytorch/pytorch/commit/6edd71f5dd4960269510f8afa1a5d9889d270ca2) | bobrenjc93 |
-| 2026-12-26 | [[decomp] Preserve memory format in channel_shuffle and register nativ…](https://github.com/pytorch/pytorch/commit/c792f82ce5588d9711eff7a29e785bdeec23976e) | AlienBTw |
-| 2026-12-26 | [[aot_autograd] Don't import Inductor's debug module when debugging is…](https://github.com/pytorch/pytorch/commit/5414c75efea646528a7de8135d506ea3a6960fb6) | bobrenjc93 |
+| 2026-12-28 | [[Testcase Refactoring][FSDP] Gate device-specific tests by capability…](https://github.com/pytorch/pytorch/commit/d304b28900a71299de90591ffdf44257630a9037) | danieldale2026 |
+| 2026-12-28 | [[Testcase Refactoring] Add HardwareClassification to test_state_dict.…](https://github.com/pytorch/pytorch/commit/8155a0e0d68e9e83ea64ac2540a8e9464284b511) | Nicholasyhr |
+| 2026-12-28 | [[Testcase Refactoring] Refactor fusion regions tests with hw_classifi…](https://github.com/pytorch/pytorch/commit/e531378d2a042fc799532e115aa112c4a069e830) | leewayx |
+| 2026-12-28 | [[Test] Decouple unbacked SymInt tests from device selection (#193343)](https://github.com/pytorch/pytorch/commit/8b8543737ee7c652a089bbc9656a5b635015ad9e) | ll-pen |
+| 2026-12-28 | [[Testcase Refactoring][FSDP] Exercise PrivateUse1 test coverage (#191…](https://github.com/pytorch/pytorch/commit/c7c4fbe27fb83ec65749ad1ca8a0ef77f72ee143) | danieldale2026 |
+| 2026-12-28 | [[Testcase Refactoring] Add hardware classification for test_local_ten…](https://github.com/pytorch/pytorch/commit/5bbc02e694ce24c545b5bd0890fe0314de7ec4f5) | kurt739910017 |
+| 2026-12-28 | [[pr-review] Honor sandbox opt-in for the person requesting a review (…](https://github.com/pytorch/pytorch/commit/c1f5e66c405dab9668dbc68a2c67a39ad7e2968f) | huydhn |
+| 2026-12-28 | [[CUDA] Give torch.cuda.graph a default capture stream per device (#21…](https://github.com/pytorch/pytorch/commit/cda404e42133df945d2656018d3b72411449998f) | sujuyu |
+| 2026-12-28 | [[Testcase Refactoring] Migrate test_efficient_conv_bn_eval from copy_…](https://github.com/pytorch/pytorch/commit/a40966056786ca47391b16e7c6d5e33afe025699) | leewayx |
+| 2026-12-28 | [[Test][XPU] Remove XPU skip on test_memcpy_synchronization (torch-xpu…](https://github.com/pytorch/pytorch/commit/0ebfdf9a3218406eb14b9a3523660e4f907d529e) | daisyden |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

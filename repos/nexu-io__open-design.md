@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 113.7k |
+| ⭐ **Stars** | 113.8k |
 | 🍴 **Forks** | 12.7k |
-| 🐞 **Open issues + PRs** | [1.4k](https://github.com/nexu-io/open-design/issues) |
+| 🐞 **Open issues + PRs** | [1.5k](https://github.com/nexu-io/open-design/issues) |
 | 💻 **Languages** | TypeScript 72% · HTML 21% · CSS 4% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-design` `byok` `design-systems` `claude-design` `hermes-agent` `agent-skills` `desktop-app` `figma-alternative` `prototyping` `ui-generator` `claude-code-for-design` `codex-design` `cursor-design` `deepseek-harness` `dsh-plugin` `dsh` `deepseek` `desktop-apps` `local-first` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-04-28 |
 | 📦 **Latest release** | [desktop-next-v1.0.0-beta.4](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.4) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1915.8 MB |
+| 💾 **Size** | 1916.5 MB |
 | 🌐 **Website** | https://open-design.ai |
 
 ## 📦 Recent releases
 
 ### [desktop-next-v1.0.0-beta.4](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.4) — OpenDesign 1.0.0-beta.4 _(pre-release)_
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > **OpenDesign 1.0.0-beta.4**
 > **What’s new**
@@ -47,7 +47,7 @@
 > …
 
 ### [desktop-next-v1.0.0-beta.3](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.3) — OpenDesign 1.0.0-beta.3 _(pre-release)_
-<sub>2026-12-26 · yesterday</sub>
+<sub>2026-12-26 · 2d ago</sub>
 
 > **OpenDesign 1.0.0-beta.3**
 > **What’s new**
@@ -58,7 +58,7 @@
 > …
 
 ### [desktop-next-v1.0.0-beta.2](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.2) — OpenDesign 1.0.0-beta.2 _(pre-release)_
-<sub>2026-12-25 · 2d ago</sub>
+<sub>2026-12-25 · 3d ago</sub>
 
 > New OpenDesign desktop app (beta)
 > - This beta is available for Mac only and requires macOS 13 or later. If your Mac has Apple silicon, download the file with arm64 in its name. If it has an Intel processor, choose the file with x64 in its name. We haven’t tested the Intel version on an Intel Mac yet. Please let us know if you run into any problems.
@@ -69,12 +69,12 @@
 > …
 
 ### [desktop-next-updates](https://github.com/nexu-io/open-design/releases/tag/desktop-next-updates) — Desktop Next Updates _(pre-release)_
-<sub>2026-12-25 · 2d ago</sub>
+<sub>2026-12-25 · 3d ago</sub>
 
 > These files are for automatic updates. To install OpenDesign, download the installer from the separate desktop beta release.
 
 ### [desktop-next-v1.0.0-beta.1](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.1) — OpenDesign 1.0.0-beta.1 _(pre-release)_
-<sub>2026-12-25 · 2d ago</sub>
+<sub>2026-12-25 · 3d ago</sub>
 
 > New OpenDesign desktop app (beta)
 > - This beta is available for Mac only and requires macOS 13 or later. If your Mac has Apple silicon, download the file with arm64 in its name. If it has an Intel processor, choose the file with x64 in its name. We haven’t tested the Intel version on an Intel Mac yet. Please let us know if you run into any problems.
@@ -88,6 +88,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [[INFRA-380] chore: retire feature-test AMR environment profile (#10226)](https://github.com/nexu-io/open-design/commit/84b2d940fc30b01360c2adf65c799c6c674f4d32) | nettee |
+| 2026-12-28 | [[OPEND-9696] feat(telemetry): add standalone Tracert transport alongs…](https://github.com/nexu-io/open-design/commit/4ed5469a4fb6f67bec50d5035e6f9dfda1f567fa) | open-design-crew[bot] |
 | 2026-12-25 | [docs: announce OpenDesign 1.0 in the README (#10178)](https://github.com/nexu-io/open-design/commit/43b970b4769fb848cb8e551e2b03a8d587cf3cfb) | open-design-crew[bot] |
 | 2026-12-24 | [[OPEND-6678] ci: use standard GitHub-hosted runners by default (#10139)](https://github.com/nexu-io/open-design/commit/d135716440d37817a35256debba056e291543eff) | open-design-crew[bot] |
 | 2026-12-24 | [chore(review): add Pullfrog v0.1.201 workflow, REVIEW.md, and CODEOWN…](https://github.com/nexu-io/open-design/commit/9b62052db1238c0566b7087552e494636193cb7a) | heggria |
@@ -96,8 +98,6 @@
 | 2026-12-19 | [[OPEND-7650] docs(readme): link to the Seedance 2.6 offer and update …](https://github.com/nexu-io/open-design/commit/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d) | huihui-crypto |
 | 2026-12-18 | [fix(dsh-runtime): read answer text from the assembled assistant/messa…](https://github.com/nexu-io/open-design/commit/cf58d3857424853f2307c92566c48cdd314c2c12) | 240xu |
 | 2026-12-16 | [chore(web): restore Feishu group community entries (revert #9769) (#9…](https://github.com/nexu-io/open-design/commit/a23b2a34d55db8ffc1159d877993c630c1f55f5f) | joeylee12629-star |
-| 2026-12-13 | [[OPEND-6213] feat: use workspace wallet decisions in Open Design Clou…](https://github.com/nexu-io/open-design/commit/b7b1fc18b5e15c70f8fc50b183a04c4325bcea8b) | open-design-crew[bot] |
-| 2026-12-10 | [[OPEND-3483] fix(daemon): preserve negotiated encoding on cold campai…](https://github.com/nexu-io/open-design/commit/5898d2fe6b4fe3696dac5b813a52a2ddeabbff45) | open-design-crew[bot] |
 
 [See all commits ↗](https://github.com/nexu-io/open-design/commits)
 

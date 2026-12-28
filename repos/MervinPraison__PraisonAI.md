@@ -22,31 +22,31 @@
 |---|---|
 | ⭐ **Stars** | 10.6k |
 | 🍴 **Forks** | 1.8k |
-| 🐞 **Open issues + PRs** | [174](https://github.com/MervinPraison/PraisonAI/issues) |
+| 🐞 **Open issues + PRs** | [152](https://github.com/MervinPraison/PraisonAI/issues) |
 | 💻 **Languages** | Python 76% · TypeScript 16% · Rust 6% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `aiagents` `framework` `ai-agent-framework` `ai-agents` `multi-agent` `multi-agent-system` `multi-agents` `ai-agent-sdk` `ai-agents-sdk` `openclaw` `air-gapped` `llm` `on-premise` `private-ai` `python` `regulated-industries` `self-hosted` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2024-03-19 |
 | 📦 **Latest release** | [v4.12.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.12.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 172.0 MB |
+| 💾 **Size** | 170.2 MB |
 | 🌐 **Website** | https://praison.ai |
 
 ## 📦 Recent releases
 
 ### [v4.12.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.12.0) — PraisonAI v4.12.0
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 2d ago</sub>
 
 > Release v4.12.0
 
 ### [v4.11.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.11.0) — PraisonAI v4.11.0
-<sub>2026-12-25 · yesterday</sub>
+<sub>2026-12-25 · 3d ago</sub>
 
 > Release v4.11.0
 
 ### [v4.10.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.10.0) — PraisonAI v4.10.0
-<sub>2026-12-25 · 2d ago</sub>
+<sub>2026-12-25 · 3d ago</sub>
 
 > Release v4.10.0
 > Upgrade with `pip install -U praisonai`. Packages: praisonai 4.10.0, praisonaiagents 1.10.0, and 0.3.13 of the seven smaller packages.
@@ -57,12 +57,12 @@
 > …
 
 ### [v4.9.12](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.12) — PraisonAI v4.9.12
-<sub>2026-12-21 · 5d ago</sub>
+<sub>2026-12-21 · 6d ago</sub>
 
 > Release v4.9.12
 
 ### [v4.9.11](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.11) — PraisonAI v4.9.11
-<sub>2026-12-21 · 5d ago</sub>
+<sub>2026-12-21 · 6d ago</sub>
 
 > Release v4.9.11
 
@@ -70,16 +70,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [fix(yaml): one tool that cannot load no longer stops the whole agents…](https://github.com/MervinPraison/PraisonAI/commit/382ca41765894debf479869ab1deb88e1cb964b2) | Leebana |
-| 2026-12-26 | [docs: auto-update documentation parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/a6b963e357f50c94a1cb35f2c6558840e369cfd5) | MervinPraison |
-| 2026-12-26 | [fix(ui): a failed model call ends an AG-UI run with RUN_ERROR (#8597)](https://github.com/MervinPraison/PraisonAI/commit/c904f51f54f6fe9071902f35e19acdd9262ebb89) | Leebana |
-| 2026-12-26 | [fix(cli): show why a command stopped, and exit with 1 (#8596)](https://github.com/MervinPraison/PraisonAI/commit/7f62e2c47c75103116d5540c940ebadceaef9e83) | Leebana |
-| 2026-12-26 | [ci(claude): review pull requests from forks on a timer (#8584)](https://github.com/MervinPraison/PraisonAI/commit/1dc930b06367c86ed5bfd9130c529315239e7ee4) | Leebana |
-| 2026-12-26 | [docs: auto-update feature parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/72f6a094f3aff9a86c3bea9c4d71a2820c949181) | MervinPraison |
-| 2026-12-26 | [feat(yaml): list the command settings that a cli_backend in an agents…](https://github.com/MervinPraison/PraisonAI/commit/52ed7ad8f4ca45d7f25e8bcaa33b8fbb2b2bc437) | Leebana |
-| 2026-12-26 | [feat(agents): send a handoff child's approval request to the parent's…](https://github.com/MervinPraison/PraisonAI/commit/da255143787d13519185b714e9392fca4a3a652c) | Leebana |
-| 2026-12-26 | [docs: auto-update documentation parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/2a1fed08362aa679593a1bf64a46a85cd2675f6b) | MervinPraison |
-| 2026-12-26 | [fix(tools): one missing optional package no longer hides the other to…](https://github.com/MervinPraison/PraisonAI/commit/c921cd5f55a0bbf97f8290e94cc64f526f99d27c) | Leebana |
+| 2026-12-28 | [test(agents): isolate built-in web search alias registry (#8675)](https://github.com/MervinPraison/PraisonAI/commit/8cb5d74dd16c495f4f0c7bb777b7c2ad650deea9) | MervinPraison |
+| 2026-12-28 | [fix(cli): --auto and --init write the agents file with the --model gi…](https://github.com/MervinPraison/PraisonAI/commit/74a92ffd748d328693587892f8f3195b8a8c3fd9) | pgqihere |
+| 2026-12-28 | [fix(memory): search_entity misses entities behind other long-term row…](https://github.com/MervinPraison/PraisonAI/commit/be7f693853e3e106471fc19e3392780dd9c526e6) | kstanghere |
+| 2026-12-28 | [fix(llm): enable fallback_models on 429 rate limits and unavailable m…](https://github.com/MervinPraison/PraisonAI/commit/b1cfb668c95b93a7e55d68a50d3204a48c5b67c8) | codingcode1101 |
+| 2026-12-28 | [fix(llm): guard empty choices in non-streaming get_response and get_r…](https://github.com/MervinPraison/PraisonAI/commit/92a1ed0a087b3f3b2f616507d066a79c0b2232d3) | pcbeingused33 |
+| 2026-12-28 | [test(agents): make research status error fixtures transport-independe…](https://github.com/MervinPraison/PraisonAI/commit/83ed486939597dd14adce57d5c80883a4f1cb2c0) | MervinPraison |
+| 2026-12-28 | [fix(deploy): stop on a mistake in the deploy section of the file (#8606)](https://github.com/MervinPraison/PraisonAI/commit/c07b666309d9cd5b2cc32ac79fb341d57be905e7) | Leebana |
+| 2026-12-28 | [fix(rag): fall back to source when retrieval path fields are null (#8…](https://github.com/MervinPraison/PraisonAI/commit/875934984c91fed6f8f7ea512338bf1743abd871) | no-name-touse |
+| 2026-12-28 | [fix(tools): analyze_code, format_code, lint_code and disassemble_code…](https://github.com/MervinPraison/PraisonAI/commit/01efc0617b2621e7bb774efb764b5eb4d70ca6d2) | Leebana |
+| 2026-12-28 | [fix(agents): apply execution limits and reflection settings to AutoAg…](https://github.com/MervinPraison/PraisonAI/commit/a70ef5d762512790c2634234a951756f6ffee83a) | DX39062 |
 
 [See all commits ↗](https://github.com/MervinPraison/PraisonAI/commits)
 
