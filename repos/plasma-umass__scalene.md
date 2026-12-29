@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.6k |
-| 🍴 **Forks** | 463 |
-| 🐞 **Open issues + PRs** | [157](https://github.com/plasma-umass/scalene/issues) |
+| 🍴 **Forks** | 464 |
+| 🐞 **Open issues + PRs** | [158](https://github.com/plasma-umass/scalene/issues) |
 | 💻 **Languages** | Python 62% · JavaScript 15% · C++ 9% · TypeScript 7% · Lean 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `profiling` `performance-analysis` `cpu-profiling` `profiler` `python-profilers` `gpu-programming` `scalene` `profiles-memory` `performance-cpu` `cpu` `memory-allocation` `gpu` `memory-consumption` |
-| 🕒 **Last activity** | 2026-12-25 (3d ago) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2019-12-17 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/plasma-umass/scalene/releases/tag/v2.4.0) — 2026-10-23 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 19.7 MB |
+| 💾 **Size** | 19.8 MB |
 
 ## 📦 Recent releases
 
@@ -89,6 +89,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [Fix CI: numpy 2.6 breaks TensorFlow; don't lose CPU timer signals (#1…](https://github.com/plasma-umass/scalene/commit/1954b2ab05e7e263ad7c23b254a17df03e7bdfa9) | emeryberger |
 | 2026-12-25 | [Die from SIGTERM instead of exiting with status 143 (#1191)](https://github.com/plasma-umass/scalene/commit/941f4cc0e1e67211852da15a4ab5c69e2c0488b7) | emeryberger |
 | 2026-12-25 | [Accept what the original functions accept in eval, compile, join and …](https://github.com/plasma-umass/scalene/commit/de5280f16aab188c0315be75d69562954978e581) | Bembaby |
 | 2026-12-24 | [Exit with the profiled program's status for sys.exit() and messages (…](https://github.com/plasma-umass/scalene/commit/be6f15ccf93c1f01bf75e8cc63704b1de37884a1) | Bembaby |
@@ -98,7 +99,6 @@
 | 2026-12-21 | [Start library profilers only for programs that use them; cut torch pr…](https://github.com/plasma-umass/scalene/commit/40d00e9ab171ba05a3c0a5b02fe5e452a96a4630) | emeryberger |
 | 2026-12-20 | [Keep GPU sample weights local to each function summary (#1172)](https://github.com/plasma-umass/scalene/commit/406d1ba8d7f1bad0c7f5249c2210e23876059462) | Chorispora |
 | 2026-12-19 | [Merge per-line CPU and core utilization across workers (#1176)](https://github.com/plasma-umass/scalene/commit/cf674b0490533c3389247d8399dad36f7f397b80) | Bembaby |
-| 2026-12-19 | [GUI: round elapsed time once so carries reach minutes and hours (#1175)](https://github.com/plasma-umass/scalene/commit/985fc8289cf0ec46d674d530a16de3ecdaadbaa0) | emeryberger |
 
 [See all commits ↗](https://github.com/plasma-umass/scalene/commits)
 

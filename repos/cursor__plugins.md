@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 28.3k |
-| 🍴 **Forks** | 3.1k |
-| 🐞 **Open issues + PRs** | [817](https://github.com/cursor/plugins/issues) |
+| ⭐ **Stars** | 29.3k |
+| 🍴 **Forks** | 3.2k |
+| 🐞 **Open issues + PRs** | [819](https://github.com/cursor/plugins/issues) |
 | 💻 **Languages** | TypeScript 85% · Lean 4% · JavaScript 4% · Mermaid 2% · TLA 2% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 30.2 MB |
+| 💾 **Size** | 30.6 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [Merge pull request #1614 from cursor/feat/dec29-consolidated-plugins](https://github.com/cursor/plugins/commit/21a2ea88a5d73022a8f8079f6a710399e343113b) | sahasravellanki1 |
+| 2026-12-29 | [feat(third_party): add 6 hosted MCP plugins and update 8 listings](https://github.com/cursor/plugins/commit/65b8e2bd95884531bedd7ed473600057d2503760) | sahasravellanki1 |
+| 2026-12-29 | [Merge pull request #1613 from cursor/feat/add-4-hosted-mcp-plugins-dec29](https://github.com/cursor/plugins/commit/572c11662fb2a377c3704d21a73bd0ab1034459f) | sahasravellanki1 |
+| 2026-12-29 | [feat(third_party): add 23 hosted MCP plugins](https://github.com/cursor/plugins/commit/11950a50c02bbdd8caa15475b4542cb658b6edb0) | sahasravellanki1 |
+| 2026-12-28 | [Merge pull request #1611 from cursor/engine-light-logo](https://github.com/cursor/plugins/commit/515153c48278e228906827ef27ff4b20584603b8) | sahasravellanki1 |
+| 2026-12-28 | [Merge pull request #1609 from cursor/feat/consolidate-unmerged-hosted…](https://github.com/cursor/plugins/commit/5c659ccae591a23dd459999925ac3d5c4fe89ef5) | sahasravellanki1 |
+| 2026-12-28 | [Add 4 hosted MCP plugins and update Engine logo](https://github.com/cursor/plugins/commit/c849c7f8342faa601c790aedae380291d4be2da8) | sahasravellanki1 |
+| 2026-12-27 | [chore(third_party): update engine logo to light-mode icon](https://github.com/cursor/plugins/commit/4d97835e7cc37fa7811beb3a4962fd6513aa365b) | sahasravellanki1 |
+| 2026-12-27 | [Add 79 hosted MCP plugins](https://github.com/cursor/plugins/commit/21f6d6e2486a4c3107282a74beed07ef52ada42a) | sahasravellanki1 |
 | 2026-12-24 | [Merge pull request #1603 from cursor/feat/add-hosted-mcp-plugins-dec2…](https://github.com/cursor/plugins/commit/3f7f415a493a0d5d42c8a178469f0146e8e7f6a1) | sahasravellanki1 |
-| 2026-12-24 | [feat(third_party): add 38 hosted MCP plugins](https://github.com/cursor/plugins/commit/f33398dca0dfe9c2fec599a137c3cf8aa347477a) | sahasravellanki1 |
-| 2026-12-24 | [Merge pull request #1599 from cursor/djiang/add-concur-plugin](https://github.com/cursor/plugins/commit/b4dd22336193349fc85f21956cda8abb8e7ae0cb) | djiang-jq |
-| 2026-12-24 | [Merge pull request #1600 from cursor/feat/add-freee-plugin](https://github.com/cursor/plugins/commit/ac52f05bf9c7b9f52c27d0955ce3b79f4ca5cd97) | sahasravellanki1 |
-| 2026-12-24 | [Add SAP Concur plugin](https://github.com/cursor/plugins/commit/bd06da12979ae68358053a10aada836c67ed6e4f) | djiang-jq |
-| 2026-12-23 | [feat(third_party): add freee plugin](https://github.com/cursor/plugins/commit/40d0229547610d3e784be5ad9525f36eaefe6b12) | sahasravellanki1 |
-| 2026-12-23 | [Merge pull request #1598 from cursor/feat/add-marketplace-plugins-con…](https://github.com/cursor/plugins/commit/200f83121db39557df1aaed3bd11738d6b4f2eff) | sahasravellanki1 |
-| 2026-12-23 | [feat(third_party): add 46 hosted MCP plugins](https://github.com/cursor/plugins/commit/5724227c6ad98a822fd3f7a610b043e8e68bf5c7) | sahasravellanki1 |
-| 2026-12-22 | [Merge pull request #1594 from cursor/remove-duplicate-wonder-plugin](https://github.com/cursor/plugins/commit/48669ee2546d78385e7ef9373fa389050f03b910) | sahasravellanki1 |
-| 2026-12-22 | [remove(third_party): remove duplicate wonder plugin](https://github.com/cursor/plugins/commit/92c191725fcc326a9845b257fc982e4a676c3e8a) | sahasravellanki1 |
 
 [See all commits ↗](https://github.com/cursor/plugins/commits)
 

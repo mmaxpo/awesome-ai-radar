@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 92.2k |
+| ⭐ **Stars** | 92.3k |
 | 🍴 **Forks** | 57.2k |
 | 🐞 **Open issues + PRs** | [3.2k](https://github.com/opencv/opencv/issues) |
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `opencv` `c-plus-plus` `computer-vision` `deep-learning` `image-processing` |
-| 🕒 **Last activity** | 2026-12-26 (yesterday) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2012-07-19 |
 | 📦 **Latest release** | [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — 2026-11-06 |
 | 🌿 **Default branch** | `5.x` |
@@ -73,6 +73,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [Merge pull request #31985 from asmorkalov/as/py_warning_fix](https://github.com/opencv/opencv/commit/f7b7576188f56055e9f9fcf06c5a0b26eb8456ec) | asmorkalov |
+| 2026-12-29 | [Merge pull request #31765 from Prasadayus/fix_qrcode_curved_oob_5x](https://github.com/opencv/opencv/commit/3870bc91fde4f34e7c8030785e334d7df0dab153) | abhishek-gola |
+| 2026-12-26 | [Fix pylint warning in samples.](https://github.com/opencv/opencv/commit/bb9af073fdfa3109688e696277c72a754ad4da81) | asmorkalov |
 | 2026-12-25 | [Merge pull request #31958 from aykumar21/py-convexity-defects-tutorial](https://github.com/opencv/opencv/commit/16f4c7aef1524cb38dd9cfea8b82167116d648d0) | asmorkalov |
 | 2026-12-25 | [Merge pull request #31962 from aykumar21/js-restore-gftt-binding](https://github.com/opencv/opencv/commit/e2fe5ec485df7c1ac8c3d50cd3ee2cf0e27d2818) | asmorkalov |
 | 2026-12-25 | [Merge pull request #31503 from atinfinity/dnn-ort-coreml-ep](https://github.com/opencv/opencv/commit/6497510a4566fd1a4493c51d57fed3295e418ed9) | asmorkalov |
@@ -80,9 +83,6 @@
 | 2026-12-25 | [doc(python): fix convexity defects tutorial for 5.x output shape](https://github.com/opencv/opencv/commit/26992c4b9c931d4226941f65c1b27b78b86048f2) | aykumar21 |
 | 2026-12-24 | [Merge pull request #31930 from karankulshrestha/fix/numpy-2-compatibi…](https://github.com/opencv/opencv/commit/3b97711e5f3006badbf7a6bd03fc7fc9f192571b) | asmorkalov |
 | 2026-12-24 | [Merge pull request #31908 from aykumar21/claude/zealous-cerf-sr1a61](https://github.com/opencv/opencv/commit/622589af19fb89562b82986d5f89b987093f8c4e) | aykumar21 |
-| 2026-12-24 | [Merge pull request #31925 from Manjarly/fix-dnn-person-reid-crop](https://github.com/opencv/opencv/commit/746314fbf98cae2d187462b096466e3eadd649b2) | asmorkalov |
-| 2026-12-23 | [samples, doc: replace NumPy aliases removed in NumPy 2.0](https://github.com/opencv/opencv/commit/79211e43ad4d3faba2b7338ed19cda6fc035273e) | karankulshrestha |
-| 2026-12-23 | [samples(dnn): clip out-of-bounds crops and handle empty detections in…](https://github.com/opencv/opencv/commit/297e954d115c11bf91e5f4f17f7359b34dc7114a) | Manjarly |
 
 [See all commits ↗](https://github.com/opencv/opencv/commits)
 

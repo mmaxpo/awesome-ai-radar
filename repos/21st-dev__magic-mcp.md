@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.3k |
-| 🍴 **Forks** | 639 |
-| 🐞 **Open issues + PRs** | [15](https://github.com/21st-dev/magic-mcp/issues) |
+| 🍴 **Forks** | 643 |
+| 🐞 **Open issues + PRs** | [16](https://github.com/21st-dev/magic-mcp/issues) |
 | 💻 **Languages** | TypeScript 96% · Dockerfile 4% |
 | 📜 **License** | ISC |
 | 🏷 **Topics** | `21st` `claude` `cursor` `mcp` `model-context-protocol` `react` `tailwindcss` `ui-components` `ai-agents` `codex` `cursor-plugin` `design` `shadcn-ui` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-28 (yesterday) |
 | 📅 **Created** | 2025-02-19 |
 | 📦 **Latest release** | [v0.2.3](https://github.com/21st-dev/magic-mcp/releases/tag/v0.2.3) — 2026-09-09 |
 | 🌿 **Default branch** | `main` |

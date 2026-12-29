@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 2.8k |
 | 🍴 **Forks** | 323 |
-| 🐞 **Open issues + PRs** | [50](https://github.com/yctimlin/mcp_excalidraw/issues) |
-| 💻 **Languages** | TypeScript 70% · JavaScript 29% |
+| 🐞 **Open issues + PRs** | [45](https://github.com/yctimlin/mcp_excalidraw/issues) |
+| 💻 **Languages** | TypeScript 69% · JavaScript 30% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-23 (5d ago) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2025-03-16 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.2.0) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |
@@ -83,6 +83,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [fix: preserve the free endpoint of partially bound arrows (#165) (#170)](https://github.com/yctimlin/mcp_excalidraw/commit/83b7989cbe623c7148531da6fe027b33978029f5) | yctimlin |
+| 2026-12-28 | [fix: give unbound arrows and lines points from their width and height…](https://github.com/yctimlin/mcp_excalidraw/commit/62ced4fb2b59520284f2fd7dfca3c8697a0c62ed) | mvanhorn |
+| 2026-12-28 | [fix: reclaim a stale canvas lock that names the server's own PID (#162)](https://github.com/yctimlin/mcp_excalidraw/commit/4b1e8a340dbcdf2e2ff8948b306e60db6bdd3831) | RamiNoodle733 |
 | 2026-12-23 | [Compact canvas toolbar with SVG icons and keyboard shortcuts (#156)](https://github.com/yctimlin/mcp_excalidraw/commit/891b02d3425c4bda09b70dcc1232da5eb06b5180) | codewarnab |
 | 2026-12-23 | [fix: cap Obsidian lz-string decompression at 10 MiB (#159)](https://github.com/yctimlin/mcp_excalidraw/commit/bc1c656fe777afc0cdea770c069f2d20f6c67e9b) | adembilge |
 | 2026-11-28 | [fix: keep waypoints on bound arrows (#153)](https://github.com/yctimlin/mcp_excalidraw/commit/4104b33b0c8b97d7a30fafa88b378fe47616969b) | ldele |
@@ -90,9 +93,6 @@
 | 2026-11-10 | [feat: expose current canvas selection via MCP get_selection and CLI (…](https://github.com/yctimlin/mcp_excalidraw/commit/678b5cac0edd8a9c061580db77a5f793d5c1be97) | Totopo27 |
 | 2026-10-30 | [fix(mcp): resolve symlinks and restrict file types for MCP file tools…](https://github.com/yctimlin/mcp_excalidraw/commit/66b768b47914987bb77a49e1fd1922e7f6deb0fe) | yctimlin |
 | 2026-10-30 | [docs: clarify MCP transport and remote canvas setup (#144)](https://github.com/yctimlin/mcp_excalidraw/commit/a0d01f294e5969a6c347dbaed45f80f2533ee14a) | IndelibleVivi |
-| 2026-10-30 | [fix: keep dark theme after copy link, copy as SVG and wrap in frame (…](https://github.com/yctimlin/mcp_excalidraw/commit/ce5c6bbaa3e59bc769f4a9764e65fea3a7d25a83) | tomerSP |
-| 2026-10-30 | [fix: resolve ?element= links after the server scene loads (#141)](https://github.com/yctimlin/mcp_excalidraw/commit/f4c4196ef711192b3688efdba74e5d5f106e7462) | tomerSP |
-| 2026-10-30 | [fix: stop idle autosync loop after a single click (#142)](https://github.com/yctimlin/mcp_excalidraw/commit/d5a24a14153f04adc55d118d43f55f5a27e6ecdc) | tomerSP |
 
 [See all commits ↗](https://github.com/yctimlin/mcp_excalidraw/commits)
 

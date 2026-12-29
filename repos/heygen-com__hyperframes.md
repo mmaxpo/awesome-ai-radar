@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 115.4k |
-| 🍴 **Forks** | 11.1k |
-| 🐞 **Open issues + PRs** | [303](https://github.com/heygen-com/hyperframes/issues) |
+| ⭐ **Stars** | 116.1k |
+| 🍴 **Forks** | 11.2k |
+| 🐞 **Open issues + PRs** | [311](https://github.com/heygen-com/hyperframes/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `animation` `ffmpeg` `gsap` `html` `mcp` `puppeteer` `rendering` `typescript` `ai-agents` `claude-code` `html-to-video` `motion-graphics` `video-editor` `agent-skills` `ai-video` `ai-video-editor` `remotion-alternative` `video-editing` `video-generation` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-03-10 |
-| 📦 **Latest release** | [v0.10.80](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.80) — 2026-12-28 |
+| 📦 **Latest release** | [v0.10.81](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.81) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 592.1 MB |
+| 💾 **Size** | 594.0 MB |
 | 🌐 **Website** | https://hyperframes.studio |
 
 ## 📦 Recent releases
 
+### [v0.10.81](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.81)
+<sub>2026-12-29 · today</sub>
+
+> **HyperFrames v0.10.81**
+> Released on 2026-12-29.
+> Studio keeps newly added pictures when you type in Code. PNG and HLS exports now keep files whose names fall outside the export’s naming patterns.
+> **Studio**
+> - If you add a picture with Code open, your next keystroke no longer removes it. Retrying a failed save keeps the picture too. ([41622fbc24](https://github.com/heygen-com/hyperframes/commit/41622fbc241384e547c81f9386d8616115a32138), [#11057](https://github.com/heygen-com/hyperframes/pull/11057))
+> - When you reopen a project after an interrupted Undo, Studio keeps any newer file saved under the same name. ([11a0859323](https://github.com/heygen-com/hyperframes/commit/11a0859323e875622f03af2b214cf1be46cd0fe4), [#11156](https://github.com/heygen-com/hyperframes/pull/11156))
+> …
+
 ### [v0.10.80](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.80)
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > **HyperFrames v0.10.80**
 > Released on 2026-12-28.
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.10.79](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.79)
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > **HyperFrames v0.10.79**
 > Released on 2026-12-27.
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.10.78](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.78)
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-27 · 2d ago</sub>
 
 > **HyperFrames v0.10.78**
 > Released on 2026-12-27.
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.10.77](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.77)
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-27 · 2d ago</sub>
 
 > **HyperFrames v0.10.77**
 > Released on 2026-12-27.
@@ -79,31 +90,20 @@
 > - **Editing:** When an image is added to a file that is open in the Code editor, typing there next can remove the image again. A fix is under review ([#11057](https://github.com/heygen-com/hyperframes/pull/11057)).
 > …
 
-### [v0.10.76](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.76)
-<sub>2026-12-27 · yesterday</sub>
-
-> **HyperFrames v0.10.76**
-> Released on 2026-12-27.
-> Text you type in Studio's preview is no longer cut off when a file of the project changes outside, long exports are not stopped while they still make progress, and a video's own background color, shadow and outline are in the export. Many fixes in this release come from the community.
-> **Known issue**
-> - **Check:** On projects with many or large videos, `hyperframes check` can stop with "Attempted to use detached Frame", mostly when the machine is short of memory. It was reported for 0.10.61 to 0.10.75, and this release does not fix it yet. A fix is planned for the next release ([#11052](https://github.com/heygen-com/hyperframes/issues/11052)).
-> **Changes you may notice**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [fix(fonts): reject error pages before embedding downloaded fonts (#11…](https://github.com/heygen-com/hyperframes/commit/15f14933108dae49dc7bb3985a9189cd938aee26) | miguel-heygen |
-| 2026-12-28 | [fix(ci): fail the flake check when Vitest cannot list changed tests (…](https://github.com/heygen-com/hyperframes/commit/9dffd39ebec373fdae072a4d35d2d2e0f387ead7) | miguel-heygen |
-| 2026-12-28 | [test(studio-server): keep Undo for edits that leave file times unchan…](https://github.com/heygen-com/hyperframes/commit/bc34fac80cbb10a0ba00eadd008220af6259781e) | miguel-heygen |
-| 2026-12-28 | [test(parsers): check all 213 registry blocks for missing content (#11…](https://github.com/heygen-com/hyperframes/commit/b5a0958a6f5a6fff0594f58a119b04ed3ff1d0e2) | miguel-heygen |
-| 2026-12-28 | [test(cli): keep capture, share and render tests independent of run or…](https://github.com/heygen-com/hyperframes/commit/9dad161125faf32e480022137375187ed2bfad42) | miguel-heygen |
-| 2026-12-28 | [test(cli): shorten the drawn label clip on slow Windows runners (#11115)](https://github.com/heygen-com/hyperframes/commit/408b524f927909a41027c9098afecc178d7b081d) | miguel-heygen |
-| 2026-12-28 | [perf(lint): check large pages faster by sharing the parsed root (#11177)](https://github.com/heygen-com/hyperframes/commit/ece19e31e454f217e14bdaf92db9787de39317f3) | miguel-heygen |
-| 2026-12-28 | [fix(cli): keep loaded styles in saved pages when a stylesheet downloa…](https://github.com/heygen-com/hyperframes/commit/152b2a024385f3eef92753f09e2b398dd3bb9ce8) | miguel-heygen |
-| 2026-12-28 | [fix(media-use): keep generated files and show their path when import …](https://github.com/heygen-com/hyperframes/commit/a8be74670aaf56964653259d788e91106fa58f8a) | miguel-heygen |
-| 2026-12-28 | [fix(studio): keep volume points when stretching a full lane (#11180)](https://github.com/heygen-com/hyperframes/commit/04ca710dd333e2767d151a506c5d306e30af835e) | miguel-heygen |
+| 2026-12-29 | [fix(lint): report a seek handler that waits on a timer (#11213)](https://github.com/heygen-com/hyperframes/commit/805304e79d619f880949bf9d41e0eb5991dd93bf) | jrusso1020 |
+| 2026-12-29 | [test: keep one check for each repeated playback and rendering behavio…](https://github.com/heygen-com/hyperframes/commit/abdb1bdd463b6adc50e216b523f157af82c2b7a3) | miguel-heygen |
+| 2026-12-29 | [fix(core): keep styles after titles with quotes, backslashes or line …](https://github.com/heygen-com/hyperframes/commit/6999dde72142f1ff7aacc467278e11c2749abfd6) | miguel-heygen |
+| 2026-12-29 | [perf(studio-server): save layer reorders without reparsing every sibl…](https://github.com/heygen-com/hyperframes/commit/2422a05c4b247b6b9ae6c17e6a32a1fd411a094a) | miguel-heygen |
+| 2026-12-29 | [test: remove duplicate checks and reuse render fixtures (#11179)](https://github.com/heygen-com/hyperframes/commit/b503ec1da2a786c3a853b171f5b6b542101913e5) | miguel-heygen |
+| 2026-12-29 | [chore(producer): remove unused transcripts from two examples (#11195)](https://github.com/heygen-com/hyperframes/commit/ffe5b0575bdb924da8acb0cea7967397909d2119) | miguel-heygen |
+| 2026-12-29 | [test(parsers): check each animation snapshot once (#11194)](https://github.com/heygen-com/hyperframes/commit/c2eddc2deaba5d5592096d518c4ef1546d558664) | miguel-heygen |
+| 2026-12-29 | [chore: release v0.10.81 (#11196)](https://github.com/heygen-com/hyperframes/commit/c2ec3b856c6d822a892b0734c713e5dbca4a4605) | miguel-heygen |
+| 2026-12-28 | [fix(studio): keep newly saved assets when typing in Code (#11057)](https://github.com/heygen-com/hyperframes/commit/41622fbc241384e547c81f9386d8616115a32138) | miguel-heygen |
+| 2026-12-28 | [docs(changelog): weekly digest 2026-12-21–2026-12-28 (#11192)](https://github.com/heygen-com/hyperframes/commit/f02db1338e9a4c9ead4dd6132cd2658b6555841c) | jrusso1020 |
 
 [See all commits ↗](https://github.com/heygen-com/hyperframes/commits)
 

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 4.9k |
 | 🍴 **Forks** | 279 |
-| 🐞 **Open issues + PRs** | [552](https://github.com/restatedev/restate/issues) |
+| 🐞 **Open issues + PRs** | [557](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.2](https://github.com/restatedev/restate/releases/tag/v1.8.2) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 123.6 MB |
+| 💾 **Size** | 123.8 MB |
 | 🌐 **Website** | https://docs.restate.dev |
 
 ## 📦 Recent releases
 
 ### [v1.8.2](https://github.com/restatedev/restate/releases/tag/v1.8.2)
-<sub>2026-12-17 · 11d ago</sub>
+<sub>2026-12-17 · 12d ago</sub>
 
 > **Restate v1.8.2**
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.2-rc.3](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.3) _(pre-release)_
-<sub>2026-12-15 · 12d ago</sub>
+<sub>2026-12-15 · 13d ago</sub>
 
 > **Restate v1.8.2-rc.3**
 > **Install**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.8.2-rc.2](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.2) _(pre-release)_
-<sub>2026-12-08 · 19d ago</sub>
+<sub>2026-12-08 · 20d ago</sub>
 
 > **Restate v1.8.2-rc.2**
 > **Install**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.8.2-rc.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.1) _(pre-release)_
-<sub>2026-12-07 · 20d ago</sub>
+<sub>2026-12-07 · 21d ago</sub>
 
 > **Restate v1.8.2-rc.1**
 > **Install**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.8.2-preview.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-preview.1) _(pre-release)_
-<sub>2026-12-02 · 25d ago</sub>
+<sub>2026-12-02 · 26d ago</sub>
 
 > **Restate v1.8.2-preview.1**
 > **Install**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [[Query] Show the affinity deployment in the vqueue tables (#6390)](https://github.com/restatedev/restate/commit/61e187a234785d0b1b31b8a02b69dbdf7908baae) | muhamadazmy |
+| 2026-12-28 | [[UI] Updating Restate UI to v1.1.21 published at https://github.com/r…](https://github.com/restatedev/restate/commit/8eb0bd2dd920b9acf27a7318426a53a655bea09b) | restatedev-web-ui[bot] |
 | 2026-12-28 | [[PartitionStore] Count deployment affinity in sys_deployment_stats (#…](https://github.com/restatedev/restate/commit/53d6c773387313a17cba6ad950f1e661c48a603f) | muhamadazmy |
 | 2026-12-28 | [[VQueues] Record the deployment affinity on vqueue entries (#6383)](https://github.com/restatedev/restate/commit/823dbf5a31001d303c26686d8b96976de967c4f5) | muhamadazmy |
 | 2026-12-28 | [[CLI] Count deployment affinity when checking for drained deployments…](https://github.com/restatedev/restate/commit/bcb837c07aef1cc66bd174d922b850318c086914) | muhamadazmy |
@@ -102,8 +104,6 @@
 | 2026-12-23 | [[UI] Updating Restate UI to v1.1.20 published at https://github.com/r…](https://github.com/restatedev/restate/commit/bd477e3d5af76a21952463a8c006d805345c386e) | restatedev-web-ui[bot] |
 | 2026-12-23 | [[Invoker] Count suspended invocation attempts by reason (#6353)](https://github.com/restatedev/restate/commit/aa59e35a90198c59f83db3c240173e6525354624) | rielas |
 | 2026-12-21 | [[invoker] Resolve affinity calls against the caller's deployment (#6371)](https://github.com/restatedev/restate/commit/c9ec13e60ed1227e1925d81d838c928e8fdebd47) | muhamadazmy |
-| 2026-12-21 | [[UI] Updating Restate UI to v1.1.19 published at https://github.com/r…](https://github.com/restatedev/restate/commit/1a1ebc0a25e74a8cda14e55ffc89bcf8e00b5bef) | restatedev-web-ui[bot] |
-| 2026-12-21 | [Deployment version ids: --no-latest, x-restate-deployment-version, pr…](https://github.com/restatedev/restate/commit/80867935b9e93e7c8771a70db856f3d05a43af1e) | slinkydeveloper |
 
 [See all commits ↗](https://github.com/restatedev/restate/commits)
 

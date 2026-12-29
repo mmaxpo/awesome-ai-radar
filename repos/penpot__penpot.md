@@ -22,18 +22,43 @@
 |---|---|
 | ⭐ **Stars** | 63.9k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [910](https://github.com/penpot/penpot/issues) |
+| 🐞 **Open issues + PRs** | [924](https://github.com/penpot/penpot/issues) |
 | 💻 **Languages** | Clojure 81% · Rust 5% · TypeScript 5% · JavaScript 4% · SCSS 2% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2015-12-29 |
-| 📦 **Latest release** | [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0) — 2026-12-09 |
+| 📦 **Latest release** | [2.19.6](https://github.com/penpot/penpot/releases/tag/2.19.6) — 2026-12-29 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 449.5 MB |
+| 💾 **Size** | 452.3 MB |
 | 🌐 **Website** | https://penpot.app |
 
 ## 📦 Recent releases
+
+### [2.19.6](https://github.com/penpot/penpot/releases/tag/2.19.6)
+<sub>2026-12-29 · today</sub>
+
+> **:lock: Security fixes**
+> - Fix SQL injection through map keys in the legacy (v1) .penpot importer gives any user full database access (https://github.com/penpot/penpot/security/advisories/GHSA-hj6w-xhw9-4j85) (PR: [#14067](https://github.com/penpot/penpot/pull/14067))
+> - Fix credentials set by someone who never proved the address survive the owner's own registration: the owner's verification mail activates the earlier registrant's profile with the earlier registrant's password or provider identity (https://github.com/penpot/penpot/security/advisories/GHSA-rm42-fgjx-722p) (PR: [#14070](https://github.com/penpot/penpot/pull/14070))
+
+### [2.20.2](https://github.com/penpot/penpot/releases/tag/2.20.2)
+<sub>2026-12-29 · today</sub>
+
+> **:lock: Security fixes**
+> - Fix SQL injection through map keys in the legacy (v1) .penpot importer gives any user full database access (https://github.com/penpot/penpot/security/advisories/GHSA-hj6w-xhw9-4j85) (PR: [#14067](https://github.com/penpot/penpot/pull/14067))
+> - Fix credentials set by someone who never proved the address survive the owner's own registration: the owner's verification mail activates the earlier registrant's profile with the earlier registrant's password or provider identity (https://github.com/penpot/penpot/security/advisories/GHSA-rm42-fgjx-722p)
+
+### [2.20.1](https://github.com/penpot/penpot/releases/tag/2.20.1)
+<sub>2026-12-28 · today</sub>
+
+> **:bug: Bugs**
+> - Fix file export failing and storage GC stalling when media references point to storage objects of another bucket [#12272](https://github.com/penpot/penpot/issues/12272) (PR: [#12273](https://github.com/penpot/penpot/pull/12273))
+> - Fix copy actions failing silently and reporting false success across settings, inspect, viewer and workspace on insecure origins (e.g. plain HTTP deployments) [#12648](https://github.com/penpot/penpot/issues/12648) (PR: [#13556](https://github.com/penpot/penpot/pull/13556))
+> - Fix saves being rejected with params-validation when a prototype flow has no starting board [#13244](https://github.com/penpot/penpot/issues/13244) (PR: [#13626](https://github.com/penpot/penpot/pull/13626))
+> - Fix workspace saving stopping when a main boolean becomes a group and its copy was moved [#13336](https://github.com/penpot/penpot/issues/13336) (PR: [#13630](https://github.com/penpot/penpot/pull/13630))
+> - Fix design panel crashing when the path being edited is deleted [#13369](https://github.com/penpot/penpot/issues/13369) (PR: [#13500](https://github.com/penpot/penpot/pull/13500))
+> …
 
 ### [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0)
 <sub>2026-12-09 · 19d ago</sub>
@@ -52,42 +77,20 @@
 > **:bug: Bugs fixed**
 > - Revert [#13165](https://github.com/penpot/penpot/issues/13165), because it causes more regression, the issue is already correctly fixed on the upcoming 2.20.0
 
-### [2.19.4](https://github.com/penpot/penpot/releases/tag/2.19.4)
-<sub>2026-11-23 · 1mo ago</sub>
-
-> **:bug: Bugs fixed**
-> - Fix importing large `.penpot` files in Chrome [#13165](https://github.com/penpot/penpot/issues/13165) (PR: [#13183](https://github.com/penpot/penpot/pull/13183))
-
-### [2.19.3](https://github.com/penpot/penpot/releases/tag/2.19.3)
-<sub>2026-11-18 · 1mo ago</sub>
-
-> No changes for 2.19.3 according to CHANGES.md
-
-### [2.19.2](https://github.com/penpot/penpot/releases/tag/2.19.2)
-<sub>2026-11-16 · 1mo ago</sub>
-
-> **:bug: Bugs fixed**
-> - Fix referential integrity error when copying component variants with nested components across libraries and teams [#10704](https://github.com/penpot/penpot/issues/10704) (PR: [#12928](https://github.com/penpot/penpot/pull/12928))
-> - Fix migration 0033 inserting nil shape entries for dangling child references that blocked file opening [#12936](https://github.com/penpot/penpot/issues/12936) (PR: [#12979](https://github.com/penpot/penpot/pull/12979))
-> - Fix switching a variant and adding a component instance taking over 10 seconds in files with many token-styled shapes [#13019](https://github.com/penpot/penpot/issues/13019) (PR: [#13021](https://github.com/penpot/penpot/pull/13021))
-> - Fix autosave failing after uploading an SVG as a component in the assets panel, and on other mains named unlike their component [#12773](https://github.com/penpot/penpot/issues/12773) (PR: [#12794](https://github.com/penpot/penpot/pull/12794))
-> - Fix `enable-oidc-registration` not working when password login is disabled [#12964](https://github.com/penpot/penpot/issues/12964) (PR: [#12974](https://github.com/penpot/penpot/pull/12974))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/ff0dd2134b9b08e02ba95f6bed42b76fcd8656c0) | niwinz |
-| 2026-12-28 | [Merge remote-tracking branch 'origin/main' into staging](https://github.com/penpot/penpot/commit/17a15597b8ab9a4bda3f61e6928bb32d7dabb27c) | niwinz |
-| 2026-12-28 | [Merge remote-tracking branch 'origin/develop' into develop](https://github.com/penpot/penpot/commit/d7f0f5d72210624cd294af7ba873c4b008575c5c) | niwinz |
-| 2026-12-28 | [:globe_with_meridians: Rehash and validate translations](https://github.com/penpot/penpot/commit/654d259bb7e85b7bf4e922eb5c73732fa8bce7f4) | niwinz |
-| 2026-12-28 | [:arrow_up: Update GitHub Actions (#13905)](https://github.com/penpot/penpot/commit/a98a1cb2e1b665e1edec0c9de6fd2062a157729e) | penpot-renovate[bot] |
-| 2026-12-28 | [:arrow_up: Update DHI base images (#13981)](https://github.com/penpot/penpot/commit/059cf1724541aa2cf1d08af00e2ed3ab4b6dac01) | penpot-renovate[bot] |
-| 2026-12-28 | [:arrow_up: Update dependency pnpm to v12.31.0 (#14035)](https://github.com/penpot/penpot/commit/27163ccb1dbb5484a993934671b1af5c08451ffe) | penpot-renovate[bot] |
-| 2026-12-28 | [:globe_with_meridians: Add translations for: French (Canada)](https://github.com/penpot/penpot/commit/ad346abbd807c9f1bd9b6b96e26a2c109c537380) | Andrey Antukh |
-| 2026-12-28 | [:globe_with_meridians: Add translations for: Hindi](https://github.com/penpot/penpot/commit/94707f34ef62ccef307c0e499b2472038b105eda) | Andrey Antukh |
-| 2026-12-28 | [:globe_with_meridians: Add translations for: Swedish](https://github.com/penpot/penpot/commit/74ad291328e96a90882aa80972f6e9f9ead80e65) | Andrey Antukh |
+| 2026-12-29 | [Merge remote-tracking branch 'origin/staging-2.20.x' into staging](https://github.com/penpot/penpot/commit/7e1e9fe5d7bf8beaff7545c4b89d293b0e34cf7c) | niwinz |
+| 2026-12-29 | [Merge branch 'main' into staging-2.20.x](https://github.com/penpot/penpot/commit/ca47c6683145878a7e691cd8e04c05ae0b30fd97) | niwinz |
+| 2026-12-29 | [Merge tag '2.19.6'](https://github.com/penpot/penpot/commit/40f37d370a31bae17bf0178d109303f08ba90ef0) | niwinz |
+| 2026-12-29 | [:books: Add the 2.19.6 changelog section](https://github.com/penpot/penpot/commit/a566dbce65784216ae87ab70515f002ed04bbe0d) | niwinz |
+| 2026-12-29 | [:bug: Clear stale credentials on repeated profile registration (#14070)](https://github.com/penpot/penpot/commit/a48083d05d3bf51fd70e094be0ce468b6ef73832) | niwinz |
+| 2026-12-29 | [:bug: Restrict v1 binfile inserts to known columns (#14067)](https://github.com/penpot/penpot/commit/9adf0555b3619c0ab87f6760b30e04c2a4721f42) | niwinz |
+| 2026-12-29 | [:books: Update changelog](https://github.com/penpot/penpot/commit/4bd90bcfb8142f2b44d18caf5ade98cab6e0c173) | niwinz |
+| 2026-12-29 | [:bug: Clear stale credentials on repeated profile registration (#14070)](https://github.com/penpot/penpot/commit/3fd16b3ecda0d46dc90ba2c93066e76e078ced27) | niwinz |
+| 2026-12-29 | [:bug: Fit the right sidebar to the browser font size (#14060)](https://github.com/penpot/penpot/commit/70ab734d442ee1138cfadeb4b3c7de751d2b133b) | alvorithm |
+| 2026-12-29 | [:zap: Sync components through an index (#14047)](https://github.com/penpot/penpot/commit/ec39ad52b12f1867f2368817b66d445d20b0733f) | Alotor |
 
 [See all commits ↗](https://github.com/penpot/penpot/commits)
 

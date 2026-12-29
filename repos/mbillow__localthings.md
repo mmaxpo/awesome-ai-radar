@@ -21,21 +21,21 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.3k |
-| 🍴 **Forks** | 242 |
-| 🐞 **Open issues + PRs** | [119](https://github.com/mbillow/localthings/issues) |
+| 🍴 **Forks** | 247 |
+| 🐞 **Open issues + PRs** | [118](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-06-30 |
 | 📦 **Latest release** | [v0.44.0](https://github.com/mbillow/localthings/releases/tag/v0.44.0) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 9.4 MB |
+| 💾 **Size** | 10.7 MB |
 
 ## 📦 Recent releases
 
 ### [v0.44.0](https://github.com/mbillow/localthings/releases/tag/v0.44.0)
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > **🚀 Highlights**
 > - **Dishwashers keep your settings.** Changing one option no longer turns off drying or Storm Wash. (#1318, for #1317)
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.43.0](https://github.com/mbillow/localthings/releases/tag/v0.43.0)
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > **🚀 Highlights**
 > - **Safer diagnostics.** Downloads now redact Wi-Fi passwords, remote-management PINs and other credentials, including inside embedded JSON. See the upgrade notes. Thanks to @Supremumguru! (#1235, #1153, for #1117)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.42.0](https://github.com/mbillow/localthings/releases/tag/v0.42.0)
-<sub>2026-12-17 · 11d ago</sub>
+<sub>2026-12-17 · 12d ago</sub>
 
 > **🚀 Highlights**
 > - **Family Hub fridges.** The `25K_REF_LCD_FHUB10.0` sets up over Owner-PSK, with an ephemeral source port and per-href reads. Thanks to @Supremumguru and @davewilliamson! (#900, #1081)
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0)
-<sub>2026-12-06 · 21d ago</sub>
+<sub>2026-12-06 · 22d ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbar announcements.** `tts.speak`, `media_player.play_media` and announcements play on the soundbar, without the cloud. Samsung's chime always plays first, and clips stop at about 41 s. Thanks to @vmonkey! (#912)
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [Bump version to 0.44.0](https://github.com/mbillow/localthings/commit/e36e1ab786f4f3a7889abab818c8d989ea317128) | mbillow |
-| 2026-12-28 | [Keep a dishwasher's drying and Storm Wash settings, and hide boosters…](https://github.com/mbillow/localthings/commit/40647c3114d0b3276f5681c43371d735ce98900c) | mbillow |
-| 2026-12-28 | [Fix triaged issues: cooktop burner timers, late port lookup after an …](https://github.com/mbillow/localthings/commit/1479a473314f003745cd2aeb7611d641ec93387f) | mbillow |
-| 2026-12-28 | [Stop sub-polls racing the monitor wake tests](https://github.com/mbillow/localthings/commit/72e4b8a5860686614704c35d718ce5ba04c2d1df) | mbillow |
-| 2026-12-28 | [Fix two Bulgarian names](https://github.com/mbillow/localthings/commit/24bdfe054671cc66dc821238fdbf425d59938233) | mbillow |
-| 2026-12-28 | [Add the paused state to the water purifier's golden](https://github.com/mbillow/localthings/commit/c95ace9a529cd0d10709215664cd9b1ce5ed2d8e) | mbillow |
-| 2026-12-28 | [Bind the water purifier's diagnosis status (#1296)](https://github.com/mbillow/localthings/commit/4ef8635d24e80ff70f7f7bf5bd6d43ad6af8fc4b) | fli-ck |
-| 2026-12-28 | [Add a Bulgarian translation (#1301)](https://github.com/mbillow/localthings/commit/8a6a7a7d870afc9cdad6e4f0a33548d385479d49) | lachezar-gizdov |
-| 2026-12-28 | [Wake Samsung Smart Monitors from silent and network standby (#1293)](https://github.com/mbillow/localthings/commit/9f61bdb4a336e51e3770f82a1e962e27e3d190fc) | sa3eedo12 |
-| 2026-12-28 | [Turn a TV on with KEY_POWER right after it was turned off (#1309)](https://github.com/mbillow/localthings/commit/799ff1d99ddaa05422c5f404ac2df1616721f025) | javiermatv |
+| 2026-12-29 | [Offer repairs for a refrigerator's freezer door and power readings (#…](https://github.com/mbillow/localthings/commit/f28dd1db381f808a11b87aaa54a32e66dd84a35f) | mbillow |
+| 2026-12-29 | [docs(troubleshooting): Say why some older TVs refuse a correct key (#…](https://github.com/mbillow/localthings/commit/f6ce8ed9395007877cbb3ec52264b5c2cfe5cb4d) | mbillow |
+| 2026-12-29 | [Fix triaged issues: refrigerator self-check copy, soundbar keys in th…](https://github.com/mbillow/localthings/commit/c6b100b3ce1ac2b619422329a919ba320190c9c9) | mbillow |
+| 2026-12-29 | [Move slow setup probes behind a progress screen (#1339)](https://github.com/mbillow/localthings/commit/51439c5473d36c94e2809ab58e839d734b9950a3) | mbillow |
+| 2026-12-29 | [Keep an unreachable appliance unavailable until it answers again](https://github.com/mbillow/localthings/commit/bcee55201383ccfcc27ffe05516a2f01713855cc) | mbillow |
+| 2026-12-29 | [Mark an appliance unavailable when it answers the network but opens n…](https://github.com/mbillow/localthings/commit/d9547768e181c33c1def261b09d0cd92b0335bbe) | DavidGao520 |
+| 2026-12-29 | [Report a command an appliance refused inside a 2.04 (#1310)](https://github.com/mbillow/localthings/commit/f7c2069214689ee5cb745503036612bc4bb510fe) | javiermatv |
+| 2026-12-29 | [Keep sub-polling readings the appliance has shown it doesn't push (#1…](https://github.com/mbillow/localthings/commit/0f6dc760f7bb8b513a47b8d58fd746a1b473997d) | KadenThomp36 |
+| 2026-12-29 | [Add switches for all advanced audio modes of soundbars (#1326)](https://github.com/mbillow/localthings/commit/7f1750d35140b3fe0b7a0c084a2166eed06e162d) | poettig |
+| 2026-12-29 | [Cover the platform plumbing any appliance can advertise (#1321)](https://github.com/mbillow/localthings/commit/83331cb3b1f1466fd796618c0e016aed64f0d3bd) | ben-j-h |
 
 [See all commits ↗](https://github.com/mbillow/localthings/commits)
 

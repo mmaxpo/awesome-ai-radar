@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 22.5k |
+| ⭐ **Stars** | 22.7k |
 | 🍴 **Forks** | 3.1k |
 | 🐞 **Open issues + PRs** | [10](https://github.com/JuneYaooo/rea-video/issues) |
 | 💻 **Languages** | Python 100% |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2026-10-29 |
 | 📦 **Latest release** | [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0) — 2026-11-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 74.2 MB |
+| 💾 **Size** | 74.3 MB |
 | 🌐 **Website** | https://www.reavideo.ai/ |
 
 ## 📦 Recent releases
@@ -50,16 +50,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [Give a hanging Gemini listener four minutes](https://github.com/JuneYaooo/rea-video/commit/fc2879f92e7392311aa312bbba2fe5c1a7c30362) | JuneYaooo |
+| 2026-12-28 | [Let a video model watch shots with complex camera moves](https://github.com/JuneYaooo/rea-video/commit/357da0acf03683c267528c3feb5c5cf1a4c30630) | JuneYaooo |
+| 2026-12-28 | [Restore the pipeline and let Gemini listen in it](https://github.com/JuneYaooo/rea-video/commit/f0de8e6273ab102b415348ef4f769ad586683484) | JuneYaooo |
+| 2026-12-28 | [Let Gemini hear the whole video when the agents cannot](https://github.com/JuneYaooo/rea-video/commit/c46d5ccf88935aeb8154b68ae2bfe4e4a4df829b) | JuneYaooo |
 | 2026-12-28 | [Keep the whole answer when a stray brace closes it early](https://github.com/JuneYaooo/rea-video/commit/ce560917a7df95ecef8435d7da338b0afe8ad55c) | JuneYaooo |
 | 2026-12-28 | [Separate vocals on the GPU on Macs](https://github.com/JuneYaooo/rea-video/commit/27234de43999d8ccf9b7cf79aa334aaabd0f228a) | JuneYaooo |
 | 2026-12-28 | [Listen again when Codex heard no sound, and never cache that answer](https://github.com/JuneYaooo/rea-video/commit/1313a69f8464f7a08773f9f928db0d480d62e6de) | JuneYaooo |
 | 2026-12-28 | [fix(media): honor non-square pixels in probe and report aspect ratio](https://github.com/JuneYaooo/rea-video/commit/b851b628e8319adb444c7284b60b9937af54da3a) | maxazure |
 | 2026-12-28 | [fix(videomd): preserve literal text in WebVTT transcripts](https://github.com/JuneYaooo/rea-video/commit/8cdce1ccbe0b5dd961cc8a15f5d068477bb48301) | maxazure |
 | 2026-12-28 | [fix(gemini): scope cached answers to the configured gateway](https://github.com/JuneYaooo/rea-video/commit/73d0b5642c5db542ab7a180d3f44b5113b7b6e04) | maxazure |
-| 2026-12-27 | [fix(tiles): bound timestamp generation and reject non-finite times](https://github.com/JuneYaooo/rea-video/commit/00bd88621d248bbef7660c76bf4b9f902ab3140e) | maxazure |
-| 2026-12-27 | [fix(shots): retain measured tail for selected video stream](https://github.com/JuneYaooo/rea-video/commit/d050fd881b1c6ed16f2b57c82812c442fb495b78) | maxazure |
-| 2026-12-27 | [fix(eval): honor OCR setting when reusing breakdowns](https://github.com/JuneYaooo/rea-video/commit/2071f623ec7f1732bdfc0a057f7312dad921ec61) | maxazure |
-| 2026-12-27 | [Keep brief file-list flashes from replacing a caption in progress](https://github.com/JuneYaooo/rea-video/commit/b524dd4c21712452847c4649dc7a6a84bc5cce71) | wufei-png |
 
 [See all commits ↗](https://github.com/JuneYaooo/rea-video/commits)
 

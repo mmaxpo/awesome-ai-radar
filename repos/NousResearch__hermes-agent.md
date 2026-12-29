@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 276.9k |
-| 🍴 **Forks** | 63.7k |
-| 🐞 **Open issues + PRs** | [59.0k](https://github.com/NousResearch/hermes-agent/issues) |
-| 💻 **Languages** | Python 68% · TypeScript 29% · JavaScript 2% |
+| ⭐ **Stars** | 277.2k |
+| 🍴 **Forks** | 63.8k |
+| 🐞 **Open issues + PRs** | [58.4k](https://github.com/NousResearch/hermes-agent/issues) |
+| 💻 **Languages** | Python 68% · TypeScript 28% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-agents` `llm` `anthropic` `chatgpt` `claude` `claude-code` `codex` `hermes` `hermes-agent` `nous-research` `openai` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2025-07-22 |
 | 📦 **Latest release** | [v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1865.4 MB |
+| 💾 **Size** | 1874.5 MB |
 | 🌐 **Website** | https://hermesagent.com |
 
 ## 📦 Recent releases
 
+### [canary.20261229T064713Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2) — Hermes Agent canary canary.20261229T064713Z-v1.1.2 _(pre-release)_
+<sub>2026-12-29 · today</sub>
+
+> **Hermes Agent v1.1.2+canary.20261229T064713Z (canary.20261229T064713Z-v1.1.2)**
+> **Release Date:** December 29, 2026
+> **Downloads**
+> **Hermes Desktop**
+> | OS | Architecture | Download |
+> |---|---|---|
+> …
+
 ### [canary.20261228T065539Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2) — Hermes Agent canary canary.20261228T065539Z-v1.1.2 _(pre-release)_
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > **Hermes Agent v1.1.2+canary.20261228T065539Z (canary.20261228T065539Z-v1.1.2)**
 > **Release Date:** December 28, 2026
@@ -47,7 +58,7 @@
 > …
 
 ### [canary.20261228T024322Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T024322Z-v1.1.2) — Hermes Agent canary canary.20261228T024322Z-v1.1.2 _(pre-release)_
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > **Hermes Agent v1.1.2+canary.20261228T024322Z (canary.20261228T024322Z-v1.1.2)**
 > **Release Date:** December 28, 2026
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2) — Hermes Agent v1.1.2
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > **Hermes Agent v1.1.2**
 > **Release Date:** December 27, 2026
@@ -69,21 +80,10 @@
 > …
 
 ### [canary.20261227T064431Z-v1.1.1](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261227T064431Z-v1.1.1) — Hermes Agent canary canary.20261227T064431Z-v1.1.1 _(pre-release)_
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-27 · 2d ago</sub>
 
 > **Hermes Agent v1.1.1+canary.20261227T064431Z (canary.20261227T064431Z-v1.1.1)**
 > **Release Date:** December 27, 2026
-> **Downloads**
-> **Hermes Desktop**
-> | OS | Architecture | Download |
-> |---|---|---|
-> …
-
-### [canary.20261226T205946Z-v1.1.1](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1) — Hermes Agent canary canary.20261226T205946Z-v1.1.1 _(pre-release)_
-<sub>2026-12-26 · yesterday</sub>
-
-> **Hermes Agent v1.1.1+canary.20261226T205946Z (canary.20261226T205946Z-v1.1.1)**
-> **Release Date:** December 26, 2026
 > **Downloads**
 > **Hermes Desktop**
 > | OS | Architecture | Download |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [fix(desktop): browsing one turn's answers no longer blanks a later turn](https://github.com/NousResearch/hermes-agent/commit/009f0e05244e175f9a7b587323adc7932355d049) | teknium1 |
-| 2026-12-28 | [fix(desktop): an answer no longer goes blank when its opening line wa…](https://github.com/NousResearch/hermes-agent/commit/45c9d3daf0b37cab528ad1e7d41b61b297154f92) | teknium1 |
-| 2026-12-28 | [fix(desktop): keep the selected answer after background sync](https://github.com/NousResearch/hermes-agent/commit/cfff7b831cd62f886acd773d214bef12db52f343) | Gitter09 |
-| 2026-12-28 | [fix(desktop): ask again after every download, however short](https://github.com/NousResearch/hermes-agent/commit/66b3d1000326c9923d1ef58a2e1c667108018623) | BearHuddleston |
-| 2026-12-28 | [fix(desktop): ask again after any wait for the Windows package, in ev…](https://github.com/NousResearch/hermes-agent/commit/319931a3f617b2286139acf877dee8601cf7bf49) | BearHuddleston |
-| 2026-12-28 | [fix(desktop): ask again when work starts while a Windows update downl…](https://github.com/NousResearch/hermes-agent/commit/f29a498377e19537dbeab26f7379913c406681c1) | BearHuddleston |
-| 2026-12-28 | [fix(desktop): say what kind of work is running when it has no name](https://github.com/NousResearch/hermes-agent/commit/9bf0f8dbafa59f1044c943904f22cd3ce5bbda32) | BearHuddleston |
-| 2026-12-28 | [fix(desktop): give a lone gateway all the time that is left to name i…](https://github.com/NousResearch/hermes-agent/commit/cc5935bb4b9a2ed843722bd9682c0bf9200a6afe) | BearHuddleston |
-| 2026-12-28 | [fix(desktop): name work a busy gateway reports late, and whose it is](https://github.com/NousResearch/hermes-agent/commit/bad789644466b364d085a25ae932090f8f438820) | BearHuddleston |
-| 2026-12-28 | [fix(desktop): name running work for Windows channel builds too](https://github.com/NousResearch/hermes-agent/commit/a2f2ce611ded7d9717c41f2fca758f605a12c0dc) | BearHuddleston |
+| 2026-12-29 | [fix: share startup expiry and Z.AI fallback rules with offline login …](https://github.com/NousResearch/hermes-agent/commit/07169de376583a27154f00f554b2503caa58483a) | kshitijk4poor |
+| 2026-12-29 | [test: detect unexpected Z.AI probes even when preview swallows except…](https://github.com/NousResearch/hermes-agent/commit/414a0e7711b19371c0a5c9ed906e44d513f1c805) | kshitijk4poor |
+| 2026-12-29 | [fix: hydrate login previews from startup facts without probing](https://github.com/NousResearch/hermes-agent/commit/8ebe37b42cc3bd434ba48c9b1d4b1e69f75a46f8) | kshitijk4poor |
+| 2026-12-29 | [fix(delegation): accept provider aliases at stored-login and Bedrock …](https://github.com/NousResearch/hermes-agent/commit/9c3b759b9788f180b426fc8c4ab75e1a88016541) | kshitijk4poor |
+| 2026-12-29 | [fix: classify proxy failures before persistence and respect stream co…](https://github.com/NousResearch/hermes-agent/commit/4d2a38ebbfaf11a65ef82d28b4e27a7f6487f43e) | kshitijk4poor |
+| 2026-12-29 | [fix(cli): carry the kept-answer flag through the turn receipt](https://github.com/NousResearch/hermes-agent/commit/392fd9caab46d68d68d2ea8b33ab6aa1e7398cb6) | kshitijk4poor |
+| 2026-12-29 | [fix: distinguish kept answers, notices and incomplete proxy streams](https://github.com/NousResearch/hermes-agent/commit/c1f16d093e68d6dd944189bca243b916bcebed8c) | kshitijk4poor |
+| 2026-12-29 | [fix(agent,cli,gateway): classify turn outcome once so truncated turns…](https://github.com/NousResearch/hermes-agent/commit/abfa9347602f6d7a4eb54776a86179253a13baa1) | kshitijk4poor |
+| 2026-12-29 | [fix(agent): a short credit hold switches to an idle second key at once](https://github.com/NousResearch/hermes-agent/commit/037d14f82d81c820e4972ceab6c6fd7a9861cd7b) | teknium1 |
+| 2026-12-29 | [fix(agent): wait out OpenRouter's in-flight credit hold instead of en…](https://github.com/NousResearch/hermes-agent/commit/df73f68234897f7e708730457034e260c732d200) | teknium1 |
 
 [See all commits ↗](https://github.com/NousResearch/hermes-agent/commits)
 

@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 76.3k |
+| ⭐ **Stars** | 76.4k |
 | 🍴 **Forks** | 6.9k |
 | 🐞 **Open issues + PRs** | [448](https://github.com/HKUDS/CLI-Anything/issues) |
 | 💻 **Languages** | Python 97% · C# 2% |

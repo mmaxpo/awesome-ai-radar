@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 237.1k |
+| ⭐ **Stars** | 237.5k |
 | 🍴 **Forks** | 32.9k |
-| 🐞 **Open issues + PRs** | [3.7k](https://github.com/anomalyco/opencode/issues) |
-| 💻 **Languages** | Rust 46% · TypeScript 31% · MDX 19% · JavaScript 1% · CSS 1% |
+| 🐞 **Open issues + PRs** | [3.8k](https://github.com/anomalyco/opencode/issues) |
+| 💻 **Languages** | Rust 46% · TypeScript 31% · MDX 19% · JavaScript 2% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2025-04-30 |
-| 📦 **Latest release** | [v2.6.7](https://github.com/anomalyco/opencode/releases/tag/v2.6.7) — 2026-12-22 |
+| 📦 **Latest release** | [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) — 2026-12-29 |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 1085.1 MB |
+| 💾 **Size** | 1087.2 MB |
 | 🌐 **Website** | https://opencode.ai |
 
 ## 📦 Recent releases
 
+### [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0)
+<sub>2026-12-29 · today</sub>
+
+> **Highlights**
+> - **Call OpenCode from Code Mode**: Scripts can now call allowlisted OpenCode API routes with `fetch("opencode:///api/...")`, controlled by the new `opencode_api` permission. ([#76688](https://github.com/anomalyco/opencode/pull/76688), [#76081](https://github.com/anomalyco/opencode/pull/76081), [#77067](https://github.com/anomalyco/opencode/pull/77067), [#77072](https://github.com/anomalyco/opencode/pull/77072))
+> - **Web fetching moves into Code Mode**: Replaced the standalone `webfetch` tool with `fetch()` inside Code Mode, still gated by the `webfetch` permission, and enabled `execute` on `explore` by default. ([#75741](https://github.com/anomalyco/opencode/pull/75741), [#75480](https://github.com/anomalyco/opencode/pull/75480), [#77063](https://github.com/anomalyco/opencode/pull/77063))
+> - **Subagents and background jobs stay in sync**: Subagents now wait for their background work before reporting, `persistent: true` keeps servers running, and compaction checkpoints retain subagents and active jobs. ([#75744](https://github.com/anomalyco/opencode/pull/75744), [#75467](https://github.com/anomalyco/opencode/pull/75467))
+> - **Cleaner Markdown tables on Desktop**: Tables now use balanced column sizing, break out of narrow prose columns with soft edge fades, and reflow live as you resize panes. ([#75195](https://github.com/anomalyco/opencode/pull/75195), [#76767](https://github.com/anomalyco/opencode/pull/76767), [#77029](https://github.com/anomalyco/opencode/pull/77029))
+> **Upgrade notes**
+> …
+
 ### [cli-rs-v0.1.0-preview.10](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10) — opencode-native 0.1.0-preview.10 _(pre-release)_
-<sub>2026-12-26 · 2d ago</sub>
+<sub>2026-12-26 · 3d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. The macOS, Windows and Linux arm64/musl downloads are built and signed/verified in CI, but we have not interactively tested every platform yet. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -47,7 +58,7 @@
 > …
 
 ### [cli-rs-v0.1.0-preview.9](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9) — opencode-native 0.1.0-preview.9 _(pre-release)_
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. The macOS, Windows and Linux arm64/musl downloads are built and signed/verified in CI, but we have not interactively tested every platform yet. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -58,7 +69,7 @@
 > …
 
 ### [cli-rs-v0.1.0-preview.8](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.8) — opencode-native 0.1.0-preview.8 _(pre-release)_
-<sub>2026-12-22 · 6d ago</sub>
+<sub>2026-12-22 · 7d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.6.7](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)
-<sub>2026-12-22 · 6d ago</sub>
+<sub>2026-12-22 · 7d ago</sub>
 
 > **Highlights**
 > - **Persistent mode on more models**: The `Persistent` variant is now available on Responses API models that support it, keeping the agent working through a task to a verified result. ([#74258](https://github.com/anomalyco/opencode/pull/74258))
@@ -79,31 +90,20 @@
 > **Core**
 > …
 
-### [cli-rs-v0.1.0-preview.7](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7) — opencode-native 0.1.0-preview.7 _(pre-release)_
-<sub>2026-12-21 · 6d ago</sub>
-
-> `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
-> **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
-> **What's new since 0.1.0-preview.6**
-> - **Quiet transcript & `Living 3×3` activity indicator:** `Low` verbosity is now Quiet — a prose-first transcript with a single live activity line while work runs, a scrolled-away pill in the footer and child strip, and `<leader>d` to reveal hidden work and full turn footers (`Medium` and `High` shift by one level; compaction summaries are collapsible by default). Adds the single-cell Kitty graphics `Living 3×3` spinner on Ghostty, kitty `>= 0.28`, and tmux passthrough, with Braille fallback elsewhere and a `terminal.spinner` (`auto` / `braille`) opt-out under **Settings → Terminal → Spinner**.
-> - **Subagents, background jobs & telemetry:** counts working subagents at any depth (`N agents`), streamlines popup rows (drops `</> Script` wrappers, fold triangles, and right-side spinners while keeping each row's clock and spend), adds running image and video jobs with live progress to the composer `Jobs` tab, and shows prompt cache hit rate and subagent spend in the indicator hover tooltip and sidebar (keeping both out of the inline prompt footer).
-> - **Navigation, clipboard & completions:** adds `primary` and `both` modes to `terminal.copy` (default `both` on Linux, via OSC 52 `p`), `Ctrl+Shift+P`/`Super+K` palette aliases and `Super+Alt+[/]` message stepping, nested file completion in configured references, immediate-open session Timeline with background history loading, a delayed startup loading overlay for `--continue`, per-server session tabs, shared prompt stash, and OSC 7501 unread status reporting.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [feat: turn /btw into side threads you can follow up in (#69799)](https://github.com/anomalyco/opencode/commit/7fafc0befcd85966bf280547ee321973e98f679a) | neriousy |
-| 2026-12-28 | [feat(desktop): share playback controls across audio and video (#76857)](https://github.com/anomalyco/opencode/commit/e840ee3afe5a4d162942839c77423bd980a2bd5c) | gsimone |
-| 2026-12-28 | [fix(core): list Copilot Auto before the model list loads (#71639)](https://github.com/anomalyco/opencode/commit/00e342e8166a39aa88fea4bc13bd9661e097e81e) | OpeOginni |
-| 2026-12-28 | [fix(desktop): discover Chromium extensions in linked User Data folder…](https://github.com/anomalyco/opencode/commit/4b0d5eb93337a740b5ab0e028ddd18af134e0a10) | Hona |
-| 2026-12-28 | [fix(desktop): remap remaining kit icon and submit tokens in custom th…](https://github.com/anomalyco/opencode/commit/9d17624155e0c3fdaeeb49a38aafc0dfedfa71d2) | Hona |
-| 2026-12-28 | [chore: revert the Vertex fix stack (#76838) (#76861)](https://github.com/anomalyco/opencode/commit/cf6bfbec0186e4b57db2475bb3fc27cb890477e1) | neriousy |
-| 2026-12-28 | [fix(ai): retry Vertex ADC token refresh on network failures (#71993)](https://github.com/anomalyco/opencode/commit/e7d29ccebcbef6db56e39426a761df5879e8ec56) | opencodejr[bot] |
-| 2026-12-28 | [fix(ai): stop sending thinkingBudget to Gemini models that reject it …](https://github.com/anomalyco/opencode/commit/15af577075b828649f57a3df9f13beff331d9940) | neriousy |
-| 2026-12-28 | [fix(ai): omit system and tools when Gemini cachedContent is set (#76705)](https://github.com/anomalyco/opencode/commit/9aaf79f0e5ddf124054aaff20a087f11f309a16d) | neriousy |
-| 2026-12-28 | [fix(ai): continue on Claude after another provider's tool results (#7…](https://github.com/anomalyco/opencode/commit/7e7f2e7815af3b7a254d3ae9aad15d2e2b52cc8f) | neriousy |
+| 2026-12-29 | [chore(release): v2.7.0 (#77115)](https://github.com/anomalyco/opencode/commit/12b55fa5d915a67d3e8ce7c638f588ab671e1df6) | github-actions[bot] |
+| 2026-12-29 | [fix(desktop): restore fullscreen windows on saved monitor and bump ru…](https://github.com/anomalyco/opencode/commit/dfe613048333ca4a6c46d34b4b315cd93f488b20) | Hona |
+| 2026-12-29 | [fix(desktop): keep unloaded cached sessions in full-text search (#77145)](https://github.com/anomalyco/opencode/commit/bcbf7e735e99d0f4d0736d651742da4e5c8e36d8) | Hona |
+| 2026-12-29 | [fix(core): keep an agent's prompt when its Markdown file has no body …](https://github.com/anomalyco/opencode/commit/6a9f2e229eab04fd25035db2f973cf59d4f80dbc) | opencodejr[bot] |
+| 2026-12-29 | [fix(desktop): keep header subscribed to sidebar drag start (#77128)](https://github.com/anomalyco/opencode/commit/5942f439232ca2930ea10e0c1bcd788f1efeadcf) | Brendonovich |
+| 2026-12-29 | [fix(tui): show finished reply text while tools in the same step run (…](https://github.com/anomalyco/opencode/commit/cd555ffe8ccddcb67c060864bd88c35fa92a3a79) | opencodejr[bot] |
+| 2026-12-29 | [refactor(desktop): reuse sidebar_resizing for header drag check (#77127)](https://github.com/anomalyco/opencode/commit/60a91937b26045a0e92259927d321f72e201271a) | Brendonovich |
+| 2026-12-29 | [fix(desktop): snap session header controls during pane resize (#77124)](https://github.com/anomalyco/opencode/commit/307e375889391b07358e4e25ca76f936e060be1f) | Brendonovich |
+| 2026-12-29 | [chore(ai): refresh models.dev catalogs (#77105)](https://github.com/anomalyco/opencode/commit/4511351a8bfd2e507092307b5f993d1f66baac06) | github-actions[bot] |
+| 2026-12-29 | [fix(desktop): keep session list navigation out of manual tabs (#77119)](https://github.com/anomalyco/opencode/commit/4e5144da244275a5d6bd6e475941674aa3161993) | Brendonovich |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

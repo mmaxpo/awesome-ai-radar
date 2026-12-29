@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 87.0k |
+| ⭐ **Stars** | 87.3k |
 | 🍴 **Forks** | 12.5k |
-| 🐞 **Open issues + PRs** | [1.2k](https://github.com/bytedance/deer-flow/issues) |
+| 🐞 **Open issues + PRs** | [1.3k](https://github.com/bytedance/deer-flow/issues) |
 | 💻 **Languages** | Python 81% · TypeScript 15% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 132.5 MB |
+| 💾 **Size** | 134.2 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [fix(runtime): track per-task interrupt settlement in compaction guard…](https://github.com/bytedance/deer-flow/commit/260786be602b8f7d18c5d65103ef6109feb74391) | xiaoyuCR7 |
-| 2026-12-28 | [ci: add report-only merge queue regression pilot (#9964)](https://github.com/bytedance/deer-flow/commit/7b18214579b9de63a4be19bc0fb0e51ffd04a842) | zhfeng |
-| 2026-12-28 | [feat(agents): retain task excerpts after compaction within the delega…](https://github.com/bytedance/deer-flow/commit/3121aa053db28b5a1203132d5c890549ab49e5c1) | junnhwan |
-| 2026-12-28 | [test(memory): isolate OpenViking authorization checks from loopback t…](https://github.com/bytedance/deer-flow/commit/7cb7a238b90ffbc57cd4f932f3966e9e413dc7a6) | WillemJiang |
-| 2026-12-28 | [fix(infoquest): suggest alternative providers when access is denied (…](https://github.com/bytedance/deer-flow/commit/c700c212381deb473132d6ce01311c1f5dd349c0) | yanglqangela |
-| 2026-12-28 | [docs(blog): five-phase governance and fail-closed write gates with Bo…](https://github.com/bytedance/deer-flow/commit/b5b0a87200c01986b9bebbfefaef45baf9343432) | jiuyueQ |
-| 2026-12-28 | [fix(scheduler): preserve the pending cron date across time zone rule …](https://github.com/bytedance/deer-flow/commit/f7b7cfedf7d2bd7ec2a566ca493d957f4f029a34) | Hyacehila |
-| 2026-12-28 | [test(agents): verify subagent LLM config without counting middleware …](https://github.com/bytedance/deer-flow/commit/9818542c760c608ad621bf9244cafd9134a19612) | WillemJiang |
-| 2026-12-28 | [feat(scripts): prototype read-only Codex PR triage (#8903)](https://github.com/bytedance/deer-flow/commit/5eeed8baafd0f45e308b8a8eb31c26418affa185) | WillemJiang |
-| 2026-12-28 | [fix(sandbox): keep lease waiters off the default executor (#9827)](https://github.com/bytedance/deer-flow/commit/dac2506e496d7b3ed38f30a032ae444490778391) | zHaooJ |
+| 2026-12-29 | [test: stop five timing-sensitive tests from failing on busy runners (…](https://github.com/bytedance/deer-flow/commit/412e1647b03a8581e39594acaf0bd5fa46454660) | fancyboi999 |
+| 2026-12-29 | [fix(persistence): keep alembic autogenerate away from every LangGraph…](https://github.com/bytedance/deer-flow/commit/3c0763f716cc57a202d405a27757f47ccc6564e4) | YukoOshima |
+| 2026-12-29 | [docs: correct host paths for user-scoped thread files (#10017)](https://github.com/bytedance/deer-flow/commit/8d7fefdb937c11ab335acb82e392fdd88b7ec796) | OPCI-2208-IVL |
+| 2026-12-29 | [test(backend): stop slow suites from repeating setup and idle waits (…](https://github.com/bytedance/deer-flow/commit/937aeed19c8ae730518a59ccf30e05a02a1d47db) | fancyboi999 |
+| 2026-12-29 | [fix(threads): abort a chat's queued reads when it is left (#10025)](https://github.com/bytedance/deer-flow/commit/592de64e18f8b82034ab7128b03d99ace796e94f) | YukoOshima |
+| 2026-12-29 | [ci: keep busy runners from failing timing-sensitive tests (#10050)](https://github.com/bytedance/deer-flow/commit/b342cfec7bb756a00358d65c3d62abbaf2ba69d5) | fancyboi999 |
+| 2026-12-29 | [fix(data-analysis): reject infinite DATE/TIMESTAMP MAP keys in JSON e…](https://github.com/bytedance/deer-flow/commit/7691782931d70c034069436aabec411895463c84) | PHLIH |
+| 2026-12-29 | [fix(auth): show the login page for the session of a disabled account …](https://github.com/bytedance/deer-flow/commit/cf1e47a167850e45aed8aa8006f36c7f3dafba01) | YukoOshima |
+| 2026-12-29 | [test(gateway): join the paused run before resuming an approval (#10046)](https://github.com/bytedance/deer-flow/commit/5aa50a3703adfcf47ab098b434b2be774b84bfa8) | fancyboi999 |
+| 2026-12-29 | [ci: run four backend test workers on each of four runners (#10048)](https://github.com/bytedance/deer-flow/commit/b76281ecd6093bd239c592e2fec1b8e83b09360a) | fancyboi999 |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

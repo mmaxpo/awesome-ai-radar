@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 43.6k |
+| ⭐ **Stars** | 43.7k |
 | 🍴 **Forks** | 6.5k |
 | 🐞 **Open issues + PRs** | [2.2k](https://github.com/agno-agi/agno/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.3.6](https://github.com/agno-agi/agno/releases/tag/v3.3.6) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 352.4 MB |
+| 💾 **Size** | 352.8 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
 ### [v3.3.6](https://github.com/agno-agi/agno/releases/tag/v3.3.6)
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5)
-<sub>2026-12-18 · 9d ago</sub>
+<sub>2026-12-18 · 10d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4)
-<sub>2026-12-14 · 13d ago</sub>
+<sub>2026-12-14 · 14d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3)
-<sub>2026-12-11 · 16d ago</sub>
+<sub>2026-12-11 · 17d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2)
-<sub>2026-12-08 · 19d ago</sub>
+<sub>2026-12-08 · 20d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [feat: make db the preferred database parameter for Knowledge (#12723)](https://github.com/agno-agi/agno/commit/37b2ca0532c8b0f2a5cf41893b253123ce0e7177) | ashpreetbedi |
+| 2026-12-29 | [fix: require the GET route's scopes for HEAD requests (#12735)](https://github.com/agno-agi/agno/commit/7d692d79bc8ab0ee37c851768a44d9e00338fe9e) | sannya-singal |
+| 2026-12-29 | [fix: keep eval suite runs usable when a custom metric raises (#12653)](https://github.com/agno-agi/agno/commit/d1619641abef0fca8a2e3984c8532b96ee296e88) | ysolanky |
+| 2026-12-29 | [feat: add sticky fallback models (#11493)](https://github.com/agno-agi/agno/commit/aadadc1404f06c18007bb343c65e5a12bf07fd8d) | ysolanky |
+| 2026-12-28 | [feat: add intelligent website ingestion to Knowledge (#12632)](https://github.com/agno-agi/agno/commit/394164cda7aa76a6bca1325cc4a320b2c17db460) | ashpreetbedi |
 | 2026-12-28 | [feat: support elicitation and tasks for workflows on the AgentOS MCP …](https://github.com/agno-agi/agno/commit/4028a119b2e581e63675b65bf3155d2cf259ec27) | sannya-singal |
 | 2026-12-28 | [cookbook: serve the MCP link pause agent on AgentOS (#12502)](https://github.com/agno-agi/agno/commit/19f8f8e58d4b5c0639b9d32e2aa12a9fd6db3121) | sannya-singal |
 | 2026-12-23 | [chore: release 3.3.6 (#12611)](https://github.com/agno-agi/agno/commit/9e592534ac610099476f37b0f8a1a7fd3332a54f) | ysolanky |
 | 2026-12-23 | [feat: grant platform roles evaluation access with caller and target c…](https://github.com/agno-agi/agno/commit/288ae699178ff5611db5899a58c299661528f1f4) | ashpreetbedi |
 | 2026-12-23 | [feat: compose evaluation suites and compare local runs (#12613)](https://github.com/agno-agi/agno/commit/c5d6e9bd4b322e6a13b785d7367e0f052cca6b11) | ashpreetbedi |
-| 2026-12-23 | [feat: share revision-pinned page context and search tools (#12607)](https://github.com/agno-agi/agno/commit/3f850f3d1b726395341682f061342a4bfe2da77b) | ashpreetbedi |
-| 2026-12-23 | [feat: edit a queued run in place (#12298)](https://github.com/agno-agi/agno/commit/3e1e5fe2207844a94dfb235afcf1c468cf3123b4) | ysolanky |
-| 2026-12-23 | [fix: preserve read and aread on Super Agent turn contexts (#12610)](https://github.com/agno-agi/agno/commit/c557b940e091a09f1f5f058c71546b4ef09c6bc4) | ashpreetbedi |
-| 2026-12-23 | [test: fix stale integration tests failing on release `3.3.6` (#12621)](https://github.com/agno-agi/agno/commit/3c71d133bb46643803bf32e2cbe62a2f904f2394) | sannya-singal |
-| 2026-12-23 | [fix: make Mnemoverse cookbook feedback opt-in and remove import-time …](https://github.com/agno-agi/agno/commit/920551f658139868bbc939020a4dd140eaabe8fe) | Himanshu040604 |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

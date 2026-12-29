@@ -22,21 +22,43 @@
 |---|---|
 | ⭐ **Stars** | 62.9k |
 | 🍴 **Forks** | 10.6k |
-| 🐞 **Open issues + PRs** | [191](https://github.com/twentyhq/twenty/issues) |
+| 🐞 **Open issues + PRs** | [186](https://github.com/twentyhq/twenty/issues) |
 | 💻 **Languages** | TypeScript 84% · MDX 15% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2022-12-01 |
-| 📦 **Latest release** | [twenty/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.75.0) — 2026-12-23 |
+| 📦 **Latest release** | [twenty/v2.76.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.76.0) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4470.8 MB |
+| 💾 **Size** | 4505.0 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
+### [twenty/v2.76.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.76.0)
+<sub>2026-12-29 · today</sub>
+
+> **⚠️ Breaking changes**
+> - Resolve the applications a caller can use in one place ([#34192](https://github.com/twentyhq/twenty/pull/34192)) by @FelixMalfait
+> - Save a role in one atomic mutation ([#34215](https://github.com/twentyhq/twenty/pull/34215)) by @FelixMalfait
+> **💅 Improvements & UX**
+> - Notify approvers in their inbox when an app upgrade leaves permissions pending ([#32721](https://github.com/twentyhq/twenty/pull/32721)) by @prastoin
+> - Let existing users accept an invitation from the email link by signing in ([#33764](https://github.com/twentyhq/twenty/pull/33764)) by @charlesBochet
+> …
+
+### [sdk/v2.76.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.76.0)
+<sub>2026-12-29 · today</sub>
+
+> **⚠️ Breaking changes**
+> - Resolve the applications a caller can use in one place ([#34192](https://github.com/twentyhq/twenty/pull/34192)) by @FelixMalfait
+> - Save a role in one atomic mutation ([#34215](https://github.com/twentyhq/twenty/pull/34215)) by @FelixMalfait
+> **💅 Improvements & UX**
+> - Gate app tools by role and let agents use them ([#33810](https://github.com/twentyhq/twenty/pull/33810)) by @FelixMalfait
+> - Finish renaming canAccessAllAgentChatChannels to canAccessAllInboxChannels ([#34195](https://github.com/twentyhq/twenty/pull/34195)) by @FelixMalfait
+> …
+
 ### [twenty/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.75.0)
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Add the Icon field type on the server ([#34001](https://github.com/twentyhq/twenty/pull/34001)) by @bosiraphael
@@ -47,7 +69,7 @@
 > …
 
 ### [sdk/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.75.0)
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Add the Icon field type on the server ([#34001](https://github.com/twentyhq/twenty/pull/34001)) by @bosiraphael
@@ -58,7 +80,7 @@
 > …
 
 ### [twenty/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.74.0)
-<sub>2026-12-18 · 9d ago</sub>
+<sub>2026-12-18 · 10d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Require direction on calls and role on call participants at creation ([#33698](https://github.com/twentyhq/twenty/pull/33698)) by @ehconitin
@@ -68,42 +90,20 @@
 > **💅 Improvements & UX**
 > …
 
-### [sdk/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.74.0)
-<sub>2026-12-18 · 9d ago</sub>
-
-> **✨ New features**
-> - feat(sdk): let apps read their workspace subscription ([#33771](https://github.com/twentyhq/twenty/pull/33771)) by @etiennejouan
-> **💅 Improvements & UX**
-> - Let billing admins buy one-time credit top-ups from the billing page ([#33108](https://github.com/twentyhq/twenty/pull/33108)) by @etiennejouan
-> - Pilot categories on phone and email fields ([#33558](https://github.com/twentyhq/twenty/pull/33558)) by @FelixMalfait
-> - Dashboard filters: Created by and relation-hop bindings (server) ([#33582](https://github.com/twentyhq/twenty/pull/33582)) by @ehconitin
-> …
-
-### [twenty/v2.73.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.73.0)
-<sub>2026-12-16 · 11d ago</sub>
-
-> **⚠️ Breaking changes**
-> - Bump postal-mime to 4.2.1 to fix CVE-2026-125756 ([#33162](https://github.com/twentyhq/twenty/pull/33162)) by @BOHEUS
-> **✨ New features**
-> - feat(inbox): assign new chats to their creator ([#32370](https://github.com/twentyhq/twenty/pull/32370)) by @etiennejouan
-> - feat(apps): require tool front components to answer approvals ([#32958](https://github.com/twentyhq/twenty/pull/32958)) by @etiennejouan
-> - feat(inbox): let apps pick the assignee of a new inbox conversation ([#33300](https://github.com/twentyhq/twenty/pull/33300)) by @etiennejouan
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [Publish trigger rows for HTTP routes and workflow webhooks (#34521)](https://github.com/twentyhq/twenty/commit/24a94fc1279f30be7f994c71e0765cc2e6d53c7c) | FelixMalfait |
-| 2026-12-28 | [Show record avatars in the breadcrumb history menu (#34557)](https://github.com/twentyhq/twenty/commit/68309615a2c64356fb008a7abe76d6edc7f812df) | bosiraphael |
-| 2026-12-28 | [Evaluate conditional availability with the expression language (#34530)](https://github.com/twentyhq/twenty/commit/70ec5428487aa5012e9a9270739bcb930e2f6398) | FelixMalfait |
-| 2026-12-28 | [i18n - translations (#34554)](https://github.com/twentyhq/twenty/commit/499b41ab70b93cdcd47742d0d28e9667210a55ca) | twenty-pr[bot] |
-| 2026-12-28 | [Publish trigger rows for workflow triggers (#34512)](https://github.com/twentyhq/twenty/commit/ed2a56507c9708d82a8e55ffac70cb42fe164799) | FelixMalfait |
-| 2026-12-28 | [i18n - translations (#34552)](https://github.com/twentyhq/twenty/commit/3a2d3ceaa907f1a12468f23956687e752ea2ade2) | twenty-pr[bot] |
-| 2026-12-28 | [i18n - docs translations (#34553)](https://github.com/twentyhq/twenty/commit/74f07870c29cef494ff5814d13b0df5d7f6fc537) | twenty-pr[bot] |
-| 2026-12-28 | [Describe installed applications as code in the workspace custom appli…](https://github.com/twentyhq/twenty/commit/5a459c9f36b494803f0b7544f2a6e26ad4ed4fbc) | prastoin |
-| 2026-12-28 | [i18n - translations (#34551)](https://github.com/twentyhq/twenty/commit/3505d473908b5ba6a52852cd36b212e641aacc00) | twenty-pr[bot] |
-| 2026-12-28 | [Keep the example query out of the export error message text (#33881)](https://github.com/twentyhq/twenty/commit/4fa5a3b8d5bc64cb8f31ef56340d4e0a1920c01b) | BOHEUS |
+| 2026-12-29 | [i18n - translations (#34621)](https://github.com/twentyhq/twenty/commit/9f034166d6ec39b969acae8caf41563ba7daa728) | twenty-pr[bot] |
+| 2026-12-29 | [Show the sender in the inbox last message (#34599)](https://github.com/twentyhq/twenty/commit/2a5459adb2b10a63780c602fb6504a40a6062f69) | bosiraphael |
+| 2026-12-29 | [i18n - docs translations (#34619)](https://github.com/twentyhq/twenty/commit/63ab6c7425283bde3f3345d23c9eba30f3ed3689) | twenty-pr[bot] |
+| 2026-12-29 | [Dispatch workflow triggers from trigger rows (#34515)](https://github.com/twentyhq/twenty/commit/2cc243e5b506f42af7df98a03dbf396fd2f898e6) | FelixMalfait |
+| 2026-12-29 | [Fix flaky system relation index deletion integration test (#34614)](https://github.com/twentyhq/twenty/commit/a1ca742e93c553371d50104753bb25206da112af) | FelixMalfait |
+| 2026-12-29 | [Add the column and table for restricting OAuth client installs (#34615)](https://github.com/twentyhq/twenty/commit/025ad3e2e682cbba82a0affab10c3c6d6d623658) | FelixMalfait |
+| 2026-12-29 | [i18n - translations (#34616)](https://github.com/twentyhq/twenty/commit/cc31bdbecced16a0b99d528e2acdd094170b452c) | twenty-pr[bot] |
+| 2026-12-29 | [[2.77] Let a conversation follow record changes (#34572)](https://github.com/twentyhq/twenty/commit/788f50a05354473a570b1fa146b9165017f43647) | FelixMalfait |
+| 2026-12-29 | [Enforce the api and profile OAuth scopes (#34587)](https://github.com/twentyhq/twenty/commit/543062c21802c89ec44d889aa32c5f7160f56d41) | FelixMalfait |
+| 2026-12-29 | [Dispatch logic function and agent triggers from trigger rows (#34504)](https://github.com/twentyhq/twenty/commit/44ea6bda34dc563e3cb664374e452643d3b319c3) | FelixMalfait |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

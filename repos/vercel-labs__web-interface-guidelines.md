@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1.5k |
+| ⭐ **Stars** | 1.6k |
 | 🍴 **Forks** | 107 |
 | 🐞 **Open issues + PRs** | [4](https://github.com/vercel-labs/web-interface-guidelines/issues) |
 | 💻 **Languages** | Shell 100% |

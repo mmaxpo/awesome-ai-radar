@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 15.0k |
 | 🍴 **Forks** | 2.3k |
-| 🐞 **Open issues + PRs** | [43](https://github.com/botpress/botpress/issues) |
+| 🐞 **Open issues + PRs** | [45](https://github.com/botpress/botpress/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `ai` `botpress` `chatgpt` `gpt` `llm` `openai` `prompt` `ai-agents` `ai-customer-support` `customer-service` `customer-support` `helpdesk` `human-handoff` |
-| 🕒 **Last activity** | 2026-12-23 (4d ago) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2016-11-16 |
 | 📦 **Latest release** | [v12.30.9](https://github.com/botpress/botpress/releases/tag/v12.30.9) — 2023-06-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 349.3 MB |
+| 💾 **Size** | 353.7 MB |
 | 🌐 **Website** | https://botpress.com |
 
 ## 📦 Recent releases
@@ -89,6 +89,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [fix(llmz): stop showing the model text it wrote after ■end as if it h…](https://github.com/botpress/botpress/commit/e4b9b26685dc6fca4aad9d7fed1e527b45103567) | aj-botpress |
 | 2026-12-23 | [docs: refresh README to reflect Botpress's focus on customer support …](https://github.com/botpress/botpress/commit/9d1a032844c7ea9e36612556b2013645f4d3aa6d) | franklevasseur |
 | 2026-12-21 | [fix(integrations/line): wrap Flex text so long questions and card tex…](https://github.com/botpress/botpress/commit/28ea4b6619f4c51f0f15231aeeb4f37acdcc0864) | OssamaElb |
 | 2026-12-17 | [fix(llmz): accept an answer wrapped in tags instead of treating the t…](https://github.com/botpress/botpress/commit/adf463a0f8e8417c85bc1a4445377677471d95a7) | SohaibDM |
@@ -98,7 +99,6 @@
 | 2026-12-16 | [fix(llmz): tell the model to pass plain values to tools and that the …](https://github.com/botpress/botpress/commit/63eb25b2afdd25955d9b1ee024e9ada89d5bc129) | SohaibDM |
 | 2026-12-16 | [fix(llmz): show multi-line results as raw text and keep most of the b…](https://github.com/botpress/botpress/commit/73e3800bca84e0443972715c86dd4a33fd47bdc5) | SohaibDM |
 | 2026-12-16 | [fix(llmz): hint to read a tool output's real shape after a parsing er…](https://github.com/botpress/botpress/commit/1c6b3ba129b1325968aa4ebd7e94d6e4a2e72828) | SohaibDM |
-| 2026-12-16 | [fix(llmz): send a placeholder exit answer back once so the model gets…](https://github.com/botpress/botpress/commit/b35c80255ec14699e15bc659a7fb5265bdb87729) | SohaibDM |
 
 [See all commits ↗](https://github.com/botpress/botpress/commits)
 

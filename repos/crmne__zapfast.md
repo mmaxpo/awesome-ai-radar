@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 6.7k |
-| 🍴 **Forks** | 772 |
-| 🐞 **Open issues + PRs** | [256](https://github.com/crmne/zapfast/issues) |
+| ⭐ **Stars** | 6.9k |
+| 🍴 **Forks** | 787 |
+| 🐞 **Open issues + PRs** | [290](https://github.com/crmne/zapfast/issues) |
 | 💻 **Languages** | Rust 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `chat` `desktop-app` `egui` `linux` `macos` `messaging` `rust` `whatsapp` `whatsapp-client` `windows` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-08-29 |
 | 📦 **Latest release** | [v0.23.0](https://github.com/crmne/zapfast/releases/tag/v0.23.0) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.23.0](https://github.com/crmne/zapfast/releases/tag/v0.23.0) — ZapFast v0.23.0
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > ZapFast 0.23.0 fixes videos that phones refused to open, and adds a lot to daily use: draw on a picture before you send it, change a caption after you sent it, pause a voice message and listen back, send a contact card, and join a private group from its invitation. The whole window can now be read from right to left, with new Arabic, Hebrew, Czech and Ukrainian translations.
 > ![ZapFast 0.23.0 in the light theme](https://github.com/crmne/zapfast/releases/download/v0.23.0/zapfast-0.23.0-light.png)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.23.0-beta.3](https://github.com/crmne/zapfast/releases/tag/v0.23.0-beta.3) — ZapFast v0.23.0-beta.3 _(pre-release)_
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > This is the third beta of ZapFast 0.23.0, for trying the new version before everyone gets it. It passes the automated tests on Linux, Windows and macOS, but some of what is new has only been tried with sample data, not on a real account. If you want the version that is known to work, stay on [0.22.2](https://github.com/crmne/zapfast/releases/tag/v0.22.2).
 > **Download the beta:** [Mac](https://github.com/crmne/zapfast/releases/download/v0.23.0-beta.3/zapfast-v0.23.0-beta.3-macos-universal.dmg) · [Windows](https://github.com/crmne/zapfast/releases/download/v0.23.0-beta.3/zapfast-v0.23.0-beta.3-x86_64-pc-windows-msvc.msi) · [Windows ARM](https://github.com/crmne/zapfast/releases/download/v0.23.0-beta.3/zapfast-v0.23.0-beta.3-aarch64-pc-windows-msvc.msi) · [Linux](https://github.com/crmne/zapfast/releases/download/v0.23.0-beta.3/zapfast-v0.23.0-beta.3-x86_64-unknown-linux-gnu.tar.gz) · [Linux ARM](https://github.com/crmne/zapfast/releases/download/v0.23.0-beta.3/zapfast-v0.23.0-beta.3-aarch64-unknown-linux-gnu.tar.gz)
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.23.0-beta.1](https://github.com/crmne/zapfast/releases/tag/v0.23.0-beta.1) — ZapFast v0.23.0-beta.1 _(pre-release)_
-<sub>2026-12-25 · 3d ago</sub>
+<sub>2026-12-25 · 4d ago</sub>
 
 > This is a beta of ZapFast 0.23.0, for trying the new version before everyone gets it. It passes the automated tests on Linux, Windows and macOS, but most of what is new has only been tried with sample data, not on a real account. If you want the version that is known to work, stay on [0.22.2](https://github.com/crmne/zapfast/releases/tag/v0.22.2).
 > **Download the beta:** [Mac](https://github.com/crmne/zapfast/releases/download/v0.23.0-beta.1/zapfast-v0.23.0-beta.1-macos-universal.dmg) · [Windows](https://github.com/crmne/zapfast/releases/download/v0.23.0-beta.1/zapfast-v0.23.0-beta.1-x86_64-pc-windows-msvc.msi) · [Windows ARM](https://github.com/crmne/zapfast/releases/download/v0.23.0-beta.1/zapfast-v0.23.0-beta.1-aarch64-pc-windows-msvc.msi) · [Linux](https://github.com/crmne/zapfast/releases/download/v0.23.0-beta.1/zapfast-v0.23.0-beta.1-x86_64-unknown-linux-gnu.tar.gz) · [Linux ARM](https://github.com/crmne/zapfast/releases/download/v0.23.0-beta.1/zapfast-v0.23.0-beta.1-aarch64-unknown-linux-gnu.tar.gz)
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.22.2](https://github.com/crmne/zapfast/releases/tag/v0.22.2) — ZapFast v0.22.2
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > ZapFast 0.22.2 is mostly fixes: the other person's voice no longer crackles on calls, touchscreens can scroll a chat, large accounts stay smooth while you search, and Windows no longer needs the Visual C++ runtime installed. Meta AI's replies can be read on accounts linked long ago, YouTube links show a preview again, and pasting text you copied in ZapFast no longer freezes it on Wayland. You can now also choose your microphone, speaker and camera.
 > **Download ZapFast:** [Mac](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-v0.22.2-macos-universal.dmg) · [Windows](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-v0.22.2-x86_64-pc-windows-msvc.msi) · [Windows ARM](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-v0.22.2-aarch64-pc-windows-msvc.msi) · [Linux](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-v0.22.2-x86_64-unknown-linux-gnu.tar.gz) · [Linux ARM](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-v0.22.2-aarch64-unknown-linux-gnu.tar.gz) · [AppImage](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-0.22.2-x86_64.AppImage) · [AppImage ARM](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-0.22.2-aarch64.AppImage) · [Flatpak](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-v0.22.2-x86_64.flatpak) · [Debian/Ubuntu](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast_0.22.2_amd64.deb) · [Fedora/openSUSE](https://github.com/crmne/zapfast/releases/download/v0.22.2/zapfast-0.22.2-1.x86_64.rpm)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [Update Rust crate zbus to v5.19.1 [SECURITY] (#1748)](https://github.com/crmne/zapfast/commit/fe323fdcb98089000ee0d7411adc725b7f7e420a) | renovate[bot] |
+| 2026-12-28 | [Add the signing key before installing a downloaded RPM on openSUSE (#…](https://github.com/crmne/zapfast/commit/5597292dc3dcc999c3e2cd74732e469c974d4eb3) | crmne |
+| 2026-12-28 | [Sign the RPM files with native-packages 0.18.0 (#1726)](https://github.com/crmne/zapfast/commit/6bce24b1fb1abc7fc80049152e9cc3b2bb2d7893) | crmne |
+| 2026-12-28 | [Fix archive unlock when Windows redirects AppData to a package's Loca…](https://github.com/crmne/zapfast/commit/c0123160f126abacb29231ccc2fbc046ba6c2b23) | maxiumpro |
+| 2026-12-28 | [Keep an attachment's extension when it is renamed in Save as (#1762)](https://github.com/crmne/zapfast/commit/98c33ace054dc6e728dad724b9f6cb8ce5c1d6df) | arthurMPBBY |
+| 2026-12-28 | [Run ffmpeg without a console window on Windows (#1761)](https://github.com/crmne/zapfast/commit/f745e9531b117e7db30041ef43472b20532b0058) | arthurMPBBY |
+| 2026-12-28 | [Move the custom title bar's buttons to the left in Arabic and Hebrew …](https://github.com/crmne/zapfast/commit/2cff1f8bd31935e29678cc096efad7a48a3d2d96) | AbdullahHouso |
+| 2026-12-28 | [Move to fastframe 0.21.0](https://github.com/crmne/zapfast/commit/a08abba375bd6c00b49ba02126d0b99a97c8d0bf) | crmne |
+| 2026-12-28 | [Offer Always instead of 30 days when pinning a message](https://github.com/crmne/zapfast/commit/6ba95f796b8456080a73d59ba4ce98ee0082ff0a) | crmne |
 | 2026-12-27 | [Release 0.23.0](https://github.com/crmne/zapfast/commit/94d469c3f3da4be03a355907e8b81f9a9ac0fc44) | crmne |
-| 2026-12-27 | [Update the translation catalogs](https://github.com/crmne/zapfast/commit/7f3eaa7800f73c58eace3cdc28f85f6674240eab) | crmne |
-| 2026-12-27 | [Describe what 0.23.0 brings as released in the docs](https://github.com/crmne/zapfast/commit/6a78865483137b99e0907bf28e807f56055fa63e) | crmne |
-| 2026-12-27 | [Release 0.23.0-beta.3](https://github.com/crmne/zapfast/commit/902b5d5730a9a0f3e67bf40115376cc25d09bb41) | crmne |
-| 2026-12-27 | [Keep the formatting marks of a message copied whole](https://github.com/crmne/zapfast/commit/6079d3b33a69e7181bce31cd22b60a5f1fc5ae29) | crmne |
-| 2026-12-27 | [Say in the menu when a message is too old to edit](https://github.com/crmne/zapfast/commit/d08165b58be20fdcbdb42557668076a7bc91e731) | crmne |
-| 2026-12-27 | [Draw albums, view once and unsupported messages as cards](https://github.com/crmne/zapfast/commit/99b5e6a951aab8f471fbe10f49fd4c933951cc02) | crmne |
-| 2026-12-27 | [Leave room for the top edge of the reply bar](https://github.com/crmne/zapfast/commit/7c81fad310b0ff15d7db8b4df8bdc6473f9361cd) | crmne |
-| 2026-12-27 | [Give a picture longer to load in tests on a busy machine](https://github.com/crmne/zapfast/commit/7028a73dcf4c965a43db241500e8c451dcac334e) | crmne |
-| 2026-12-27 | [Show Muse's name and picture (#1557)](https://github.com/crmne/zapfast/commit/e96c53e90a22d8bcfb4954c8665a9981cabbe17d) | c101639 |
 
 [See all commits ↗](https://github.com/crmne/zapfast/commits)
 

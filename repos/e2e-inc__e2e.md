@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 15.4k |
-| 🍴 **Forks** | 916 |
-| 🐞 **Open issues + PRs** | [172](https://github.com/e2e-inc/e2e/issues) |
+| 🍴 **Forks** | 917 |
+| 🐞 **Open issues + PRs** | [195](https://github.com/e2e-inc/e2e/issues) |
 | 💻 **Languages** | TypeScript 89% · Rust 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `e2e` `e2e-testing` `end-to-end-testing` `mobile` `mobile-testing` `playwright` `web` `ai-testing` `automation-testing` `qa` `test-automation` `testing` `testing-framework` `testing-tools` `ui-testing` `agentic-testing` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-07-22 |
 | 📦 **Latest release** | [@e2e-dev/core@0.26.1](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/core%400.26.1) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 178.4 MB |
+| 💾 **Size** | 186.6 MB |
 | 🌐 **Website** | https://e2e.com |
 
 ## 📦 Recent releases
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [refactor(cache): simplify file store and cache CLI (#4426)](https://github.com/e2e-inc/e2e/commit/6daabc6c55b94a09a2a910a50d94a1fd383c232a) | okwasniewski |
-| 2026-12-28 | [fix(mobile-experimental): name Android controls and scroll past bars …](https://github.com/e2e-inc/e2e/commit/a77cb01c7dff8d6f5ca1b14032e84470dcc16b3e) | okwasniewski |
-| 2026-12-28 | [fix(mobile): restart an Android app stuck behind its crash dialog (#4…](https://github.com/e2e-inc/e2e/commit/25783f305856cf800f2069133e513f60c62c8658) | okwasniewski |
-| 2026-12-28 | [fix(mobile-experimental): unlock an emulator the engine boots (#4420)](https://github.com/e2e-inc/e2e/commit/67d3afcd9f59b00d669b3b12c476cc48f5d98384) | okwasniewski |
-| 2026-12-28 | [fix(web): fail doctor and install when glibc is too old for a browser…](https://github.com/e2e-inc/e2e/commit/8d0b1bccee973ad9237004e245b17db599a8d3b7) | okwasniewski |
-| 2026-12-28 | [fix(mobile-experimental): tap iPad tabs and the split view sidebar bu…](https://github.com/e2e-inc/e2e/commit/e81507b897c3a2f89961924d21d789b44cdffbb4) | okwasniewski |
-| 2026-12-28 | [fix(core): tell an agent to type a value that is no secret (#4412)](https://github.com/e2e-inc/e2e/commit/616ef7c119c36466b486f78b902f7c7a8a9a21ad) | okwasniewski |
-| 2026-12-28 | [feat(expect): set expect.poll intervals in the config (#4243)](https://github.com/e2e-inc/e2e/commit/653e85e9595556917579a6527523366e7d1bb7d0) | michal-e2e |
-| 2026-12-28 | [chore(contributing): drop linked-issue requirement for PRs (#4410)](https://github.com/e2e-inc/e2e/commit/385bcbe34272be6bf5d259e93d5706ce641afe91) | okwasniewski |
-| 2026-12-28 | [perf(e2e): cut runner startup, worker memory, and IPC overhead (#4363)](https://github.com/e2e-inc/e2e/commit/645b90f45be4bd8b074f44348627433089892a29) | okwasniewski |
+| 2026-12-29 | [fix(web): name the page navigation that replaced navigate() or reload…](https://github.com/e2e-inc/e2e/commit/2d0afc3c0973bf5ce22b3ba22033ff6408dc9b88) | okwasniewski |
+| 2026-12-29 | [fix(electron): give an untitled view or webview guest no host window …](https://github.com/e2e-inc/e2e/commit/c4073a772b82649ebece534b55bbcc29b2ae98ab) | kdy1 |
+| 2026-12-29 | [fix(dom): scale stroked SVG boxes by CSS zoom in Firefox (ENG-2747) (…](https://github.com/e2e-inc/e2e/commit/6ec97fc9c0e69bc83e3aa7d388e5d31a4bd9bf9a) | kdy1 |
+| 2026-12-29 | [fix(dom): keep WebKit closed shadow roots after document.open() and i…](https://github.com/e2e-inc/e2e/commit/262ac670659f3bd3a06662cff95d839a9aa364b8) | kdy1 |
+| 2026-12-29 | [fix(electron): fail a download wait at once when the app cancels in w…](https://github.com/e2e-inc/e2e/commit/02e900f0ae2aa454744828853d7e2617f78aa2f1) | kdy1 |
+| 2026-12-29 | [fix(web): report a bad context.setViewport size as INVALID_ARGUMENT (…](https://github.com/e2e-inc/e2e/commit/6b73c87d14943617f804760b3510fefb81423ab2) | kdy1 |
+| 2026-12-29 | [fix(dom): name an element moved into a frame after a read (ENG-2956) …](https://github.com/e2e-inc/e2e/commit/522f4ef2b02b3bcf991a23a2ee825acf6288a5b2) | kdy1 |
+| 2026-12-29 | [fix(mobile-experimental): fill only the app a field was found in (#4432)](https://github.com/e2e-inc/e2e/commit/9c08754534cb5dc5258091780ad7b8ff12c65a75) | okwasniewski |
+| 2026-12-29 | [fix(web): fail context calls at once after a Chromium tab crash (ENG-…](https://github.com/e2e-inc/e2e/commit/0fa093029e36490551d806359a7e47408faa596d) | kdy1 |
+| 2026-12-29 | [fix(web): wait for a pending navigation before a read retries on Fire…](https://github.com/e2e-inc/e2e/commit/ac9972f587a3f01d1933c6a54ae78b83491b31f2) | kdy1 |
 
 [See all commits ↗](https://github.com/e2e-inc/e2e/commits)
 

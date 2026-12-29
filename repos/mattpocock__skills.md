@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 359.1k |
-| 🍴 **Forks** | 30.4k |
-| 🐞 **Open issues + PRs** | [228](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 360.2k |
+| 🍴 **Forks** | 30.5k |
+| 🐞 **Open issues + PRs** | [227](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 67% · JavaScript 33% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
@@ -92,6 +92,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [docs: add internal aihero.dev links to 4 skill docs (round 2) (#1657)](https://github.com/mattpocock/skills/commit/558baad362af1352fb24c7998d758ba15ed8d581) | joelhooks |
 | 2026-12-27 | [implement: call tdd before changing behaviour (#1654)](https://github.com/mattpocock/skills/commit/a4351dd7ce7ab86cc94a183efb05abaccbae2470) | mattpocock |
 | 2026-12-27 | [improve-codebase-architecture: drop Mermaid's loose security level (#…](https://github.com/mattpocock/skills/commit/7abba51febbd2ba636a1b9198192ab673f650af2) | mattpocock |
 | 2026-12-27 | [Revert "grilling: stop after the summary; act only on an explicit req…](https://github.com/mattpocock/skills/commit/5f1b898d6bba14deb58e3055ae5333753333b245) | mattpocock |
@@ -101,7 +102,6 @@
 | 2026-12-23 | [domain-modeling: qualify generic nouns (#1642)](https://github.com/mattpocock/skills/commit/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280) | mattpocock |
 | 2026-12-19 | [GitLab template: glab mr note create (#1629)](https://github.com/mattpocock/skills/commit/6634aff3416b6cd9cc6ac825ab68349096ff35eb) | mattpocock |
 | 2026-12-18 | [wizard: re-prompt on an undecodable .env value instead of wiping it (…](https://github.com/mattpocock/skills/commit/349eb107553f051004ac8fb48323ba4e0e804193) | mattpocock |
-| 2026-12-17 | [wayfinder: a map isn't done until Not yet specified is empty (#1621)](https://github.com/mattpocock/skills/commit/61703f8f71d668e40369940cc95e0d758d02e67b) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

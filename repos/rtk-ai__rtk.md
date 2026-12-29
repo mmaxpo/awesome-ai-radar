@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 91.5k |
+| ⭐ **Stars** | 91.6k |
 | 🍴 **Forks** | 6.0k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/rtk-ai/rtk/issues) |
 | 💻 **Languages** | Rust 97% · Shell 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agentic-coding` `ai-coding` `anthropic` `claude-code` `cli` `command-line-tool` `cost-reduction` `developer-tools` `llm` `open-source` `productivity` `rust` `token-optimization` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-01-22 |
 | 📦 **Latest release** | [dev-1.4.1-rc.741](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.741) — 2026-12-26 |
 | 🌿 **Default branch** | `develop` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [dev-1.4.1-rc.741](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.741) _(pre-release)_
-<sub>2026-12-26 · 2d ago</sub>
+<sub>2026-12-26 · 3d ago</sub>
 
 > _No notes._
 
@@ -46,17 +46,17 @@
 > _No notes._
 
 ### [dev-1.4.1-rc.739](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.739) _(pre-release)_
-<sub>2026-12-25 · 3d ago</sub>
+<sub>2026-12-25 · 4d ago</sub>
 
 > _No notes._
 
 ### [dev-1.4.1-rc.736](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.736) _(pre-release)_
-<sub>2026-12-17 · 10d ago</sub>
+<sub>2026-12-17 · 11d ago</sub>
 
 > _No notes._
 
 ### [dev-1.4.1-rc.735](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.735) _(pre-release)_
-<sub>2026-12-17 · 11d ago</sub>
+<sub>2026-12-17 · 12d ago</sub>
 
 > _No notes._
 

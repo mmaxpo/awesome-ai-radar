@@ -26,17 +26,17 @@
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1) — 2026-12-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1448.5 MB |
+| 💾 **Size** | 1450.3 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1) — TensorFlow 2.22.1
-<sub>2026-12-22 · 6d ago</sub>
+<sub>2026-12-22 · 7d ago</sub>
 
 > **Release 2.22.1**
 > **TensorFlow**
@@ -44,7 +44,7 @@
 > * **XLA GPU Compiler (`AlgebraicSimplifierVisitor::HandleReduceWindow`):** Preserves element-type conversions and scalar constants during `cumsum` `ReduceWindow` simplification, fixing an XLA GPU `CHECK` failure when compiling models such as KerasHub's `DiffusionGemmaBlockDiffusionLM` ([#131345](https://github.com/tensorflow/tensorflow/issues/131345), [#131447](https://github.com/tensorflow/tensorflow/pull/131447)).
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 27d ago</sub>
+<sub>2026-11-30 · 28d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [[XLA][XTile] Emit sequential-loop scatter in fusion emitter](https://github.com/tensorflow/tensorflow/commit/6fff9c21f1fa41a7930e5f4911740e8ffbe8cf01) | pifon2a |
-| 2026-12-28 | [PR #54797: [XLA:GPU][oneAPI] Generate oneDNN OpenCL kernel sources th…](https://github.com/tensorflow/tensorflow/commit/9112895e4500e194fc022ac11f787e1d630693c2) | mdfaijul |
-| 2026-12-28 | [[XLA:GPU] Run representative Triton lit tests under new_config too](https://github.com/tensorflow/tensorflow/commit/c8729714ca1e353e2a1f2ba48d0a9a7d762aa817) | metaflow |
-| 2026-12-28 | [[XLA:CPU] Test legacy tiling parity and loop fallback under new_config](https://github.com/tensorflow/tensorflow/commit/d751089a4e6b7d2ae5111a43b96d0f3385d2ded4) | metaflow |
-| 2026-12-28 | [[XLA:Tiling] Add legacy-to-TilingConfig converter behind new_config](https://github.com/tensorflow/tensorflow/commit/d9beb3bbdc0db993afb8dc53e2e8d19c6e495ff4) | metaflow |
-| 2026-12-28 | [PR #56089: [ROCm] Set the full AMDGPU triple when the input module ha…](https://github.com/tensorflow/tensorflow/commit/391de6bad6166898a8026aa91237dce0cb36657d) | hsharsha |
-| 2026-12-28 | [PR #54990: [ROCm] [GFX12] Match correct barrier instructions in tilin…](https://github.com/tensorflow/tensorflow/commit/73e11bcb02bb7eb2d502dc4984857f4f915dfc52) | Exile333 |
-| 2026-12-28 | [Add CPU AOT tests for RngSeedThunk and RngGetAndUpdateStateThunk.](https://github.com/tensorflow/tensorflow/commit/8f49cdf3ae80397e5422cfc921e09a8f48d351a6) | mydatascience |
-| 2026-12-28 | [[XLA][XTile] Add xtile.scatter op and Triton lowering](https://github.com/tensorflow/tensorflow/commit/d203e1bca84724b9e36c021f697ad204bb963b77) | pifon2a |
-| 2026-12-28 | [[XLA:OSS] Temporarily make JAX Linux x86 AMD Instinct GPU non-blocking](https://github.com/tensorflow/tensorflow/commit/a6eb06217afbcd4377c5a88015f38e17f33344a8) | tensorflower-gardener |
+| 2026-12-29 | [Migrate CPU and Triton codegen callers to SymbolicExprContext.](https://github.com/tensorflow/tensorflow/commit/8eb0e99e7a43459ec636420154199515cef2e092) | pifon2a |
+| 2026-12-29 | [Support multi-index-dimension gather in symbolic tiling and XTile cod…](https://github.com/tensorflow/tensorflow/commit/aecd005557ac42cf9a6980cd3b175f29f5744d53) | pifon2a |
+| 2026-12-29 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/76474c5622e40ce6b1e11a789ddf163355bb2bc5) | tensorflower-gardener |
+| 2026-12-29 | [PR #56268: [ROCm] Use MI350 Triton configs on gfx1250](https://github.com/tensorflow/tensorflow/commit/064061e5146ff9177e92269fc8af7d12eedb5538) | zoranjovanovic-ns |
+| 2026-12-29 | [[XLA] Reland: Hoist transpose bitcast out of slice(bitcast(concat(...)))](https://github.com/tensorflow/tensorflow/commit/01ee6c3982bc31281fff60e89117eb1576016c5c) | ilya-biryukov |
+| 2026-12-29 | [[XLA:GPU] Emit non-default-layout reductions and inserts in physical …](https://github.com/tensorflow/tensorflow/commit/dcbfe680cdfd31f4a9e7847bf9e31c21c20ffb33) | ilya-biryukov |
+| 2026-12-29 | [Tableify cost model metrics](https://github.com/tensorflow/tensorflow/commit/c7115585508da77dce10b67869003a0678264487) | nputikhin |
+| 2026-12-29 | [Migrate shared emitter callers to SymbolicExprContext.](https://github.com/tensorflow/tensorflow/commit/7b90b67bf14b9fe3d136a5aec8107e5f1307a682) | pifon2a |
+| 2026-12-29 | [Migrate GPU emitter callers to SymbolicExprContext.](https://github.com/tensorflow/tensorflow/commit/d01cb9ffa776a441da6226c9100ac0d80489151b) | pifon2a |
+| 2026-12-29 | [Migrate xtile callers to SymbolicExprContext.](https://github.com/tensorflow/tensorflow/commit/13bfab960d0ce99d5e76c0002cc679521cdff068) | pifon2a |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 72% · TypeScript 21% · JavaScript 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `react-flow` `chatgpt` `large-language-models` `generative-ai` `agents` `multiagent` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2023-02-08 |
 | 📦 **Latest release** | [v1.14.1](https://github.com/langflow-ai/langflow/releases/tag/v1.14.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1816.2 MB |
+| 💾 **Size** | 1815.3 MB |
 | 🌐 **Website** | http://www.langflow.org |
 
 ## 📦 Recent releases
 
 ### [v1.14.1](https://github.com/langflow-ai/langflow/releases/tag/v1.14.1) — 1.14.1
-<sub>2026-12-15 · 12d ago</sub>
+<sub>2026-12-15 · 13d ago</sub>
 
 > **Component compatibility changes**
 > No acknowledged component contract breaks were found.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.14.0](https://github.com/langflow-ai/langflow/releases/tag/v1.14.0) — 1.14.0
-<sub>2026-12-08 · 19d ago</sub>
+<sub>2026-12-08 · 20d ago</sub>
 
 > **Component compatibility changes**
 > **ALTK Agent retirement in langflow**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.13.5](https://github.com/langflow-ai/langflow/releases/tag/v1.13.5) — 1.13.5
-<sub>2026-12-01 · 26d ago</sub>
+<sub>2026-12-01 · 27d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [ci: retry a Playwright shard's report upload when it fails (#17375)](https://github.com/langflow-ai/langflow/commit/f34206cffebd6b63451631dd6329fe91d1ca3a6f) | erichare |
+| 2026-12-28 | [ci: re-run a blocked nightly's failed test jobs once (#17354)](https://github.com/langflow-ai/langflow/commit/c81c0d109317f918628f286a96d063999f7b4ed7) | erichare |
 | 2026-12-26 | [fix(ci): fall back from unzip when extracting Windows Playwright blob…](https://github.com/langflow-ai/langflow/commit/25c7159367cea9af589d15b446d375792d9b4de5) | erichare |
 | 2026-12-23 | [fix(ci): retry PyPI lookups before nightly bundle publishing (#17272)](https://github.com/langflow-ai/langflow/commit/b5ba8b0c219808e92c3d3478fd21886f049a8e8e) | erichare |
 | 2026-12-22 | [ci: temporarily skip the Slack notification in nightly builds (#17258)](https://github.com/langflow-ai/langflow/commit/e4cbb6861ef2faa30c4abd5bc488e8d78a613bb9) | erichare |
@@ -102,8 +104,6 @@
 | 2026-12-15 | [chore: merge release-1.14.1 into main](https://github.com/langflow-ai/langflow/commit/b9ba7fa3c00f41809ed0ba8e012e84b2f302e741) | erichare |
 | 2026-12-15 | [feat(triggers): full-page events, simpler UI, scheduler fixes (#17069)](https://github.com/langflow-ai/langflow/commit/0557add260c75c95c4b89b17ae367b56eb24bbf2) | Cristhianzl |
 | 2026-12-15 | [fix(assistant): restrict source loaders in generated components (#17066)](https://github.com/langflow-ai/langflow/commit/d6f66c7cc49c31822e8552d8c885f2101049b3da) | erichare |
-| 2026-12-15 | [fix(lfx): skip warnings for sampled-out spans and log absent services…](https://github.com/langflow-ai/langflow/commit/2c4dd19d412a7eaaa5f2f50382fbccf1bc3b7334) | erichare |
-| 2026-12-15 | [fix(chat): render LaTeX math in chat messages (KaTeX, $$ / \( \) / \[…](https://github.com/langflow-ai/langflow/commit/9b97acaf70b65cc832215a5cae4d8d5e6fa7d31a) | olayinkaadelakun |
 
 [See all commits ↗](https://github.com/langflow-ai/langflow/commits)
 

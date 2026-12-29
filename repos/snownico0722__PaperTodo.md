@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 3.0k |
-| 🍴 **Forks** | 156 |
-| 🐞 **Open issues + PRs** | [43](https://github.com/snownico0722/PaperTodo/issues) |
+| 🍴 **Forks** | 157 |
+| 🐞 **Open issues + PRs** | [44](https://github.com/snownico0722/PaperTodo/issues) |
 | 💻 **Languages** | C# 92% · C 5% · JavaScript 1% · HTML 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `avalonedit` `csharp` `markdown` `minimalist` `notes` `todo` `windows` `wpf` `desktop` `note-taking` `productivity` `sticky-notes` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-05-27 |
 | 📦 **Latest release** | [v3.40](https://github.com/snownico0722/PaperTodo/releases/tag/v3.40) — 2026-10-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 108.3 MB |
+| 💾 **Size** | 108.2 MB |
 
 ## 📦 Recent releases
 
@@ -68,7 +68,7 @@
 > …
 
 ### [v3.31](https://github.com/snownico0722/PaperTodo/releases/tag/v3.31) — PaperTodo v3.31
-<sub>2026-08-30 · 3mo ago</sub>
+<sub>2026-08-30 · 4mo ago</sub>
 
 > <details>
 > <summary>简体中文更新日志</summary>

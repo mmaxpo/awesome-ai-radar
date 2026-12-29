@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1763.8 MB |
+| 💾 **Size** | 1766.5 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
 
 ### [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — PyTorch 2.16.0 Release
-<sub>2026-12-17 · 10d ago</sub>
+<sub>2026-12-17 · 11d ago</sub>
 
 > **PyTorch 2.16.0 Release Notes**
 > - [Highlights](#highlights)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [[Testcase Refactoring][FSDP] Gate device-specific tests by capability…](https://github.com/pytorch/pytorch/commit/d304b28900a71299de90591ffdf44257630a9037) | danieldale2026 |
-| 2026-12-28 | [[Testcase Refactoring] Add HardwareClassification to test_state_dict.…](https://github.com/pytorch/pytorch/commit/8155a0e0d68e9e83ea64ac2540a8e9464284b511) | Nicholasyhr |
-| 2026-12-28 | [[Testcase Refactoring] Refactor fusion regions tests with hw_classifi…](https://github.com/pytorch/pytorch/commit/e531378d2a042fc799532e115aa112c4a069e830) | leewayx |
-| 2026-12-28 | [[Test] Decouple unbacked SymInt tests from device selection (#193343)](https://github.com/pytorch/pytorch/commit/8b8543737ee7c652a089bbc9656a5b635015ad9e) | ll-pen |
-| 2026-12-28 | [[Testcase Refactoring][FSDP] Exercise PrivateUse1 test coverage (#191…](https://github.com/pytorch/pytorch/commit/c7c4fbe27fb83ec65749ad1ca8a0ef77f72ee143) | danieldale2026 |
-| 2026-12-28 | [[Testcase Refactoring] Add hardware classification for test_local_ten…](https://github.com/pytorch/pytorch/commit/5bbc02e694ce24c545b5bd0890fe0314de7ec4f5) | kurt739910017 |
-| 2026-12-28 | [[pr-review] Honor sandbox opt-in for the person requesting a review (…](https://github.com/pytorch/pytorch/commit/c1f5e66c405dab9668dbc68a2c67a39ad7e2968f) | huydhn |
-| 2026-12-28 | [[CUDA] Give torch.cuda.graph a default capture stream per device (#21…](https://github.com/pytorch/pytorch/commit/cda404e42133df945d2656018d3b72411449998f) | sujuyu |
-| 2026-12-28 | [[Testcase Refactoring] Migrate test_efficient_conv_bn_eval from copy_…](https://github.com/pytorch/pytorch/commit/a40966056786ca47391b16e7c6d5e33afe025699) | leewayx |
-| 2026-12-28 | [[Test][XPU] Remove XPU skip on test_memcpy_synchronization (torch-xpu…](https://github.com/pytorch/pytorch/commit/0ebfdf9a3218406eb14b9a3523660e4f907d529e) | daisyden |
+| 2026-12-29 | [[Testcase Refactoring] Make test/test_nn.py pass the test-case linter…](https://github.com/pytorch/pytorch/commit/80f386d37d1c6b8319e2726b56eaef3ab33de67c) | KarhouTam |
+| 2026-12-29 | [[Testcase Refactoring] Classify TestNN as GENERIC and isolate its acc…](https://github.com/pytorch/pytorch/commit/2cdd2518bc216bb18c34a498289eb890711be739) | KarhouTam |
+| 2026-12-29 | [[Testcase Refactoring] Extract the CPU-only test/test_nn.py tests int…](https://github.com/pytorch/pytorch/commit/c01c2bfedfaafb266e4021c0785fd149b79f4067) | KarhouTam |
+| 2026-12-29 | [[Testcase Refactoring] Move the CUDA-specific test/test_nn.py tests i…](https://github.com/pytorch/pytorch/commit/a8e763ddbe25d7fb0cc42910ef85114c873f534c) | KarhouTam |
+| 2026-12-29 | [[Testcase Refactoring] Widen the historical @onlyCUDA decorators in t…](https://github.com/pytorch/pytorch/commit/8a873e00c1434c0b7bf92ac58c8ff5cc9f1f42b4) | KarhouTam |
+| 2026-12-29 | [[inductor][EZ] Tighten decomposition table typing (#209870)](https://github.com/pytorch/pytorch/commit/0f9d44b4239dcaba9c0eddf78fe24e3fef23d4dc) | KarhouTam |
+| 2026-12-29 | [[Testcase Refactoring] Migrate test_inductor_annotations and test_ind…](https://github.com/pytorch/pytorch/commit/687dc8120f5ed0bdd5da63cc2ea1eb8016a47999) | leewayx |
+| 2026-12-29 | [[Testcase Refactoring]Make test_binary_cmp device-generic and add hw_…](https://github.com/pytorch/pytorch/commit/78f7afd24fcde9ab3711a62ec337a9d6485f2613) | youlituao |
+| 2026-12-29 | [[debug mode] Do not hash functional collectives before their wait (#2…](https://github.com/pytorch/pytorch/commit/2d9d11f4e79f30eff5ca3eea4064b900cde27c68) | PrakharSingh42 |
+| 2026-12-29 | [[Testcase Refactoring] Add hardware classification for test_tp_checkp…](https://github.com/pytorch/pytorch/commit/960246543a8509e00f29131d09e7865327b16239) | kurt739910017 |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

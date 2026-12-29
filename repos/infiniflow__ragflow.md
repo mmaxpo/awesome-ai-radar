@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 96.2k |
+| ⭐ **Stars** | 96.4k |
 | 🍴 **Forks** | 11.8k |
-| 🐞 **Open issues + PRs** | [1.3k](https://github.com/infiniflow/ragflow/issues) |
+| 🐞 **Open issues + PRs** | [1.2k](https://github.com/infiniflow/ragflow/issues) |
 | 💻 **Languages** | Go 72% · TypeScript 22% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 214.1 MB |
+| 💾 **Size** | 215.6 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from 82722ef34a35f18ab7c1aa94b8d0b854de9659ee at 2026-12-28 13:14:49+00:00
+> Release nightly created from c98cedfb4a6c6b026bbd84983b1708ea74566770 at 2026-12-29 13:13:30+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · 21d ago</sub>
+<sub>2026-12-07 · 22d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -63,7 +63,7 @@
 > …
 
 ### [v1.0.0-rc3](https://github.com/infiniflow/ragflow/releases/tag/v1.0.0-rc3)
-<sub>2026-10-30 · 1mo ago</sub>
+<sub>2026-10-30 · 2mo ago</sub>
 
 > 1.0.0-rc3 is the third and final release candidate before the official v1.0.0 release. It fixes several issues found in rc2 and introduces new features and enhancements.
 > **Key updates:**
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [docs: match List documents examples to the Go API (#24261)](https://github.com/infiniflow/ragflow/commit/82722ef34a35f18ab7c1aa94b8d0b854de9659ee) | liiider |
-| 2026-12-28 | [docs(sdk): correct the Python list_chunks signature and example (#23534)](https://github.com/infiniflow/ragflow/commit/1a726e6fcc9bbd8b9e492b8a4884ccf60e331791) | remote-controlled-man |
-| 2026-12-28 | [docs(agents): remove desktop file pair that no longer exists (#24234)](https://github.com/infiniflow/ragflow/commit/3e42504ee38624169adea0bdfeba2dd6447ae044) | aditi-p31 |
-| 2026-12-28 | [chore: update CODEOWNERS ownership (#24335)](https://github.com/infiniflow/ragflow/commit/425c87c92fb820ce2db9ec07c52e72000601f9fb) | yuzhichang |
-| 2026-12-28 | [Fix migration check tool (#24334)](https://github.com/infiniflow/ragflow/commit/388df865175d33c4c2cf0517777d724fe881bcc9) | wangq8 |
-| 2026-12-28 | [test(common): make the vector-column vocabulary guard Windows-safe (#…](https://github.com/infiniflow/ragflow/commit/9854450fd5ec021cdee8dd72e3b6e3d18fd7dbd0) | DZH166 |
-| 2026-12-28 | [fix(ingestion): preserve chunk metadata across indexing and edits (#2…](https://github.com/infiniflow/ragflow/commit/501dd0639c829c4572ca0990181ffbfeb4a4d4e2) | jay77721 |
-| 2026-12-28 | [fix(executor): Prohibit the release of non-compliant legacy pipelines…](https://github.com/infiniflow/ragflow/commit/1732fae8edc2e3cceb57784c42aa242b29066281) | cike8899 |
-| 2026-12-28 | [fix(syncer): keep an RSS item's own title, link and description (#24238)](https://github.com/infiniflow/ragflow/commit/afd145c138af71ed3d8217355e77b4fcf60c8eab) | Aman4563 |
-| 2026-12-28 | [fix(migrate): judge model status within provider (#24328)](https://github.com/infiniflow/ragflow/commit/71d094d26d735389602e3a4f8f7b639d444ceb03) | Lynn-Inf |
+| 2026-12-29 | [Sync ee files (#24430)](https://github.com/infiniflow/ragflow/commit/c98cedfb4a6c6b026bbd84983b1708ea74566770) | wangq8 |
+| 2026-12-29 | [refactor(canvas): move version resolution into service (#24411)](https://github.com/infiniflow/ragflow/commit/c9b1c0c1d5e583fc8c215f16673ae74645a23e3f) | 6ba3i |
+| 2026-12-29 | [Sync ee files (#24420)](https://github.com/infiniflow/ragflow/commit/c3bbe62c62123d7b23880a84c6d7c49ad4c706b1) | wangq8 |
+| 2026-12-29 | [feat(agent): add Scrape.do extract tool [CE] (#24170)](https://github.com/infiniflow/ragflow/commit/d257f75c4c403e088072ab71797908f3a86b9635) | bugrahansss |
+| 2026-12-29 | [perf(ingestion): load cached embeddings in batches when indexing docu…](https://github.com/infiniflow/ragflow/commit/50a698cb07572fbf1b82a112bb91b1126860238c) | jay77721 |
+| 2026-12-29 | [fix(sdk): keep private attributes out of Base.to_json() (#24396)](https://github.com/infiniflow/ragflow/commit/e2681e87a70b59367fb1cfaa82136a094093bb28) | jimmyallinai |
+| 2026-12-29 | [fix(syncer): keep Airtable fingerprints stable when attachment links …](https://github.com/infiniflow/ragflow/commit/0aa0292641b0a6a85b468c4a2216c0facfeacce5) | VeerbhadraMahant |
+| 2026-12-29 | [fix(sdk): surface cancelled agent runs during Python stream iteration…](https://github.com/infiniflow/ragflow/commit/a7001828aaa2cdecfcda39ae6aa8980b3b153c85) | yuanshane76-lang |
+| 2026-12-29 | [fix(parser): use the dataset language to decode legacy CJK text (#23370)](https://github.com/infiniflow/ragflow/commit/446c9a7a26b141055690a480d608019ea741bc1f) | azizu06 |
+| 2026-12-29 | [chore(deps): bump dompurify from 3.4.17 to 3.5.2 in /web (#24409)](https://github.com/infiniflow/ragflow/commit/6e9e246c45c60ec3ca1e5aec87ec2752be40f70f) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

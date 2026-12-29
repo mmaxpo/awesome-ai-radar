@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.3k |
-| 🍴 **Forks** | 138 |
-| 🐞 **Open issues + PRs** | [11](https://github.com/ancsemi/Haven/issues) |
+| 🍴 **Forks** | 135 |
+| 🐞 **Open issues + PRs** | [20](https://github.com/ancsemi/Haven/issues) |
 | 💻 **Languages** | JavaScript 82% · HTML 9% · CSS 8% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v4.33.0](https://github.com/ancsemi/Haven/releases/tag/v4.33.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 26.2 MB |
+| 💾 **Size** | 26.5 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
 ### [v4.34.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.34.0-beta.2) — Haven 4.34.0-beta.2 _(pre-release)_
-<sub>2026-12-24 · 3d ago</sub>
+<sub>2026-12-24 · 4d ago</sub>
 
 > Early access build. It has everything in 4.34.0-beta.1, plus:
 > **Changed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.34.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.34.0-beta.1) — Haven 4.34.0-beta.1 _(pre-release)_
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > Early access build. It has everything in 4.33.0, plus:
 > **Added**
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.33.0](https://github.com/ancsemi/Haven/releases/tag/v4.33.0) — Haven 4.33.0
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > Updating is recommended for everyone: this release includes the security fixes from 4.32.1.
 > If you run bots: in DMs and group chats a bot now has to send its messages encrypted. A bot that still sends plain text there gets an error that says what to change. Bots in channels are not affected.
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.33.0-beta.4](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.4) — Haven 4.33.0-beta.4 _(pre-release)_
-<sub>2026-12-22 · 5d ago</sub>
+<sub>2026-12-22 · 6d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image. It has the same security fixes as 4.32.1, so please update.
 > Changes since 4.33.0-beta.3:
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.32.1](https://github.com/ancsemi/Haven/releases/tag/v4.32.1) — Haven 4.32.1
-<sub>2026-12-22 · 5d ago</sub>
+<sub>2026-12-22 · 6d ago</sub>
 
 > A security update for every Haven server. Please update when you can.
 > - A round of security fixes across the server, from a full review of the code: game scores, message handling, moderation, roles, sign-in, bots and profiles all got stricter checks.
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [Line up window button rows and show the Send later list](https://github.com/ancsemi/Haven/commit/81cf302f8c69b60039124f8dfd1871dcc1f2c014) | ancsemi |
+| 2026-12-28 | [Keep the open channel when someone else starts a DM, clear read DM ba…](https://github.com/ancsemi/Haven/commit/7bdc34c212690b14e77d8bff3c162779215a0338) | ancsemi |
+| 2026-12-28 | [Disconnect every device when someone deletes their account](https://github.com/ancsemi/Haven/commit/2970e57cee5bac26446f29ff97f599c28ebbf0da) | ancsemi |
+| 2026-12-28 | [Keep people signed in after a rename with idle sign-out on](https://github.com/ancsemi/Haven/commit/2d203fb4fff6e65a5b450c94ec0e8836a6bd7c44) | ancsemi |
+| 2026-12-28 | [Show messages moved into the channel you have open](https://github.com/ancsemi/Haven/commit/1a9c08ca88895c91c94374cf8c7af6da45bf2897) | ancsemi |
 | 2026-12-28 | [Show Desktop menu settings as they are when changed from its menus](https://github.com/ancsemi/Haven/commit/373770e8cb73dc3aeb94925ca97d02658055628f) | ancsemi |
 | 2026-12-28 | [Let Manage Server remove leaderboard scores](https://github.com/ancsemi/Haven/commit/d5ea786be6b7565567a9b0b333be3564d87b7207) | ancsemi |
 | 2026-12-28 | [List the merged translations and database work in the changelog](https://github.com/ancsemi/Haven/commit/22c9e744d1e62f368838a57ae09fb731e6a73ef7) | ancsemi |
 | 2026-12-28 | [Let admins enter the voice relay's local address (#6048)](https://github.com/ancsemi/Haven/commit/b2d9bb8a81260b0d44d7e89087ccd72eba21dadf) | ancsemi |
 | 2026-12-28 | [Load server settings after several quick reloads](https://github.com/ancsemi/Haven/commit/7b6c61b8bd8a9a0f8e643147447132d9ffe5317e) | ancsemi |
-| 2026-12-28 | [Share forum lists, blog rules and co-hosts across backends (#6043)](https://github.com/ancsemi/Haven/commit/d3d37340ca11da09c8b5bfae54f56306ea70e998) | envention-steve |
-| 2026-12-28 | [Run calendars, badges and channel types on both databases (#5781) (#6…](https://github.com/ancsemi/Haven/commit/02da64df229246a85e346fec0dc3d0cffee70e57) | envention-steve |
-| 2026-12-28 | [Use one set of pin, protection and reaction code for both databases (…](https://github.com/ancsemi/Haven/commit/f0078bc0d4167db53dd69144ff90035dde8758a5) | envention-steve |
-| 2026-12-28 | [Share the Channel Functions switches across backends (#6044)](https://github.com/ancsemi/Haven/commit/60cee9aa4b80ba7c448c46335507cafcd8e1fe89) | envention-steve |
-| 2026-12-28 | [Translate Lite Mode settings into Brazilian Portuguese (#6050)](https://github.com/ancsemi/Haven/commit/df2befef5a27608f5e83f8e144c616658b695368) | jepharaujo |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

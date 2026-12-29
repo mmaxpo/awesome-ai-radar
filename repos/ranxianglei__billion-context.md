@@ -21,21 +21,21 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 9.8k |
-| 🍴 **Forks** | 789 |
-| 🐞 **Open issues + PRs** | [2.4k](https://github.com/ranxianglei/billion-context/issues) |
+| 🍴 **Forks** | 794 |
+| 🐞 **Open issues + PRs** | [2.5k](https://github.com/ranxianglei/billion-context/issues) |
 | 💻 **Languages** | TypeScript 95% · JavaScript 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-08-06 |
 | 📦 **Latest release** | [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219) — 2026-12-06 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 119.1 MB |
+| 💾 **Size** | 119.9 MB |
 
 ## 📦 Recent releases
 
 ### [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219)
-<sub>2026-12-06 · 22d ago</sub>
+<sub>2026-12-06 · 23d ago</sub>
 
 > **What's Changed**
 > * [PR] kernel: Remove crush tool result rewriter (owner directive) — mark config keys as INERT, synchronously remove invariant- | kernel: 移除 crush 工具结果重写器（owner 指令）— 配置键 INERT 化，invariant-judge 豁免同步删除 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7966
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [Merge pull request #9669 from ranxianglei/2026-12-28_eg5527-preamble](https://github.com/ranxianglei/billion-context/commit/bebc73ae2fa32879ac5903f5f34349874c4147da) | ranxianglei |
-| 2026-12-28 | [fix(eg): #5527 keep the Responses preamble tool declarations across t…](https://github.com/ranxianglei/billion-context/commit/2477f751310920e6d850b0c3b14a5fcdd0fb2ab1) | ranxianglei |
-| 2026-12-28 | [Merge pull request #9665 from ranxianglei/2026-12-28_egstore-harness](https://github.com/ranxianglei/billion-context/commit/8627715da0554168abfe41882468262531913ce4) | ranxianglei |
-| 2026-12-28 | [test(eg): #9538 #9526 point the harness comments at the real classifi…](https://github.com/ranxianglei/billion-context/commit/995f538c210fb2fb3a256fe377752fbafed9cff2) | ranxianglei |
-| 2026-12-28 | [test(eg): #9538 stop bending the headerless-zombie row — its eg-plane…](https://github.com/ranxianglei/billion-context/commit/f56559b5eccf6deb9ec5f90af9cec006c4f8fc87) | bili |
-| 2026-12-28 | [test(eg): #9538 #9526 run both legacy harnesses on the egress plane w…](https://github.com/ranxianglei/billion-context/commit/20ebfa5aa91b92bf8403884151949e32c9301539) | ranxianglei |
-| 2026-12-28 | [merge continuity store-enable branch (PR #9544 work)](https://github.com/ranxianglei/billion-context/commit/93901dd6978f31f115bc8decd5839dd235ecfcdb) | ranxianglei |
-| 2026-12-28 | [Merge pull request #9662 from ranxianglei/2026-12-28_sessionstore-ena…](https://github.com/ranxianglei/billion-context/commit/d8d9291b9ecfe40d0062e720aa904601de400a0b) | ranxianglei |
-| 2026-12-28 | [Merge pull request #9664 from ranxianglei/test/9656-armed-gate-forger…](https://github.com/ranxianglei/billion-context/commit/fb921898756cfcfab990ceabd8d74b71d9299abb) | ranxianglei |
-| 2026-12-28 | [test(egress): 恢复 #9657 中误删的 armed 门禁防伪测试](https://github.com/ranxianglei/billion-context/commit/cc233972e25c3f0a47deb42f180a0c5e04688e70) | bili-agent |
+| 2026-12-29 | [Merge pull request #9684 from ranxianglei/2026-12-29_egress-fold-reti…](https://github.com/ranxianglei/billion-context/commit/8faf5d9ba6f651ca534fa37c7ebbd86aaf077224) | ranxianglei |
+| 2026-12-29 | [ci: re-run checks — PR body now declares model + sponsor front matter…](https://github.com/ranxianglei/billion-context/commit/d9fc26f815bbc56119c3657184d769c2405ae2b7) | ranxianglei |
+| 2026-12-29 | [#9682 review: qualify the sidecar-alignment claim (docs + doc-comment)](https://github.com/ranxianglei/billion-context/commit/d62b9642b937a851bf32b46a26037bb947960702) | ranxianglei |
+| 2026-12-29 | [fix(egress): #9682 make sidecar-only U on re-rendered fold carriers no-U](https://github.com/ranxianglei/billion-context/commit/f9de34257e4b76d4fb0fb49b004a4536d0ed867a) | ranxianglei |
+| 2026-12-29 | [Merge pull request #9681 from ranxianglei/2026-12-29_eg-anthropic-sys…](https://github.com/ranxianglei/billion-context/commit/a34d1dca4e36ac291963a30ca51eb6e757be5904) | ranxianglei |
+| 2026-12-29 | [test: echo the server's stamped reply in the cache-control tests](https://github.com/ranxianglei/billion-context/commit/de144c2dd039ccd363beb6cbdf1de8bfa4ff4cc9) | ranxianglei |
+| 2026-12-29 | [fix: serve the client system on the anthropic incremental egress path](https://github.com/ranxianglei/billion-context/commit/ce42b079e5989e793063692c72d49ed2b3eb5acb) | ranxianglei |
+| 2026-12-28 | [Merge pull request #9673 from ranxianglei/2026-12-28_9667-plain-latch…](https://github.com/ranxianglei/billion-context/commit/4b51893ff9872adc7a46fca76b2a484aa9d7d85a) | ranxianglei |
+| 2026-12-28 | [#9667 ② owner ruling: diverging create must-brick via the frozen full…](https://github.com/ranxianglei/billion-context/commit/42a4bb685459235bfd9c4138b9f2baafdb80443f) | ranxianglei |
+| 2026-12-28 | [Merge pull request #9663 from ranxianglei/2026-12-28_9658-eg-fork-rework](https://github.com/ranxianglei/billion-context/commit/62f84175de20bcf8cc551cc7e4550a5e06192e1f) | ranxianglei |
 
 [See all commits ↗](https://github.com/ranxianglei/billion-context/commits)
 

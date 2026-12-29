@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 104.2k |
+| ⭐ **Stars** | 104.3k |
 | 🍴 **Forks** | 12.0k |
 | 🐞 **Open issues + PRs** | [2.3k](https://github.com/NationalSecurityAgency/ghidra/issues) |
 | 💻 **Languages** | Java 87% · C++ 6% · HTML 4% · C 2% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `software-analysis` `disassembler` `reverse-engineering` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2019-03-01 |
 | 📦 **Latest release** | [Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) — 2026-10-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 399.0 MB |
+| 💾 **Size** | 418.5 MB |
 
 ## 📦 Recent releases
 
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [Merge branch 'GP-0_ryanmkurtz_PR-10655_gua1_macho-repeated-section-na…](https://github.com/NationalSecurityAgency/ghidra/commit/fd9cad40d4a5f598de674a0896efc38d35c0d247) | ryanmkurtz |
-| 2026-12-28 | [GP-0: Some improvements](https://github.com/NationalSecurityAgency/ghidra/commit/58fefe057540142f561219af136507c76df5e827) | ryanmkurtz |
-| 2026-12-28 | [Merge branch 'GP-0_ryanmkurtz_PR-10646_DmTomHL_docs_macos-jdk-path'](https://github.com/NationalSecurityAgency/ghidra/commit/21b7baa3faf2de9ae536a31c6fe232c5e30bc37c) | ryanmkurtz |
-| 2026-12-28 | [GP-0: Small changes](https://github.com/NationalSecurityAgency/ghidra/commit/93db1a4af02f5d7cc640b34817a4876832d074f1) | ryanmkurtz |
-| 2026-12-28 | [GP-0: Only set -XX:TieredStopAtLevel=1 for non-integration tests](https://github.com/NationalSecurityAgency/ghidra/commit/c3ab7982d1d878a50bdfee3a3afa2fab21da6764) | ryanmkurtz |
-| 2026-12-28 | [Merge remote-tracking branch 'origin/GP-0_d-millar_DebuggerGuestTrace…](https://github.com/NationalSecurityAgency/ghidra/commit/a36d0d541220a8a0411475b60348e23ee663a35b) | ryanmkurtz |
-| 2026-12-27 | [Mach-O loader: import files with repeated section names](https://github.com/NationalSecurityAgency/ghidra/commit/9658f84c6916e0eebcda79a32f7aa7080afee09d) | gua1 |
-| 2026-12-24 | [GP-0: override](https://github.com/NationalSecurityAgency/ghidra/commit/a00f98552451218abd6d8ce538c2788d3fcf4abe) | d-millar |
-| 2026-12-24 | [Merge branch 'GP-0_ryanmkurtz_PR-10640_Robotcell_docs_fix-domain-obje…](https://github.com/NationalSecurityAgency/ghidra/commit/289d5544ec93f7a24121c4e8262c28c536c7fcbb) | ryanmkurtz |
-| 2026-12-24 | [Merge branch 'GP-0_ryanmkurtz_PR-10639_Robotcell_docs_fix-tx-manager-…](https://github.com/NationalSecurityAgency/ghidra/commit/16ad8b5d04752b408c68a89db64291178404d86b) | ryanmkurtz |
+| 2026-12-28 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/15e2d889dffc2e7fa2fc78a31410eb46c300c78d) | ghidra1 |
+| 2026-12-28 | [GP-1 Corrected RecoverClassesFromRTTIScript and fixed](https://github.com/NationalSecurityAgency/ghidra/commit/76fc87b692b7642260709439ab89206675601c8c) | ghidra1 |
+| 2026-12-28 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/b3e68660486e6b7c329b65a1780dc75a0f48fd6b) | ryanmkurtz |
+| 2026-12-28 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/0e397333898bfff3b65b3f54d91edd35b6a135e3) | ryanmkurtz |
+| 2026-12-28 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/9f2dd6629dc1010024427a44ba89dd4da772b186) | ryanmkurtz |
+| 2026-12-28 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/23c036223f2a4601a4b91e089289b1a6a73539d6) | ryanmkurtz |
+| 2026-12-28 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/63f58820f5ffc35c8dd35afb9ca988b9edb3014c) | ryanmkurtz |
+| 2026-12-28 | [GP-1 Upgraded all DT Archives](https://github.com/NationalSecurityAgency/ghidra/commit/4fa771371bbdd9cac60e962c203412ebbf0dbbc1) | ghidra1 |
+| 2026-12-28 | [GP-0: Fixing Function Graph](https://github.com/NationalSecurityAgency/ghidra/commit/9d4af46580c0574ff04e5062e514dd971b17f202) | ryanmkurtz |
+| 2026-12-28 | [GP-1 Corrected DT Archive architecture bug](https://github.com/NationalSecurityAgency/ghidra/commit/2b667d71e4ef4747a2dda1993aff1ba40aaafa30) | ghidra1 |
 
 [See all commits ↗](https://github.com/NationalSecurityAgency/ghidra/commits)
 

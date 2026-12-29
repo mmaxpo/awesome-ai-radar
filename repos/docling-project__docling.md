@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 72.5k |
+| ⭐ **Stars** | 72.6k |
 | 🍴 **Forks** | 5.8k |
 | 🐞 **Open issues + PRs** | [1.6k](https://github.com/docling-project/docling/issues) |
 | 💻 **Languages** | Python 100% |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2024-07-09 |
 | 📦 **Latest release** | [v2.159.2](https://github.com/docling-project/docling/releases/tag/v2.159.2) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 534.3 MB |
+| 💾 **Size** | 534.7 MB |
 | 🌐 **Website** | https://docling-project.github.io/docling |
 
 ## 📦 Recent releases
 
 ### [v2.159.2](https://github.com/docling-project/docling/releases/tag/v2.159.2)
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > **Fix**
 > * **xlsx:** Keep currency codes and units from number formats ([#6157](https://github.com/docling-project/docling/issues/6157)) ([`3b0ef65`](https://github.com/docling-project/docling/commit/3b0ef6576f34952c1d56011614c701a96b3d09f0))
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.159.1](https://github.com/docling-project/docling/releases/tag/v2.159.1)
-<sub>2026-12-16 · 12d ago</sub>
+<sub>2026-12-16 · 13d ago</sub>
 
 > **Fix**
 > * **models:** Align table cell grid offsets with cell geometry ([#4088](https://github.com/docling-project/docling/issues/4088)) ([`84ea4b8`](https://github.com/docling-project/docling/commit/84ea4b8b212ba2a9545485ab654b6970bbad824d))
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.159.0](https://github.com/docling-project/docling/releases/tag/v2.159.0)
-<sub>2026-12-14 · 14d ago</sub>
+<sub>2026-12-14 · 15d ago</sub>
 
 > **Feature**
 > * **service:** Create service models for extraction APIs ([#4218](https://github.com/docling-project/docling/issues/4218)) ([`a6f2a91`](https://github.com/docling-project/docling/commit/a6f2a9112d9590cdb10d144b4aa8c32acb533d88))
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.158.0](https://github.com/docling-project/docling/releases/tag/v2.158.0)
-<sub>2026-12-10 · 17d ago</sub>
+<sub>2026-12-10 · 18d ago</sub>
 
 > **Feature**
 > * **asr:** Add a preset registry and per-request ASR options ([#5546](https://github.com/docling-project/docling/issues/5546)) ([`54bf06c`](https://github.com/docling-project/docling/commit/54bf06cba7bed67b9fdfc5cee71a93a339285f79))
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.157.0](https://github.com/docling-project/docling/releases/tag/v2.157.0)
-<sub>2026-12-08 · 20d ago</sub>
+<sub>2026-12-08 · 21d ago</sub>
 
 > **Feature**
 > * **forms:** Key form fields with a trained classifier ([#5712](https://github.com/docling-project/docling/issues/5712)) ([`dd1a6ec`](https://github.com/docling-project/docling/commit/dd1a6ec60074bfedc70b6abf484896bcfc1ae85d))

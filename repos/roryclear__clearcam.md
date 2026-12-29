@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 3.0k |
-| 🍴 **Forks** | 301 |
+| 🍴 **Forks** | 303 |
 | 🐞 **Open issues + PRs** | [0](https://github.com/roryclear/clearcam/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `object-detection` `tinygrad` `selfhosted` `nvr` `rtsp` `yolov9` `cctv` `clip` `ai` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2025-01-04 |
 | 📦 **Latest release** | [0.2.8](https://github.com/roryclear/clearcam/releases/tag/0.2.8) — 2026-08-31 |
 | 🌿 **Default branch** | `main` |
@@ -70,6 +70,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [Paddle4 (#213)](https://github.com/roryclear/clearcam/commit/88a6d14f1595836dd959ac9c21e8ef3eb4ca2be0) | roryclear |
 | 2026-12-28 | [revert](https://github.com/roryclear/clearcam/commit/d03b66ac32042e41a320dcd6301272a41c0aad7f) | roryclear |
 | 2026-12-28 | [clip doesnt need self.embeddings](https://github.com/roryclear/clearcam/commit/da5d9c69f28cdf4556b582fbf223f563138206bc) | roryclear |
 | 2026-12-28 | [init faces](https://github.com/roryclear/clearcam/commit/d3026b5079f6ff018209963aa18bae78d0acf3fa) | roryclear |
@@ -79,7 +80,6 @@
 | 2026-12-23 | [Paddle (#208)](https://github.com/roryclear/clearcam/commit/0d1fedd4e754475afe9e50e3b4243d55ca0f66ad) | roryclear |
 | 2026-12-18 | [higher tol in test](https://github.com/roryclear/clearcam/commit/1ce752df9628656fe7a52d8a7899ba080d82152e) | roryclear |
 | 2026-11-30 | [test blaze and ada face too](https://github.com/roryclear/clearcam/commit/f178cafaec7a745755b9cd0fbb25999e27a7b298) | roryclear |
-| 2026-11-30 | [Cleanclip (#206)](https://github.com/roryclear/clearcam/commit/22a058496258e44f1ad732603ccc25f77e3fccf7) | roryclear |
 
 [See all commits ↗](https://github.com/roryclear/clearcam/commits)
 

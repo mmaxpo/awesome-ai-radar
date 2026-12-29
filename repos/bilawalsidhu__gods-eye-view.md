@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 70.4k |
+| ⭐ **Stars** | 70.5k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [434](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [416](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 362.5 MB |
+| 💾 **Size** | 365.3 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 24d ago</sub>
+<sub>2026-12-04 · 25d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [Merge pull request #2668 from bilawalsidhu/german/keyless-local-place…](https://github.com/bilawalsidhu/gods-eye-view/commit/f8bde6dbaab36daaf89fc9da035642ae72adbfc4) | gekh |
-| 2026-12-28 | [docs(locations): the picked-place ranges serve a search without bound…](https://github.com/bilawalsidhu/gods-eye-view/commit/b094f18f84e7c485a2614c1f20d80dcdf413b456) | gekh |
-| 2026-12-28 | [fix(search): a city or country without bounds is seen whole, not from…](https://github.com/bilawalsidhu/gods-eye-view/commit/0abdea692bc60ec62dff6b1abfa29339b33466e1) | gekh |
-| 2026-12-28 | [fix(search): an okina does not cut a Latin place name in two](https://github.com/bilawalsidhu/gods-eye-view/commit/f022fba8c4d06ad6c11c91a3bc036b4afd636318) | gekh |
-| 2026-12-28 | [fix(search): a slow second request does not cost a nearby place alrea…](https://github.com/bilawalsidhu/gods-eye-view/commit/37879f47eed285ad24ec2cc2c0c3df20d23f30c3) | gekh |
-| 2026-12-28 | [fix(search): a local name beside another script is found by its Latin…](https://github.com/bilawalsidhu/gods-eye-view/commit/bceb4df6ad63018841cf0f90ea3289b583ea05da) | gekh |
-| 2026-12-28 | [fix(search): the local-names request counts its time from the start o…](https://github.com/bilawalsidhu/gods-eye-view/commit/6686ba29502abcfa1315fdcdb6031bd4604c6dc8) | gekh |
-| 2026-12-28 | [fix(search): over another country too, a local place name finds the p…](https://github.com/bilawalsidhu/gods-eye-view/commit/131b92bf331ca678327185f1bbbdb7083cbf59ce) | gekh |
-| 2026-12-28 | [fix(search): a country with several names on the map is found by any …](https://github.com/bilawalsidhu/gods-eye-view/commit/d05411ae981e9c08066a2e98777fcdb45457dff8) | gekh |
-| 2026-12-28 | [fix(tools): a place chosen without the local names is not kept for te…](https://github.com/bilawalsidhu/gods-eye-view/commit/4ce904f6e9304751ec22b2d0bb7277183791b600) | gekh |
+| 2026-12-29 | [Merge pull request #2652 from bilawalsidhu/german/coverage-dots-until…](https://github.com/bilawalsidhu/gods-eye-view/commit/2e59ec816c496f039c544de318062f1132ceb170) | gekh |
+| 2026-12-29 | [Merge branch 'main' into german/coverage-dots-until-in-range](https://github.com/bilawalsidhu/gods-eye-view/commit/1863b2f82134d5a97ac83c9163a0821777a7da07) | gekh |
+| 2026-12-29 | [Merge pull request #2710 from bilawalsidhu/german/chat-reads-map-pointer](https://github.com/bilawalsidhu/gods-eye-view/commit/e0ea024cc4942f61c97abef1b0b4525862c9876a) | gekh |
+| 2026-12-29 | [Merge branch 'main' into german/chat-reads-map-pointer](https://github.com/bilawalsidhu/gods-eye-view/commit/6541aa9f84c6d562fd1200a1773830f000a62727) | gekh |
+| 2026-12-29 | [Merge pull request #2709 from bilawalsidhu/german/chat-outline-note-s…](https://github.com/bilawalsidhu/gods-eye-view/commit/b3ae46bb4febd4a7dc1aabf829815c706f45694e) | gekh |
+| 2026-12-29 | [Merge remote-tracking branch 'origin/main' into german/chat-outline-n…](https://github.com/bilawalsidhu/gods-eye-view/commit/0e66317cfd4cf32a8283b48d291e04bffec4415c) | gekh |
+| 2026-12-29 | [Merge branch 'main' into german/chat-reads-map-pointer](https://github.com/bilawalsidhu/gods-eye-view/commit/f2f335ba653251b6c0a7ab5529953462b74b11a4) | gekh |
+| 2026-12-29 | [Merge pull request #2745 from ZloyS/denis/highlight-flies-in](https://github.com/bilawalsidhu/gods-eye-view/commit/ee54a9f852fef4e9da39e9c4527dc3bfef539e7d) | ZloyS |
+| 2026-12-29 | [Merge branch 'main' into denis/highlight-flies-in](https://github.com/bilawalsidhu/gods-eye-view/commit/39081a798c09e8336a6c172cfa9ae65ef1272c4d) | ZloyS |
+| 2026-12-29 | [Merge pull request #2744 from ZloyS/denis/small-country-outlines](https://github.com/bilawalsidhu/gods-eye-view/commit/9339fec3c9765e1a13a921784cf8345e190fa9c4) | ZloyS |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

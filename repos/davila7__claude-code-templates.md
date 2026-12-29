@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 35.3k |
 | 🍴 **Forks** | 4.5k |
-| 🐞 **Open issues + PRs** | [983](https://github.com/davila7/claude-code-templates/issues) |
+| 🐞 **Open issues + PRs** | [974](https://github.com/davila7/claude-code-templates/issues) |
 | 💻 **Languages** | Python 38% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 359.3 MB |
+| 💾 **Size** | 363.7 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [chore: Update star history chart](https://github.com/davila7/claude-code-templates/commit/2f747ab552bd4e5e3f8ff1c9759b7d70c7c1d130) | github-actions[bot] |
-| 2026-12-28 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/65d117bf7911250e068f3232c5aec997721c6dbe) | github-actions[bot] |
-| 2026-12-27 | [Hide component share-card downloads under 100 and lift the stats row …](https://github.com/davila7/claude-code-templates/commit/50d0f4d4e49cb0fafac41a5246d27612c6403138) | davila7 |
-| 2026-12-27 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/0645e61d3031d4fcfae5474626a34ee7ccbff841) | github-actions[bot] |
-| 2026-12-27 | [feat(skills): add move-my-stack-to-cloudflare, a Cloudflare migration…](https://github.com/davila7/claude-code-templates/commit/7e6af71ff3e3eb9f567839d7be44f525bfc2e919) | davila7 |
-| 2026-12-27 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/f840c3981da4ed9cfc5acb2067cecfd32144fb1f) | github-actions[bot] |
-| 2026-12-27 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/2dd3ed981d5462fc4ac2937b654efea6757ad3ed) | github-actions[bot] |
-| 2026-12-27 | [Add skill: marketing/get-quoted (external) (#2263)](https://github.com/davila7/claude-code-templates/commit/c2788592b8440a01164c271dbc940ee149c0ab4b) | In-Motion-Marketing |
-| 2026-12-27 | [feat(mcps): add supaseo-mcp GEO/SEO technical audit server (#2226)](https://github.com/davila7/claude-code-templates/commit/89f717a251b4e23873edc02847f20a19b998a8bd) | Learnmore-smart |
-| 2026-12-27 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/c6aefc6bf6b91f0d0719ec07fddc8f9443566109) | github-actions[bot] |
+| 2026-12-29 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/343c3cfbc3fa563d72765388dfc94c24dae64ba8) | github-actions[bot] |
+| 2026-12-29 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/efc6eff0db78a07514c0927481b7a4231185a381) | github-actions[bot] |
+| 2026-12-29 | [Add GivAgent development skill (#1897)](https://github.com/davila7/claude-code-templates/commit/a1f42784d9eef04e50266c8045aecf283d49be41) | seankwon816 |
+| 2026-12-29 | [Add ovenlight skill (web-development) as an external skill (#1899)](https://github.com/davila7/claude-code-templates/commit/d59b4e779e0f031f78ea49beb8ee7bad1530a922) | dimitricole |
+| 2026-12-29 | [Add node9 MCP (devtools) (#1900)](https://github.com/davila7/claude-code-templates/commit/66c2de823f0d285da76183c55f8b8779b2aff24f) | node9ai |
+| 2026-12-29 | [Add CraftCamp Web Intelligence hosted Apify MCP server (web-data) (#1…](https://github.com/davila7/claude-code-templates/commit/ea7a8dccc71349395efceb2f2a40d929672bdd37) | CraftCamp1 |
+| 2026-12-29 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/bb7d41f668b3ba6311e3c9dcb20bb727964b72c6) | github-actions[bot] |
+| 2026-12-29 | [smstunnel MCP: pin 1.2.0 (scheduled texts) (#1902)](https://github.com/davila7/claude-code-templates/commit/84e1ac3a1391d59a41ac1c9d64af66050f0fa89a) | narcisbodea |
+| 2026-12-29 | [feat(skills): add security/mcp-config-guard skill (#1904)](https://github.com/davila7/claude-code-templates/commit/9efc6dbf9a2f86a518df9e65bd0fb1245ce824da) | CraftCamp1 |
+| 2026-12-29 | [Update ysskrishna thinking skills to 2026.11.15 (#1906)](https://github.com/davila7/claude-code-templates/commit/5fe882a8fa5d1fba414ffbe37dcc0719d367cb0c) | ysskrishna |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

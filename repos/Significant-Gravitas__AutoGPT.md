@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 188.8k |
-| 🍴 **Forks** | 45.8k |
-| 🐞 **Open issues + PRs** | [763](https://github.com/Significant-Gravitas/AutoGPT/issues) |
+| 🍴 **Forks** | 45.7k |
+| 🐞 **Open issues + PRs** | [760](https://github.com/Significant-Gravitas/AutoGPT/issues) |
 | 💻 **Languages** | Python 70% · TypeScript 28% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `openai` `python` `artificial-intelligence` `autonomous-agents` `agentic-ai` `agents` `llm` `claude` `gpt` `ai-agents` `automation` `mcp` `no-code` `self-hosted` `workflow-automation` `agentic-workflow` `ai-agent-builder` `mcp-client` `n8n-alternative` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2023-03-16 |
 | 📦 **Latest release** | [autogpt-platform-beta-v0.12.27](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.27) — 2026-12-28 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 753.1 MB |
+| 💾 **Size** | 755.3 MB |
 | 🌐 **Website** | https://agpt.co |
 
 ## 📦 Recent releases
@@ -41,7 +41,7 @@
 > Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@460c7fbf598f (migration head: 20261228120000_routine_permissions). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d <db> --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.
 
 ### [autogpt-platform-beta-v0.12.27](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.27) — 🚀 AutoGPT Platform v0.12.27
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > **🧩 In this release**
 > **Organizations**
@@ -52,7 +52,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.12.26](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.26) — 🚀 AutoGPT Platform v0.12.26
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-27 · 2d ago</sub>
 
 > **🧩 In this release**
 > **Blocks and connections**
@@ -63,7 +63,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.12.25](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.25) — 🚀 AutoGPT Platform v0.12.25
-<sub>2026-12-26 · yesterday</sub>
+<sub>2026-12-26 · 2d ago</sub>
 
 > **🧩 In this release**
 > **Free trial**
@@ -74,7 +74,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.12.24](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.24) — 🚀 AutoGPT Platform v0.12.24
-<sub>2026-12-26 · 2d ago</sub>
+<sub>2026-12-26 · 3d ago</sub>
 
 > **🧩 In this release**
 > **Otto**

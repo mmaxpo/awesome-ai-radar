@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 146.2k |
+| ⭐ **Stars** | 146.3k |
 | 🍴 **Forks** | 21.6k |
-| 🐞 **Open issues + PRs** | [76](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [74](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 5% · Go Template 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.116.0.0](https://github.com/garrytan/gstack/releases/tag/v1.116.0.0) — 2026-12-27 |
+| 📦 **Latest release** | [v1.116.1.0](https://github.com/garrytan/gstack/releases/tag/v1.116.1.0) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 350.3 MB |
+| 💾 **Size** | 353.3 MB |
 
 ## 📦 Recent releases
 
+### [v1.116.1.0](https://github.com/garrytan/gstack/releases/tag/v1.116.1.0) — gstack v1.116.1.0
+<sub>2026-12-28 · today</sub>
+
+> **gstack 1.116.1.0**
+> **Includes a security fix. Please update.** Run `/gstack-upgrade`.
+> **If you keep notes in gbrain: look for passwords and keys once**
+> Reviews, plans and notes that an earlier gstack saved to your brain can contain passwords or keys. Updating doesn't change notes that are already there. So update, then do this once.
+> You need gbrain 0.60.893.0 or newer (`gbrain --version`) and `jq`. Run the commands on the computer your brain is on, in one terminal window. On Windows, use Git Bash.
+> **1. Change the key first.** If you know that a password or key is in a note, change it now at the service it belongs to. After that the old one is useless, wherever a copy is left. If you don't know, look:
+> …
+
 ### [v1.116.0.0](https://github.com/garrytan/gstack/releases/tag/v1.116.0.0) — gstack v1.116.0.0
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > **gstack 1.116.0.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.115.0.0](https://github.com/garrytan/gstack/releases/tag/v1.115.0.0) — gstack v1.115.0.0
-<sub>2026-12-26 · 2d ago</sub>
+<sub>2026-12-26 · 3d ago</sub>
 
 > **gstack 1.115.0.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.114.1.0](https://github.com/garrytan/gstack/releases/tag/v1.114.1.0) — gstack v1.114.1.0
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > **gstack 1.114.1.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.114.0.0](https://github.com/garrytan/gstack/releases/tag/v1.114.0.0) — gstack v1.114.0.0
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > **gstack 1.114.0.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -78,31 +89,20 @@
 > - **Windows:** we tested the install, the core skills starting and the security fix, but not a full Claude Code or Codex session. Please update anyway.
 > …
 
-### [v1.113.3.0](https://github.com/garrytan/gstack/releases/tag/v1.113.3.0) — gstack v1.113.3.0
-<sub>2026-12-22 · 5d ago</sub>
-
-> **gstack v1.113.3.0**
-> **This is a partial fix.** gstack now refuses to land in several cases where a serious review finding was still open; more changes to these checks will follow.
-> v1.113.2.0 was never released. Everything it contained is here.
-> **After upgrading:** Anyone with a pull request already marked ready needs to run `/gstack-ship` on it again, on the machine that reviewed it.
-> **Claude Opus 5.6 data retention:** Default Anthropic Opus routing now uses Claude Opus 5.6 (`anthropic/claude-opus-5-6`), which requires 30-day data retention on the Claude API. If your organization uses zero data retention and is not eligible for Opus 5.6, requests will return a 400 error; the [full changelog](https://github.com/garrytan/gstack/blob/v1.113.3.0/CHANGELOG.md) shows how to stay on Opus 5.5 (`gstack-config set agent_model anthropic/claude-opus-5-5` and `gstack-config set autoplan_shadow_model claude-opus-5-5`).
-> **Known limits**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [$gstack-review in Codex repairs the serious bugs it finds (#5949)](https://github.com/garrytan/gstack/commit/02281892935757bbb16d7a8b1ab6a279b01f538d) | garrytan |
-| 2026-12-28 | [The daily model check no longer goes quiet while an older update is w…](https://github.com/garrytan/gstack/commit/a6c82ef453bdbd9e29f25f62fbb87707055d4ee3) | garrytan |
-| 2026-12-28 | [Weekly jobs can finish green again: slow test files, one long test, t…](https://github.com/garrytan/gstack/commit/a7af9aec75430c0e04bc680a9e63fbe65a70e9b0) | garrytan |
-| 2026-12-28 | [The daily model check skips Google's live and transcribe models (#5945)](https://github.com/garrytan/gstack/commit/0c2737435fd0c7635693b5de16dad79ef3ea3b15) | garrytan |
-| 2026-12-28 | [/captain counts a day's money once (#5943)](https://github.com/garrytan/gstack/commit/126c6751e6440617cd1bc82ec811ef0270712652) | garrytan |
-| 2026-12-28 | [The daily model check notices new model families (#5942)](https://github.com/garrytan/gstack/commit/18899acb00958c6dc54c44c1ee623e3eee99e5b9) | garrytan |
-| 2026-12-27 | [Bring the README up to 1.116.0.0 (#5939)](https://github.com/garrytan/gstack/commit/09b19ebef0fdc27fa24251459a1b30035416491e) | garrytan |
-| 2026-12-27 | [v1.116.0.0 release (#5938)](https://github.com/garrytan/gstack/commit/bde2664762177ed618a15366be6f36ec8f3d49ce) | garrytan |
-| 2026-12-27 | [Tidy up the pre-push hook, browser skills and gstack-safe-git (#5935)](https://github.com/garrytan/gstack/commit/2f597b5fe3d82bbce115983b1faab588e7223aa4) | garrytan |
-| 2026-12-27 | [Files behind redirects: one path for download and scrape (#5937)](https://github.com/garrytan/gstack/commit/c085d63f44d8d8d79f79098db73b8b09c10b6108) | garrytan |
+| 2026-12-29 | [/gstack-ship is shorter and doesn't ask again once you said ship (#5996)](https://github.com/garrytan/gstack/commit/2c4f157d933b7d326d70178d2a6bc11ab982b504) | garrytan |
+| 2026-12-29 | [Only refuse wipes by default: gstack stops asking before deletes, res…](https://github.com/garrytan/gstack/commit/2c21c26e25b66a67a0a1680cc51d44b26edcea2f) | garrytan |
+| 2026-12-29 | [/land-and-deploy gets a change live and proves it there, on one page …](https://github.com/garrytan/gstack/commit/9b779b2bee05c354c8b9dac3597cb4f48ff26d83) | garrytan |
+| 2026-12-29 | [Never report a negative working time in /retro (#5994)](https://github.com/garrytan/gstack/commit/ac2e80a81525bc25485c30c2c74047945e06face) | garrytan |
+| 2026-12-29 | [/plan-eng-review is one page that finds what your plan forgot (#5988)](https://github.com/garrytan/gstack/commit/5c9fc7aa4327a6310eb4b533a467cb6a11251700) | garrytan |
+| 2026-12-29 | [Count people and work in /retro, not merges, bots and lock files (#5992)](https://github.com/garrytan/gstack/commit/154891115012ec84197ca904fc6ccb0ab4df8354) | garrytan |
+| 2026-12-29 | [Never propose a version that is already a tag, and count forks and st…](https://github.com/garrytan/gstack/commit/1e5e428cceebc98f762297907b5c8fc988a9cba7) | garrytan |
+| 2026-12-29 | [/build-check starts from the CI config and says what it left to CI (#…](https://github.com/garrytan/gstack/commit/035240e0ce4e85d7a63c07f345c6a2fcfae1b592) | garrytan |
+| 2026-12-29 | [gstack-crew wait returns for a worker that failed before the wait beg…](https://github.com/garrytan/gstack/commit/73e75562b4f13e4dd2b97352f19e060592b82f4b) | garrytan |
+| 2026-12-29 | [Land gstack's own changes without a second full test run (#5986)](https://github.com/garrytan/gstack/commit/addc5dfd37131d053ee523c2c903cc7f9ef51849) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.9k |
-| 🍴 **Forks** | 158 |
+| 🍴 **Forks** | 159 |
 | 🐞 **Open issues + PRs** | [4](https://github.com/swiftbar/SwiftBar/issues) |
 | 💻 **Languages** | Swift 97% · Shell 1% · Just 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `productivity` `macos` `scripting` |
 | 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2020-10-25 |
-| 📦 **Latest release** | [v2.1.2-beta-6](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-6) — 2026-12-28 |
+| 📦 **Latest release** | [v2.1.2-beta-7](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-7) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 4.6 MB |
 | 🌐 **Website** | https://swiftbar.app |
 
 ## 📦 Recent releases
 
-### [v2.1.2-beta-6](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-6) — 2.1.2 BETA 6 _(pre-release)_
+### [v2.1.2-beta-7](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-7) — 2.1.2 BETA 7 _(pre-release)_
 <sub>2026-12-28 · today</sub>
+
+> **SwiftBar 2.1.2 beta 7**
+> This beta fixes menu opening for plugins that refresh on open, and adds Turkish and more complete translations.
+> **Fixes**
+> - Menus of plugins with `refreshOnOpen` now open with one click when another menu is already open. Pressing, dragging to an item, and releasing works for these plugins too. #616 #621
+> - A `refreshOnOpen` plugin that hides itself when opened no longer leaves its old menu on screen. #623 #624
+> - Web popovers no longer flash white when they open in dark mode. #612 #614
+> …
+
+### [v2.1.2-beta-6](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-6) — 2.1.2 BETA 6 _(pre-release)_
+<sub>2026-12-28 · yesterday</sub>
 
 > **SwiftBar 2.1.2 beta 6**
 > This beta updates the updater framework and fixes crashes, plugin streaming, menu rendering, and Terminal actions.
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.1.2-beta-5](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-5) — 2.1.2 BETA 5 _(pre-release)_
-<sub>2026-09-29 · 2mo ago</sub>
+<sub>2026-09-29 · 3mo ago</sub>
 
 > **SwiftBar 2.1.2 beta 5**
 > This beta replaces beta 4, whose binary was archived with an Xcode beta toolchain — the source of the image-size regression reported against it — and adds four fixes.
@@ -79,21 +90,11 @@
 > Please test SF Symbols with `sfconfig`, multiline menu rows with Base64 images, and hover colors on macOS 26 before the stable release.
 > …
 
-### [v2.1.2-beta-2](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-2) — 2.1.2 BETA 2 _(pre-release)_
-<sub>2026-08-14 · 4mo ago</sub>
-
-> **SwiftBar 2.1.2 beta 2**
-> This beta adds three compatibility fixes since beta 1 and is intended for validation before the stable 2.1.2 release.
-> **Fixes**
-> * Restored legacy plugin data and cache directory compatibility after upgrading from SwiftBar 2.0.1, including safe recovery of data written by affected 2.1.x builds. [#522](https://github.com/swiftbar/SwiftBar/issues/522) [#524](https://github.com/swiftbar/SwiftBar/pull/524)
-> * Restored `swiftbar://refreshplugin` lookup by complete plugin filename while preserving absolute plugin identities. [#527](https://github.com/swiftbar/SwiftBar/issues/527) [#528](https://github.com/swiftbar/SwiftBar/pull/528)
-> * Fixed menu rows and inline Base64 images disappearing during hover on macOS 26. [#519](https://github.com/swiftbar/SwiftBar/issues/519) [#529](https://github.com/swiftbar/SwiftBar/pull/529)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [chore(release): prepare 2.1.2 beta 7 build 629 (#625)](https://github.com/swiftbar/SwiftBar/commit/98739881e5aba652cf1f7b40b94d8f0d605a21ca) | melonamin |
 | 2026-12-28 | [fix(menu): don't show a stale menu when a plugin hides itself on open…](https://github.com/swiftbar/SwiftBar/commit/b7876ab277820a3ed4ecc82fe9b6a55a3817abed) | melonamin |
 | 2026-12-28 | [fix(menu): adapt fold headers to native menu row height (#609)](https://github.com/swiftbar/SwiftBar/commit/6bfce6c91d015049879ccb28519931bc0757af1c) | mooons |
 | 2026-12-28 | [feat(l10n): localize plugin details, About, and shell labels (#622)](https://github.com/swiftbar/SwiftBar/commit/28c573a0a45923855d0d3d30ffb8aa63d85fcc56) | melonamin |
@@ -103,7 +104,6 @@
 | 2026-12-28 | [feat(l10n): add Turkish localization (#617)](https://github.com/swiftbar/SwiftBar/commit/232508c3685c9ba49e599121de825e45edf374f8) | tarikkemalyanik |
 | 2026-12-28 | [fix(release): save smoke captures to a visible filename (#620)](https://github.com/swiftbar/SwiftBar/commit/98f4c21ab06a037f8fac8bda422db4f71446ee2d) | melonamin |
 | 2026-12-28 | [chore(release): prepare 2.1.2 beta 6 build 628 (#619)](https://github.com/swiftbar/SwiftBar/commit/02be5889031ba1feee33022fe0d8424aa8465b9f) | melonamin |
-| 2026-12-28 | [fix(plugin): parse unquoted xbar variable defaults (#618)](https://github.com/swiftbar/SwiftBar/commit/22ddd765d1ec6d3c08392d73be51c0a81b474f4a) | Sion-cmd |
 
 [See all commits ↗](https://github.com/swiftbar/SwiftBar/commits)
 

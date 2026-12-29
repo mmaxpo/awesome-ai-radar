@@ -23,20 +23,64 @@
 | ⭐ **Stars** | 87.0k |
 | 🍴 **Forks** | 16.5k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/lobehub/lobehub/issues) |
-| 💻 **Languages** | TypeScript 98% |
+| 💻 **Languages** | TypeScript 95% · Go 3% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent` `mcp` `agent-harness` `agent-collaboration` `skills` `loop-engineering` `proactive-agent` `super-agent` `personal-assistant` `task-management` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2023-05-21 |
-| 📦 **Latest release** | [v2.3.13-canary.3](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.3) — 2026-12-27 |
+| 📦 **Latest release** | [v2.3.13-canary.6](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.6) — 2026-12-29 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 770.5 MB |
+| 💾 **Size** | 743.4 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
 
+### [v2.3.13-canary.6](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.6) — Desktop Canary v2.3.13-canary.6 _(pre-release)_
+<sub>2026-12-29 · today</sub>
+
+> **🐤 Canary Build — v2.3.13-canary.6**
+> > Automated canary build from `canary` branch.
+> **Commit Information**
+> - Based on changes since `v2.3.13-canary.5`
+> - Commit count: 6
+> - `2b7cc36584` 🐛 fix: add freshness-tier deduping and fix loading states (#26133) (YuTengjing)
+> …
+
+### [v2.3.13-canary.5](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.5) — Desktop Canary v2.3.13-canary.5 _(pre-release)_
+<sub>2026-12-29 · today</sub>
+
+> **🐤 Canary Build — v2.3.13-canary.5**
+> > Automated canary build from `canary` branch.
+> **Commit Information**
+> - Based on changes since `v2.3.13-canary.4`
+> - Commit count: 36
+> - `2c1734e33f` ✨ feat(hetero): inject Hand device skills and instructions into Brain-Hand runs (#26186) (Rdmclin2)
+> …
+
+### [v0.0.0-nightly.pr26156.47310](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr26156.47310) — PR Build v0.0.0-nightly.pr26156.47310 _(pre-release)_
+<sub>2026-12-29 · today</sub>
+
+> **PR Build Information**
+> **Version**: `0.0.0-nightly.pr26156.47310`
+> **Release Time**: `2026-12-29T07:26:13.048Z`
+> **PR**: [#26156](https://github.com/lobehub/lobehub/pull/26156)
+> **⚠️ Important Notice**
+> This is a **development build** specifically created for testing purposes. Please note:
+> …
+
+### [v2.3.13-canary.4](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.4) — Desktop Canary v2.3.13-canary.4 _(pre-release)_
+<sub>2026-12-29 · today</sub>
+
+> **🐤 Canary Build — v2.3.13-canary.4**
+> > Automated canary build from `canary` branch.
+> **Commit Information**
+> - Based on changes since `v2.3.13-canary.3`
+> - Commit count: 122
+> - `b90182f429` 🐛 fix(desktop): run native addon builds without pnpm (#26156) (Innei)
+> …
+
 ### [v2.3.13-canary.3](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.3) — Desktop Canary v2.3.13-canary.3 _(pre-release)_
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > **🐤 Canary Build — v2.3.13-canary.3**
 > > Automated canary build from `canary` branch.
@@ -46,64 +90,20 @@
 > - `132d2eb52f` ✨ feat(agent): draw the cover from the character card, and pick its style before drawing (#26002) (Arvin Xu)
 > …
 
-### [v2.3.13-canary.2](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.2) — Desktop Canary v2.3.13-canary.2 _(pre-release)_
-<sub>2026-12-27 · yesterday</sub>
-
-> **🐤 Canary Build — v2.3.13-canary.2**
-> > Automated canary build from `canary` branch.
-> **Commit Information**
-> - Based on changes since `v2.3.12-canary.7`
-> - Commit count: 59
-> - `47a4c9af3a` ✨ feat(device-secret): one shared identity key for LobeHub and Lobot on a machine (#25860) (Arvin Xu)
-> …
-
-### [v0.0.0-nightly.pr25860.46562](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr25860.46562) — PR Build v0.0.0-nightly.pr25860.46562 _(pre-release)_
-<sub>2026-12-26 · yesterday</sub>
-
-> **PR Build Information**
-> **Version**: `0.0.0-nightly.pr25860.46562`
-> **Release Time**: `2026-12-26T15:28:56.986Z`
-> **PR**: [#25860](https://github.com/lobehub/lobehub/pull/25860)
-> **⚠️ Important Notice**
-> This is a **development build** specifically created for testing purposes. Please note:
-> …
-
-### [v0.0.0-nightly.pr25860.46551](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr25860.46551) — PR Build v0.0.0-nightly.pr25860.46551 _(pre-release)_
-<sub>2026-12-26 · yesterday</sub>
-
-> **PR Build Information**
-> **Version**: `0.0.0-nightly.pr25860.46551`
-> **Release Time**: `2026-12-26T14:37:35.778Z`
-> **PR**: [#25860](https://github.com/lobehub/lobehub/pull/25860)
-> **⚠️ Important Notice**
-> This is a **development build** specifically created for testing purposes. Please note:
-> …
-
-### [v2.3.13-canary.1](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.1) — Desktop Canary v2.3.13-canary.1 _(pre-release)_
-<sub>2026-12-26 · 2d ago</sub>
-
-> **🐤 Canary Build — v2.3.13-canary.1**
-> > Automated canary build from `canary` branch.
-> **Commit Information**
-> - Based on changes since `v2.3.12-canary.7`
-> - Commit count: 0
-> - No new commits recorded.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [💄 style(conversation): keep a waiting tool row closed when it is empt…](https://github.com/lobehub/lobehub/commit/ed751b6463299b0bd6bacdb4a2e8a048dc0e988c) | arvinxx |
-| 2026-12-28 | [⚡️ perf(skill): store skill blobs by content hash and materialize zip…](https://github.com/lobehub/lobehub/commit/461238ec418f66e4078891e54442cf7970ccf698) | nekomeowww |
-| 2026-12-28 | [🐛 fix(agent-run): prevent parked approvals and idle CLI heartbeats fr…](https://github.com/lobehub/lobehub/commit/42416b88891d8d6e9714107be46afdc2136c75c2) | rdmclin2 |
-| 2026-12-28 | [✨ feat(page): keep the outline usable on long and virtualized pages (…](https://github.com/lobehub/lobehub/commit/58fb3ea5e0cb0672067fc363ad775f216c07846e) | Innei |
-| 2026-12-28 | [🐛 fix(page): virtualize a long page that opens from a stale cached ro…](https://github.com/lobehub/lobehub/commit/23dc3b429e17bb2d83423c314ae52ee975a42338) | Innei |
-| 2026-12-28 | [⚡️ perf(memory): stop loading and injecting user memories in the clie…](https://github.com/lobehub/lobehub/commit/1c5426acef13b3dbd3ab8918fb3090553d6648a0) | arvinxx |
-| 2026-12-28 | [✨ feat(home): list conversations started from the CLI in Recents (#26…](https://github.com/lobehub/lobehub/commit/faa2118927424f5ee283a1761200c6094d048bd9) | arvinxx |
-| 2026-12-28 | [✨ feat(hetero): run Codex in the cloud sandbox with the hosted login …](https://github.com/lobehub/lobehub/commit/d484617e57dd179d56277e2fb88dca6e3616dbc6) | arvinxx |
-| 2026-12-28 | [✨ feat(project): show archived channels in the project's advanced set…](https://github.com/lobehub/lobehub/commit/7b4f052863b4c898c61e1062c273e2096fd9d932) | arvinxx |
-| 2026-12-28 | [🐛 fix(model-runtime): round chat credits once after decimal currency …](https://github.com/lobehub/lobehub/commit/3422f770d0c70bdec032ee10af60c28d938bcf84) | smbslt3 |
+| 2026-12-29 | [✨ feat(stream-mac): outline only the pointed window while ⌥⌘ is held,…](https://github.com/lobehub/lobehub/commit/0119747b46c07d35dc8f9cddc5c7a77799b550b4) | Innei |
+| 2026-12-29 | [🐛 fix(agent-runtime): let a run follow a turn of the Go engine to its…](https://github.com/lobehub/lobehub/commit/bd66bd176828604e8324f63190eab85296fd51ca) | ImSingee |
+| 2026-12-29 | [🐛 fix(agent-runtime): let the Go engine write what the search sync no…](https://github.com/lobehub/lobehub/commit/22e3d6e06915c608aa9cfff56365066431ca95b4) | ImSingee |
+| 2026-12-29 | [✨ feat(channel): let an Agent ask for a site sign-in (#26204)](https://github.com/lobehub/lobehub/commit/42d5a087c877f5a4b0711ba30599ccee986d7eb7) | arvinxx |
+| 2026-12-29 | [🐛 fix: add freshness-tier deduping and fix loading states (#26133)](https://github.com/lobehub/lobehub/commit/2b7cc36584268dd20fcd9ad53fce2afab112b3a4) | tjx666 |
+| 2026-12-29 | [🐛 fix(desktop): prevent a crash when closing the macOS stream viewer …](https://github.com/lobehub/lobehub/commit/06dc6542b9cfd2612130ac1c475564b9f3fbc835) | Innei |
+| 2026-12-29 | [🐛 fix(device): offer Open in Finder on recent folders in a workspace …](https://github.com/lobehub/lobehub/commit/8c42a634c4d0201d542dfa312e8542002ae739a7) | arvinxx |
+| 2026-12-29 | [✨ feat(desktop): keep Computer Use from taking the focus of the perso…](https://github.com/lobehub/lobehub/commit/fec3f5579f055207947c3e9e55c3a68885192e8a) | arvinxx |
+| 2026-12-29 | [✨ feat(channel): tell Agents when each Channel message was sent (#26201)](https://github.com/lobehub/lobehub/commit/bf3dfd4623acd262dc7f76f82372789d155be1a9) | arvinxx |
+| 2026-12-29 | [✨ feat(channel): let an Agent move its exchange into a Thread, from t…](https://github.com/lobehub/lobehub/commit/67ecf39c466e5c88a0965f7a9532a7967afb92ee) | arvinxx |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

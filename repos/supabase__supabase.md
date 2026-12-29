@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 116.5k |
+| ⭐ **Stars** | 116.6k |
 | 🍴 **Forks** | 14.8k |
-| 🐞 **Open issues + PRs** | [1.6k](https://github.com/supabase/supabase/issues) |
+| 🐞 **Open issues + PRs** | [1.7k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2526.8 MB |
+| 💾 **Size** | 2527.7 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [fix(www): handle ticket 404s, unlinked shaders and lost WebGL (#56059)](https://github.com/supabase/supabase/commit/9294dedbeded0f99d894d3297eb850e6f6772878) | pamelachia |
+| 2026-12-29 | [Consolidate upgrade CTA for realtime settings (#55968)](https://github.com/supabase/supabase/commit/a9f6f2968a86b667c01867dda50a5613eb97e22c) | joshenlim |
+| 2026-12-29 | [Joshenlim/fe 5432 improve consistency across all database (#55977)](https://github.com/supabase/supabase/commit/24258edc637007b23f167fcb92d009054a8d31ba) | joshenlim |
+| 2026-12-29 | [Deprecate aws bedrock AI code (#55708)](https://github.com/supabase/supabase/commit/2c49f198f539f13485092102e3add9efdc148bea) | joshenlim |
+| 2026-12-29 | [fix(studio): add source attribution to free project limit org links (…](https://github.com/supabase/supabase/commit/4c28bd3b2fb07b5f18d276495e23e0ebfc79d0f1) | alaister |
+| 2026-12-29 | [[FE-3191] (part 8/17) – refactor(studio): migrate Auth & Storage sear…](https://github.com/supabase/supabase/commit/f526656890a0f4dc2d9d42cc3bc07010ace9551c) | alaister |
+| 2026-12-28 | [chore(api-types): update generated API types from production (#55998)](https://github.com/supabase/supabase/commit/a999533493fb15e2699f280eb032a0816e060b5a) | supabase-vercel-tedd[bot] |
+| 2026-12-28 | [docs: remove `drop schema` in pg_net docs (#52575)](https://github.com/supabase/supabase/commit/9da172edac98ba338cbd30c08e140fe07745c12a) | AndrewJackson2020 |
 | 2026-12-28 | [chore(deps): bump papaparse to 5.7.2 (#55974)](https://github.com/supabase/supabase/commit/c5c763d0938b4e370d245255da7cdee2e56ecd0b) | supabase-vercel-tedd[bot] |
 | 2026-12-28 | [chore(deps): bump parse5 to 8.1.1 (#55904)](https://github.com/supabase/supabase/commit/53ae7970b4d509c6530cd593f7211a2c494d619e) | supabase-vercel-tedd[bot] |
-| 2026-12-28 | [Tiny UI fix for database roles empty state (#55967)](https://github.com/supabase/supabase/commit/02d307f7d74434d82c370756ceb874c1cd633a6e) | joshenlim |
-| 2026-12-26 | [feat(studio): require 10-digit password reset code (#55899)](https://github.com/supabase/supabase/commit/c1d2de3e5e6f06f0c89d7a2690158b8ae4cb13ec) | hf |
-| 2026-12-25 | [chore(deps): bump hono to 4.13.28 (#55864)](https://github.com/supabase/supabase/commit/98246072d25f51d0f61ce7e229fab00fab4fb0c0) | supabase-vercel-tedd[bot] |
-| 2026-12-25 | [fix(studio): avoid upload filename collisions after numbered copies a…](https://github.com/supabase/supabase/commit/dd9aa24556068555582554a3aa6943fd8bf35767) | tcoreal |
-| 2026-12-25 | [chore(deps): bump es-toolkit to 1.54.0 (#55835)](https://github.com/supabase/supabase/commit/63971ebcd2869a6f876dd502a2ca4e349fdbd781) | supabase-vercel-tedd[bot] |
-| 2026-12-25 | [chore(www): bump MCP server card to 0.23.0 (#55843)](https://github.com/supabase/supabase/commit/27202a3e3c78781dc371a74a15cba91310307c0a) | claude[bot] |
-| 2026-12-24 | [fix(studio): stop reporting user-closed and network captcha failures …](https://github.com/supabase/supabase/commit/b904e1ac8160403bb4b184ef1a6a12a15c75c79a) | supabase-vercel-tedd[bot] |
-| 2026-12-24 | [feat(studio): prefill the last-used email on the SSO sign-in page (#5…](https://github.com/supabase/supabase/commit/5da9432d12ce2445debcfafa457f65919a4e9fb1) | supabase-vercel-tedd[bot] |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

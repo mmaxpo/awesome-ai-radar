@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 24.4k |
 | 🍴 **Forks** | 2.8k |
-| 🐞 **Open issues + PRs** | [940](https://github.com/PrefectHQ/prefect/issues) |
+| 🐞 **Open issues + PRs** | [905](https://github.com/PrefectHQ/prefect/issues) |
 | 💻 **Languages** | Python 80% · TypeScript 20% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `workflow` `data-engineering` `data-science` `workflow-engine` `prefect` `infrastructure` `ml-ops` `data-ops` `automation` `orchestration` `data` `observability` `pipeline` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2018-06-29 |
 | 📦 **Latest release** | [3.9.9](https://github.com/PrefectHQ/prefect/releases/tag/3.9.9) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 254.5 MB |
+| 💾 **Size** | 255.3 MB |
 | 🌐 **Website** | https://prefect.io |
 
 ## 📦 Recent releases
 
+### [3.9.10.dev3](https://github.com/PrefectHQ/prefect/releases/tag/3.9.10.dev3) — 3.9.10.dev3: Nightly Development Release _(pre-release)_
+<sub>2026-12-29 · today</sub>
+
+> **What's Changed**
+> **Bug Fixes 🐞**
+> * Fix default_factory handling for task and flow parameter defaults by @kingsley-123 in https://github.com/PrefectHQ/prefect/pull/23811
+> **Uncategorized**
+> * Render a UI URL for `DeploymentResponse` in automation templates by @parabol123654 in https://github.com/PrefectHQ/prefect/pull/24558
+> * Match multi-word state names in `prefect task-run ls --state` by @parabol123654 in https://github.com/PrefectHQ/prefect/pull/24560
+> …
+
 ### [3.9.10.dev2](https://github.com/PrefectHQ/prefect/releases/tag/3.9.10.dev2) — 3.9.10.dev2: Nightly Development Release _(pre-release)_
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > **What's Changed**
 > **Uncategorized**
@@ -45,7 +56,7 @@
 > **Full Changelog**: https://github.com/PrefectHQ/prefect/compare/3.9.10.dev1...3.9.10.dev2
 
 ### [3.9.10.dev1](https://github.com/PrefectHQ/prefect/releases/tag/3.9.10.dev1) — 3.9.10.dev1: Nightly Development Release _(pre-release)_
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > **What's Changed**
 > **Uncategorized**
@@ -53,7 +64,7 @@
 > **Full Changelog**: https://github.com/PrefectHQ/prefect/compare/3.9.9...3.9.10.dev1
 
 ### [3.9.9](https://github.com/PrefectHQ/prefect/releases/tag/3.9.9) — 3.9.9 - Put the rest on my Tab
-<sub>2026-12-22 · 5d ago</sub>
+<sub>2026-12-22 · 6d ago</sub>
 
 > **New Features 🎉**
 > * Add a command to install shell completion for the Prefect CLI by [@devin-ai-integration](https://github.com/apps/devin-ai-integration)[bot] in [#24463](https://github.com/PrefectHQ/prefect/pull/24463)
@@ -64,7 +75,7 @@
 > …
 
 ### [3.9.9.dev6](https://github.com/PrefectHQ/prefect/releases/tag/3.9.9.dev6) — 3.9.9.dev6: Nightly Development Release _(pre-release)_
-<sub>2026-12-22 · 6d ago</sub>
+<sub>2026-12-22 · 7d ago</sub>
 
 > **What's Changed**
 > **Development & Tidiness 🧹**
@@ -74,31 +85,20 @@
 > **Uncategorized**
 > …
 
-### [3.9.9.dev5](https://github.com/PrefectHQ/prefect/releases/tag/3.9.9.dev5) — 3.9.9.dev5: Nightly Development Release _(pre-release)_
-<sub>2026-12-19 · 9d ago</sub>
-
-> **What's Changed**
-> **Uncategorized**
-> * Update prefect-aws integration pin by @prefect-ci-bot-public[bot] in https://github.com/PrefectHQ/prefect/pull/24476
-> * Reuse computed defaults and decorator context during flow loading by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24492
-> * Keep local directory copies consistent with selected paths by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24496
-> * Check profile and manifest file types in prefect-dbt by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24495
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-23 | [Default omitted `collision_strategy` to `ENQUEUE` in `prefect deploy`…](https://github.com/PrefectHQ/prefect/commit/07bc6a2475faab33cf21a4a7b02629baba45b300) | devin-ai-integration[bot] |
-| 2026-12-23 | [Validate source and work_pool_id on client WorkPoolAction (#24572)](https://github.com/PrefectHQ/prefect/commit/354763a5022aa670eb561d370d965507ca6140c1) | devin-ai-integration[bot] |
-| 2026-12-22 | [Sign all published Prefect container images (#24573)](https://github.com/PrefectHQ/prefect/commit/ce92d65ccc3f6abea0b0893897134230913ddc20) | devin-ai-integration[bot] |
-| 2026-12-22 | [Retry transient prefect-aws lookup failures in image builds (#24554)](https://github.com/PrefectHQ/prefect/commit/fcb26ef4c0e029b7f374c0099aa056c663e56e50) | devin-ai-integration[bot] |
-| 2026-12-22 | [docs: Add release notes for 3.9.9 (#24564)](https://github.com/PrefectHQ/prefect/commit/3cb64736d2e0473b216ea7be56ea3b6910980f69) | devin-ai-integration[bot] |
-| 2026-12-22 | [Scan published Docker images for vulnerabilities daily (#24464)](https://github.com/PrefectHQ/prefect/commit/de66e7b0b0e931fafe0984151ed32453519147b6) | devin-ai-integration[bot] |
-| 2026-12-22 | [Recover flow run observers after transient API and websocket outages …](https://github.com/PrefectHQ/prefect/commit/8a7a0aac0fadd96521f93374c1eaa03db3303f1f) | devin-ai-integration[bot] |
-| 2026-12-22 | [fix: preserve parameter order when *args precedes keyword-only parame…](https://github.com/PrefectHQ/prefect/commit/f2f1c4984db80643e8e4e22cb4be3d3d20beb030) | kingsley-123 |
-| 2026-12-22 | [Send basic auth header on subscriber WebSocket upgrades (#24188)](https://github.com/PrefectHQ/prefect/commit/3e29e1248590d8317eec3449bbc6c219efc08609) | devin-ai-integration[bot] |
-| 2026-12-22 | [docs: correct database migration paths in contributor guide (#24302)](https://github.com/PrefectHQ/prefect/commit/d24d2306bca3523a20a9b4adc677c3657280c844) | ft4k696bk6-prog |
+| 2026-12-29 | [Trim redundant SDK tests and run the SMB and pickle checks (#24699)](https://github.com/PrefectHQ/prefect/commit/8bf3b6013874753e0f6ec2883747a64369e9259b) | devin-ai-integration[bot] |
+| 2026-12-29 | [Fix slot release when global concurrency limit is lowered to 0 (#24622)](https://github.com/PrefectHQ/prefect/commit/c104ba580cb68d562c5e0fa19ec7ffd8bc1d21ea) | devin-ai-integration[bot] |
+| 2026-12-29 | [chore(deps): Update npm dependencies (#24687)](https://github.com/PrefectHQ/prefect/commit/92e51b6b5f12021a86010db5ca57f9a4e5457702) | prefect-renovate[bot] |
+| 2026-12-29 | [chore(deps): Update github actions (#24686)](https://github.com/PrefectHQ/prefect/commit/de0d3619309b6e78791bc965cf26ccf361bf8ec7) | prefect-renovate[bot] |
+| 2026-12-29 | [Accept datetimes without a timezone in the graph and schedule endpoin…](https://github.com/PrefectHQ/prefect/commit/ff4adc278f1e155ccef96bb4259e43377bcd1e09) | Krish231204 |
+| 2026-12-29 | [Sync UI v2 OpenAPI types for memo_store_path (#24668)](https://github.com/PrefectHQ/prefect/commit/a5a9036f5ba4287acae04e69f3a6934708762cfe) | g-ringeisen |
+| 2026-12-29 | [docs: make the ECS secret policy and work pool environment valid JSON…](https://github.com/PrefectHQ/prefect/commit/d0cde68e03cfe75f6cb5ab4f49493b49523a29bf) | luxiaoyu070 |
+| 2026-12-29 | [docs: improve integration logo contrast in dark mode (#24635)](https://github.com/PrefectHQ/prefect/commit/bdea4a6727b35dc4281e75270896496fd7209006) | aahanaahir22 |
+| 2026-12-28 | [Make the sender and GreeterInput snippets self-contained (#24614)](https://github.com/PrefectHQ/prefect/commit/9b20750f2a9f4ef4d509a9a940c03bd68de22af8) | Lushiyao5 |
+| 2026-12-28 | [Import flow in the remote daemonization example (#24613)](https://github.com/PrefectHQ/prefect/commit/5752307edf65c06d0d88ca70575eab81f56d3655) | Lushiyao5 |
 
 [See all commits ↗](https://github.com/PrefectHQ/prefect/commits)
 

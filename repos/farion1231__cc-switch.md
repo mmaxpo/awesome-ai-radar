@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 164.7k |
+| ⭐ **Stars** | 164.9k |
 | 🍴 **Forks** | 10.7k |
-| 🐞 **Open issues + PRs** | [795](https://github.com/farion1231/cc-switch/issues) |
-| 💻 **Languages** | Rust 65% · TypeScript 35% |
+| 🐞 **Open issues + PRs** | [809](https://github.com/farion1231/cc-switch/issues) |
+| 💻 **Languages** | Rust 64% · TypeScript 35% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-tools` `claude-code` `desktop-app` `open-source` `rust` `tauri` `codex` `mcp` `provider-management` `wsl-support` `opencode` `skills` `skills-management` `hermes` `grok` `grokbuild` `pi` `deepseek-harness` `kimi-code` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2025-08-04 |
-| 📦 **Latest release** | [v4.0.64](https://github.com/farion1231/cc-switch/releases/tag/v4.0.64) — 2026-12-27 |
+| 📦 **Latest release** | [v4.0.65](https://github.com/farion1231/cc-switch/releases/tag/v4.0.65) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 141.2 MB |
+| 💾 **Size** | 143.3 MB |
 | 🌐 **Website** | https://ccswitch.io |
 
 ## 📦 Recent releases
 
+### [v4.0.65](https://github.com/farion1231/cc-switch/releases/tag/v4.0.65) — CC Switch v4.0.65
+<sub>2026-12-29 · today</sub>
+
+> **CC Switch v4.0.65**
+> Grok Build Desktop（原来的 Cursor）现在可以和 Grok Build CLI 一起管理：切换登录账号、同步第三方 API Key、MCP 和插件，也能统计它的用量。
+> 用量数据可以导出成 Excel 或 CSV。添加 Claude 账号时没走系统代理、Codex 走路由后生图工具消失、llama.cpp 上的 Qwen 模型在 Claude Code 里报错，也都修好了。
+> **[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.65-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.65-ja.md)**
+> **升级前请看**
+> 以下两条只和装了 Grok Build Desktop 的用户有关：
+> …
+
 ### [v4.0.64](https://github.com/farion1231/cc-switch/releases/tag/v4.0.64) — CC Switch v4.0.64
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > **CC Switch v4.0.64**
 > 现在可以只留下自己用的应用和功能：用不到的应用停用后，CC Switch 不再显示它，也不再读写它的配置；MCP、Skills、路由等功能也可以单独关掉。
@@ -47,7 +58,7 @@
 > …
 
 ### [v4.0.63](https://github.com/farion1231/cc-switch/releases/tag/v4.0.63) — CC Switch v4.0.63
-<sub>2026-12-26 · yesterday</sub>
+<sub>2026-12-26 · 2d ago</sub>
 
 > **CC Switch v4.0.63**
 > 在 Codex 会话中途调整推理强度，经路由使用第三方供应商时现在会真正生效。Windows 上应用内更新后，Claude Code、Codex 等工具不会再突然变成没安装。
@@ -58,7 +69,7 @@
 > …
 
 ### [v4.0.62](https://github.com/farion1231/cc-switch/releases/tag/v4.0.62) — CC Switch v4.0.62
-<sub>2026-12-25 · 2d ago</sub>
+<sub>2026-12-25 · 3d ago</sub>
 
 > **CC Switch v4.0.62**
 > 修复了 Codex 会话的两个问题：开着 Codex 时迁移会话历史，之后的对话会丢；聚合里的旧模型用不了时，整个会话卡死。
@@ -69,7 +80,7 @@
 > …
 
 ### [v4.0.61](https://github.com/farion1231/cc-switch/releases/tag/v4.0.61) — CC Switch v4.0.61
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > **CC Switch v4.0.61**
 > Claude Code 的聚合模式可以给 Haiku、Sonnet、Opus、Fable 四个档位分别选模型，后台任务和子代理不用再跟着用最贵的那个。
@@ -79,31 +90,20 @@
 > **聚合模式**
 > …
 
-### [v4.0.60](https://github.com/farion1231/cc-switch/releases/tag/v4.0.60) — CC Switch v4.0.60
-<sub>2026-12-21 · 6d ago</sub>
-
-> **CC Switch v4.0.60**
-> 切换供应商后，Codex、Claude Desktop 和 Antigravity 的桌面版可以直接在提示里一键重启。会话页能看到新版 OpenClaw 的会话了。
-> 修复了 Codex 接部分第三方供应商时压缩上下文一直失败、会话无法继续。Codex 的长会话经路由发给 ChatGPT 时，上传的数据也少了很多。
-> **[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.60-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.60-ja.md)**
-> ---
-> **桌面版一键重启**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [feat(presets): add WahoAI as a full sponsor](https://github.com/farion1231/cc-switch/commit/d00c72d6f3c31779f7f194577064493e0d2b9fc7) | farion1231 |
-| 2026-12-28 | [feat(usage): track Grok Build Desktop token usage](https://github.com/farion1231/cc-switch/commit/6c1400001ca0a7e0bb776d3bfeef5466b344f694) | farion1231 |
-| 2026-12-28 | [fix(quota): color only the percentage in German and Turkish](https://github.com/farion1231/cc-switch/commit/425bb44204e8f12aa912d519b9ffa4d8a96a383d) | farion1231 |
-| 2026-12-28 | [fix(quota): stop merged rows from spreading out the card quota column](https://github.com/farion1231/cc-switch/commit/770cd0071b7e94a76f21d87428bce863568e04f4) | farion1231 |
-| 2026-12-28 | [fix(proxy): finish usage logs for streams sent with a Content-Length](https://github.com/farion1231/cc-switch/commit/8f6f6cd924a3bd79e48501f58e565e9e5f801443) | farion1231 |
-| 2026-12-28 | [feat(grokbuild): support Grok Build Desktop accounts, API keys, MCP a…](https://github.com/farion1231/cc-switch/commit/f346916d5e974e1554d927e229612dcd8512d9f1) | funkpopo |
-| 2026-12-28 | [fix(tray-panel): unify zero and negative balance display with positiv…](https://github.com/farion1231/cc-switch/commit/5667438b8dfd7e2b85a98058fc0ad92b105f1fac) | allenxu09 |
-| 2026-12-28 | [feat(agy): support upstream streaming overrides and clarify model acc…](https://github.com/farion1231/cc-switch/commit/0a1f5d2cf18e2622f670500fe18c7ee8a869c785) | allenxu09 |
-| 2026-12-28 | [feat(usage): export usage statistics and request logs to Excel and CS…](https://github.com/farion1231/cc-switch/commit/0a3490bcb087ac839493537a838f6dd119cc0b57) | lv-xiaoke |
-| 2026-12-28 | [fix(codex): preserve image tool discovery through local routing (#8800)](https://github.com/farion1231/cc-switch/commit/11de586dd580097761ff8f06e1f7b266fa370596) | Dante-dan |
+| 2026-12-29 | [feat(apps): 合并展示 Desktop 与 CLI 安装状态，统一应用管理入口 (#11014)](https://github.com/farion1231/cc-switch/commit/c4c6674d53fcbe511d9880bd089f2ee062ab169a) | iSanae233 |
+| 2026-12-29 | [fix(quota): show one limit per row on cards with more than two limits…](https://github.com/farion1231/cc-switch/commit/ff6503909063e290f2c41bfca6eeed2ffd078963) | funkpopo |
+| 2026-12-29 | [feat(privacy-filter): support custom filter rules and built-in rule o…](https://github.com/farion1231/cc-switch/commit/8b1e2fba635d65553909a6baa395d20a172e767d) | funkpopo |
+| 2026-12-29 | [feat(usage): add model pricing directly from an unpriced request (#11…](https://github.com/farion1231/cc-switch/commit/c8ee9d0c4e7854732e1a314f1e1b0d39b5d26830) | funkpopo |
+| 2026-12-28 | [docs(release): add v4.0.65 release notes](https://github.com/farion1231/cc-switch/commit/ce808d425fad3a4bc1fecab286e06749cb2ff9c8) | farion1231 |
+| 2026-12-28 | [chore(release): v4.0.65](https://github.com/farion1231/cc-switch/commit/77f5b1a1859a42f784dbb4182f235b07bfe98a05) | farion1231 |
+| 2026-12-28 | [docs(agy): note direct thinking levels for Gemini Helium and 3.8 Flash](https://github.com/farion1231/cc-switch/commit/fe7e6b53fba8642e8694a0dcab07eacb78959b73) | farion1231 |
+| 2026-12-28 | [test(usage): allow PowerShell's banner when the hook script is missing](https://github.com/farion1231/cc-switch/commit/791e68f5155766134f1c32a0012e3975be4c26b8) | farion1231 |
+| 2026-12-28 | [fix(usage): price model IDs that spell the version dot as a dash](https://github.com/farion1231/cc-switch/commit/d0d72838238d36115341ab6ce1740b4eb5ffc8ea) | farion1231 |
+| 2026-12-28 | [fix(proxy): show GitHub Copilot reasoning_text as thinking in Claude …](https://github.com/farion1231/cc-switch/commit/eb7d8f535aee0d9764dac88178943943b222d014) | farion1231 |
 
 [See all commits ↗](https://github.com/farion1231/cc-switch/commits)
 

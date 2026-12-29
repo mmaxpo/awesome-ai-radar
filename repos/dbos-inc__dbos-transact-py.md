@@ -14,19 +14,17 @@
 | **Why it's worth a look** | Durable Python workflows backed by Postgres |
 | **Added** | 2026-11-11 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 1.8k |
-| 🍴 **Forks** | 165 |
-| 🐞 **Open issues + PRs** | [49](https://github.com/dbos-inc/dbos-transact-py/issues) |
+| 🍴 **Forks** | 166 |
+| 🐞 **Open issues + PRs** | [50](https://github.com/dbos-inc/dbos-transact-py/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `dbos` `postgresql` `microservice-orchestration` `orchestration` `workflow-engine` `durable-execution` `microservices-orchestration` `agentic-workflow` `cronjob-scheduler` `workflows` `sqlite` |
-| 🕒 **Last activity** | 2026-12-21 (6d ago) |
+| 🕒 **Last activity** | 2026-12-21 (7d ago) |
 | 📅 **Created** | 2024-07-19 |
 | 📦 **Latest release** | [3.9.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.9.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [3.9.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.9.0)
-<sub>2026-12-18 · 9d ago</sub>
+<sub>2026-12-18 · 10d ago</sub>
 
 > **What's Changed**
 > * Add the missing CODE_OF_CONDUCT.md that CONTRIBUTING.md links to by @sashaosman in https://github.com/dbos-inc/dbos-transact-py/pull/1013
@@ -47,7 +45,7 @@
 > …
 
 ### [3.8.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.8.0)
-<sub>2026-12-15 · 12d ago</sub>
+<sub>2026-12-15 · 13d ago</sub>
 
 > **What's Changed**
 > * Pin the partitioned dequeue's PENDING check to index probes by @buftio in https://github.com/dbos-inc/dbos-transact-py/pull/976

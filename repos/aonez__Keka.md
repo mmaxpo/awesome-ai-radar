@@ -19,7 +19,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.8k |
-| 🍴 **Forks** | 311 |
+| 🍴 **Forks** | 312 |
 | 🐞 **Open issues + PRs** | [276](https://github.com/aonez/Keka/issues) |
 | 💻 **Languages** | PHP 85% · HTML 12% · Python 2% · Shell 1% |
 | 📜 **License** | — |

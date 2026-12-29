@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 29.9k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [648](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [654](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v1.2.1](https://github.com/charmbracelet/crush/releases/tag/v1.2.1) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 54.5 MB |
+| 💾 **Size** | 54.7 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-29 · today</sub>
 
 > ---
 > <details>
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.2.1](https://github.com/charmbracelet/crush/releases/tag/v1.2.1)
-<sub>2026-12-24 · 3d ago</sub>
+<sub>2026-12-24 · 4d ago</sub>
 
 > **Holiday Bonus**
 > Right after the last release, @cdancy piped up [and said](https://github.com/charmbracelet/crush/pull/4670) the world needs his Cyberpunk theme for Christmas. So, here it is.
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.2.0](https://github.com/charmbracelet/crush/releases/tag/v1.2.0)
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > **Speed, much smaller system prompt, and ACP!**
 > So much good stuff in this one. Crush now works right inside editors like Zed and JetBrains IDEs. It also sends about half as many tokens before you've typed a word, uses less memory, and comes with a very large pile of fixes. Onward!
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0)
-<sub>2026-12-17 · 10d ago</sub>
+<sub>2026-12-17 · 11d ago</sub>
 
 > **Secret redaction, images, and more**
 > This release redacts secrets from the model model, adds image support in chat, and adds a cute little attachment viewer for text and image. Let's go!
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-<sub>2026-12-10 · 17d ago</sub>
+<sub>2026-12-10 · 18d ago</sub>
 
 > [Crush](https://github.com/charmbracelet/crush), is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. In runs in a TUI by default but is very powerful headless.
 > For more on Crush see, the [README](https://github.com/charmbracelet/crush), or read on for the v1.0.0 release notes.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [fix(ui): copy wrapped list items without their indent (#4957)](https://github.com/charmbracelet/crush/commit/d53b17bd47c41e9fd1ad577b774dae6a27ea6bc7) | taciturnaxolotl |
+| 2026-12-29 | [chore(deps): bump glamour to v2.2.0 and chroma to v3 (#4955)](https://github.com/charmbracelet/crush/commit/9f2eec17aa651c2a8f4ffa1ec217d9f1ee999c62) | taciturnaxolotl |
+| 2026-12-29 | [fix(ui): keep the clipboard when a selection has no text (#4954)](https://github.com/charmbracelet/crush/commit/d4da1f66847ea86041d58318459aaac7f3e37bff) | taciturnaxolotl |
+| 2026-12-29 | [chore(deps): bump ultraviolet to drop C1 control characters (#4953)](https://github.com/charmbracelet/crush/commit/fd6397982ac13bb8def14dd658ca6e509861d4f4) | taciturnaxolotl |
+| 2026-12-29 | [fix(ui): name an MCP tool properly when its call ends before any inpu…](https://github.com/charmbracelet/crush/commit/477d7caceccdc07ffbcaa73272b69a4eb19609f7) | taciturnaxolotl |
+| 2026-12-28 | [fix(logs): show log lines with a missing or odd source or time (#4947)](https://github.com/charmbracelet/crush/commit/6e83f16e97f248dd9f99c7484f6698a9d879012a) | taciturnaxolotl |
+| 2026-12-28 | [fix: keep terminal commands out of what crush prints (#4946)](https://github.com/charmbracelet/crush/commit/82a576dde169f599e4816171fc84e52fbb90a22f) | taciturnaxolotl |
+| 2026-12-28 | [chore(legal): @catap has signed the CLA](https://github.com/charmbracelet/crush/commit/625c870cb4dccaf02e97efc58e6c0762dae2eacf) | charmcli |
 | 2026-12-28 | [chore(legal): @Fourfire-lee has signed the CLA](https://github.com/charmbracelet/crush/commit/821cc621a1c2eb18338b85b8dccffa68d9a2193c) | charmcli |
 | 2026-12-28 | [test(server): give the shutdown test's app an event broker (#4937)](https://github.com/charmbracelet/crush/commit/74b701cd1a82abae76d361de890deca6f49e12af) | taciturnaxolotl |
-| 2026-12-28 | [fix(ui): keep text intact in narrow terminals](https://github.com/charmbracelet/crush/commit/452e91a030bd7d9f1938c4f39d1f9e6bc7fec967) | taciturnaxolotl |
-| 2026-12-28 | [fix(ui): keep the gap above a permission prompt's key hints when it s…](https://github.com/charmbracelet/crush/commit/1beed04952687e7117a9bf375d983ea1fd7a4bcd) | taciturnaxolotl |
-| 2026-12-27 | [fix(compaction): keep checkpoints within their budget and next steps …](https://github.com/charmbracelet/crush/commit/1a4e78834ec7824524765d7cdf44fa94d16a6a11) | taciturnaxolotl |
-| 2026-12-26 | [fix(mcp): refresh lists that timed out, and cancel calls sent late](https://github.com/charmbracelet/crush/commit/cac8b605bd0e145e713c32df7a4602197997d460) | taciturnaxolotl |
-| 2026-12-26 | [chore(legal): @Arsen302 has signed the CLA](https://github.com/charmbracelet/crush/commit/b0fff61e1e55bf250e7afd688bfc325d283567ba) | charmcli |
-| 2026-12-25 | [fix(permissions): let queued prompts follow a switch to yolo](https://github.com/charmbracelet/crush/commit/04b3db339972b36d9362ae939139acea80457111) | taciturnaxolotl |
-| 2026-12-25 | [fix(ui): color heredocs beside backticks, parentheses and shifts (#4920)](https://github.com/charmbracelet/crush/commit/beeb7a656dfaf8f150461e02e9397af373326309) | taciturnaxolotl |
-| 2026-12-25 | [fix(mcp): give up on tool calls a server never answers (#4898)](https://github.com/charmbracelet/crush/commit/61108771843f5ba65ba91e41ec0256bf6cae497a) | taciturnaxolotl |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

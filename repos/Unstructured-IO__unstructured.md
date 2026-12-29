@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 16.0k |
+| ⭐ **Stars** | 16.1k |
 | 🍴 **Forks** | 1.5k |
-| 🐞 **Open issues + PRs** | [359](https://github.com/Unstructured-IO/unstructured/issues) |
-| 💻 **Languages** | HTML 83% · Python 16% |
+| 🐞 **Open issues + PRs** | [336](https://github.com/Unstructured-IO/unstructured/issues) |
+| 💻 **Languages** | HTML 82% · Python 16% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `document-parsing` `machine-learning` `nlp` `ocr` `information-retrieval` `data-pipelines` `ml` `preprocessing` `pdf-to-text` `natural-language-processing` `pdf` `pdf-to-json` `document-image-analysis` `donut` `document-image-processing` `document-parser` `docx` `langchain` `llm` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2022-09-26 |
 | 📦 **Latest release** | [0.27.40](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.40) — 2026-12-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 239.2 MB |
+| 💾 **Size** | 239.9 MB |
 | 🌐 **Website** | https://www.unstructured.io/ |
 
 ## 📦 Recent releases
 
 ### [0.27.40](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.40)
-<sub>2026-12-20 · 7d ago</sub>
+<sub>2026-12-20 · 8d ago</sub>
 
 > **What's Changed**
 > **Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [0.27.39](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39)
-<sub>2026-12-02 · 26d ago</sub>
+<sub>2026-12-02 · 27d ago</sub>
 
 > **What's Changed**
 > **Other changes**
@@ -80,7 +80,7 @@
 > …
 
 ### [0.27.36](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.36)
-<sub>2026-10-30 · 1mo ago</sub>
+<sub>2026-10-30 · 2mo ago</sub>
 
 > **What's Changed**
 > **Other changes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [fix(staging): keep element embeddings when rehydrating serialized ele…](https://github.com/Unstructured-IO/unstructured/commit/9bfa5fd538d67db205e2788676b914f552ec7f02) | tanishqbaweja |
-| 2026-12-28 | [fix(docx): preserve bold and italic runs inside nested tables (#5068)](https://github.com/Unstructured-IO/unstructured/commit/7d194a09b2daa1fc3ac11fd6cd1cedb7049ed311) | Vladic20 |
-| 2026-12-28 | [fix(pptx): use less memory for very large SmartArt graphics (#5052)](https://github.com/Unstructured-IO/unstructured/commit/a8cc5a292eaebfdb2d0d87d85644308f41112303) | sadiqkhzn |
-| 2026-12-28 | [fix(tables): preserve words around control characters in table cells …](https://github.com/Unstructured-IO/unstructured/commit/8eed4630914cf60cd4e882782aecc24ba8331e87) | xinxuxin |
-| 2026-12-27 | [fix(email): decode Base64-wrapped email attachments before partitioni…](https://github.com/Unstructured-IO/unstructured/commit/ef61dbed7b0b054e66db2561d6828dfb97166935) | xinxuxin |
-| 2026-12-27 | [fix(docx): keep words apart at a page or column break inside a paragr…](https://github.com/Unstructured-IO/unstructured/commit/86b9c2e88a6539e7c9148a941eed4b9bc3910889) | hassaanch23 |
-| 2026-12-27 | [perf: reuse original elements when reading chunked tables (#5061)](https://github.com/Unstructured-IO/unstructured/commit/dd2122e63a811d94a4688282081c4f82b75ef256) | xinxuxin |
-| 2026-12-27 | [fix(xlsx): do not link an element to a title on another worksheet (#5…](https://github.com/Unstructured-IO/unstructured/commit/dae314e4a25ac0f6e5fc85263be3d810bb90e948) | NamanSingh69 |
-| 2026-12-27 | [fix(email): read Windows-1252 characters in text labelled iso-8859-1 …](https://github.com/Unstructured-IO/unstructured/commit/854ab745b3f3e2e8ebd226c1e37c4c07ba6af7aa) | Jotis86 |
-| 2026-12-27 | [fix(html): keep words and numbers whole in table cells with inline ma…](https://github.com/Unstructured-IO/unstructured/commit/69277b5a9c7ae07666f69832d25b89e014e9a585) | NamanSingh69 |
+| 2026-12-29 | [fix(partition): read a document from a URL in the charset the server …](https://github.com/Unstructured-IO/unstructured/commit/407d77fd480a7805de67c551d8b1148b1eda4ce6) | DungNguyen2203 |
+| 2026-12-29 | [fix(pptx): retain chart labels cached only by a later series (#4994)](https://github.com/Unstructured-IO/unstructured/commit/c418d96fbd14b307819ea8a70f73e78eb4f517ee) | Zetianuser |
+| 2026-12-29 | [fix: leave pandoc's footnote return links out of RST, Org, RTF and EP…](https://github.com/Unstructured-IO/unstructured/commit/9516679c970028c8ba826929fda127645a63cf62) | DungNguyen2203 |
+| 2026-12-29 | [fix(docx): leave out table rows deleted with track changes (#5079)](https://github.com/Unstructured-IO/unstructured/commit/334031b49bae9c0dcc42642b1c98cc1c190d040a) | DungNguyen2203 |
+| 2026-12-29 | [feat(chunking): keep selected element types separate when chunking by…](https://github.com/Unstructured-IO/unstructured/commit/54630c9e9284ea95d5a759c7eb1ee61b1d609686) | kudala-bharani |
+| 2026-12-29 | [fix(metrics): read CSV report headers when grouping and filtering res…](https://github.com/Unstructured-IO/unstructured/commit/dc7ad03e83f1a2c147844bee41bf3f275abc25a1) | Chorispora |
+| 2026-12-29 | [feat(html): optionally skip struck-through text during partitioning (…](https://github.com/Unstructured-IO/unstructured/commit/165b92e00accd0629c35ed9e18b7a79fbe1e257a) | kudala-bharani |
+| 2026-12-29 | [fix: identify the cleaner that returns a non-string in Text.apply() (…](https://github.com/Unstructured-IO/unstructured/commit/c767ac25790ca5ee211e46125326e4fac6a55f3c) | kudala-bharani |
+| 2026-12-29 | [fix(metrics): include detections that meet the IoU threshold (#4843)](https://github.com/Unstructured-IO/unstructured/commit/d8360732b0e67961e9d2462f29982cea4ac45f4a) | Afloat16 |
+| 2026-12-29 | [fix(xlsx): retain requested headers on single-column worksheets (#5063)](https://github.com/Unstructured-IO/unstructured/commit/bdaca3da50d537605a7ae3b83686d5e8ff8ce998) | xinxuxin |
 
 [See all commits ↗](https://github.com/Unstructured-IO/unstructured/commits)
 

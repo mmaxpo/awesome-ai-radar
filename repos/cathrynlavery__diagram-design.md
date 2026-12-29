@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 84.4k |
+| ⭐ **Stars** | 84.7k |
 | 🍴 **Forks** | 5.7k |
-| 🐞 **Open issues + PRs** | [39](https://github.com/cathrynlavery/diagram-design/issues) |
-| 💻 **Languages** | HTML 52% · Python 48% |
+| 🐞 **Open issues + PRs** | [33](https://github.com/cathrynlavery/diagram-design/issues) |
+| 💻 **Languages** | HTML 51% · Python 49% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `claude-code` `codex` `data-visualization` `diagrams` `drawio` `mermaid` `svg` |
-| 🕒 **Last activity** | 2026-12-26 (yesterday) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-04-16 |
 | 📦 **Latest release** | [v2.6.286](https://github.com/cathrynlavery/diagram-design/releases/tag/v2.6.286) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 39.7 MB |
+| 💾 **Size** | 39.9 MB |
 | 🌐 **Website** | https://diagramdesign.dev |
 
 ## 📦 Recent releases
 
 ### [v2.6.286](https://github.com/cathrynlavery/diagram-design/releases/tag/v2.6.286) — Diagram Design v2.6.286 — Install in Claude Desktop
-<sub>2026-12-26 · yesterday</sub>
+<sub>2026-12-26 · 2d ago</sub>
 
 > **Install Diagram Design in Claude Desktop**
 > You can now get from GitHub to your first diagram without opening a terminal. Both options work on Claude’s free plan.
@@ -49,16 +49,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [chore(release): bump plugin manifests to 2.6.286](https://github.com/cathrynlavery/diagram-design/commit/987b52658a9dd4f1677a9fdd44c26c41d259bda4) | github-actions[bot] |
-| 2026-12-26 | [Make Diagram Design installable in Claude Desktop without a terminal …](https://github.com/cathrynlavery/diagram-design/commit/20adb5d4c9032d910f9c9a0eba4d8d58b9f8ccb5) | cathrynlavery |
-| 2026-12-26 | [chore(release): bump plugin manifests to 2.6.285](https://github.com/cathrynlavery/diagram-design/commit/5cf9eb3de9c25b5238ab8665bc52c92cbe9e9c54) | github-actions[bot] |
-| 2026-12-26 | [fix(drawio): keep line breaks before div, p and li in labels (#706)](https://github.com/cathrynlavery/diagram-design/commit/ac691e5b9f04bdf393dc2d5e4cea2d1b6850e054) | xfurqan0 |
-| 2026-12-26 | [chore(release): bump plugin manifests to 2.6.284](https://github.com/cathrynlavery/diagram-design/commit/3cc5dfb4d90c1f9c781b41985c64fd99e2aa2536) | github-actions[bot] |
-| 2026-12-26 | [fix(export-svg): print non-ASCII paths on legacy Windows consoles (#705)](https://github.com/cathrynlavery/diagram-design/commit/ee9794745ca3a9c8ebc55e09d30ba5677b6ace03) | GhaziTrueAlpha |
-| 2026-12-22 | [chore(release): bump plugin manifests to 2.6.283](https://github.com/cathrynlavery/diagram-design/commit/aadb0331b392a43329d6bae45f5976e22a519a24) | github-actions[bot] |
-| 2026-12-22 | [feat: add Route strip semantic pattern on Timeline with verifier (#671)](https://github.com/cathrynlavery/diagram-design/commit/4c75ac50e77090c6b849a9df0938df92f63fb3ff) | mvanhorn |
-| 2026-12-22 | [chore(release): bump plugin manifests to 2.6.282](https://github.com/cathrynlavery/diagram-design/commit/a644cb96d84d7ca0a815cbfee63163e77c9c27e7) | github-actions[bot] |
-| 2026-12-22 | [fix(export): gate MCP export on checks and emit Google Fonts only for…](https://github.com/cathrynlavery/diagram-design/commit/f14df230fb45c2c096df1d7cd819697a973cee82) | longqt321 |
+| 2026-12-28 | [chore(release): bump plugin manifests to 2.6.292](https://github.com/cathrynlavery/diagram-design/commit/917cb1c9ad547d7a30fa8be2cfbc2e94ec5c49cb) | github-actions[bot] |
+| 2026-12-28 | [fix: harden import, check and export against crafted files (#711)](https://github.com/cathrynlavery/diagram-design/commit/f8441756ff834efca90feaebe46a93548d7f0066) | cathrynlavery |
+| 2026-12-28 | [chore(release): bump plugin manifests to 2.6.291](https://github.com/cathrynlavery/diagram-design/commit/9b05b657b0aa7623f125d2076207d45145beb809) | github-actions[bot] |
+| 2026-12-28 | [feat(patterns): add Context map as semantic pattern 12, routed to Arc…](https://github.com/cathrynlavery/diagram-design/commit/9b4f22666e09d7c5037b78085e52f5a780199448) | yoannrenard |
+| 2026-12-28 | [chore(release): bump plugin manifests to 2.6.290](https://github.com/cathrynlavery/diagram-design/commit/001fdc8b711d5ad79f0430e3376b20e247c02e2e) | github-actions[bot] |
+| 2026-12-28 | [fix(box-plot): report marks a plain CSS fade leaves at opacity 0 (#698)](https://github.com/cathrynlavery/diagram-design/commit/b5002a7f25fb4762d09f82e36d33b2e0527a8fc0) | flipcyde101 |
+| 2026-12-28 | [chore(release): bump plugin manifests to 2.6.289](https://github.com/cathrynlavery/diagram-design/commit/b6c3043e7fc03148529d733f95bb4bf38bacdede) | github-actions[bot] |
+| 2026-12-28 | [docs: fix dead Cycle and /regenerate-examples references and paper co…](https://github.com/cathrynlavery/diagram-design/commit/6443b4a3948abc2fc046559c823ce449d0b0f0c6) | pyojeonglim |
+| 2026-12-28 | [chore(release): bump plugin manifests to 2.6.288](https://github.com/cathrynlavery/diagram-design/commit/d2567474d896773af2e86448277defa6aa0a558b) | github-actions[bot] |
+| 2026-12-28 | [fix(template): keep the product name out of the default eyebrow (#709)](https://github.com/cathrynlavery/diagram-design/commit/1b005fb88bb5f4bfe1054569162a0ab4272e2108) | tjddnjs124 |
 
 [See all commits ↗](https://github.com/cathrynlavery/diagram-design/commits)
 

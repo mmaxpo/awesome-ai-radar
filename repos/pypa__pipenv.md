@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [14](https://github.com/pypa/pipenv/issues) |
+| 🐞 **Open issues + PRs** | [19](https://github.com/pypa/pipenv/issues) |
 | 💻 **Languages** | Python 84% · HTML 16% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2017-01-20 |
 | 📦 **Latest release** | [v2026.19.0](https://github.com/pypa/pipenv/releases/tag/v2026.19.0) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 239.4 MB |
+| 💾 **Size** | 239.5 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
 ### [v2026.19.0](https://github.com/pypa/pipenv/releases/tag/v2026.19.0) — Release v2026.19.0
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **What's New**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.18.0](https://github.com/pypa/pipenv/releases/tag/v2026.18.0) — Release v2026.18.0
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-27 · 2d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Bug Fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.17.4](https://github.com/pypa/pipenv/releases/tag/v2026.17.4) — Release v2026.17.4
-<sub>2026-12-26 · 2d ago</sub>
+<sub>2026-12-26 · 3d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Performance**
@@ -69,7 +69,7 @@
 > …
 
 ### [v2026.17.3](https://github.com/pypa/pipenv/releases/tag/v2026.17.3) — Release v2026.17.3
-<sub>2026-12-25 · 3d ago</sub>
+<sub>2026-12-25 · 4d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -80,7 +80,7 @@
 > …
 
 ### [v2026.17.1](https://github.com/pypa/pipenv/releases/tag/v2026.17.1) — Release v2026.17.1
-<sub>2026-12-25 · 3d ago</sub>
+<sub>2026-12-25 · 4d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [Release v2026.19.0](https://github.com/pypa/pipenv/commit/a42928b23e8edaa7c45122162ca3bb06467e8572) | matteius |
-| 2026-12-28 | [Bumped version to 2026.19.0.](https://github.com/pypa/pipenv/commit/af4480885709f885444010256b441551ce982ea2) | matteius |
-| 2026-12-28 | [Merge pull request #7094 from zimingwu18/fix/pylock-exclude-unrequest…](https://github.com/pypa/pipenv/commit/9122f8c1b87920a30703d56a10111ab9c33f387b) | matteius |
-| 2026-12-28 | [fix: align _check_pylock_environment with default extra selection](https://github.com/pypa/pipenv/commit/97c3edbecffa1557358a9d494c68ec12f4167654) | zimingwu18 |
-| 2026-12-28 | [fix: exclude unrequested extras from pylock default selection](https://github.com/pypa/pipenv/commit/1cc4908351d4379e7ca20fd41a1f3f8d5ee803dc) | zimingwu18 |
-| 2026-12-28 | [Merge pull request #7036 from matteius/supply-chain-attest](https://github.com/pypa/pipenv/commit/0f12ffb081f21fc713fa11c88b31dc1348ceb230) | matteius |
-| 2026-12-28 | [Merge pull request #7093 from jimmyallinai/fix/sbom-windows-path-base…](https://github.com/pypa/pipenv/commit/fcff611df96dc0a386c835cdda9f1b8f1c79b5d3) | matteius |
-| 2026-12-28 | [Merge pull request #7091 from pypa/fix/reject-extra-wheel-dist-info](https://github.com/pypa/pipenv/commit/ad2b5a13b32398c0fe488be4dd97bd55cb19a20a) | matteius |
-| 2026-12-28 | [fix: keep Windows path sources in SBOMs to their basename](https://github.com/pypa/pipenv/commit/e7e7058f38fba779a453fecba1562ef97e487436) | jimmyallinai |
-| 2026-12-28 | [fix: reject wheels with multiple dist-info directories](https://github.com/pypa/pipenv/commit/06f18e9c7e305049465466330aef778dee6f14b7) | matteius |
+| 2026-12-29 | [Merge pull request #7101 from Ibrahem-al/fix/script-sequence-path](https://github.com/pypa/pipenv/commit/24e9a4eaba962bbfa3474dd6b3c11d4e94d4f692) | matteius |
+| 2026-12-29 | [Merge pull request #7096 from zimingwu18/feat/pylock-attestation-iden…](https://github.com/pypa/pipenv/commit/7baea9c3f6f636a2c4e013d6b52d3ad98c703570) | matteius |
+| 2026-12-29 | [Merge pull request #7097 from ksuvar/fix-pipenv-extra-categories](https://github.com/pypa/pipenv/commit/d4ba30b90d7249682ac20a61eaae82935a6a9464) | matteius |
+| 2026-12-29 | [fix(run): use each script step's PATH to find its command](https://github.com/pypa/pipenv/commit/11548f2b0cf1d8ed40906f0d76dab365df160a41) | Ibrahem-al |
+| 2026-12-29 | [fix: require fully qualified HTTPS provenance URLs and validate redir…](https://github.com/pypa/pipenv/commit/35b4ead3874eed78b84eb8a578ec5b506ba663a0) | zimingwu18 |
+| 2026-12-29 | [fix: do not turn --extras into categories for pyproject.toml projects](https://github.com/pypa/pipenv/commit/11cbaf8b15f246c3d689b733aa3b15e5948ddc07) | ksuvar |
+| 2026-12-29 | [Merge pull request #7099 from ksuvar/fix/install-resolver](https://github.com/pypa/pipenv/commit/fba06d0350e4e881ee6a326b0aea7e5a2de1a25f) | matteius |
+| 2026-12-29 | [news: name the fragment after the pull request](https://github.com/pypa/pipenv/commit/949b41823cbed531ec042aee9983ef418cb80bbd) | ksuvar |
+| 2026-12-29 | [fix: keep the selected resolver when installing a package](https://github.com/pypa/pipenv/commit/83eaf7f04f07aeebdb46f62c11e176bdf368b774) | ksuvar |
+| 2026-12-29 | [Merge pull request #7098 from jimmyallinai/fix/sdist-member-escape](https://github.com/pypa/pipenv/commit/f6440ff0a6330e5479a8e273c5cd95a01a77dafd) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 162.3k |
+| ⭐ **Stars** | 162.4k |
 | 🍴 **Forks** | 23.5k |
-| 🐞 **Open issues + PRs** | [314](https://github.com/open-webui/open-webui/issues) |
+| 🐞 **Open issues + PRs** | [326](https://github.com/open-webui/open-webui/issues) |
 | 💻 **Languages** | Svelte 40% · Python 37% · JavaScript 14% · TypeScript 7% · CSS 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ollama` `ollama-webui` `llm` `webui` `self-hosted` `llm-ui` `llm-webui` `llms` `rag` `ai` `open-webui` `ui` `openai` `mcp` `openapi` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2023-10-06 |
 | 📦 **Latest release** | [v0.14.3](https://github.com/open-webui/open-webui/releases/tag/v0.14.3) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1071.5 MB |
+| 💾 **Size** | 1079.6 MB |
 | 🌐 **Website** | https://openwebui.com |
 
 ## 📦 Recent releases
 
 ### [v0.14.3](https://github.com/open-webui/open-webui/releases/tag/v0.14.3)
-<sub>2026-12-18 · 9d ago</sub>
+<sub>2026-12-18 · 10d ago</sub>
 
 > **Added**
 > - **Chat controls.** When the machine and working directory labels don’t fit beside the message box, you can find both controls in the “+” menu. Choosing a setting under Tool Permissions returns you to that menu.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.14.2](https://github.com/open-webui/open-webui/releases/tag/v0.14.2)
-<sub>2026-12-18 · 10d ago</sub>
+<sub>2026-12-18 · 11d ago</sub>
 
 > **Added**
 > - **Folders connected to machines.** When you open a folder with a machine and no preset model, you can start typing while Open WebUI looks for coding agents. In a test where that lookup took 2.5 seconds, the folder and message box were ready in 130 milliseconds, down from 2,689. [#36628](https://github.com/open-webui/open-webui/pull/36628), [#36627](https://github.com/open-webui/open-webui/discussions/36627)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.14.1](https://github.com/open-webui/open-webui/releases/tag/v0.14.1)
-<sub>2026-12-17 · 11d ago</sub>
+<sub>2026-12-17 · 12d ago</sub>
 
 > **Added**
 > - **Saved artifacts.** Ask the assistant to build an interactive page, or choose 'Save' on an HTML preview to keep it in Library > Artifacts. You can attach it to another chat or restore an earlier version while keeping its saved data. People you share it with see the same saved data. An artifact can use tools with your permission.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.14.0](https://github.com/open-webui/open-webui/releases/tag/v0.14.0)
-<sub>2026-12-07 · 20d ago</sub>
+<sub>2026-12-07 · 21d ago</sub>
 
 > **Added**
 > - **Sharing with teams.** Share a project folder, model or knowledge base with a team, then pin it on the team’s overview so members can find it. When an admin enables Teams and grants creation access, people can create public or invite-only teams. Owners can organize subteams. [#17858](https://github.com/open-webui/open-webui/issues/17858)

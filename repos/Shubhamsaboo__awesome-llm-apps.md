@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 149.8k |
+| ⭐ **Stars** | 149.9k |
 | 🍴 **Forks** | 22.1k |
-| 🐞 **Open issues + PRs** | [3](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
+| 🐞 **Open issues + PRs** | [21](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
 | 💻 **Languages** | Python 47% · JavaScript 23% · TypeScript 17% · HTML 10% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `llms` `rag` `python` `agents` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2024-04-29 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 225.6 MB |
+| 💾 **Size** | 225.7 MB |
 | 🌐 **Website** | https://x.com/Saboo_Shubham_ |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [Merge pull request #1709 from thejesh23/fix/ripple-sentence-boundary-…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b841b09c0a22de02ddccf9cd35ecfaf78eb26a8e) | Shubhamsaboo |
-| 2026-12-28 | [Merge pull request #1705 from thejesh23/fix/loop-agent-iteration-count](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/10342e0338d5e230e6b095cd81b93e64052ceec1) | Shubhamsaboo |
-| 2026-12-28 | [Merge pull request #1707 from thejesh23/fix/scope-detector-non-ascii-…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/a625fa5c2b0fdd51cf037161508c7a315830e1c7) | Shubhamsaboo |
-| 2026-12-28 | [Merge pull request #1708 from Shubhamsaboo/fix/analysis-quoted-code](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/320f3d33fc08646500dbb38c4090a1caee8f591f) | Shubhamsaboo |
-| 2026-12-28 | [Merge pull request #1702 from liugedragon/fix/release-radar-npm-compa…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/5ae01842ecd889a74f1c938aec6ecd1c89a1b186) | Shubhamsaboo |
-| 2026-12-28 | [fix(ripple): do not mix up an added or deleted sentence with the next…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/ecf2c35896a6e659f669390f529897a507c75667) | thejesh23 |
-| 2026-12-28 | [fix(data-analyst): track list-item content columns when scanning code…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/d4403363a1e5c283d7b28140bc407004c225438c) | ci |
-| 2026-12-28 | [fix(release-radar): parse all npm ranges with one strict comparator p…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/759581f932e25103307642324ff5617487c53927) | ci |
-| 2026-12-28 | [Merge pull request #1701 from liugedragon/fix/vision-rag-photo-orient…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/819c8f5c07a9d0d3d1a2385ca826df65793d272a) | Shubhamsaboo |
-| 2026-12-28 | [Merge pull request #1706 from Shubhamsaboo/remove-xai-finance-and-bre…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/1adbb946409a15d6439997980f69362fde97bbbd) | Shubhamsaboo |
+| 2026-12-28 | [Merge pull request #1710 from Aadithyaar22/fix/release-radar-npm-alia…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4082f608ab28736d6be3fb695fdc1b3ad1befd84) | Shubhamsaboo |
+| 2026-12-28 | [Merge pull request #1716 from leninworld/fix/graveyard-quoted-paths](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/0b4e656a38afeeabc6a6ee224bea5a672d191930) | Shubhamsaboo |
+| 2026-12-28 | [fix(release-radar): keep protocol-only npm version specs on key repo](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/2b2c9204227ba15572afb93d2a68518a07a4bb29) | ci |
+| 2026-12-28 | [docs(project-graveyard): update eval check count to 55](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/1c70d40850237164608aa1b5f4eda3f0e6f27c30) | ci |
+| 2026-12-28 | [Merge pull request #1720 from ramizwebti/fix/transaction-amount-format](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/092b7688578b47b5fe011e1a14fc1db0e0f73c6d) | Shubhamsaboo |
+| 2026-12-28 | [Merge pull request #1715 from thejesh23/fix/dependency-advisor-requir…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7e84c4878d0683edecd53393784d935b6fd70daa) | Shubhamsaboo |
+| 2026-12-28 | [Merge pull request #1718 from thejesh23/fix/video-finder-upload-errors](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/2db2ac5ce52615fab91c6bd8214c839942edafd0) | Shubhamsaboo |
+| 2026-12-28 | [Merge pull request #1719 from thejesh23/fix/excaliflow-remove-this](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/140fd2bf19a976d7a2337a620eaaea3121e8575d) | Shubhamsaboo |
+| 2026-12-28 | [Merge pull request #1712 from thejesh23/fix/knowledge-explorer-upload…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/a6ee874230c978346f217fd3c53443618b7823a9) | Shubhamsaboo |
+| 2026-12-28 | [Merge pull request #1717 from thejesh23/fix/corrective-rag-search-errors](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/ff2583db6e15b991473f50e9b35a3be5ebda53b7) | Shubhamsaboo |
 
 [See all commits ↗](https://github.com/Shubhamsaboo/awesome-llm-apps/commits)
 

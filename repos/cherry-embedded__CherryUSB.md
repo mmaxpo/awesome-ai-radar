@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.1k |
-| 🍴 **Forks** | 472 |
-| 🐞 **Open issues + PRs** | [7](https://github.com/cherry-embedded/CherryUSB/issues) |
+| 🍴 **Forks** | 473 |
+| 🐞 **Open issues + PRs** | [6](https://github.com/cherry-embedded/CherryUSB/issues) |
 | 💻 **Languages** | C 97% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `usb-host` `usb-device` `usb` `cdc` `hid` `uvc` `uac` `dfu` `ehci` `hub` `rndis` `musb` `dwc2` `xhci` `cherryusb` `cdns2` `cdns3` `ohci` |
-| 🕒 **Last activity** | 2026-12-27 (yesterday) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2021-07-10 |
 | 📦 **Latest release** | [v1.7.0](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.7.0) — 2026-12-25 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.7.0](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.7.0) — CherryUSB v1.7.0
-<sub>2026-12-25 · 3d ago</sub>
+<sub>2026-12-25 · 4d ago</sub>
 
 > **Common**
 > - feat(demo): split config to fs & hs, add other speed desc
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [feat(class/hub): start enumeration again after a port reset when it f…](https://github.com/cherry-embedded/CherryUSB/commit/322063771ff48078089b2d9b2b6e332981c20eed) | IDC-Dragon |
+| 2026-12-29 | [fix(cmake): keep freertos include dir private in esp-idf](https://github.com/cherry-embedded/CherryUSB/commit/2b886ac308cfc5048bbdcdd8e4a0bee073b6874d) | dobairoland |
+| 2026-12-28 | [fix(core/usbh): remove the interface number assert from usbh_enumerate()](https://github.com/cherry-embedded/CherryUSB/commit/62df55134eacadf5b068f3c0b0efbae62aedcead) | IDC-Dragon |
 | 2026-12-27 | [fix(port/dwc2/usb_dc_dwc2): fix ep idx max with & 0x0f not 0x07](https://github.com/cherry-embedded/CherryUSB/commit/05720b6cb0b645fba51bd600b3cb71619689cc0e) | sakumisu |
 | 2026-12-27 | [feat: support cherryusb host run in wsl,linux,windows](https://github.com/cherry-embedded/CherryUSB/commit/0ab4df224d09c53b0479106950aef148c9db7aa4) | sakumisu |
 | 2026-12-25 | [docs: release v1.7.0](https://github.com/cherry-embedded/CherryUSB/commit/b8558218b2b6477665c8c618917f16d0ad9d7dda) | sakumisu |
@@ -101,9 +104,6 @@
 | 2026-12-25 | [style: adjust code position](https://github.com/cherry-embedded/CherryUSB/commit/6e7c90dce85a8417ed1ece54d9f388f659d1884b) | sakumisu |
 | 2026-12-25 | [chore: update kconfig and ci](https://github.com/cherry-embedded/CherryUSB/commit/d72791b8dce76c42d8ddc42a816a451f2a251f55) | sakumisu |
 | 2026-12-23 | [update(ci): put lwip bss into psram](https://github.com/cherry-embedded/CherryUSB/commit/b6076abe8b1ebd38416ceed27b30d9533f870970) | sakumisu |
-| 2026-12-23 | [chore(scons): build usb_host demo always](https://github.com/cherry-embedded/CherryUSB/commit/4d11c1c9a21dd6d327203a26d82ca72e7a180a6e) | sakumisu |
-| 2026-12-23 | [chore: make all clang-tidy warnings and misra mandatory rules to error](https://github.com/cherry-embedded/CherryUSB/commit/d1adac20ba999ac3b26e2a3fa3ed8d67f1e46ac0) | sakumisu |
-| 2026-12-23 | [update(port): update port reg](https://github.com/cherry-embedded/CherryUSB/commit/2ba02597306ccef9055dc4d7a6e8e7c6820f5e89) | sakumisu |
 
 [See all commits ↗](https://github.com/cherry-embedded/CherryUSB/commits)
 

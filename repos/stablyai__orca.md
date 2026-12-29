@@ -20,20 +20,36 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 219.2k |
-| 🍴 **Forks** | 14.3k |
-| 🐞 **Open issues + PRs** | [14.7k](https://github.com/stablyai/orca/issues) |
+| ⭐ **Stars** | 222.1k |
+| 🍴 **Forks** | 14.5k |
+| 🐞 **Open issues + PRs** | [15.5k](https://github.com/stablyai/orca/issues) |
 | 💻 **Languages** | TypeScript 96% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `openclaw` `runtime` `swarm` `ade` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-03-17 |
-| 📦 **Latest release** | [v1.4.324](https://github.com/stablyai/orca/releases/tag/v1.4.324) — 2026-12-27 |
+| 📦 **Latest release** | [v1.4.326](https://github.com/stablyai/orca/releases/tag/v1.4.326) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6601.0 MB |
+| 💾 **Size** | 6891.5 MB |
 | 🌐 **Website** | https://orca.dev |
 
 ## 📦 Recent releases
+
+### [v1.4.326](https://github.com/stablyai/orca/releases/tag/v1.4.326)
+<sub>2026-12-28 · today</sub>
+
+> Orca 1.4.326 builds on 1.4.325 with one bug fix for a terminal crash and a guide to Bot settings below.
+> **Start a chat anywhere, a cleaner sidebar, and more control over your Bots**
+> Try the new **Unified sidebar** to see threads and workspaces in one list and start a chat without picking a project first. You also get per-bot controls to turn off delegation and task tracking for instant replies, native **Muse Code** and **ZCode** support, and a faster mobile experience.
+> > 💡 **Tip — Speed up terminal typing on remote servers:** Open **Settings → Terminal → Terminal interaction** and set **Predict typing in remote terminals** to **Auto**.
+> >
+> > 💡 **Tip — Let an agent use Orca's browser:** In **Settings → Browser → Agent browser use**, install the **Browser Use skill**. Then ask an agent to open your local app in Orca's browser and test a flow.
+> …
+
+### [mobile-ios-symbols-v0.0.86](https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.86) — Orca Mobile iOS symbols mobile-ios-symbols-v0.0.86 _(pre-release)_
+<sub>2026-12-28 · today</sub>
+
+> Source maps and debug symbols for Orca Mobile iOS crash reports. Install the app from the App Store or TestFlight.
 
 ### [android-v0.0.86](https://github.com/stablyai/orca/releases/tag/android-v0.0.86) — Orca Mobile Android android-v0.0.86 _(pre-release)_
 <sub>2026-12-28 · today</sub>
@@ -47,12 +63,12 @@
 > …
 
 ### [mobile-ios-symbols-v0.0.85](https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.85) — Orca Mobile iOS symbols mobile-ios-symbols-v0.0.85 _(pre-release)_
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > Source maps and debug symbols for Orca Mobile iOS crash reports. Install the app from the App Store or TestFlight.
 
 ### [v1.4.324](https://github.com/stablyai/orca/releases/tag/v1.4.324)
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-27 · 2d ago</sub>
 
 > **GitHub tasks to bots, more obvious agent-controlled browser tabs, saving videos on Android**
 > Kick off a bot to work on a GitHub issue or pull request straight from the **Tasks** page. You can also spot browser tabs an agent is driving at a glance and save workspace videos to your Android gallery.
@@ -62,36 +78,20 @@
 > >
 > …
 
-### [android-v0.0.85](https://github.com/stablyai/orca/releases/tag/android-v0.0.85) — Orca Mobile Android android-v0.0.85 _(pre-release)_
-<sub>2026-12-27 · yesterday</sub>
-
-> Thank you so much for using Orca and for your continued support! ❤️
-> **The short version**
-> 0.0.85 builds on 0.0.84. For the big picture, read the [0.0.84 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.84). This release adds:
-> - **Save workspace videos to your gallery:** On Android 10+, a workspace video's preview menu includes **Save video** to copy it to `Movies/Orca`. **Needs a mobile app update** (this release); not delivered over the air, and your computer needs the latest Orca too.
-> - **Your computers and projects in your order:** Home keeps your most recently opened computers first and auto-connects them first, and **Sessions > Workspaces** follows each computer's manual desktop project order. **Needs a mobile app update** (this release); not delivered over the air.
-> - **Smoother chats, scrolling, and worker banners:** Chats keep unsent answers and queued messages across tab switches and reconnects, hold your place when scrolling up past new messages, find new files in `@`, and show a clearer worker countdown banner. On narrower layouts, a bot's **Items** opens as a full page. Arrives over the air once your computer runs the latest Orca.
-> …
-
-### [mobile-ios-symbols-v0.0.84](https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.84) — Orca Mobile iOS symbols mobile-ios-symbols-v0.0.84 _(pre-release)_
-<sub>2026-12-25 · 2d ago</sub>
-
-> Source maps and debug symbols for Orca Mobile iOS crash reports. Install the app from the App Store or TestFlight.
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [test(wsl): keep the checkpoint time limit out of the moved chat test …](https://github.com/stablyai/orca/commit/fe42c47349c8ee2179b59425808812b3d249569f) | nwparker |
-| 2026-12-28 | [fix(bots): don't show raw Discord and Lark refs in a look's steps (#8…](https://github.com/stablyai/orca/commit/cf6ce400c7885de14e8e380b7ec7cad593879d1b) | yohangwak |
-| 2026-12-28 | [fix(bots): list Telegram and Feishu/Lark workspaces as automation ref…](https://github.com/stablyai/orca/commit/4d468e5b311cc88928995466b5d9b474a307de36) | qybaihe |
-| 2026-12-28 | [fix(source-control): stage what you typed in another window, too (#89…](https://github.com/stablyai/orca/commit/89454c5434e7ff41857947dd283fb8bf4c33d3c3) | RickyYii |
-| 2026-12-28 | [fix(mobile): resume paired chats without waiting for browser setup (#…](https://github.com/stablyai/orca/commit/6cf5e3cb635271ef27b5ca0346a849ea749f4afe) | AmoabaKelvin |
-| 2026-12-28 | [Reuse successful older-host reply checks when compiler inputs match i…](https://github.com/stablyai/orca/commit/a970791dcd6c620ad429be6305e8d14e372bbbd2) | nwparker |
-| 2026-12-28 | [fix(checks): rerun every failed workflow when GitHub refuses one (#89…](https://github.com/stablyai/orca/commit/8669913b1f50c9a9df2e2f8efdf1154be6add39b) | RickyYii |
-| 2026-12-28 | [fix(mobile): let an automation return to its custom schedule while ed…](https://github.com/stablyai/orca/commit/23d9386f15e61ad09fe321cc164d387bd2d1f6e3) | SeungWoonSong |
-| 2026-12-28 | [fix(orchestration): keep Codex worker reports working when a login sh…](https://github.com/stablyai/orca/commit/d6182f326bc9f59d2e4b9118bd935a622c7d8eca) | ArcueidMP |
-| 2026-12-28 | [fix(mobile): post a project board comment once when its reply is lost…](https://github.com/stablyai/orca/commit/5af367ad413a88372122e2fe387507d9a4203bfd) | HamzaQaz |
+| 2026-12-29 | [fix(browser): center the new tab page's suggestions and import button…](https://github.com/stablyai/orca/commit/2449fc8b384324884618e0e44ce8f85995a8d721) | AmethystLiang |
+| 2026-12-29 | [fix(terminal): say that a terminal ended when a shutdown was cancelle…](https://github.com/stablyai/orca/commit/31403528b1a05dde5e45938e1987562dbbe34f02) | nwparker |
+| 2026-12-29 | [fix(mobile): keep linked Markdown headings in view while images load …](https://github.com/stablyai/orca/commit/46be69bc8a2b8a417a1ca1c40b84ec1fa67bea71) | AmoabaKelvin |
+| 2026-12-29 | [fix(sidebar): left-align the empty threads message under its heading …](https://github.com/stablyai/orca/commit/f585bc8b90e730769b04a0297f154343e054f027) | AmethystLiang |
+| 2026-12-29 | [fix(i18n): add 7 missing Traditional Chinese translations (#92401)](https://github.com/stablyai/orca/commit/52b7b92504fa744d7ea3d5ab36141388e9432390) | Minidoracat |
+| 2026-12-29 | [fix(i18n): add 7 missing Simplified Chinese translations (#92402)](https://github.com/stablyai/orca/commit/7bf612f1a056e0bfea8dd68789f46856c5e762c2) | Minidoracat |
+| 2026-12-29 | [fix(editor): resolve C# local functions within their declaring scope …](https://github.com/stablyai/orca/commit/2d5dd4061d43d345fbfd388247fb642771aaabd5) | ShuaixinHuang |
+| 2026-12-29 | [fix(tabs): cancel a tab drag whose release was lost (#92169)](https://github.com/stablyai/orca/commit/ee2f59c0cc6d08b78fa22e1ad6e42ad528cf92a2) | peakaton |
+| 2026-12-29 | [Avoid opening a created review after switching worktrees (#92551)](https://github.com/stablyai/orca/commit/3048babea37f6bb0af0f889846c3f973713d23ce) | AmethystLiang |
+| 2026-12-29 | [Never start a stopped distro from the move's worktree Repair (#92566)](https://github.com/stablyai/orca/commit/2238990170feea069840e4c4dafa2f88634e19db) | nwparker |
 
 [See all commits ↗](https://github.com/stablyai/orca/commits)
 

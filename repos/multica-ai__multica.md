@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.1k |
+| ⭐ **Stars** | 62.2k |
 | 🍴 **Forks** | 8.2k |
-| 🐞 **Open issues + PRs** | [2.5k](https://github.com/multica-ai/multica/issues) |
-| 💻 **Languages** | Go 50% · TypeScript 40% · MDX 7% |
+| 🐞 **Open issues + PRs** | [2.4k](https://github.com/multica-ai/multica/issues) |
+| 💻 **Languages** | Go 51% · TypeScript 40% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-01-13 |
-| 📦 **Latest release** | [v0.18.0](https://github.com/multica-ai/multica/releases/tag/v0.18.0) — 2026-12-28 |
+| 📦 **Latest release** | [v0.19.0](https://github.com/multica-ai/multica/releases/tag/v0.19.0) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 528.4 MB |
+| 💾 **Size** | 530.1 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
+### [v0.19.0](https://github.com/multica-ai/multica/releases/tag/v0.19.0)
+<sub>2026-12-29 · today</sub>
+
+> **Changelog**
+> * 2945d5a79a03f050c90f47980139ab7f3aac6dd5 MUL-10419: fix(agent): explain ZCode account sign-in failures (#14122) (@multica-team[bot] and @Bohan-J)
+> * 1a1d3d146ffe21773a26fe11dc5fa9cff5d2e00e MUL-10811 fix(agent): report DSH max-tokens turns as failures (#12277) (@eve-multica)
+> * 2c1c35bd700ddf6ba52d6e04ba749f6e4ad91174 MUL-11498 fix(daemon): restore full input when a live resume opens a fresh session (#14125) (@multica-team[bot], @lzh19162600626-design, and @Bohan-J)
+> * 900d588f666c62c42d0f1c060669d5c8b6c80dca MUL-12093 fix(issues): start agent-initiated runs as the live run's originator (#13676) (@multica-team[bot], @Bohan-J, and @ldnvnbl)
+> * b41def939fd6078b1d2e38c4224707498eab1bca MUL-12336 fix(agent): classify confirmed ACP refusals as provider content filter (#13911) (@multica-team[bot], @Bohan-J, and @ldnvnbl)
+> …
+
 ### [v0.18.0](https://github.com/multica-ai/multica/releases/tag/v0.18.0)
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > **Changelog**
 > * 20798ef04615a0f5a76aadc297d5e63cc1939773 Keep unread Updates visible below long Needs me lists (MUL-12256) (#13854) (@multica-team[bot] and @forrestchang)
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.17.4](https://github.com/multica-ai/multica/releases/tag/v0.17.4)
-<sub>2026-12-25 · 3d ago</sub>
+<sub>2026-12-25 · 4d ago</sub>
 
 > **Changelog**
 > * 4c9a2c445fcbc8537a190534371cd55bdb2d22e2 MUL-12193 Mask credential name/value pairs in YAML and JSON (#13773) (@multica-team[bot], @forrestchang, and @ldnvnbl)
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.17.3](https://github.com/multica-ai/multica/releases/tag/v0.17.3)
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > **Changelog**
 > * e9faee601dfcf0cb8acfa8a8ce7d02ec1ed17217 Confirm Desktop quit and allow skipping idle prompts (MUL-12152) (#13721) (@multica-team[bot] and @forrestchang)
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.17.2](https://github.com/multica-ai/multica/releases/tag/v0.17.2)
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > **Changelog**
 > * 41d9ea5c439bc66d59310b13bfcace3babc9fa9d MUL-11783: fix(appearance): restore themeable sidebar surface, layered Kbd overrides, and unread-dot sizing (#13401) (@multica-team[bot] and @forrestchang)
@@ -79,31 +90,20 @@
 > * 9cbee8d7ba8e26e88429df690fff90b738c03e5c docs(pricing): list skill visibility and priority email support in the Business plan (MUL-12003) (#13597) (@multica-team[bot] and @Bohan-J)
 > …
 
-### [v0.17.1](https://github.com/multica-ai/multica/releases/tag/v0.17.1)
-<sub>2026-12-21 · 7d ago</sub>
-
-> **Changelog**
-> * 6850cd5f3631f0995785971c68b1a642610ec472 MUL-11156 Read documents alongside Chat and Issues and reply from enlarged images (#12706) (@multica-team[bot], @multica-staging[bot], and @forrestchang)
-> * f2940683764f4f586dff60d04bba4bc6f4f827e8 MUL-11158: Restart a CLI daemon safely from Runtimes and verify the new process (#13145) (@multica-team[bot], @multica-staging[bot], and @forrestchang)
-> * cc1e2ecaa5b1156180dd55166c663fda6efb3752 MUL-11160: Warn only on failed deliveries in the context receipt (#12702) (@multica-team[bot] and @multica-staging[bot])
-> * bfdc2dcd86e9fbc7831f6d7e42c570aa1a876f5b chore(changelog): release 0.17.1 (MUL-11712) (#13344) (@multica-team[bot] and @Bohan-J)
-> * c262755956c2aedb8f0717acae6d959a4f29ef65 ci(go): run only affected Go test packages on PRs with full suite in Merge Queue (MUL-9740) (#13327) (@multica-team[bot], @multica-staging[bot], and @forrestchang)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [fix(daemon): wait for the previous Hermes gateway to release its home…](https://github.com/multica-ai/multica/commit/17a9c4a2d869a969298a65ae94cb60f5c320afe1) | multica-team[bot] |
-| 2026-12-28 | [fix(editor): give title editors undo and redo (MUL-10584) (#12006)](https://github.com/multica-ai/multica/commit/3130d7fd72caa33e04798967718985c600c70ceb) | eve-multica |
-| 2026-12-28 | [fix(daemon): disable bitmap writes on bare repository caches (#14028)](https://github.com/multica-ai/multica/commit/3fce2ba7213c9d6a4da46a7d3ebedd97edbba0f8) | hanshou101 |
-| 2026-12-28 | [fix(agent): read multi-line Grok usage output and allow slow replies …](https://github.com/multica-ai/multica/commit/1cbc8f34c5323f0f8dd7ae41d8c403ffde1339e7) | multica-team[bot] |
-| 2026-12-28 | [fix(antigravity): count subagent dispatches as tool calls (#14095)](https://github.com/multica-ai/multica/commit/0d19259c95486eff8cc2cdd63feffca11836e86d) | joyyc |
-| 2026-12-28 | [fix(installer): verify the Windows CLI download before replacing mult…](https://github.com/multica-ai/multica/commit/d38aa311f44760bd7bf82499703708b02e562e99) | multica-team[bot] |
-| 2026-12-28 | [fix(mobile): time out stalled file uploads (MUL-10988) (#14105)](https://github.com/multica-ai/multica/commit/df5801166b383d4e1bcbc2041fd7e4b58157ba98) | multica-team[bot] |
-| 2026-12-28 | [fix(daemon): discover the Codex Desktop CLI on Windows (#11530)](https://github.com/multica-ai/multica/commit/ce9a1e65820cf907027bcc698f3a54bfb2306e97) | shuzheng |
-| 2026-12-28 | [MUL-10811 fix(agent): report DSH max-tokens turns as failures (#12277)](https://github.com/multica-ai/multica/commit/1a1d3d146ffe21773a26fe11dc5fa9cff5d2e00e) | eve-multica |
-| 2026-12-28 | [perf(server): index failed webhook deliveries by dedupe key (MUL-1250…](https://github.com/multica-ai/multica/commit/cf45ee498343115ca81424b906befb726194d2f1) | multica-team[bot] |
+| 2026-12-29 | [fix(daemon): allow the local lark-cli when no Feishu / Lark app is at…](https://github.com/multica-ai/multica/commit/faa90fd5aa7a881bd9e070fd075aa416e34bcfb2) | b0o0wen |
+| 2026-12-29 | [fix(agent): report mid-run session IDs for six ACP backends (#14183)](https://github.com/multica-ai/multica/commit/02fd07e3ec7c0377506a36129b4dbb53cc91535f) | shuzheng |
+| 2026-12-29 | [fix(ui): keep scroll fades from painting black on Chromium 124-136 (M…](https://github.com/multica-ai/multica/commit/dea4702c5bfe5888cba8ad3d6dc4a9f2c05e35fa) | multica-team[bot] |
+| 2026-12-29 | [fix(codex): keep reading rollout usage past oversized JSONL records (…](https://github.com/multica-ai/multica/commit/f487d64650fdcd2bcdf54475216fb9abc90cb917) | yifjfgup |
+| 2026-12-29 | [docs(pt-BR): clarify push alerts and blocked issue comments (#14072)](https://github.com/multica-ai/multica/commit/16c518b3f489102047b5cbc1ab014c8505750430) | valdecircarvalho |
+| 2026-12-29 | [fix(daemon): use Antigravity's file login when Linux Secret Service h…](https://github.com/multica-ai/multica/commit/3ae69dbe277ab9da3855641d6055cae5cc46964c) | multica-team[bot] |
+| 2026-12-29 | [perf(db): drop closed issues before reading runs in the recovery scan…](https://github.com/multica-ai/multica/commit/b8ff9cd42915d5e14d11deeabfda36926324737d) | multica-team[bot] |
+| 2026-12-29 | [perf(server): look up a wakeup's last task by primary key (MUL-12602)…](https://github.com/multica-ai/multica/commit/3a24e756966bd6c51c4898c8d0b2e9ab5946775a) | multica-team[bot] |
+| 2026-12-29 | [fix(issues): reject parent loops at any depth and lock parent writes …](https://github.com/multica-ai/multica/commit/14d3f713896b5a2dab76f15fc529b7ba801dd8c6) | multica-team[bot] |
+| 2026-12-29 | [feat(projects): bring check-in frequency to the card's first screen (…](https://github.com/multica-ai/multica/commit/39e6a09fee9fd35e2e532cee8fd670c720f26be1) | multica-team[bot] |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

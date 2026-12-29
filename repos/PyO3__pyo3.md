@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 16.5k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [426](https://github.com/PyO3/pyo3/issues) |
+| 🐞 **Open issues + PRs** | [420](https://github.com/PyO3/pyo3/issues) |
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2017-05-13 |
 | 📦 **Latest release** | [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 62.9 MB |
+| 💾 **Size** | 63.1 MB |
 | 🌐 **Website** | https://pyo3.rs |
 
 ## 📦 Recent releases
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [Optimize `Py_INCREF` / `Py_DECREF` on the free-threaded build (#6697)](https://github.com/PyO3/pyo3/commit/851462b92763cc9a52a47afbaf81fc268faf7144) | exg |
+| 2026-12-29 | [Update MSRV lockfile (#6717)](https://github.com/PyO3/pyo3/commit/431ebe9d2b8c9dfb24d57d0b26ca52c61ef26090) | github-actions[bot] |
+| 2026-12-29 | [ci: cache `ffi-check` in builds (#6721)](https://github.com/PyO3/pyo3/commit/654205917b36338bee2ea80a2a8568968c7392f0) | davidhewitt |
+| 2026-12-29 | [build(deps): bump the github-actions group across 3 directories with …](https://github.com/PyO3/pyo3/commit/2e717de77d14bb82238c2eeabfa656221d3f5531) | dependabot[bot] |
+| 2026-12-28 | [Stabilize `PyStaticExpr`, `PyTypeInfo::TYPE_HINT`, `FromPyObject::INP…](https://github.com/PyO3/pyo3/commit/2ba0358e2027c989c3c11e78eae2c33be496679c) | Tpt |
+| 2026-12-28 | [Fix mismatches between CPython and pyo3 in refcount headers (#6709)](https://github.com/PyO3/pyo3/commit/bbca109d653ffd6ae7cdbd9b74baaca48d4af95b) | ngoldbaum |
+| 2026-12-28 | [redo thread_local without once_cell crate (#6512)](https://github.com/PyO3/pyo3/commit/be0a11ec542921d895c3f50241b4a6736777206d) | Person-93 |
+| 2026-12-28 | [Drop support for PyPy 3.11 (#6722)](https://github.com/PyO3/pyo3/commit/2536a93ab65d68ef9faa74465cb0b248ea4efe19) | davidhewitt |
 | 2026-12-21 | [PYPY: pypy3.12 v8.1.2 uses CPython's macros for PyDate*_FromTimestamp…](https://github.com/PyO3/pyo3/commit/e32623c88aca68013e641ea47f052f3b8a9463fe) | mattip |
 | 2026-12-21 | [Introspection: `PyStaticExpr::PyClass`/`PyClassNameStaticExpr` to `Py…](https://github.com/PyO3/pyo3/commit/f529e5691d902899e21a7754638934575d6366fa) | Tpt |
-| 2026-12-21 | [Update MSRV lockfile (#6704)](https://github.com/PyO3/pyo3/commit/1bbda85c001748ea8b30c136075488bb09ce6c1c) | github-actions[bot] |
-| 2026-12-21 | [build(deps): bump the github-actions group across 2 directories with …](https://github.com/PyO3/pyo3/commit/31ccec07644cbbcfa96342170ac19fd712462003) | dependabot[bot] |
-| 2026-12-18 | [ci: add abi3t benches, add cast / datetime / refcount benchmarks (#6694)](https://github.com/PyO3/pyo3/commit/36518aada10072d58f85b8161f1a0499349f20b6) | davidhewitt |
-| 2026-12-17 | [internal: refactor get_slot and add safety comments (#6647)](https://github.com/PyO3/pyo3/commit/c7db3b5e2b5d2dd0cc33b8ef087ab14dbcf23398) | Person-93 |
-| 2026-12-17 | [docs: remove dead, unused link references from Architecture.md (#6696)](https://github.com/PyO3/pyo3/commit/1bf60f7801d456d5884b8d3c989f6a3f274420be) | alicodezx |
-| 2026-12-17 | [ci: enable ffi-check for graalpy (#6643)](https://github.com/PyO3/pyo3/commit/78542305c83850ffa6d3b9e78c0b4a8f7692873b) | davidhewitt |
-| 2026-12-17 | [ci: bump benchmarks to run on 3.15t (#6695)](https://github.com/PyO3/pyo3/commit/d345bea995a1f57d1417d3a6a07a6263fc2afad5) | davidhewitt |
-| 2026-12-17 | [Implement `AsRef<[u8]>`, `AsMut<[u8]>`, `Index` and `IndexMut` for Py…](https://github.com/PyO3/pyo3/commit/2d0a0f554ce5ba33ad6a62aaabe2440b6a2e7473) | bschoenmaeckers |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

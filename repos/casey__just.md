@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 37.2k |
-| 🍴 **Forks** | 910 |
-| 🐞 **Open issues + PRs** | [168](https://github.com/casey/just/issues) |
+| 🍴 **Forks** | 911 |
+| 🐞 **Open issues + PRs** | [167](https://github.com/casey/just/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2016-06-17 |
 | 📦 **Latest release** | [1.60.0](https://github.com/casey/just/releases/tag/1.60.0) — 2026-12-20 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 18.4 MB |
+| 💾 **Size** | 18.5 MB |
 | 🌐 **Website** | https://just.systems |
 
 ## 📦 Recent releases
 
 ### [1.60.0](https://github.com/casey/just/releases/tag/1.60.0)
-<sub>2026-12-20 · 8d ago</sub>
+<sub>2026-12-20 · 9d ago</sub>
 
 > **Changed**
 > - Replace `dotenvy` with a recursive descent parser ([#3807](https://github.com/casey/just/pull/3807) by [casey](https://github.com/casey))
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [Hide dotenv error context by default (#3836)](https://github.com/casey/just/commit/192be38435e45c0502bc860ee696038da77e176c) | casey |
+| 2026-12-29 | [Apply unexports to parent exports and not parameters (#3835)](https://github.com/casey/just/commit/512890b08d1c5e7ee2fa1ca0ba5b0416c3a89c5b) | casey |
+| 2026-12-29 | [Hide exports from the current scope from functions in assignments (#3…](https://github.com/casey/just/commit/c12174b48a8ab6899e6ecfdb1f5dd3ccda51f6c1) | casey |
+| 2026-12-29 | [Make `set export` only apply to variables in the current module (#3833)](https://github.com/casey/just/commit/5149d5e1bf1bb8bc27fcc7e3819a52237208dfa0) | casey |
+| 2026-12-29 | [Add versions to readme settings table (#3832)](https://github.com/casey/just/commit/e7222944d586813aa7939df47ef719273bed5d58) | casey |
 | 2026-12-28 | [Include complete alias target path in JSON output (#3828)](https://github.com/casey/just/commit/49b3ff4ba76476d8a8e18cb9fdbca0ab45826de0) | casey |
 | 2026-12-25 | [Don't take completion prefix from arguments after current (#3826)](https://github.com/casey/just/commit/d3ddfb5f461a56d4ff12682e00365f039e536ca8) | casey |
 | 2026-12-25 | [Handle completions with a search dir prefix correctly (#3825)](https://github.com/casey/just/commit/50874795302673d3b7faa28eae6386984e4cd031) | casey |
 | 2026-12-24 | [Fix single-quoted string escape example (#3824)](https://github.com/casey/just/commit/13b12753ba88e0b978f66139e8468e7d8a43672b) | casey |
 | 2026-12-24 | [Remove Chinese readme translation (#3823)](https://github.com/casey/just/commit/64490128bf3421a165004dafa61921759b19e098) | casey |
-| 2026-12-23 | [Remove escape sequence evaluation output from readme (#3822)](https://github.com/casey/just/commit/5258f30542b5dc5bcffbfca44907327a8df744f8) | casey |
-| 2026-12-22 | [Allow inline modules to be empty (#3819)](https://github.com/casey/just/commit/297b1d92cd497218137a1f040d20b62f2b0f64e7) | casey |
-| 2026-12-22 | [Allow modules to be defined inline (#3818)](https://github.com/casey/just/commit/a2c3d495ab336d27ad48fc1012ae535ec6cb043d) | casey |
-| 2026-12-22 | [Store AST on parser (#3817)](https://github.com/casey/just/commit/7b1914ed7d48aae02c006fb7067b5bfb81eee209) | casey |
-| 2026-12-22 | [Store origin on parser (#3816)](https://github.com/casey/just/commit/ed40657e88ae3591540334d153246722ff7cfafa) | casey |
 
 [See all commits ↗](https://github.com/casey/just/commits)
 

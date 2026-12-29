@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 513.6k |
-| 🍴 **Forks** | 121.8k |
+| ⭐ **Stars** | 515.1k |
+| 🍴 **Forks** | 122.0k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/morluto/rea/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 5% · Python 2% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `java` `cpp` `rust` `react` `html` `blood` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 431.0 MB |
+| 💾 **Size** | 462.9 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
 ### [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — rea-agents: v7.2.0
-<sub>2026-12-17 · 11d ago</sub>
+<sub>2026-12-17 · 12d ago</sub>
 
 > **[7.2.0](https://github.com/morluto/rea/compare/rea-agents-7.1.0...rea-agents-7.2.0) (2026-12-16)**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — rea-agents: v7.1.0
-<sub>2026-12-09 · 18d ago</sub>
+<sub>2026-12-09 · 19d ago</sub>
 
 > **[7.1.0](https://github.com/morluto/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-09)**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
-<sub>2026-11-30 · 28d ago</sub>
+<sub>2026-11-30 · 29d ago</sub>
 
 > **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [perf(ci): narrow website deployment checkout (#26204)](https://github.com/morluto/rea/commit/8a9f9c6c437ef6f9dee88272b18d4a3f4d71f2e2) | vincentkoc |
-| 2026-12-28 | [test: check function comparison identity rules without an MCP client …](https://github.com/morluto/rea/commit/3fb9ebe85d2e903227b7e9604890a20ee285238c) | morluto |
-| 2026-12-28 | [perf(ci): balance compiler and packaged tests across macOS jobs (#26190)](https://github.com/morluto/rea/commit/36775ab49fabf47fd6df3cab22bc7b2ebfa0645a) | vincentkoc |
-| 2026-12-28 | [perf(ci): narrow Windows build checkouts to native cache inputs (#26188)](https://github.com/morluto/rea/commit/0cdda8a74cec5fa4b948295589727154f8f708ee) | vincentkoc |
-| 2026-12-28 | [perf(ci): reuse incremental TypeScript state on Windows (#26185)](https://github.com/morluto/rea/commit/e416aa11635a12dee083c38c50a875d1f433f529) | vincentkoc |
-| 2026-12-28 | [perf(ci): keep only the published pages portable tests read (#26184)](https://github.com/morluto/rea/commit/84ca4a8d0b09b9a9c79599b1f8d0168c9c7f1ca4) | vincentkoc |
-| 2026-12-28 | [perf(ci): skip coverage packages for passing fast reports (#26186)](https://github.com/morluto/rea/commit/022471168d80728e0ed64348e527f75df21c50ce) | vincentkoc |
-| 2026-12-28 | [perf(ci): trim publication checkouts to required inputs (#26183)](https://github.com/morluto/rea/commit/d894bf81d5771fe16346e1bcdca22d46e0847986) | vincentkoc |
-| 2026-12-28 | [perf(ci): check out the tests assigned to each fast ARM64 shard (#26176)](https://github.com/morluto/rea/commit/511ae563f07a714d12e9ffe3babcf14bad15d2f0) | vincentkoc |
-| 2026-12-28 | [perf(ci): skip npm package checks for isolated Nix tests (#26182)](https://github.com/morluto/rea/commit/a674b1019303a38b55ff1715ac2f27883a9531b5) | vincentkoc |
+| 2026-12-29 | [fix(setup): keep the suggested command free of blocked agents](https://github.com/morluto/rea/commit/21172f37755b0652edfe47a67bbd806ea7751398) | gensokyo-dev |
+| 2026-12-29 | [fix(setup): name detected agents that cannot use REA](https://github.com/morluto/rea/commit/bc70b5c4a5a4a5cd847edda0c7c53baa9d47932e) | gensokyo-dev |
+| 2026-12-29 | [fix(setup): say how to continue when an agent cannot be set up](https://github.com/morluto/rea/commit/44407b541e81f1cf0b20308baf16de8c95e74dbe) | gensokyo-dev |
+| 2026-12-29 | [fix(setup): say where a settings file is broken in plain words](https://github.com/morluto/rea/commit/289e60e9e630a293f395cd87ca2d6f38cbe46982) | gensokyo-dev |
+| 2026-12-29 | [fix(setup): say that pkexec is missing](https://github.com/morluto/rea/commit/4fecc4ea463eef72fac5e3165cdf14589dabb415) | gensokyo-dev |
+| 2026-12-29 | [refactor(hopper): record which install program is missing](https://github.com/morluto/rea/commit/a3d6688ba46ef5148dd012dc8d672e5da4b41ead) | gensokyo-dev |
+| 2026-12-29 | [docs(install): state which Bun release runs REA](https://github.com/morluto/rea/commit/a5a8f0d2f6fb39d7102dd97f0813ea2f33d82831) | gensokyo-dev |
+| 2026-12-29 | [fix(cli): name the Bun release REA needs](https://github.com/morluto/rea/commit/a08dc2956f7b59bbc447652904fef475a46d2795) | gensokyo-dev |
+| 2026-12-29 | [fix(website): install the latest release from the setup page](https://github.com/morluto/rea/commit/37d62ba987434cd55e7e9e17da47ad31b5ca90ff) | gensokyo-dev |
+| 2026-12-29 | [docs(install): install the latest release in the curl example](https://github.com/morluto/rea/commit/5c2092cfd84775d3d8bf6d9bc0124a36008063f9) | gensokyo-dev |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

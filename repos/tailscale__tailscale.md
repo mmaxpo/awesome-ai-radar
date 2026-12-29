@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 41.9k |
+| ⭐ **Stars** | 42.0k |
 | 🍴 **Forks** | 3.8k |
 | 🐞 **Open issues + PRs** | [4.9k](https://github.com/tailscale/tailscale/issues) |
 | 💻 **Languages** | Go 97% · C 1% |
@@ -36,27 +36,27 @@
 ## 📦 Recent releases
 
 ### [v1.106.7](https://github.com/tailscale/tailscale/releases/tag/v1.106.7)
-<sub>2026-12-16 · 11d ago</sub>
+<sub>2026-12-16 · 12d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.6](https://github.com/tailscale/tailscale/releases/tag/v1.106.6)
-<sub>2026-12-15 · 13d ago</sub>
+<sub>2026-12-15 · 14d ago</sub>
 
 > https://tailscale.com/changelog
 
 ### [v1.106.5](https://github.com/tailscale/tailscale/releases/tag/v1.106.5)
-<sub>2026-12-11 · 16d ago</sub>
+<sub>2026-12-11 · 17d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.4](https://github.com/tailscale/tailscale/releases/tag/v1.106.4)
-<sub>2026-12-04 · 24d ago</sub>
+<sub>2026-12-04 · 25d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.3](https://github.com/tailscale/tailscale/releases/tag/v1.106.3)
-<sub>2026-12-02 · 25d ago</sub>
+<sub>2026-12-02 · 26d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 

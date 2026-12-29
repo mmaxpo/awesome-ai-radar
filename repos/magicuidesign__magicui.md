@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 24.6k |
+| ⭐ **Stars** | 24.7k |
 | 🍴 **Forks** | 1.4k |
 | 🐞 **Open issues + PRs** | [11](https://github.com/magicuidesign/magicui/issues) |
 | 💻 **Languages** | MDX 70% · TypeScript 30% |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 84.8 MB |
+| 💾 **Size** | 85.1 MB |
 | 🌐 **Website** | https://magicui.design |
 
 ## 📦 Recent releases

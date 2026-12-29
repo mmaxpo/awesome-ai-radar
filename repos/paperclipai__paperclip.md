@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.9k |
-| 🍴 **Forks** | 20.8k |
-| 🐞 **Open issues + PRs** | [7.0k](https://github.com/paperclipai/paperclip/issues) |
+| ⭐ **Stars** | 125.1k |
+| 🍴 **Forks** | 20.9k |
+| 🐞 **Open issues + PRs** | [6.7k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 93% · JavaScript 3% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0) — 2026-12-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 677.1 MB |
+| 💾 **Size** | 690.7 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0)
-<sub>2026-12-22 · 5d ago</sub>
+<sub>2026-12-22 · 6d ago</sub>
 
 > **Paperclip v2026.1221.0**
 > > Released: 2026-12-21
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0)
-<sub>2026-12-14 · 13d ago</sub>
+<sub>2026-12-14 · 14d ago</sub>
 
 > **Paperclip v2026.1214.0**
 > > Released: 2026-12-14
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · 25d ago</sub>
+<sub>2026-12-03 · 26d ago</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -69,7 +69,7 @@
 > …
 
 ### [v2026.1207.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1207.0)
-<sub>2026-12-08 · 20d ago</sub>
+<sub>2026-12-08 · 21d ago</sub>
 
 > **Paperclip v2026.1207.0**
 > > Released: 2026-12-07
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [fix(evals): read validated compatibility choices in question resume (…](https://github.com/paperclipai/paperclip/commit/b010c0e0ca16e95742d28791290fcd44366373fb) | cryppadotta |
-| 2026-12-28 | [fix(heartbeat): retry transient 08P01 and socket DB errors in setup a…](https://github.com/paperclipai/paperclip/commit/dd63b26a103f323fad8ad8321acf018e416f1048) | cryppadotta |
-| 2026-12-28 | [fix(native-runtime): allow cold fallback and active reattach lease re…](https://github.com/paperclipai/paperclip/commit/b068a67d86efb26498e54ed828d68f702942503e) | cryppadotta |
-| 2026-12-28 | [fix(server): align plugin task stop/status timeouts, cleanup wait, an…](https://github.com/paperclipai/paperclip/commit/f0bd09ed9bd79f3c39d84617d687f6df3a2ecf41) | cryppadotta |
-| 2026-12-28 | [fix(runner): handle slow warm startup/liveness and preserve restore s…](https://github.com/paperclipai/paperclip/commit/bee1955c0bc15fd6201d14842ad6498f742fee80) | cryppadotta |
-| 2026-12-28 | [fix(server): scope externalChatContinuation to external-chat source r…](https://github.com/paperclipai/paperclip/commit/856aae3c1ef5559ab0ba88861e9fc965954a0fa7) | cryppadotta |
-| 2026-12-28 | [fix(recovery): stop non-retryable preflight retries and stale trustPr…](https://github.com/paperclipai/paperclip/commit/46556b1454b822d0da30e16133b0381a11ca90f8) | cryppadotta |
-| 2026-12-28 | [fix(issues): stop active native runs before board status leaves in_pr…](https://github.com/paperclipai/paperclip/commit/addc4c5fd7f9ab103a9fc7e263805d0edd2711fa) | cryppadotta |
-| 2026-12-28 | [fix(server): remove parallel DB wait race in project context attach a…](https://github.com/paperclipai/paperclip/commit/338b20132403cd71ba20830cbb86c0392d72b8cd) | cryppadotta |
-| 2026-12-28 | [fix(server): retry a deadlocked tool invocation insert under parent l…](https://github.com/paperclipai/paperclip/commit/3243d2888cef392788f6c4b2531db302d5163477) | paperclipbugbot |
+| 2026-12-29 | [fix(chat): send messages about existing work to its task (#27756)](https://github.com/paperclipai/paperclip/commit/753a5ce6fd71f9dd7f3780e78d37db4655e1788b) | cryppadotta |
+| 2026-12-29 | [test(search): bound perf-test waits at the worst case and keep retrie…](https://github.com/paperclipai/paperclip/commit/7640381e9250b983b4601fb76b04ead2d76f0ea7) | paperclipbugbot |
+| 2026-12-29 | [test(e2e): expand search before checking inbox triage readiness (#27793)](https://github.com/paperclipai/paperclip/commit/793c758b0bed229804511992e21c1b9d1eb2f4e8) | cryppadotta |
+| 2026-12-29 | [fix(e2e): follow the side panel link to saved hire results (#27794)](https://github.com/paperclipai/paperclip/commit/fd8dee929b2094fc3295b353568014d054a0b136) | cryppadotta |
+| 2026-12-29 | [fix(e2e): expand task search after filter and view changes (#27792)](https://github.com/paperclipai/paperclip/commit/89d61e332dd57fcb4504aeca47c3a875cf5c74da) | cryppadotta |
+| 2026-12-29 | [test(search): align rare probe planner cost and statement wait thresh…](https://github.com/paperclipai/paperclip/commit/1a742553a09c074b286831bc515b7351b3cba876) | cryppadotta |
+| 2026-12-29 | [chore(lockfile): refresh pnpm lockfiles (#27777)](https://github.com/paperclipai/paperclip/commit/afa6c59bc513c4149d8cafe4b7861480ef8a0680) | paperclip-lockfile-bot[bot] |
+| 2026-12-29 | [chore(deps-dev): bump @rollup/plugin-typescript from 12.3.0 to 12.4.0…](https://github.com/paperclipai/paperclip/commit/04b80bce66824738fe67fa88c1d4217f99e5b2ab) | dependabot[bot] |
+| 2026-12-29 | [chore(lockfile): refresh pnpm lockfiles (#27774)](https://github.com/paperclipai/paperclip/commit/9ddba374bc590786d2d6e318481919548ed3b7ea) | paperclip-lockfile-bot[bot] |
+| 2026-12-29 | [chore(deps-dev): bump @cloudflare/workers-types from 5.20261217.1 to …](https://github.com/paperclipai/paperclip/commit/2a2b06595933e05d613cae4010b313c86b726724) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

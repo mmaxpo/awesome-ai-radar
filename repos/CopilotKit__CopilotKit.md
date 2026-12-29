@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 39.4k |
+| ⭐ **Stars** | 39.5k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [519](https://github.com/CopilotKit/CopilotKit/issues) |
+| 🐞 **Open issues + PRs** | [535](https://github.com/CopilotKit/CopilotKit/issues) |
 | 💻 **Languages** | TypeScript 80% · Python 6% · MDX 5% · JavaScript 2% · C# 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript` `agent` `agents` `ai-agent` `ai-assistant` `assistant` `copilot` `copilot-chat` `agent-native` `agentic-ai` `assistant-chat-bots` `generative-ui` `js` |
-| 🕒 **Last activity** | 2026-12-26 (yesterday) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | [v1.93.2](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.2) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 932.3 MB |
+| 💾 **Size** | 933.0 MB |
 | 🌐 **Website** | https://docs.copilotkit.ai |
 
 ## 📦 Recent releases
 
 ### [v1.93.2](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.2)
-<sub>2026-12-26 · 2d ago</sub>
+<sub>2026-12-26 · 3d ago</sub>
 
 > **Fixes**
 > - runtime: checking a frontend tool's arguments now has a fixed upper limit on work. The server no longer checks some JSON Schema keywords (for example pattern, format, uniqueItems, if); check them in your handler if you rely on them. (#8935)
@@ -44,7 +44,7 @@
 > - shared: tool schemas with many nested references no longer lose fields after them. (#8935)
 
 ### [v1.93.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.1)
-<sub>2026-12-20 · 8d ago</sub>
+<sub>2026-12-20 · 9d ago</sub>
 
 > This release fixes a realtime reconnection bug that caused CopilotKit clients to repeatedly fail reconnecting to the realtime gateway, keeping memory, thread, and agent realtime channels alive through gateway and runtime deploys.
 > **Fixes**
@@ -55,7 +55,7 @@
 > …
 
 ### [channels/v0.13.1](https://github.com/CopilotKit/CopilotKit/releases/tag/channels/v0.13.1)
-<sub>2026-12-19 · 8d ago</sub>
+<sub>2026-12-19 · 9d ago</sub>
 
 > This release hardens the WhatsApp webhook server against oversized and slow requests, and fixes channel startup in Worker runtimes like Cloudflare Workers. It also includes a security fix—upgrading is recommended.
 > **Fixes**
@@ -66,7 +66,7 @@
 > …
 
 ### [v1.93.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.0)
-<sub>2026-12-16 · 12d ago</sub>
+<sub>2026-12-16 · 13d ago</sub>
 
 > This release updates the MCP Apps widget sandbox in `@copilotkit/mcp-apps-renderer` ([#8830](https://github.com/CopilotKit/CopilotKit/pull/8830)). We recommend upgrading.
 > **Breaking Changes**
@@ -77,7 +77,7 @@
 > …
 
 ### [v1.92.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.1)
-<sub>2026-12-13 · 15d ago</sub>
+<sub>2026-12-13 · 16d ago</sub>
 
 > This release improves streaming reliability and run handling in the runtime, adds accessibility and production polish to the A2UI and Inspector surfaces, and fixes several chat input and message-queueing issues in React. It also includes a security fix — upgrading is recommended.
 > **Features**
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [chore(showcase): remove the Intelligence test runner (#8894)](https://github.com/CopilotKit/CopilotKit/commit/922acb9a4d4d6708f43b92ede3b5a38c340d8671) | contextablemark |
-| 2026-12-26 | [docs: point the A2A quickstart to the maintained starter (#8938)](https://github.com/CopilotKit/CopilotKit/commit/0f3af5357c8053ea93aca8e63bf6020d715aece5) | jpr5 |
-| 2026-12-26 | [docs: point the A2A quickstart to the maintained starter](https://github.com/CopilotKit/CopilotKit/commit/5b821033873f75545ec956b1ac66e7d0c6626718) | jpr5 |
-| 2026-12-26 | [fix(examples): keep the a2a examples on loopback by default (#8934)](https://github.com/CopilotKit/CopilotKit/commit/bb993a0a37d0695c9a1c82de0fcf6cb2abcc239e) | jpr5 |
-| 2026-12-26 | [chore: release monorepo v1.93.2 (#8936)](https://github.com/CopilotKit/CopilotKit/commit/843a08a769082aa96990d510513c8456dd4f6001) | jpr5 |
-| 2026-12-26 | [chore: edit v1.93.2 release notes](https://github.com/CopilotKit/CopilotKit/commit/50adf6dc6b1d3a4b71c70082754dd31b2f828f21) | jpr5 |
-| 2026-12-26 | [chore: release monorepo v1.93.2](https://github.com/CopilotKit/CopilotKit/commit/afb90246ff9c58583b8ce6b7e12a4c244369b21d) | jpr5 |
-| 2026-12-26 | [fix(runtime): bound the work of checking client tool arguments (#8935)](https://github.com/CopilotKit/CopilotKit/commit/cb9f6c81c4cc94f363455cc31121f327cd65e652) | jpr5 |
-| 2026-12-26 | [fix(shared): expand more nested references in tool schemas](https://github.com/CopilotKit/CopilotKit/commit/de69f2a840e779ec161e01fa5d20bd62c8dd9cc9) | jpr5 |
-| 2026-12-26 | [fix(runtime): bound the work of checking client tool arguments](https://github.com/CopilotKit/CopilotKit/commit/c3fefdc8214b04f4e8d67bc93c938ff603e3ebb2) | jpr5 |
+| 2026-12-28 | [fix(runtime): use @ag-ui/core 1.0.9 (#8970)](https://github.com/CopilotKit/CopilotKit/commit/b828c0336d1e498fe1407e1ad78489e079b46d75) | jpr5 |
+| 2026-12-28 | [fix(showcase): archive old Omnara fixture agents (#8967)](https://github.com/CopilotKit/CopilotKit/commit/ab699430dfd361fe573a0d1944c92a3a31e645cc) | jpr5 |
+| 2026-12-28 | [fix(showcase): read every environment in the compatibility report (#8…](https://github.com/CopilotKit/CopilotKit/commit/5741d6b7f5813542468c68003c0aed345061b4a8) | jpr5 |
+| 2026-12-28 | [chore(showcase): use the same route hooks in every demo (#8969)](https://github.com/CopilotKit/CopilotKit/commit/af9517f090a2c5eadf14228a67fcb84e4bacd244) | jpr5 |
+| 2026-12-28 | [fix(runtime): use @ag-ui/core 1.0.9](https://github.com/CopilotKit/CopilotKit/commit/e52160fb6bc8f6a2d71166bbebfaa08c084152ff) | jpr5 |
+| 2026-12-28 | [Merge branch 'main' into contextablemark/showcase-compatibility-pagin…](https://github.com/CopilotKit/CopilotKit/commit/4dc22478672eecedac37b4c5c4a6fa304aa6155f) | contextablemark |
+| 2026-12-28 | [Merge branch 'main' into contextablemark/omnara-archive-fixture-agents](https://github.com/CopilotKit/CopilotKit/commit/5e96af9f4e238ff3d44f62683819bdb7cae02582) | contextablemark |
+| 2026-12-28 | [chore(showcase): use the same route hooks in every demo](https://github.com/CopilotKit/CopilotKit/commit/6c5a76d894c643e9bf8980bb7e4ef34e2f9176e3) | jpr5 |
+| 2026-12-28 | [fix(showcase): align the voice demo and home app routes with the othe…](https://github.com/CopilotKit/CopilotKit/commit/07539ceaa8ae90a11a3c1e8398318313cb85b6ec) | jpr5 |
+| 2026-12-28 | [fix(showcase): apply the diag_events and baseline rule change without…](https://github.com/CopilotKit/CopilotKit/commit/e2e7b103c4565ed40d1e6b4929819915268c3a7a) | jpr5 |
 
 [See all commits ↗](https://github.com/CopilotKit/CopilotKit/commits)
 

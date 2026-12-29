@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 113.8k |
+| ⭐ **Stars** | 114.0k |
 | 🍴 **Forks** | 12.7k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/nexu-io/open-design/issues) |
 | 💻 **Languages** | TypeScript 72% · HTML 21% · CSS 4% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-design` `byok` `design-systems` `claude-design` `hermes-agent` `agent-skills` `desktop-app` `figma-alternative` `prototyping` `ui-generator` `claude-code-for-design` `codex-design` `cursor-design` `deepseek-harness` `dsh-plugin` `dsh` `deepseek` `desktop-apps` `local-first` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-04-28 |
-| 📦 **Latest release** | [desktop-next-v1.0.0-beta.4](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.4) — 2026-12-27 |
+| 📦 **Latest release** | [desktop-next-v1.0.0-beta.6](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.6) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1916.5 MB |
+| 💾 **Size** | 2133.9 MB |
 | 🌐 **Website** | https://open-design.ai |
 
 ## 📦 Recent releases
 
+### [desktop-next-v1.0.0-beta.6](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.6) — OpenDesign 1.0.0-beta.6 _(pre-release)_
+<sub>2026-12-29 · today</sub>
+
+> **OpenDesign 1.0.0-beta.6**
+> **What’s new**
+> **Crash and stability reports are optional and off by default.** To share reports, open the following menu and choose **Allow** in the **Share stability reports?** dialog.
+> - **Mac** — OpenDesign → Desktop Options → Share crash and stability reports
+> - **Windows** — File → Desktop Options → Share crash and stability reports
+> OpenDesign saves your choice in the desktop app’s settings on this computer. Switching OpenDesign accounts won’t change it or prompt you again.
+> …
+
+### [desktop-next-v1.0.0-beta.5](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.5) — OpenDesign 1.0.0-beta.5 _(pre-release)_
+<sub>2026-12-29 · today</sub>
+
+> **OpenDesign 1.0.0-beta.5**
+> **What’s new**
+> - **Better groundwork for Windows updates.** We changed how OpenDesign restarts to install an update on Windows. The full in-app update hasn’t been verified in a signed build, so you may need to run the next installer yourself.
+> - **You can check where your installer came from.** GitHub now provides a build record for each download. See the verification steps below.
+> **Crash and stability reports**
+> Desktop crash reporting isn’t available in this beta, so the desktop app doesn’t send crash or stability reports. The OpenDesign web pages shown inside the app may still send web diagnostics to Sentry, including your account ID and IP address. This was also the case in beta.4.
+> …
+
 ### [desktop-next-v1.0.0-beta.4](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.4) — OpenDesign 1.0.0-beta.4 _(pre-release)_
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-27 · 2d ago</sub>
 
 > **OpenDesign 1.0.0-beta.4**
 > **What’s new**
@@ -47,7 +69,7 @@
 > …
 
 ### [desktop-next-v1.0.0-beta.3](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.3) — OpenDesign 1.0.0-beta.3 _(pre-release)_
-<sub>2026-12-26 · 2d ago</sub>
+<sub>2026-12-26 · 3d ago</sub>
 
 > **OpenDesign 1.0.0-beta.3**
 > **What’s new**
@@ -58,7 +80,7 @@
 > …
 
 ### [desktop-next-v1.0.0-beta.2](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.2) — OpenDesign 1.0.0-beta.2 _(pre-release)_
-<sub>2026-12-25 · 3d ago</sub>
+<sub>2026-12-25 · 4d ago</sub>
 
 > New OpenDesign desktop app (beta)
 > - This beta is available for Mac only and requires macOS 13 or later. If your Mac has Apple silicon, download the file with arm64 in its name. If it has an Intel processor, choose the file with x64 in its name. We haven’t tested the Intel version on an Intel Mac yet. Please let us know if you run into any problems.
@@ -68,26 +90,11 @@
 > - Choose Sign in and use your usual sign-in method in your default browser. If you’re already signed in to Studio there, the app uses that account. After browser verification, you can close the tab and return to the app to continue. If you close the sign-in page too soon, choose Retry in the app.
 > …
 
-### [desktop-next-updates](https://github.com/nexu-io/open-design/releases/tag/desktop-next-updates) — Desktop Next Updates _(pre-release)_
-<sub>2026-12-25 · 3d ago</sub>
-
-> These files are for automatic updates. To install OpenDesign, download the installer from the separate desktop beta release.
-
-### [desktop-next-v1.0.0-beta.1](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.1) — OpenDesign 1.0.0-beta.1 _(pre-release)_
-<sub>2026-12-25 · 3d ago</sub>
-
-> New OpenDesign desktop app (beta)
-> - This beta is available for Mac only and requires macOS 13 or later. If your Mac has Apple silicon, download the file with arm64 in its name. If it has an Intel processor, choose the file with x64 in its name. We haven’t tested the Intel version on an Intel Mac yet. Please let us know if you run into any problems.
-> - The first time you install, double-click the ZIP file to unzip it, drag OpenDesign to Applications, then open the app. If Applications already has an app called OpenDesign, don’t replace it. Put this version in another folder and open it there.
-> - You can keep this app and the older one (Open Design, with a space) installed together. The beta won’t replace the version you use now or change its data.
-> - This version doesn’t bring over projects stored locally in the older app. Sign in to see your cloud projects.
-> - Sign in with your email address or GitHub. If you normally use Google, enter exactly the same email address, use the six-digit code sent to your inbox, and set a password. You’ll be back in your existing account with your projects and credits. If you’ve set a password before, you’ll be asked for it instead. If the page asks for your name, the email address is probably different, so stop there. Follow the same steps if you use Apple and shared your email address. If you chose “Hide My Email,” you can’t access your existing account in this beta yet. Please keep using the older app. Entering your real email address would create a new account. You can use “Forgot password,” but it will sign you out everywhere else.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [chore(ci): isolate next/release/v1.* from main pull_request_target wo…](https://github.com/nexu-io/open-design/commit/5b92c17209ab9723ea0b76f2b1813debf5473c87) | heggria |
 | 2026-12-28 | [[INFRA-380] chore: retire feature-test AMR environment profile (#10226)](https://github.com/nexu-io/open-design/commit/84b2d940fc30b01360c2adf65c799c6c674f4d32) | nettee |
 | 2026-12-28 | [[OPEND-9696] feat(telemetry): add standalone Tracert transport alongs…](https://github.com/nexu-io/open-design/commit/4ed5469a4fb6f67bec50d5035e6f9dfda1f567fa) | open-design-crew[bot] |
 | 2026-12-25 | [docs: announce OpenDesign 1.0 in the README (#10178)](https://github.com/nexu-io/open-design/commit/43b970b4769fb848cb8e551e2b03a8d587cf3cfb) | open-design-crew[bot] |
@@ -97,7 +104,6 @@
 | 2026-12-23 | [docs(readme): add OpenDesign Cloud Studio CTA and fix /cloud/ link (#…](https://github.com/nexu-io/open-design/commit/7971011f71f2fac9ef52c8492ef05520a381668b) | huihui-crypto |
 | 2026-12-19 | [[OPEND-7650] docs(readme): link to the Seedance 2.6 offer and update …](https://github.com/nexu-io/open-design/commit/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d) | huihui-crypto |
 | 2026-12-18 | [fix(dsh-runtime): read answer text from the assembled assistant/messa…](https://github.com/nexu-io/open-design/commit/cf58d3857424853f2307c92566c48cdd314c2c12) | 240xu |
-| 2026-12-16 | [chore(web): restore Feishu group community entries (revert #9769) (#9…](https://github.com/nexu-io/open-design/commit/a23b2a34d55db8ffc1159d877993c630c1f55f5f) | joeylee12629-star |
 
 [See all commits ↗](https://github.com/nexu-io/open-design/commits)
 

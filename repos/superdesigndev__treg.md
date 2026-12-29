@@ -20,43 +20,43 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 11.4k |
+| ⭐ **Stars** | 11.7k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [666](https://github.com/superdesigndev/treg/issues) |
-| 💻 **Languages** | Python 84% · HTML 5% · JavaScript 3% · Go 2% · Vue 2% |
+| 🐞 **Open issues + PRs** | [677](https://github.com/superdesigndev/treg/issues) |
+| 💻 **Languages** | Python 83% · HTML 5% · JavaScript 3% · Go 2% · Vue 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `dsh-plugin` `agents` `api-keys` `cli` `credentials` `developer-tools` `mcp` `proxy` `python` `registry` `secrets` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-07-15 |
-| 📦 **Latest release** | [v1.4.0](https://github.com/superdesigndev/treg/releases/tag/v1.4.0) — 2026-12-25 |
+| 📦 **Latest release** | [v1.6.0](https://github.com/superdesigndev/treg/releases/tag/v1.6.0) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 175.6 MB |
+| 💾 **Size** | 175.3 MB |
 | 🌐 **Website** | https://treg.to |
 
 ## 📦 Recent releases
 
+### [v1.6.0](https://github.com/superdesigndev/treg/releases/tag/v1.6.0) — treg 1.6.0
+<sub>2026-12-29 · today</sub>
+
+> _No notes._
+
+### [v1.5.1](https://github.com/superdesigndev/treg/releases/tag/v1.5.1) — treg 1.5.1
+<sub>2026-12-29 · today</sub>
+
+> _No notes._
+
 ### [v1.4.0](https://github.com/superdesigndev/treg/releases/tag/v1.4.0) — treg 1.4.0
-<sub>2026-12-25 · 3d ago</sub>
+<sub>2026-12-25 · 4d ago</sub>
 
 > _No notes._
 
 ### [v1.3.3](https://github.com/superdesigndev/treg/releases/tag/v1.3.3) — treg 1.3.3
-<sub>2026-12-21 · 7d ago</sub>
+<sub>2026-12-21 · 8d ago</sub>
 
 > _No notes._
 
 ### [v1.3.1](https://github.com/superdesigndev/treg/releases/tag/v1.3.1) — treg 1.3.1
-<sub>2026-12-19 · 9d ago</sub>
-
-> _No notes._
-
-### [v1.3.0](https://github.com/superdesigndev/treg/releases/tag/v1.3.0) — treg 1.3.0
-<sub>2026-12-17 · 11d ago</sub>
-
-> _No notes._
-
-### [v1.2.0](https://github.com/superdesigndev/treg/releases/tag/v1.2.0) — treg 1.2.0
-<sub>2026-12-16 · 12d ago</sub>
+<sub>2026-12-19 · 10d ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [Merge pull request #3197 from superdesigndev/feat/one-tap-on-sign-in](https://github.com/superdesigndev/treg/commit/8cf1d9094ed506b2b8fc415480a286ae62344862) | stonexer |
-| 2026-12-28 | [Merge pull request #3195 from superdesigndev/fix/in-app-browser-googl…](https://github.com/superdesigndev/treg/commit/1962a239252e2819ae178e3591f0d02d40f33367) | stonexer |
-| 2026-12-28 | [feat(auth): offer Google One Tap as soon as the sign-in dialog opens](https://github.com/superdesigndev/treg/commit/afc97d1b39eb948b57d2694d214e16057cc33a78) | stonexer |
-| 2026-12-28 | [Merge pull request #3196 from superdesigndev/feat/openclaw-templates](https://github.com/superdesigndev/treg/commit/da429bf1f7e03a0e72c1c80370ae05f180414e5d) | shehjad-dev |
-| 2026-12-28 | [fix(auth): return to the starting page after a handed-off Google sign-in](https://github.com/superdesigndev/treg/commit/07a72d903bcc9744d8ff922ebd953e6f0b944a7c) | stonexer |
-| 2026-12-28 | [feat(openclaw): a collection of 13 Templates, one per demo page](https://github.com/superdesigndev/treg/commit/99705477b26edb825f3393331b83d35954955cbe) | shehjad-dev |
-| 2026-12-28 | [fix(auth): finish Google sign-in started in X's in-app browser](https://github.com/superdesigndev/treg/commit/e4b602fcffef4d6418d6e3141712c176e1a832d9) | stonexer |
-| 2026-12-28 | [Merge pull request #3194 from superdesigndev/feat/google-one-tap](https://github.com/superdesigndev/treg/commit/7b209a4b3c1fbb3eb76c0d279d8e4c952b260fae) | stonexer |
-| 2026-12-28 | [Merge pull request #3193 from superdesigndev/feat/catalog-stats-click…](https://github.com/superdesigndev/treg/commit/c0f0d6de1ba9edadc5d8748b0d9d80fde6320844) | WorksOnMyVM |
-| 2026-12-28 | [feat(auth): offer Google One Tap on the homepage, off by default](https://github.com/superdesigndev/treg/commit/338747495be8f278d8ae40510a5147a240833de3) | stonexer |
+| 2026-12-29 | [Merge pull request #3249 from superdesigndev/t3/contextdev-expansion](https://github.com/superdesigndev/treg/commit/0db68335e67f9e25c21a1343fc5a57d0b835a1db) | shehjad-dev |
+| 2026-12-29 | [fix(catalog): make Context brand autocomplete free on treg](https://github.com/superdesigndev/treg/commit/e38d4f272772d97fb4908a844b4010ac34cdad06) | shehjad-dev |
+| 2026-12-29 | [Merge pull request #3250 from superdesigndev/feat/cli-dm](https://github.com/superdesigndev/treg/commit/63097c3250e680acc0e8b2697897b24e67066dc5) | shehjad-dev |
+| 2026-12-29 | [docs(cli): clarify DM polling costs, permissions and command discovery](https://github.com/superdesigndev/treg/commit/d4f48192b426bed5cafc8a3bda853dde7774f000) | shehjad-dev |
+| 2026-12-29 | [fix(catalog): limit Context document parsing to scannable text uploads](https://github.com/superdesigndev/treg/commit/50d87cbf2ea214dd5641ed69af10e97798a08fa8) | shehjad-dev |
+| 2026-12-29 | [feat(cli): use treg dm for social inboxes and document agent replies](https://github.com/superdesigndev/treg/commit/c059aa899641c8ba0b101fd806c56649b2aee4b7) | shehjad-dev |
+| 2026-12-29 | [feat(catalog): add 13 live-verified Context tools and 45 parser choices](https://github.com/superdesigndev/treg/commit/f6d1aa611f8f5bcdb3c9f712c8480bf1780edf57) | shehjad-dev |
+| 2026-12-29 | [Merge pull request #3246 from superdesigndev/t3/contextdev-rename](https://github.com/superdesigndev/treg/commit/1d38de3fb3eb77f32bf0559d68317f63ba904726) | shehjad-dev |
+| 2026-12-29 | [chore: merge main and preserve catalog grants alongside Context usage…](https://github.com/superdesigndev/treg/commit/f972a780d220d6ace4aa9e62adb20195108dd551) | shehjad-dev |
+| 2026-12-29 | [Merge pull request #3209 from superdesigndev/feat/catalog-tool-access](https://github.com/superdesigndev/treg/commit/1bdf463a35e3f5759dd988e5a28f7d63214a5331) | AnnaSuSu |
 
 [See all commits ↗](https://github.com/superdesigndev/treg/commits)
 

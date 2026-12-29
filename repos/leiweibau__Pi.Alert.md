@@ -26,11 +26,11 @@
 | 💻 **Languages** | PHP 66% · Python 17% · JavaScript 7% · CSS 6% · Shell 4% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `arp-scan` `security` `self-hosted` `pi-hole` `pialert` `network-security` |
-| 🕒 **Last activity** | 2026-12-24 (3d ago) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2022-05-20 |
 | 📦 **Latest release** | [v2026-10-16](https://github.com/leiweibau/Pi.Alert/releases/tag/v2026-10-16) — 2026-10-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1082.0 MB |
+| 💾 **Size** | 1122.6 MB |
 | 🌐 **Website** | https://leiweibau.net |
 
 ## 📦 Recent releases

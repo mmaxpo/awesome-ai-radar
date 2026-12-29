@@ -20,11 +20,11 @@
 |---|---|
 | ⭐ **Stars** | 23.6k |
 | 🍴 **Forks** | 1.2k |
-| 🐞 **Open issues + PRs** | [614](https://github.com/neondatabase/neon/issues) |
+| 🐞 **Open issues + PRs** | [620](https://github.com/neondatabase/neon/issues) |
 | 💻 **Languages** | Rust 74% · Python 19% · C 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `postgres` `postgresql` `serverless` `database` `rust` |
-| 🕒 **Last activity** | 2026-08-31 (3mo ago) |
+| 🕒 **Last activity** | 2026-08-31 (4mo ago) |
 | 📅 **Created** | 2021-03-26 |
 | 📦 **Latest release** | [release-proxy-8853](https://github.com/neondatabase/neon/releases/tag/release-proxy-8853) — 2025-07-29 |
 | 🌿 **Default branch** | `main` |

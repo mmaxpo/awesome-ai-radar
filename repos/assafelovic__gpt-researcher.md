@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 31.4k |
 | 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [51](https://github.com/assafelovic/gpt-researcher/issues) |
+| 🐞 **Open issues + PRs** | [67](https://github.com/assafelovic/gpt-researcher/issues) |
 | 💻 **Languages** | Python 74% · TypeScript 18% · JavaScript 4% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `python` `agent` `automation` `research` `search` `webscraping` `llms` `deepresearch` `mcp` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-27 (yesterday) |
+| 🕒 **Last activity** | 2026-12-27 (2d ago) |
 | 📅 **Created** | 2023-05-12 |
 | 📦 **Latest release** | [v3.9.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.9.1) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.9.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.9.1) — v3.9.1 - Fixes for multi-agent reports, MCP and deep research
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-27 · 2d ago</sub>
 
 > A small follow-up to [3.9.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.9.0). There are no new settings and nothing to change when you upgrade. If you are still on 3.8.1 or earlier, read the 3.9.0 notes first: that release has the security fixes.
 > **Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.9.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.9.0) — v3.9.0 - Security fixes and more reliable multi-agent reports
-<sub>2026-12-26 · 2d ago</sub>
+<sub>2026-12-26 · 3d ago</sub>
 
 > **Security**
 > **Please upgrade if you run the web UI.** This release fixes two security problems.
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.8.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.1) — v3.8.1 - Performance and bug fixes
-<sub>2026-12-16 · 12d ago</sub>
+<sub>2026-12-16 · 13d ago</sub>
 
 > **What's Changed**
 > * ci: remove the dead AWS ECR build and Terraform deploy workflows by @assafelovic in https://github.com/assafelovic/gpt-researcher/pull/2276

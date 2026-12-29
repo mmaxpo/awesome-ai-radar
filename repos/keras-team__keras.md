@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 64.5k |
 | 🍴 **Forks** | 19.8k |
-| 🐞 **Open issues + PRs** | [506](https://github.com/keras-team/keras/issues) |
+| 🐞 **Open issues + PRs** | [515](https://github.com/keras-team/keras/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `tensorflow` `neural-networks` `machine-learning` `data-science` `python` `jax` `pytorch` |
-| 🕒 **Last activity** | 2026-12-23 (4d ago) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2015-03-28 |
 | 📦 **Latest release** | [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 59.1 MB |
+| 💾 **Size** | 59.0 MB |
 | 🌐 **Website** | http://keras.io/ |
 
 ## 📦 Recent releases
 
 ### [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — Keras 3.16.0
-<sub>2026-12-03 · 24d ago</sub>
+<sub>2026-12-03 · 25d ago</sub>
 
 > **Keras 3.16.0 Release Notes**
 > <p align="center">
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.16.0.dev0](https://github.com/keras-team/keras/releases/tag/v3.16.0.dev0) — Keras 3.16.0.dev0 _(pre-release)_
-<sub>2026-12-03 · 24d ago</sub>
+<sub>2026-12-03 · 25d ago</sub>
 
 > **What's Changed**
 > * Bump GPU tests timeout to 3 hours. by @hertschuh in https://github.com/keras-team/keras/pull/23156
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [Test every quantizable layer against every mode it supports (#24716)](https://github.com/keras-team/keras/commit/20ed602798fd43d222aab2cf72049e0e4943e199) | JyotinderSingh |
 | 2026-12-23 | [Decompose only aten.subtract aliases for Torch OpenVINO export (#24733)](https://github.com/keras-team/keras/commit/95fa416b7f1ec67a3aa6127185be7148325c1351) | jeffcarp |
 | 2026-12-23 | [Use stateful shuffle for unsharded TF ArrayDataAdapter (#24601)](https://github.com/keras-team/keras/commit/fe59eff10e4a01c88f715c1b1819a0a42a3fa3d9) | leogaudin |
 | 2026-12-23 | [Use torch.export instead of torch.jit.trace for OpenVINO export (#24717)](https://github.com/keras-team/keras/commit/960a573c079b52e513bac5b3941ed5411b042e13) | jeffcarp |
@@ -103,7 +104,6 @@
 | 2026-12-23 | [Pass activity_regularizer to the base layer in SimpleRNN (#24706)](https://github.com/keras-team/keras/commit/fdf86f496872e419d4de416e2ad1d03e329e79de) | Arj052 |
 | 2026-12-23 | [Add run metadata and a JSON output file to the benchmark results (#24…](https://github.com/keras-team/keras/commit/7c8dd27dc8d99a08c061a0abfd79c180af458f59) | MarcosAsh |
 | 2026-12-23 | [Add backend-agnostic implementation for `signbit` (#24628)](https://github.com/keras-team/keras/commit/dc01a0a3028eaec3e9e14ed2f105831895de3681) | SamanehSaadat |
-| 2026-12-23 | [Build(deps): Bump the github-actions group with 5 updates (#24705)](https://github.com/keras-team/keras/commit/9d7a1faf230862fa622b3d651eb1e42567b50845) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/keras-team/keras/commits)
 

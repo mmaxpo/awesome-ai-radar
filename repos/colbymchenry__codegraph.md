@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 81.4k |
 | 🍴 **Forks** | 5.4k |
-| 🐞 **Open issues + PRs** | [455](https://github.com/colbymchenry/codegraph/issues) |
-| 💻 **Languages** | TypeScript 74% · Rust 18% · JavaScript 5% · Svelte 1% |
+| 🐞 **Open issues + PRs** | [475](https://github.com/colbymchenry/codegraph/issues) |
+| 💻 **Languages** | TypeScript 75% · Rust 18% · JavaScript 5% · Svelte 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 80.9 MB |
+| 💾 **Size** | 79.7 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
 
 ### [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7)
-<sub>2026-11-30 · 27d ago</sub>
+<sub>2026-11-30 · 28d ago</sub>
 
 > **[1.6.7] - 2026-11-30**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.6](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.6)
-<sub>2026-11-30 · 28d ago</sub>
+<sub>2026-11-30 · 29d ago</sub>
 
 > **[1.6.6] - 2026-11-30**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [fix(resolution): track module configuration files read by workers (#3…](https://github.com/colbymchenry/codegraph/commit/7bea4a0e7d0097f55dbcce3d48a6e8b05ee60a4b) | colbymchenry |
-| 2026-12-28 | [fix(sync): keep indexed sources when Git cannot list their directory …](https://github.com/colbymchenry/codegraph/commit/69ee0301ea20d3eef0391a1c6212bb14b5b5c211) | colbymchenry |
-| 2026-12-28 | [fix(init): match question marks literally in ignored repository sugge…](https://github.com/colbymchenry/codegraph/commit/51d160b4d40d1c1975d172d29bfbd52882c5591b) | colbymchenry |
-| 2026-12-28 | [fix(db): keep the existing index when a rebuild cannot verify it (#3930)](https://github.com/colbymchenry/codegraph/commit/41ad9d5293f31cc3f4f6e6dea66589cb7f1ed0a9) | colbymchenry |
-| 2026-12-28 | [fix(sync): keep indexed files when folder access is denied (#3926)](https://github.com/colbymchenry/codegraph/commit/0044a8f4e2c191deae9180f4737d53dbf4526eb1) | colbymchenry |
-| 2026-12-28 | [fix(sync): restore inferred calls after read access returns (#3923)](https://github.com/colbymchenry/codegraph/commit/6d5d01a7d872a8459c7dc5694b329eec56e7195d) | colbymchenry |
-| 2026-12-28 | [fix(sync): keep calls from unreadable files bound to the right defini…](https://github.com/colbymchenry/codegraph/commit/70b2c85c8f333dc721a6e87b118b784967beeecb) | colbymchenry |
-| 2026-12-28 | [fix(sync): update unchanged JSON templates when a Shopify theme marke…](https://github.com/colbymchenry/codegraph/commit/18f594fa14876a095fc5481fb95836c2a7f89ac9) | colbymchenry |
-| 2026-12-28 | [fix(mcp): preserve existing files when updating the writer record (#3…](https://github.com/colbymchenry/codegraph/commit/15091feda065b84e59cbaf7714251282332e3d1e) | colbymchenry |
-| 2026-12-27 | [fix(cli): protect active indexes while removing a project (#3918)](https://github.com/colbymchenry/codegraph/commit/e46b4652a9170a9868f60cf2a6df35751426707a) | colbymchenry |
+| 2026-12-29 | [fix(sync): remove stale links when directories replace tracked files …](https://github.com/colbymchenry/codegraph/commit/1bce83593437f145593944840e0d9ab68e1d5ce5) | colbymchenry |
+| 2026-12-29 | [fix(sync): refresh Shopify section links when the owning theme change…](https://github.com/colbymchenry/codegraph/commit/d9f11cbadbdfbc4c558d0e7f4c3cd1f753bba6b7) | colbymchenry |
+| 2026-12-29 | [fix(mcp): verify source slices after edits that preserve file timesta…](https://github.com/colbymchenry/codegraph/commit/2476a31081b333a5760239ea9eafd7ed858eacc0) | colbymchenry |
+| 2026-12-29 | [fix(sync): keep unreadable callers linked after a path mapping change…](https://github.com/colbymchenry/codegraph/commit/a02d6d4a25ed86147640cb415c26879db0605f7d) | colbymchenry |
+| 2026-12-29 | [fix(resolution): follow explicit Python base imports in class calls (…](https://github.com/colbymchenry/codegraph/commit/1f15b64147df9a04ba8aac7ee71f86ed979630e9) | colbymchenry |
+| 2026-12-29 | [fix(sync): retain call targets when a caller becomes unreadable durin…](https://github.com/colbymchenry/codegraph/commit/800ecffdc993958b1a8d330d217aa0226a01e5a8) | colbymchenry |
+| 2026-12-29 | [fix(locks): serialize writer handover with release (#3961)](https://github.com/colbymchenry/codegraph/commit/eead4aa06750d722b0594a85317d88f85b78bb01) | colbymchenry |
+| 2026-12-29 | [fix(watch): allow live updates to resume after SQLite contention (#3959)](https://github.com/colbymchenry/codegraph/commit/e3883e8d57663d50ae8ac77a6a37e99623b5985d) | colbymchenry |
+| 2026-12-29 | [fix(cli): explain interrupted SQLite recovery on read commands (#3958)](https://github.com/colbymchenry/codegraph/commit/3e18ad95c51216d1af3cf5a46ce67cd4e77b4281) | colbymchenry |
+| 2026-12-28 | [fix(installer): preserve custom server settings during refresh (#3947)](https://github.com/colbymchenry/codegraph/commit/c0cf8180a8b519dff4b5ffdc075dd1e5fff50f9b) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

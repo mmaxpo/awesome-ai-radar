@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 38.1k |
+| ⭐ **Stars** | 38.2k |
 | 🍴 **Forks** | 2.9k |
-| 🐞 **Open issues + PRs** | [714](https://github.com/meta/astryx/issues) |
-| 💻 **Languages** | TypeScript 67% · JavaScript 25% · Objective-C++ 3% · Kotlin 3% |
+| 🐞 **Open issues + PRs** | [716](https://github.com/meta/astryx/issues) |
+| 💻 **Languages** | TypeScript 68% · JavaScript 25% · Objective-C++ 3% · Kotlin 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-01-09 |
 | 📦 **Latest release** | [v0.7.36](https://github.com/meta/astryx/releases/tag/v0.7.36) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1443.6 MB |
+| 💾 **Size** | 1444.8 MB |
 | 🌐 **Website** | http://astryx.atmeta.com |
 
 ## 📦 Recent releases
 
 ### [v0.7.36](https://github.com/meta/astryx/releases/tag/v0.7.36)
-<sub>2026-12-25 · 2d ago</sub>
+<sub>2026-12-25 · 3d ago</sub>
 
 > **Astryx v0.7.36**
 > Upgrade every Astryx package your app uses to `0.7.36`, then run:
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.7.35](https://github.com/meta/astryx/releases/tag/v0.7.35)
-<sub>2026-12-24 · 3d ago</sub>
+<sub>2026-12-24 · 4d ago</sub>
 
 > **Astryx v0.7.35**
 > Upgrade every Astryx package your app uses to `0.7.35`, then run:
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.7.34](https://github.com/meta/astryx/releases/tag/v0.7.34)
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > **Astryx v0.7.34**
 > Upgrade every Astryx package your app uses to `0.7.34`, then run:
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.7.33](https://github.com/meta/astryx/releases/tag/v0.7.33)
-<sub>2026-12-22 · 5d ago</sub>
+<sub>2026-12-22 · 6d ago</sub>
 
 > Upgrade every Astryx package your app uses to `0.7.33`, then run:
 > ```bash
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.7.32](https://github.com/meta/astryx/releases/tag/v0.7.32)
-<sub>2026-12-21 · 6d ago</sub>
+<sub>2026-12-21 · 7d ago</sub>
 
 > **Astryx v0.7.32**
 > Upgrade every Astryx package your app uses to `0.7.32`, then run:
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [fix(AppShell): the content that fades out as the side nav collapses k…](https://github.com/meta/astryx/commit/87a584727a31fb89f60b886c1b47734ddbc4fafd) | ejhammond |
+| 2026-12-28 | [fix(SideNav): the selected item's label reads under forced colors (#1…](https://github.com/meta/astryx/commit/1f1938acf3d2cef6a757046930b07caf39912f49) | cixzhang |
+| 2026-12-28 | [fix(reorder): a reorder session places its rows in a collection's ful…](https://github.com/meta/astryx/commit/9f624f51d4276397b15514eddb7de5c84b9bd4b7) | humbertovirtudes |
+| 2026-12-28 | [feat(Table): render grouped column headers and keep them opaque with …](https://github.com/meta/astryx/commit/781f399b493955aef340339e768b7349936082f5) | humbertovirtudes |
+| 2026-12-28 | [ci: refresh the recorded interaction test times (#15706)](https://github.com/meta/astryx/commit/f8d49a4809d42567f7dd338939c389cbabd31292) | github-actions[bot] |
+| 2026-12-28 | [docs(i18n): what to do for a locale the browser has no Intl date data…](https://github.com/meta/astryx/commit/47712c80d8b0e0656e9e5814c17745bf13348cae) | cixzhang |
+| 2026-12-28 | [test(List): a busy proof run with too few frames to judge runs again,…](https://github.com/meta/astryx/commit/6fcf055b93557322b0b06194b655c1b55f53015b) | cixzhang |
+| 2026-12-28 | [feat(theme): one field-box key styles the box of every input (#15695)](https://github.com/meta/astryx/commit/18c187ddefae3d3598324e1bbe46c5641b856032) | cixzhang |
 | 2026-12-28 | [chore(core): an internal entry carries Core's flat-tree helpers (#15570)](https://github.com/meta/astryx/commit/7974268ec256d84fb73adf330ef796789d6ede0c) | marie-lucas |
 | 2026-12-28 | [feat(charts): an unlabeled heatmap is called "Heatmap", or "Heatmap N…](https://github.com/meta/astryx/commit/78287ee7d9e94f817cc0a3a519b1d6441e69a98a) | marie-lucas |
-| 2026-12-28 | [feat(charts): series that share a label, color and key shape share on…](https://github.com/meta/astryx/commit/80eb56b60c44552e471fa690dc6ac9d2815aac14) | marie-lucas |
-| 2026-12-28 | [feat(charts): the bar band paints the hover tint with the theme's rad…](https://github.com/meta/astryx/commit/3d1c20ce70a231740c06bccfcb012ece00f518fb) | marie-lucas |
-| 2026-12-28 | [spec(charts): labelFit records that unspaced text without Intl.Segmen…](https://github.com/meta/astryx/commit/cd085606922b18977438b85809c7c73123deda4a) | marie-lucas |
-| 2026-12-28 | [feat(charts): bar corners follow the theme's inner radius (#15532)](https://github.com/meta/astryx/commit/92e3c32fe8701754cc36aa575e9664d8ee583e34) | marie-lucas |
-| 2026-12-28 | [feat(charts): each heatmap on a category x axis gets its own hidden t…](https://github.com/meta/astryx/commit/dc0cd773b2ff16029272b47f1e75f196a14898a2) | marie-lucas |
-| 2026-12-27 | [fix(Chat): useSpeechRecognition and useChatDictation close a micropho…](https://github.com/meta/astryx/commit/47c6325b35cdaca95710af2c27703c727d16c237) | cixzhang |
-| 2026-12-27 | [spec(input-fields): a public field-box theme target on every input bo…](https://github.com/meta/astryx/commit/0438e5018aba69c78f2639924a880cd20c17979f) | cixzhang |
-| 2026-12-27 | [fix(NavigationStack): a pop that removes several screens returns focu…](https://github.com/meta/astryx/commit/1ffff6f9b28374a13e544dbdf08961e62806cbe8) | cixzhang |
 
 [See all commits ↗](https://github.com/meta/astryx/commits)
 

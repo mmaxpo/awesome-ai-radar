@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 85.3k |
+| ⭐ **Stars** | 85.6k |
 | 🍴 **Forks** | 6.8k |
-| 🐞 **Open issues + PRs** | [9](https://github.com/blader/humanizer/issues) |
-| 💻 **Languages** | Python 100% |
+| 🐞 **Open issues + PRs** | [2](https://github.com/blader/humanizer/issues) |
+| 💻 **Languages** | — |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-writing` `claude-code` `codex` `cursor` `prompt-engineering` `writing-tools` `ai-humanizer` `chatgpt` `claude` `humanize-ai-text` `humanizer` `llm` |
-| 🕒 **Last activity** | 2026-12-24 (4d ago) |
+| 🕒 **Last activity** | 2026-12-28 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v5.0.2](https://github.com/blader/humanizer/releases/tag/v5.0.2) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
@@ -36,14 +36,14 @@
 ## 📦 Recent releases
 
 ### [v5.0.2](https://github.com/blader/humanizer/releases/tag/v5.0.2) — Humanizer v5.0.2
-<sub>2026-12-19 · 8d ago</sub>
+<sub>2026-12-19 · 9d ago</sub>
 
 > **What changed**
 > - Replaced the hero Undo Send Before/After example in `assets/undo-send.svg` and `README.md` with a more recognizable AI draft and a plain rewrite that works directly with `Humanize this:` (#393).
 > Full changes since v5.0.1: https://github.com/blader/humanizer/compare/v5.0.1...v5.0.2
 
 ### [v5.0.1](https://github.com/blader/humanizer/releases/tag/v5.0.1) — Humanizer v5.0.1
-<sub>2026-12-19 · 8d ago</sub>
+<sub>2026-12-19 · 9d ago</sub>
 
 > **What changed**
 > - Tightened prose in `README.md` and `SKILL.md` to remove staged setups, aphoristic closers, forced triads, and mixed curly/straight apostrophes (#391).
@@ -52,7 +52,7 @@
 > Full changes since v5.0.0: https://github.com/blader/humanizer/compare/v5.0.0...v5.0.1
 
 ### [v5.0.0](https://github.com/blader/humanizer/releases/tag/v5.0.0) — Humanizer v5.0.0
-<sub>2026-12-13 · 15d ago</sub>
+<sub>2026-12-13 · 16d ago</sub>
 
 > **Humanizer now returns one finished rewrite when you paste a draft.** You can copy it straight into an email, document or chat.
 > If your workflow extracts the second draft from the old response, update it to use the single rewrite before upgrading. You can stay on [v4.1.0](https://github.com/blader/humanizer/releases/tag/v4.1.0) while you make that change.
@@ -63,7 +63,7 @@
 > …
 
 ### [v4.1.0](https://github.com/blader/humanizer/releases/tag/v4.1.0) — Humanizer v4.1.0
-<sub>2026-12-13 · 15d ago</sub>
+<sub>2026-12-13 · 16d ago</sub>
 
 > You can now preview and install Humanizer with GitHub CLI.
 > ```sh
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [Merge pull request #414 from blader/blader/simplify-package-checks-20…](https://github.com/blader/humanizer/commit/897c4c2d4ba6af94e842382c0a1df9fea419e121) | blader |
+| 2026-12-28 | [Replace Python package checks with a direct comparison of the skill c…](https://github.com/blader/humanizer/commit/c19c8080e51ac8e33301095af1693a1607c22372) | blader |
+| 2026-12-28 | [Merge pull request #383 from CJstate/fix/reject-empty-plugin-descript…](https://github.com/blader/humanizer/commit/bff6e07d4865aec6260a0e60e04fce6c420db92a) | blader |
+| 2026-12-28 | [Merge main, keep the validator executable and move the fix to Unreleased](https://github.com/blader/humanizer/commit/a834f71d1cf6a604f412bf6b2c721f0f1f56baf8) | blader |
+| 2026-12-28 | [Merge pull request #400 from mdabydeen/fix/humanizer-update-url](https://github.com/blader/humanizer/commit/e5cdac8abcc2e8e54f006224106a560899aaadce) | blader |
+| 2026-12-28 | [Run the example checks in CI and preserve the published release notes](https://github.com/blader/humanizer/commit/1cb8710ed9e92a543d4c67579aa523e468d8584f) | blader |
+| 2026-12-22 | [Keep the 99% target in the README pattern 26 example](https://github.com/blader/humanizer/commit/4350cc15847abefdf5300dd9db2dffe9a1d268a6) | mdabydeen |
 | 2026-12-19 | [Merge pull request #394 from blader/release-v5.0.2](https://github.com/blader/humanizer/commit/772ddef05eaca885ea74a24eb3ff56c96a200a3b) | blader |
 | 2026-12-19 | [Release Humanizer 5.0.2](https://github.com/blader/humanizer/commit/0c6cec54e991838dec02f94cb796f219489ecaab) | blader |
 | 2026-12-19 | [Merge pull request #393 from blader/update-hero-example](https://github.com/blader/humanizer/commit/8bdda5edb9f781d7b1664ab145067d650b2c4d1c) | blader |
-| 2026-12-19 | [Update Undo Send hero example and SVG](https://github.com/blader/humanizer/commit/90c774db8734508155c1715f3b6cd49793d10d51) | blader |
-| 2026-12-19 | [Merge pull request #392 from blader/release-v5.0.1](https://github.com/blader/humanizer/commit/f71fb82485eea4b8c4ba046d18578fe780f5fc04) | blader |
-| 2026-12-19 | [Release Humanizer 5.0.1](https://github.com/blader/humanizer/commit/124aa87154d68ff0d85926c0fcc66acfc4606edd) | blader |
-| 2026-12-19 | [Merge pull request #391 from blader/humanize-readme-prose](https://github.com/blader/humanizer/commit/7531e8b5844ced77335a273c19802098fb539897) | blader |
-| 2026-12-19 | [Humanize README examples and SKILL.md prose and examples](https://github.com/blader/humanizer/commit/cfb36833960581f0557e3397452c38d5ae8a0fd9) | blader |
-| 2026-12-19 | [Humanize README prose](https://github.com/blader/humanizer/commit/918c06d285a8b6d19bdb82b0f1bb5025e93a79c4) | blader |
-| 2026-12-13 | [Merge pull request #382 from blader/release-v5.0.0](https://github.com/blader/humanizer/commit/a7d8ee075f06e624024beac0d4485b179a5e16ab) | blader |
 
 [See all commits ↗](https://github.com/blader/humanizer/commits)
 

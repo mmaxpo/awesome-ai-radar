@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 31.6k |
+| ⭐ **Stars** | 31.7k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [15](https://github.com/openai/openai-agents-python/issues) |
+| 🐞 **Open issues + PRs** | [9](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2025-03-11 |
 | 📦 **Latest release** | [v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 216.0 MB |
+| 💾 **Size** | 216.9 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
 ### [v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0)
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > **[0.30.0](https://github.com/openai/openai-agents-python/compare/v0.29.0...v0.30.0) (2026-12-24)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.29.0](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)
-<sub>2026-12-21 · 6d ago</sub>
+<sub>2026-12-21 · 7d ago</sub>
 
 > **[0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)
-<sub>2026-12-18 · 9d ago</sub>
+<sub>2026-12-18 · 10d ago</sub>
 
 > **[0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18)**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) — OpenAI Agents SDK v1.0.0-alpha.7 _(pre-release)_
-<sub>2026-12-14 · 13d ago</sub>
+<sub>2026-12-14 · 14d ago</sub>
 
 > **OpenAI Agents SDK for Python v1.0.0-alpha.7**
 > Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arrive. The experimental Temporal adapter adds specialists, concurrent children and searchable tool catalogs.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)
-<sub>2026-12-09 · 18d ago</sub>
+<sub>2026-12-09 · 19d ago</sub>
 
 > **[0.27.0](https://github.com/openai/openai-agents-python/compare/v0.26.2...v0.27.0) (2026-12-09)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [fix: validate staged reasoning renewals before approved tools run (#7…](https://github.com/openai/openai-agents-python/commit/d5880694c1e9abc9879ed9c833ac7908950a34e1) | seratch |
-| 2026-12-28 | [fix: preserve the turn when steering at model start (#7051)](https://github.com/openai/openai-agents-python/commit/3c8538c1937d1a5f0455bd96d39e7409d2ed3312) | seratch |
-| 2026-12-27 | [fix: honor sampling overrides on default GPT-6 Luna (#7045)](https://github.com/openai/openai-agents-python/commit/9c8584efba4d7831eff264f18b88fd894dc15f38) | seratch |
-| 2026-12-27 | [fix: restore pending approvals for declared custom handoff targets (#…](https://github.com/openai/openai-agents-python/commit/5df9ecb8524f73762e8a25bb8e4a5e78ccb21aff) | seratch |
-| 2026-12-27 | [fix: approval resume after a previous program completes (#7048)](https://github.com/openai/openai-agents-python/commit/b97127127864ceb09fb3b13c8ea66ea5a3e6d3c8) | seratch |
-| 2026-12-27 | [fix: keep agent tool resume checkpoints out of tool_use_behavior call…](https://github.com/openai/openai-agents-python/commit/fe31d448727972960c03f63e3fe72750923a7f84) | seratch |
-| 2026-12-27 | [feat: support remote run input queues and steering (#7024)](https://github.com/openai/openai-agents-python/commit/853f1dfa234da0667c2b00bec50449b0fa314844) | seratch |
-| 2026-12-27 | [fix: skill discovery for SKILL.md files with a UTF-8 BOM (#7038)](https://github.com/openai/openai-agents-python/commit/2b8d54441a8180d9d76a849782df1e070fc5ae3f) | seratch |
-| 2026-12-27 | [feat: use GPT-6 Luna as the default model (#7036)](https://github.com/openai/openai-agents-python/commit/a09667fbdf96b02e14a3a5a1ab6bba7d3152de87) | seratch |
-| 2026-12-26 | [docs: fix page and translation URLs in the sitemap (#7034)](https://github.com/openai/openai-agents-python/commit/8ec3798eb41d2718f0e8156e828a8e6ee92a5f25) | markstuart-oai |
+| 2026-12-29 | [fix: add an optional byte limit for unread Realtime audio (#7088)](https://github.com/openai/openai-agents-python/commit/51a36140b7a682c2adc35245d68018b9fa2739f1) | seratch |
+| 2026-12-29 | [test: isolate the steering cleanup deadline from run completion (#7092)](https://github.com/openai/openai-agents-python/commit/984a8a3447b96b109c212b864c99aed2927dd7b9) | seratch |
+| 2026-12-29 | [test: isolate the LiteLLM serializer test and stabilize resumed compa…](https://github.com/openai/openai-agents-python/commit/33b7879b7a724fa2a3d7e7196e519b3d62de728d) | seratch |
+| 2026-12-29 | [fix(realtime): respect model logging settings for tool call errors (#…](https://github.com/openai/openai-agents-python/commit/c9fa045db0f90f7a32cdf2004fef678fb5225a2c) | seratch |
+| 2026-12-29 | [fix: keep tool-only Chat Completions responses separate during replay…](https://github.com/openai/openai-agents-python/commit/dd0cc4e44a210ef5e286f5f2c62f54ac909bc502) | seratch |
+| 2026-12-29 | [fix(deps): update urllib3 requirement from >=2.8.0 to >=2.8.1 in /exa…](https://github.com/openai/openai-agents-python/commit/926f2f9b1797320cb6cf9d07f68273c9cf53111a) | dependabot[bot] |
+| 2026-12-29 | [fix: preserve thinking blocks in LiteLLM tool loops (#7087)](https://github.com/openai/openai-agents-python/commit/9c168404969ffa50d0e49abe3fb131979168fd9e) | seratch |
+| 2026-12-29 | [docs: clarify when steering reaches the first model request (#7086)](https://github.com/openai/openai-agents-python/commit/77074f980e0b5981791d6bd6f4b1f6aebe007855) | seratch |
+| 2026-12-29 | [perf: speed up test fixtures and resolve pytest warnings (#7084)](https://github.com/openai/openai-agents-python/commit/3c434accc7bbe77cde3da30a321a20d45c744207) | seratch |
+| 2026-12-29 | [fix: keep reasoning and tool calls with their Chat Completions respon…](https://github.com/openai/openai-agents-python/commit/18bb553f37d7f8ff6030ea62fdb24ffb7a6881fd) | seratch |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

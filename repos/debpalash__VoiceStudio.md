@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 136.9k |
+| ⭐ **Stars** | 137.6k |
 | 🍴 **Forks** | 15.4k |
-| 🐞 **Open issues + PRs** | [7](https://github.com/debpalash/VoiceStudio/issues) |
-| 💻 **Languages** | Python 55% · TypeScript 28% · Kotlin 5% · JavaScript 5% · Swift 5% |
+| 🐞 **Open issues + PRs** | [11](https://github.com/debpalash/VoiceStudio/issues) |
+| 💻 **Languages** | Python 55% · TypeScript 28% · Kotlin 5% · Swift 5% · JavaScript 5% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `tts` `voice-cloning` `voice-generation` `voice-ai` `ai` `cuda` `mlx` `huggingface` `transcription` `translate` `workflow` `omnivoice-studio` `dubbing` `audiobook` `elevenlabs-alternative` `local-first` `speech-to-text` `text-to-speech` `voicestudio` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-04-09 |
 | 📦 **Latest release** | [v0.6.3](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 269.7 MB |
+| 💾 **Size** | 264.9 MB |
 | 🌐 **Website** | https://voicestudio.sh |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.6.4-beta.3](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.3) — v0.6.4-beta.3 — VoiceStudio _(pre-release)_
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.6.4-beta.2](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.2) — v0.6.4-beta.2 — VoiceStudio _(pre-release)_
-<sub>2026-12-26 · yesterday</sub>
+<sub>2026-12-26 · 2d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.6.4-beta.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.1) — v0.6.4-beta.1 — VoiceStudio _(pre-release)_
-<sub>2026-12-26 · 2d ago</sub>
+<sub>2026-12-26 · 3d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.6.3](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.3) — v0.6.3 — VoiceStudio
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [Merge pull request #5077 from debpalash/fix/next-0604b5](https://github.com/debpalash/VoiceStudio/commit/3adcc27324d5e3ec6af3c1657b716691c6b1cb51) | debpalash |
-| 2026-12-28 | [fix(setup): respect an inherited certificate choice and cover proxies…](https://github.com/debpalash/VoiceStudio/commit/e7dee2cbec97975ec42c35f61026a1e90a63a50f) | debpalash |
-| 2026-12-28 | [fix(logs): say once that the Sortformer model is missing](https://github.com/debpalash/VoiceStudio/commit/2a46a4d54c9d450e46fa140b0f90d37a2eb65e92) | debpalash |
-| 2026-12-28 | [fix(setup): respect uv's older name for the certificate choice](https://github.com/debpalash/VoiceStudio/commit/5c98bf5a78b8755a689c6854f38ef075b11eb5fb) | debpalash |
-| 2026-12-28 | [docs(setup): resumable downloads and company certificates](https://github.com/debpalash/VoiceStudio/commit/43c5825e84d1458fbb94cc69ba5ff7e787b90d4a) | debpalash |
-| 2026-12-28 | [fix(setup): resumable downloads trust the certificates this computer …](https://github.com/debpalash/VoiceStudio/commit/49f3ee2efc2803b43fc9cef28097b47358b443eb) | debpalash |
-| 2026-12-28 | [Merge pull request #5076 from debpalash/release/v0.6.4-beta.4](https://github.com/debpalash/VoiceStudio/commit/30612fbd339a67f281dff051b5448cfe3360e838) | debpalash |
-| 2026-12-28 | [fix(sfx): give the Mac engine's source the second download route the …](https://github.com/debpalash/VoiceStudio/commit/26c77a747efa7b5ac425799a4800dd3d2bd48193) | debpalash |
-| 2026-12-28 | [chore(release): v0.6.4-beta.4](https://github.com/debpalash/VoiceStudio/commit/a191989b70e9c49a39ef52d5d9b732de15baa78c) | debpalash |
-| 2026-12-28 | [docs(sfx): measured time on a Mac](https://github.com/debpalash/VoiceStudio/commit/714bd03bd83a0653748da3683453121bbb66db1d) | debpalash |
+| 2026-12-29 | [Merge pull request #5093 from debpalash/fix/full-disk-database](https://github.com/debpalash/VoiceStudio/commit/f09a967872ff5d542943bafcd0d700870a359e58) | debpalash |
+| 2026-12-29 | [fix(errors): a full disk while a gated model downloads is not a licen…](https://github.com/debpalash/VoiceStudio/commit/1e39bf50a6dd8fa0141fa949517237d05025a132) | debpalash |
+| 2026-12-29 | [Merge remote-tracking branch 'origin/main' into fix/full-disk-database](https://github.com/debpalash/VoiceStudio/commit/4bab3c5f04e5a51bee6e2355b6afda7accd996c1) | debpalash |
+| 2026-12-29 | [fix(errors): the error journal names a full disk by the same check as…](https://github.com/debpalash/VoiceStudio/commit/6c05c8cebe529951da21dc9e35ca0b22efcf70aa) | debpalash |
+| 2026-12-29 | [Merge pull request #5090 from Roshan-w/fix/epub-note-markers](https://github.com/debpalash/VoiceStudio/commit/a68252b276139047994997ae2a5d19a4c5a9d77f) | debpalash |
+| 2026-12-29 | [docs(changelog): full disk and saved voices](https://github.com/debpalash/VoiceStudio/commit/dd3cacb2ea653a4e58dc7f5eeb6c86628a13cfbf) | debpalash |
+| 2026-12-29 | [Merge remote-tracking branch 'origin/main' into fix/full-disk-database](https://github.com/debpalash/VoiceStudio/commit/6663d26468520dd2e1188bc68392c2d998d04956) | debpalash |
+| 2026-12-29 | [Merge remote-tracking branch 'origin/main' into epubnotes](https://github.com/debpalash/VoiceStudio/commit/c93566bdff27ca13f6ad1627e0446ca7e7ee0320) | debpalash |
+| 2026-12-29 | [Merge pull request #5092 from debpalash/fix/full-disk-dub](https://github.com/debpalash/VoiceStudio/commit/3dfb36a0641307b837fc5c33811c009b5c30cbbe) | debpalash |
+| 2026-12-29 | [fix(audiobook): nested unclosed EPUB notes, and numbers opening a tit…](https://github.com/debpalash/VoiceStudio/commit/a7c788f2a66f0cbdc049cbf4c8f09cedb7c76ea0) | debpalash |
 
 [See all commits ↗](https://github.com/debpalash/VoiceStudio/commits)
 

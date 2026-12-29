@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 153.6k |
+| ⭐ **Stars** | 153.7k |
 | 🍴 **Forks** | 18.6k |
 | 🐞 **Open issues + PRs** | [6.0k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0)
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > **What's Changed**
 > * Optimize resident quantized weights for GEMM by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/17861
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0)
-<sub>2026-12-15 · 13d ago</sub>
+<sub>2026-12-15 · 14d ago</sub>
 
 > **Highlights**
 > * ACE Music V1 Flash
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
-<sub>2026-12-09 · 18d ago</sub>
+<sub>2026-12-09 · 19d ago</sub>
 
 > **Highlights**
 > * Ideogram 4.6
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)
-<sub>2026-12-02 · 26d ago</sub>
+<sub>2026-12-02 · 27d ago</sub>
 
 > **What's Changed**
 > * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-28 | [Make GetImageSize work with images and masks. (#18719)](https://github.com/Comfy-Org/ComfyUI/commit/cf82f2ac9899a04303c1b7cdbbfb17e5c74d0733) | comfyanonymous |
 | 2026-12-28 | [[Partner Nodes] fix(Tencent): return GLB from Hy3D 3D Part and add Po…](https://github.com/Comfy-Org/ComfyUI/commit/f0c5e28f8d8e083bff003c144175964b94e40eaf) | bigcat88 |
 | 2026-12-28 | [[Partner Nodes] feat(Google): move Nano Banana nodes to Comfy Router …](https://github.com/Comfy-Org/ComfyUI/commit/f62c5509f4d076c5981c37f3c1289c53bced039a) | bigcat88 |
 | 2026-12-28 | [Make ImageFlip work with masks. (#18708)](https://github.com/Comfy-Org/ComfyUI/commit/b893c8950700d42762c6ce08dbd7acf659a384be) | comfyanonymous |
@@ -103,7 +104,6 @@
 | 2026-12-25 | [[Partner Nodes] fix: poll Topaz, HitPaw and HappyWan videos for 4h (#…](https://github.com/Comfy-Org/ComfyUI/commit/9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935) | bigcat88 |
 | 2026-12-24 | [Update readme with some new models. (#18673)](https://github.com/Comfy-Org/ComfyUI/commit/f9d2c1082613bce3cbf0c41a8285bc6a91a9f9a6) | comfyanonymous |
 | 2026-12-24 | [perf(assets): skip the total count when include_total=false (#18344)](https://github.com/Comfy-Org/ComfyUI/commit/934c2c68a64adcc0e4b7dce23a1fb3f203704556) | jaeone94 |
-| 2026-12-24 | [Skip frontend prereleases without dist.zip (#17462)](https://github.com/Comfy-Org/ComfyUI/commit/d51e0b502e359624dcd56175097055a8d8080158) | christian-byrne |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

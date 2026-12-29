@@ -20,72 +20,84 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 37.3k |
-| 🍴 **Forks** | 2.8k |
+| ⭐ **Stars** | 37.4k |
+| 🍴 **Forks** | 2.9k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/trycua/cua/issues) |
-| 💻 **Languages** | Rust 53% · TypeScript 17% · Python 15% · Swift 9% · Shell 2% |
+| 💻 **Languages** | Rust 54% · TypeScript 17% · Python 14% · Swift 9% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `apple` `cua` `lume` `macos` `virtualization` `virtualization-framework` `swift` `ai-agent` `computer-use` `manus` `operator` `agent` `containerization` `windows` `windows-sandbox` `hacktoberfest` `computer-use-agent` `desktop-automation` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2025-01-31 |
-| 📦 **Latest release** | [bench-v0.4.55](https://github.com/trycua/cua/releases/tag/bench-v0.4.55) — 2026-12-28 |
+| 📦 **Latest release** | [lume-v0.11.20](https://github.com/trycua/cua/releases/tag/lume-v0.11.20) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 879.3 MB |
+| 💾 **Size** | 897.7 MB |
 | 🌐 **Website** | https://cua.ai |
 
 ## 📦 Recent releases
 
-### [bench-v0.4.55](https://github.com/trycua/cua/releases/tag/bench-v0.4.55) — cua-bench v0.4.55
-<sub>2026-12-28 · today</sub>
+### [lume-v0.11.20](https://github.com/trycua/cua/releases/tag/lume-v0.11.20) — lume: v0.11.20
+<sub>2026-12-29 · today</sub>
 
-> **Cua Bench 0.4.55**
+> **Lume 0.11.20**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - make the trace viewer self-contained and escape trace data. ([#10919](https://github.com/trycua/cua/pull/10919))
+> - protect guest secrets and pin image downloads. ([#11196](https://github.com/trycua/cua/pull/11196))
 > **Contributors**
 > …
 
-### [lume-v0.11.12](https://github.com/trycua/cua/releases/tag/lume-v0.11.12) — lume: v0.11.12
-<sub>2026-12-28 · today</sub>
+### [cua-spacesd-v0.27.11](https://github.com/trycua/cua/releases/tag/cua-spacesd-v0.27.11) — cua-spacesd 0.27.11
+<sub>2026-12-29 · today</sub>
 
-> **Lume 0.11.12**
+> cua-spacesd 0.27.11 release assets.
+
+### [bench-v0.4.63](https://github.com/trycua/cua/releases/tag/bench-v0.4.63) — cua-bench v0.4.63
+<sub>2026-12-29 · today</sub>
+
+> **Cua Bench 0.4.63**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - keep pulled images on NAT and verify manifest digests. ([#10905](https://github.com/trycua/cua/pull/10905))
+> - bump cua-bench-workflows registry pin to #11176. ([#11190](https://github.com/trycua/cua/pull/11190))
 > **Contributors**
 > …
 
-### [cua-spacesd-v0.25.9](https://github.com/trycua/cua/releases/tag/cua-spacesd-v0.25.9) — cua-spacesd 0.25.9
-<sub>2026-12-28 · today</sub>
+### [cua-driver-rs-v0.88.1](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.88.1) _(pre-release)_
+<sub>2026-12-29 · today</sub>
 
-> cua-spacesd 0.25.9 release assets.
+> **Cua Driver 0.88.1**
+> **Summary**
+> This release includes 10 fixes.
+> **Fixes**
+> - bound shared_display worker budget and record in-flight capture attempts on timeout. ([#11038](https://github.com/trycua/cua/pull/11038))
+> - remove 2.5 s shared_display sub-budget cap. ([#11088](https://github.com/trycua/cua/pull/11088))
+> …
 
-### [cua-spacesd-v0.25.8](https://github.com/trycua/cua/releases/tag/cua-spacesd-v0.25.8) — cua-spacesd 0.25.8
-<sub>2026-12-28 · today</sub>
+### [bench-v0.4.62](https://github.com/trycua/cua/releases/tag/bench-v0.4.62) — cua-bench v0.4.62
+<sub>2026-12-29 · today</sub>
 
-> cua-spacesd 0.25.8 release assets.
-
-### [cua-spacesd-v0.25.7](https://github.com/trycua/cua/releases/tag/cua-spacesd-v0.25.7) — cua-spacesd 0.25.7
-<sub>2026-12-28 · today</sub>
-
-> cua-spacesd 0.25.7 release assets.
+> **Cua Bench 0.4.62**
+> **Summary**
+> This release includes 1 fix.
+> **Fixes**
+> - harden Azure Batch runs, agent scrolling, sessions and WinArena grading. ([#11180](https://github.com/trycua/cua/pull/11180))
+> **Contributors**
+> …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [fix(installers): check the Apple signature of the macOS CLI and stop …](https://github.com/trycua/cua/commit/13e1da3f1bc1828486707a20ba76efd1d047d3d6) | cua-agents[bot] |
-| 2026-12-28 | [chore(main): release cua-spaces 0.46.21 (#10923)](https://github.com/trycua/cua/commit/ac06e3402892422fe36798ffbbc5ac1a823d0170) | cua-release-bot[bot] |
-| 2026-12-28 | [fix(cua-vmm): never erase config.toml when sizing the Linux runtime (…](https://github.com/trycua/cua/commit/e8b3b6f6c894c1860b8dccc3a54968f9c011a3f2) | cua-agents[bot] |
-| 2026-12-28 | [fix(cua-driver): allow full-display Dock backing in shared_display an…](https://github.com/trycua/cua/commit/4e9493efd62d5fdaa073f6a6548a748284ed114b) | cua-agents[bot] |
-| 2026-12-28 | [fix(cua-netgw): judge reverse DNS by the rules, follow the host's nam…](https://github.com/trycua/cua/commit/d35b56596d9d0320bb63ee40fef388bf8ff5662c) | cua-agents[bot] |
-| 2026-12-28 | [fix(cua-volume): keep versions in the store, audit events visible and…](https://github.com/trycua/cua/commit/b44772687115bdd9eccc94fa5eb24c56934d6e37) | cua-agents[bot] |
-| 2026-12-28 | [chore(main): release bench 0.4.55 (#10929)](https://github.com/trycua/cua/commit/d9e26615f7fb562e0205e326d22e73654ebdc677) | cua-release-bot[bot] |
-| 2026-12-28 | [fix(cua-keyvault): bound Windows peer checks and keep no items from a…](https://github.com/trycua/cua/commit/995d2803d930ed0d51c02caa91412874411c0237) | cua-agents[bot] |
-| 2026-12-28 | [fix(cua-teleport): bound bundles and uploads, and clean up staged ses…](https://github.com/trycua/cua/commit/518091ec2c45e8c48a0dad23ec66fe3e53d2d568) | cua-agents[bot] |
-| 2026-12-28 | [fix(daemon): scope env credentials, keep encoded paths and bound MCP …](https://github.com/trycua/cua/commit/7f9460ae85f4dcef3ddd26571105baed6193a807) | cua-agents[bot] |
+| 2026-12-29 | [chore(main): release cua-spaces 0.46.33 (#11205)](https://github.com/trycua/cua/commit/2981b4cb05e0a302c39bff8a902dacb0b5f23bc9) | cua-release-bot[bot] |
+| 2026-12-29 | [fix(cua-driver): keep skill hints on the local CLI for source builds …](https://github.com/trycua/cua/commit/ae153bcce57645c4ddf3d2f86f7942c69093e711) | Kiko0301 |
+| 2026-12-29 | [fix(cua-driver): use the shipped CLI name in release installer messag…](https://github.com/trycua/cua/commit/c435c92d29cd1473be58d3dafb858f287c469668) | Kiko0301 |
+| 2026-12-29 | [fix(cua): never lose or misreport machines in your own cloud (#11206)](https://github.com/trycua/cua/commit/c21c89b4543ba396c89c11c689eb16061d88eaa2) | cua-agents[bot] |
+| 2026-12-29 | [chore(main): release cua-sdk 0.36.12 (#11181)](https://github.com/trycua/cua/commit/25cacdd6732d2ec7f18447cb21aab2743cb22396) | cua-release-bot[bot] |
+| 2026-12-29 | [fix(agents,push): keep secrets out of run logs and refuse malformed p…](https://github.com/trycua/cua/commit/66eeb3d6b0d39530d1c5afef7e6b2f07941c5219) | cua-agents[bot] |
+| 2026-12-29 | [fix(cua-spaces-ext): bind push approvals to the listed files, import …](https://github.com/trycua/cua/commit/b9f1b5d0eabec608ebe1dc747ce1de0d6d6842e5) | cua-agents[bot] |
+| 2026-12-29 | [fix(scripts): fail closed in image, bench, license and CI tooling (#1…](https://github.com/trycua/cua/commit/ea394807004d33b15e7b1d00cd51c365a9a353f3) | cua-agents[bot] |
+| 2026-12-29 | [fix(cua-e2b, cua-sandbox, cua-sandbox-apps): keep env, metadata and i…](https://github.com/trycua/cua/commit/276d1acf72213d7a86293815251ac525c62c3c19) | cua-agents[bot] |
+| 2026-12-29 | [fix: harden the viewers and agent setup against bad peers and configs…](https://github.com/trycua/cua/commit/0ca335ebe7fb28c85fc9b6d1f72c74be404dc219) | cua-agents[bot] |
 
 [See all commits ↗](https://github.com/trycua/cua/commits)
 

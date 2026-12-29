@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 85.5k |
+| ⭐ **Stars** | 85.7k |
 | 🍴 **Forks** | 8.0k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/unslothai/unsloth/issues) |
 | 💻 **Languages** | Python 74% · TypeScript 23% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llms` `gemma` `unsloth` `llm` `deepseek` `text-to-speech` `tts` `qwen` `agent` `openai` `reinforcement-learning` `self-hosted` `ui` `image-generation` `stable-diffusion` `chatgpt` `ai` `python` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2023-11-29 |
-| 📦 **Latest release** | [v0.1.942-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.942-beta) — 2026-12-24 |
+| 📦 **Latest release** | [v0.1.943-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1404.0 MB |
+| 💾 **Size** | 1436.4 MB |
 | 🌐 **Website** | https://unsloth.ai |
 
 ## 📦 Recent releases
 
+### [v0.1.943-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta) — Unsloth Dynamic v3.5 + Reimagined Images + Audio + Video
+<sub>2026-12-28 · today</sub>
+
+> Images, Video and Audio are now one creative studio, with a new design and all your favorites in one place. Edit any picture in place, turn it into a video, or make podcasts, stories, songs and sound effects in the new Audio page. Unsloth is also faster on NVIDIA, AMD and Windows. There's lots more coming!
+> **Highlights**
+> - Introducing new [Unsloth Dynamic v3.5](https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs) Qwen4: the strongest GGUFs overall on Terminal Bench 4.1
+> - **1,000+ improvements and fixes** across reliability, UI, speed, training and installation
+> - **New [Audio](https://unsloth.ai/docs/desktop#transcribe-generate-audio) page** for speech, podcasts, stories, voices, music, sound effects and transcripts
+> - **New [Images + Video](https://unsloth.ai/docs/basics/diffusion-image) pages** with one gallery, one prompt bar, favorites and starter models that fit your computer
+> …
+
 ### [v0.1.942-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.942-beta) — Git in Chat + New Side Panel + Folders
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > You can now work in your own folders, then commit, push and browse your Git history without leaving the chat. A new side panel keeps your files, changes and side chats next to the conversation, and Activity brings everything about a chat together in one place. There's lots more coming!
 > https://github.com/user-attachments/assets/d40b20e3-50e7-42ea-ba3c-2f58d82fb4de
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.1.940-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta) — Compaction Improvements
-<sub>2026-12-21 · 7d ago</sub>
+<sub>2026-12-21 · 8d ago</sub>
 
 > You can now choose auto-compaction thresholds, and compaction has greately improved allowing graceful recovery across running tool calls, file edits and reasoning,. Also connect Claude Desktop and Claude CLI to your local model via Unsloth
 > **Highlights**
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.1.939-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.939-beta) — Meta Muse Glimmer 1.5
-<sub>2026-12-19 · 9d ago</sub>
+<sub>2026-12-19 · 10d ago</sub>
 
 > Run Meta's new **[Muse Glimmer 1.5](https://unsloth.ai/docs/models/muse-glimmer)** locally in Unsloth, a 30B vision model for coding and AI agents with a 1M+ token context window.
 > We also support Mistral 5's **NemoChonk Nano**, a 95B MoE model with just 6.7B active parameters.
@@ -79,31 +90,20 @@
 > - 250+ bug fixes training, UI, UX, reload, inference bug fixes
 > …
 
-### [v0.1.937-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.937-beta) — Connect Apps + Christmas Themes 🎄
-<sub>2026-12-18 · 10d ago</sub>
-
-> Connect 26 apps directly to Unsloth, including GitHub, Notion, Linear, Google Workspace and Telegram.
-> You can also @mention skills in chat and choose from 11 Christmas and Winter themes.
-> **Highlights**
-> - **100+ bug fixes** training, UI, UX, reload, inference bug fixes
-> - **Faster inference** 1.3x DeepSeek V4, Qwen4 prompt processing
-> - **Mistral NemoChonk** Preliminary support + GGUFs
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [Studio: a long tool run with large logs needs less memory for its not…](https://github.com/unslothai/unsloth/commit/a80044a2ee9df5dda3ad282e4c84a9361ae2cf54) | danielhanchen |
-| 2026-12-28 | [Studio: web search gives up on a silent engine after 20 s instead of …](https://github.com/unslothai/unsloth/commit/75dd1c88f1f370d22131642abde5b3f63437f446) | debojyoti-dev |
-| 2026-12-28 | [Studio on Windows: Qwen4 keeps 131,072 tokens of context on a 12 GB R…](https://github.com/unslothai/unsloth/commit/dc21d6b2d54dd0b041019932dfea69917d97114a) | danielhanchen |
-| 2026-12-28 | [Studio images: Recipe in the picture menu, pill menu rows and calmer …](https://github.com/unslothai/unsloth/commit/8285b3943540157ad2ae3d4592912c6460e637ad) | shimmyshimmer |
-| 2026-12-28 | [Studio: show turn navigation in assistant and character chats (#27743)](https://github.com/unslothai/unsloth/commit/4d2291f1ae41e1892eb27f454108358d80f752d3) | oobabooga |
-| 2026-12-28 | [NemoChonk writes answers with Transformers 5.18 again (#27744)](https://github.com/unslothai/unsloth/commit/76be5ea51aacec14a5beb844d30789199c3f1ebd) | danielhanchen |
-| 2026-12-28 | [Studio: Qwen4 on a free RTX 3090 keeps about 300 MiB more video memor…](https://github.com/unslothai/unsloth/commit/7d42c61f75729b0a6480412364c9fb575d08d3e2) | danielhanchen |
-| 2026-12-28 | [Studio: after a compaction, facts asked for in other words are found,…](https://github.com/unslothai/unsloth/commit/f15bd82cc3aa57aa66bafbb222bfbdf5f2c5faa9) | danielhanchen |
-| 2026-12-28 | [Frontend dependency test: run its cases in a copy, not in the real so…](https://github.com/unslothai/unsloth/commit/529cda04ab4469a1b7bce5b85ed8b6c5f516b688) | danielhanchen |
-| 2026-12-28 | [Studio: Qwen4's DFlash drafter goes beside the whole model only on ca…](https://github.com/unslothai/unsloth/commit/5b22ddbe68e6f1ecf4194ed0b44c7a1c2a7b9d93) | danielhanchen |
+| 2026-12-29 | [Studio: uploaded folders keep their structure, and assistants can hav…](https://github.com/unslothai/unsloth/commit/77f26bc6ec0cdec66f675f3b232cdafea7a9f421) | shimmyshimmer |
+| 2026-12-29 | [Studio GRPO: stop grading base-n answers by their base (#27435)](https://github.com/unslothai/unsloth/commit/6b37cb8bb3f95066677f7521b453be581a72f427) | satish9177 |
+| 2026-12-29 | [A100: 4-bit answers of 2 to 32 prompts are up to 2.3x faster with bit…](https://github.com/unslothai/unsloth/commit/7d87bb80918853a6b4b94ebde0d1ad8f0bfc487e) | danielhanchen |
+| 2026-12-29 | [Studio on Windows: the GPU keep-alive is off by default, because it c…](https://github.com/unslothai/unsloth/commit/7cbcdee11c2f7f015a80fbec0b79545151726923) | danielhanchen |
+| 2026-12-29 | [Studio GRPO: keep answer choices when the first prompt is empty (#27427)](https://github.com/unslothai/unsloth/commit/790a5ac595cd9a336f5083a5c031bbe4bd029913) | guosh996 |
+| 2026-12-29 | [Studio: files a chat created or deleted open from the side panel with…](https://github.com/unslothai/unsloth/commit/4ccda8c18e352737137cdbbb1fa94b80444f26de) | Lyxot |
+| 2026-12-29 | [Studio KTO honors explicit chosen and rejected columns when labels ar…](https://github.com/unslothai/unsloth/commit/effb5c2c215d0b799cf929e467ce762dfcba8e08) | wufei-png |
+| 2026-12-29 | [Studio: a model split over two graphics cards keeps rendering when a …](https://github.com/unslothai/unsloth/commit/cfbbf4a96bf441706581c4cae3912313aa5b1372) | danielhanchen |
+| 2026-12-29 | [Unsloth Studio: Qwen3-Coder and Mistral-Nemo/Small keep their own cha…](https://github.com/unslothai/unsloth/commit/b4744a1d736e6ef00fd4b671a12e42505f381f13) | LeoBorcherding |
+| 2026-12-29 | [CI: git downloads give up when the connection stalls (#27979)](https://github.com/unslothai/unsloth/commit/f0a1fffdf25430673b5979c9a7d4cf4a7fff18ae) | danielhanchen |
 
 [See all commits ↗](https://github.com/unslothai/unsloth/commits)
 

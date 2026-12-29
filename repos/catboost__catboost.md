@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 9.3k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [783](https://github.com/catboost/catboost/issues) |
+| 🐞 **Open issues + PRs** | [785](https://github.com/catboost/catboost/issues) |
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1702.1 MB |
+| 💾 **Size** | 1702.2 MB |
 | 🌐 **Website** | https://catboost.ai |
 
 ## 📦 Recent releases
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [Register PyOS_getsig and PyOS_setsig in library/python/symbols](https://github.com/catboost/catboost/commit/4353c9b5f957cda6ac540ebd8254dff9d87d3e18) | shadchin |
+| 2026-12-28 | [Intermediate changes](https://github.com/catboost/catboost/commit/47bc2706cbacad49fd5a4ad7e83a21bb017af6ea) | robot-piglet |
+| 2026-12-28 | [Ждать завершения процесса по pidfd в yatest на Linux](https://github.com/catboost/catboost/commit/59a6016703e75a2864f81793f1f60185d9816857) | oleksii |
+| 2026-12-28 | [Choose between dynamic and static linking using environment variables…](https://github.com/catboost/catboost/commit/d4cba59b815ca8f7083e0ffe3b25cda12315bf80) | andrey-khropov |
+| 2026-12-28 | [Fix and generalize bindings generation and linking options for static…](https://github.com/catboost/catboost/commit/9686b2e1d6a5a35be87320d4394e30ee4302eec9) | andrey-khropov |
 | 2026-12-28 | [Use Y_NO_UNIQUE_ADDRESS instead [[no_unique_address]] for Windows builds](https://github.com/catboost/catboost/commit/7077bc9bdbf4acd7ecd63e92445d1071edda261e) | yuri-pechatnov |
 | 2026-12-28 | [YTFLOW: Allow empty deleters to share storage in ref-counted wrappers](https://github.com/catboost/catboost/commit/9310a6e1652ab58ef3b8e2010644d1ed7b6a7b3d) | yuri-pechatnov |
 | 2026-12-28 | [Make CatBoost LDA projections deterministic for ranking and regression](https://github.com/catboost/catboost/commit/5ba3991ce6f08be1051f997a24990deff20c05b1) | tobo |
 | 2026-12-27 | [Document 'data_can_be_none' parameter.](https://github.com/catboost/catboost/commit/cc36e44a460d93822706207be228269092286392) | andrey-khropov |
 | 2026-12-26 | [Doxygenize](https://github.com/catboost/catboost/commit/546c4a72d443e7b9d2ab59f3ce80fd5e57c4d3ed) | andrey-khropov |
-| 2026-12-25 | [Выбор уровня сжатия LZ4 HC и повторное использование контекстов Zstd](https://github.com/catboost/catboost/commit/7cf1498695812c7baf2f6db3e5e45baef5c591ef) | iajwjw |
-| 2026-12-25 | [Do not use a default value handler in SetFlag / StoreTrue / StoreFalse](https://github.com/catboost/catboost/commit/7d03c023dc8aebfb7a95e6be769eabd9fa7b1cb9) | georgthegreat |
-| 2026-12-25 | [use a bit faster visit](https://github.com/catboost/catboost/commit/3b0d70d0f0241f581c28b0166758949d9d508e60) | ilnurkh |
-| 2026-12-25 | [Intermediate changes](https://github.com/catboost/catboost/commit/7bb706857c24ca0e7bf7be642ae0e676e5180961) | robot-piglet |
-| 2026-12-25 | [ability to visit elements without double type checks](https://github.com/catboost/catboost/commit/f2895050e6c7541fe64451575d546908ec162462) | ilnurkh |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

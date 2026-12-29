@@ -20,79 +20,72 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 105.8k |
+| ⭐ **Stars** | 105.9k |
 | 🍴 **Forks** | 10.4k |
 | 🐞 **Open issues + PRs** | [39](https://github.com/fastapi/fastapi/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `json` `openapi` `api` `framework` `async` `pydantic` `json-schema` `fastapi` `rest` `web` `sse` `streaming` `websockets` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2018-12-08 |
-| 📦 **Latest release** | [0.169.1](https://github.com/fastapi/fastapi/releases/tag/0.169.1) — 2026-12-27 |
+| 📦 **Latest release** | [0.170.2](https://github.com/fastapi/fastapi/releases/tag/0.170.2) — 2026-12-29 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 59.6 MB |
+| 💾 **Size** | 60.1 MB |
 | 🌐 **Website** | https://fastapi.tiangolo.com/ |
 
 ## 📦 Recent releases
 
+### [0.170.2](https://github.com/fastapi/fastapi/releases/tag/0.170.2)
+<sub>2026-12-29 · today</sub>
+
+> > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
+> **Fixes**
+> * 🐛 Fix bare `collections.abc` return annotations for streaming endpoints. PR [#17058](https://github.com/fastapi/fastapi/pull/17058) by [@tiangolo](https://github.com/tiangolo).
+
+### [0.170.1](https://github.com/fastapi/fastapi/releases/tag/0.170.1)
+<sub>2026-12-28 · today</sub>
+
+> > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
+> **Fixes**
+> * 🐛 Fix `Content-Length` for `205 Reset Content` responses. PR [#17054](https://github.com/fastapi/fastapi/pull/17054) by [@tiangolo](https://github.com/tiangolo).
+
+### [0.170.0](https://github.com/fastapi/fastapi/releases/tag/0.170.0)
+<sub>2026-12-28 · today</sub>
+
+> > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
+> **Features**
+> * ✨ Add automatic `HEAD` support for `GET` routes. PR [#17052](https://github.com/fastapi/fastapi/pull/17052) by [@tiangolo](https://github.com/tiangolo).
+> **Internal**
+> * 🔒 Generate attestations for PyPI releases. PR [#17051](https://github.com/fastapi/fastapi/pull/17051) by [@tiangolo](https://github.com/tiangolo).
+
 ### [0.169.1](https://github.com/fastapi/fastapi/releases/tag/0.169.1)
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Fixes**
 > * 🐛 Validate individual request parameters using Pydantic's string mode. PR [#17043](https://github.com/fastapi/fastapi/pull/17043) by [@tiangolo](https://github.com/tiangolo).
 
 ### [0.169.0](https://github.com/fastapi/fastapi/releases/tag/0.169.0)
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-27 · 2d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Features**
 > * ✨ Add MCP support with `app.mcp()` and FastMCP. PR [#17036](https://github.com/fastapi/fastapi/pull/17036) by [@tiangolo](https://github.com/tiangolo).
 
-### [0.168.5](https://github.com/fastapi/fastapi/releases/tag/0.168.5)
-<sub>2026-12-25 · 2d ago</sub>
-
-> > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
-> This release includes significant **performance improvements** for applications with many routes. ⚡
-> In our local benchmarks with 600 routes, FastAPI handled warm requests **2x to 9x faster** than version 0.168.4, depending on how the routers were organized.
-> And in some cases, the first request after creating the app was up to **100x faster**. 🚀
-> These benchmarks use minimal path operation functions. The improvement in your application will depend on how much time it spends routing requests compared to running your own code, accessing databases, etc.
-> You don't need to change anything in your code to benefit from these improvements.
-> …
-
-### [0.168.4](https://github.com/fastapi/fastapi/releases/tag/0.168.4)
-<sub>2026-12-21 · 6d ago</sub>
-
-> > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
-> **Fixes**
-> * 🐛 Exclude route caches from `repr()` and equality for included routers. PR [#16990](https://github.com/fastapi/fastapi/pull/16990) by [@tiangolo](https://github.com/tiangolo).
-> **Internal**
-> * ✅ Fix telemetry tests with OpenTelemetry 1.46. PR [#16991](https://github.com/fastapi/fastapi/pull/16991) by [@tiangolo](https://github.com/tiangolo).
-> * 🔨 Get rid of `pull_request_target` trigger in GH workflows. PR [#16895](https://github.com/fastapi/fastapi/pull/16895) by [@YuriiMotov](https://github.com/YuriiMotov).
-
-### [0.168.3](https://github.com/fastapi/fastapi/releases/tag/0.168.3)
-<sub>2026-12-17 · 10d ago</sub>
-
-> > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
-> **Fixes**
-> * 🐛 Fix `Depends(max_concurrency=...)` with postponed annotations. PR [#16974](https://github.com/fastapi/fastapi/pull/16974) by [@tiangolo](https://github.com/tiangolo).
-> **Internal**
-> * 🔧 Remove MicroAuth from FastAPI sponsors. PR [#16973](https://github.com/fastapi/fastapi/pull/16973) by [@tiangolo](https://github.com/tiangolo).
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [🔖 Release version 0.169.1 (#17044)](https://github.com/fastapi/fastapi/commit/daed8bb9bb6b89cfff877aa7014fe82d6352add1) | pr-submit[bot] |
-| 2026-12-27 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/8a9b36d23329f5996e2a6022bad7c2cebfae1ba8) | latest-changes[bot] |
-| 2026-12-27 | [🐛 Validate individual request parameters using Pydantic's string mode…](https://github.com/fastapi/fastapi/commit/23a267adf70cb81d31e1002636b0b8ae149faea7) | tiangolo |
-| 2026-12-27 | [🔖 Release version 0.169.0 (#17037)](https://github.com/fastapi/fastapi/commit/0ec2409769f0e71e6e25d930ef9bd58bce56dd5c) | pr-submit[bot] |
-| 2026-12-27 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/2dfcfbb7f6dde3768ee7c1a541e03ab7d072ee0d) | latest-changes[bot] |
-| 2026-12-27 | [✨ Add MCP support with `app.mcp()` and FastMCP (#17036)](https://github.com/fastapi/fastapi/commit/c17677c7fc1313d45349d60ac2bb9c6b269d0186) | tiangolo |
-| 2026-12-25 | [🔖 Release version 0.168.5 (#17022)](https://github.com/fastapi/fastapi/commit/a2041abbd9a840b67d3e0567852ac548303bbdde) | pr-submit[bot] |
-| 2026-12-25 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/242dc302c21cd1ac2577008ef1c9bd7b301eae7d) | latest-changes[bot] |
-| 2026-12-25 | [📝 Add `rel="sponsored"` to paid links in the docs (#17020)](https://github.com/fastapi/fastapi/commit/aed033b1367da970c60194cf6eb90367c76378fa) | tiangolo |
-| 2026-12-25 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/f787b365ff1d86d3112d6acb124e46b2e1ba9997) | latest-changes[bot] |
+| 2026-12-29 | [🔖 Release version 0.170.2 (#17059)](https://github.com/fastapi/fastapi/commit/86ea601667aad411a5a55214bcd709d0b93fa099) | pr-submit[bot] |
+| 2026-12-29 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/eb8e87acd1e0e1024df28e8bad901048960088ff) | latest-changes[bot] |
+| 2026-12-29 | [🐛 Fix bare `collections.abc` return annotations for streaming endpoin…](https://github.com/fastapi/fastapi/commit/80d259ce2917b4ec185d5c79476f09afb68c4108) | tiangolo |
+| 2026-12-28 | [🔖 Release version 0.170.1 (#17056)](https://github.com/fastapi/fastapi/commit/3c09ba28f63082a0ff1ab44ad699596d7f4d3673) | pr-submit[bot] |
+| 2026-12-28 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/8d5c5daa6c5371bbbe748c9f034f61f5dc895765) | latest-changes[bot] |
+| 2026-12-28 | [🐛 Fix `Content-Length` for `205 Reset Content` responses (#17054)](https://github.com/fastapi/fastapi/commit/3014d4eabe5c4927b4947cf8ef062501ca5e14d0) | tiangolo |
+| 2026-12-28 | [🔖 Release version 0.170.0 (#17053)](https://github.com/fastapi/fastapi/commit/044cfc3faf3971801c58307293f4481c146ac3de) | pr-submit[bot] |
+| 2026-12-28 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/13e1aa5e109c31341f0d2652f28c590c22ee49cb) | latest-changes[bot] |
+| 2026-12-28 | [✨ Add automatic `HEAD` support for `GET` routes (#17052)](https://github.com/fastapi/fastapi/commit/9a98a5ffecb26bc9c83b4bf83d6d2a49ab4f1d81) | tiangolo |
+| 2026-12-28 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/5c97a0b147fbb15e502a0d4497371dc531a5b2b0) | latest-changes[bot] |
 
 [See all commits ↗](https://github.com/fastapi/fastapi/commits)
 

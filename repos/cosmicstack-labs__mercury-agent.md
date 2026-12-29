@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 68% · Kotlin 11% · Swift 10% · Rust 4% · MDX 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-assistant` `llm` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-04-20 |
 | 📦 **Latest release** | [v1.5.7](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.7) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 105.7 MB |
+| 💾 **Size** | 109.6 MB |
 | 🌐 **Website** | https://mercuryagent.sh/ |
 
 ## 📦 Recent releases
 
 ### [v1.5.7](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.7) — Mercury v1.5.7
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > **☿ Mercury Agent v1.5.7**
 > Undo any task in one step, Auto mode that stops interrupting, memory that recalls by meaning, and Windows that works like macOS.
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [Merge pull request #401 from cosmicstack-labs/fix/release-bar](https://github.com/cosmicstack-labs/mercury-agent/commit/6f6d1dbb819248b6e661287421bf1aa6ae4cb487) | hotheadhacker |
+| 2026-12-29 | [site: the top bar is for the latest release; the arena stays in the h…](https://github.com/cosmicstack-labs/mercury-agent/commit/1a313e3f1fe5d9079d442ef1b53a4db33c87d8f6) | hotheadhacker |
+| 2026-12-29 | [Merge pull request #400 from cosmicstack-labs/feat/arena-vote](https://github.com/cosmicstack-labs/mercury-agent/commit/cadaea34b22f2628f20f0a20f64cef725ac8a286) | hotheadhacker |
+| 2026-12-29 | [fix: 'OpenAI Compatible' in mercury doctor; fallback docs match the c…](https://github.com/cosmicstack-labs/mercury-agent/commit/f672ca93aa87a9571e0a9642b8ac219ebfb63e00) | hotheadhacker |
+| 2026-12-29 | [site: temporary Harness Arena campaign (README, announcement bar, hom…](https://github.com/cosmicstack-labs/mercury-agent/commit/200bf9af4549b9dc85a3b00644a5d96674f10bde) | hotheadhacker |
+| 2026-12-29 | [blog: MCP servers, Ollama, supported models, Mercury Weekly #6; 1.5.7…](https://github.com/cosmicstack-labs/mercury-agent/commit/88ffd585c0cc69390d320a7ec64832dfa3f98dd5) | tashiriskhan |
+| 2026-12-29 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/863e7238c7b972fd3c5441faf4fc1c2c0951966b) | mercuryagent |
+| 2026-12-28 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/80e0a677bb2dacb77ef6db41ecb7554a2c0dc10e) | mercuryagent |
 | 2026-12-28 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/f063e39d634f93123dd7b862fd417043df93c84f) | mercuryagent |
 | 2026-12-27 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/63d4b6bc8f9d479717e3b668844dcc5e6098d268) | mercuryagent |
-| 2026-12-27 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/8dcc9b6e824f75df9082a9cbd48cfb425d332950) | mercuryagent |
-| 2026-12-27 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/46e23fed0ca8b1557b8ded626180f2aa19e15de4) | mercuryagent |
-| 2026-12-26 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/2dac6239a55558c91c55adbf75cb7823d9ed0f32) | mercuryagent |
-| 2026-12-26 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/bb7015bc36ef8d02ecd40203cc8a3d75b6ee097f) | mercuryagent |
-| 2026-12-26 | [Merge pull request #397 from cosmicstack-labs/fix/env-read-and-docs](https://github.com/cosmicstack-labs/mercury-agent/commit/3bfdf451802741290b5dd9398d2de82241d19fa9) | hotheadhacker |
-| 2026-12-26 | [docs: match the docs to the code; publish](https://github.com/cosmicstack-labs/mercury-agent/commit/673bd8b8974faa3347715a53e4ab96f890aa9bd5) | hotheadhacker |
-| 2026-12-26 | [fix(security): reading ~/.mercury/.env asks the owner every time](https://github.com/cosmicstack-labs/mercury-agent/commit/2d4c8ad10496f4cd4e2785f57702dc8f512c5bd4) | hotheadhacker |
-| 2026-12-26 | [Merge pull request #396 from cosmicstack-labs/blog/2026-12-25-series](https://github.com/cosmicstack-labs/mercury-agent/commit/0f161511d864260650222e23d803af2e7df66a33) | hotheadhacker |
 
 [See all commits ↗](https://github.com/cosmicstack-labs/mercury-agent/commits)
 

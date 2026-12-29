@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 594 |
 | 🍴 **Forks** | 82 |
-| 🐞 **Open issues + PRs** | [27](https://github.com/pizza-bot-app/pizza-bot/issues) |
+| 🐞 **Open issues + PRs** | [25](https://github.com/pizza-bot-app/pizza-bot/issues) |
 | 💻 **Languages** | TypeScript 93% · JavaScript 3% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agentic-ai` `ai-agents` `amazon-bedrock` `deepagents` `electron` `human-in-the-loop` `langgraph` `local-first` `mcp` `typescript` `langchain` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-06-26 |
 | 📦 **Latest release** | [v2.0.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v2.0.0) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 24.4 MB |
+| 💾 **Size** | 26.8 MB |
 | 🌐 **Website** | https://github.com/pizza-bot-app/pizza-bot/releases |
 
 ## 📦 Recent releases
 
 ### [v2.0.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v2.0.0) — Pizza Bot OSS 2.0.0
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > **Upgrading from 1.x?** Read [Upgrading from 1.x](https://github.com/pizza-bot-app/pizza-bot#upgrading-from-1x) first. Automations were off by default in 1.x. Unless you had turned them on, any schedule or webhook that is still enabled starts firing after the upgrade. To keep one paused, disable it under **Routines**. Upgrade the backend and every client together.
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.5.0) — Pizza Bot OSS 1.5.0
-<sub>2026-12-13 · 15d ago</sub>
+<sub>2026-12-13 · 16d ago</sub>
 
 > **Highlights**
 > - **Four new model providers.** You can use [TrustedRouter](https://trustedrouter.com), [LLMTR](https://llmtr.com), Morse, and Atlara as model providers. TrustedRouter lists its privacy presets, like `trustedrouter/zdr`, as models, and **Advanced request JSON** can set a privacy floor such as `{"min_privacy": 2}`. Thanks to @jperla, @knowhycodata, @danruif, and @sachinkrgarg for their first contributions! (#261, #274, #285, #298)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-27 | [Merge pull request #423 from pizza-bot-app/chore/retire-next-branch](https://github.com/pizza-bot-app/pizza-bot/commit/c7dda5634055a4962d541f641c7b65557106620d) | JoeDo-aws |
-| 2026-12-27 | [chore: retire the next branch](https://github.com/pizza-bot-app/pizza-bot/commit/4b1ac4db5278ee8955fa9fbee3b254738918af72) | JoeDo |
-| 2026-12-27 | [Merge pull request #412 from FiendSaws/feat/add-bf16-provider](https://github.com/pizza-bot-app/pizza-bot/commit/da3fe0d7d696265bb8bc7fdf856de23a9a4c80ac) | JoeDo |
-| 2026-12-27 | [Merge branch 'main' into feat/add-bf16-provider](https://github.com/pizza-bot-app/pizza-bot/commit/8223abe89ef7e8c0ce3158edf20944e9bdd860e0) | JoeDo |
-| 2026-12-27 | [Merge pull request #420 from sunsiyuan/add-haryai](https://github.com/pizza-bot-app/pizza-bot/commit/5880be39abe4689611e01cb396a2574a2ec57788) | JoeDo |
-| 2026-12-27 | [Merge branch 'main' into add-haryai](https://github.com/pizza-bot-app/pizza-bot/commit/759485537fdd4805d1c218c0a4e782051bfffce8) | JoeDo |
-| 2026-12-27 | [Merge pull request #419 from sn3hhaa/feat/add-gmicloud-provider](https://github.com/pizza-bot-app/pizza-bot/commit/4e53a9db8ef021285fbfccb8b00a0415ced1ddfe) | JoeDo |
-| 2026-12-27 | [Merge branch 'main' into feat/add-gmicloud-provider](https://github.com/pizza-bot-app/pizza-bot/commit/e3b75a3daa528201762e530e9b115f346f07d2de) | JoeDo |
-| 2026-12-27 | [Merge pull request #422 from pizza-bot-app/release/v2.0.0](https://github.com/pizza-bot-app/pizza-bot/commit/307c4c8d35466141dd7a846acd1d52e1ce2ec7f8) | JoeDo-aws |
-| 2026-12-27 | [fix(web): stack the status bar popovers and keep them on screen](https://github.com/pizza-bot-app/pizza-bot/commit/3413ea1949869c4c47f919187996abf733f3a87f) | JoeDo |
+| 2026-12-29 | [Merge pull request #425 from sergiobuilds/oss/issue-424-4456537d3ad3](https://github.com/pizza-bot-app/pizza-bot/commit/e357a21adf20fc0df46d106a53014f4d1a288c29) | JoeDo |
+| 2026-12-29 | [fix(skills): remove a new skill's folder when writing it fails](https://github.com/pizza-bot-app/pizza-bot/commit/7a486cd1c3e208d056f61206431cf4c8600bd962) | JoeDo |
+| 2026-12-29 | [fix(skills): keep existing files when overriding a built-in or plugin…](https://github.com/pizza-bot-app/pizza-bot/commit/e8456cd986cf048496aa82997ce0c0997405fe7e) | JoeDo |
+| 2026-12-29 | [Refuse skill creation when the destination already exists](https://github.com/pizza-bot-app/pizza-bot/commit/cdb1d265fc5861c2382b0a27eb6f7a66f9837f41) | sergiobuilds |
+| 2026-12-28 | [Merge pull request #427 from pizza-bot-app/feat/graph-foreach-join-pa…](https://github.com/pizza-bot-app/pizza-bot/commit/fb62c96333350a0ed756ccb80a6cf9422b238449) | JoeDo |
+| 2026-12-28 | [fix(graphs): keep generated string arguments as text](https://github.com/pizza-bot-app/pizza-bot/commit/a072f5142d94c3e6a809f4f2a328330875deeda3) | JoeDo |
+| 2026-12-28 | [docs(graphs): note human gate and loop-head merge limits](https://github.com/pizza-bot-app/pizza-bot/commit/1c20c2ffcad14c77096bbc1c7ff201fb5c80456a) | JoeDo |
+| 2026-12-28 | [fix(graphs): read picked items in generated checklists](https://github.com/pizza-bot-app/pizza-bot/commit/a93de49a2d28f9b73acb7bc854e0badf4060a752) | JoeDo |
+| 2026-12-28 | [docs(graphs): cover foreach, partition, join, and running graphs](https://github.com/pizza-bot-app/pizza-bot/commit/7941a0e52682e26a3e944039b4846c76405a9f84) | JoeDo |
+| 2026-12-28 | [fix(graphs): drop empty live abort chunks and scope multi-entry loop …](https://github.com/pizza-bot-app/pizza-bot/commit/1da391dcee1d03a98ffc654e86794825af700f87) | JoeDo |
 
 [See all commits ↗](https://github.com/pizza-bot-app/pizza-bot/commits)
 

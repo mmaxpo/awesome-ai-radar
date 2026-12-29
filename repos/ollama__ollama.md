@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 191.7k |
+| ⭐ **Stars** | 191.8k |
 | 🍴 **Forks** | 20.0k |
 | 🐞 **Open issues + PRs** | [5.4k](https://github.com/ollama/ollama/issues) |
 | 💻 **Languages** | Go 80% · C 14% · TypeScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `llm` `llms` `go` `golang` `ollama` `mistral` `gemma` `deepseek` `qwen` `gpt-oss` `glm` `minimax` `muse` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 104.7 MB |
+| 💾 **Size** | 105.5 MB |
 | 🌐 **Website** | https://ollama.com |
 
 ## 📦 Recent releases
 
 ### [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26)
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > **What's Changed**
 > * More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25)
-<sub>2026-12-19 · 9d ago</sub>
+<sub>2026-12-19 · 10d ago</sub>
 
 > **What's Changed**
 > * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24)
-<sub>2026-12-17 · 10d ago</sub>
+<sub>2026-12-17 · 11d ago</sub>
 
 > **MolmoWeb2**
 > Ai2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23)
-<sub>2026-12-14 · 13d ago</sub>
+<sub>2026-12-14 · 14d ago</sub>
 
 > **Nemotron 3.5 Decision 8B**
 > NVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22)
-<sub>2026-12-05 · 22d ago</sub>
+<sub>2026-12-05 · 23d ago</sub>
 
 > **Conversation paging**
 > Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [cmd: use larger icons for auto and full in ollama run -x (#20996)](https://github.com/ollama/ollama/commit/6f1fe30200629b1fe58bd3307e698ba2cfef65da) | jmorganca |
-| 2026-12-28 | [server: leave query strings out of the request log](https://github.com/ollama/ollama/commit/74753581f433fb1f1c053398e3d629dfeb080d67) | jmorganca |
-| 2026-12-28 | [logutil: write the home folder as ~](https://github.com/ollama/ollama/commit/a236233d8444c3875ff389489d723d1f389261d5) | jmorganca |
-| 2026-12-28 | [server, transfer: name only the host in request errors](https://github.com/ollama/ollama/commit/ad856b46a149e0ebd89c639cf98ff92340380142) | jmorganca |
-| 2026-12-28 | [envconfig: keep proxy credentials out of the log](https://github.com/ollama/ollama/commit/f3037f3534b052cffd7e36672532ccac7276ff37) | jmorganca |
-| 2026-12-28 | [agent/tools: keep shell output after bytes that are not UTF-8](https://github.com/ollama/ollama/commit/305e678138e5ecdddc1fc0fdfdd6d55256847c05) | jmorganca |
-| 2026-12-28 | [agent/tools: keep UTF-8 characters intact in live shell output](https://github.com/ollama/ollama/commit/8d9063e711aba6c3c61e36ece9611f9aebc95f4b) | asa3311 |
-| 2026-12-27 | [cmd: show the mode, model and context use together in ollama run -x](https://github.com/ollama/ollama/commit/f8dcd58bbef027f35af96677eda20d4620dab3b1) | jmorganca |
-| 2026-12-27 | [cmd: make answers in ollama run -x less crowded](https://github.com/ollama/ollama/commit/e8f8d93bb1e4e98ba31d2a5518b6f7824159cd5a) | jmorganca |
-| 2026-12-27 | [cmd: keep the last menu row on screen in ollama run -x](https://github.com/ollama/ollama/commit/9e9478fc399eb551e4d9c44d4759d87d750054af) | jmorganca |
+| 2026-12-29 | [cmd: load the model when ollama run -x starts](https://github.com/ollama/ollama/commit/7da54c38045dcf2113f5f97f639d78d302b15311) | jmorganca |
+| 2026-12-29 | [cmd: simplify the prompt and stream long replies in ollama run -x](https://github.com/ollama/ollama/commit/41f3e45486ef4e02e1f12e36079cdcbae86fb1d0) | jmorganca |
+| 2026-12-29 | [cmd: draw ollama run -x with our own renderer](https://github.com/ollama/ollama/commit/0c8390f76dcf225d663db1e3038de5f45fd29ebb) | jmorganca |
+| 2026-12-29 | [mlxrunner: remove the five-second deadline from the checkpoint compac…](https://github.com/ollama/ollama/commit/462b3bb19cf154970de2e3e25b609f033ed2cdee) | jmorganca |
+| 2026-12-29 | [gemma4: constrain tool calls with a grammar](https://github.com/ollama/ollama/commit/9866e30ad541368fd4bd264ce508aa2bdc87e052) | jmorganca |
+| 2026-12-29 | [gemma4: keep tags shown in Markdown code as text](https://github.com/ollama/ollama/commit/55821012c10472266ae06a9620974e2bd103919d) | jmorganca |
+| 2026-12-29 | [gemma4: repair more mistakes in tool calls](https://github.com/ollama/ollama/commit/aa3acad6a111384db0e1e3209a34cc46bceb9f3b) | jmorganca |
+| 2026-12-29 | [gemma4: allow any argument name or string in tool calls](https://github.com/ollama/ollama/commit/e0edb2ee5c32d70088274142fa73ccbf712f7833) | jmorganca |
+| 2026-12-29 | [llm, mlxrunner: accept a grammar for the whole reply](https://github.com/ollama/ollama/commit/51bee7d9bcf4f933429351c5ddad6350b8a9b99f) | jmorganca |
+| 2026-12-29 | [mlxrunner: update xgrammar to 0.2.9](https://github.com/ollama/ollama/commit/b71586342a7a25ad6c9b7d4d542e7c560b196b0c) | jmorganca |
 
 [See all commits ↗](https://github.com/ollama/ollama/commits)
 

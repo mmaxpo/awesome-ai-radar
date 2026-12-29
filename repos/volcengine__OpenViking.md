@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 45% · TypeScript 22% · JavaScript 19% · Rust 8% · CSS 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` `magpie-plugin` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-01-05 |
 | 📦 **Latest release** | [openviking-superagent@0.6.0](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.6.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 490.5 MB |
+| 💾 **Size** | 490.7 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
 ### [openviking-superagent@0.6.0](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.6.0) — OpenViking SuperAgent 0.6.0
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):
@@ -47,7 +47,7 @@
 > …
 
 ### [openviking-superagent-windows@0.6.0-windows-preview-b8340cc3dbd1](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.6.0-windows-preview-b8340cc3dbd1) — OpenViking SuperAgent Windows preview 0.6.0-windows-preview-b8340cc3dbd1 _(pre-release)_
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > Windows x64 preview of OpenViking SuperAgent, built for `openviking-superagent@0.6.0` from b8340cc3dbd13414f71f79cd7104233f03887222.
 > Install the current Windows preview:
@@ -58,12 +58,12 @@
 > …
 
 ### [cli@0.5.8](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.8)
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > _No notes._
 
 ### [v0.6.0](https://github.com/volcengine/OpenViking/releases/tag/v0.6.0)
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > **中文**
 > v0.6.0 将 OpenViking SuperAgent 合入主仓库，新增 `viking://buckets` 命名空间并把会话图片持久化到记忆，Compile 统一为一条先规划、再校验的流水线，同时减少检索、存储与 PostgreSQL 链路的冗余 I/O，并移除一批旧接口。
@@ -74,7 +74,7 @@
 > …
 
 ### [python-sdk@0.1.26](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.26)
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > _No notes._
 
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [fix(superagent): support legacy OV timer writes with opt-in timestamp…](https://github.com/volcengine/OpenViking/commit/fc456f29bea9ac9fa9edade85d97f51561dc093a) | nocvalight |
-| 2026-12-28 | [refactor(vectordb): 删除已废弃的数据面 update/update_data 写入链路 (#10064)](https://github.com/volcengine/OpenViking/commit/9e40e7418bb077893f6d54f87decc5f4f8f24341) | qin-ptr |
-| 2026-12-28 | [Revert "feat(metadata): 扩展向量索引 description 隔离维护内部与外部元信息 (#9794)" (#10…](https://github.com/volcengine/OpenViking/commit/9921abd5eb7025e5126b59600db0fd9facd90b4f) | qin-ctx |
-| 2026-12-28 | [fix(content): ov write的 create mode 在写锁内刷新 stat，拒绝重复创建 (#10058)](https://github.com/volcengine/OpenViking/commit/2d829d54ca710c69b8a6d6aa52747e9278ae0263) | hezhang-1216 |
-| 2026-12-28 | [feat(metadata): 扩展向量索引 description 隔离维护内部与外部元信息 (#9794)](https://github.com/volcengine/OpenViking/commit/6422f7849135968d1ba4ff36d920b857fbaae683) | qin-ctx |
-| 2026-12-28 | [fix(zcode): keep user prompts before trailing system messages (#10022)](https://github.com/volcengine/OpenViking/commit/1c690b3fa6375e133109474f51b87af4e695eb48) | Kiko0301 |
-| 2026-12-28 | [refactor(bot): 删除未接入主线的 openviking_mount 挂载与 FUSE 演示代码 (#10044)](https://github.com/volcengine/OpenViking/commit/bbd0f73e6d0c3cc398d3e5e64f3ab8037203c3c3) | qin-ptr |
-| 2026-12-28 | [fix(studio): keep usage details aligned as metric cards resize (#9509)](https://github.com/volcengine/OpenViking/commit/f5b5c9d0babe9184746e6e8bafc4cfe2ae81de12) | hoobnn |
-| 2026-12-28 | [fix(windows): 统一修复编码、CRLF、文件句柄与 DirectBackend 兼容问题 (#10045)](https://github.com/volcengine/OpenViking/commit/0e1833b9a9bf878c2da87b6b7c875b2622d8d955) | qin-ptr |
-| 2026-12-28 | [fix(snapshot): match history for shortened UTF-8 filenames (#9990)](https://github.com/volcengine/OpenViking/commit/2294a9b7947b047759f811d0db8fbc4a7bd17b9b) | Quan-030 |
+| 2026-12-29 | [feat(live-context): support  backup/restore; support meta store (#9869)](https://github.com/volcengine/OpenViking/commit/68e4d34d56c60d231f8ef969c56ff1a8a9dfaeff) | vikinglbx |
+| 2026-12-29 | [perf(console): index Router batches and page chat timelines in live a…](https://github.com/volcengine/OpenViking/commit/4bbc24fc40630f364affab3204e81b8cd3596483) | PapriKey |
+| 2026-12-29 | [perf(router): bound task hint lookup and reuse task tokenization (#10…](https://github.com/volcengine/OpenViking/commit/47e1db5818417833d4b2eeac70c02d30f49bcc9b) | PapriKey |
+| 2026-12-29 | [perf(router): index quoted messages and pending listen rows (#10108)](https://github.com/volcengine/OpenViking/commit/36fbc88d5dc3766488ac05568ba30315c298e3a2) | PapriKey |
+| 2026-12-29 | [perf(ov): seek retired session heads during idle checkpoints (#10107)](https://github.com/volcengine/OpenViking/commit/4b3d67f88d510bc6eb530c7652b19e72784cfb4d) | PapriKey |
+| 2026-12-29 | [fix(gateway)!: require the management key to change upstreams and pro…](https://github.com/volcengine/OpenViking/commit/6522a237cfcd6a54d9fcd044a3f16913412cbd08) | t0saki |
+| 2026-12-29 | [chore: update parse network (#10138)](https://github.com/volcengine/OpenViking/commit/1e1957523223ba562f36f253ea47a82bba8e6f2a) | qin-ptr |
+| 2026-12-29 | [refactor(compile): store task and run error codes in result.code (#10…](https://github.com/volcengine/OpenViking/commit/0007e1e433be72895d3e8b5c88fbe81833385eb8) | fujiajie666 |
+| 2026-12-29 | [fix(plugins): set the auto-commit policy before a session's first wri…](https://github.com/volcengine/OpenViking/commit/582f01a4599434c29eee1ad1a9ee1d1831d5cdbe) | t0saki |
+| 2026-12-29 | [perf(storage): prune redundant roots for scoped resource reads (#10105)](https://github.com/volcengine/OpenViking/commit/2b887e7b8b8e682b35fe4498aa3936bf780d8d8d) | zhanglistar |
 
 [See all commits ↗](https://github.com/volcengine/OpenViking/commits)
 

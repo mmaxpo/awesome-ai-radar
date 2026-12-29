@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 24.1k |
-| 🍴 **Forks** | 2.0k |
-| 🐞 **Open issues + PRs** | [132](https://github.com/img2threejs/img2threejs/issues) |
-| 💻 **Languages** | Python 96% · JavaScript 4% |
+| ⭐ **Stars** | 24.2k |
+| 🍴 **Forks** | 2.1k |
+| 🐞 **Open issues + PRs** | [140](https://github.com/img2threejs/img2threejs/issues) |
+| 💻 **Languages** | Python 89% · JavaScript 11% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `3d` `ai-agents` `claude-code` `computer-graphics` `generative` `image-to-3d` `procedural-generation` `threejs` `typescript` `webgl` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-07-15 |
-| 📦 **Latest release** | [v2.5.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.1) — 2026-12-28 |
+| 📦 **Latest release** | [v2.6.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.6.1) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 47.5 MB |
+| 💾 **Size** | 48.4 MB |
 | 🌐 **Website** | https://img2threejs.io |
 
 ## 📦 Recent releases
 
+### [v2.6.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.6.1)
+<sub>2026-12-29 · today</sub>
+
+> **Highlights**
+> - **Wind effects.** The weapon VFX library can now make flying wind blades, a tornado and a sweeping gust, carrying petals or leaves, dust and stones. It has 13 effects and 7 ready-made ultimates. See the [wind guide](https://github.com/img2threejs/img2threejs/blob/v2.6.1/docs/vfx/wind.md).
+> - **Gale Dance.** A new ultimate on a simple folding fan: three cuts, a tornado, a short pause, then a gust across the arena. It is in the weapon demo next to the six hammer presets. See the [library guide](https://github.com/img2threejs/img2threejs/blob/v2.6.1/docs/weapon-vfx.md).
+> - **The demo says when it is ready.** It prepares its effects in the background and shows "Effects ready", so the first run does not have to build them.
+> - **For custom effects.** A module can ask for the particles and debris that are still free with `budgeted: true`, and a preset can mark weapon trails as `optional`. Modules and presets made for 2.6.0 keep working, unless they already use these two field names.
+> **Known limits**
+> …
+
+### [v2.6.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.6.0)
+<sub>2026-12-29 · today</sub>
+
+> **Highlights**
+> - **Weapon VFX library.** Twelve independent effects, including branching lightning, fire, smoke, destruction, spirits, weapon trails and sound, plus six ready-made presets. They share one set of mobile-to-cinematic budgets and replay exactly from any point. See the [guide](https://github.com/img2threejs/img2threejs/blob/v2.6.0/docs/weapon-vfx.md).
+> - **VFX director.** An offline loop your agent can follow: it briefs the weapon's sockets, checks the planned effects, and asks for desktop and mobile captures before it keeps a revision. See [how it works](https://github.com/img2threejs/img2threejs/blob/v2.6.0/docs/vfx-director.md).
+> - **Warhammer prompt.** Attach a reference image and [copy the prompt from the README](https://github.com/img2threejs/img2threejs/blob/v2.6.0/README.md#create-a-weapon-with-an-epic-ultimate).
+> - **Three.js 0.188.0.** The runtime and its examples are now tested and drawn with this version. The character route stays on 0.186.1.
+> **Known limits**
+> …
+
 ### [v2.5.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.1)
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > **Highlights**
 > - **Optional action runtime.** One action clock drives a ring that follows a socket and a sound the user explicitly enables. A projected-size triangle budget swaps a static mesh for lighter geometry your application supplies, then restores the original up close. See the [guide and example](https://github.com/img2threejs/img2threejs/blob/v2.5.1/docs/action-runtime.md).
@@ -47,7 +69,7 @@
 > …
 
 ### [v2.5.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.0)
-<sub>2026-12-16 · 12d ago</sub>
+<sub>2026-12-16 · 13d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -55,7 +77,7 @@
 > **Full Changelog**: https://github.com/img2threejs/img2threejs/compare/v2.5...v2.5.0
 
 ### [v2.5](https://github.com/img2threejs/img2threejs/releases/tag/v2.5)
-<sub>2026-12-16 · 12d ago</sub>
+<sub>2026-12-16 · 13d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -63,42 +85,20 @@
 > * feat: teach editable procedural construction from a single image by @hoainho in https://github.com/img2threejs/img2threejs/pull/209
 > **Full Changelog**: https://github.com/img2threejs/img2threejs/compare/v2.4...v2.5
 
-### [v2.4](https://github.com/img2threejs/img2threejs/releases/tag/v2.4)
-<sub>2026-12-14 · 14d ago</sub>
-
-> **What's Changed**
-> **Other Changes**
-> * docs(readme): add Infistar sponsor by @hoainho in https://github.com/img2threejs/img2threejs/pull/202
-> * docs(readme): replace raw Infistar URL with an Open Infistar link by @hoainho in https://github.com/img2threejs/img2threejs/pull/203
-> * Textured 3D build path, runtime selectors and routing fixes by @hoainho in https://github.com/img2threejs/img2threejs/pull/195
-> * Ship the browser mesh exporters by @hoainho in https://github.com/img2threejs/img2threejs/pull/205
-> …
-
-### [v2.0.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.0.1)
-<sub>2026-11-05 · 1mo ago</sub>
-
-> **What's Changed**
-> **Other Changes**
-> * docs(skill): document the img2 harness in SKILL.md by @kokorolx in https://github.com/img2threejs/img2threejs/pull/132
-> * feat: img2threejs CLI package (npx img2threejs install) by @kokorolx in https://github.com/img2threejs/img2threejs/pull/146
-> * ci: add docs-quality gates and stricter PR template by @kokorolx in https://github.com/img2threejs/img2threejs/pull/173
-> * docs: add PLUGINS.md — installing and using plugins from the pipeline side by @kokorolx in https://github.com/img2threejs/img2threejs/pull/166
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [Merge pull request #219 from img2threejs/hoainho/feat-action-runtime-484](https://github.com/img2threejs/img2threejs/commit/6b26892227ab1c708008e729432b14a30f4b9e3d) | hoainho |
-| 2026-12-28 | [chore: set core to 2.5.1 and add its release notes](https://github.com/img2threejs/img2threejs/commit/d97c3e238f8837cb3ce9362339206feb5797002c) | hoainho |
-| 2026-12-28 | [docs: add a copyable weapon ultimate prompt](https://github.com/img2threejs/img2threejs/commit/dd9e17af352c1e4d7674f5f4eba5d1a053985fcc) | hoainho |
-| 2026-12-28 | [Fix detail-budget disposal during geometry construction](https://github.com/img2threejs/img2threejs/commit/111df32cf4cb3ab6a8702796fe81107ec23aa2f4) | hoainho |
-| 2026-12-28 | [Cover action runtime boundaries and preserve release doc gates](https://github.com/img2threejs/img2threejs/commit/c907faccd05281314a25cc2498fdea0db67d50d5) | hoainho |
-| 2026-12-28 | [Add opt-in triangle budgets and synchronized action effects](https://github.com/img2threejs/img2threejs/commit/9dda3659fff98eb271b0672215717eacfa29a756) | hoainho |
-| 2026-12-22 | [Merge pull request #214 from gn01763009/fix/instanced-cluster-helper-…](https://github.com/img2threejs/img2threejs/commit/d4a67955a83f4b8c9a2a4da02fe9443f13c560e4) | hoainho |
-| 2026-12-21 | [test(routing): replay frozen Core with current producer bytes](https://github.com/img2threejs/img2threejs/commit/711c748544709c8993e6ac37a88a5b5d93101135) | gn01763009 |
-| 2026-12-21 | [fix(stage3): emit the helper an instanced-cluster's baseGeometry needs](https://github.com/img2threejs/img2threejs/commit/0ffb3a7e1af4299b5cead0567d7fe8a170244b5c) | gn01763009 |
-| 2026-12-19 | [Merge pull request #212 from img2threejs/hoainho/download-stats](https://github.com/img2threejs/img2threejs/commit/959fb8ee7efb1d6a3fa29c670866517c60c0814f) | hoainho |
+| 2026-12-29 | [Merge pull request #222 from img2threejs/hoainho/feat-vfx-wind](https://github.com/img2threejs/img2threejs/commit/48067c2180e78882ab3f1ca5020bbbaa8c3c732d) | hoainho |
+| 2026-12-29 | [Test that a waiting preparation does not go on beside the one a resto…](https://github.com/img2threejs/img2threejs/commit/76387c36866035edcdf42e81d44cbecfa9b19eb4) | hoainho |
+| 2026-12-29 | [Prepare the demo's effects with stand-ins, so a paused hit-stop goes …](https://github.com/img2threejs/img2threejs/commit/a770136b527824d558d38e96f4491a8f8c79aee7) | hoainho |
+| 2026-12-29 | [chore: set core to 2.6.1 and add its release notes](https://github.com/img2threejs/img2threejs/commit/3d5bd782a4eafd58df242b18fa9866c4aeaa40cb) | hoainho |
+| 2026-12-29 | [Resume the demo's effect preparation at rest and opt into the wind bu…](https://github.com/img2threejs/img2threejs/commit/c0bf8ffe0efc002f2dabb0de782b3186d8c1e877) | hoainho |
+| 2026-12-29 | [Test the debris left to wind and the stats object shared by modules t…](https://github.com/img2threejs/img2threejs/commit/9a256bd672ec8f231bb07e9762577358170dd2b3) | hoainho |
+| 2026-12-29 | [Fix the wind sort order, keep 2.6.0 adapters working and steady crowd…](https://github.com/img2threejs/img2threejs/commit/a14696af19aed2f64aafcee84195b6158da5f03c) | hoainho |
+| 2026-12-29 | [Require the unwinding whirl to open wider than 1.9 times its peak](https://github.com/img2threejs/img2threejs/commit/e234b504ee0e2c2239378c2f1b590435a9c8a935) | hoainho |
+| 2026-12-29 | [Turn the Gale Dance whirl into a tornado and close the wind review fi…](https://github.com/img2threejs/img2threejs/commit/df4afc840f4cf625acc5eaa7a132209735ac4d2d) | hoainho |
+| 2026-12-29 | [Give Gale Dance heavier wind and arena aftermath](https://github.com/img2threejs/img2threejs/commit/98d38c3b62e0aa75f44307d415af974d044845c2) | hoainho |
 
 [See all commits ↗](https://github.com/img2threejs/img2threejs/commits)
 

@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 99.8k |
-| 🍴 **Forks** | 26.9k |
-| 🐞 **Open issues + PRs** | [14.6k](https://github.com/vllm-project/vllm/issues) |
+| 🍴 **Forks** | 27.0k |
+| 🐞 **Open issues + PRs** | [14.7k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 3% · C++ 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 449.0 MB |
+| 💾 **Size** | 462.5 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)
-<sub>2026-12-25 · 3d ago</sub>
+<sub>2026-12-25 · 4d ago</sub>
 
 > **v0.36.0**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · 20d ago</sub>
+<sub>2026-12-08 · 21d ago</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [[Recipe] Mark Rust frontend unsupported for Mistral 5 Flash (#77178)](https://github.com/vllm-project/vllm/commit/418ae1bf0373e4c4046789d7d44216c99763cb85) | Davide95 |
-| 2026-12-28 | [[Bugfix][Model] Keep newlines inside the MiniCPM-V 4.7 canvas until t…](https://github.com/vllm-project/vllm/commit/8f66f59cca2be36122b3a3f4d62fbbe48802c00e) | stefankoncarevic |
-| 2026-12-28 | [[Bugfix][Spec Decode] Fix a draft moe_backend with a FlashInfer MoE-E…](https://github.com/vllm-project/vllm/commit/b97ae44ff245ed71432124d74aa9548bdb280b77) | vadiklyutiy |
-| 2026-12-28 | [[Spec Decode] Rejection sampler: draw from p when the residual is emp…](https://github.com/vllm-project/vllm/commit/2c053d11e23ea1041d709dd8a412f993226510c3) | mawong-amd |
-| 2026-12-28 | [[ROCm] Lower the extensible KV cache margin floor to 1 GiB revert (#7…](https://github.com/vllm-project/vllm/commit/23f192ece27cf65f32652b845c696c8f7f3c2e2f) | bogdan-petkovic |
-| 2026-12-28 | [[CI][ROCm] Skip test_unused_parallel_group_fails on ROCm, no non-MLA …](https://github.com/vllm-project/vllm/commit/d3c736f3309256fa387de62304eb6c7d7c7b7436) | stefankoncarevic |
-| 2026-12-28 | [[Feature][EC] Support Mooncake Store SSD offloading (#68903)](https://github.com/vllm-project/vllm/commit/9114aa5165413dbe06ef5e763b88bc4ec91bc17a) | Akine-Ko |
-| 2026-12-28 | [[MoE][Refactor] Extract SelfDispatchingExperts from the FlashInfer Mo…](https://github.com/vllm-project/vllm/commit/b2d1dad0503fb3b0e370fe826f17023b9ec4cdd9) | vadiklyutiy |
-| 2026-12-28 | [[Bugfix][XPU] Update DeepSeek-V4 SP ShardQ for ShardQMetadata API fro…](https://github.com/vllm-project/vllm/commit/9790cd4040239ac1975c56f55f48bd12d34455a7) | xinyu-intel |
-| 2026-12-28 | [[Benchmark] Stop pinning error text in stream case gaps, share one Ru…](https://github.com/vllm-project/vllm/commit/5abd8af1a4c5d8bc5c805bf3d6634cede0735502) | dilberx |
+| 2026-12-29 | [[Bugfix][MRV2] Exclude vocabulary padding from sampled-token ranks (#…](https://github.com/vllm-project/vllm/commit/ff595acadf72f8c64e1b7355431aab25bb09d2fc) | HaoyangPing0324 |
+| 2026-12-29 | [[Core][KV Cache] Decouple connectors and tests from KV cache internal…](https://github.com/vllm-project/vllm/commit/0b7b826982861f87b93e644d647febc9a176c7d4) | ZJY0516 |
+| 2026-12-29 | [[3/9][byog] Add auto-discovered catalog and single-job spec resolver …](https://github.com/vllm-project/vllm/commit/3a6e000943f321ca37ec0ee8d8ebf20bd6b601e0) | khluu |
+| 2026-12-29 | [[2/9][byog] Add result, eval record, and manifest schemas (#69646)](https://github.com/vllm-project/vllm/commit/d04806072cda19ae37c1dfb2650ad14e48633cbc) | khluu |
+| 2026-12-29 | [[Spec Decode][Attention] Enable fused multi-step draft decode for Fla…](https://github.com/vllm-project/vllm/commit/e14fc1d83988bb88810af62f858af533fbdf05ba) | TimRen01 |
+| 2026-12-29 | [[Recipe] Leave the frontend choice to the selector and fix two Rust-r…](https://github.com/vllm-project/vllm/commit/b364579afcb3ab38eea0d52110f714cc323d5c89) | BugenZhao |
+| 2026-12-29 | [[CI][Test] Fix test_render multi-prompt hoist test after P/D prompt-c…](https://github.com/vllm-project/vllm/commit/d01cec9ce24ef309dcf388f7c9091f404b2c049c) | chaojun-zhang |
+| 2026-12-29 | [[KV Connector][UMBP] Store a prefix hit only where the pool lost it (…](https://github.com/vllm-project/vllm/commit/6e31d3f7eaac3a3a842136f01cf645d57757d6d2) | whx-sjtu |
+| 2026-12-29 | [[Bugfix][KV Offload] Write direct-FS files in the CPU row layout (#71…](https://github.com/vllm-project/vllm/commit/457c06d8f53ff53c5c1510083d843e119b2da4a1) | lucamotz |
+| 2026-12-29 | [[RL] Report the weight update state in /weight_info (#71917)](https://github.com/vllm-project/vllm/commit/29ccaf38bc18c8828a0d61c101b08ecb4562fe0d) | zhxchen17 |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 57.9k |
 | 🍴 **Forks** | 7.0k |
-| 🐞 **Open issues + PRs** | [127](https://github.com/JustVugg/colibri/issues) |
+| 🐞 **Open issues + PRs** | [146](https://github.com/JustVugg/colibri/issues) |
 | 💻 **Languages** | C 50% · Python 27% · Cuda 8% · C++ 8% · HTML 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-07-01 |
-| 📦 **Latest release** | [v2.4.0](https://github.com/JustVugg/colibri/releases/tag/v2.4.0) — 2026-12-06 |
+| 📦 **Latest release** | [v2.5.0](https://github.com/JustVugg/colibri/releases/tag/v2.5.0) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 82.0 MB |
+| 💾 **Size** | 83.9 MB |
 | 🌐 **Website** | https://justvugg.github.io/colibri |
 
 ## 📦 Recent releases
 
+### [v2.5.0](https://github.com/JustVugg/colibri/releases/tag/v2.5.0) — colibri v2.5.0
+<sub>2026-12-28 · today</sub>
+
+> colibri 2.5.0: a desktop app, prebuilt engine packages for every system, Intel GPUs, Apple's GPU for the chain engines, DGX Spark, and four new model families. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.5.0/CHANGELOG.md).
+> **Install**
+> - **The desktop app**: a `setup.exe` for Windows, a `.dmg` for macOS on Apple silicon, a `.deb` and an AppImage for Linux. The terminal is inside; nothing else to install. Not signed yet.
+> - **The terminal**: `colibri launch` takes the engine package this computer needs from the release (CUDA 13, ROCm, Metal, Vulkan or the CPU), measures the backends where the faster is not plain, and can tune colibri for the computer. Nothing is compiled on it.
+> **New models**
+> - **NemoChonk-Nano (Mistral 5 Nano 95B-A7B)**: CPU, CUDA (down to V100) and HIP, Metal in a build on the Mac, with pictures, its prefix store and the experts read whole from the disk.
+> …
+
 ### [v2.4.0](https://github.com/JustVugg/colibri/releases/tag/v2.4.0) — colibri v2.4.0
-<sub>2026-12-06 · 21d ago</sub>
+<sub>2026-12-06 · 22d ago</sub>
 
 > colibri 2.4.0: Qwen4-35B-A3B with CUDA, Vulkan and on the CPU, and pictures on the GPU. 13 pull requests, 11 of them from 4 contributors. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.4.0/CHANGELOG.md).
 > Measured on an RTX PRO 4000 Blackwell (24 GB) with an i5-13500 and 62 GB of RAM.
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.3.0](https://github.com/JustVugg/colibri/releases/tag/v2.3.0) — colibri v2.3.0
-<sub>2026-12-03 · 25d ago</sub>
+<sub>2026-12-03 · 26d ago</sub>
 
 > colibri 2.3.0: everything since 2.2.0 (2026-11-22), 189 pull requests, 144 of them from 23 contributors. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.3.0/CHANGELOG.md).
 > colibri is a hierarchical inference engine: what fits stays on the card and in RAM, the rest streams from the SSD, and the CPU computes beside the GPU. This release made every level of that hierarchy faster.
@@ -77,17 +88,6 @@
 >   <img src="https://raw.githubusercontent.com/JustVugg/colibri/v2.1.0/docs/media/ui/ui-experts.png" width="900" alt="the new chat UI with the expert map open">
 > </p>
 > **Highlights**
-> …
-
-### [v2.0.0](https://github.com/JustVugg/colibri/releases/tag/v2.0.0) — colibri v2.0.0
-<sub>2026-10-06 · 2mo ago</sub>
-
-> 169 pull requests since v1.12.1, 88 of them from contributors. Every MoE
-> engine now runs on any GPU a Vulkan driver can see: the routed experts on a
-> shared device tier, the dense layers on a device chain (all of them, or the
-> first N that fit), and a second GPU for more experts. Three model families
-> arrive (MiMo-V2.6, Qwen3-Coder, Qwen-Image-2.1) and one dense checkpoint
-> (Qwen3.8-27B). Qwen3.8 Flash Next gets int4 experts and speculative decoding
 > …
 
 ## 🔨 Latest commits

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 96.6k |
+| ⭐ **Stars** | 96.7k |
 | 🍴 **Forks** | 13.0k |
-| 🐞 **Open issues + PRs** | [1.5k](https://github.com/OpenHands/OpenHands/issues) |
+| 🐞 **Open issues + PRs** | [1.6k](https://github.com/OpenHands/OpenHands/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `artificial-intelligence` `llm` `chatgpt` `claude-ai` `cli` `developer-tools` `gpt` `openai` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2024-03-13 |
 | 📦 **Latest release** | [v1.60.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 759.0 MB |
+| 💾 **Size** | 759.6 MB |
 | 🌐 **Website** | https://openhands.dev |
 
 ## 📦 Recent releases
 
 ### [v1.60.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.60.0)
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > **1.60.0 (2026-12-24)**
 > **What's Changed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.59.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.59.0)
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > **1.59.0 (2026-12-23)**
 > **What's Changed**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.58.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0)
-<sub>2026-12-21 · 6d ago</sub>
+<sub>2026-12-21 · 7d ago</sub>
 
 > **1.58.0 (2026-12-21)**
 > **What's Changed**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.57.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0)
-<sub>2026-12-18 · 9d ago</sub>
+<sub>2026-12-18 · 10d ago</sub>
 
 > **1.57.0 (2026-12-18)**
 > **What's Changed**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.56.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0)
-<sub>2026-12-18 · 9d ago</sub>
+<sub>2026-12-18 · 10d ago</sub>
 
 > **1.56.0 (2026-12-18)**
 > **What's Changed**

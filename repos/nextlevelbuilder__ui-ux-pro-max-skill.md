@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 174.4k |
-| 🍴 **Forks** | 18.1k |
-| 🐞 **Open issues + PRs** | [230](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
+| ⭐ **Stars** | 175.4k |
+| 🍴 **Forks** | 18.2k |
+| 🐞 **Open issues + PRs** | [244](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 8% · JavaScript 6% · HTML 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-skills` `antigravity` `claude` `claude-code` `command-line` `copilot` `cursor-ai` `html5` `kiro` `landing-page` `mobile-ui` `react` `tailwindcss` `ui-design` `uikit` `windsurf-ai` `codex` `qoder` `trae` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2025-11-30 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0) — 2026-08-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 9.1 MB |
+| 💾 **Size** | 9.2 MB |
 | 🌐 **Website** | https://www.uupm.cc/ |
 
 ## 📦 Recent releases
@@ -70,6 +70,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [docs(stack): correct stale tech stack count in STACK.md (#882)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6) | shuhuNB515 |
 | 2026-12-27 | [fix(data): match lawyer, salon and other local business requests (#858)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/336a501bafa5d34c3d91f39b45d35636d410252b) | ryrk1020 |
 | 2026-12-27 | [fix(manifests): advertise all 23 stacks and every supported platform …](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/6232af2d96dd32274d7fbbac67c3ae3f3fffc71d) | shuhuNB515 |
 | 2026-12-26 | [chore(ui-styling): drop tracked .coverage database and ignore test ar…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/6ee57c6a2942d0ab868b022229f5a20c306e9f9a) | shuhuNB515 |
@@ -79,7 +80,6 @@
 | 2026-12-26 | [fix(design): escape brand and deliverable text in CIP presentation HT…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/90e9891cddb678badb49465bb1ebf26bdb868f07) | shuhuNB515 |
 | 2026-12-25 | [fix(search): match shorthand hex colors against palette roles (#715)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/91feba57786a35c2b397ce060ed9075f0179b447) | ryrk1020 |
 | 2026-12-25 | [fix(search): 🐞 exclude Chinese power suppliers from retail matches (#…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/320c80e692ff2a57f8a6ad53d3b300f57d0acc38) | t4sh |
-| 2026-12-25 | [fix(cli): refresh only the installed assistants on uipro update (#793)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/ec6f956a4c4aff66d1ff1e6eec879010ef582746) | ryrk1020 |
 
 [See all commits ↗](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 66.3k |
+| ⭐ **Stars** | 66.4k |
 | 🍴 **Forks** | 14.5k |
-| 🐞 **Open issues + PRs** | [6.6k](https://github.com/BerriAI/litellm/issues) |
+| 🐞 **Open issues + PRs** | [6.5k](https://github.com/BerriAI/litellm/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 10% · Rust 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `anthropic` `langchain` `llm` `llmops` `openai` `ai-gateway` `azure-openai` `bedrock` `gateway` `openai-proxy` `vertex-ai` `llm-gateway` `litellm` `mcp-gateway` `rust` `rust-ai` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2023-07-27 |
 | 📦 **Latest release** | [v1.114.3](https://github.com/BerriAI/litellm/releases/tag/v1.114.3) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3892.4 MB |
+| 💾 **Size** | 3934.0 MB |
 | 🌐 **Website** | https://docs.litellm.ai/docs/ |
 
 ## 📦 Recent releases
 
 ### [v1.114.3](https://github.com/BerriAI/litellm/releases/tag/v1.114.3)
-<sub>2026-12-25 · 3d ago</sub>
+<sub>2026-12-25 · 4d ago</sub>
 
 > **Verify this release**
 > ```bash
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.115.1](https://github.com/BerriAI/litellm/releases/tag/v1.115.1)
-<sub>2026-12-25 · 3d ago</sub>
+<sub>2026-12-25 · 4d ago</sub>
 
 > **Verify this release**
 > ```bash
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.108.35](https://github.com/BerriAI/litellm/releases/tag/v1.108.35) — 1.108.35 (LTS)
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > > [!TIP]
 > > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.108.34](https://github.com/BerriAI/litellm/releases/tag/v1.108.34) — 1.108.34 (LTS)
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > > [!TIP]
 > > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.116.0-rc.1](https://github.com/BerriAI/litellm/releases/tag/v1.116.0-rc.1) _(pre-release)_
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > **Verify this release**
 > ```bash
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [feat(prometheus): add litellm_event_loop_lag_seconds gauge for each w…](https://github.com/BerriAI/litellm/commit/ec332dc6cdfe70205150374e53469107115573d6) | yucheng-berri |
-| 2026-12-28 | [feat(cost-map): add Fireworks GLM 5.4 Spot serverless row (#62048)](https://github.com/BerriAI/litellm/commit/281d7d6076c43b402a732044acd56df3c8bd8a52) | devin-ai-integration[bot] |
-| 2026-12-28 | [fix(model_armor): make logging_only scan what pre_call and post_call …](https://github.com/BerriAI/litellm/commit/ac2f4990faf0deb1fd4a5a3b9ec1920d68b470b5) | yucheng-berri |
-| 2026-12-28 | [fix(router): report a streamed fallback as successful or failed when …](https://github.com/BerriAI/litellm/commit/fc4b25fcb0d47a21af81e81528c75eb3e5e875d2) | yucheng-berri |
-| 2026-12-28 | [fix(proxy): removing the last allowed IP lets every address back in (…](https://github.com/BerriAI/litellm/commit/ab4392e26b2041f688526c4e0a1d152d2e446532) | yucheng-berri |
-| 2026-12-28 | [fix(cost-map): raise together_ai DeepSeek-V4.1-Flash-1214-spot to Tog…](https://github.com/BerriAI/litellm/commit/4a4cab0f7208aea1fc55b2d0c9475962a42af02a) | devin-ai-integration[bot] |
-| 2026-12-28 | [feat(ui): filter the discovered agents list and mark agents that are …](https://github.com/BerriAI/litellm/commit/76997d2f1a1ff67a094b602d0d75670b2483eacd) | shrey-berri |
-| 2026-12-28 | [feat(ui): move discovery cloud accounts into a panel and name failed …](https://github.com/BerriAI/litellm/commit/c341f1cebc1da858ee12fce3831cb62a7ddd34b6) | shrey-berri |
-| 2026-12-28 | [fix(proxy): check the session budget of the session a call is charged…](https://github.com/BerriAI/litellm/commit/f9535a99a8a50f3517ea3377a0f22c35e1aafab0) | kenneth-berri |
-| 2026-12-28 | [refactor(roles): simplify the permissions, roles and toolset picker s…](https://github.com/BerriAI/litellm/commit/2d3218e41a111426d61db8b1588b035cd07204d0) | shrey-berri |
+| 2026-12-29 | [fix(cost): bill every OpenAI file search call in a response (#62047)](https://github.com/BerriAI/litellm/commit/3730a82f6dfe5e9c972058eee30517cec209c9ff) | kerry-berri |
+| 2026-12-29 | [refactor(roles): name the setting enable_custom_roles (#62120)](https://github.com/BerriAI/litellm/commit/3eab5fea2911a63d251f7d9a59fdee2661df22b0) | shrey-berri |
+| 2026-12-29 | [refactor: clean up the tech debt merged on 2026-12-28 (#62273)](https://github.com/BerriAI/litellm/commit/9aeb384b54e952475d42f53c003d19844a149c7f) | devin-ai-integration[bot] |
+| 2026-12-29 | [fix(mcp): bound the memory kept for listed tools and refresh old defi…](https://github.com/BerriAI/litellm/commit/ebde20e20cb2cd96aa2112ea871ee8c531e32edf) | shrey-berri |
+| 2026-12-29 | [test(integration): import the callback modules before the text comple…](https://github.com/BerriAI/litellm/commit/ae20caf4a2a1b362549b5457b8b57a7a377c8ff2) | mateo-berri |
+| 2026-12-29 | [fix(proxy): honor a key's disabled callbacks on pass-through routes (…](https://github.com/BerriAI/litellm/commit/3b120c78665c8062118fd1a0b9eb0c71ed4aa4e5) | yucheng-berri |
+| 2026-12-29 | [fix(proxy): warn when FORWARDED_ALLOW_IPS is * or only set in the con…](https://github.com/BerriAI/litellm/commit/cb7a0278912fd2c6e3243f9d6b8f4348adaed2f4) | mateo-berri |
+| 2026-12-29 | [ci(cost-map): block a new model until its launch tests pass on releas…](https://github.com/BerriAI/litellm/commit/1a885988b6ff7aff94dbc45fbc079a60d456124b) | devin-ai-integration[bot] |
+| 2026-12-29 | [fix(router): cool a pod-discovery deployment once no other pod is ans…](https://github.com/BerriAI/litellm/commit/a569ef18e49eecc77037ce2a6dd6efdcc5880410) | mateo-berri |
+| 2026-12-29 | [fix(openai): send tool result PDFs to Gemini behind a gateway api_bas…](https://github.com/BerriAI/litellm/commit/4059deae9fe8abb1e89aba7ae3e64de0b415918e) | mateo-berri |
 
 [See all commits ↗](https://github.com/BerriAI/litellm/commits)
 

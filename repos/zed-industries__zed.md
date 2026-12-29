@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 97.7k |
+| ⭐ **Stars** | 97.8k |
 | 🍴 **Forks** | 12.3k |
 | 🐞 **Open issues + PRs** | [2.9k](https://github.com/zed-industries/zed/issues) |
 | 💻 **Languages** | Rust 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `text-editor` `zed` `gpui` `rust-lang` |
-| 🕒 **Last activity** | 2026-12-27 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2021-02-20 |
 | 📦 **Latest release** | [v1.33.0](https://github.com/zed-industries/zed/releases/tag/v1.33.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 558.1 MB |
+| 💾 **Size** | 558.4 MB |
 | 🌐 **Website** | https://zed.dev |
 
 ## 📦 Recent releases
 
 ### [v1.34.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.34.0-pre) _(pre-release)_
-<sub>2026-12-16 · 11d ago</sub>
+<sub>2026-12-16 · 12d ago</sub>
 
 > This week's release includes easier-to-scan C and C++ completions, fewer duplicate results in the agent's project-wide searches, and tooltips that show full thread titles in the Agent Sidebar.
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.33.0](https://github.com/zed-industries/zed/releases/tag/v1.33.0)
-<sub>2026-12-16 · 11d ago</sub>
+<sub>2026-12-16 · 12d ago</sub>
 
 > This week's release adds experimental controls for when Zed can automatically download npm packages and run npm commands. It also includes macOS Quick Look in the Project Panel, a way to open terminal output in an editor tab, support for more Mermaid diagrams in Markdown preview, and faster editing in multibuffers.
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.32.0](https://github.com/zed-industries/zed/releases/tag/v1.32.0)
-<sub>2026-12-09 · 18d ago</sub>
+<sub>2026-12-09 · 19d ago</sub>
 
 > This week's release includes a quick way to compare new themes with your current one as you browse the theme picker, a way to switch between staged and unstaged changes in a single-file Git diff, and performance improvements across the app, from more responsive editing and rendering to lower memory use in large projects.
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.33.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.33.0-pre) _(pre-release)_
-<sub>2026-12-09 · 18d ago</sub>
+<sub>2026-12-09 · 19d ago</sub>
 
 > This week's release adds experimental controls for when Zed can automatically download npm packages and run npm commands. It also includes macOS Quick Look in the Project Panel, a way to open terminal output in an editor tab, support for more Mermaid diagrams in Markdown preview, and faster editing in multibuffers.
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.31.0](https://github.com/zed-industries/zed/releases/tag/v1.31.0)
-<sub>2026-12-02 · 25d ago</sub>
+<sub>2026-12-02 · 26d ago</sub>
 
 > This week's release includes thread-only choices for agent models, profiles, and thinking effort, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering.
 > **Features**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [Preserve prompt prefixes when tools change on Anthropic and OpenAI (#…](https://github.com/zed-industries/zed/commit/a83ce67129ca2ba66addf5f5707cd2aa775f9f5b) | nathansobo |
+| 2026-12-28 | [repl: Shrink image outputs to fit a narrow notebook or editor (#64349)](https://github.com/zed-industries/zed/commit/d86112499f2eb84b38d7641587cae3d9a2126b10) | harrywang |
 | 2026-12-25 | [Switch Windows releases to Linux cross-compilation with Corgi (#68507)](https://github.com/zed-industries/zed/commit/653d9b9fb1201edc55902db5996e190e260f720c) | nathansobo |
 | 2026-12-24 | [Include nested base keymaps in Corgi builds (#68522)](https://github.com/zed-industries/zed/commit/51241d4560e98778bbf56a645655652b45993e96) | nathansobo |
 | 2026-12-23 | [remote: Accept SSH -L arguments in Connect New Server (#68005)](https://github.com/zed-industries/zed/commit/61d40031a8a0ff4e5ed3cdecdcdc406c4a4336c5) | dudeperf3ct |
@@ -102,8 +104,6 @@
 | 2026-12-23 | [Rehearse Windows upgrades across all release channels (#68505)](https://github.com/zed-industries/zed/commit/62e2c49adb55cf69fb547fa6d0851c02a85ee44c) | nathansobo |
 | 2026-12-23 | [Support prebuilt Windows binaries for each release channel (#68504)](https://github.com/zed-industries/zed/commit/1cf0a131d1ad194378a1ef5da57bb08919a82a0c) | nathansobo |
 | 2026-12-23 | [vim: Add missing Helix `space-w` window operations (#63698)](https://github.com/zed-industries/zed/commit/c50266eb764b94ceef92e23f4bf52567f3e15ab8) | cmdr-chara |
-| 2026-12-23 | [Bump Zed to v1.36.0 (#68502)](https://github.com/zed-industries/zed/commit/7fc0876349576444bde0d3f09c4a342e5f3832b8) | zed-zippy[bot] |
-| 2026-12-23 | [Retire hosted Codestral edit predictions (#68014)](https://github.com/zed-industries/zed/commit/0608a2c2d00fdc5b049faad7978c93bb22b8d0af) | benbrandt |
 
 [See all commits ↗](https://github.com/zed-industries/zed/commits)
 

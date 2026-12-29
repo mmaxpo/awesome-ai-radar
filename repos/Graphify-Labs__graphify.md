@@ -20,8 +20,8 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 165.8k |
-| 🍴 **Forks** | 16.0k |
+| ⭐ **Stars** | 166.3k |
+| 🍴 **Forks** | 16.1k |
 | 🐞 **Open issues + PRs** | [2.1k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-04-03 |
 | 📦 **Latest release** | [v0.9.137](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.137) — 2026-12-28 |
 | 🌿 **Default branch** | `v8` |
-| 💾 **Size** | 40.4 MB |
+| 💾 **Size** | 40.7 MB |
 | 🌐 **Website** | graphify.com |
 
 ## 📦 Recent releases
 
 ### [v0.9.137](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.137) — v0.9.137 — Blood AST extractor and constructor call edges
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > Upgrades the Blood extractor to a real tree-sitter AST pass behind an optional dependency, and points construction call edges at the constructor in five more languages. Cached extractions for affected files re-run on the first build after upgrading (the AST cache is namespaced by version); no schema bump.
 > **Blood**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.9.136](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.136) — v0.9.136 — Bitemporal history layer
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > **Bitemporal history layer**
 > graphify can now keep an append-only **bitemporal history** beside `graph.json` so you can query the graph over time. Add `--history` and every rebuild folds into `graphify-out/history.json`, across three independent axes — **valid time**, **transaction time**, and **git commit** — and facts are never deleted (a symbol or edge that disappears has its interval closed; every prior version stays queryable).
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.9.135](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.135)
-<sub>2026-12-27 · today</sub>
+<sub>2026-12-27 · yesterday</sub>
 
 > **0.9.135**
 > Adds **Blood** as a new extractable language.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.9.134](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.134) — 0.9.134
-<sub>2026-12-26 · yesterday</sub>
+<sub>2026-12-26 · 2d ago</sub>
 
 > A new-language receiver-resolution wave plus a set of incremental/watch correctness fixes. The Scala, Ruby, Zig, Dart, OCaml, PowerShell and Rust extractor changes alter extraction output, so the AST cache schema bumps (71 to 72) and those inputs re-extract on the first build after upgrading; the bare JS/TS call fix also re-extracts cached Astro files. The remaining incremental/watch fixes need no rebuild.
 > **New-language call resolution**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.9.133](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.133) — 0.9.133
-<sub>2026-12-23 · 4d ago</sub>
+<sub>2026-12-23 · 5d ago</sub>
 
 > A resolver-accuracy and incremental-correctness release across Rust, Kotlin, Java, C#, Objective-C, Pascal, Python, TypeScript/JavaScript and PHP, plus a set of watch/incremental fixes. The Rust, Kotlin, Java, C#, Objective-C, Pascal and Python extractor changes alter extraction output, so the AST cache schema bumps (70 to 71) and those inputs re-extract on the first build after upgrading; the TS/JS fixes and the watch/incremental fixes need no rebuild.
 > **Rust**

@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 27.6k |
+| ⭐ **Stars** | 27.7k |
 | 🍴 **Forks** | 3.2k |
 | 🐞 **Open issues + PRs** | [26](https://github.com/walkinglabs/learn-harness-engineering/issues) |
 | 💻 **Languages** | TypeScript 83% · Shell 8% · JavaScript 5% · Python 3% · HTML 1% |
