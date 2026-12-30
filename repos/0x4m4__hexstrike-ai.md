@@ -18,9 +18,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 17.2k |
+| ⭐ **Stars** | 17.4k |
 | 🍴 **Forks** | 3.5k |
-| 🐞 **Open issues + PRs** | [143](https://github.com/0x4m4/hexstrike-ai/issues) |
+| 🐞 **Open issues + PRs** | [144](https://github.com/0x4m4/hexstrike-ai/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `0x4m4` `ai` `ai-agents` `ai-cybersecurity` `ai-hacking` `ai-penetration-testing` `ai-security-tool` `artificial-intelligence` `ctf-tools` `generative-ai` `kali-linux` `kali-tools` `llm` `llm-integration` `mcp` `mcp-server` `mcp-tools` `pentesting` `pentesting-tools` `hexstrike` |

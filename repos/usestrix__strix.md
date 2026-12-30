@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 83.2k |
-| 🍴 **Forks** | 9.8k |
-| 🐞 **Open issues + PRs** | [817](https://github.com/usestrix/strix/issues) |
+| ⭐ **Stars** | 83.4k |
+| 🍴 **Forks** | 9.9k |
+| 🐞 **Open issues + PRs** | [823](https://github.com/usestrix/strix/issues) |
 | 💻 **Languages** | Python 79% · Go 11% · TypeScript 8% · Jinja 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agents` `artificial-intelligence` `cybersecurity` `penetration-testing` `ai-penetration-testing` `ai-pentesting` `ai-security` `bug-bounty` `ctf-tools` `cybersecurity-tools` `ethical-hacking` `llm-security` `offensive-security` `pentesting-tools` `red-teaming` `security-automation` `security` `code-quality` `ai-hacking` `hacking` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2025-08-05 |
 | 📦 **Latest release** | [v1.8.1](https://github.com/usestrix/strix/releases/tag/v1.8.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 19.9 MB |
+| 💾 **Size** | 20.1 MB |
 | 🌐 **Website** | https://strix.ai |
 
 ## 📦 Recent releases
 
 ### [v1.8.1](https://github.com/usestrix/strix/releases/tag/v1.8.1)
-<sub>2026-12-11 · 17d ago</sub>
+<sub>2026-12-11 · 18d ago</sub>
 
 > **What's Changed**
 > * fix(shell): reject an exec_command call whose workdir is a runaway model turn by @ian-at-strix in https://github.com/usestrix/strix/pull/1875
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0)
-<sub>2026-11-30 · 28d ago</sub>
+<sub>2026-11-30 · 29d ago</sub>
 
 > **What's Changed**
 > * fix(tui): allow a longer startup when launching through go run by @aniyow07 in https://github.com/usestrix/strix/pull/1647
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [fix(resume): verify restored mounts and keep run records read-only (#…](https://github.com/usestrix/strix/commit/0477eb6ddb73f99919953f5784063da18a910fef) | bearsyankees |
 | 2026-12-24 | [Support independent connections for sub-agent effort models (#2040)](https://github.com/usestrix/strix/commit/1435efc26a73d0fcf7f8f2e572c610980716d71d) | aneesh-at-strix |
 | 2026-12-22 | [style: fix lint in LiteLLM environment setup](https://github.com/usestrix/strix/commit/cd443cebc7be1518a30fdc8e0c7b17bbc0528449) | yoni-at-strix |
 | 2026-12-22 | [refactor(llm): handle Azure AI headers with a LiteLLM request hook](https://github.com/usestrix/strix/commit/add8c066ec4c79c8cfa9dfcad30469898ec7a46b) | yoni-at-strix |
@@ -103,7 +104,6 @@
 | 2026-12-22 | [refactor(runner): check_same_provider, and a named model needs no effort](https://github.com/usestrix/strix/commit/1ee9ae17fec3c61d6f60fed71ad29c1e44511aef) | ian-at-strix |
 | 2026-12-22 | [feat(runner): start a sub-agent on a named model at any effort](https://github.com/usestrix/strix/commit/bb3c3efd4e7e173247bd599dd8ce6de8d2591e21) | ian-at-strix |
 | 2026-12-22 | [fix(approvals): keep reasoning on for models that require it (#2037)](https://github.com/usestrix/strix/commit/40703ea6764a21757b37d1083561e8ac45367553) | bearsyankees |
-| 2026-12-21 | [docs: scan local Docker targets with STRIX_DOCKER_SANDBOX_NETWORK (#2…](https://github.com/usestrix/strix/commit/d50ebedb0c54c83485f43d208a5cea7be2fde0c2) | bearsyankees |
 
 [See all commits ↗](https://github.com/usestrix/strix/commits)
 

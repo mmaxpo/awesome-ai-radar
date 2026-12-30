@@ -14,19 +14,17 @@
 | **Why it's worth a look** | Official Claude recipes and notebooks |
 | **Added** | 2026-11-15 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 57.0k |
 | 🍴 **Forks** | 7.0k |
-| 🐞 **Open issues + PRs** | [498](https://github.com/anthropics/claude-cookbooks/issues) |
+| 🐞 **Open issues + PRs** | [509](https://github.com/anthropics/claude-cookbooks/issues) |
 | 💻 **Languages** | Jupyter Notebook 94% · Python 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-22 (6d ago) |
+| 🕒 **Last activity** | 2026-12-22 (7d ago) |
 | 📅 **Created** | 2023-08-15 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

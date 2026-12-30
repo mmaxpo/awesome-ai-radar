@@ -30,13 +30,13 @@
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 184.5 MB |
+| 💾 **Size** | 184.6 MB |
 | 🌐 **Website** | https://scikit-learn.org |
 
 ## 📦 Recent releases
 
 ### [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — Scikit-learn 1.10.0
-<sub>2026-12-10 · 19d ago</sub>
+<sub>2026-12-10 · 20d ago</sub>
 
 > We're happy to announce the 1.10.0 release.
 > You can read the release highlights under https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_10_0.html and the long version of the change log under https://scikit-learn.org/stable/whats_new/v1.10.html
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [FIX Check the shape of `coef_`, the Gram matrix and `Xy` in coordinat…](https://github.com/scikit-learn/scikit-learn/commit/5339bb0965fddbb2d876ac25fd2688ac923c0417) | adrinjalali |
+| 2026-12-29 | [TST Fixes and improvements to str vs int common classification metric…](https://github.com/scikit-learn/scikit-learn/commit/97ac2013624427fc78f2e67aaf1e2641ec7a273b) | lucyleeow |
+| 2026-12-29 | [FEA: `DecisionTreeRegressor`: add pinball loss support / quantile reg…](https://github.com/scikit-learn/scikit-learn/commit/663cf5f5592f0b22c5d54ae31bcb64a85baeaff6) | cakedev0 |
 | 2026-12-29 | [DOC improve User Guide on Linear Models - Logistic Regression (#35803)](https://github.com/scikit-learn/scikit-learn/commit/6afecfc86c8d920887dc6a26f8a3bbb043d7393b) | lorentzenchr |
 | 2026-12-29 | [ENH faster multiclass newton-cd with intercept: update intercepts per…](https://github.com/scikit-learn/scikit-learn/commit/0693661b63f75d66d86ffa4382c37f1505c12f4d) | lorentzenchr |
 | 2026-12-28 | [:lock: :robot: CI Update lock files for free-threaded CI build(s) :lo…](https://github.com/scikit-learn/scikit-learn/commit/56bd8ca33cd82c83da38e13240b8e7746d3b79c5) | scikit-learn-bot |
@@ -101,9 +104,6 @@
 | 2026-12-28 | [:lock: :robot: CI Update lock files for array-api CI build(s) :lock: …](https://github.com/scikit-learn/scikit-learn/commit/d42d576f9e7bc59b37705a868c45a9311bbc98d6) | scikit-learn-bot |
 | 2026-12-28 | [:lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: …](https://github.com/scikit-learn/scikit-learn/commit/cea9b2e87346628cd2a41d460f3b84d570440aa4) | scikit-learn-bot |
 | 2026-12-28 | [:lock: :robot: CI Update lock files for lint CI build(s) :lock: :robo…](https://github.com/scikit-learn/scikit-learn/commit/1198705f6d629fbedb6a0b77848f4f7efe0ade00) | scikit-learn-bot |
-| 2026-12-24 | [TST fix all warnings in tests of `sklearn.preprocessing` (#35788)](https://github.com/scikit-learn/scikit-learn/commit/d7914e80432c3d0ae44911ab67b4aeb0e3c2d391) | lorentzenchr |
-| 2026-12-24 | [TST fix all warnings in tests of `sklearn.gaussian_process` (#35792)](https://github.com/scikit-learn/scikit-learn/commit/a15d80b889682cc1b1a5f30ad14c4d66ad825e25) | lorentzenchr |
-| 2026-12-24 | [TST fix all warnings in tests of `sklearn.feature_selection` (#35785)](https://github.com/scikit-learn/scikit-learn/commit/93210b049083992802bb4a977668906d9b74fbd8) | lorentzenchr |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

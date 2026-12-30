@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.3k |
-| 🍴 **Forks** | 135 |
-| 🐞 **Open issues + PRs** | [20](https://github.com/ancsemi/Haven/issues) |
+| 🍴 **Forks** | 136 |
+| 🐞 **Open issues + PRs** | [21](https://github.com/ancsemi/Haven/issues) |
 | 💻 **Languages** | JavaScript 82% · HTML 9% · CSS 8% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v4.33.0](https://github.com/ancsemi/Haven/releases/tag/v4.33.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 26.5 MB |
+| 💾 **Size** | 27.3 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
+### [v4.35.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.35.0-beta.1) — Haven 4.35.0-beta.1 _(pre-release)_
+<sub>2026-12-30 · today</sub>
+
+> Early access build, for servers with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image. It has everything in 4.34.0-beta.2, plus:
+> **Added**
+> - **Sign in with your browser.** Haven Desktop's sign-in page has a button that opens your server in your own browser, where your password manager works. You confirm there, and type the 6 digit code it shows into the app. Your encrypted DMs unlock in the app too, and the server never sees the key. Your other devices are told about the new sign-in, the audit log records it, and the admin account confirms its password first. With Haven Desktop 1.10 and older, use the Copy link button and paste it into your browser. Admins can turn it off in Settings > Admin > Security.
+> - "Delete forever" on an entry in the Message Logs, for when a member asks for something to be removed for good. It takes the saved message, its earlier versions and its files, preserved or not. Only the admin has it, and the audit log records it (asked for by MutantRabbit767).
+> - People with the Manage Server permission can remove an entry from the Shippy Container leaderboard. Only the admin account could.
+> **Changed**
+> …
+
 ### [v4.34.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.34.0-beta.2) — Haven 4.34.0-beta.2 _(pre-release)_
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > Early access build. It has everything in 4.34.0-beta.1, plus:
 > **Changed**
@@ -47,7 +58,7 @@
 > …
 
 ### [v4.34.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.34.0-beta.1) — Haven 4.34.0-beta.1 _(pre-release)_
-<sub>2026-12-24 · 5d ago</sub>
+<sub>2026-12-24 · 6d ago</sub>
 
 > Early access build. It has everything in 4.33.0, plus:
 > **Added**
@@ -58,7 +69,7 @@
 > …
 
 ### [v4.33.0](https://github.com/ancsemi/Haven/releases/tag/v4.33.0) — Haven 4.33.0
-<sub>2026-12-24 · 5d ago</sub>
+<sub>2026-12-24 · 6d ago</sub>
 
 > Updating is recommended for everyone: this release includes the security fixes from 4.32.1.
 > If you run bots: in DMs and group chats a bot now has to send its messages encrypted. A bot that still sends plain text there gets an error that says what to change. Bots in channels are not affected.
@@ -69,7 +80,7 @@
 > …
 
 ### [v4.33.0-beta.4](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.4) — Haven 4.33.0-beta.4 _(pre-release)_
-<sub>2026-12-22 · 6d ago</sub>
+<sub>2026-12-22 · 7d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image. It has the same security fixes as 4.32.1, so please update.
 > Changes since 4.33.0-beta.3:
@@ -79,29 +90,20 @@
 > - Bots made by members who are not the admin follow the same rules as the person who made them: auto-mod applies to what they post, and they can only ping @everyone, @here or a role if that person can.
 > …
 
-### [v4.32.1](https://github.com/ancsemi/Haven/releases/tag/v4.32.1) — Haven 4.32.1
-<sub>2026-12-22 · 6d ago</sub>
-
-> A security update for every Haven server. Please update when you can.
-> - A round of security fixes across the server, from a full review of the code: game scores, message handling, moderation, roles, sign-in, bots and profiles all got stricter checks.
-> - The Shippy Container leaderboard only takes scores from rounds the server can confirm. An admin can remove an entry with the ✕ next to it.
-> - Bots made by members who are not the admin follow the same rules as the person who made them: auto-mod applies to what they post, and they can only ping @everyone, @here or a role if that person can. Bots made by the admin work as before.
-> Nothing needs changing in your settings, and there are no new features in this one. Servers on early access get the same fixes in 4.33.0-beta.4.
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [Release 4.35.0-beta.1](https://github.com/ancsemi/Haven/commit/f00b9cc81a4ac1a4825cbdb79f238735cb558a1e) | ancsemi |
+| 2026-12-30 | [Delete self-destructing messages on time when a timer fires early](https://github.com/ancsemi/Haven/commit/9363a517744de2f36c0bec9c462ad44274270f47) | ancsemi |
+| 2026-12-30 | [Add sign in with your browser for Haven Desktop](https://github.com/ancsemi/Haven/commit/816a9f94e4db10d063c95ec2f3ab8833f97decbb) | ancsemi |
+| 2026-12-30 | [Give every test server its own port](https://github.com/ancsemi/Haven/commit/7aa584f96c1b37f5ecb08607eb215caf5cd60dfb) | ancsemi |
+| 2026-12-30 | [Let the admin delete one saved message for good](https://github.com/ancsemi/Haven/commit/e3d64c9a7c16b459c65dc5588609417dd0623515) | ancsemi |
+| 2026-12-30 | [Give per-channel thread lookups their own allowance](https://github.com/ancsemi/Haven/commit/accc888e58d2688151c91c3db77c258d8e9f0d48) | ancsemi |
+| 2026-12-29 | [Wait between retries of clashing PostgreSQL changes (#5781)](https://github.com/ancsemi/Haven/commit/57a2c735ad95cf42301d0ea16170064e2a83a2c0) | ancsemi |
+| 2026-12-29 | [Let Haven Desktop say when the open chat is in front](https://github.com/ancsemi/Haven/commit/9cb72ea48ca467988ccb811808053a4806e2fbf3) | ancsemi |
+| 2026-12-29 | [Run game windows apart from the chat page so they do not freeze](https://github.com/ancsemi/Haven/commit/b3f6b5d837a8d6cd4d1e135c8b5ac4e3fbb56724) | ancsemi |
 | 2026-12-28 | [Line up window button rows and show the Send later list](https://github.com/ancsemi/Haven/commit/81cf302f8c69b60039124f8dfd1871dcc1f2c014) | ancsemi |
-| 2026-12-28 | [Keep the open channel when someone else starts a DM, clear read DM ba…](https://github.com/ancsemi/Haven/commit/7bdc34c212690b14e77d8bff3c162779215a0338) | ancsemi |
-| 2026-12-28 | [Disconnect every device when someone deletes their account](https://github.com/ancsemi/Haven/commit/2970e57cee5bac26446f29ff97f599c28ebbf0da) | ancsemi |
-| 2026-12-28 | [Keep people signed in after a rename with idle sign-out on](https://github.com/ancsemi/Haven/commit/2d203fb4fff6e65a5b450c94ec0e8836a6bd7c44) | ancsemi |
-| 2026-12-28 | [Show messages moved into the channel you have open](https://github.com/ancsemi/Haven/commit/1a9c08ca88895c91c94374cf8c7af6da45bf2897) | ancsemi |
-| 2026-12-28 | [Show Desktop menu settings as they are when changed from its menus](https://github.com/ancsemi/Haven/commit/373770e8cb73dc3aeb94925ca97d02658055628f) | ancsemi |
-| 2026-12-28 | [Let Manage Server remove leaderboard scores](https://github.com/ancsemi/Haven/commit/d5ea786be6b7565567a9b0b333be3564d87b7207) | ancsemi |
-| 2026-12-28 | [List the merged translations and database work in the changelog](https://github.com/ancsemi/Haven/commit/22c9e744d1e62f368838a57ae09fb731e6a73ef7) | ancsemi |
-| 2026-12-28 | [Let admins enter the voice relay's local address (#6048)](https://github.com/ancsemi/Haven/commit/b2d9bb8a81260b0d44d7e89087ccd72eba21dadf) | ancsemi |
-| 2026-12-28 | [Load server settings after several quick reloads](https://github.com/ancsemi/Haven/commit/7b6c61b8bd8a9a0f8e643147447132d9ffe5317e) | ancsemi |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 51.0k |
-| 🍴 **Forks** | 20.9k |
+| 🍴 **Forks** | 21.0k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/pandas-dev/pandas/issues) |
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 423.7 MB |
+| 💾 **Size** | 423.8 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 28d ago</sub>
+<sub>2026-11-30 · 29d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.1.0rc0](https://github.com/pandas-dev/pandas/releases/tag/v3.1.0rc0) — pandas 3.1.0rc0 _(pre-release)_
-<sub>2026-09-30 · 2mo ago</sub>
+<sub>2026-09-30 · 3mo ago</sub>
 
 > We are pleased to announce a release candidate for pandas 3.1.0.
 > See the [whatsnew](https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html) for a list of all the changes.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [BUG: fix segfault in resample with a column named "_cache" (#73222)](https://github.com/pandas-dev/pandas/commit/359127de8d6d03cc9113efa5d305a09d467d7831) | DiegoCraft26 |
+| 2026-12-29 | [BUG: Respect the color cycle in grouped scatter plots #59846 (#73341)](https://github.com/pandas-dev/pandas/commit/dfd0262a9309ef730959ca486f503474882beee4) | DeepRushil |
+| 2026-12-29 | [BUG: Fix read_stata with tuple columns (#73225)](https://github.com/pandas-dev/pandas/commit/e958c27775e4ea023daa3b5efcff5add16c57dae) | haseeb621 |
+| 2026-12-29 | [BUG: DataFrame.align and Series.align accept invalid join values (#73…](https://github.com/pandas-dev/pandas/commit/7463557a10dc33bcb40f3b53a69c74a53264fc56) | rashedrana |
+| 2026-12-29 | [BUG: sort_values reorders ties in already-sorted data (GH#59092) (#72…](https://github.com/pandas-dev/pandas/commit/e281233494437bbdf6d0bbbc738a8e2f839aea4f) | jbrockmendel |
 | 2026-12-28 | [DOC clarify and expand weights parameter in plot.kde (#72376)](https://github.com/pandas-dev/pandas/commit/784e1bab7bf51a49de967e02395e9bd6352886be) | var12958 |
 | 2026-12-28 | [ENH: add numeric_only to GroupBy.diff and GroupBy.pct_change (GH#5694…](https://github.com/pandas-dev/pandas/commit/5dedc922537c7a54f2ffc9df87c4f2f0ca15c54f) | jbrockmendel |
 | 2026-12-27 | [CI: Update pixi.lock (#73311)](https://github.com/pandas-dev/pandas/commit/e398c4f39b69f77267604d3497d8a5d25175c459) | github-actions[bot] |
 | 2026-12-25 | [BUG: DataFrame(dict) not copying object str arrays inferred as python…](https://github.com/pandas-dev/pandas/commit/f6b3856d5baf960c829c804278301d07d730e34d) | jbrockmendel |
 | 2026-12-25 | [DEPR: positional option arguments in read_sql, read_sql_query, read_s…](https://github.com/pandas-dev/pandas/commit/519bb2edaac1f3c5648ff6c231cb6679f5aa77f5) | jbrockmendel |
-| 2026-12-25 | [BUG: raise on out-of-range level in DataFrame.unstack (#73218)](https://github.com/pandas-dev/pandas/commit/4c44177ea3590f33c0f786abd6e9bd43ca506019) | jafersathikb48 |
-| 2026-12-25 | [PERF: improve StringArray.isna for common case of mostly strings (#73…](https://github.com/pandas-dev/pandas/commit/20a995914fcdc40759d8acf7c69ef30171283007) | jorisvandenbossche |
-| 2026-12-25 | [DOC: add requirements for listing a project on the ecosystem page (#7…](https://github.com/pandas-dev/pandas/commit/323d0ddb9904a436b50b0b6ba4603d7845109cd6) | rhshadrach |
-| 2026-12-24 | [BUG: arrow-backed Series.dt exposing datetime attributes on durations…](https://github.com/pandas-dev/pandas/commit/cf335f519551a2c0aaa6b05d0ff032b955b0d57c) | jbrockmendel |
-| 2026-12-24 | [BUG: Index.sort_values ignoring a list passed as ascending (#73022)](https://github.com/pandas-dev/pandas/commit/7634578d73b02ac220c17062d241825f558c7dad) | jbrockmendel |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

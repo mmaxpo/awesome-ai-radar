@@ -22,21 +22,65 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [19](https://github.com/pypa/pipenv/issues) |
-| 💻 **Languages** | Python 84% · HTML 16% |
+| 🐞 **Open issues + PRs** | [6](https://github.com/pypa/pipenv/issues) |
+| 💻 **Languages** | Python 85% · HTML 15% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2017-01-20 |
-| 📦 **Latest release** | [v2026.19.0](https://github.com/pypa/pipenv/releases/tag/v2026.19.0) — 2026-12-28 |
+| 📦 **Latest release** | [v2026.20.3](https://github.com/pypa/pipenv/releases/tag/v2026.20.3) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 239.5 MB |
+| 💾 **Size** | 240.7 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
+### [v2026.20.3](https://github.com/pypa/pipenv/releases/tag/v2026.20.3) — Release v2026.20.3
+<sub>2026-12-30 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Bug Fixes**
+> - Fixed handling of archive order and exact names for sdist hard links; hard links without a corresponding file member are now rejected.
+> - Fixed importing of named editable VCS requirements.
+> - Fixed writing of dotted package keys (e.g. `package.extras`) as a single inline table in the Pipfile.
+> ---
+> …
+
+### [v2026.20.2](https://github.com/pypa/pipenv/releases/tag/v2026.20.2) — Release v2026.20.2
+<sub>2026-12-30 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Bug Fixes**
+> **Dependency Resolution & Locking**
+> - Fixed an issue where distribution links that resolve in a cycle were not properly rejected
+> - Fixed an issue where distribution links cycling through a subpath are now correctly rejected
+> - Fixed repeated use of resolved directory links being incorrectly disallowed
+> …
+
+### [v2026.20.1](https://github.com/pypa/pipenv/releases/tag/v2026.20.1) — Release v2026.20.1
+<sub>2026-12-30 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Bug Fixes**
+> **Installation & Uninstall**
+> - Keep dependencies of pinned packages on uninstall
+> - Add upgraded dev editables to dev-packages
+> **Upgrade**
+> …
+
+### [v2026.20.0](https://github.com/pypa/pipenv/releases/tag/v2026.20.0) — Release v2026.20.0
+<sub>2026-12-30 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Bug Fixes**
+> - Fixed duplicate member detection in distribution archives to correctly recognize tar directory entries during sdist checks.
+> - Fixed `pipenv uninstall --skip-lock` to leave an incomplete lockfile unchanged rather than modifying it.
+> - Fixed `pipenv run` to pass the expanded inline `PATH` to child processes, and to use each script step's own `PATH` when resolving its command.
+> - Fixed the dependency graph (`pipenv graph`) to skip dependencies of ignored packages.
+> …
+
 ### [v2026.19.0](https://github.com/pypa/pipenv/releases/tag/v2026.19.0) — Release v2026.19.0
-<sub>2026-12-28 · yesterday</sub>
+<sub>2026-12-28 · 2d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **What's New**
@@ -46,62 +90,20 @@
 > - **`pipenv attest`** – Verify PyPI PEP 740 attestations for installed packages.
 > …
 
-### [v2026.18.0](https://github.com/pypa/pipenv/releases/tag/v2026.18.0) — Release v2026.18.0
-<sub>2026-12-27 · 2d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Bug Fixes**
-> - **Virtual environment management**
->   - Recreate a virtualenv in the same location and keep the destination path consistent across retries
->   - Abort virtualenv replacement if partial removal leaves it in a broken state; keep retrying when mounted on a volume
->   - Keep the existing virtualenv when `--python` names the Python already in use
-> …
-
-### [v2026.17.4](https://github.com/pypa/pipenv/releases/tag/v2026.17.4) — Release v2026.17.4
-<sub>2026-12-26 · 3d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Performance**
-> - Improved startup time by deferring loading of `urllib3`, `ssl`, and `http.client` modules until they are needed
-> **Fixed**
-> - Expanded variables in `WORKON_HOME` environment setting again
-> - Excluded paths with query parameters from PyPI mirror URL matching
-> …
-
-### [v2026.17.3](https://github.com/pypa/pipenv/releases/tag/v2026.17.3) — Release v2026.17.3
-<sub>2026-12-25 · 4d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Fixed**
-> - Reject overlapping dev pins before writing pylock to prevent invalid lock file generation
-> - Restore installable development lock for releases to ensure correct dependency resolution
-> - Reject overlapping development dependency pins before writing the lockfile, preventing invalid lock states
-> - Restore installable development lock for release workflows
-> …
-
-### [v2026.17.1](https://github.com/pypa/pipenv/releases/tag/v2026.17.1) — Release v2026.17.1
-<sub>2026-12-25 · 4d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Fixed**
-> - Reuse cached Simple API responses during `pylock` generation to avoid redundant network requests when the warm cache contains valid data
-> ---
-> 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.17.0...v2026.17.1
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Merge pull request #7101 from Ibrahem-al/fix/script-sequence-path](https://github.com/pypa/pipenv/commit/24e9a4eaba962bbfa3474dd6b3c11d4e94d4f692) | matteius |
-| 2026-12-29 | [Merge pull request #7096 from zimingwu18/feat/pylock-attestation-iden…](https://github.com/pypa/pipenv/commit/7baea9c3f6f636a2c4e013d6b52d3ad98c703570) | matteius |
-| 2026-12-29 | [Merge pull request #7097 from ksuvar/fix-pipenv-extra-categories](https://github.com/pypa/pipenv/commit/d4ba30b90d7249682ac20a61eaae82935a6a9464) | matteius |
-| 2026-12-29 | [fix(run): use each script step's PATH to find its command](https://github.com/pypa/pipenv/commit/11548f2b0cf1d8ed40906f0d76dab365df160a41) | Ibrahem-al |
-| 2026-12-29 | [fix: require fully qualified HTTPS provenance URLs and validate redir…](https://github.com/pypa/pipenv/commit/35b4ead3874eed78b84eb8a578ec5b506ba663a0) | zimingwu18 |
-| 2026-12-29 | [fix: do not turn --extras into categories for pyproject.toml projects](https://github.com/pypa/pipenv/commit/11cbaf8b15f246c3d689b733aa3b15e5948ddc07) | ksuvar |
-| 2026-12-29 | [Merge pull request #7099 from ksuvar/fix/install-resolver](https://github.com/pypa/pipenv/commit/fba06d0350e4e881ee6a326b0aea7e5a2de1a25f) | matteius |
-| 2026-12-29 | [news: name the fragment after the pull request](https://github.com/pypa/pipenv/commit/949b41823cbed531ec042aee9983ef418cb80bbd) | ksuvar |
-| 2026-12-29 | [fix: keep the selected resolver when installing a package](https://github.com/pypa/pipenv/commit/83eaf7f04f07aeebdb46f62c11e176bdf368b774) | ksuvar |
-| 2026-12-29 | [Merge pull request #7098 from jimmyallinai/fix/sdist-member-escape](https://github.com/pypa/pipenv/commit/f6440ff0a6330e5479a8e273c5cd95a01a77dafd) | matteius |
+| 2026-12-30 | [Merge pull request #7155 from leninworld/fix/script-signal-status](https://github.com/pypa/pipenv/commit/6b82950a28ff002e8599703ebb079fe2503c3315) | matteius |
+| 2026-12-30 | [Merge pull request #7158 from pypa/fix/python-316-prerelease](https://github.com/pypa/pipenv/commit/307c40b335bb29ee0cb87674c1007a0ca2bb068b) | matteius |
+| 2026-12-30 | [fix: preserve Python prereleases when locking and creating projects](https://github.com/pypa/pipenv/commit/1403c946cb4fbe3ce7ffc7133aeb514d70da4ca5) | matteius |
+| 2026-12-30 | [fix: report signals as 128 plus their number in script lists](https://github.com/pypa/pipenv/commit/d94b28c51b8eb265eeb975954d56e67f36d4b7e7) | leninworld |
+| 2026-12-30 | [Merge pull request #7153 from pypa/ci/python-316-alpha](https://github.com/pypa/pipenv/commit/b08036f82cb56150786e3bfc26ba4b16492ddd88) | matteius |
+| 2026-12-30 | [chore: link the Python 3.16 CI release note to #7153](https://github.com/pypa/pipenv/commit/3e226d332d1a45df02a5d1fef8ed5e50f60867aa) | matteius |
+| 2026-12-30 | [chore: test Python 3.16 prereleases on Linux, macOS and Windows](https://github.com/pypa/pipenv/commit/473c39c0cbe8496825ab5f4248edc0dda650a8e5) | matteius |
+| 2026-12-30 | [Merge pull request #7151 from pypa/fix/default-transitive-index](https://github.com/pypa/pipenv/commit/fde96dca1968eddeaeff4c714ecabcb5c8c59087) | matteius |
+| 2026-12-30 | [chore: link the index fix release note to #7151](https://github.com/pypa/pipenv/commit/497791679b72b9314a3a57796ef0d2a14fe141bd) | matteius |
+| 2026-12-30 | [fix: restrict pure-Python resolution to the selected index](https://github.com/pypa/pipenv/commit/65e4cd579a8ddf07caae0efb8833b4605e376d80) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

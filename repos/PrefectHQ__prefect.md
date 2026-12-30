@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 24.4k |
 | 🍴 **Forks** | 2.8k |
-| 🐞 **Open issues + PRs** | [905](https://github.com/PrefectHQ/prefect/issues) |
-| 💻 **Languages** | Python 80% · TypeScript 20% |
+| 🐞 **Open issues + PRs** | [877](https://github.com/PrefectHQ/prefect/issues) |
+| 💻 **Languages** | Python 80% · TypeScript 19% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `workflow` `data-engineering` `data-science` `workflow-engine` `prefect` `infrastructure` `ml-ops` `data-ops` `automation` `orchestration` `data` `observability` `pipeline` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2018-06-29 |
 | 📦 **Latest release** | [3.9.9](https://github.com/PrefectHQ/prefect/releases/tag/3.9.9) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 255.3 MB |
+| 💾 **Size** | 256.1 MB |
 | 🌐 **Website** | https://prefect.io |
 
 ## 📦 Recent releases
 
+### [3.9.10.dev4](https://github.com/PrefectHQ/prefect/releases/tag/3.9.10.dev4) — 3.9.10.dev4: Nightly Development Release _(pre-release)_
+<sub>2026-12-30 · today</sub>
+
+> **What's Changed**
+> **Enhancements ➕➕**
+> * Warn when blocks receive unexpected fields by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/22772
+> **Development & Tidiness 🧹**
+> * Fix flaky `test_concurrency_context_releases_slots_async` and `wait_for_server` tests by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24692
+> * Fix flaky `test_initial_connection_backoff_timing` by scoping `asyncio.sleep` patch by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24696
+> …
+
 ### [3.9.10.dev3](https://github.com/PrefectHQ/prefect/releases/tag/3.9.10.dev3) — 3.9.10.dev3: Nightly Development Release _(pre-release)_
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-29 · yesterday</sub>
 
 > **What's Changed**
 > **Bug Fixes 🐞**
@@ -47,7 +58,7 @@
 > …
 
 ### [3.9.10.dev2](https://github.com/PrefectHQ/prefect/releases/tag/3.9.10.dev2) — 3.9.10.dev2: Nightly Development Release _(pre-release)_
-<sub>2026-12-24 · 5d ago</sub>
+<sub>2026-12-24 · 6d ago</sub>
 
 > **What's Changed**
 > **Uncategorized**
@@ -56,7 +67,7 @@
 > **Full Changelog**: https://github.com/PrefectHQ/prefect/compare/3.9.10.dev1...3.9.10.dev2
 
 ### [3.9.10.dev1](https://github.com/PrefectHQ/prefect/releases/tag/3.9.10.dev1) — 3.9.10.dev1: Nightly Development Release _(pre-release)_
-<sub>2026-12-23 · 6d ago</sub>
+<sub>2026-12-23 · 7d ago</sub>
 
 > **What's Changed**
 > **Uncategorized**
@@ -64,7 +75,7 @@
 > **Full Changelog**: https://github.com/PrefectHQ/prefect/compare/3.9.9...3.9.10.dev1
 
 ### [3.9.9](https://github.com/PrefectHQ/prefect/releases/tag/3.9.9) — 3.9.9 - Put the rest on my Tab
-<sub>2026-12-22 · 6d ago</sub>
+<sub>2026-12-22 · 7d ago</sub>
 
 > **New Features 🎉**
 > * Add a command to install shell completion for the Prefect CLI by [@devin-ai-integration](https://github.com/apps/devin-ai-integration)[bot] in [#24463](https://github.com/PrefectHQ/prefect/pull/24463)
@@ -74,31 +85,20 @@
 > * Show all logs from `prefect task-run logs` by default; use `--num-logs` to limit output by [@parabol123654](https://github.com/parabol123654) in [#24406](https://github.com/PrefectHQ/prefect/pull/24406)
 > …
 
-### [3.9.9.dev6](https://github.com/PrefectHQ/prefect/releases/tag/3.9.9.dev6) — 3.9.9.dev6: Nightly Development Release _(pre-release)_
-<sub>2026-12-22 · 7d ago</sub>
-
-> **What's Changed**
-> **Development & Tidiness 🧹**
-> * Fix flaky test-projects copytree race by ignoring __pycache__ by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24529
-> * Fix `hosted_api_server` startup hang and `open_process` cleanup on exception by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24493
-> * Fix flaky cache expiration tests in `tests/test_task_engine.py` by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24531
-> **Uncategorized**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Trim redundant SDK tests and run the SMB and pickle checks (#24699)](https://github.com/PrefectHQ/prefect/commit/8bf3b6013874753e0f6ec2883747a64369e9259b) | devin-ai-integration[bot] |
-| 2026-12-29 | [Fix slot release when global concurrency limit is lowered to 0 (#24622)](https://github.com/PrefectHQ/prefect/commit/c104ba580cb68d562c5e0fa19ec7ffd8bc1d21ea) | devin-ai-integration[bot] |
-| 2026-12-29 | [chore(deps): Update npm dependencies (#24687)](https://github.com/PrefectHQ/prefect/commit/92e51b6b5f12021a86010db5ca57f9a4e5457702) | prefect-renovate[bot] |
-| 2026-12-29 | [chore(deps): Update github actions (#24686)](https://github.com/PrefectHQ/prefect/commit/de0d3619309b6e78791bc965cf26ccf361bf8ec7) | prefect-renovate[bot] |
-| 2026-12-29 | [Accept datetimes without a timezone in the graph and schedule endpoin…](https://github.com/PrefectHQ/prefect/commit/ff4adc278f1e155ccef96bb4259e43377bcd1e09) | Krish231204 |
-| 2026-12-29 | [Sync UI v2 OpenAPI types for memo_store_path (#24668)](https://github.com/PrefectHQ/prefect/commit/a5a9036f5ba4287acae04e69f3a6934708762cfe) | g-ringeisen |
-| 2026-12-29 | [docs: make the ECS secret policy and work pool environment valid JSON…](https://github.com/PrefectHQ/prefect/commit/d0cde68e03cfe75f6cb5ab4f49493b49523a29bf) | luxiaoyu070 |
-| 2026-12-29 | [docs: improve integration logo contrast in dark mode (#24635)](https://github.com/PrefectHQ/prefect/commit/bdea4a6727b35dc4281e75270896496fd7209006) | aahanaahir22 |
-| 2026-12-28 | [Make the sender and GreeterInput snippets self-contained (#24614)](https://github.com/PrefectHQ/prefect/commit/9b20750f2a9f4ef4d509a9a940c03bd68de22af8) | Lushiyao5 |
-| 2026-12-28 | [Import flow in the remote daemonization example (#24613)](https://github.com/PrefectHQ/prefect/commit/5752307edf65c06d0d88ca70575eab81f56d3655) | Lushiyao5 |
+| 2026-12-29 | [docs: Add release notes for `prefect-shell==0.4.1` (#24611)](https://github.com/PrefectHQ/prefect/commit/ddcf5b0d349253c71549535f418bb1190720c27b) | devin-ai-integration[bot] |
+| 2026-12-29 | [docs: Add release notes for `prefect-aws==0.8.5` (#24697)](https://github.com/PrefectHQ/prefect/commit/03072d064f9353aef4b043065b91e46e454001e9) | devin-ai-integration[bot] |
+| 2026-12-29 | [Fix `wait(futures, timeout=0)` classification and completion draining…](https://github.com/PrefectHQ/prefect/commit/9d1e55d123887d8cb7a1facc2c2641d081730d95) | devin-ai-integration[bot] |
+| 2026-12-29 | [Fix flaky `test_full_handshake_after_connection` by awaiting connecti…](https://github.com/PrefectHQ/prefect/commit/ba0a56b19a8e15dc37732c194cb8ffec306c10ea) | devin-ai-integration[bot] |
+| 2026-12-29 | [Skip database-free server tests in SQLite CI (#24731)](https://github.com/PrefectHQ/prefect/commit/6bd5cb3a9e635a1d901ead98cb77dc3e5da4cb51) | devin-ai-integration[bot] |
+| 2026-12-29 | [Keep dots in the default `GitRepository` directory name (#24725)](https://github.com/PrefectHQ/prefect/commit/ceae7a9edb88ae07fdbfac6bd158d9e12663b1a5) | kamalbuilds |
+| 2026-12-29 | [Keep IPv6 brackets in `strip_auth_from_url` (#24724)](https://github.com/PrefectHQ/prefect/commit/6f33a3ac58dfca393f4b2b732620513674a15b3c) | kamalbuilds |
+| 2026-12-29 | [Let `Task.with_options` replace an inherited `cache_key_fn` or `cache…](https://github.com/PrefectHQ/prefect/commit/a42924d3adb8fa48c8b5d64cc12e2fb0629b8c13) | kunalgoesbyken |
+| 2026-12-29 | [fix(schema): merge duplicate error nodes and preserve required proper…](https://github.com/PrefectHQ/prefect/commit/c4fdee2b1da1e5831ef4747f3f42fad77113183c) | Jake-Jiahao-Pan |
+| 2026-12-29 | [fix(timeout): only convert CancelledError when the scope itself timed…](https://github.com/PrefectHQ/prefect/commit/4f1710e8fe582a4b0e9b2bfeac792b582c3b6e12) | Pooria82 |
 
 [See all commits ↗](https://github.com/PrefectHQ/prefect/commits)
 

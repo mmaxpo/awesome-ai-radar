@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `django` |
-| 🕒 **Last activity** | 2026-12-26 (2d ago) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2013-08-08 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1.7 MB |
+| 💾 **Size** | 1.8 MB |
 | 🌐 **Website** | https://whitenoise.readthedocs.io |
 
 ## 📦 Recent releases
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [Generate llms.txt with sphinx-llm (#754)](https://github.com/evansd/whitenoise/commit/8d584bcbdcb558dd7cbd1ed88c8ed09c2cf07754) | adamchainz |
 | 2026-12-26 | [Upgrade dependencies (#751)](https://github.com/evansd/whitenoise/commit/d1565b2e68a47b6c192e7e15bc158c4728a0617f) | adamchainz |
 | 2026-12-26 | [Lock GitHub Actions (#750)](https://github.com/evansd/whitenoise/commit/02548c1a99bc423413ff9f4092e600dec9646767) | adamchainz |
 | 2026-12-21 | [Build documentation on Python 3.14 (#747)](https://github.com/evansd/whitenoise/commit/fea8ad054b4bbe930a1229827e68b5e48eb3689b) | adamchainz |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-17 | [Migrate from pre-commit to prek (#743)](https://github.com/evansd/whitenoise/commit/f6532a30e9fc6c1dae7af9a02c0845173e8bbbcd) | adamchainz |
 | 2026-11-13 | [Get test coverage to 100% (#737)](https://github.com/evansd/whitenoise/commit/e7e26f1145ffcc09448b478a5a7334681f8252bb) | adamchainz |
 | 2026-11-13 | [Enable tests in tests/test_string_utils.py (#736)](https://github.com/evansd/whitenoise/commit/e1945d7f3963f901ad4937de546dff2abef05f5b) | adamchainz |
-| 2026-11-13 | [Add __slots__ to StaticFile and Redirect (#735)](https://github.com/evansd/whitenoise/commit/09844c513bd8f61d374dc63f3c810944e64bf1f4) | adamchainz |
 
 [See all commits ↗](https://github.com/evansd/whitenoise/commits)
 

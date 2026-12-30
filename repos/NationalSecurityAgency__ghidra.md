@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 104.3k |
+| ⭐ **Stars** | 104.4k |
 | 🍴 **Forks** | 12.0k |
 | 🐞 **Open issues + PRs** | [2.3k](https://github.com/NationalSecurityAgency/ghidra/issues) |
 | 💻 **Languages** | Java 87% · C++ 6% · HTML 4% · C 2% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `software-analysis` `disassembler` `reverse-engineering` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2019-03-01 |
 | 📦 **Latest release** | [Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) — 2026-10-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 418.5 MB |
+| 💾 **Size** | 418.6 MB |
 
 ## 📦 Recent releases
 
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/15e2d889dffc2e7fa2fc78a31410eb46c300c78d) | ghidra1 |
-| 2026-12-28 | [GP-1 Corrected RecoverClassesFromRTTIScript and fixed](https://github.com/NationalSecurityAgency/ghidra/commit/76fc87b692b7642260709439ab89206675601c8c) | ghidra1 |
-| 2026-12-28 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/b3e68660486e6b7c329b65a1780dc75a0f48fd6b) | ryanmkurtz |
-| 2026-12-28 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/0e397333898bfff3b65b3f54d91edd35b6a135e3) | ryanmkurtz |
-| 2026-12-28 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/9f2dd6629dc1010024427a44ba89dd4da772b186) | ryanmkurtz |
-| 2026-12-28 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/23c036223f2a4601a4b91e089289b1a6a73539d6) | ryanmkurtz |
-| 2026-12-28 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/63f58820f5ffc35c8dd35afb9ca988b9edb3014c) | ryanmkurtz |
-| 2026-12-28 | [GP-1 Upgraded all DT Archives](https://github.com/NationalSecurityAgency/ghidra/commit/4fa771371bbdd9cac60e962c203412ebbf0dbbc1) | ghidra1 |
-| 2026-12-28 | [GP-0: Fixing Function Graph](https://github.com/NationalSecurityAgency/ghidra/commit/9d4af46580c0574ff04e5062e514dd971b17f202) | ryanmkurtz |
-| 2026-12-28 | [GP-1 Corrected DT Archive architecture bug](https://github.com/NationalSecurityAgency/ghidra/commit/2b667d71e4ef4747a2dda1993aff1ba40aaafa30) | ghidra1 |
+| 2026-12-30 | [Merge remote-tracking branch 'origin/GP-0_dev747368_PR-10650_dactDMA_…](https://github.com/NationalSecurityAgency/ghidra/commit/b886eb4be099642afacbabe54fe600f47a18212e) | ryanmkurtz |
+| 2026-12-30 | [Merge remote-tracking branch 'origin/GP-0_dev747368_PR-10667_Ali-Raza…](https://github.com/NationalSecurityAgency/ghidra/commit/290111cebef194e1d45c54cb9614573eb7f03abf) | ryanmkurtz |
+| 2026-12-30 | [Merge remote-tracking branch 'origin/GP-0_dev747368_PR-10666_Ali-Raza…](https://github.com/NationalSecurityAgency/ghidra/commit/26adfd0e629e98be60cfb441739e50f0476e2aac) | ryanmkurtz |
+| 2026-12-30 | [Merge remote-tracking branch 'origin/GP-0_dev747368_PR-10665_Ali-Raza…](https://github.com/NationalSecurityAgency/ghidra/commit/13fa322e44fd5c69172819cbcede64635d44f604) | ryanmkurtz |
+| 2026-12-29 | [GP-0 add logging and test for new GET method exist check](https://github.com/NationalSecurityAgency/ghidra/commit/72765ffc794d23ca8fa265db359bb54f7d3c2ba7) | dev747368 |
+| 2026-12-29 | [GP-0 file cert whitespace](https://github.com/NationalSecurityAgency/ghidra/commit/b9c8c6cd3dd4a9ad3eb92dd73731386bc66af34b) | dev747368 |
+| 2026-12-29 | [Merge branch](https://github.com/NationalSecurityAgency/ghidra/commit/75f4a28aec57de59443ab01b2cf8a9142031efed) | ryanmkurtz |
+| 2026-12-29 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/4474c05027c4f5f3c1c2d2407fb4565e65a0ccd8) | ryanmkurtz |
+| 2026-12-29 | [Merge remote-tracking branch 'origin/GP-7742_Dan_speedUpAssemblerCons…](https://github.com/NationalSecurityAgency/ghidra/commit/5c2d2acc0ac2b59d9b84b901e50a94a73d648005) | ryanmkurtz |
+| 2026-12-29 | [GP-7742: Speed up assembler construction (don't use List.indexOf)](https://github.com/NationalSecurityAgency/ghidra/commit/1a51cf1d62b1982d0b6ead19b13775bb18431f7f) | nsadeveloper789 |
 
 [See all commits ↗](https://github.com/NationalSecurityAgency/ghidra/commits)
 

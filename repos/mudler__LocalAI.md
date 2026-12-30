@@ -22,29 +22,29 @@
 |---|---|
 | ⭐ **Stars** | 51.2k |
 | 🍴 **Forks** | 4.8k |
-| 🐞 **Open issues + PRs** | [265](https://github.com/mudler/LocalAI/issues) |
+| 🐞 **Open issues + PRs** | [286](https://github.com/mudler/LocalAI/issues) |
 | 💻 **Languages** | Go 72% · JavaScript 17% · C++ 3% · TypeScript 2% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `ai` `llm` `stable-diffusion` `api` `tts` `musicgen` `audio-generation` `image-generation` `text-generation` `rerank` `distributed` `libp2p` `decentralized` `object-detection` `mcp` `agents` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2023-03-18 |
 | 📦 **Latest release** | [v5.3.1](https://github.com/mudler/LocalAI/releases/tag/v5.3.1) — 2026-12-23 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 315.0 MB |
+| 💾 **Size** | 317.8 MB |
 | 🌐 **Website** | https://localai.io |
 
 ## 📦 Recent releases
 
-### [dev-master](https://github.com/mudler/LocalAI/releases/tag/dev-master) — Development build (642b287) _(pre-release)_
-<sub>2026-12-15 · 13d ago</sub>
+### [dev-master](https://github.com/mudler/LocalAI/releases/tag/dev-master) — Development build (822d47c) _(pre-release)_
+<sub>2026-12-15 · 14d ago</sub>
 
-> Commit: 642b287d66f9861789d86814b449c7316f2ca049
-> Date: 2026-12-29T10:16:04Z
-> Subject: fix(ui): wrap the text of the summary boxes instead of cutting it
+> Commit: 822d47cf00c68959ff70a78472ba345b1c1c9f38
+> Date: 2026-12-30T07:09:00Z
+> Subject: docs(llama-cpp): record the GB10 check of the expert tiles kernel
 > This is an unsupported development build of the master branch. Use a release for anything that matters.
 
 ### [v5.3.1](https://github.com/mudler/LocalAI/releases/tag/v5.3.1)
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > LocalAI 5.3.1 is out!
 > A patch release for 5.3.0. It fixes high host memory use in the llama.cpp backend and collects fixes for the APIs, gallery installs and several backends.
@@ -55,7 +55,7 @@
 > …
 
 ### [v5.3.0](https://github.com/mudler/LocalAI/releases/tag/v5.3.0)
-<sub>2026-12-18 · 10d ago</sub>
+<sub>2026-12-18 · 11d ago</sub>
 
 > <p align="center">
 >   <em><img width="1600" height="640" alt="header-banner" src="https://github.com/user-attachments/assets/e591078d-9e1c-4100-a206-77d189242242" /></em>
@@ -66,7 +66,7 @@
 > …
 
 ### [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)
-<sub>2026-12-05 · 24d ago</sub>
+<sub>2026-12-05 · 25d ago</sub>
 
 > <h1 align="center">
 >   <br>
@@ -77,7 +77,7 @@
 > …
 
 ### [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1)
-<sub>2026-11-30 · 28d ago</sub>
+<sub>2026-11-30 · 29d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [fix(ci): retry apt-get update without the lz4 and xz indexes](https://github.com/mudler/LocalAI/commit/a95f93402cea4da85201d105f5feb21df7379878) | mudler |
-| 2026-12-29 | [fix(ui): wrap the text of the summary boxes instead of cutting it](https://github.com/mudler/LocalAI/commit/642b287d66f9861789d86814b449c7316f2ca049) | mudler |
-| 2026-12-29 | [feat(ui): make Workers the one page for machines (#14339)](https://github.com/mudler/LocalAI/commit/ca3424c9f18197428bcf16ea85dcd1673fd5cf26) | mudler-agent |
-| 2026-12-29 | [feat(llama-cpp): keep the in-place convolution with a drafter loaded](https://github.com/mudler/LocalAI/commit/a04e926a4597f80b43772cfc1f3e8bfd9bf48c16) | mudler |
-| 2026-12-29 | [fix(llama-cpp): report token usage for streamed plain prompts](https://github.com/mudler/LocalAI/commit/2779b0eb146554f69d5c8704b552e97874ce628d) | mudler |
-| 2026-12-29 | [feat(tinyasr): add a CPU speech recognition backend and its models (#…](https://github.com/mudler/LocalAI/commit/0d4d5372ccbde6174e6623985ea570dea0185f06) | mudler-agent |
-| 2026-12-29 | [test(ui): hold the online search answer until the loading state is seen](https://github.com/mudler/LocalAI/commit/cc63351e16f9483bfce74b7cb8001bb8d00a9d84) | mudler |
-| 2026-12-29 | [test(ui): allow sub-pixel rounding in the phone tap target check](https://github.com/mudler/LocalAI/commit/243f07ef2dac99e1944cfa7ae7971e6d3c0c8f9a) | mudler |
-| 2026-12-29 | [fix(ui): restore the original config without a ReferenceError](https://github.com/mudler/LocalAI/commit/0066c999e21ce5969d05d0441ed033b72ec404e3) | mudler |
-| 2026-12-29 | [test(addons): drop the duplicate gallery-ui case](https://github.com/mudler/LocalAI/commit/3284cf2b014bd5e88faac0c7a303391d19cb66fc) | mudler |
+| 2026-12-30 | [fix(distributed): probe a replica again after a call that found no co…](https://github.com/mudler/LocalAI/commit/ed1e008b489f83523a423af004730d9cbe9e12f4) | mudler |
+| 2026-12-30 | [fix(distributed): promote a node only when a route works](https://github.com/mudler/LocalAI/commit/4019e1ef235b4c49c020c34e26b883536fbbc55e) | mudler |
+| 2026-12-30 | [test(e2e): cover the cluster copy with two workers](https://github.com/mudler/LocalAI/commit/1e9f0cc100b1d4e6b87c78931314fb25a672880f) | mudler |
+| 2026-12-30 | [feat(ui): add the cluster copy settings and status](https://github.com/mudler/LocalAI/commit/bd640465ad6947f8d430a873df0d7860aa2fe2c5) | mudler |
+| 2026-12-30 | [feat(prompt-cache): keep a cluster copy of the disk prompt cache](https://github.com/mudler/LocalAI/commit/9c7f8deb360accdf87ad986d87f55e59452f0307) | mudler |
+| 2026-12-30 | [feat(llama-cpp): prepare the disk prompt cache for use by several nodes](https://github.com/mudler/LocalAI/commit/48d79525cc3dfdfa042e954f3f984414b506e9d0) | mudler |
+| 2026-12-30 | [fix(worker): let the ordered shutdown end before the process exits](https://github.com/mudler/LocalAI/commit/eb83b4739fb4c87d695202ba445f2fbec7d998e7) | mudler |
+| 2026-12-30 | [fix(distributed): write the sha256 sidecar of a file staged from S3](https://github.com/mudler/LocalAI/commit/f18e8c90b7f9de2ae0d96337c57e128deb018df3) | mudler |
+| 2026-12-30 | [fix(llama-cpp): copy two missing tests into the grpc-server tree](https://github.com/mudler/LocalAI/commit/789ef8a33593b784ead5c26611406531ac352ccb) | mudler |
+| 2026-12-30 | [feat(addons): add `local-ai addons lint` (LAI-56 F1) (#14375)](https://github.com/mudler/LocalAI/commit/ccce85dfc65bf77a335392ac8c2518fb808e59a4) | rapidfix |
 
 [See all commits ↗](https://github.com/mudler/LocalAI/commits)
 

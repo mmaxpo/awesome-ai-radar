@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 36.6k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [124](https://github.com/NandhaKishorM/laya/issues) |
+| 🐞 **Open issues + PRs** | [131](https://github.com/NandhaKishorM/laya/issues) |
 | 💻 **Languages** | Python 48% · Rust 12% · Java 11% · C# 10% · TypeScript 7% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `calibration` `classification` `decision-model` `huggingface` `jev` `modernbert` `multilingual` `nlp` `python` `pytorch` `routing` `typed-decisions` `zero-shot` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-09-18 |
 | 📦 **Latest release** | [v0.7.1](https://github.com/NandhaKishorM/laya/releases/tag/v0.7.1) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 27.4 MB |
+| 💾 **Size** | 27.3 MB |
 | 🌐 **Website** | https://huggingface.co/convaiinnovations/laya |
 
 ## 📦 Recent releases
 
 ### [v0.7.1](https://github.com/NandhaKishorM/laya/releases/tag/v0.7.1)
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-29 · yesterday</sub>
 
 > **What's Changed**
 > * fix(agno): forward task and lang_guess to remote decisions by @xqnode in https://github.com/NandhaKishorM/laya/pull/1685
@@ -47,12 +47,12 @@
 > …
 
 ### [v0.6.0](https://github.com/NandhaKishorM/laya/releases/tag/v0.6.0)
-<sub>2026-12-09 · 19d ago</sub>
+<sub>2026-12-09 · 20d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.13...v0.6.0
 
 ### [v0.5.13](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.13)
-<sub>2026-12-07 · 21d ago</sub>
+<sub>2026-12-07 · 22d ago</sub>
 
 > **What's Changed**
 > * fix(verify): --record stamps the revision its hashes were measured at by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1607
@@ -63,12 +63,12 @@
 > …
 
 ### [v0.5.12](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.12)
-<sub>2026-12-02 · 26d ago</sub>
+<sub>2026-12-02 · 27d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.11...v0.5.12
 
 ### [v0.5.11](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.11)
-<sub>2026-12-02 · 26d ago</sub>
+<sub>2026-12-02 · 27d ago</sub>
 
 > **What's Changed**
 > * fix(agent): read the checkpoint config and calibration as utf-8-sig by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1612
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [Merge pull request #1820 from NandhaKishorM/docs/readme-vegaml-ai](https://github.com/NandhaKishorM/laya/commit/d4d5d4c8647d755767f392323a2cc757d252dedf) | NandhaKishorM |
+| 2026-12-30 | [docs(readme): link vegaml.ai and state vision at top of README](https://github.com/NandhaKishorM/laya/commit/f3eb988446e3279dbfaf323a11510be0c4238d26) | NandhaKishorM |
+| 2026-12-30 | [Merge pull request #1815 from bujishx/fix/optional-audit-report](https://github.com/NandhaKishorM/laya/commit/c524739cf6dc60d0ec21ef118393ef32c3302778) | NandhaKishorM |
+| 2026-12-29 | [fix(ci): distinguish a single optional audit finding from a failed scan](https://github.com/NandhaKishorM/laya/commit/658b3f499e07f448a3c22e99477df7d7e66f8f13) | bujishx |
 | 2026-12-29 | [chore(release): laya 0.7.1](https://github.com/NandhaKishorM/laya/commit/ea0e4d3c9a319372534542f9f66cae4b3a1a23c9) | NandhaKishorM |
 | 2026-12-26 | [Merge pull request #1782 from GoldArowana/fix/shortlist-cache-f32-b02…](https://github.com/NandhaKishorM/laya/commit/e7d4dfdef93b4db9d86e520c56e4da86a76b9f6f) | NandhaKishorM |
 | 2026-12-26 | [Merge pull request #1781 from GoldArowana/fix/batch-confidence-types-…](https://github.com/NandhaKishorM/laya/commit/97523d73297c01633a7cb38951ee53bb34fbd8ce) | NandhaKishorM |
 | 2026-12-26 | [Merge pull request #1780 from xinpingzh/fix/ts-router-load-lifecycle](https://github.com/NandhaKishorM/laya/commit/b43cc3e20a82bbaaf96dc5bdd68bf4501d2eb9f9) | NandhaKishorM |
 | 2026-12-26 | [Merge pull request #1779 from PerryLink/fix/vega-expected-score-1757](https://github.com/NandhaKishorM/laya/commit/00093e4b090ba7f774fc2f13bf46de73b4c26f7b) | NandhaKishorM |
 | 2026-12-26 | [Merge pull request #1778 from PerryLink/fix/java-router-predict-budgets](https://github.com/NandhaKishorM/laya/commit/ebdc3f661b61f3600225a9edffae20664fbc2e33) | NandhaKishorM |
-| 2026-12-26 | [Merge pull request #1777 from xqnode/fix/ts-router-decide-batch-call-…](https://github.com/NandhaKishorM/laya/commit/528dfc423414ff502ce1266ce5e0004f36bcd6ec) | NandhaKishorM |
-| 2026-12-26 | [Merge pull request #1774 from dante01yoon/claude/java-agent-config-py…](https://github.com/NandhaKishorM/laya/commit/318db694f7ff4d603bb7fff0f2851e563da11cef) | NandhaKishorM |
-| 2026-12-26 | [Merge pull request #1772 from dante01yoon/claude/java-calibration-box…](https://github.com/NandhaKishorM/laya/commit/c6a62848c163029cbc370a8922ef7cdb3ee40af5) | NandhaKishorM |
-| 2026-12-26 | [Merge pull request #1770 from dante01yoon/claude/java-confidence-gate…](https://github.com/NandhaKishorM/laya/commit/fe63333c27356777c782cb559583d4cf15c46930) | NandhaKishorM |
 
 [See all commits ↗](https://github.com/NandhaKishorM/laya/commits)
 

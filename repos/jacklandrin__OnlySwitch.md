@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 6.1k |
 | 🍴 **Forks** | 258 |
-| 🐞 **Open issues + PRs** | [25](https://github.com/jacklandrin/OnlySwitch/issues) |
+| 🐞 **Open issues + PRs** | [26](https://github.com/jacklandrin/OnlySwitch/issues) |
 | 💻 **Languages** | Swift 80% · HTML 16% · JavaScript 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `macos` `swiftui` `statusbar` `menubar-app` `notch` `audioplayer` `dark-mode` `pomodoro-timer` `shortcuts` `composable-architecture` `stagemanager` `widgetkit` `widgets` `ai` `ai-agents` `remote-control` `systemmonitor` `claude-code` `codex` `screenshot` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-28 (yesterday) |
 | 📅 **Created** | 2021-11-30 |
 | 📦 **Latest release** | [release_3.10.3](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.3) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [release_3.10.3](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.3)
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > OnlySwitch 3.10.3 keeps hidden menu bar icons hidden after sleep and adds two OpenAI-compatible services.
 > - **Hide Menu Bar Icons:** on macOS 27, hidden icons could reappear after your Mac slept, its lid closed or its screen locked. They now stay hidden.
@@ -44,7 +44,7 @@
 > OnlySwitch supports Apple silicon and Intel Macs running macOS 14 or later. The Stream Deck plugin is unchanged from 3.10.2 and requires Stream Deck 7.1 or later.
 
 ### [release_3.10.2](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.2)
-<sub>2026-12-27 · 2d ago</sub>
+<sub>2026-12-27 · 3d ago</sub>
 
 > OnlySwitch 3.10.2 improves Only Control in full-screen Spaces and fixes how Hide Windows restores your apps.
 > - **Full-screen apps:** Only Control now opens over other apps in full screen. After you use Hide Windows, the classic popover also continues to open over them.
@@ -53,7 +53,7 @@
 > OnlySwitch supports Apple silicon and Intel Macs running macOS 14 or later. The Stream Deck plugin is unchanged from 3.10.1 and requires Stream Deck 7.1 or later.
 
 ### [release_3.10.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.1)
-<sub>2026-12-26 · 2d ago</sub>
+<sub>2026-12-26 · 3d ago</sub>
 
 > OnlySwitch 3.10.1 adds continuous conversation to Skywalk and fixes issues with model selection and settings.
 > - **Continuous conversation** is available with Codex and Ollama and is off by default. Once enabled, tap the talk shortcut to start listening and tap again to stop. You can interrupt a spoken reply when echo cancellation is working. Holding the shortcut still works as before.
@@ -64,7 +64,7 @@
 > …
 
 ### [release_3.10.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.0)
-<sub>2026-12-25 · 3d ago</sub>
+<sub>2026-12-25 · 4d ago</sub>
 
 > OnlySwitch 3.10.0 introduces Skywalk and adds new ways to find settings, monitor your Mac, and use your menu bar.
 > - **Skywalk (macOS 26 or later)** lets you ask about the screen by voice or text and get step-by-step guidance. Enable actions to run or resume tasks across apps. Risky steps ask for confirmation, and you approve anything Skywalk saves to memory.
@@ -75,7 +75,7 @@
 > …
 
 ### [release_3.9.2](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.2)
-<sub>2026-12-19 · 9d ago</sub>
+<sub>2026-12-19 · 10d ago</sub>
 
 > OnlySwitch 3.9.2 fixes Screen Test and Stream Deck controls and adds more ways to use OnlySwitch Remote.
 > - Screen Test now opens only once, even if you start it repeatedly. You can also end a running test from Remote.

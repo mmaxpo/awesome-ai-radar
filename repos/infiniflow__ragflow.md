@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 96.4k |
-| 🍴 **Forks** | 11.8k |
-| 🐞 **Open issues + PRs** | [1.2k](https://github.com/infiniflow/ragflow/issues) |
-| 💻 **Languages** | Go 72% · TypeScript 22% · C++ 3% · Python 2% |
+| ⭐ **Stars** | 97.0k |
+| 🍴 **Forks** | 11.9k |
+| 🐞 **Open issues + PRs** | [947](https://github.com/infiniflow/ragflow/issues) |
+| 💻 **Languages** | Go 72% · TypeScript 22% · C++ 2% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 215.6 MB |
+| 💾 **Size** | 216.4 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -41,7 +41,7 @@
 > Release nightly created from c98cedfb4a6c6b026bbd84983b1708ea74566770 at 2026-12-29 13:13:30+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · 22d ago</sub>
+<sub>2026-12-07 · 23d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Sync ee files (#24430)](https://github.com/infiniflow/ragflow/commit/c98cedfb4a6c6b026bbd84983b1708ea74566770) | wangq8 |
-| 2026-12-29 | [refactor(canvas): move version resolution into service (#24411)](https://github.com/infiniflow/ragflow/commit/c9b1c0c1d5e583fc8c215f16673ae74645a23e3f) | 6ba3i |
-| 2026-12-29 | [Sync ee files (#24420)](https://github.com/infiniflow/ragflow/commit/c3bbe62c62123d7b23880a84c6d7c49ad4c706b1) | wangq8 |
-| 2026-12-29 | [feat(agent): add Scrape.do extract tool [CE] (#24170)](https://github.com/infiniflow/ragflow/commit/d257f75c4c403e088072ab71797908f3a86b9635) | bugrahansss |
-| 2026-12-29 | [perf(ingestion): load cached embeddings in batches when indexing docu…](https://github.com/infiniflow/ragflow/commit/50a698cb07572fbf1b82a112bb91b1126860238c) | jay77721 |
-| 2026-12-29 | [fix(sdk): keep private attributes out of Base.to_json() (#24396)](https://github.com/infiniflow/ragflow/commit/e2681e87a70b59367fb1cfaa82136a094093bb28) | jimmyallinai |
-| 2026-12-29 | [fix(syncer): keep Airtable fingerprints stable when attachment links …](https://github.com/infiniflow/ragflow/commit/0aa0292641b0a6a85b468c4a2216c0facfeacce5) | VeerbhadraMahant |
-| 2026-12-29 | [fix(sdk): surface cancelled agent runs during Python stream iteration…](https://github.com/infiniflow/ragflow/commit/a7001828aaa2cdecfcda39ae6aa8980b3b153c85) | yuanshane76-lang |
-| 2026-12-29 | [fix(parser): use the dataset language to decode legacy CJK text (#23370)](https://github.com/infiniflow/ragflow/commit/446c9a7a26b141055690a480d608019ea741bc1f) | azizu06 |
-| 2026-12-29 | [chore(deps): bump dompurify from 3.4.17 to 3.5.2 in /web (#24409)](https://github.com/infiniflow/ragflow/commit/6e9e246c45c60ec3ca1e5aec87ec2752be40f70f) | dependabot[bot] |
+| 2026-12-30 | [refactor(memory): decouple raw ingestion from fact extraction and uni…](https://github.com/infiniflow/ragflow/commit/7f054ecaa10dcad7a5bfc2f388dd58c88f1c77d8) | luanchang-zh |
+| 2026-12-30 | [fix(deepdoc): sync the code from EE to OSS (#24547)](https://github.com/infiniflow/ragflow/commit/d7ef986ec1b2e30a9cefe715968871deae4466ce) | JinHai-CN |
+| 2026-12-30 | [fix(desktop): harden sync writes and manual scan wakeups and add back…](https://github.com/infiniflow/ragflow/commit/f10c93883f2c076b12b9bc3140cfce6bac9f4e92) | yingfeng |
+| 2026-12-30 | [fix(syncer): make the BigQuery data source work with the real client …](https://github.com/infiniflow/ragflow/commit/a4b2ea2d74d2458e1ae682d537e306ece4eec73f) | iskhakovzak |
+| 2026-12-30 | [fix(sdk): populate Chunk.document_name from docnm_kwd (#24520)](https://github.com/infiniflow/ragflow/commit/c2df4993eaf1a084d807943c16c2b6ca925f366d) | TR2335 |
+| 2026-12-30 | [fix(sdk): preserve pinned pipeline versions on datasets (#23533)](https://github.com/infiniflow/ragflow/commit/9fe6cfc2a528403a2c08f3cd31a962583e5b2953) | DX39062 |
+| 2026-12-30 | [feat(agent): add Automatio web search tool (#24463)](https://github.com/infiniflow/ragflow/commit/24ef96674f290775758d9329d8d71607239c97ac) | shtefcs |
+| 2026-12-30 | [fix(deepdoc): rejoin words hyphenated on consecutive PDF lines (#24384)](https://github.com/infiniflow/ragflow/commit/9085f5693d5594bdece5b556d9dc045d37adcd10) | VeerbhadraMahant |
+| 2026-12-30 | [fix: Q&A chunk parsing zero chunks (#23118) (#24432)](https://github.com/infiniflow/ragflow/commit/b210c4e0c8216dd0103746a56e6e5e7eaa005312) | zzy89216-gif |
+| 2026-12-30 | [fix(web): only keep "<...>" runs that are rendered tags (#23553)](https://github.com/infiniflow/ragflow/commit/854707d6f1fd47043802c90f7889e4cf488ecc3a) | swjtuhuangjunfu |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

@@ -22,78 +22,76 @@
 |---|---|
 | ⭐ **Stars** | 7.9k |
 | 🍴 **Forks** | 754 |
-| 🐞 **Open issues + PRs** | [183](https://github.com/BuilderIO/agent-native/issues) |
+| 🐞 **Open issues + PRs** | [181](https://github.com/BuilderIO/agent-native/issues) |
 | 💻 **Languages** | TypeScript 88% · MDX 9% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `react` `agent-native` `typescript` `agent-framework` `agentic-ai` `ai-agents` `framework` `generative-ui` `mcp` `open-source` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-03-12 |
-| 📦 **Latest release** | [@agent-native/actions@0.1.27](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/actions%400.1.27) — 2026-12-28 |
+| 📦 **Latest release** | [@agent-native/core-corpus@0.248.3](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/core-corpus%400.248.3) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1498.6 MB |
+| 💾 **Size** | 1534.2 MB |
 | 🌐 **Website** | https://www.agent-native.com |
 
 ## 📦 Recent releases
 
-### [@agent-native/actions@0.1.27](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/actions%400.1.27)
-<sub>2026-12-28 · today</sub>
+### [@agent-native/core-corpus@0.248.3](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/core-corpus%400.248.3)
+<sub>2026-12-29 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
 
-### [@agent-native/dispatch@0.43.31](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/dispatch%400.43.31)
-<sub>2026-12-28 · today</sub>
+### [@agent-native/mod@0.2.9](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/mod%400.2.9)
+<sub>2026-12-29 · today</sub>
+
+> **Patch Changes**
+> - 725f7d8: Add AFFiNE workspace Markdown export and local reminder mods.
+> - 5281979: Use a separately signed Anarlog build that keeps meeting notes in an isolated library on Apple silicon Macs.
+> - dcf6b0e: Raise eager compaction thresholds in the bundled T3 Thread Compaction Mode mod so retained context is less likely to trigger another compaction immediately.
+> - 18fe77a: Tidy diagram in Excalidraw now clears stale intermediate arrow points before rebinding moved shapes, preventing curved arrows from hooking or crossing node text while preserving unaffected, locked, and elbow arrows.
+> - b449d30: Fix packaged browser-tools extension path resolution (`editor-mods/browser-tools`), fail loudly when bundled extension files are missing, verify staged files, and refuse enabling Zen add-on mods that Zen cannot load while keeping preference-only Zen mods and cleanup working.
+> …
+
+### [@agent-native/design-system-react@0.248.3](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/design-system-react%400.248.3)
+<sub>2026-12-29 · today</sub>
+
+> **Patch Changes**
+> - Release all public npm packages with a patch version bump.
+
+### [@agent-native/scheduling@0.4.32](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/scheduling%400.4.32)
+<sub>2026-12-29 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
 > - Updated dependencies
-> - Updated dependencies [513f98d]
->   - @agent-native/agentkit@0.248.2
->   - @agent-native/design-system@0.248.2
-> …
+> - Updated dependencies [3d657cb]
+>   - @agent-native/toolkit@0.248.3
 
-### [@agent-native/mod@0.2.8](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/mod%400.2.8)
-<sub>2026-12-28 · today</sub>
-
-> **Patch Changes**
-> - eb37c6a: Ask people to quit and reopen My Code when their profile is already in use. Report a background launch only while its process is still running.
-> - 0cd1bd7: Play every demo clip in view at once on the website instead of one per page.
-> - 2cda14b: Update Compositor to 2.2.1 for Apple silicon Macs running macOS 26 or later. Keep a copy of your project before saving it in 2.2.1 because 1.9.5 cannot open the new format.
-> - 4739539: Index FigCraft menu commands by source package so Actions can find installed mods by their Store titles.
-> - ac1f666: Add opt-in live voice snippets for Handy's transcription hook.
-> …
-
-### [@agent-native/design-system@0.248.2](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/design-system%400.248.2)
-<sub>2026-12-28 · today</sub>
+### [@agent-native/dispatch@0.43.32](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/dispatch%400.43.32)
+<sub>2026-12-29 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
-
-### [an-mod@0.2.8](https://github.com/BuilderIO/agent-native/releases/tag/an-mod%400.2.8)
-<sub>2026-12-28 · today</sub>
-
-> **Patch Changes**
-> - eb37c6a: Ask people to quit and reopen My Code when their profile is already in use. Report a background launch only while its process is still running.
-> - 2cda14b: Update Compositor to 2.2.1 for Apple silicon Macs running macOS 26 or later. Keep a copy of your project before saving it in 2.2.1 because 1.9.5 cannot open the new format.
-> - Release all public npm packages with a patch version bump.
-> - Updated dependencies [eb37c6a]
-> - Updated dependencies [0cd1bd7]
+> - Updated dependencies
+> - Updated dependencies [3d657cb]
+>   - @agent-native/agentkit@0.248.3
+>   - @agent-native/design-system@0.248.3
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Show technical Excalidraw workflows and open guide customization dire…](https://github.com/BuilderIO/agent-native/commit/03e9e23769734c785a9b966065cfd2de0d689e95) | steve8708 |
-| 2026-12-29 | [Localize the PDF combining and RAW export guides in ten languages (#1…](https://github.com/BuilderIO/agent-native/commit/edf6efed5dea99a16715a8d51d72103a86eeda8c) | steve8708 |
-| 2026-12-29 | [fix(mods): clear stale intermediate arrow bends in Excalidraw Tidy di…](https://github.com/BuilderIO/agent-native/commit/18fe77a138ac8018f4494ae0af0e6770dce97bc3) | steve8708 |
-| 2026-12-29 | [docs: add a shared template for X vs Y pages (#12695)](https://github.com/BuilderIO/agent-native/commit/0649aa214d2897e5329fdac95b1d3e751ec25db7) | steve8708 |
-| 2026-12-29 | [Translate the VS Code snippets guide and finish with a working compon…](https://github.com/BuilderIO/agent-native/commit/4fcaa6310ecc083bc9225498178cff80bd725a77) | steve8708 |
-| 2026-12-29 | [docs: link to task guides where reviews raise the question (#12693)](https://github.com/BuilderIO/agent-native/commit/72b83173db3805d7432d1b1607871357a572c7fc) | steve8708 |
-| 2026-12-29 | [docs: finish the task before offering Excalidraw and Open WebUI mods …](https://github.com/BuilderIO/agent-native/commit/ac5614c0666db0ba3ab10c1ddbb46f96a7bcaa15) | steve8708 |
-| 2026-12-29 | [Translate two PdfCraft guides and the guides directory into ten langu…](https://github.com/BuilderIO/agent-native/commit/49722a63fe503fabcd810c509765391ae1d2bb27) | steve8708 |
-| 2026-12-29 | [Refresh Hex dictation, openDAW silence removal and OpenPencil spacing…](https://github.com/BuilderIO/agent-native/commit/b53822054051bdb9cac2140b7ee46a56e7411612) | steve8708 |
-| 2026-12-29 | [docs: simplify guide controls and make Mermaid steps useful across di…](https://github.com/BuilderIO/agent-native/commit/83d4068ca580f27917a67b2868be1cb43ecd28c8) | steve8708 |
+| 2026-12-30 | [Say why Granola alternatives have no speed grade yet (#12795)](https://github.com/BuilderIO/agent-native/commit/1c572602d222d8284bb6c1aa50870de9630cac58) | steve8708 |
+| 2026-12-30 | [docs: grade firsthand feedback in the Granola guide (#12794)](https://github.com/BuilderIO/agent-native/commit/39c7967f7861ad19ff855e9038559ef14507abbb) | steve8708 |
+| 2026-12-30 | [Show when macOS has disabled alerts for a T3 thread (#12793)](https://github.com/BuilderIO/agent-native/commit/4f59ec476e24d622508a9ecd160e3a12f2d680a3) | steve8708 |
+| 2026-12-29 | [Fix Excalidraw 0.18.1 dark mode image colors and follow host theme in…](https://github.com/BuilderIO/agent-native/commit/e9f593d05ec8cbf8c6184fc8d8bc06a06c70f64d) | steve8708 |
+| 2026-12-29 | [Bundle Thread Notifications for Desktop’s T3 source mod installer (#1…](https://github.com/BuilderIO/agent-native/commit/2b13bc662fc6d09a612682466ba7b14df412bc28) | steve8708 |
+| 2026-12-29 | [Add opt-in Loop compaction mode to T3 thread-compaction mod v4 (#12792)](https://github.com/BuilderIO/agent-native/commit/2afe6106325479933cf8804ed0978bbf5f89ecad) | steve8708 |
+| 2026-12-29 | [Refresh FigCraft Store mod media and share ordering with Desktop (#12…](https://github.com/BuilderIO/agent-native/commit/da018c803d4debe29133aa18ecd250b7808ea290) | steve8708 |
+| 2026-12-29 | [Verify localized Store host links and correct the Merge Shades credit…](https://github.com/BuilderIO/agent-native/commit/50ed1b9445972b3d94b45fc0aaf023ebbd686008) | steve8708 |
+| 2026-12-29 | [fix(design-harness): keep the requested tone when a layout lacks its …](https://github.com/BuilderIO/agent-native/commit/8862305065c7a0486ea361f50bec1f81f18b410b) | kylefowler |
+| 2026-12-29 | [docs: fold Design's art direction into frontend-design and the Builde…](https://github.com/BuilderIO/agent-native/commit/25f52f3059c373c3b354e2a63b08f33ffc102adf) | kylefowler |
 
 [See all commits ↗](https://github.com/BuilderIO/agent-native/commits)
 

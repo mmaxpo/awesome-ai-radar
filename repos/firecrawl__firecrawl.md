@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 225.3k |
+| ⭐ **Stars** | 225.8k |
 | 🍴 **Forks** | 11.8k |
-| 🐞 **Open issues + PRs** | [1.2k](https://github.com/firecrawl/firecrawl/issues) |
+| 🐞 **Open issues + PRs** | [1.3k](https://github.com/firecrawl/firecrawl/issues) |
 | 💻 **Languages** | TypeScript 57% · Python 16% · Rust 11% · Java 4% · PHP 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 195.2 MB |
+| 💾 **Size** | 195.3 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [refactor(map): remove brittle redirect heuristics from resolveRedirec…](https://github.com/firecrawl/firecrawl/commit/c05bb810aed50e463e10b5f9db840bb6c859053c) | PhantomInTheWire |
+| 2026-12-30 | [fix(map): preserve redirected host recall and validate redirect targe…](https://github.com/firecrawl/firecrawl/commit/eaf067e513740ddd1a23e76ced751195b69b679d) | PhantomInTheWire |
+| 2026-12-29 | [feat(api/search): forward requestedLimit and relaxedOperators on Sear…](https://github.com/firecrawl/firecrawl/commit/7badcba56cce2daee871ed7ef6d0dadfff32e8ae) | mogery |
 | 2026-12-28 | [docs(api): correct the dpaRestricted team flag comment (#6746)](https://github.com/firecrawl/firecrawl/commit/dc89231329ee47833ef13ef96e6f4bf87066a900) | Chadha93 |
 | 2026-12-28 | [feat(api/v2): report sitemapFound on /map and stop applying maxDiscov…](https://github.com/firecrawl/firecrawl/commit/2ffdd0b490e0ecb896ce24994842fc515bc75abc) | Chadha93 |
 | 2026-12-25 | [fix(js-sdk): keep the client timeout for prompt interact calls (#6644)](https://github.com/firecrawl/firecrawl/commit/f9f78beab42ab2d645514b072b978137822a5146) | Chadha93 |
@@ -101,9 +104,6 @@
 | 2026-12-22 | [fix(api): report unrecognized document formats as unsupported files (…](https://github.com/firecrawl/firecrawl/commit/16d94e5b2d984ff905b1bc32662c96d380799db0) | Chadha93 |
 | 2026-12-22 | [fix(search): fall back to host-only site: matching when path prefix d…](https://github.com/firecrawl/firecrawl/commit/40941b74d19f30fd52c11d6f6f0cb6937e20ee0d) | rafaelsideguide |
 | 2026-12-21 | [fix(api): return pdf-parse fallback markdown without HTML entities (#…](https://github.com/firecrawl/firecrawl/commit/f3149aa88cb3b62b6b6851cbf3863c927a357c3f) | alexnucci |
-| 2026-12-21 | [chore(ci): migrate scrape-evals workflow to github app oidc workload …](https://github.com/firecrawl/firecrawl/commit/2d4c8144b78d92ff6f83bb2a25f2563a20a7c7ab) | mogery |
-| 2026-12-20 | [feat(api): add an opt-in grounding system prompt for the json format …](https://github.com/firecrawl/firecrawl/commit/9d4422dcd4fd8894a565bffa9d9dfecc3dff73c0) | mogery |
-| 2026-12-20 | [feat(api): allow scrape.html.clean hooks to return pre-cleaned HTML (…](https://github.com/firecrawl/firecrawl/commit/d22f0b5ffaff3443ca7055d2c6ed0b97f357aca5) | mogery |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

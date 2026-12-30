@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 4.9k |
 | 🍴 **Forks** | 279 |
-| 🐞 **Open issues + PRs** | [557](https://github.com/restatedev/restate/issues) |
+| 🐞 **Open issues + PRs** | [564](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.2](https://github.com/restatedev/restate/releases/tag/v1.8.2) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.8.2](https://github.com/restatedev/restate/releases/tag/v1.8.2)
-<sub>2026-12-17 · 12d ago</sub>
+<sub>2026-12-17 · 13d ago</sub>
 
 > **Restate v1.8.2**
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.2-rc.3](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.3) _(pre-release)_
-<sub>2026-12-15 · 13d ago</sub>
+<sub>2026-12-15 · 14d ago</sub>
 
 > **Restate v1.8.2-rc.3**
 > **Install**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.8.2-rc.2](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.2) _(pre-release)_
-<sub>2026-12-08 · 20d ago</sub>
+<sub>2026-12-08 · 21d ago</sub>
 
 > **Restate v1.8.2-rc.2**
 > **Install**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.8.2-rc.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.1) _(pre-release)_
-<sub>2026-12-07 · 21d ago</sub>
+<sub>2026-12-07 · 22d ago</sub>
 
 > **Restate v1.8.2-rc.1**
 > **Install**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.8.2-preview.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-preview.1) _(pre-release)_
-<sub>2026-12-02 · 26d ago</sub>
+<sub>2026-12-02 · 27d ago</sub>
 
 > **Restate v1.8.2-preview.1**
 > **Install**

@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 77.3k |
+| ⭐ **Stars** | 77.4k |
 | 🍴 **Forks** | 24.2k |
-| 🐞 **Open issues + PRs** | [13](https://github.com/ai-job-search-dev/ai-job-search/issues) |
+| 🐞 **Open issues + PRs** | [14](https://github.com/ai-job-search-dev/ai-job-search/issues) |
 | 💻 **Languages** | Python 99% · TeX 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `ai-agents` `career` `claude-code` `cover-letter` `cv` `interview-preparation` `job-application` `job-hunting` `job-search` `latex` `resume` |
@@ -30,12 +30,12 @@
 | 📅 **Created** | 2026-03-18 |
 | 📦 **Latest release** | [v2.4.1](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.4.1) — 2026-12-28 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 6.6 MB |
+| 💾 **Size** | 6.7 MB |
 
 ## 📦 Recent releases
 
 ### [v2.4.1](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.4.1)
-<sub>2026-12-28 · yesterday</sub>
+<sub>2026-12-28 · 2d ago</sub>
 
 > **What's Changed**
 > * fix(posting-guard): treat a closed dialog as hidden content by @ayobamiseun in https://github.com/ai-job-search-dev/ai-job-search/pull/880
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.4.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.4.0)
-<sub>2026-12-21 · 8d ago</sub>
+<sub>2026-12-21 · 9d ago</sub>
 
 > **What's Changed**
 > * fix(scrape): key a hit with no company field as an unnamed employer instead of crashing the batch by @Sujay1709 in https://github.com/ai-job-search-dev/ai-job-search/pull/943
@@ -57,7 +57,7 @@
 > …
 
 ### [v2.3.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.3.0)
-<sub>2026-12-14 · 15d ago</sub>
+<sub>2026-12-14 · 16d ago</sub>
 
 > **What's Changed**
 > * fix(cv-template): keep CV bullets as text in the PDF text layer by @anatolykoptev in https://github.com/ai-job-search-dev/ai-job-search/pull/875
@@ -68,7 +68,7 @@
 > …
 
 ### [v2.2.1](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.1)
-<sub>2026-12-07 · 22d ago</sub>
+<sub>2026-12-07 · 23d ago</sub>
 
 > **What's Changed**
 > * fix(security-guards): refuse a fork-local negation that re-includes a required personal-data rule under another spelling by @MadsLorentzen in https://github.com/ai-job-search-dev/ai-job-search/pull/910
@@ -79,7 +79,7 @@
 > …
 
 ### [v2.2.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.0)
-<sub>2026-11-30 · 29d ago</sub>
+<sub>2026-11-30 · 1mo ago</sub>
 
 > **What's Changed**
 > * feat(html-report): render the dashboard from a script instead of hand-written HTML by @loxator in https://github.com/ai-job-search-dev/ai-job-search/pull/796
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [fix(gmail-sync): keep other companies' mail for the next full sync (#…](https://github.com/ai-job-search-dev/ai-job-search/commit/6af107c30b3b57598b7fd68990655924734b337f) | estebanbacl |
 | 2026-12-29 | [fix(rank): skip past-deadline new/unreachable candidates and retire t…](https://github.com/ai-job-search-dev/ai-job-search/commit/97b945b74b198542d7434bf1fde84f2f3d0bb861) | houzaifkhan |
 | 2026-12-29 | [fix(security-guards): reject portal lockfiles that download from else…](https://github.com/ai-job-search-dev/ai-job-search/commit/8b57843e310233f63e561856d3827dfdab1f81b3) | jakob1379 |
 | 2026-12-29 | [docs(security): name the write limit of rank_state and job_key (#1015)](https://github.com/ai-job-search-dev/ai-job-search/commit/1ca2f0d8b2138186df93c9cbc0298316164e44d8) | jakob1379 |
@@ -102,7 +103,6 @@
 | 2026-12-28 | [fix(posting-guard): parse start-tag attributes like HTML5 (#785) (#995)](https://github.com/ai-job-search-dev/ai-job-search/commit/f8a803d851ec0f9cfccb8cd907341b8da6afd6e5) | Tanmay9223 |
 | 2026-12-28 | [fix(posting-guard): remove control characters before the instruction …](https://github.com/ai-job-search-dev/ai-job-search/commit/bfc39830051a092c5e54a8f24efa7c21ab380834) | jakob1379 |
 | 2026-12-28 | [test(posting-guard): make the time limits catch the old code (#1008)](https://github.com/ai-job-search-dev/ai-job-search/commit/8f83499a5deb93f6984e5b0f2c13e74a4abeb264) | jakob1379 |
-| 2026-12-28 | [fix(posting-guard): keep pages with unclosed or unmatched tags fast (…](https://github.com/ai-job-search-dev/ai-job-search/commit/c50c7b7adbbbc85935a5535a0a50dc93c83c438e) | jakob1379 |
 
 [See all commits ↗](https://github.com/ai-job-search-dev/ai-job-search/commits)
 

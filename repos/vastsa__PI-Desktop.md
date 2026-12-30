@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.8k |
-| 🍴 **Forks** | 915 |
-| 🐞 **Open issues + PRs** | [300](https://github.com/vastsa/PI-Desktop/issues) |
-| 💻 **Languages** | TypeScript 50% · JavaScript 30% · Rust 15% · CSS 3% · HTML 2% |
+| 🍴 **Forks** | 921 |
+| 🐞 **Open issues + PRs** | [309](https://github.com/vastsa/PI-Desktop/issues) |
+| 💻 **Languages** | TypeScript 50% · JavaScript 30% · Rust 15% · CSS 2% · HTML 2% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `pi-desktop` `ai-agent` `coding-agent` `desktop-app` `electron` `global` `i18n` `local-first` `mcp` `pi-agent` `plugins` `react` `rust` `typescript` `pi` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2023-03-22 |
 | 📦 **Latest release** | [v0.25.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 251.5 MB |
+| 💾 **Size** | 247.3 MB |
 | 🌐 **Website** | https://www.aiuo.net |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.25.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2)
-<sub>2026-12-27 · 2d ago</sub>
+<sub>2026-12-27 · 3d ago</sub>
 
 > **What's Changed**
 > * feat(webui): show the session context card on the LAN WebUI by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/3069
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.25.2-beta.8](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.8) _(pre-release)_
-<sub>2026-12-27 · 2d ago</sub>
+<sub>2026-12-27 · 3d ago</sub>
 
 > **What's Changed**
 > * feat(chat): unify immediate drafts and Send now with a two-second quiet window by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/3190
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.25.2-beta.7](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.7) _(pre-release)_
-<sub>2026-12-27 · 2d ago</sub>
+<sub>2026-12-27 · 3d ago</sub>
 
 > **What's Changed**
 > * feat(chat): unify immediate drafts and Send now with a two-second quiet window by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/3190
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.25.2-beta.6](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.6) _(pre-release)_
-<sub>2026-12-25 · 3d ago</sub>
+<sub>2026-12-25 · 4d ago</sub>
 
 > **What's Changed**
 > * fix(goals): recover manual resume when Agent Host is unavailable by @Linuxdazhao in https://github.com/vastsa/PI-Desktop/pull/2891
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Merge pull request #3295 from vastsa/feat/racp-capabilities](https://github.com/vastsa/PI-Desktop/commit/5eab11800c8392542da54f252a79e99bb3d3e818) | vastsa |
-| 2026-12-29 | [Merge remote-tracking branch 'origin/main' into feat/racp-capabilities](https://github.com/vastsa/PI-Desktop/commit/27c7bb259064d2a0e3f339cc76a4e09a5073d349) | vastsa |
-| 2026-12-29 | [feat(racp): manage MCP, skills, subagents and instructions remotely](https://github.com/vastsa/PI-Desktop/commit/a8094d3682a20aa4819f02c02733e4f6b31ba7c9) | vastsa |
-| 2026-12-29 | [Merge pull request #3280 from gentlelius/fix/sidebar-plugin-titlebar-…](https://github.com/vastsa/PI-Desktop/commit/58b4c7e79161eb1bc381a43dfb5bd4ddc9ca6c87) | Tioit-Wang |
-| 2026-12-29 | [Merge pull request #3294 from vastsa/release/0.26.0-beta.1](https://github.com/vastsa/PI-Desktop/commit/efdec5577c1bb4d7d5664d60457330a082e4f3b8) | Tioit-Wang |
-| 2026-12-29 | [chore(release): refresh the beta candidate against main](https://github.com/vastsa/PI-Desktop/commit/ed4778c732e2fa1bf46b560b95c757b357bc523d) | Tioit-Wang |
-| 2026-12-29 | [Merge pull request #3293 from vastsa/feat/racp-vendor-login](https://github.com/vastsa/PI-Desktop/commit/7aa7b525425e26b5e44b75612875fa4ca0f173da) | vastsa |
-| 2026-12-29 | [chore(release): prepare v0.26.0-beta.1](https://github.com/vastsa/PI-Desktop/commit/d812903b088344ea2d51cdb81fca61ae16d91b05) | Tioit-Wang |
-| 2026-12-29 | [feat(racp): sign in to vendor accounts from an owner device](https://github.com/vastsa/PI-Desktop/commit/4af3092f6cbc648c0c55b9e5d975b6c3df6b3f79) | vastsa |
-| 2026-12-29 | [Merge pull request #3291 from vastsa/feat/webui-settings](https://github.com/vastsa/PI-Desktop/commit/e6cf89c076c82aa153b0615bdc1858c74ae3b759) | vastsa |
+| 2026-12-30 | [Merge pull request #3331 from vastsa/feat/webui-polish](https://github.com/vastsa/PI-Desktop/commit/1f275c98850aa36992a5b829a86651744d96b953) | vastsa |
+| 2026-12-30 | [fix(webui): guard a new decision card from when it is seen](https://github.com/vastsa/PI-Desktop/commit/b6834e17019af10011f6cdc11623ef1fda3fd34c) | vastsa |
+| 2026-12-30 | [feat(webui): decide and answer from the phone with full detail](https://github.com/vastsa/PI-Desktop/commit/24981ae8cf92c19a4cf235e22439e152bee71792) | vastsa |
+| 2026-12-30 | [Merge pull request #3328 from vastsa/fix/windows-path-labels](https://github.com/vastsa/PI-Desktop/commit/a847ffd0680f1961ea00c78da45b67ac81fb1de3) | vastsa |
+| 2026-12-30 | [fix(desktop): keep Windows path separators consistent in labels](https://github.com/vastsa/PI-Desktop/commit/897e34499e7990e94a338be394d253460776e49b) | vastsa |
+| 2026-12-30 | [Merge pull request #3327 from vastsa/chore/racp-finish](https://github.com/vastsa/PI-Desktop/commit/ba146ffe25c20c99480d543b361f830b6eb3f6a8) | vastsa |
+| 2026-12-30 | [chore(racp): finish the unified protocol rollout](https://github.com/vastsa/PI-Desktop/commit/a1aa2ffba0532b6f28d33fac3bfcbe8a8fd2afac) | vastsa |
+| 2026-12-30 | [Merge pull request #3326 from vastsa/feat/pi-host-catalog](https://github.com/vastsa/PI-Desktop/commit/d8571e16378c36828c38f1eb54b19707d72711f1) | vastsa |
+| 2026-12-30 | [feat(pi-host): offer the session catalog, models, skills and devices](https://github.com/vastsa/PI-Desktop/commit/d873a37d3e1c259d25674c38e928eb945e7eddf1) | vastsa |
+| 2026-12-30 | [Merge pull request #3325 from vastsa/refactor/host-session-catalog](https://github.com/vastsa/PI-Desktop/commit/9b3b3bf684172dd1bda9ae844d181ff44c10238a) | vastsa |
 
 [See all commits ↗](https://github.com/vastsa/PI-Desktop/commits)
 

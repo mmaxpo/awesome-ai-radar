@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 87.3k |
-| 🍴 **Forks** | 12.5k |
-| 🐞 **Open issues + PRs** | [1.3k](https://github.com/bytedance/deer-flow/issues) |
-| 💻 **Languages** | Python 81% · TypeScript 15% · MDX 3% |
+| ⭐ **Stars** | 87.6k |
+| 🍴 **Forks** | 12.6k |
+| 🐞 **Open issues + PRs** | [932](https://github.com/bytedance/deer-flow/issues) |
+| 💻 **Languages** | Python 81% · TypeScript 14% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 134.2 MB |
+| 💾 **Size** | 135.9 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [test: stop five timing-sensitive tests from failing on busy runners (…](https://github.com/bytedance/deer-flow/commit/412e1647b03a8581e39594acaf0bd5fa46454660) | fancyboi999 |
-| 2026-12-29 | [fix(persistence): keep alembic autogenerate away from every LangGraph…](https://github.com/bytedance/deer-flow/commit/3c0763f716cc57a202d405a27757f47ccc6564e4) | YukoOshima |
-| 2026-12-29 | [docs: correct host paths for user-scoped thread files (#10017)](https://github.com/bytedance/deer-flow/commit/8d7fefdb937c11ab335acb82e392fdd88b7ec796) | OPCI-2208-IVL |
-| 2026-12-29 | [test(backend): stop slow suites from repeating setup and idle waits (…](https://github.com/bytedance/deer-flow/commit/937aeed19c8ae730518a59ccf30e05a02a1d47db) | fancyboi999 |
-| 2026-12-29 | [fix(threads): abort a chat's queued reads when it is left (#10025)](https://github.com/bytedance/deer-flow/commit/592de64e18f8b82034ab7128b03d99ace796e94f) | YukoOshima |
-| 2026-12-29 | [ci: keep busy runners from failing timing-sensitive tests (#10050)](https://github.com/bytedance/deer-flow/commit/b342cfec7bb756a00358d65c3d62abbaf2ba69d5) | fancyboi999 |
-| 2026-12-29 | [fix(data-analysis): reject infinite DATE/TIMESTAMP MAP keys in JSON e…](https://github.com/bytedance/deer-flow/commit/7691782931d70c034069436aabec411895463c84) | PHLIH |
-| 2026-12-29 | [fix(auth): show the login page for the session of a disabled account …](https://github.com/bytedance/deer-flow/commit/cf1e47a167850e45aed8aa8006f36c7f3dafba01) | YukoOshima |
-| 2026-12-29 | [test(gateway): join the paused run before resuming an approval (#10046)](https://github.com/bytedance/deer-flow/commit/5aa50a3703adfcf47ab098b434b2be774b84bfa8) | fancyboi999 |
-| 2026-12-29 | [ci: run four backend test workers on each of four runners (#10048)](https://github.com/bytedance/deer-flow/commit/b76281ecd6093bd239c592e2fec1b8e83b09360a) | fancyboi999 |
+| 2026-12-30 | [fix(scheduler): keep the recovered cron slot when a launch response a…](https://github.com/bytedance/deer-flow/commit/9e30379a5581e3fa4c3b468732de9edc9f1b3ddb) | XiShuFan |
+| 2026-12-30 | [fix(approvals): recover from a stored tool approval mode the policy d…](https://github.com/bytedance/deer-flow/commit/46e47379f72129b8ebce28ad4a684c5526a331e0) | hyeonsang010716 |
+| 2026-12-30 | [feat(sandbox): unify process-wide sandbox binding and startup orderin…](https://github.com/bytedance/deer-flow/commit/0fd130643cb3f452912b1bd679755b45f6e7403c) | Loveca |
+| 2026-12-30 | [fix(runtime): journal goto-only and tuple channel tool commands (#10070)](https://github.com/bytedance/deer-flow/commit/da3192c2b6b25be989e6c7c3271cc7d16979f006) | ymx-coder |
+| 2026-12-30 | [fix(feishu): keep code blocks rendering across card splits (#9783)](https://github.com/bytedance/deer-flow/commit/947027f497b35eb359f99afe180391c1a823a9ca) | terrorgeek |
+| 2026-12-30 | [perf(agents): send only changed artifact handles in durable updates (…](https://github.com/bytedance/deer-flow/commit/66e0a62854145099e0c9efcc3482541dc032fede) | daierenao |
+| 2026-12-30 | [fix(guardrails): catch RecursionError in TypeSafe preflight and synch…](https://github.com/bytedance/deer-flow/commit/32831ed226b4b4d750fb2df990eb64bbf0f21001) | xiaoyuCR7 |
+| 2026-12-30 | [fix(summarization): size the default trigger from the run model's con…](https://github.com/bytedance/deer-flow/commit/5ee04537c66bdcddfeb24e49f38f6aaef71a02b6) | sharabash |
+| 2026-12-30 | [fix(projects): key document character counts by serving path (#9583)](https://github.com/bytedance/deer-flow/commit/f35205af4c777e64d8f11e43938267d1cf39777f) | lawrence |
+| 2026-12-30 | [fix(mcp): retain detached owner teardown tasks in close_all_sync (#9917)](https://github.com/bytedance/deer-flow/commit/9d31e4b91130cb4f1ed49a73718cf335859f401b) | buguoshixc |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

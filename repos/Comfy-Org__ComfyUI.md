@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 153.7k |
+| ⭐ **Stars** | 153.9k |
 | 🍴 **Forks** | 18.6k |
 | 🐞 **Open issues + PRs** | [6.0k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2023-01-17 |
 | 📦 **Latest release** | [v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) — 2026-12-23 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0)
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > **What's Changed**
 > * Optimize resident quantized weights for GEMM by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/17861
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0)
-<sub>2026-12-15 · 14d ago</sub>
+<sub>2026-12-15 · 15d ago</sub>
 
 > **Highlights**
 > * ACE Music V1 Flash
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
-<sub>2026-12-09 · 19d ago</sub>
+<sub>2026-12-09 · 20d ago</sub>
 
 > **Highlights**
 > * Ideogram 4.6
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)
-<sub>2026-12-02 · 27d ago</sub>
+<sub>2026-12-02 · 28d ago</sub>
 
 > **What's Changed**
 > * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [Make Morphology node work on masks. (#18748)](https://github.com/Comfy-Org/ComfyUI/commit/b1236404b5548be324833da7504bf4152eface82) | comfyanonymous |
+| 2026-12-29 | [bump manager version to 4.8 (#18737)](https://github.com/Comfy-Org/ComfyUI/commit/506bd3abf689504ee720b8da51b72b1247eb72c4) | ltdrdata |
+| 2026-12-29 | [[Partner Nodes] chore(Bria): update image editing price badges (#18742)](https://github.com/Comfy-Org/ComfyUI/commit/b4856d12a93d5521c5722d80b903a47550947e9a) | bigcat88 |
 | 2026-12-28 | [Make GetImageSize work with images and masks. (#18719)](https://github.com/Comfy-Org/ComfyUI/commit/cf82f2ac9899a04303c1b7cdbbfb17e5c74d0733) | comfyanonymous |
 | 2026-12-28 | [[Partner Nodes] fix(Tencent): return GLB from Hy3D 3D Part and add Po…](https://github.com/Comfy-Org/ComfyUI/commit/f0c5e28f8d8e083bff003c144175964b94e40eaf) | bigcat88 |
 | 2026-12-28 | [[Partner Nodes] feat(Google): move Nano Banana nodes to Comfy Router …](https://github.com/Comfy-Org/ComfyUI/commit/f62c5509f4d076c5981c37f3c1289c53bced039a) | bigcat88 |
@@ -101,9 +104,6 @@
 | 2026-12-27 | [Bump comfyui-frontend-package to 1.62.4 (#18692)](https://github.com/Comfy-Org/ComfyUI/commit/798b234e81e0ef4de497c88937c9bacc536d6986) | comfy-pr-bot |
 | 2026-12-27 | [Switch lanczos to use pytorch code when present instead of pillow. (#…](https://github.com/Comfy-Org/ComfyUI/commit/3640a9fa3db75e9cfc47a5f6f80e20f0ed6008ed) | comfyanonymous |
 | 2026-12-25 | [Add RAVU as one of the standard upscaling methods. (#18674)](https://github.com/Comfy-Org/ComfyUI/commit/42fcf290e59d10fc02f0ffeda9a2be8232402b88) | comfyanonymous |
-| 2026-12-25 | [[Partner Nodes] fix: poll Topaz, HitPaw and HappyWan videos for 4h (#…](https://github.com/Comfy-Org/ComfyUI/commit/9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935) | bigcat88 |
-| 2026-12-24 | [Update readme with some new models. (#18673)](https://github.com/Comfy-Org/ComfyUI/commit/f9d2c1082613bce3cbf0c41a8285bc6a91a9f9a6) | comfyanonymous |
-| 2026-12-24 | [perf(assets): skip the total count when include_total=false (#18344)](https://github.com/Comfy-Org/ComfyUI/commit/934c2c68a64adcc0e4b7dce23a1fb3f203704556) | jaeone94 |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.9k |
+| ⭐ **Stars** | 63.0k |
 | 🍴 **Forks** | 10.6k |
-| 🐞 **Open issues + PRs** | [186](https://github.com/twentyhq/twenty/issues) |
+| 🐞 **Open issues + PRs** | [190](https://github.com/twentyhq/twenty/issues) |
 | 💻 **Languages** | TypeScript 84% · MDX 15% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2022-12-01 |
 | 📦 **Latest release** | [twenty/v2.76.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.76.0) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4505.0 MB |
+| 💾 **Size** | 4580.2 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
 ### [twenty/v2.76.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.76.0)
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-29 · yesterday</sub>
 
 > **⚠️ Breaking changes**
 > - Resolve the applications a caller can use in one place ([#34192](https://github.com/twentyhq/twenty/pull/34192)) by @FelixMalfait
@@ -47,7 +47,7 @@
 > …
 
 ### [sdk/v2.76.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.76.0)
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-29 · yesterday</sub>
 
 > **⚠️ Breaking changes**
 > - Resolve the applications a caller can use in one place ([#34192](https://github.com/twentyhq/twenty/pull/34192)) by @FelixMalfait
@@ -58,7 +58,7 @@
 > …
 
 ### [twenty/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.75.0)
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Add the Icon field type on the server ([#34001](https://github.com/twentyhq/twenty/pull/34001)) by @bosiraphael
@@ -69,7 +69,7 @@
 > …
 
 ### [sdk/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.75.0)
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Add the Icon field type on the server ([#34001](https://github.com/twentyhq/twenty/pull/34001)) by @bosiraphael
@@ -80,7 +80,7 @@
 > …
 
 ### [twenty/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.74.0)
-<sub>2026-12-18 · 10d ago</sub>
+<sub>2026-12-18 · 11d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Require direction on calls and role on call participants at creation ([#33698](https://github.com/twentyhq/twenty/pull/33698)) by @ehconitin
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [i18n - translations (#34621)](https://github.com/twentyhq/twenty/commit/9f034166d6ec39b969acae8caf41563ba7daa728) | twenty-pr[bot] |
-| 2026-12-29 | [Show the sender in the inbox last message (#34599)](https://github.com/twentyhq/twenty/commit/2a5459adb2b10a63780c602fb6504a40a6062f69) | bosiraphael |
-| 2026-12-29 | [i18n - docs translations (#34619)](https://github.com/twentyhq/twenty/commit/63ab6c7425283bde3f3345d23c9eba30f3ed3689) | twenty-pr[bot] |
-| 2026-12-29 | [Dispatch workflow triggers from trigger rows (#34515)](https://github.com/twentyhq/twenty/commit/2cc243e5b506f42af7df98a03dbf396fd2f898e6) | FelixMalfait |
-| 2026-12-29 | [Fix flaky system relation index deletion integration test (#34614)](https://github.com/twentyhq/twenty/commit/a1ca742e93c553371d50104753bb25206da112af) | FelixMalfait |
-| 2026-12-29 | [Add the column and table for restricting OAuth client installs (#34615)](https://github.com/twentyhq/twenty/commit/025ad3e2e682cbba82a0affab10c3c6d6d623658) | FelixMalfait |
-| 2026-12-29 | [i18n - translations (#34616)](https://github.com/twentyhq/twenty/commit/cc31bdbecced16a0b99d528e2acdd094170b452c) | twenty-pr[bot] |
-| 2026-12-29 | [[2.77] Let a conversation follow record changes (#34572)](https://github.com/twentyhq/twenty/commit/788f50a05354473a570b1fa146b9165017f43647) | FelixMalfait |
-| 2026-12-29 | [Enforce the api and profile OAuth scopes (#34587)](https://github.com/twentyhq/twenty/commit/543062c21802c89ec44d889aa32c5f7160f56d41) | FelixMalfait |
-| 2026-12-29 | [Dispatch logic function and agent triggers from trigger rows (#34504)](https://github.com/twentyhq/twenty/commit/44ea6bda34dc563e3cb664374e452643d3b319c3) | FelixMalfait |
+| 2026-12-30 | [[2.78] Let admins restrict OAuth clients to the ones they installed (…](https://github.com/twentyhq/twenty/commit/e7656241c024c8d421142e70c3a5d28e9ff7aac4) | FelixMalfait |
+| 2026-12-30 | [i18n - translations (#34691)](https://github.com/twentyhq/twenty/commit/678e7b8d4e02f1bf93d2137944852b8a42da7ddd) | twenty-pr[bot] |
+| 2026-12-30 | [[2.78] Show who a workflow and its runs act as (#34266)](https://github.com/twentyhq/twenty/commit/cb96bc4052e16d6a377b5adbf383ad15ef39ec4e) | FelixMalfait |
+| 2026-12-30 | [i18n - docs translations (#34693)](https://github.com/twentyhq/twenty/commit/8cdc23adfe59e163252f3eabc3586e55b085bf4e) | twenty-pr[bot] |
+| 2026-12-30 | [[2.78] Refuse runs with no stored identity instead of falling back to…](https://github.com/twentyhq/twenty/commit/553e4deb157064ebf8afa11214f4925fc868073e) | FelixMalfait |
+| 2026-12-30 | [[2.78] Deprecate the older ways to declare a trigger, and other legac…](https://github.com/twentyhq/twenty/commit/74f9b42c005f28c5964fe9b1a8d3cea7f0900eed) | FelixMalfait |
+| 2026-12-30 | [[2.78] Author triggers with one editor on agents, functions and workf…](https://github.com/twentyhq/twenty/commit/d88e28210ef6cd1e30bee5e27843610224932d86) | FelixMalfait |
+| 2026-12-30 | [[2.78] Edit triggers on their own: API, AI tools and a triggers list …](https://github.com/twentyhq/twenty/commit/a609c671efd5dd50cbb905d1d51039fccd39e605) | FelixMalfait |
+| 2026-12-30 | [[2.78] Identify trigger runs by their trigger row (#34618)](https://github.com/twentyhq/twenty/commit/a0084f6cf84632c42b97e64699a917bbd754a3c6) | FelixMalfait |
+| 2026-12-30 | [i18n - translations (#34686)](https://github.com/twentyhq/twenty/commit/14f12c8dce633cda2492cf85a16e6a1e4375b440) | twenty-pr[bot] |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 37.7k |
-| 🍴 **Forks** | 1.8k |
-| 🐞 **Open issues + PRs** | [37](https://github.com/motiondivision/motion/issues) |
+| ⭐ **Stars** | 37.9k |
+| 🍴 **Forks** | 1.9k |
+| 🐞 **Open issues + PRs** | [33](https://github.com/motiondivision/motion/issues) |
 | 💻 **Languages** | TypeScript 81% · HTML 15% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `animation` `animation-js` `motion` `react` `reactanimations` `spring` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2018-11-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1632.1 MB |
+| 💾 **Size** | 1631.2 MB |
 | 🌐 **Website** | https://motion.dev |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Merge pull request #4216 from motiondivision/claude/project-thread-xy…](https://github.com/motiondivision/motion/commit/48cb2b27b8ab3d16e41752e0017fd3193d959251) | mattgperry |
-| 2026-12-28 | [Time the sped-up start test on the frame clock](https://github.com/motiondivision/motion/commit/74f6d926692d230f323e1739fd55fda8c6a1721f) | claude |
-| 2026-12-28 | [Merge pull request #4215 from motiondivision/claude/project-thread-xy…](https://github.com/motiondivision/motion/commit/84cf060860b54a053c51414606fec8e96a7332e3) | mattgperry |
-| 2026-12-28 | [Give the slow-main-thread return test the same timeout as its siblings](https://github.com/motiondivision/motion/commit/59ea4e983a4e02c9d2ad3c4169a3c5636666f78e) | claude |
-| 2026-12-28 | [Update size budgets to match main](https://github.com/motiondivision/motion/commit/6140a87fb3afc6fc61d2484b34c97475f19002c6) | claude |
-| 2026-12-15 | [Latest](https://github.com/motiondivision/motion/commit/95c12c662dafdc03a923567d930a132b33e585f4) | mattgperry |
-| 2026-12-15 | [latest](https://github.com/motiondivision/motion/commit/226734c728035ee0d28389ece53617d3f1f9942c) | mattgperry |
-| 2026-12-15 | [v15.0.3](https://github.com/motiondivision/motion/commit/98447b3b9c455f06ab9d3fbe3694f6ba55b2adeb) | mattgperry |
-| 2026-12-15 | [Rebase](https://github.com/motiondivision/motion/commit/bd502722102aa6341fb305fc79ac9eb59dc5668b) | mattgperry |
-| 2026-12-14 | [Merge pull request #4172 from motiondivision/claude/fix-4171](https://github.com/motiondivision/motion/commit/9d1c2fb5098b6f3e21da411954164d2df16d1bd6) | mattgperry |
+| 2026-12-30 | [Merge pull request #4192 from motiondivision/fix/cancel-frame-same-step](https://github.com/motiondivision/motion/commit/395f3e3dc02bc2b40b31b22e9759925fefe49359) | mattgperry |
+| 2026-12-30 | [Merge branch 'main' into fix/cancel-frame-same-step](https://github.com/motiondivision/motion/commit/6a0aafc55fe5b74066845634625cde8611772950) | mattgperry |
+| 2026-12-30 | [Latest](https://github.com/motiondivision/motion/commit/084978caa83b309b5b26a3fe6bf9dd03b829fd90) | mattgperry |
+| 2026-12-30 | [v15.0.4](https://github.com/motiondivision/motion/commit/698142c69df2c57d32b2cacfc93d600198b38aa7) | mattgperry |
+| 2026-12-30 | [Updating changelog](https://github.com/motiondivision/motion/commit/6f5fed3a419db88fa9361828c7968b4c8fb60680) | mattgperry |
+| 2026-12-30 | [Latest](https://github.com/motiondivision/motion/commit/6c787e8a1edda8987f75812efbb76d62f4ddfdb2) | mattgperry |
+| 2026-12-30 | [Merge pull request #4206 from motiondivision/claude/project-thread-sk…](https://github.com/motiondivision/motion/commit/03a99a534fc23a52160821e697248741386676f1) | mattgperry |
+| 2026-12-30 | [Merge pull request #4209 from motiondivision/claude/project-thread-g5…](https://github.com/motiondivision/motion/commit/98ab05aec16f9bc0f7b0823a344eb703891526c7) | mattgperry |
+| 2026-12-30 | [Merge remote-tracking branch 'origin/main' into claude/project-thread…](https://github.com/motiondivision/motion/commit/25a92ba197709072acf759a05a71d41bb95d24ef) | claude |
+| 2026-12-30 | [Merge pull request #4207 from motiondivision/claude/percent-colour-ch…](https://github.com/motiondivision/motion/commit/c871abb5305381ef0a2ead703175150b38c18056) | mattgperry |
 
 [See all commits ↗](https://github.com/motiondivision/motion/commits)
 

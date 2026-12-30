@@ -26,11 +26,11 @@
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2527.7 MB |
+| 💾 **Size** | 2527.5 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [fix(www): handle ticket 404s, unlinked shaders and lost WebGL (#56059)](https://github.com/supabase/supabase/commit/9294dedbeded0f99d894d3297eb850e6f6772878) | pamelachia |
-| 2026-12-29 | [Consolidate upgrade CTA for realtime settings (#55968)](https://github.com/supabase/supabase/commit/a9f6f2968a86b667c01867dda50a5613eb97e22c) | joshenlim |
-| 2026-12-29 | [Joshenlim/fe 5432 improve consistency across all database (#55977)](https://github.com/supabase/supabase/commit/24258edc637007b23f167fcb92d009054a8d31ba) | joshenlim |
-| 2026-12-29 | [Deprecate aws bedrock AI code (#55708)](https://github.com/supabase/supabase/commit/2c49f198f539f13485092102e3add9efdc148bea) | joshenlim |
-| 2026-12-29 | [fix(studio): add source attribution to free project limit org links (…](https://github.com/supabase/supabase/commit/4c28bd3b2fb07b5f18d276495e23e0ebfc79d0f1) | alaister |
-| 2026-12-29 | [[FE-3191] (part 8/17) – refactor(studio): migrate Auth & Storage sear…](https://github.com/supabase/supabase/commit/f526656890a0f4dc2d9d42cc3bc07010ace9551c) | alaister |
-| 2026-12-28 | [chore(api-types): update generated API types from production (#55998)](https://github.com/supabase/supabase/commit/a999533493fb15e2699f280eb032a0816e060b5a) | supabase-vercel-tedd[bot] |
-| 2026-12-28 | [docs: remove `drop schema` in pg_net docs (#52575)](https://github.com/supabase/supabase/commit/9da172edac98ba338cbd30c08e140fe07745c12a) | AndrewJackson2020 |
-| 2026-12-28 | [chore(deps): bump papaparse to 5.7.2 (#55974)](https://github.com/supabase/supabase/commit/c5c763d0938b4e370d245255da7cdee2e56ecd0b) | supabase-vercel-tedd[bot] |
-| 2026-12-28 | [chore(deps): bump parse5 to 8.1.1 (#55904)](https://github.com/supabase/supabase/commit/53ae7970b4d509c6530cd593f7211a2c494d619e) | supabase-vercel-tedd[bot] |
+| 2026-12-30 | [Adds an onClear prop for the Input component (#56043)](https://github.com/supabase/supabase/commit/a36b6298c1199029d07e58adaaee52e5b85b0951) | joshenlim |
+| 2026-12-30 | [Joshenlim/fe 5414 deprecate formsection (#56095)](https://github.com/supabase/supabase/commit/d31324028bacff4f4892df08ebee54a21dbdbcda) | joshenlim |
+| 2026-12-30 | [fix(studio): validate publishable API key names before submitting (#5…](https://github.com/supabase/supabase/commit/e62ad28740b71a87c0544a9c168d2a647fd881f8) | claude[bot] |
+| 2026-12-30 | [[FE-3191] (part 11/17) – refactor(studio): remove nuqs & add ESLint g…](https://github.com/supabase/supabase/commit/fc33e71dc08cdf43f775461d1390f41ba8d552a9) | alaister |
+| 2026-12-30 | [fix: broken links from the Web 404 Review, week of 2026-11-30 (#54737)](https://github.com/supabase/supabase/commit/a996ae207117b012a2d9b8a1a07f6dc7de3054a2) | claude[bot] |
+| 2026-12-30 | [fix(billing): plan picker (#56064)](https://github.com/supabase/supabase/commit/6450e244bfde6eaa62f0ca65f90a93fe549c5c01) | antlio |
+| 2026-12-30 | [[FE-3191] (part 10/17) – refactor(studio): migrate Org, Account & Aut…](https://github.com/supabase/supabase/commit/5a1ecef26bab9da3d19199faf37179ae7220c74a) | alaister |
+| 2026-12-30 | [[FE-3191] (part 9/17) – refactor(studio): migrate Integrations & Sett…](https://github.com/supabase/supabase/commit/0b8548fd740b84246e498dc41f9058f3bbc2fa20) | alaister |
+| 2026-12-29 | [fix(docs): copy button divider (#56036)](https://github.com/supabase/supabase/commit/7b325765ec4c46986819a29066fcedf502949ffb) | antlio |
+| 2026-12-29 | [feat: update mgmt api docs (#55757)](https://github.com/supabase/supabase/commit/95c4dbd34823f7c3e326f18d9f06f15f0ec20011) | supabase-supabase-autofixer[bot] |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

@@ -18,11 +18,11 @@
 |---|---|
 | ⭐ **Stars** | 3.1k |
 | 🍴 **Forks** | 417 |
-| 🐞 **Open issues + PRs** | [89](https://github.com/Biohub/esm/issues) |
+| 🐞 **Open issues + PRs** | [90](https://github.com/Biohub/esm/issues) |
 | 💻 **Languages** | Jupyter Notebook 55% · Python 44% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-04 (24d ago) |
+| 🕒 **Last activity** | 2026-12-04 (25d ago) |
 | 📅 **Created** | 2024-06-25 |
 | 📦 **Latest release** | [v3.5.1](https://github.com/Biohub/esm/releases/tag/v3.5.1) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
@@ -31,7 +31,7 @@
 ## 📦 Recent releases
 
 ### [v3.5.1](https://github.com/Biohub/esm/releases/tag/v3.5.1)
-<sub>2026-12-04 · 24d ago</sub>
+<sub>2026-12-04 · 25d ago</sub>
 
 > * Updated defaults to use ESMFold2.1 and ESMFold2.1-Fast. Version 2.1 of these models solves #326 and #434
 

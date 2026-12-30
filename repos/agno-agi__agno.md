@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.3.6](https://github.com/agno-agi/agno/releases/tag/v3.3.6) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 352.8 MB |
+| 💾 **Size** | 353.4 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
 ### [v3.3.6](https://github.com/agno-agi/agno/releases/tag/v3.3.6)
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5)
-<sub>2026-12-18 · 10d ago</sub>
+<sub>2026-12-18 · 11d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4)
-<sub>2026-12-14 · 14d ago</sub>
+<sub>2026-12-14 · 15d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3)
-<sub>2026-12-11 · 17d ago</sub>
+<sub>2026-12-11 · 18d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2)
-<sub>2026-12-08 · 20d ago</sub>
+<sub>2026-12-08 · 21d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [fix: clamp negative num_stories in HackerNewsTools to zero (#12737)](https://github.com/agno-agi/agno/commit/cf4304a83722a263acedd936573ab2517613d73b) | abdullahtools90-hub |
+| 2026-12-30 | [fix: pin chonkie below 2 so the unit test shards import chonkie, lanc…](https://github.com/agno-agi/agno/commit/bc47b61efbfdcc99b9f0fd8e42b09c482cccc5d7) | Himanshu040604 |
+| 2026-12-30 | [feat: let any async tool report its progress while it runs, including…](https://github.com/agno-agi/agno/commit/f42d7bfc90a2d7f3325447528ef4b084947eff26) | sannya-singal |
 | 2026-12-29 | [feat: make db the preferred database parameter for Knowledge (#12723)](https://github.com/agno-agi/agno/commit/37b2ca0532c8b0f2a5cf41893b253123ce0e7177) | ashpreetbedi |
 | 2026-12-29 | [fix: require the GET route's scopes for HEAD requests (#12735)](https://github.com/agno-agi/agno/commit/7d692d79bc8ab0ee37c851768a44d9e00338fe9e) | sannya-singal |
 | 2026-12-29 | [fix: keep eval suite runs usable when a custom metric raises (#12653)](https://github.com/agno-agi/agno/commit/d1619641abef0fca8a2e3984c8532b96ee296e88) | ysolanky |
@@ -101,9 +104,6 @@
 | 2026-12-28 | [feat: add intelligent website ingestion to Knowledge (#12632)](https://github.com/agno-agi/agno/commit/394164cda7aa76a6bca1325cc4a320b2c17db460) | ashpreetbedi |
 | 2026-12-28 | [feat: support elicitation and tasks for workflows on the AgentOS MCP …](https://github.com/agno-agi/agno/commit/4028a119b2e581e63675b65bf3155d2cf259ec27) | sannya-singal |
 | 2026-12-28 | [cookbook: serve the MCP link pause agent on AgentOS (#12502)](https://github.com/agno-agi/agno/commit/19f8f8e58d4b5c0639b9d32e2aa12a9fd6db3121) | sannya-singal |
-| 2026-12-23 | [chore: release 3.3.6 (#12611)](https://github.com/agno-agi/agno/commit/9e592534ac610099476f37b0f8a1a7fd3332a54f) | ysolanky |
-| 2026-12-23 | [feat: grant platform roles evaluation access with caller and target c…](https://github.com/agno-agi/agno/commit/288ae699178ff5611db5899a58c299661528f1f4) | ashpreetbedi |
-| 2026-12-23 | [feat: compose evaluation suites and compare local runs (#12613)](https://github.com/agno-agi/agno/commit/c5d6e9bd4b322e6a13b785d7367e0f052cca6b11) | ashpreetbedi |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

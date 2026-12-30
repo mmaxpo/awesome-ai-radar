@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 44.2k |
+| ⭐ **Stars** | 44.3k |
 | 🍴 **Forks** | 3.8k |
 | 🐞 **Open issues + PRs** | [2.1k](https://github.com/volcengine/OpenViking/issues) |
 | 💻 **Languages** | Python 45% · TypeScript 22% · JavaScript 19% · Rust 8% · CSS 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` `magpie-plugin` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-01-05 |
 | 📦 **Latest release** | [openviking-superagent@0.6.0](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.6.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 490.7 MB |
+| 💾 **Size** | 491.0 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
 ### [openviking-superagent@0.6.0](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.6.0) — OpenViking SuperAgent 0.6.0
-<sub>2026-12-24 · 5d ago</sub>
+<sub>2026-12-24 · 6d ago</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):
@@ -47,7 +47,7 @@
 > …
 
 ### [openviking-superagent-windows@0.6.0-windows-preview-b8340cc3dbd1](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.6.0-windows-preview-b8340cc3dbd1) — OpenViking SuperAgent Windows preview 0.6.0-windows-preview-b8340cc3dbd1 _(pre-release)_
-<sub>2026-12-24 · 5d ago</sub>
+<sub>2026-12-24 · 6d ago</sub>
 
 > Windows x64 preview of OpenViking SuperAgent, built for `openviking-superagent@0.6.0` from b8340cc3dbd13414f71f79cd7104233f03887222.
 > Install the current Windows preview:
@@ -58,12 +58,12 @@
 > …
 
 ### [cli@0.5.8](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.8)
-<sub>2026-12-24 · 5d ago</sub>
+<sub>2026-12-24 · 6d ago</sub>
 
 > _No notes._
 
 ### [v0.6.0](https://github.com/volcengine/OpenViking/releases/tag/v0.6.0)
-<sub>2026-12-24 · 5d ago</sub>
+<sub>2026-12-24 · 6d ago</sub>
 
 > **中文**
 > v0.6.0 将 OpenViking SuperAgent 合入主仓库，新增 `viking://buckets` 命名空间并把会话图片持久化到记忆，Compile 统一为一条先规划、再校验的流水线，同时减少检索、存储与 PostgreSQL 链路的冗余 I/O，并移除一批旧接口。
@@ -74,7 +74,7 @@
 > …
 
 ### [python-sdk@0.1.26](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.26)
-<sub>2026-12-24 · 5d ago</sub>
+<sub>2026-12-24 · 6d ago</sub>
 
 > _No notes._
 
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [feat(live-context): support  backup/restore; support meta store (#9869)](https://github.com/volcengine/OpenViking/commit/68e4d34d56c60d231f8ef969c56ff1a8a9dfaeff) | vikinglbx |
-| 2026-12-29 | [perf(console): index Router batches and page chat timelines in live a…](https://github.com/volcengine/OpenViking/commit/4bbc24fc40630f364affab3204e81b8cd3596483) | PapriKey |
-| 2026-12-29 | [perf(router): bound task hint lookup and reuse task tokenization (#10…](https://github.com/volcengine/OpenViking/commit/47e1db5818417833d4b2eeac70c02d30f49bcc9b) | PapriKey |
-| 2026-12-29 | [perf(router): index quoted messages and pending listen rows (#10108)](https://github.com/volcengine/OpenViking/commit/36fbc88d5dc3766488ac05568ba30315c298e3a2) | PapriKey |
-| 2026-12-29 | [perf(ov): seek retired session heads during idle checkpoints (#10107)](https://github.com/volcengine/OpenViking/commit/4b3d67f88d510bc6eb530c7652b19e72784cfb4d) | PapriKey |
-| 2026-12-29 | [fix(gateway)!: require the management key to change upstreams and pro…](https://github.com/volcengine/OpenViking/commit/6522a237cfcd6a54d9fcd044a3f16913412cbd08) | t0saki |
-| 2026-12-29 | [chore: update parse network (#10138)](https://github.com/volcengine/OpenViking/commit/1e1957523223ba562f36f253ea47a82bba8e6f2a) | qin-ptr |
-| 2026-12-29 | [refactor(compile): store task and run error codes in result.code (#10…](https://github.com/volcengine/OpenViking/commit/0007e1e433be72895d3e8b5c88fbe81833385eb8) | fujiajie666 |
-| 2026-12-29 | [fix(plugins): set the auto-commit policy before a session's first wri…](https://github.com/volcengine/OpenViking/commit/582f01a4599434c29eee1ad1a9ee1d1831d5cdbe) | t0saki |
-| 2026-12-29 | [perf(storage): prune redundant roots for scoped resource reads (#10105)](https://github.com/volcengine/OpenViking/commit/2b887e7b8b8e682b35fe4498aa3936bf780d8d8d) | zhanglistar |
+| 2026-12-30 | [fix(task): skip non-directory entries in cleanup scan (#9737)](https://github.com/volcengine/OpenViking/commit/6bf53efe61453f2d8ef03680753457e7453028bd) | laoyyu |
+| 2026-12-30 | [perf(pyagfs): add native async FS data-plane bindings (#10190)](https://github.com/volcengine/OpenViking/commit/b7f58ac3c6cc912b105635690ac0d4552b0cece1) | zhanglistar |
+| 2026-12-30 | [feat(metadata): 向量索引独立 json metadata 列读写与 extra_fields 投影支持 (#10130)](https://github.com/volcengine/OpenViking/commit/2fd9594adab2ee6d126c3798c6e27657a945bd5a) | qin-ctx |
+| 2026-12-30 | [fix(ragfs): 修复 S3FS 负缓存未失效导致 PathLock 建目录 500 的问题 (#10192)](https://github.com/volcengine/OpenViking/commit/1c81c5b57f3a18214201414d702270c4262f2c8e) | qin-ctx |
+| 2026-12-30 | [fix(parse): 飞书文件夹定时同步未传 source_name 时使用已拉取的显示名 (#10193)](https://github.com/volcengine/OpenViking/commit/06afc5f0ec9a9ce549439dddf038b5b1d7a935a3) | qin-ptr |
+| 2026-12-30 | [feat(gateway): return request diagnostics in the reply on request (#1…](https://github.com/volcengine/OpenViking/commit/e58e67ea2728cd90f98ee10295a3cd6854a1dbc3) | t0saki |
+| 2026-12-30 | [refactor(parse): 移除 ParserRegistry 中未使用的目录路由与死方法 (#10194)](https://github.com/volcengine/OpenViking/commit/d82c0a9a6afd15419d23ea5da7336245ab42a326) | qin-ptr |
+| 2026-12-30 | [Feat/compile image abstract latest (#10183)](https://github.com/volcengine/OpenViking/commit/4a7785903735a736ad786fbbfcbfe343256f50a3) | lihaozheCharlie1 |
+| 2026-12-30 | [feat(installer): install missing dependencies with --with-dependencie…](https://github.com/volcengine/OpenViking/commit/8c1d16f45ba5810a18be8b4e53d72974fc32d452) | t0saki |
+| 2026-12-30 | [fix(frontend): resolve and copy relative and absolute L1 overview lin…](https://github.com/volcengine/OpenViking/commit/a9b6319ec510c9356032c72b6540588e06389baa) | LaamGinghong |
 
 [See all commits ↗](https://github.com/volcengine/OpenViking/commits)
 

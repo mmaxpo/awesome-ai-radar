@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 57.9k |
+| ⭐ **Stars** | 58.0k |
 | 🍴 **Forks** | 7.0k |
-| 🐞 **Open issues + PRs** | [146](https://github.com/JustVugg/colibri/issues) |
+| 🐞 **Open issues + PRs** | [154](https://github.com/JustVugg/colibri/issues) |
 | 💻 **Languages** | C 50% · Python 27% · Cuda 8% · C++ 8% · HTML 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-07-01 |
 | 📦 **Latest release** | [v2.5.0](https://github.com/JustVugg/colibri/releases/tag/v2.5.0) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 83.9 MB |
+| 💾 **Size** | 83.1 MB |
 | 🌐 **Website** | https://justvugg.github.io/colibri |
 
 ## 📦 Recent releases
 
 ### [v2.5.0](https://github.com/JustVugg/colibri/releases/tag/v2.5.0) — colibri v2.5.0
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > colibri 2.5.0: a desktop app, prebuilt engine packages for every system, Intel GPUs, Apple's GPU for the chain engines, DGX Spark, and four new model families. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.5.0/CHANGELOG.md).
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.4.0](https://github.com/JustVugg/colibri/releases/tag/v2.4.0) — colibri v2.4.0
-<sub>2026-12-06 · 22d ago</sub>
+<sub>2026-12-06 · 23d ago</sub>
 
 > colibri 2.4.0: Qwen4-35B-A3B with CUDA, Vulkan and on the CPU, and pictures on the GPU. 13 pull requests, 11 of them from 4 contributors. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.4.0/CHANGELOG.md).
 > Measured on an RTX PRO 4000 Blackwell (24 GB) with an i5-13500 and 62 GB of RAM.
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.3.0](https://github.com/JustVugg/colibri/releases/tag/v2.3.0) — colibri v2.3.0
-<sub>2026-12-03 · 26d ago</sub>
+<sub>2026-12-03 · 27d ago</sub>
 
 > colibri 2.3.0: everything since 2.2.0 (2026-11-22), 189 pull requests, 144 of them from 23 contributors. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.3.0/CHANGELOG.md).
 > colibri is a hierarchical inference engine: what fits stays on the card and in RAM, the rest streams from the SSD, and the CPU computes beside the GPU. This release made every level of that hierarchy faster.
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.1.0](https://github.com/JustVugg/colibri/releases/tag/v2.1.0) — colibri v2.1.0
-<sub>2026-10-31 · 1mo ago</sub>
+<sub>2026-10-31 · 2mo ago</sub>
 
 > **Huge open models on the machine you already have**: on the CPU, on any GPU through Vulkan, on NVIDIA cards through CUDA. Pure C, one file per model family.
 > 387 pull requests since v2.0.0, 208 of them from 35 contributors. GGUF files now run natively on every engine, read exactly as published. Four new models arrive, Mistral-Large-4 (1T) among them. CUDA gets device chains of its own and a routed-expert tier for every engine. Qwen3.8-Flash-Next runs a 256k context at the speed of 64k, an agent's turns read only what is new, and there is a new chat UI.

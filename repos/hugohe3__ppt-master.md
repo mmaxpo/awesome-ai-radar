@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 87.6k |
+| ⭐ **Stars** | 87.8k |
 | 🍴 **Forks** | 6.7k |
 | 🐞 **Open issues + PRs** | [2](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 97% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2025-12-10 |
-| 📦 **Latest release** | [v8.3.0](https://github.com/hugohe3/ppt-master/releases/tag/v8.3.0) — 2026-12-27 |
+| 📦 **Latest release** | [v8.4.0](https://github.com/hugohe3/ppt-master/releases/tag/v8.4.0) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 146.3 MB |
+| 💾 **Size** | 144.9 MB |
 | 🌐 **Website** | https://hugohe3.github.io/ppt-master-examples/ |
 
 ## 📦 Recent releases
 
+### [v8.4.0](https://github.com/hugohe3/ppt-master/releases/tag/v8.4.0)
+<sub>2026-12-30 · today</sub>
+
+> This feature release overhauls composition recall with role-aware and tone-aware sculpted silhouette sampling, adds anti-monopoly diversity across an expanded cover/section contour pool, strengthens native shape and element authoring (`data-pptx-preset`, bindable connectors, studio cutouts, device frames, and visual grounding), streamlines CLI ergonomics across recall/diagram/chart/text tools, hardens public-only image downloads, and incorporates four community fixes for macOS symlinks, Mermaid, Excel, and DOCX conversion.
+> **Composition Recall, Silhouette Sampling & Visual Craft**
+> - **Role-aware & tone-aware silhouette sampling**: added natural slide-role filtering (`--role cover|toc|section|content|ending`, repeatable), visual register tagging (`--tone restrained|expressive` with automatic register mixing on covers, dividers, and endings), objective `pathops` framing telemetry (`windows`, `span_ar`, `slot_ar`, `coverage`, `center`), and flexible `1..W` multi-window binding (`panorama=True/False`, `slot_groups`, `study.clip()`) (`e1286b75`, `20cbca93`, `13a2e3bd`, `abdb748e`, `f1f44226`, `0782993c`).
+> - **Curated cover/section contours & anti-monopoly sampling**: expanded the curated zero-overlap contour pool with `C014`, `B450`, `B506`, `B527`, `C022`, `C063`, and `B201` (and broadened role coverage on `studio:383`, `studio:380`, `C003`, and `C030`), aligned `studio:145` into a zero-overlap slanted 2×3 grid, gave vetted flexible single-photo panoramas Tier-1 parity, switched bucket filling to candidate-weighted selection with rank-preserving presentation shuffles, auto-inferred `--list` for standalone `--sample`, and fixed `--job --tone` filtering on formal `references` (`1c352e36`, `97c435a3`).
+> - **Featured default recall pool & group-level competition**: marked 125 visual, chart, and table study groups as `"featured": true` (keeping all long-tail text grids available via `--all`, `--list`, `--method`, `--group`, and direct handles), upgraded `_shortlist()` to group-level competition per tier, and fixed positive `--images` and `--technique` ranking (`3ef93281`).
+> **Native Shapes, Elements, Motion & Authoring Guidance**
+> …
+
 ### [v8.3.0](https://github.com/hugohe3/ppt-master/releases/tag/v8.3.0)
-<sub>2026-12-27 · 2d ago</sub>
+<sub>2026-12-27 · 3d ago</sub>
 
 > This feature release restores direct hand-written native SVG authoring with full 10-dimension mental planning and mutable `(Reference)` defaults, adds end-to-end source-to-OOXML data reconciliation, selection-scoped live-preview editing with rollback, visual diagnostics and cross-slide rhythm analysis, compact round-trip native text editing, ink-height OCR calibration, and configurable Google Cloud Vertex AI support for Gemini image generation.
 > **Authoring Workflow, Planning & Visual Craft**
@@ -47,7 +58,7 @@
 > …
 
 ### [v8.2.0](https://github.com/hugohe3/ppt-master/releases/tag/v8.2.0)
-<sub>2026-12-25 · 3d ago</sub>
+<sub>2026-12-25 · 4d ago</sub>
 
 > This feature release streamlines the native-editing profile, closes PPTX-to-SVG roundtrip gaps, upgrades typography and layout spacing verification, strengthens visual restraint and ground-polarity craft across styles, and hardens native chart, table, formula, and PDF/ODP delivery gates — validated across 27 rebuilt/blind-tested gallery decks and 208 test modules (3,095 passing tests).
 > **Two-Route Streamlining, Templates & Visual Craft**
@@ -58,7 +69,7 @@
 > …
 
 ### [v8.1.0](https://github.com/hugohe3/ppt-master/releases/tag/v8.1.0)
-<sub>2026-12-23 · 6d ago</sub>
+<sub>2026-12-23 · 7d ago</sub>
 
 > This feature release upgrades visual storytelling, editable multi-photo composition, native PowerPoint picture/text effects, multilingual typography pairings, built-in scrubbed composition studies, and PPTX layout learning — validated across multi-model image-rich benchmarks (Gemini Neon XHigh, Gemini Helium XHigh, DeepSeek-Flash, and Kimi-K3.2-Flash) in both Chinese and English.
 > **Visual Intent, Composition Studies & PPTX Layout Learning**
@@ -69,7 +80,7 @@
 > …
 
 ### [v8.0.2](https://github.com/hugohe3/ppt-master/releases/tag/v8.0.2)
-<sub>2026-12-22 · 6d ago</sub>
+<sub>2026-12-22 · 7d ago</sub>
 
 > This polish and capability-activation release builds on `v8.0.1` to eliminate cross-genre visual homogenization, unlock full native PowerPoint capabilities in blind runs, enforce readable body typography, and add optical vertical alignment + layout-balance guards — validated across multi-model blind benchmarks (DeepSeek-Flash and Kimi-K3.2-Flash) including photo-rich decks.
 > **Planning, Visual Differentiation & Native Capability Activation**
@@ -79,31 +90,20 @@
 > - **Curated image-rendering & layout guidance**: restored selective 1–2 leaf `image-renderings/<id>.md` lookup before AI image generation (promoting cohesive visual kits via `reference_image` chaining and `slice_images.py` motif sheets while banning generic AI wallpaper clichés) and added explicit triggers to consult `image-layout-patterns.md` on image-led pages (`85e2d9be`).
 > …
 
-### [v8.0.1](https://github.com/hugohe3/ppt-master/releases/tag/v8.0.1)
-<sub>2026-12-22 · 7d ago</sub>
-
-> This maintenance and polish release hardens `v8.0.0` across authoring craft, Python slide-composition expressiveness, native PowerPoint export fidelity, and Confirm UI ergonomics based on extensive multi-model validation (DeepSeek, GPT-6.3-Astra, Gemini 4 Neon, and Claude Sonnet 5.5).
-> **Authoring Craft, Modular Scripts & Visual Quality Guards**
-> - **Default typography & spacing restoration**: restored recommended 1280×720 5-role body baselines (`text 20 / balanced 24 / presentation 28 px`), tone-matched CJK/Latin font pairings (avoiding `Georgia` old-style numerals on data slides), `>= 4.5:1` auto-derived `dk2`/`lt2` theme contrast floors, and categorized typography diagnostics in `quick-verify` (`eb2f1209`, `7138e26f`).
-> - **Modular slide script organization & v7 aesthetic curation**: introduced flat 4–5 slide section modules (`deck_common.py` + `slides_01_05.py`… + thin lazy-importing `build_slides.py`) for `≥6`-slide decks, eliminating monolithic script rewrites while restoring high-value editorial rhythm and visual richness floors (`cd88618c`, `411c26bf`, `09eb8a74`).
-> - **Layout & visual-craft checkers**: added `text_container_overflow`, `crowded_sibling_panels`, `near_axis_slanted_line`, `rule_crosses_text`, `cjk_orphan_wrap`, `deck_table_overuse`, `deck_flat_visual_craft`, and blocking `opaque_pattern_occludes_background` validation to catch LibreOffice-masked PowerPoint cover defects (`7138e26f`, `411c26bf`).
-> - **Quick Mode craft unblocking**: clarified `_CARD` `rx=8` rounded corners and `align` anchor semantics, encouraged proactive visual asset prep (maps with `--coords-out` callouts, icons, bespoke hero/closing anchors), and separated mechanical export retries from the visual-polish pass (`09eb8a74`).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [docs(examples): refresh README showcase previews and captions for v8.4.0](https://github.com/hugohe3/ppt-master/commit/a9a9b329c4d700562ba83839deaa06751aa529bb) | hugohe3 |
+| 2026-12-30 | [docs(sponsors): update Baomiao AI Manager tracking links](https://github.com/hugohe3/ppt-master/commit/6682f3f35235acc023931f7bac7f4ddd8317cc25) | hugohe3 |
+| 2026-12-30 | [chore(release): bump version to 8.4.0](https://github.com/hugohe3/ppt-master/commit/837ebe1c9a9eb1c317df19e81a0e7bc0b64b0f77) | hugohe3 |
+| 2026-12-30 | [feat(recall): expand curated cover contours, anti-monopoly sampling, …](https://github.com/hugohe3/ppt-master/commit/97c435a316c8268db490d345674e2be6b67b9bf9) | hugohe3 |
+| 2026-12-30 | [feat(recall): add silhouette tone register (restrained/expressive) an…](https://github.com/hugohe3/ppt-master/commit/0782993c5b4a33ebc2b907725ec59f905a54d1a7) | hugohe3 |
+| 2026-12-30 | [fix(recall): align studio:145 slanted 2x3 grid and enable flexible se…](https://github.com/hugohe3/ppt-master/commit/1c352e3629b4a7b344b1fad36dc0a4f040edbc44) | hugohe3 |
+| 2026-12-29 | [feat(recall): add group-level competition, featured default pool, and…](https://github.com/hugohe3/ppt-master/commit/3ef932816021d7027a80a0c5d68f2b034486d2ba) | hugohe3 |
+| 2026-12-29 | [feat(recall): add role-aware silhouette sampling, objective framing, …](https://github.com/hugohe3/ppt-master/commit/f1f4422626ead094fef659957367965a549656e7) | hugohe3 |
 | 2026-12-29 | [Merge pull request #419 from yifjfgup/fix/docx-table-omml-pipe-escaping](https://github.com/hugohe3/ppt-master/commit/b6a4432118fec58921a232f89e8fa188e0941fb7) | hugohe3 |
 | 2026-12-29 | [fix(docx): escape pipes when restoring OMML equations inside Markdown…](https://github.com/hugohe3/ppt-master/commit/6fdf8a40b035a80846d256affea242cde80e91ee) | yifjfgup |
-| 2026-12-29 | [Merge pull request #417 from yifjfgup/fix/excel-caption-spacers-and-p…](https://github.com/hugohe3/ppt-master/commit/981b4f2494b6931e2442e835e1a82ec0f26e6f29) | hugohe3 |
-| 2026-12-29 | [fix(excel): skip blank spacer rows after captions and format space-pr…](https://github.com/hugohe3/ppt-master/commit/e4c696537073e93a9b2fc7b36fe8f8d63c6c4c07) | yifjfgup |
-| 2026-12-29 | [Merge pull request #415 from yifjfgup/fix/mermaid-parser-classdef-and…](https://github.com/hugohe3/ppt-master/commit/f8e72af70db39fa109c627feaf04d08eca762ff2) | hugohe3 |
-| 2026-12-29 | [fix(mermaid): parse rgb() classDef colors and quoted edge labels with…](https://github.com/hugohe3/ppt-master/commit/48a5ecbbbfbed38b40a45735fa9cfa714aeeb14a) | yifjfgup |
-| 2026-12-29 | [Merge pull request #413 from yifjfgup/fix/svg-write-guard-macos-syste…](https://github.com/hugohe3/ppt-master/commit/937db5657b4c14f02c73d7aee2c7ff63eb77c7d5) | hugohe3 |
-| 2026-12-29 | [fix(svg-guard): allow macOS system root symlinks in reject_svg_symlinks](https://github.com/hugohe3/ppt-master/commit/08603f5a960ba382d2d36fe163fdacd9d3c125fc) | yifjfgup |
-| 2026-12-29 | [fix(security): clarify SKILL.md guard review wording and enforce publ…](https://github.com/hugohe3/ppt-master/commit/9b333c14bb5190cfd250cf8c3684b73d5a9ec1dc) | hugohe3 |
-| 2026-12-29 | [docs(prompts): align inline auto-expand, geo_map project, Slide.formu…](https://github.com/hugohe3/ppt-master/commit/153b8d3daec0e985db0864be511416ae458c2793) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

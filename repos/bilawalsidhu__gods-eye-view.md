@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 70.5k |
-| 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [416](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| ⭐ **Stars** | 70.7k |
+| 🍴 **Forks** | 14.1k |
+| 🐞 **Open issues + PRs** | [415](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 365.3 MB |
+| 💾 **Size** | 366.4 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 25d ago</sub>
+<sub>2026-12-04 · 26d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Merge pull request #2652 from bilawalsidhu/german/coverage-dots-until…](https://github.com/bilawalsidhu/gods-eye-view/commit/2e59ec816c496f039c544de318062f1132ceb170) | gekh |
-| 2026-12-29 | [Merge branch 'main' into german/coverage-dots-until-in-range](https://github.com/bilawalsidhu/gods-eye-view/commit/1863b2f82134d5a97ac83c9163a0821777a7da07) | gekh |
-| 2026-12-29 | [Merge pull request #2710 from bilawalsidhu/german/chat-reads-map-pointer](https://github.com/bilawalsidhu/gods-eye-view/commit/e0ea024cc4942f61c97abef1b0b4525862c9876a) | gekh |
-| 2026-12-29 | [Merge branch 'main' into german/chat-reads-map-pointer](https://github.com/bilawalsidhu/gods-eye-view/commit/6541aa9f84c6d562fd1200a1773830f000a62727) | gekh |
-| 2026-12-29 | [Merge pull request #2709 from bilawalsidhu/german/chat-outline-note-s…](https://github.com/bilawalsidhu/gods-eye-view/commit/b3ae46bb4febd4a7dc1aabf829815c706f45694e) | gekh |
-| 2026-12-29 | [Merge remote-tracking branch 'origin/main' into german/chat-outline-n…](https://github.com/bilawalsidhu/gods-eye-view/commit/0e66317cfd4cf32a8283b48d291e04bffec4415c) | gekh |
-| 2026-12-29 | [Merge branch 'main' into german/chat-reads-map-pointer](https://github.com/bilawalsidhu/gods-eye-view/commit/f2f335ba653251b6c0a7ab5529953462b74b11a4) | gekh |
-| 2026-12-29 | [Merge pull request #2745 from ZloyS/denis/highlight-flies-in](https://github.com/bilawalsidhu/gods-eye-view/commit/ee54a9f852fef4e9da39e9c4527dc3bfef539e7d) | ZloyS |
-| 2026-12-29 | [Merge branch 'main' into denis/highlight-flies-in](https://github.com/bilawalsidhu/gods-eye-view/commit/39081a798c09e8336a6c172cfa9ae65ef1272c4d) | ZloyS |
-| 2026-12-29 | [Merge pull request #2744 from ZloyS/denis/small-country-outlines](https://github.com/bilawalsidhu/gods-eye-view/commit/9339fec3c9765e1a13a921784cf8345e190fa9c4) | ZloyS |
+| 2026-12-30 | [Merge pull request #2763 from bilawalsidhu/fix/spotlight-in-view](https://github.com/bilawalsidhu/gods-eye-view/commit/864eac7d9f312ff1d8ab5630a3ba6fcc0f94a963) | samehkhamis |
+| 2026-12-30 | [docs(changelog): a highlight of what the camera shows](https://github.com/bilawalsidhu/gods-eye-view/commit/a99f429c47259330ef7849190b2b46746d52a74a) | samehkhamis |
+| 2026-12-30 | [fix(spotlight): a highlight can ask for what the camera shows](https://github.com/bilawalsidhu/gods-eye-view/commit/c714a56a4b1650f98360419d5ca9d82882afcf1a) | samehkhamis |
+| 2026-12-30 | [Merge pull request #2762 from bilawalsidhu/feat/theme-picker](https://github.com/bilawalsidhu/gods-eye-view/commit/818e3937521f2805cdec95896de518d58d299ae6) | samehkhamis |
+| 2026-12-30 | [fix(ui): the corner pickers close cleanly and follow a theme set else…](https://github.com/bilawalsidhu/gods-eye-view/commit/65f914152147a479c250e3190045b0082ba0c8d4) | samehkhamis |
+| 2026-12-30 | [docs: changelog for #2762](https://github.com/bilawalsidhu/gods-eye-view/commit/f0ea477ddfb170d4f53596126fc1192b39e3a357) | samehkhamis |
+| 2026-12-30 | [feat(ui): choose the color theme on the page, beside the language](https://github.com/bilawalsidhu/gods-eye-view/commit/d33f619cc46502bab4eec7bc31f2a00b418dceba) | samehkhamis |
+| 2026-12-30 | [Merge pull request #2759 from bilawalsidhu/feat/theme-switch](https://github.com/bilawalsidhu/gods-eye-view/commit/448a4015312a4b9ed8ce6c26e92a75aa4020d6eb) | samehkhamis |
+| 2026-12-30 | [Merge remote-tracking branch 'origin/main' into feat/theme-switch](https://github.com/bilawalsidhu/gods-eye-view/commit/d39fc4588acb07d9620c54eb1d71f09704e9e375) | samehkhamis |
+| 2026-12-30 | [Merge pull request #2761 from bilawalsidhu/perf/follow-space-station](https://github.com/bilawalsidhu/gods-eye-view/commit/babef51c65f1897865b537b64eb709b80cc22f6d) | samehkhamis |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

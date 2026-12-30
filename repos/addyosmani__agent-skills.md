@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 127.3k |
+| ⭐ **Stars** | 127.5k |
 | 🍴 **Forks** | 13.3k |
-| 🐞 **Open issues + PRs** | [153](https://github.com/addyosmani/agent-skills/issues) |
+| 🐞 **Open issues + PRs** | [131](https://github.com/addyosmani/agent-skills/issues) |
 | 💻 **Languages** | JavaScript 77% · Shell 21% · Python 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `antigravity` `claude-code` `cursor` `skills` `codex` |
-| 🕒 **Last activity** | 2026-12-23 (5d ago) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-02-15 |
-| 📦 **Latest release** | [0.6.21](https://github.com/addyosmani/agent-skills/releases/tag/0.6.21) — 2026-12-22 |
+| 📦 **Latest release** | [0.6.22](https://github.com/addyosmani/agent-skills/releases/tag/0.6.22) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1.7 MB |
+| 💾 **Size** | 1.8 MB |
 | 🌐 **Website** | https://skills.addy.ie |
 
 ## 📦 Recent releases
 
+### [0.6.22](https://github.com/addyosmani/agent-skills/releases/tag/0.6.22) — Agent Skills 0.6.22
+<sub>2026-12-30 · today</sub>
+
+> Agent Skills 0.6.22 corrects eight examples and instructions that failed or misled when followed, stops two hooks and the accessibility audit from getting results wrong, and teaches the floor guard to spot focused tests.
+> **Skills**
+> - **The floor guard reports focused tests** (#943, @abhisheksharma2411). A new `.only`, `fit` or `fdescribe` skips the other tests in its file while the run stays green. It also recognises test files by more names and folders, such as `__tests__/`, `app-test.js` and `AppTest.java` (#942, @abhisheksharma2411). If you installed the guard already, copy the new script to get both, and expect it to flag some changes it used to miss.
+> - **The accessibility audit opens the file you name** (#936, @hyofeng, checked by @abhisheksharma2411). With `#`, `?` or `%` in a file name, pa11y could open a different page and report on that.
+> - **The upload example checks what a file is** (#914, @Jivhesh, reviewed by @abhisheksharma2411). It used to trust the type the client sent. It now detects the type from the content.
+> - **The `git bisect run` example finds the right commit** (#941, @abhisheksharma2411). The old command failed on every commit in Jest and Vitest. The new one skips commits that don't build, and the text says to bisect before you commit a new test.
+> …
+
 ### [0.6.21](https://github.com/addyosmani/agent-skills/releases/tag/0.6.21) — Agent Skills 0.6.21
-<sub>2026-12-22 · 6d ago</sub>
+<sub>2026-12-22 · 7d ago</sub>
 
 > Agent Skills 0.6.21 fixes a hook bug that could leave stray text in Python, shell and LaTeX files, corrects four examples that caused trouble when copied, and lets the TDD skill follow a repository's own policy on full test runs.
 > **Skills**
@@ -47,7 +58,7 @@
 > …
 
 ### [0.6.20](https://github.com/addyosmani/agent-skills/releases/tag/0.6.20) — Agent Skills 0.6.20
-<sub>2026-12-19 · 9d ago</sub>
+<sub>2026-12-19 · 10d ago</sub>
 
 > Agent Skills 0.6.20 fixes code examples and constraint gates that did not work as written, points `/webperf` at a trace instead of an audit that leaves out performance, and keeps behavioral evals from reading the contributor's own Claude Code setup.
 > **Skills**
@@ -58,7 +69,7 @@
 > …
 
 ### [0.6.19](https://github.com/addyosmani/agent-skills/releases/tag/0.6.19) — Agent Skills 0.6.19
-<sub>2026-12-03 · 26d ago</sub>
+<sub>2026-12-03 · 27d ago</sub>
 
 > Agent Skills 0.6.19 makes the performance skill fire on pasted slow code, fixes a drift check that called stale docs current in shallow clones, keeps two skills from being blocked by skill scanners, and closes an SSRF hole in the docs-cache hook.
 > **Skills**
@@ -79,31 +90,20 @@
 > - **The a11y audit script resolves from the installed skill** (#810, @RogueTex). It works from your own project, not only from this repo's root.
 > …
 
-### [0.6.17](https://github.com/addyosmani/agent-skills/releases/tag/0.6.17) — Agent Skills 0.6.17
-<sub>2026-11-18 · 1mo ago</sub>
-
-> Agent Skills 0.6.17 adds an accessibility-engineering skill for auditing and fixing WCAG 2.2 AA issues, fixes a rollback workflow that could never log in, and lets you regrade eval runs without paying for them again.
-> **New skill**
-> - **accessibility-engineering** (#261, @Chukwuebuka-2003, reviewed by @nucliweb). Audits an existing interface with pinned axe-core and pa11y, triages the findings, and walks through the manual keyboard and screen reader checks the tools can't do. It ships an `accessibility-auditor` persona, an `/a11y` command, and an audit script that fails a partial run instead of reporting zero violations. Building new UI stays with frontend-ui-engineering. The shared accessibility checklist now targets WCAG 2.2 AA and matches the skill.
-> **Fixes**
-> - **Rollback can log in** (#799, @divya0795). The ci-cd-and-automation rollback workflow ran `vercel rollback` on a runner with no Vercel login, so it failed exactly when needed. It now passes the token, like the preview step already did.
-> - **Review evidence from the right tree** (#795, @TanmayShah29, reported by @Scroller251-cloud in #788). code-review-and-quality checks that the checkout is clean and on the reviewed ref before running tests or probes, since a working copy can hold another session's edits.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [chore(release): bump plugin manifests to 0.6.21](https://github.com/addyosmani/agent-skills/commit/702dac3bb2282d8c88c003acb15070e21331cd08) | r2 |
-| 2026-12-22 | [Merge #896: docs(opencode): say where the skills and AGENTS.md go](https://github.com/addyosmani/agent-skills/commit/745e6cb931d34779e5ba73144179b8b32a69ee06) | addyosmani |
-| 2026-12-22 | [Merge #895: fix(deprecation-and-migration): keep inserts working in t…](https://github.com/addyosmani/agent-skills/commit/16d1f52bc2c2c71e38356c372bf9036035926633) | addyosmani |
-| 2026-12-22 | [Merge #891: fix(api-and-interface-design): record a declined charge i…](https://github.com/addyosmani/agent-skills/commit/8b24d44c64942b59145392f752993103906e67e8) | addyosmani |
-| 2026-12-22 | [Merge #890: fix(performance-optimization): do not mark every API resp…](https://github.com/addyosmani/agent-skills/commit/c91f1ce199571dd9545b1a531ed82380dd04b221) | addyosmani |
-| 2026-12-22 | [Merge #889: fix(performance-optimization): break createdAt ties in th…](https://github.com/addyosmani/agent-skills/commit/830c24996df6d885c620ed7b9acfbd97ab49eb34) | addyosmani |
-| 2026-12-22 | [Merge #887: docs(security): point to the 2025 OWASP ordering, not 2021](https://github.com/addyosmani/agent-skills/commit/d8ffb338ac0cc3535ba1860fbae9efd87d130196) | addyosmani |
-| 2026-12-22 | [Merge #886: fix(hooks): keep # and % placeholders literal in simplify…](https://github.com/addyosmani/agent-skills/commit/420e5058b5a30bd0bea85de591b4d137832567cb) | addyosmani |
-| 2026-12-22 | [Merge #885: fix(scripts): compare command descriptions as YAML and TO…](https://github.com/addyosmani/agent-skills/commit/a1c75b388c4e3a7f46cbcec55b5263a6cadc761d) | addyosmani |
-| 2026-12-22 | [Merge #878: docs(skills): show one plan+tasks review in the spec-driv…](https://github.com/addyosmani/agent-skills/commit/598587220fbcab24ed8025802a9a70832ab9989f) | addyosmani |
+| 2026-12-30 | [chore(release): bump plugin manifests to 0.6.22](https://github.com/addyosmani/agent-skills/commit/abeb209c43eb9fff62ab078d48c16d8d11d6257c) | r2 |
+| 2026-12-30 | [Merge #936: fix(a11y): audit the intended file when its name contains…](https://github.com/addyosmani/agent-skills/commit/0930287affe0b676917c4d23d3d20ea160c3a2a5) | addyosmani |
+| 2026-12-30 | [Merge #920: fix(hooks): do not cache non-2xx responses in sdd-cache-post](https://github.com/addyosmani/agent-skills/commit/df3cf45b18b6d4fe1c5b9bee5874681e1297cca4) | addyosmani |
+| 2026-12-30 | [Merge #914: fix(security-and-hardening): check an upload's content, n…](https://github.com/addyosmani/agent-skills/commit/347ba7200371dacd2320e750695f95eacb3fec1b) | addyosmani |
+| 2026-12-30 | [Merge #913: fix(test-driven-development): await the async createTask …](https://github.com/addyosmani/agent-skills/commit/59202ea5488f4f8fe4878faa8599bd6fc971e059) | addyosmani |
+| 2026-12-30 | [Merge #912: fix(ci-cd-and-automation): tell the preview step which Ve…](https://github.com/addyosmani/agent-skills/commit/4c5b25350cb5d5be746a3ceeb447921cd0e2eb67) | addyosmani |
+| 2026-12-30 | [Merge #940: fix(evals): map plural acronyms (PRs, UIs, DBs) to singul…](https://github.com/addyosmani/agent-skills/commit/4d0528c1d9b72a8267b9c7db393c3f4d855a4d97) | addyosmani |
+| 2026-12-30 | [Merge #911: fix(hooks): keep code before a simplify-ignore marker out…](https://github.com/addyosmani/agent-skills/commit/b624c336b2893813d2cdf987e58a264da6710c86) | addyosmani |
+| 2026-12-30 | [Merge #944: fix(frontend): send the request when the optimistic list …](https://github.com/addyosmani/agent-skills/commit/b0416d1e174c0daf07c73a63b04fe59bab6180fb) | addyosmani |
+| 2026-12-30 | [Merge #943: feat(constraints): report focused tests in the floor guard](https://github.com/addyosmani/agent-skills/commit/0f0c8823183ad0bf4c6a37e60b7098711bb30517) | addyosmani |
 
 [See all commits ↗](https://github.com/addyosmani/agent-skills/commits)
 

@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 88.9k |
+| ⭐ **Stars** | 89.3k |
 | 🍴 **Forks** | 7.2k |
-| 🐞 **Open issues + PRs** | [18](https://github.com/opendatalab/MinerU/issues) |
+| 🐞 **Open issues + PRs** | [10](https://github.com/opendatalab/MinerU/issues) |
 | 💻 **Languages** | Python 98% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `extract-data` `layout-analysis` `ocr` `parser` `pdf` `pdf-converter` `python` `document-analysis` `pdf-parser` `pdf-extractor-llm` `pdf-extractor-pretrain` `pdf-extractor-rag` `ai4science` `docx` `pptx` `xlsx` `iwork` `wps` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2024-02-29 |
-| 📦 **Latest release** | [mineru-4.5.6-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.6-released) — 2026-12-26 |
+| 📦 **Latest release** | [mineru-4.5.8-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.8-released) — 2026-12-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 241.1 MB |
+| 💾 **Size** | 250.4 MB |
 | 🌐 **Website** | https://opendatalab.github.io/MinerU/ |
 
 ## 📦 Recent releases
 
+### [mineru-4.5.8-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.8-released) — MinerU 4.5.8
+<sub>2026-12-30 · today</sub>
+
+> - **混合方向扫描件。** 横放的表格转正后，MinerU 会回到原图核对疑似被转歪的页码，减少将正向页码 `089` 误读为 `680` 的情况。[#6003](https://github.com/opendatalab/MinerU/issues/6003)
+> - **PDF 表格。** 利用表格线、行底色和文字位置找回漏检的表格，修复部分表格被拆成两段或末行落在表格外的问题。
+> - **正文和标题。** 减少相邻段落或分栏交界处的重复文字。扫描件解析时，利用 OCR 复核容易漏掉的正文和小标题。
+> 使用 WebUI 时，请将 `mineru` 和 `mineru-webui` 一起升级到 4.5.8。
+> ---
+> - **Scans with mixed orientations.** After rotating a sideways table upright, MinerU checks page numbers that may have turned sideways against the original scan. This helps prevent an upright `089` from being read as `680`. [#6003](https://github.com/opendatalab/MinerU/issues/6003)
+> …
+
+### [mineru-4.5.7-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.7-released) — MinerU 4.5.7
+<sub>2026-12-29 · today</sub>
+
+> 现在可以直接将现代 WPS Office 文档、Apple iWork 单文件和 LaTeX 源码转成 Markdown 和结构化数据，无需先转成 PDF。
+> - **新增输入格式。** Flash 支持未加密且与 Microsoft Office 兼容的 WPS 文字、表格和演示文件（`.wps`、`.et`、`.dps`），以及未加密的现代 Pages、Numbers 和 Keynote 单文件。LaTeX 支持不超过 8 MiB 的 UTF-8 单文件（`.tex`、`.latex`），解析时不运行 TeX，也不加载外部文件。[输入要求](https://opendatalab.github.io/MinerU/zh/usage/tiers/#native-document-inputs)
+> - **批注和备注。** Word 批注及回复可从正文跳转到页末查看。Keynote 跳过隐藏幻灯片，保留演讲者备注。**分享前请检查导出内容，其中默认包含批注作者、已解决的批注和演讲者备注。** 已入库的 Word 文档可用 `mineru parse report.docx --force` 更新批注和搜索索引。
+> - **扫描件和多语言 PDF。** 优化页面矫正和文字、公式的局部裁切，减少矫正后表格边缘多出的单元格。Basic 在文本模式下优先用 PDF 可见文字回填表格，减少西里尔字母等被 OCR 误改的情况。修正从右到左书写的文本片段顺序，避免被裁掉的表单文字混入标题。[#5982](https://github.com/opendatalab/MinerU/issues/5982) [#5990](https://github.com/opendatalab/MinerU/issues/5990)
+> - **WebUI。** 支持离线预览 WPS Office、iWork 和 LaTeX 源码。向下滚动 Markdown 表格时，表头保持可见。未标明表头时固定首行，遇到跨行单元格会保留完整的合并区域。
+> - **文档库和批处理。** 修复相对路径查找、大批量移除文档和重启后已删除的默认排除规则重新生效的问题。批量解析时，单个文件的页码范围错误不再中断其他文件的处理。
+> …
+
 ### [mineru-4.5.6-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.6-released) — MinerU 4.5.6
-<sub>2026-12-26 · 2d ago</sub>
+<sub>2026-12-26 · 3d ago</sub>
 
 > 图片、表格、图表和代码现在可以连同题注、脚注一起定位。只需要主体时，文档库截图和结构化导出仍保留原来的裁切范围。
 > - **原文定位。** 在 WebUI 中选中整组内容可以看到说明文字覆盖的范围。多张子图共用一段图注时，仍可单独点击各张子图或图注。页眉恢复了显示 GitHub 星标数的 Shields.io 缓存徽章，离线时保留项目链接。
@@ -47,7 +69,7 @@
 > …
 
 ### [mineru-4.5.5-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.5-released) — MinerU 4.5.5
-<sub>2026-12-26 · 2d ago</sub>
+<sub>2026-12-26 · 3d ago</sub>
 
 > - **Apple 芯片 Mac。** 修复了使用 MPS 和 `safetensors 0.8.x` 时，首次加载版面模型可能卡住的问题。使用 Python 3.11 至 3.13 的用户现在也能在并行加载前完成预热，避免文档入库或解析服务启动时失去响应。[#5941](https://github.com/opendatalab/MinerU/issues/5941)
 > - **文档库。** 在监听目录内重命名子文件夹，或将整个文件夹移入、移出监听目录时，文档库会同步更新其中的文件记录，无需手动重新扫描。[#5940](https://github.com/opendatalab/MinerU/pull/5940)
@@ -58,7 +80,7 @@
 > …
 
 ### [mineru-4.5.4-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.4-released) — MinerU 4.5.4
-<sub>2026-12-26 · 3d ago</sub>
+<sub>2026-12-26 · 4d ago</sub>
 
 > 带噪点的扫描件现在能更快地生成切图，结果包也更小。本版还修复了文档库并发入库和目录监听恢复时可能遗漏文件的问题。
 > - **扫描件切图。** 各档位生成的切图统一使用有损 WebP（`quality=90`、`method=0`）。在用户提供的 36 页合成扫描件上，本地测试中切图处理耗时从 2.56 秒降至 0.28 秒，默认结果包合计从 7.12 MB 降至 1.16 MB。实际收益取决于页面内容。有损压缩可能改变细线和色彩边缘的像素。[#5927](https://github.com/opendatalab/MinerU/issues/5927)
@@ -68,42 +90,20 @@
 > MinerU now encodes crops from noisy scans faster and produces smaller result packages. This release also fixes cases where Doclib could miss files during concurrent refreshes or after a folder watch was interrupted.
 > …
 
-### [mineru-4.5.3-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.3-released)
-<sub>2026-12-25 · 3d ago</sub>
-
-> 修复 Basic 和 Standard 解析盖章表格时，印章所在区域的文字被图片替换、格线被遮掉的问题。
-> - **盖章表格。** 印章位于表内或压住表格边缘时，MinerU 会将检测到的印章单独输出，保留原始裁图和印章识别结果。对于能与正文区分的红章，表格识别时会淡化印色，减少章文混入单元格的情况。[#5926](https://github.com/opendatalab/MinerU/issues/5926)
-> - **跨页续表。** 与表格重叠的印章不再打断原本可以合并的续表。阅读版合并表格，逐页结果保留印章的原始位置和顺序。此版本要求 `docvortex>=0.9.3,<0.10`。
-> - **公式识别。** 嵌套的 LaTeX 环境在公式首尾被截断时，按嵌套顺序补齐缺失的标签，并正确区分 `align` 和 `align*`。[#5924](https://github.com/opendatalab/MinerU/pull/5924)
-> ---
-> Fixed an issue in Basic and Standard where an image could replace text and obscure grid lines beneath a stamp in a table.
-> …
-
-### [mineru-4.5.2-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.5.2-released) — MinerU 4.5.2
-<sub>2026-12-25 · 4d ago</sub>
-
-> 改进命令行表格显示，方便在窄终端中区分文件，也方便将完整路径保存到文件。
-> - **终端显示。** 资源列表和服务状态等表格统一采用无边框布局，改善中英文混排时的列对齐。列表中的长路径从左侧省略，优先显示文件名。详情、监控目录和规则中的长字段会换行显示。
-> - **管道与重定向。** 将表格传给其他命令或写入文件时，保留完整路径，去掉行尾多余的空格。`--json` 输出格式保持不变。
-> ---
-> CLI tables make it easier to tell files apart in narrow terminals and save full paths to a file.
-> - **Terminal output.** Resource lists and server status now use borderless tables for better alignment of Chinese and English text. Lists shorten long paths from the left to keep filenames visible. Detail views, watch directories, and rules wrap long fields across lines.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Merge pull request #5996 from opendatalab/dev](https://github.com/opendatalab/MinerU/commit/f316e2a3587a6909b4a92ed9ecd27b48591ff709) | myhloli |
-| 2026-12-29 | [Merge pull request #5995 from myhloli/dev](https://github.com/opendatalab/MinerU/commit/7e30b069b50bd56b2690171a3dbd28f2655ff75c) | myhloli |
-| 2026-12-29 | [build(deps): require DocVortex 0.11.2](https://github.com/opendatalab/MinerU/commit/9928943914763d7314304a2728dafbb9b47f015b) | myhloli |
-| 2026-12-29 | [test(pdf): keep clipped form values out of document titles](https://github.com/opendatalab/MinerU/commit/2298f935b12725c96bbfce02fb2d2f4bc5913d8d) | myhloli |
-| 2026-12-29 | [Merge pull request #5993 from myhloli/dev](https://github.com/opendatalab/MinerU/commit/afd758cacedded57afc099fd4a61a5b90eaa6a87) | myhloli |
-| 2026-12-29 | [test(doclib): compare Windows DACLs using the current user's canonica…](https://github.com/opendatalab/MinerU/commit/69afd462915a9964cfe7d494fd4ec146dae49b1b) | myhloli |
-| 2026-12-29 | [docs(webui): link supported formats and document WPS Office inputs](https://github.com/opendatalab/MinerU/commit/59d84776a3f69cfb365580ced97f20fe447ada12) | myhloli |
-| 2026-12-29 | [fix(table): avoid double RGB-to-BGR swap in UNet blank-cell recovery](https://github.com/opendatalab/MinerU/commit/f923299e393239a68e593028d4afedbe1815c63b) | myhloli |
-| 2026-12-29 | [fix(doclib): create new MinerU home directories privately across all …](https://github.com/opendatalab/MinerU/commit/475a3d551c71d5d67a99fb9a82cc51b0705c62c8) | myhloli |
-| 2026-12-29 | [feat(webui): freeze long table headers in Markdown previews](https://github.com/opendatalab/MinerU/commit/82075b3c3e4e7967bae97bc13253aa6b32cffc94) | myhloli |
+| 2026-12-30 | [chore: sync recent releases in issue templates](https://github.com/opendatalab/MinerU/commit/60228aa09f6cddd46949b95759aeeb2cb1ea2473) | github-actions[bot] |
+| 2026-12-30 | [Merge pull request #6006 from myhloli/codex/release-4-5-8](https://github.com/opendatalab/MinerU/commit/a6b4a64f3c8d78ea98c915113806b092f0b1dabd) | myhloli |
+| 2026-12-30 | [chore(release): prepare MinerU 4.5.8](https://github.com/opendatalab/MinerU/commit/51345b40c0c53c814637c5a333cd68a707f61382) | myhloli |
+| 2026-12-30 | [Merge pull request #6005 from opendatalab/dev](https://github.com/opendatalab/MinerU/commit/305fa8850c2b6ccbb76ad4600dc071cf69044cf0) | myhloli |
+| 2026-12-30 | [Merge pull request #6004 from myhloli/dev](https://github.com/opendatalab/MinerU/commit/dde851742a37908ae5896786316e6d82dfff2ae0) | myhloli |
+| 2026-12-30 | [feat(pdf): repair split tables, mask OCR overlap crops, and recover w…](https://github.com/opendatalab/MinerU/commit/5025ccc9075b6e589789b36c9ff0a7e8658e772b) | myhloli |
+| 2026-12-30 | [fix(pdf): deduplicate cross-block OCR spans and generalize native tab…](https://github.com/opendatalab/MinerU/commit/9fb30a2bb70f7305d0d4461dc5620347f1140c80) | myhloli |
+| 2026-12-30 | [fix(ocr): recover upright page numbers on quarter-turn rectified pages](https://github.com/opendatalab/MinerU/commit/aee27695ad33e2e0ac93820d54b3a207d558fdc8) | myhloli |
+| 2026-12-30 | [fix(pdf): merge overlapping text tails and recover missed native tables](https://github.com/opendatalab/MinerU/commit/ba5d23e1922ee6a6e5ccfb08c160a6f1e2ff425e) | myhloli |
+| 2026-12-29 | [chore: sync recent releases in issue templates](https://github.com/opendatalab/MinerU/commit/1408d2bf58c6e41ad8e1d7971602d6ca0f2f3c12) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/opendatalab/MinerU/commits)
 

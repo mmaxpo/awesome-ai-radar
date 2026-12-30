@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 163.9k |
-| 🍴 **Forks** | 26.0k |
-| 🐞 **Open issues + PRs** | [1.8k](https://github.com/langgenius/dify/issues) |
+| ⭐ **Stars** | 164.0k |
+| 🍴 **Forks** | 26.1k |
+| 🐞 **Open issues + PRs** | [1.9k](https://github.com/langgenius/dify/issues) |
 | 💻 **Languages** | Python 57% · TypeScript 40% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.21.1](https://github.com/langgenius/dify/releases/tag/1.21.1) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 852.0 MB |
+| 💾 **Size** | 852.4 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.21.1](https://github.com/langgenius/dify/releases/tag/1.21.1) — v1.21.1
-<sub>2026-12-25 · 4d ago</sub>
+<sub>2026-12-25 · 5d ago</sub>
 
 > **Dify 1.21.1 lets you build and test apps from Claude Code or Codex and choose what each connected MCP agent can access.** Point and Talk turns a spoken or typed request into edits on your workflow canvas. Studio opens faster, and long-running Celery workers get a fix for a Redis memory leak. If you run a rolling deployment, review the worker upgrade order before you start.
 > [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration & Deployment Changes](#user-content-configuration--deployment-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — v1.21.0
-<sub>2026-12-11 · 18d ago</sub>
+<sub>2026-12-11 · 19d ago</sub>
 
 > **Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.
 > [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [refactor(web): move background task dismissals to the shared storage …](https://github.com/langgenius/dify/commit/a9dee93bfe75cda43205be7cc2b74ad832000fed) | lyzno1 |
-| 2026-12-29 | [fix(dify-ui): restore fast :has() selectors in InputGroup and guard t…](https://github.com/langgenius/dify/commit/11f70c65ec9dea1bc2af479e488d12bf26664445) | lyzno1 |
-| 2026-12-29 | [feat(observability): correlate workflow node executions and agent bac…](https://github.com/langgenius/dify/commit/071b28f2961ea101a2d2f62433d8ff035bca0546) | zyssyz123 |
-| 2026-12-29 | [feat(observability): add allowlisted model credential, validation, an…](https://github.com/langgenius/dify/commit/f68fbd29ab18697a166e4e01b893b4a1d08e57f1) | zyssyz123 |
-| 2026-12-29 | [docs(spec): align KnowledgeFS documents, retrieval, MCP and storage c…](https://github.com/langgenius/dify/commit/ad701037a88045111f14ea0669b00941c5cfd67f) | JohnJyong |
-| 2026-12-29 | [docs(spec): define Enterprise audit, administration API and deploymen…](https://github.com/langgenius/dify/commit/03cf8851b5f8c7d34eed371bf0e7a5bc96267557) | JohnJyong |
-| 2026-12-29 | [docs(spec): cover Enterprise environments, resource limits and manage…](https://github.com/langgenius/dify/commit/8b2a02c091a6e0a2d6acc1680362d0fabe0310d2) | JohnJyong |
-| 2026-12-29 | [docs(spec): document Enterprise licensing, admin access and directory…](https://github.com/langgenius/dify/commit/20f7bfbc106c1b83caf8a40c744e105d87a9c9e5) | JohnJyong |
-| 2026-12-29 | [docs(spec): cover Cloud support, promotions and account operations (#…](https://github.com/langgenius/dify/commit/46e7d2fb023bf8f8bc3b6500a03abaee7f1b9c6c) | JohnJyong |
-| 2026-12-29 | [docs(spec): cover Cloud metering, quotas and subscription benefits (#…](https://github.com/langgenius/dify/commit/31831278f0da374566a5c4751cdbef9f0fed4fcb) | JohnJyong |
+| 2026-12-30 | [refactor(web): remove duplicated copies of stored state (#49926)](https://github.com/langgenius/dify/commit/c0deb5e06a5d8a16726c1a2f78e796f87d83c162) | lyzno1 |
+| 2026-12-30 | [fix(deps): upgrade pypdf to 7.2.0 for API and Agent (#49928)](https://github.com/langgenius/dify/commit/6c8ed18900356c0f7f846d6f7f5a0da7dd1c6dc5) | xhdnoah |
+| 2026-12-30 | [perf: index workflow_app_logs on (tenant_id, app_id, created_at) for …](https://github.com/langgenius/dify/commit/bbf1073c592f04006d3bf32840edeea632e77724) | Theysua |
+| 2026-12-30 | [fix(api): prevent SSRF proxy tunnel slot leak, unbounded pool timeout…](https://github.com/langgenius/dify/commit/75f8ec8ab6fbc3e1c32e477d582be1becfddf5f9) | QuantumGhost |
+| 2026-12-30 | [refactor(web): give the resize handle one design and contract (#49916)](https://github.com/langgenius/dify/commit/b55c8e4a1cbc7258623d5fb82d19dad4d4b5b355) | lyzno1 |
+| 2026-12-30 | [refactor(web): read workflow layout preferences directly from storage…](https://github.com/langgenius/dify/commit/abab6e31d2589f4ee7a0790d64f83bfc4f863b24) | lyzno1 |
+| 2026-12-30 | [fix(agent): enforce 255-char identity validation and handle PostgreSQ…](https://github.com/langgenius/dify/commit/be5df301c6be4e04a10ba2d0c5cb0d37342d9e7c) | zyssyz123 |
+| 2026-12-30 | [test(tools): construct PluginToolProviderController via __init__ in t…](https://github.com/langgenius/dify/commit/964d806d36abc8f086858af1cb259eb012b2cee0) | jdabid |
+| 2026-12-30 | [revert(web): revert moving workflow canvas shortcuts to local declara…](https://github.com/langgenius/dify/commit/dfe64186acc808c1d333340e476e5b8582465195) | lyzno1 |
+| 2026-12-30 | [refactor(workflow): move workflow canvas shortcuts to local declarati…](https://github.com/langgenius/dify/commit/dff5a86dc14f1d64d3a980ef95460a2b3c3640c8) | lyzno1 |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

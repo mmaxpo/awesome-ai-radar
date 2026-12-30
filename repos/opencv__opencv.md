@@ -26,11 +26,11 @@
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `opencv` `c-plus-plus` `computer-vision` `deep-learning` `image-processing` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2012-07-19 |
 | 📦 **Latest release** | [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — 2026-11-06 |
 | 🌿 **Default branch** | `5.x` |
-| 💾 **Size** | 566.2 MB |
+| 💾 **Size** | 566.6 MB |
 | 🌐 **Website** | https://opencv.org |
 
 ## 📦 Recent releases
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Merge pull request #31985 from asmorkalov/as/py_warning_fix](https://github.com/opencv/opencv/commit/f7b7576188f56055e9f9fcf06c5a0b26eb8456ec) | asmorkalov |
-| 2026-12-29 | [Merge pull request #31765 from Prasadayus/fix_qrcode_curved_oob_5x](https://github.com/opencv/opencv/commit/3870bc91fde4f34e7c8030785e334d7df0dab153) | abhishek-gola |
-| 2026-12-26 | [Fix pylint warning in samples.](https://github.com/opencv/opencv/commit/bb9af073fdfa3109688e696277c72a754ad4da81) | asmorkalov |
-| 2026-12-25 | [Merge pull request #31958 from aykumar21/py-convexity-defects-tutorial](https://github.com/opencv/opencv/commit/16f4c7aef1524cb38dd9cfea8b82167116d648d0) | asmorkalov |
-| 2026-12-25 | [Merge pull request #31962 from aykumar21/js-restore-gftt-binding](https://github.com/opencv/opencv/commit/e2fe5ec485df7c1ac8c3d50cd3ee2cf0e27d2818) | asmorkalov |
-| 2026-12-25 | [Merge pull request #31503 from atinfinity/dnn-ort-coreml-ep](https://github.com/opencv/opencv/commit/6497510a4566fd1a4493c51d57fed3295e418ed9) | asmorkalov |
-| 2026-12-25 | [js: restore goodFeaturesToTrack binding](https://github.com/opencv/opencv/commit/05e4eb581f173b4493b7061458055aa1f1c60523) | aykumar21 |
-| 2026-12-25 | [doc(python): fix convexity defects tutorial for 5.x output shape](https://github.com/opencv/opencv/commit/26992c4b9c931d4226941f65c1b27b78b86048f2) | aykumar21 |
-| 2026-12-24 | [Merge pull request #31930 from karankulshrestha/fix/numpy-2-compatibi…](https://github.com/opencv/opencv/commit/3b97711e5f3006badbf7a6bd03fc7fc9f192571b) | asmorkalov |
-| 2026-12-24 | [Merge pull request #31908 from aykumar21/claude/zealous-cerf-sr1a61](https://github.com/opencv/opencv/commit/622589af19fb89562b82986d5f89b987093f8c4e) | aykumar21 |
+| 2026-12-30 | [geometry: fix pointPolygonTest integer overflow (#31468)](https://github.com/opencv/opencv/commit/1f6d728c70116fd181857fcab515979436826a22) | sridhar-git05 |
+| 2026-12-30 | [dnn: round ties to even in ARMv7 NEON path of Eltwise2Int8 (#31744)](https://github.com/opencv/opencv/commit/99c129aeab7fa0ab8122358e4a6ea94df93c1eee) | sshivensolanki |
+| 2026-12-30 | [photo: fix NORMCONV on small flat images and NPR filters with zero or…](https://github.com/opencv/opencv/commit/32c5fc2581b54ce75724a923d91af00ec6ad0916) | pctablet505 |
+| 2026-12-30 | [test(core): restore SVD::backSubst accuracy coverage (#31894)](https://github.com/opencv/opencv/commit/5ccfa98d13954512288c15c6ed02187161432ef1) | ChandraguptSharma07 |
+| 2026-12-30 | [Merge pull request #31922 from chamione/fix/28658-typing-stubs-union-…](https://github.com/opencv/opencv/commit/27f7346c3cf148ebdd1646c5d55025953661f349) | abhishek-gola |
+| 2026-12-30 | [imgproc: fix in-place Sobel, Scharr and Laplacian when ddepth changes…](https://github.com/opencv/opencv/commit/204e8a7e5a4a9348f2adaabe20ff37ae431e7c81) | pratham-vd |
+| 2026-12-30 | [Merge pull request #31883 from zrishen/fix/checkrange-integer-bounds-5x](https://github.com/opencv/opencv/commit/1296feec42b95655c0573c5db0f2458b94f8a293) | abhishek-gola |
+| 2026-12-30 | [Merge pull request #31940 from Mizar-107/fix/estimate-affine-min-poin…](https://github.com/opencv/opencv/commit/64ea6b2fd8fd34ac022f8ccf2cee728133a7f184) | abhishek-gola |
+| 2026-12-30 | [Merge pull request #31937 from pkubaj/fix-float-to-int-vsx](https://github.com/opencv/opencv/commit/b71fbab77d0cd745376c492596e5c3caf3a72394) | abhishek-gola |
+| 2026-12-30 | [Merge pull request #31936 from pkubaj/patch-1](https://github.com/opencv/opencv/commit/40d58b5b2fac7af3dd2474fb8e6ea79b8237de23) | abhishek-gola |
 
 [See all commits ↗](https://github.com/opencv/opencv/commits)
 

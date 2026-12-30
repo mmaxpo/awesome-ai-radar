@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 69.8k |
 | 🍴 **Forks** | 8.0k |
-| 🐞 **Open issues + PRs** | [418](https://github.com/Mintplex-Labs/anything-llm/issues) |
+| 🐞 **Open issues + PRs** | [447](https://github.com/Mintplex-Labs/anything-llm/issues) |
 | 💻 **Languages** | JavaScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `rag` `localai` `vector-database` `llm` `ai-agents` `multimodal` `agent-harness` `agentic-ai` `hermes-agent` `local-ai` `self-hosted-ai` `agent-computer` `computer-use` `agent-orchestration` `agentic-workflow` |
-| 🕒 **Last activity** | 2026-12-24 (5d ago) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2023-06-04 |
 | 📦 **Latest release** | [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — AnythingLLM v1.21.0
-<sub>2026-12-11 · 18d ago</sub>
+<sub>2026-12-11 · 19d ago</sub>
 
 > ![AnythingLLM v1.21.0](https://github.com/user-attachments/assets/f6225875-16c5-425e-a4b7-b378b8cdc46f)
 > **Highlights**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [Update Sponsors README](https://github.com/Mintplex-Labs/anything-llm/commit/9b5e3f1c3f12e7a8e99bccd27ff4dcf016167f35) | timothycarambat |
 | 2026-12-24 | [feat(privatemode): Update Privatemode support (#7878)](https://github.com/Mintplex-Labs/anything-llm/commit/14df84ade8d8e830a5f1b15e99245c87d312e586) | ziplantil |
 | 2026-12-24 | [fix: keep date columns on the stored day in the SQL agent (#7910)](https://github.com/Mintplex-Labs/anything-llm/commit/77f4f68aae6d283235710acec48cf2f4f9343329) | davidcelekli |
 | 2026-12-24 | [fix: cache the Groq STT key under STT_GROQ_API_KEY after listing mode…](https://github.com/Mintplex-Labs/anything-llm/commit/2cff9a0b19fc11c9901df2e6656da30f5be3a743) | corawz |
@@ -103,7 +104,6 @@
 | 2026-12-24 | [fix: rerank workspace memories by the prompt in OpenAI-compatible cha…](https://github.com/Mintplex-Labs/anything-llm/commit/10fae895d89405390f4b5ff9e19449d58488b9e5) | corawz |
 | 2026-12-24 | [fix: return the error from Outlook getMailboxStats when the profile r…](https://github.com/Mintplex-Labs/anything-llm/commit/0c055cb420a25e36bf8242d7b9a6817ded164a61) | corawz |
 | 2026-12-24 | [fix: include files attached to the thread in developer API chats (#7900)](https://github.com/Mintplex-Labs/anything-llm/commit/c3097ab10a4b0d45d8759e1412cb0d39295e48b6) | corawz |
-| 2026-12-24 | [fix: keep model reasoning out of the Agent Flow LLM Instruction resul…](https://github.com/Mintplex-Labs/anything-llm/commit/53764daf96b1f47946023e8e85ba18fdd5cd5db5) | Israel-Kli |
 
 [See all commits ↗](https://github.com/Mintplex-Labs/anything-llm/commits)
 

@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.0k |
-| 🍴 **Forks** | 516 |
+| 🍴 **Forks** | 517 |
 | 🐞 **Open issues + PRs** | [9](https://github.com/oomol-lab/pdf-craft/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `document` `ocr` `pdf` `deepseek-ocr` `book-digitization` `deepseek-ocr-2` `document-processing` `ebook` `epub` `epub-translation` `markdown` `pdf-converter` `pdf-parser` `pdf-to-epub` `pdf-to-markdown` `pdf-translation` `python` `scanned-pdf` `text-extraction` `translation` |
-| 🕒 **Last activity** | 2026-12-28 (yesterday) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2025-02-12 |
 | 📦 **Latest release** | [v2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1)
-<sub>2026-12-12 · 17d ago</sub>
+<sub>2026-12-12 · 18d ago</sub>
 
 > **PDF Craft v2.7.1**
 > PDF Craft 2.7.1 fixes a security issue in PDF write-back by removing local
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.7.0](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.0)
-<sub>2026-12-01 · 28d ago</sub>
+<sub>2026-12-01 · 29d ago</sub>
 
 > **PDF Craft v2.7.0**
 > PDF Craft 2.7.0 adds two remote OCR backends for scanned PDFs, contributed by
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [docs: link Windows, macOS, and iOS/iPadOS reader apps in READMEs (#685)](https://github.com/oomol-lab/pdf-craft/commit/bae21366cc828c7a379fad3d21039ab9f0e49963) | Cheerego7 |
 | 2026-12-28 | [Keep XML translation context within its budget at exact inline bounda…](https://github.com/oomol-lab/pdf-craft/commit/790e886cad2e31e0ddca817064fd1c743ae81cea) | huarunkai |
 | 2026-12-18 | [Preserve paragraph boundaries after quoted sentences (#681)](https://github.com/oomol-lab/pdf-craft/commit/9da42ede5ee1a98e68e817b8c771c7f25808214a) | Moskize91 |
 | 2026-12-18 | [Fix quote entries in the paragraph stop flags (#680)](https://github.com/oomol-lab/pdf-craft/commit/d3c75a41cd5133f6c490c233836b897598ec1921) | Goldloli |
@@ -103,7 +104,6 @@
 | 2026-12-01 | [chore: prepare pdf-craft v2.7.0 (#675)](https://github.com/oomol-lab/pdf-craft/commit/fe3373250e3472f49cc7a74e95a48ccbdf833614) | Moskize91 |
 | 2026-11-26 | [refactor: separate official DeepSeek OCR configuration and transport …](https://github.com/oomol-lab/pdf-craft/commit/177a9c2e0cc0dff02ddd874671bb21e1a5146c71) | Moskize91 |
 | 2026-11-26 | [feat: 接入 DeepSeek 官方 OCR API (#673)](https://github.com/oomol-lab/pdf-craft/commit/fc9cb8ba23473a014e8a1fe5c4911d603eef56a5) | jadehare |
-| 2026-11-23 | [docs: use PDF Craft logo in deployment options header SVG (#672)](https://github.com/oomol-lab/pdf-craft/commit/56acd2887ef78b12e2fe50abcbd5147ce14ce7e1) | alwaysmavs |
 
 [See all commits ↗](https://github.com/oomol-lab/pdf-craft/commits)
 

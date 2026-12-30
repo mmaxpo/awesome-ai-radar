@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 237.5k |
-| 🍴 **Forks** | 32.9k |
-| 🐞 **Open issues + PRs** | [3.8k](https://github.com/anomalyco/opencode/issues) |
-| 💻 **Languages** | Rust 46% · TypeScript 31% · MDX 19% · JavaScript 2% · CSS 1% |
+| ⭐ **Stars** | 237.8k |
+| 🍴 **Forks** | 33.0k |
+| 🐞 **Open issues + PRs** | [3.9k](https://github.com/anomalyco/opencode/issues) |
+| 💻 **Languages** | Rust 46% · TypeScript 31% · MDX 19% · JavaScript 1% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2025-04-30 |
 | 📦 **Latest release** | [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) — 2026-12-29 |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 1087.2 MB |
+| 💾 **Size** | 1092.4 MB |
 | 🌐 **Website** | https://opencode.ai |
 
 ## 📦 Recent releases
 
 ### [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0)
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-29 · yesterday</sub>
 
 > **Highlights**
 > - **Call OpenCode from Code Mode**: Scripts can now call allowlisted OpenCode API routes with `fetch("opencode:///api/...")`, controlled by the new `opencode_api` permission. ([#76688](https://github.com/anomalyco/opencode/pull/76688), [#76081](https://github.com/anomalyco/opencode/pull/76081), [#77067](https://github.com/anomalyco/opencode/pull/77067), [#77072](https://github.com/anomalyco/opencode/pull/77072))
@@ -47,7 +47,7 @@
 > …
 
 ### [cli-rs-v0.1.0-preview.10](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10) — opencode-native 0.1.0-preview.10 _(pre-release)_
-<sub>2026-12-26 · 3d ago</sub>
+<sub>2026-12-26 · 4d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. The macOS, Windows and Linux arm64/musl downloads are built and signed/verified in CI, but we have not interactively tested every platform yet. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -58,7 +58,7 @@
 > …
 
 ### [cli-rs-v0.1.0-preview.9](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9) — opencode-native 0.1.0-preview.9 _(pre-release)_
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. The macOS, Windows and Linux arm64/musl downloads are built and signed/verified in CI, but we have not interactively tested every platform yet. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.6.7](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)
-<sub>2026-12-22 · 7d ago</sub>
+<sub>2026-12-22 · 8d ago</sub>
 
 > **Highlights**
 > - **Persistent mode on more models**: The `Persistent` variant is now available on Responses API models that support it, keeping the agent working through a task to a verified result. ([#74258](https://github.com/anomalyco/opencode/pull/74258))
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [chore(release): v2.7.0 (#77115)](https://github.com/anomalyco/opencode/commit/12b55fa5d915a67d3e8ce7c638f588ab671e1df6) | github-actions[bot] |
-| 2026-12-29 | [fix(desktop): restore fullscreen windows on saved monitor and bump ru…](https://github.com/anomalyco/opencode/commit/dfe613048333ca4a6c46d34b4b315cd93f488b20) | Hona |
-| 2026-12-29 | [fix(desktop): keep unloaded cached sessions in full-text search (#77145)](https://github.com/anomalyco/opencode/commit/bcbf7e735e99d0f4d0736d651742da4e5c8e36d8) | Hona |
-| 2026-12-29 | [fix(core): keep an agent's prompt when its Markdown file has no body …](https://github.com/anomalyco/opencode/commit/6a9f2e229eab04fd25035db2f973cf59d4f80dbc) | opencodejr[bot] |
-| 2026-12-29 | [fix(desktop): keep header subscribed to sidebar drag start (#77128)](https://github.com/anomalyco/opencode/commit/5942f439232ca2930ea10e0c1bcd788f1efeadcf) | Brendonovich |
-| 2026-12-29 | [fix(tui): show finished reply text while tools in the same step run (…](https://github.com/anomalyco/opencode/commit/cd555ffe8ccddcb67c060864bd88c35fa92a3a79) | opencodejr[bot] |
-| 2026-12-29 | [refactor(desktop): reuse sidebar_resizing for header drag check (#77127)](https://github.com/anomalyco/opencode/commit/60a91937b26045a0e92259927d321f72e201271a) | Brendonovich |
-| 2026-12-29 | [fix(desktop): snap session header controls during pane resize (#77124)](https://github.com/anomalyco/opencode/commit/307e375889391b07358e4e25ca76f936e060be1f) | Brendonovich |
-| 2026-12-29 | [chore(ai): refresh models.dev catalogs (#77105)](https://github.com/anomalyco/opencode/commit/4511351a8bfd2e507092307b5f993d1f66baac06) | github-actions[bot] |
-| 2026-12-29 | [fix(desktop): keep session list navigation out of manual tabs (#77119)](https://github.com/anomalyco/opencode/commit/4e5144da244275a5d6bd6e475941674aa3161993) | Brendonovich |
+| 2026-12-30 | [fix(core): keep a generated title when other session events commit be…](https://github.com/anomalyco/opencode/commit/06328addb5567358c273e1f2ce210fb055a8acc0) | opencodejr[bot] |
+| 2026-12-30 | [fix(cli-rs): scroll the always-allow permission patterns instead of c…](https://github.com/anomalyco/opencode/commit/eec51c08a96cd48ecbae793e6b07a4f8c244e3d1) | opencodejr[bot] |
+| 2026-12-30 | [fix(tui): read the plugin client from the host on each access (#77165)](https://github.com/anomalyco/opencode/commit/c91bb63ef7d24e8e7d3294a13e3397a69dac4b6a) | opencodejr[bot] |
+| 2026-12-30 | [fix(core): bound PDF object nesting in Pdf.needsPassword (#77142)](https://github.com/anomalyco/opencode/commit/246ffd247c746144ee941121bc39d791e54224bf) | opencodejr[bot] |
+| 2026-12-30 | [fix(site): let long changelog PR ref runs wrap in Firefox (#73493)](https://github.com/anomalyco/opencode/commit/986af97be0e50167925c806b8f62406b963f05cb) | opencodejr[bot] |
+| 2026-12-30 | [fix(desktop): hide Allow always on unsavable permission notifications…](https://github.com/anomalyco/opencode/commit/8bbf65c9992a07bd24ac99d7e7c4733f7e76c2bf) | Hona |
+| 2026-12-30 | [fix(core): match snapshot stores to the project's git object format (…](https://github.com/anomalyco/opencode/commit/141ffcd24eaf419f6cb01a804a315fe9d37dbcc1) | opencodejr[bot] |
+| 2026-12-30 | [fix(core): install a plugin update once when locations overlap (#68757)](https://github.com/anomalyco/opencode/commit/071d9c379383e49871efabaa1c66d4fd907067fd) | opencodejr[bot] |
+| 2026-12-30 | [fix(core): discover models from vLLM's Rust frontend (#69090)](https://github.com/anomalyco/opencode/commit/6a832fb957350452ea734f69ae61d91d1db2fa76) | opencodejr[bot] |
+| 2026-12-30 | [fix(desktop): enable double-click inline rename in Recent sidebar (#7…](https://github.com/anomalyco/opencode/commit/23bd18583b7c0027df08508049cd19f41c2a7391) | Hona |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

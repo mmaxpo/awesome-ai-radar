@@ -14,7 +14,7 @@
 | **Why it's worth a look** | Secure sandboxes for running AI-generated code |
 | **Added** | 2026-11-15 |
 
-🪦 **Discontinued** — archived by its owner
+🪦 **Discontinued** — archived by its owner · 🆕 **Active this week**
 
 ## 📊 At a glance
 
@@ -26,11 +26,11 @@
 | 💻 **Languages** | — |
 | 📜 **License** | — |
 | 🏷 **Topics** | `developer-tools` `agentic-workflow` `ai` `ai-agents` `ai-runtime` `code-execution` `code-interpreter` `ai-sandboxes` |
-| 🕒 **Last activity** | 2026-07-24 (5mo ago) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2024-02-06 |
 | 📦 **Latest release** | [v0.190.0](https://github.com/daytonaio/daytona/releases/tag/v0.190.0) — 2026-06-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 156.0 MB |
+| 💾 **Size** | 146.4 MB |
 | 🌐 **Website** | https://daytona.io |
 
 ## 📦 Recent releases

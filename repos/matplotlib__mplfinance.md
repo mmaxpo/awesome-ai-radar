@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.5k |
-| 🍴 **Forks** | 684 |
+| 🍴 **Forks** | 685 |
 | 🐞 **Open issues + PRs** | [181](https://github.com/matplotlib/mplfinance/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Other |

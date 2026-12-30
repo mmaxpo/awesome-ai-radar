@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 9.3k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [785](https://github.com/catboost/catboost/issues) |
+| 🐞 **Open issues + PRs** | [787](https://github.com/catboost/catboost/issues) |
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1702.2 MB |
+| 💾 **Size** | 1702.3 MB |
 | 🌐 **Website** | https://catboost.ai |
 
 ## 📦 Recent releases
@@ -90,6 +90,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [Update contrib/libs/flatbuffers to 24.12.23](https://github.com/catboost/catboost/commit/23da643cd2463f0ab2692cc591f7c56bb7a2edd7) | robot-piglet |
+| 2026-12-29 | [Detect occupied IPv4 and IPv6 ports on macOS in Python PortManager](https://github.com/catboost/catboost/commit/6d3aa9eebb329a987ae4ed75df08a76a171045c7) | stupidhobbit |
 | 2026-12-29 | [Register PyOS_getsig and PyOS_setsig in library/python/symbols](https://github.com/catboost/catboost/commit/4353c9b5f957cda6ac540ebd8254dff9d87d3e18) | shadchin |
 | 2026-12-28 | [Intermediate changes](https://github.com/catboost/catboost/commit/47bc2706cbacad49fd5a4ad7e83a21bb017af6ea) | robot-piglet |
 | 2026-12-28 | [Ждать завершения процесса по pidfd в yatest на Linux](https://github.com/catboost/catboost/commit/59a6016703e75a2864f81793f1f60185d9816857) | oleksii |
@@ -98,8 +100,6 @@
 | 2026-12-28 | [Use Y_NO_UNIQUE_ADDRESS instead [[no_unique_address]] for Windows builds](https://github.com/catboost/catboost/commit/7077bc9bdbf4acd7ecd63e92445d1071edda261e) | yuri-pechatnov |
 | 2026-12-28 | [YTFLOW: Allow empty deleters to share storage in ref-counted wrappers](https://github.com/catboost/catboost/commit/9310a6e1652ab58ef3b8e2010644d1ed7b6a7b3d) | yuri-pechatnov |
 | 2026-12-28 | [Make CatBoost LDA projections deterministic for ranking and regression](https://github.com/catboost/catboost/commit/5ba3991ce6f08be1051f997a24990deff20c05b1) | tobo |
-| 2026-12-27 | [Document 'data_can_be_none' parameter.](https://github.com/catboost/catboost/commit/cc36e44a460d93822706207be228269092286392) | andrey-khropov |
-| 2026-12-26 | [Doxygenize](https://github.com/catboost/catboost/commit/546c4a72d443e7b9d2ab59f3ce80fd5e57c4d3ed) | andrey-khropov |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

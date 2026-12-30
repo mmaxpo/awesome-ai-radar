@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 24.7k |
+| ⭐ **Stars** | 24.9k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [11](https://github.com/magicuidesign/magicui/issues) |
+| 🐞 **Open issues + PRs** | [6](https://github.com/magicuidesign/magicui/issues) |
 | 💻 **Languages** | MDX 70% · TypeScript 30% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `framer-motion` `nextjs` `react` `tailwindcss` `typescript` `components` `shadcn-ui` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 85.1 MB |
+| 💾 **Size** | 85.4 MB |
 | 🌐 **Website** | https://magicui.design |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [fix(blur-fade): delay the blur with the fade (#1199)](https://github.com/magicuidesign/magicui/commit/d5042d92418bbddde0cb4e89fa968b1927f10b84) | dillionverma |
-| 2026-12-28 | [fix(progressive-blur): handle empty and single blur levels (#1204)](https://github.com/magicuidesign/magicui/commit/468a513a4dfafa9cb9910b90fccdfacd754754f1) | dillionverma |
-| 2026-12-28 | [fix(tweet-card): render Community Note text without a URL as plain te…](https://github.com/magicuidesign/magicui/commit/ffbd78265ba99b27ba25b533051fda564c4a43b6) | dillionverma |
-| 2026-12-28 | [fix(docs): link every component in the Markdown index (#1206)](https://github.com/magicuidesign/magicui/commit/d37bc02d5e8e9d9829aa7c55336777c801a93ded) | dillionverma |
-| 2026-12-28 | [fix(docs): show how to install ClientTweetCard with the CLI (#1205)](https://github.com/magicuidesign/magicui/commit/01c9196fde5a42aaa446f2eb37d7a9f7eaa0304c) | dillionverma |
-| 2026-12-27 | [fix(registry): include install commands in the full component referen…](https://github.com/magicuidesign/magicui/commit/822fd48c941ad3aacaa8d202ade119200ffec3cc) | dillionverma |
-| 2026-12-27 | [fix(pulsating-button): restore installed shadows and respect reduced …](https://github.com/magicuidesign/magicui/commit/9b101d31cbad5d8236305fe8c3410f4fa917259a) | dillionverma |
-| 2026-12-27 | [fix(lens): keep the magnified copy out of focus and hit testing (#1211)](https://github.com/magicuidesign/magicui/commit/700eca909d8fc1872809853f166f9ad3c1baf784) | dillionverma |
-| 2026-12-27 | [fix(icon-cloud): stop redrawing while paused or hidden (#1210)](https://github.com/magicuidesign/magicui/commit/280ec235722a0744c1e2f1d258c9d7b38e90d5e8) | dillionverma |
-| 2026-12-27 | [fix(backlight): restore the YouTube preview glow and smooth image col…](https://github.com/magicuidesign/magicui/commit/e1d111a58d13ec15f094c734f0d8367e8e7ff9d3) | dillionverma |
+| 2026-12-30 | [test(morphing-text): allow more time for the word change (#1234)](https://github.com/magicuidesign/magicui/commit/0da5ef6e1820f5cdb7bf98cad7c5ac97cbcc4560) | jinho-yeom |
+| 2026-12-30 | [fix(examples): avoid synchronous state updates in demo effects (#1232)](https://github.com/magicuidesign/magicui/commit/5ad1313178646e7df0e5536a8b25ff0d0d27ac1e) | jinho-yeom |
+| 2026-12-30 | [fix(registry): resolve React hook violations in text animations (#1231)](https://github.com/magicuidesign/magicui/commit/9155fe862a9a3968d230a0dc0356a2bb78313ed9) | jinho-yeom |
+| 2026-12-30 | [chore(registry): remove eight file-specific Oxlint exceptions (#1230)](https://github.com/magicuidesign/magicui/commit/de8957bedd1bcf8af943a452eda6661945c6842d) | jinho-yeom |
+| 2026-12-30 | [fix(particles): resize canvas when its container changes size (#1229)](https://github.com/magicuidesign/magicui/commit/018f7509517f2939767fe324bad94e76f4e49314) | jinho-yeom |
+| 2026-12-30 | [fix(docs): encode issue labels as a comma-separated parameter (#1209)](https://github.com/magicuidesign/magicui/commit/dc5f3fdace5997dbff14aa4bb55ad530a090a9fa) | sharaddh |
+| 2026-12-30 | [fix(registry): preserve emoji in KineticText and SpinningText (#1228)](https://github.com/magicuidesign/magicui/commit/b778a2c459c142f2412e6bd60a9c6d0ec73b73d6) | jinho-yeom |
+| 2026-12-30 | [fix(particles): update particle count when quantity changes (#1225)](https://github.com/magicuidesign/magicui/commit/b5b94607391030bff9403cecf57330b60ae034e7) | jinho-yeom |
+| 2026-12-30 | [fix(glyph-matrix): respect a mutation rate of zero (#1227)](https://github.com/magicuidesign/magicui/commit/adcbe402fb9ef619458a3638e93ff4a907f73cf9) | jinho-yeom |
+| 2026-12-30 | [fix(hyper-text): update displayed text when children change (#1226)](https://github.com/magicuidesign/magicui/commit/bec09a04d083cf3f5a0f0fdb05bcddefa49c709c) | jinho-yeom |
 
 [See all commits ↗](https://github.com/magicuidesign/magicui/commits)
 

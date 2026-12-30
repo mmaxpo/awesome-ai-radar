@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 115.2k |
-| 🍴 **Forks** | 7.9k |
-| 🐞 **Open issues + PRs** | [404](https://github.com/tt-a1i/archify/issues) |
+| ⭐ **Stars** | 115.7k |
+| 🍴 **Forks** | 8.0k |
+| 🐞 **Open issues + PRs** | [418](https://github.com/tt-a1i/archify/issues) |
 | 💻 **Languages** | JavaScript 92% · TypeScript 3% · CSS 2% · Astro 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `architecture-diagram` `developer-tools` `system-design` `agent-skills` `codex` `opencode` `deepseek-harness` `dsh-plugin` `coding-agents` `diagrams` `diagrams-as-code` `software-architecture` `ai-agents` `claude-code` `claude-skills` `flowchart` `llm` `mermaid` `visualization` `code-analysis` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-04-15 |
 | 📦 **Latest release** | [v3.5.0](https://github.com/tt-a1i/archify/releases/tag/v3.5.0) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1663.8 MB |
+| 💾 **Size** | 1663.9 MB |
 | 🌐 **Website** | https://archify.si |
 
 ## 📦 Recent releases
 
 ### [v3.5.0](https://github.com/tt-a1i/archify/releases/tag/v3.5.0)
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-27 · 2d ago</sub>
 
 > **What's Changed**
 > * release: publish v3.4.0 stable update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1967
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.4.0](https://github.com/tt-a1i/archify/releases/tag/v3.4.0)
-<sub>2026-12-18 · 10d ago</sub>
+<sub>2026-12-18 · 11d ago</sub>
 
 > **What's Changed**
 > * seo(website): surface canonical Claude Code/Codex install and align ZH compare by @tt-a1i in https://github.com/tt-a1i/archify/pull/1639
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.5](https://github.com/tt-a1i/archify/releases/tag/v3.3.5)
-<sub>2026-12-06 · 23d ago</sub>
+<sub>2026-12-06 · 24d ago</sub>
 
 > **What's Changed**
 > * release: publish v3.3.4 stable update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1551
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.4](https://github.com/tt-a1i/archify/releases/tag/v3.3.4)
-<sub>2026-12-01 · 27d ago</sub>
+<sub>2026-12-01 · 28d ago</sub>
 
 > **Highlights**
 > - **Lighter default for one-page Explainers (`offer` mode):** Agents answer in chat first and suggest a one-page Explainer at most once per conversation for complex flows, diagnoses, comparisons, or reports; switch anytime with `[archify explainer: on-demand]`, `proactive`, or `always-on`.
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.3.3](https://github.com/tt-a1i/archify/releases/tag/v3.3.3)
-<sub>2026-11-30 · 28d ago</sub>
+<sub>2026-11-30 · 29d ago</sub>
 
 > **What's Changed**
 > * chore: sync main (v3.3.2 promotion and CI fixes) back into dev by @tt-a1i in https://github.com/tt-a1i/archify/pull/1496

@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.3k |
-| 🍴 **Forks** | 643 |
+| 🍴 **Forks** | 645 |
 | 🐞 **Open issues + PRs** | [16](https://github.com/21st-dev/magic-mcp/issues) |
 | 💻 **Languages** | TypeScript 96% · Dockerfile 4% |
 | 📜 **License** | ISC |
 | 🏷 **Topics** | `21st` `claude` `cursor` `mcp` `model-context-protocol` `react` `tailwindcss` `ui-components` `ai-agents` `codex` `cursor-plugin` `design` `shadcn-ui` |
-| 🕒 **Last activity** | 2026-12-28 (yesterday) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2025-02-19 |
 | 📦 **Latest release** | [v0.2.3](https://github.com/21st-dev/magic-mcp/releases/tag/v0.2.3) — 2026-09-09 |
 | 🌿 **Default branch** | `main` |
@@ -47,6 +47,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [21st plugin 1.2.4](https://github.com/21st-dev/magic-mcp/commit/eaa049934af947e668fc529bcf9580a6f9070955) | serafimcloud |
+| 2026-12-29 | [21st plugin 1.2.3](https://github.com/21st-dev/magic-mcp/commit/9579d1a98110a90732fd4b765ef9be6d55e68726) | serafimcloud |
 | 2026-12-28 | [21st plugin 1.2.2](https://github.com/21st-dev/magic-mcp/commit/d88f4c188518eecc006bec65bcc1d511bdff01b9) | serafimcloud |
 | 2026-12-25 | [21st plugin 1.2.1](https://github.com/21st-dev/magic-mcp/commit/d64bbc3047ffab8e35991da70fbccb271f5d9b34) | serafimcloud |
 | 2026-12-25 | [21st plugin 1.2.1](https://github.com/21st-dev/magic-mcp/commit/1d2f4f380841dc1fa5a1d4661665f0aa3be56117) | serafimcloud |
@@ -55,8 +57,6 @@
 | 2026-12-23 | [21st plugin 1.2.0](https://github.com/21st-dev/magic-mcp/commit/713bf2b7fffaef9a537fe7f533aae74ec5d2d33a) | serafimcloud |
 | 2026-12-07 | [Ship all nine 21st skills and sign in without an API key (#94)](https://github.com/21st-dev/magic-mcp/commit/4c9de1cef4d47d37a5a5a02880c93e4a8c3b0847) | Rahuchpred |
 | 2026-09-09 | [ci: publish release archives with npm trusted publishing](https://github.com/21st-dev/magic-mcp/commit/6b5299e8a83ceffa73d4fc4e148905bb3eeeeb55) | serafimcloud |
-| 2026-09-09 | [fix: align MCP proxy skills and metadata with hosted AI access](https://github.com/21st-dev/magic-mcp/commit/4fd82ae750b9759a50e0c59d9c3d4a8d313549ac) | serafimcloud |
-| 2026-09-01 | [feat: self-hosted marketplace indexes + direct-add install instructions](https://github.com/21st-dev/magic-mcp/commit/6e5a43d3621442a450948864a74396d206b23c65) | bunasQ |
 
 [See all commits ↗](https://github.com/21st-dev/magic-mcp/commits)
 

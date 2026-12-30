@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 30.6k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [34](https://github.com/rxhanson/Rectangle/issues) |
+| 🐞 **Open issues + PRs** | [35](https://github.com/rxhanson/Rectangle/issues) |
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.0.7](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.7)
-<sub>2026-12-22 · 6d ago</sub>
+<sub>2026-12-22 · 7d ago</sub>
 
 > **What's Changed**
 > * Honor footprintBorderWidth when it is set to 0 by @sikhunit10 in https://github.com/rxhanson/Rectangle/pull/2001
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.0.6](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.6)
-<sub>2026-12-16 · 13d ago</sub>
+<sub>2026-12-16 · 14d ago</sub>
 
 > **What's Changed**
 > * Translate the new 2.0.5 Behavior strings for zh-Hans by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1980
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [Let the stacked-window list stay open briefly after the cursor leaves…](https://github.com/rxhanson/Rectangle/commit/e196f9b8a9acc53d470f53076b0e368d3a6e2cf7) | MyronKoch |
 | 2026-12-29 | [Add four Freeform window positions (#2010)](https://github.com/rxhanson/Rectangle/commit/efd0b5bf9d985b181a91f08ff4b3f9545b7059fb) | gslava |
 | 2026-12-29 | [Complete Simplified Chinese (zh-Hans) localization for Layout Helper …](https://github.com/rxhanson/Rectangle/commit/8ccabd940ddb7ce67f5cef7d22c86dccf0a05b26) | dadada98hu |
 | 2026-12-27 | [Fix the WindowAction link in TerminalCommands.md (#2027)](https://github.com/rxhanson/Rectangle/commit/24496c142e80e386df4d09534ab16a4d8c645d56) | ZadhidPowell |
@@ -103,7 +104,6 @@
 | 2026-12-22 | [Fix French translation for "First/Last Third" (#2017)](https://github.com/rxhanson/Rectangle/commit/11b686e553ccf6a3d48142230291feebdc337a4b) | pomeh |
 | 2026-12-22 | [Preserve the Larger or Smaller restore setting in JSON configurations…](https://github.com/rxhanson/Rectangle/commit/487ad6e2b4cf6fe71887861cd160e2611bc592c7) | EmerenSolutions |
 | 2026-12-22 | [Leave Stack All Windows out of the menu bar menu](https://github.com/rxhanson/Rectangle/commit/67cfa357fca026ce6d60d6094b7d9c9706975624) | rxhanson |
-| 2026-12-22 | [Support Choose Apps access on macOS 27.3 (#2022)](https://github.com/rxhanson/Rectangle/commit/f6d1bfd9f4ad0fc775441597980cf7d0313bee24) | rxhanson |
 
 [See all commits ↗](https://github.com/rxhanson/Rectangle/commits)
 

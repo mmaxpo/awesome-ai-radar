@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 29.9k |
-| 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [654](https://github.com/charmbracelet/crush/issues) |
+| 🍴 **Forks** | 2.5k |
+| 🐞 **Open issues + PRs** | [662](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v1.2.1](https://github.com/charmbracelet/crush/releases/tag/v1.2.1) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 54.7 MB |
+| 💾 **Size** | 54.3 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-30 · today</sub>
 
 > ---
 > <details>
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.2.1](https://github.com/charmbracelet/crush/releases/tag/v1.2.1)
-<sub>2026-12-24 · 4d ago</sub>
+<sub>2026-12-24 · 5d ago</sub>
 
 > **Holiday Bonus**
 > Right after the last release, @cdancy piped up [and said](https://github.com/charmbracelet/crush/pull/4670) the world needs his Cyberpunk theme for Christmas. So, here it is.
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0)
-<sub>2026-12-17 · 11d ago</sub>
+<sub>2026-12-17 · 12d ago</sub>
 
 > **Secret redaction, images, and more**
 > This release redacts secrets from the model model, adds image support in chat, and adds a cute little attachment viewer for text and image. Let's go!
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-<sub>2026-12-10 · 18d ago</sub>
+<sub>2026-12-10 · 19d ago</sub>
 
 > [Crush](https://github.com/charmbracelet/crush), is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. In runs in a TUI by default but is very powerful headless.
 > For more on Crush see, the [README](https://github.com/charmbracelet/crush), or read on for the v1.0.0 release notes.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [fix(ui): copy wrapped list items without their indent (#4957)](https://github.com/charmbracelet/crush/commit/d53b17bd47c41e9fd1ad577b774dae6a27ea6bc7) | taciturnaxolotl |
-| 2026-12-29 | [chore(deps): bump glamour to v2.2.0 and chroma to v3 (#4955)](https://github.com/charmbracelet/crush/commit/9f2eec17aa651c2a8f4ffa1ec217d9f1ee999c62) | taciturnaxolotl |
-| 2026-12-29 | [fix(ui): keep the clipboard when a selection has no text (#4954)](https://github.com/charmbracelet/crush/commit/d4da1f66847ea86041d58318459aaac7f3e37bff) | taciturnaxolotl |
-| 2026-12-29 | [chore(deps): bump ultraviolet to drop C1 control characters (#4953)](https://github.com/charmbracelet/crush/commit/fd6397982ac13bb8def14dd658ca6e509861d4f4) | taciturnaxolotl |
-| 2026-12-29 | [fix(ui): name an MCP tool properly when its call ends before any inpu…](https://github.com/charmbracelet/crush/commit/477d7caceccdc07ffbcaa73272b69a4eb19609f7) | taciturnaxolotl |
-| 2026-12-28 | [fix(logs): show log lines with a missing or odd source or time (#4947)](https://github.com/charmbracelet/crush/commit/6e83f16e97f248dd9f99c7484f6698a9d879012a) | taciturnaxolotl |
-| 2026-12-28 | [fix: keep terminal commands out of what crush prints (#4946)](https://github.com/charmbracelet/crush/commit/82a576dde169f599e4816171fc84e52fbb90a22f) | taciturnaxolotl |
-| 2026-12-28 | [chore(legal): @catap has signed the CLA](https://github.com/charmbracelet/crush/commit/625c870cb4dccaf02e97efc58e6c0762dae2eacf) | charmcli |
-| 2026-12-28 | [chore(legal): @Fourfire-lee has signed the CLA](https://github.com/charmbracelet/crush/commit/821cc621a1c2eb18338b85b8dccffa68d9a2193c) | charmcli |
-| 2026-12-28 | [test(server): give the shutdown test's app an event broker (#4937)](https://github.com/charmbracelet/crush/commit/74b701cd1a82abae76d361de890deca6f49e12af) | taciturnaxolotl |
+| 2026-12-30 | [chore(legal): @four1er has signed the CLA](https://github.com/charmbracelet/crush/commit/dbcde3ff08a5330163f7a89835d9259c94514ce6) | charmcli |
+| 2026-12-30 | [chore(legal): @ducnt3 has signed the CLA](https://github.com/charmbracelet/crush/commit/b97e2cce1646ced0bcce9429ddc1ac8035cd56e9) | charmcli |
+| 2026-12-30 | [chore(legal): @ashishdhillon has signed the CLA](https://github.com/charmbracelet/crush/commit/ef116203f761010767172087e0b85fdcedd5c2f5) | charmcli |
+| 2026-12-30 | [fix(ui): say when the context is nearly full, instead of showing a W …](https://github.com/charmbracelet/crush/commit/ad9f4093c583319dbe5269fcfe77a75ebf2de0f0) | taciturnaxolotl |
+| 2026-12-29 | [perf(db): read a session's messages in order without sorting them (#4…](https://github.com/charmbracelet/crush/commit/0729d3339475b08c964569ce29eb4a35c791ac96) | taciturnaxolotl |
+| 2026-12-29 | [perf(ui): only keep pictures near the viewport decoded (#4966)](https://github.com/charmbracelet/crush/commit/eaf0ee95d2fb7528310bf83868fdd86cbe1e6ed0) | taciturnaxolotl |
+| 2026-12-29 | [perf(terminal): keep a finished terminal's scrollback as text (#4968)](https://github.com/charmbracelet/crush/commit/f0f084d757805c3828de0cdabe6e0cb6308a5ad2) | taciturnaxolotl |
+| 2026-12-29 | [test(server): keep all events in the resume boundary test (#4962)](https://github.com/charmbracelet/crush/commit/65d4ec1c91a4551bb5f6038a9c794046c0280191) | taciturnaxolotl |
+| 2026-12-29 | [chore(deps): bump glamour to v2.3.0 (#4961)](https://github.com/charmbracelet/crush/commit/15d1e871aea7db6d4937e2830851a7f4314a55bc) | taciturnaxolotl |
+| 2026-12-29 | [chore(legal): @joelzwarrington has signed the CLA](https://github.com/charmbracelet/crush/commit/e662ce06d329001c407867fab697542d3e4d1604) | charmcli |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

@@ -19,7 +19,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.6k |
-| 🍴 **Forks** | 158 |
+| 🍴 **Forks** | 159 |
 | 🐞 **Open issues + PRs** | [6](https://github.com/enoch3712/ExtractThinker/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |

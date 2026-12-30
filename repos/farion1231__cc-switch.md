@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 164.9k |
+| ⭐ **Stars** | 165.2k |
 | 🍴 **Forks** | 10.7k |
-| 🐞 **Open issues + PRs** | [809](https://github.com/farion1231/cc-switch/issues) |
+| 🐞 **Open issues + PRs** | [825](https://github.com/farion1231/cc-switch/issues) |
 | 💻 **Languages** | Rust 64% · TypeScript 35% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-tools` `claude-code` `desktop-app` `open-source` `rust` `tauri` `codex` `mcp` `provider-management` `wsl-support` `opencode` `skills` `skills-management` `hermes` `grok` `grokbuild` `pi` `deepseek-harness` `kimi-code` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2025-08-04 |
 | 📦 **Latest release** | [v4.0.65](https://github.com/farion1231/cc-switch/releases/tag/v4.0.65) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 143.3 MB |
+| 💾 **Size** | 147.5 MB |
 | 🌐 **Website** | https://ccswitch.io |
 
 ## 📦 Recent releases
 
 ### [v4.0.65](https://github.com/farion1231/cc-switch/releases/tag/v4.0.65) — CC Switch v4.0.65
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-29 · yesterday</sub>
 
 > **CC Switch v4.0.65**
 > Grok Build Desktop（原来的 Cursor）现在可以和 Grok Build CLI 一起管理：切换登录账号、同步第三方 API Key、MCP 和插件，也能统计它的用量。
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.0.64](https://github.com/farion1231/cc-switch/releases/tag/v4.0.64) — CC Switch v4.0.64
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-27 · 2d ago</sub>
 
 > **CC Switch v4.0.64**
 > 现在可以只留下自己用的应用和功能：用不到的应用停用后，CC Switch 不再显示它，也不再读写它的配置；MCP、Skills、路由等功能也可以单独关掉。
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.0.63](https://github.com/farion1231/cc-switch/releases/tag/v4.0.63) — CC Switch v4.0.63
-<sub>2026-12-26 · 2d ago</sub>
+<sub>2026-12-26 · 3d ago</sub>
 
 > **CC Switch v4.0.63**
 > 在 Codex 会话中途调整推理强度，经路由使用第三方供应商时现在会真正生效。Windows 上应用内更新后，Claude Code、Codex 等工具不会再突然变成没安装。
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.0.62](https://github.com/farion1231/cc-switch/releases/tag/v4.0.62) — CC Switch v4.0.62
-<sub>2026-12-25 · 3d ago</sub>
+<sub>2026-12-25 · 4d ago</sub>
 
 > **CC Switch v4.0.62**
 > 修复了 Codex 会话的两个问题：开着 Codex 时迁移会话历史，之后的对话会丢；聚合里的旧模型用不了时，整个会话卡死。
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.0.61](https://github.com/farion1231/cc-switch/releases/tag/v4.0.61) — CC Switch v4.0.61
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > **CC Switch v4.0.61**
 > Claude Code 的聚合模式可以给 Haiku、Sonnet、Opus、Fable 四个档位分别选模型，后台任务和子代理不用再跟着用最贵的那个。
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [feat(apps): 合并展示 Desktop 与 CLI 安装状态，统一应用管理入口 (#11014)](https://github.com/farion1231/cc-switch/commit/c4c6674d53fcbe511d9880bd089f2ee062ab169a) | iSanae233 |
-| 2026-12-29 | [fix(quota): show one limit per row on cards with more than two limits…](https://github.com/farion1231/cc-switch/commit/ff6503909063e290f2c41bfca6eeed2ffd078963) | funkpopo |
-| 2026-12-29 | [feat(privacy-filter): support custom filter rules and built-in rule o…](https://github.com/farion1231/cc-switch/commit/8b1e2fba635d65553909a6baa395d20a172e767d) | funkpopo |
-| 2026-12-29 | [feat(usage): add model pricing directly from an unpriced request (#11…](https://github.com/farion1231/cc-switch/commit/c8ee9d0c4e7854732e1a314f1e1b0d39b5d26830) | funkpopo |
-| 2026-12-28 | [docs(release): add v4.0.65 release notes](https://github.com/farion1231/cc-switch/commit/ce808d425fad3a4bc1fecab286e06749cb2ff9c8) | farion1231 |
-| 2026-12-28 | [chore(release): v4.0.65](https://github.com/farion1231/cc-switch/commit/77f5b1a1859a42f784dbb4182f235b07bfe98a05) | farion1231 |
-| 2026-12-28 | [docs(agy): note direct thinking levels for Gemini Helium and 3.8 Flash](https://github.com/farion1231/cc-switch/commit/fe7e6b53fba8642e8694a0dcab07eacb78959b73) | farion1231 |
-| 2026-12-28 | [test(usage): allow PowerShell's banner when the hook script is missing](https://github.com/farion1231/cc-switch/commit/791e68f5155766134f1c32a0012e3975be4c26b8) | farion1231 |
-| 2026-12-28 | [fix(usage): price model IDs that spell the version dot as a dash](https://github.com/farion1231/cc-switch/commit/d0d72838238d36115341ab6ce1740b4eb5ffc8ea) | farion1231 |
-| 2026-12-28 | [fix(proxy): show GitHub Copilot reasoning_text as thinking in Claude …](https://github.com/farion1231/cc-switch/commit/eb7d8f535aee0d9764dac88178943943b222d014) | farion1231 |
+| 2026-12-30 | [feat(pi): fill known model parameters after typing a model ID (#11104)](https://github.com/farion1231/cc-switch/commit/0263bbd149451920325bb4fcaa30c52ce78e9a8b) | lv-xiaoke |
+| 2026-12-30 | [fix(apps): replace the enable switch and hidden icon with a three-sta…](https://github.com/farion1231/cc-switch/commit/26d6ac196b409287f0d5f15e9845e997b99ffd8c) | wlndysky |
+| 2026-12-30 | [fix(usage): include the last 59 seconds when selecting today (#11150)](https://github.com/farion1231/cc-switch/commit/6c2fb8c788e17b23e55449ca806d5307efe81a14) | baituoo |
+| 2026-12-30 | [fix(codex): 修复首次导入后无法手动选择关闭 WebSocket 的官方卡 (#11148)](https://github.com/farion1231/cc-switch/commit/9825d161205fc4c9206d962ef603c3943b6f6d11) | Ming-Sir-69 |
+| 2026-12-30 | [refactor(apps): unify installation management under the app name (#11…](https://github.com/farion1231/cc-switch/commit/373b205ddc5f89e6e31d24337cb8b95566f30f60) | iSanae233 |
+| 2026-12-29 | [docs(sponsors): refresh pinned Kimi banner and copy for K3.2 Flash](https://github.com/farion1231/cc-switch/commit/c491ea778ece41134020be02dd435f224e49136a) | farion1231 |
+| 2026-12-29 | [fix(deeplink): load link icons when a proxy uses IPv6 fake-ip](https://github.com/farion1231/cc-switch/commit/c5a991cf4cb0590d6761b54c2897cb8d3e5e5eea) | farion1231 |
+| 2026-12-29 | [fix(usage): read thinking level and plain model name from newer Kimi …](https://github.com/farion1231/cc-switch/commit/dada5bd14469eab13f501cfdab66a7fdce93a667) | farion1231 |
+| 2026-12-29 | [fix(icons): show the Kimi logo in its official colors](https://github.com/farion1231/cc-switch/commit/796ede5f72eec792032be9094d4e95eafd3fccf3) | farion1231 |
+| 2026-12-29 | [fix(kimi): hide the weekly quota Kimi no longer enforces](https://github.com/farion1231/cc-switch/commit/d8f3adb701d68e2f4b948bc7bdf930a32943bdb3) | farion1231 |
 
 [See all commits ↗](https://github.com/farion1231/cc-switch/commits)
 

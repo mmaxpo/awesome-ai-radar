@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.6k |
+| ⭐ **Stars** | 124.7k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [539](https://github.com/browser-use/browser-use/issues) |
+| 🐞 **Open issues + PRs** | [543](https://github.com/browser-use/browser-use/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `ai-agents` `ai-tools` `browser-automation` `python` `browser-use` `playwright` `browser-agent` `cdp` `cloud-browser` `computer-use` `headless-browser` `mcp` `remote-browser` `stealth-browser` `web-automation` `web-scraping` `browser-infrastructure` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-28 (yesterday) |
 | 📅 **Created** | 2024-10-31 |
 | 📦 **Latest release** | [1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12)
-<sub>2026-12-08 · 20d ago</sub>
+<sub>2026-12-08 · 21d ago</sub>
 
 > **Stealth browser infrastructure for AI agents.**
 > - The action highlight is drawn with the DevTools overlay, not an element injected into the page: pages and their scripts never see it (#6611).
@@ -46,7 +46,7 @@
 > Install: `pip install 'browser-use==1.0.12'`
 
 ### [1.0.11](https://github.com/browser-use/browser-use/releases/tag/1.0.11)
-<sub>2026-12-02 · 26d ago</sub>
+<sub>2026-12-02 · 27d ago</sub>
 
 > **What's Changed**
 > * Use browser-harness 0.1.14: captcha in CLI and MCP by @gregpr07 in https://github.com/browser-use/browser-use/pull/6434
@@ -56,7 +56,7 @@
 > **Full Changelog**: https://github.com/browser-use/browser-use/compare/1.0.10...1.0.11
 
 ### [1.0.10](https://github.com/browser-use/browser-use/releases/tag/1.0.10) — browser-use 1.0.10
-<sub>2026-11-30 · 29d ago</sub>
+<sub>2026-11-30 · 1mo ago</sub>
 
 > `pip install 'browser-use==1.0.10'`
 > - Security: `pillow==13.0.0` (was 12.3.0). It fixes the open Pillow advisories.

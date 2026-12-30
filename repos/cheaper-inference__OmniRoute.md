@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 97.6k |
+| ⭐ **Stars** | 97.9k |
 | 🍴 **Forks** | 15.7k |
-| 🐞 **Open issues + PRs** | [441](https://github.com/cheaper-inference/OmniRoute/issues) |
+| 🐞 **Open issues + PRs** | [598](https://github.com/cheaper-inference/OmniRoute/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 8% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `a2a` `ai-agents` `ai-gateway` `anthropic` `claude` `claude-code` `cline` `codex` `copilot` `cursor` `deepseek` `free-ai` `gemini` `llm-gateway` `mcp` `openai` `openai-proxy` `qwen` `token-saver` `kimi` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v3.8.56](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.56) — 2026-12-24 |
 | 🌿 **Default branch** | `release/v3.8.57` |
-| 💾 **Size** | 4592.4 MB |
+| 💾 **Size** | 4610.1 MB |
 | 🌐 **Website** | https://omniroute.online |
 
 ## 📦 Recent releases
 
 ### [v3.8.56](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.56)
-<sub>2026-12-24 · 5d ago</sub>
+<sub>2026-12-24 · 6d ago</sub>
 
 > **OmniRoute v3.8.56**
 > _Full per-change ledger: [`CHANGELOG.md` → `[3.8.56]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.56/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.56.md`._
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.8.55](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55)
-<sub>2026-12-06 · 22d ago</sub>
+<sub>2026-12-06 · 23d ago</sub>
 
 > **OmniRoute v3.8.55**
 > _Full per-change ledger: [`CHANGELOG.md` → `[3.8.55]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.55/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.55.md`._
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Merge PR #20804: chore(deps): bump actions/checkout from 5.1.0 to 7.0…](https://github.com/cheaper-inference/OmniRoute/commit/375b0752847769f977bd30c5d22b30ef4fae042b) | diegosouzapw |
-| 2026-12-29 | [Merge branch 'release/v3.8.57' into dependabot/github_actions/actions…](https://github.com/cheaper-inference/OmniRoute/commit/ae77e21575e06a0e09343c0e563b5878f64c0525) | diegosouzapw |
-| 2026-12-29 | [Merge PR #21372: deps: bump @opencode-ai/plugin from 1.15.7 to 1.19.6…](https://github.com/cheaper-inference/OmniRoute/commit/849b896df59540c8f81f4e50052fb316c89a8c11) | diegosouzapw |
-| 2026-12-29 | [Merge branch 'release/v3.8.57' into dependabot/npm_and_yarn/omniroute…](https://github.com/cheaper-inference/OmniRoute/commit/8ae6e40cabb69002d19c3eb2c9f4f8a24b15bb96) | diegosouzapw |
-| 2026-12-29 | [Merge PR #23889: feat(providers): support video generation from Cheap…](https://github.com/cheaper-inference/OmniRoute/commit/7d2ebbb9f1122b580d04cf1ebde1bb85cf32f7e9) | diegosouzapw |
-| 2026-12-29 | [Merge PR #21375: deps: bump tsx from 4.22.3 to 4.23.15 in /@omniroute…](https://github.com/cheaper-inference/OmniRoute/commit/d00664cc0ccac33b0ce6c18992e5d6cca2dc2bfa) | diegosouzapw |
-| 2026-12-29 | [Merge PR #24614: docs(skills): match the cli-eval guide with the eval…](https://github.com/cheaper-inference/OmniRoute/commit/c5977053a4d7d19017b81827a7df5dde0e63cc48) | diegosouzapw |
-| 2026-12-29 | [Merge PR #24357: fix(providers): align web-session setup guides with …](https://github.com/cheaper-inference/OmniRoute/commit/0c15a3e58252c68f07db7a9f4ed414f32bff76c8) | diegosouzapw |
-| 2026-12-29 | [Merge PR #24610: fix(cli): remove the policy subcommands that the ser…](https://github.com/cheaper-inference/OmniRoute/commit/87a63718fb2943c0010599ecb46431905a0c552c) | diegosouzapw |
-| 2026-12-29 | [Merge branch 'release/v3.8.57' into dependabot/npm_and_yarn/omniroute…](https://github.com/cheaper-inference/OmniRoute/commit/6067b739015d59c597d6a463bee284a58bc385e6) | diegosouzapw |
+| 2026-12-30 | [Merge PR #24259: chore(docs): refresh generated agent-instruction fil…](https://github.com/cheaper-inference/OmniRoute/commit/e3d130526c581b50d1a95a705166aaa7bf609827) | diegosouzapw |
+| 2026-12-30 | [Merge PR #21723: feat(mcp): image generation/edit/list MCP tools (@ha…](https://github.com/cheaper-inference/OmniRoute/commit/f67f3d1406b9c33305842e6932d61f7bdfe3603c) | diegosouzapw |
+| 2026-12-30 | [Merge PR #24947: fix(deps): update dev-only packages with new advisor…](https://github.com/cheaper-inference/OmniRoute/commit/d040e123cc82a48c2cb5de0ca1453598e9216851) | diegosouzapw |
+| 2026-12-30 | [docs(changelog): link the dev-only advisory notes to their pull request](https://github.com/cheaper-inference/OmniRoute/commit/54fcef22268860b4833562bf125df253b7f00841) | diegosouzapw |
+| 2026-12-30 | [chore(docs): refresh generated agent-instruction files on release/v3.…](https://github.com/cheaper-inference/OmniRoute/commit/b94b711844d3e9a518ea51aa88cd47d6100338eb) | github-actions[bot] |
+| 2026-12-30 | [fix(quality): add seven tar 7 advisories to the dev-only exception](https://github.com/cheaper-inference/OmniRoute/commit/3ee364c97582b8932c80893e18702a3f850cc9ff) | diegosouzapw |
+| 2026-12-30 | [fix(deps): update dev-only packages with new advisories](https://github.com/cheaper-inference/OmniRoute/commit/b6bfbdfa778489ab2e07e044eee7a1b57a749059) | diegosouzapw |
+| 2026-12-30 | [Merge PR #22529: feat(images): reuse generated Leonardo images by ref…](https://github.com/cheaper-inference/OmniRoute/commit/21bf25c331b4bf53229404cc59e594d4954bfe8f) | diegosouzapw |
+| 2026-12-30 | [Merge PR #24777: docs(guides): answer the points where a first instal…](https://github.com/cheaper-inference/OmniRoute/commit/0971ac3ed9f780c94d4bfaab87facfc6df7c158e) | diegosouzapw |
+| 2026-12-30 | [Merge PR #18631: feat(dashboard): opt-in quota window and expiring re…](https://github.com/cheaper-inference/OmniRoute/commit/4419a7c6ee6bc61ded12c009fdf2e4f36a6437f8) | diegosouzapw |
 
 [See all commits ↗](https://github.com/cheaper-inference/OmniRoute/commits)
 

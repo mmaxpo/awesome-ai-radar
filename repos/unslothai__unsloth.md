@@ -20,23 +20,30 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 85.7k |
-| 🍴 **Forks** | 8.0k |
+| ⭐ **Stars** | 85.8k |
+| 🍴 **Forks** | 8.1k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/unslothai/unsloth/issues) |
 | 💻 **Languages** | Python 74% · TypeScript 23% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llms` `gemma` `unsloth` `llm` `deepseek` `text-to-speech` `tts` `qwen` `agent` `openai` `reinforcement-learning` `self-hosted` `ui` `image-generation` `stable-diffusion` `chatgpt` `ai` `python` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2023-11-29 |
-| 📦 **Latest release** | [v0.1.943-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta) — 2026-12-28 |
+| 📦 **Latest release** | [Windows-signed-files](https://github.com/unslothai/unsloth/releases/tag/Windows-signed-files) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1436.4 MB |
+| 💾 **Size** | 1524.2 MB |
 | 🌐 **Website** | https://unsloth.ai |
 
 ## 📦 Recent releases
 
+### [Windows-signed-files](https://github.com/unslothai/unsloth/releases/tag/Windows-signed-files) — Windows: signed library files
+<sub>2026-12-30 · today</sub>
+
+> Signed copies of the Windows libraries that Unsloth installs. This is not a version of Unsloth, there is nothing to install from here.
+> Windows with Smart App Control can refuse a library without a signature, and most Python packages ship theirs unsigned. Versions of Unsloth after v0.1.943-beta take the same file with the Unsloth certificate from this page. A copy is used only when it is byte for byte the installed file plus the certificate. PCs without Smart App Control download nothing from here.
+> `signed_files.json` is the list that Unsloth reads, `SOURCES.md` names the package, version and address of every file.
+
 ### [v0.1.943-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta) — Unsloth Dynamic v3.5 + Reimagined Images + Audio + Video
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > Images, Video and Audio are now one creative studio, with a new design and all your favorites in one place. Edit any picture in place, turn it into a video, or make podcasts, stories, songs and sound effects in the new Audio page. Unsloth is also faster on NVIDIA, AMD and Windows. There's lots more coming!
 > **Highlights**
@@ -47,7 +54,7 @@
 > …
 
 ### [v0.1.942-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.942-beta) — Git in Chat + New Side Panel + Folders
-<sub>2026-12-24 · 5d ago</sub>
+<sub>2026-12-24 · 6d ago</sub>
 
 > You can now work in your own folders, then commit, push and browse your Git history without leaving the chat. A new side panel keeps your files, changes and side chats next to the conversation, and Activity brings everything about a chat together in one place. There's lots more coming!
 > https://github.com/user-attachments/assets/d40b20e3-50e7-42ea-ba3c-2f58d82fb4de
@@ -58,7 +65,7 @@
 > …
 
 ### [v0.1.941-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.941-beta) — Git in Chat + New Side Panel + Folders _(pre-release)_
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > You can now work in your own folders, then commit, push and browse your Git history without leaving the chat. A new side panel keeps your files, changes and side chats next to the conversation, and Activity brings everything about a chat together in one place. There's lots more coming!
 > https://github.com/user-attachments/assets/d40b20e3-50e7-42ea-ba3c-2f58d82fb4de
@@ -79,31 +86,20 @@
 > - **Faster NemoChonk**: about 2x faster replies for small GPUs - [Guide](https://unsloth.ai/docs/models/mistral-5-nemochonk) · [GGUF](https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF)
 > …
 
-### [v0.1.939-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.939-beta) — Meta Muse Glimmer 1.5
-<sub>2026-12-19 · 10d ago</sub>
-
-> Run Meta's new **[Muse Glimmer 1.5](https://unsloth.ai/docs/models/muse-glimmer)** locally in Unsloth, a 30B vision model for coding and AI agents with a 1M+ token context window.
-> We also support Mistral 5's **NemoChonk Nano**, a 95B MoE model with just 6.7B active parameters.
-> **Highlights**
-> - **Muse Glimmer 1.5 + vision** - 17GB RAM [Guide](https://unsloth.ai/docs/models/muse-glimmer) · [GGUF](https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF) 200 tok/s RTX 5090
-> - **Mistral 5 Nano NemoChonk** - [GGUF](https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF) - 172 tok/s RTX 5090
-> - 250+ bug fixes training, UI, UX, reload, inference bug fixes
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Studio: uploaded folders keep their structure, and assistants can hav…](https://github.com/unslothai/unsloth/commit/77f26bc6ec0cdec66f675f3b232cdafea7a9f421) | shimmyshimmer |
-| 2026-12-29 | [Studio GRPO: stop grading base-n answers by their base (#27435)](https://github.com/unslothai/unsloth/commit/6b37cb8bb3f95066677f7521b453be581a72f427) | satish9177 |
-| 2026-12-29 | [A100: 4-bit answers of 2 to 32 prompts are up to 2.3x faster with bit…](https://github.com/unslothai/unsloth/commit/7d87bb80918853a6b4b94ebde0d1ad8f0bfc487e) | danielhanchen |
-| 2026-12-29 | [Studio on Windows: the GPU keep-alive is off by default, because it c…](https://github.com/unslothai/unsloth/commit/7cbcdee11c2f7f015a80fbec0b79545151726923) | danielhanchen |
-| 2026-12-29 | [Studio GRPO: keep answer choices when the first prompt is empty (#27427)](https://github.com/unslothai/unsloth/commit/790a5ac595cd9a336f5083a5c031bbe4bd029913) | guosh996 |
-| 2026-12-29 | [Studio: files a chat created or deleted open from the side panel with…](https://github.com/unslothai/unsloth/commit/4ccda8c18e352737137cdbbb1fa94b80444f26de) | Lyxot |
-| 2026-12-29 | [Studio KTO honors explicit chosen and rejected columns when labels ar…](https://github.com/unslothai/unsloth/commit/effb5c2c215d0b799cf929e467ce762dfcba8e08) | wufei-png |
-| 2026-12-29 | [Studio: a model split over two graphics cards keeps rendering when a …](https://github.com/unslothai/unsloth/commit/cfbbf4a96bf441706581c4cae3912313aa5b1372) | danielhanchen |
-| 2026-12-29 | [Unsloth Studio: Qwen3-Coder and Mistral-Nemo/Small keep their own cha…](https://github.com/unslothai/unsloth/commit/b4744a1d736e6ef00fd4b671a12e42505f381f13) | LeoBorcherding |
-| 2026-12-29 | [CI: git downloads give up when the connection stalls (#27979)](https://github.com/unslothai/unsloth/commit/f0a1fffdf25430673b5979c9a7d4cf4a7fff18ae) | danielhanchen |
+| 2026-12-30 | [Studio: a short question for PyTorch, and the full list of image and …](https://github.com/unslothai/unsloth/commit/1c354516c3b93c6c4bbcc48fabf717a77d1a51a5) | danielhanchen |
+| 2026-12-30 | [Studio: surface audio sub-modes with intent strip and quick switcher …](https://github.com/unslothai/unsloth/commit/ffc4c14b258b7eea7750e6039bca496b079165c7) | Etherll |
+| 2026-12-30 | [Versioning](https://github.com/unslothai/unsloth/commit/2b4810ff7fd0042285ef34b39b1ed5a909496afa) | danielhanchen |
+| 2026-12-30 | [INT8 models with layers on disk load on Transformers 5 (#28564)](https://github.com/unslothai/unsloth/commit/855ea05ea91419986c27ff07f2071bfa61471a92) | danielhanchen |
+| 2026-12-30 | [16-bit linears of offloaded layers can train in int8 (opt-in): up to …](https://github.com/unslothai/unsloth/commit/1a52d5272896025db1e177c0d978481799094b1c) | danielhanchen |
+| 2026-12-30 | [Studio images and video: open on the grid again, click pictures on ev…](https://github.com/unslothai/unsloth/commit/7b0301bae9cf47bf1cf0eb31a93a2172c70ed807) | shimmyshimmer |
+| 2026-12-30 | [CI tests no longer depend on test order, free memory or the Hub (#28533)](https://github.com/unslothai/unsloth/commit/84d6f2edab8ea9cdf8148bec842eb54cc03838d3) | danielhanchen |
+| 2026-12-30 | [Backend CI: a pull request runs only the test files its change can af…](https://github.com/unslothai/unsloth/commit/2c639cc7cffefda47e9cc889c68500cb39e173b9) | danielhanchen |
+| 2026-12-30 | [Studio Video: MiniMax-H3 settings that can never draw on this card ar…](https://github.com/unslothai/unsloth/commit/109d546082fc6fe566d7822b8822507fa1c9ae55) | danielhanchen |
+| 2026-12-30 | [Studio images and video: the step count of a running picture is large…](https://github.com/unslothai/unsloth/commit/fe15907245c47bb27786799b6b2c50cad96283c7) | danielhanchen |
 
 [See all commits ↗](https://github.com/unslothai/unsloth/commits)
 

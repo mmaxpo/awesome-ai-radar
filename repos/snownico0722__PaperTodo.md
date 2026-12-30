@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 3.0k |
-| 🍴 **Forks** | 157 |
-| 🐞 **Open issues + PRs** | [44](https://github.com/snownico0722/PaperTodo/issues) |
+| 🍴 **Forks** | 159 |
+| 🐞 **Open issues + PRs** | [42](https://github.com/snownico0722/PaperTodo/issues) |
 | 💻 **Languages** | C# 92% · C 5% · JavaScript 1% · HTML 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `avalonedit` `csharp` `markdown` `minimalist` `notes` `todo` `windows` `wpf` `desktop` `note-taking` `productivity` `sticky-notes` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-05-27 |
 | 📦 **Latest release** | [v3.40](https://github.com/snownico0722/PaperTodo/releases/tag/v3.40) — 2026-10-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 108.2 MB |
+| 💾 **Size** | 116.3 MB |
 
 ## 📦 Recent releases
 
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [快捷键页支持侧边胶囊分键盘启动与浏览、新建笔记直接输入 (#512)](https://github.com/snownico0722/PaperTodo/commit/ba3d37c353505577475a423d60a95c6c889f18ba) | snownico0722 |
+| 2026-12-29 | [按 Markdown 渲染档位管理语义与呈现，降低编辑和重绘开销 (#499)](https://github.com/snownico0722/PaperTodo/commit/318db485dd741e4acbeed4d07d5fa49d3a605cf0) | snownico0722 |
+| 2026-12-29 | [合并各语言资源，支持从程序目录加载自定义 Strings.resx (#516)](https://github.com/snownico0722/PaperTodo/commit/b2e1a65abb7fe973ecf0a37af5b506605d2a7341) | snownico0722 |
+| 2026-12-29 | [统一四语界面资源，按语言和词条记录校对状态 (#515)](https://github.com/snownico0722/PaperTodo/commit/75ff33119613b113c56068ef5cc65ce4aa864335) | snownico0722 |
+| 2026-12-29 | [补齐设置说明、不可用原因、错误提示与署名的本地化资源 [ci]](https://github.com/snownico0722/PaperTodo/commit/c27e45d0d5e158c9abf964ef590354a05ed4349d) | snownico0722 |
+| 2026-12-29 | [测试：在窗口恢复期间按关联按钮的实时位置定位鼠标 [ci]](https://github.com/snownico0722/PaperTodo/commit/9934887e4afdf83b1acf7426eeed0330b8ee7c3b) | snownico0722 |
+| 2026-12-29 | [按语言和词条记录校对状态，明确资源维护规则 [ci]](https://github.com/snownico0722/PaperTodo/commit/bf9f75ea1f97f9f79cdf933b7aceff426fff8c93) | snownico0722 |
+| 2026-12-29 | [统一通过 resx 读取原先写在业务代码和补充字典中的四语文案](https://github.com/snownico0722/PaperTodo/commit/c10fa265635f2e4102de72eba44e511f0a4ef4f7) | snownico0722 |
 | 2026-12-26 | [任务栏收起遵守纸片交互锁和置底穿透状态 [ci]](https://github.com/snownico0722/PaperTodo/commit/c9d3469875854192388d66c2d4f9cda73640ea5a) | snownico0722 |
 | 2026-12-26 | [验证任务栏收起及重新展开的动画与原生窗口状态 [ci]](https://github.com/snownico0722/PaperTodo/commit/9479c6d609779552c3329e8c79f9d2cd68c8bb8a) | snownico0722 |
-| 2026-12-26 | [开启胶囊模式时，点击前台纸片的任务栏按钮收起为胶囊](https://github.com/snownico0722/PaperTodo/commit/7bd2f424ff2dcf320a1438f02acbdc451be05ce0) | snownico0722 |
-| 2026-12-26 | [修复笔记跨空行选择时高亮歪斜，保留文字选区圆角 (#511)](https://github.com/snownico0722/PaperTodo/commit/38e19725dddfb5d997e6cdd6d259076184859625) | snownico0722 |
-| 2026-12-26 | [细化工作区恢复和图片库的错误提示 (#493)](https://github.com/snownico0722/PaperTodo/commit/993a05845fe52f866aea73631259e005cfdeff4f) | snownico0722 |
-| 2026-12-26 | [修复纸片右键菜单分割线左侧多余缩进 (#507)](https://github.com/snownico0722/PaperTodo/commit/a90017f5c7d37201968338ed54747141d21cdf87) | hhelibeb |
-| 2026-12-26 | [合并 #510 优化待办纸片展开并保留编辑状态](https://github.com/snownico0722/PaperTodo/commit/1f21ce706292001f83deec0cd47e3318c718d7b8) | snownico0722 |
-| 2026-12-26 | [保留预览删除和提醒触发时的编辑状态，补齐最小化反馈并精简回归 [ci]](https://github.com/snownico0722/PaperTodo/commit/cfee1f3d6c25cf67bca7c5ed42b20320de4c665c) | snownico0722 |
-| 2026-12-26 | [收展时沿用纸片与胶囊菜单，打开时读取当前命令 [ci]](https://github.com/snownico0722/PaperTodo/commit/27791f900188a0134c24191be062b9d0fe7ee5d6) | snownico0722 |
-| 2026-12-26 | [纸片显示、隐藏和切换胶囊时只刷新关联按钮](https://github.com/snownico0722/PaperTodo/commit/e4b53b3129674940a99474bd2173d3e3b8daedc0) | snownico0722 |
 
 [See all commits ↗](https://github.com/snownico0722/PaperTodo/commits)
 

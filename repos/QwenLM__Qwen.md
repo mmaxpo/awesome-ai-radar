@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 22.2k |
+| ⭐ **Stars** | 22.3k |
 | 🍴 **Forks** | 2.0k |
-| 🐞 **Open issues + PRs** | [45](https://github.com/QwenLM/Qwen/issues) |
+| 🐞 **Open issues + PRs** | [47](https://github.com/QwenLM/Qwen/issues) |
 | 💻 **Languages** | Python 63% · Jupyter Notebook 31% · Shell 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `chinese` `large-language-models` `natural-language-processing` `flash-attention` `llm` `pretrained-models` |

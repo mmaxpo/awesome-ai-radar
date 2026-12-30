@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 16.5k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [420](https://github.com/PyO3/pyo3/issues) |
+| 🐞 **Open issues + PRs** | [419](https://github.com/PyO3/pyo3/issues) |
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2017-05-13 |
 | 📦 **Latest release** | [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 63.1 MB |
+| 💾 **Size** | 63.0 MB |
 | 🌐 **Website** | https://pyo3.rs |
 
 ## 📦 Recent releases
@@ -53,7 +53,7 @@
 > …
 
 ### [v0.29.3](https://github.com/PyO3/pyo3/releases/tag/v0.29.3) — PyO3 0.29.3
-<sub>2026-09-30 · 2mo ago</sub>
+<sub>2026-09-30 · 3mo ago</sub>
 
 > This release is a series of fixes worth landing to the PyO3 0.29 series; the PyO3 0.30 release is planned to follow within a few weeks, however during the development cycle a number of rough edges were discovered which were deemed worth a backport.
 > The patch broadly includes:
@@ -89,6 +89,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [docs: document how macro-generated classes are registered in declarat…](https://github.com/PyO3/pyo3/commit/a6290730c6325919bf611166e36607c8c5389fd2) | lorenzozanee |
+| 2026-12-29 | [ci: amortize volatility in `getattr` benches (#6728)](https://github.com/PyO3/pyo3/commit/d38ad334fbdb342872cb7ac56cebf57a15baba46) | davidhewitt |
 | 2026-12-29 | [Optimize `Py_INCREF` / `Py_DECREF` on the free-threaded build (#6697)](https://github.com/PyO3/pyo3/commit/851462b92763cc9a52a47afbaf81fc268faf7144) | exg |
 | 2026-12-29 | [Update MSRV lockfile (#6717)](https://github.com/PyO3/pyo3/commit/431ebe9d2b8c9dfb24d57d0b26ca52c61ef26090) | github-actions[bot] |
 | 2026-12-29 | [ci: cache `ffi-check` in builds (#6721)](https://github.com/PyO3/pyo3/commit/654205917b36338bee2ea80a2a8568968c7392f0) | davidhewitt |
@@ -97,8 +99,6 @@
 | 2026-12-28 | [Fix mismatches between CPython and pyo3 in refcount headers (#6709)](https://github.com/PyO3/pyo3/commit/bbca109d653ffd6ae7cdbd9b74baaca48d4af95b) | ngoldbaum |
 | 2026-12-28 | [redo thread_local without once_cell crate (#6512)](https://github.com/PyO3/pyo3/commit/be0a11ec542921d895c3f50241b4a6736777206d) | Person-93 |
 | 2026-12-28 | [Drop support for PyPy 3.11 (#6722)](https://github.com/PyO3/pyo3/commit/2536a93ab65d68ef9faa74465cb0b248ea4efe19) | davidhewitt |
-| 2026-12-21 | [PYPY: pypy3.12 v8.1.2 uses CPython's macros for PyDate*_FromTimestamp…](https://github.com/PyO3/pyo3/commit/e32623c88aca68013e641ea47f052f3b8a9463fe) | mattip |
-| 2026-12-21 | [Introspection: `PyStaticExpr::PyClass`/`PyClassNameStaticExpr` to `Py…](https://github.com/PyO3/pyo3/commit/f529e5691d902899e21a7754638934575d6366fa) | Tpt |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

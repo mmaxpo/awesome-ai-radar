@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 53% · Jupyter Notebook 47% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `parsing` `retrieval-augmented-generation` `agents` `generative-ai-tools` `llamacpp` `llm` `small-specialized-models` `onnx` `openvino` |
-| 🕒 **Last activity** | 2026-12-27 (yesterday) |
+| 🕒 **Last activity** | 2026-12-27 (2d ago) |
 | 📅 **Created** | 2023-09-29 |
 | 📦 **Latest release** | [v0.4.7](https://github.com/llmware-ai/llmware/releases/tag/v0.4.7) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |

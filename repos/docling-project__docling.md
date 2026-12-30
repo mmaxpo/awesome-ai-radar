@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 72.6k |
-| 🍴 **Forks** | 5.8k |
+| 🍴 **Forks** | 5.9k |
 | 🐞 **Open issues + PRs** | [1.6k](https://github.com/docling-project/docling/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `convert` `documents` `pdf` `tables` `document-parser` `document-parsing` `docx` `html` `markdown` `pdf-converter` `pdf-to-json` `pdf-to-text` `pptx` `xlsx` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2024-07-09 |
 | 📦 **Latest release** | [v2.159.2](https://github.com/docling-project/docling/releases/tag/v2.159.2) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 534.7 MB |
+| 💾 **Size** | 597.0 MB |
 | 🌐 **Website** | https://docling-project.github.io/docling |
 
 ## 📦 Recent releases
 
 ### [v2.159.2](https://github.com/docling-project/docling/releases/tag/v2.159.2)
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > **Fix**
 > * **xlsx:** Keep currency codes and units from number formats ([#6157](https://github.com/docling-project/docling/issues/6157)) ([`3b0ef65`](https://github.com/docling-project/docling/commit/3b0ef6576f34952c1d56011614c701a96b3d09f0))
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.159.0](https://github.com/docling-project/docling/releases/tag/v2.159.0)
-<sub>2026-12-14 · 15d ago</sub>
+<sub>2026-12-14 · 16d ago</sub>
 
 > **Feature**
 > * **service:** Create service models for extraction APIs ([#4218](https://github.com/docling-project/docling/issues/4218)) ([`a6f2a91`](https://github.com/docling-project/docling/commit/a6f2a9112d9590cdb10d144b4aa8c32acb533d88))
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.158.0](https://github.com/docling-project/docling/releases/tag/v2.158.0)
-<sub>2026-12-10 · 18d ago</sub>
+<sub>2026-12-10 · 19d ago</sub>
 
 > **Feature**
 > * **asr:** Add a preset registry and per-request ASR options ([#5546](https://github.com/docling-project/docling/issues/5546)) ([`54bf06c`](https://github.com/docling-project/docling/commit/54bf06cba7bed67b9fdfc5cee71a93a339285f79))
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.157.0](https://github.com/docling-project/docling/releases/tag/v2.157.0)
-<sub>2026-12-08 · 21d ago</sub>
+<sub>2026-12-08 · 22d ago</sub>
 
 > **Feature**
 > * **forms:** Key form fields with a trained classifier ([#5712](https://github.com/docling-project/docling/issues/5712)) ([`dd1a6ec`](https://github.com/docling-project/docling/commit/dd1a6ec60074bfedc70b6abf484896bcfc1ae85d))
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [fix(pdf): treat a null XYZ top in the pypdfium2 outline as no positio…](https://github.com/docling-project/docling/commit/41d0721fbbfadd206b1a7a0de828b3be6a0ab1b3) | Kingswithkings |
+| 2026-12-30 | [fix(heading-hierarchy): take a promoted list item out of its list gro…](https://github.com/docling-project/docling/commit/ec4d5bb46cca7df52752a4f975ba88df9420062b) | body-cmd |
+| 2026-12-30 | [fix(heading-hierarchy): resolve single-letter Roman/alpha markers by …](https://github.com/docling-project/docling/commit/8366a96549dd0370eec707ac2fc7597789b165ec) | chaitanya0305 |
+| 2026-12-30 | [fix(heading-hierarchy): keep non-numbered text when stripping markers…](https://github.com/docling-project/docling/commit/e052c19459e00543de0d660e4d0de510a40b534d) | Poboking |
+| 2026-12-30 | [fix(api): add stream_options include_usage to streaming VLM requests …](https://github.com/docling-project/docling/commit/2da627f4d2322135f464b4a4f62b9659364b6202) | todkarsant |
+| 2026-12-30 | [fix(email): keep Reply-To in the converted document (#6404)](https://github.com/docling-project/docling/commit/8da1b394ed47c32a86fc8e65dfca2475ca854e51) | Diyasingh03 |
+| 2026-12-29 | [fix(latex): keep IEEEeqnarray equations as formulas (#6091)](https://github.com/docling-project/docling/commit/9ebc351f19ea5d241fc85485ca54dd856efb6b99) | Tanay1677 |
+| 2026-12-29 | [fix(docx): convert boxed equations (m:borderBox) to LaTeX (#6390)](https://github.com/docling-project/docling/commit/77e4624cb578fb20b420190ea5be05ca170f8f79) | hanx-777 |
 | 2026-12-28 | [fix(html): close omitted table group end tags (#6334)](https://github.com/docling-project/docling/commit/1576517131461757620d1acec062f25e3cf16d82) | xinxuxin |
 | 2026-12-27 | [perf(pptx): find each layout placeholder once for the list markers (#…](https://github.com/docling-project/docling/commit/168a5cba42d953604ff1c2fd7c6fe6e848e0efcb) | g4lb |
-| 2026-12-26 | [fix(docx): convert italic Greek letters in equations to LaTeX (#6264)](https://github.com/docling-project/docling/commit/97a0c7a8d44d70c7a57103433ed3e74f0e2aa81a) | KhomDev |
-| 2026-12-26 | [fix(xlsx): do not parse pivot caches while loading workbooks (#6255)](https://github.com/docling-project/docling/commit/fffc4ba26ba4bf3cdfbca7292c547b12e4fc1eb4) | xinxuxin |
-| 2026-12-25 | [fix(latex): keep the units of siunitx macros (#6187)](https://github.com/docling-project/docling/commit/078f9e9f61ea2280d8aa96be6eb82f83ed95a52e) | YassinNouh21 |
-| 2026-12-24 | [docs: check invoice fields after HTML conversion (#6188)](https://github.com/docling-project/docling/commit/a9acd09dadbd826fbb309e17e505f3d3822d32cd) | natedemoss |
-| 2026-12-23 | [chore: bump version to 2.159.2 [skip ci]](https://github.com/docling-project/docling/commit/1e2a3945af208aed7074a92f6db3228ffa04b90e) | github-actions[bot] |
-| 2026-12-23 | [fix(xlsx): keep currency codes and units from number formats (#6157)](https://github.com/docling-project/docling/commit/3b0ef6576f34952c1d56011614c701a96b3d09f0) | Muneeb759 |
-| 2026-12-23 | [fix(latex): read the two names of \let (#6179)](https://github.com/docling-project/docling/commit/497f63301e8b2869d6abae81f40dbae2cc3550c2) | vishit18 |
-| 2026-12-22 | [fix(pptx): map Symbol font characters in chart titles (#6005)](https://github.com/docling-project/docling/commit/090c784658c79ca9caaab66fc4abbf55ea21d8c5) | shashank11yadav |
 
 [See all commits ↗](https://github.com/docling-project/docling/commits)
 

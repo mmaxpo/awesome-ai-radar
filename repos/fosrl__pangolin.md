@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 24.4k |
-| 🍴 **Forks** | 931 |
-| 🐞 **Open issues + PRs** | [166](https://github.com/fosrl/pangolin/issues) |
+| ⭐ **Stars** | 24.5k |
+| 🍴 **Forks** | 932 |
+| 🐞 **Open issues + PRs** | [159](https://github.com/fosrl/pangolin/issues) |
 | 💻 **Languages** | TypeScript 98% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `reverse-proxy` `wireguard` `single-sign-on` `self-hosted` `oidc` `vpn` `zero-trust` `zero-trust-network-access` `ztna` `pam` `remote-access` `ssh` `tunneling` `nat-traversal` `sase` `sso` `wireguard-vpn` `pangolin` `ai-gateway` `gateway` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2024-09-27 |
-| 📦 **Latest release** | [1.29.0](https://github.com/fosrl/pangolin/releases/tag/1.29.0) — 2026-12-28 |
+| 📦 **Latest release** | [1.29.1](https://github.com/fosrl/pangolin/releases/tag/1.29.1) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 107.8 MB |
+| 💾 **Size** | 110.0 MB |
 | 🌐 **Website** | https://pangolin.net |
 
 ## 📦 Recent releases
 
+### [1.29.1](https://github.com/fosrl/pangolin/releases/tag/1.29.1)
+<sub>2026-12-29 · today</sub>
+
+> **Read the Announcement**
+> Read the full announcement with discussion of new features: [Pangolin 1.29: Error Pages, Okta and JumpCloud, MCP Server, and AI App Governance](https://pangolin.net/news/1-29-release)
+> **What's Changed**
+> - Add AI governance logs to event streaming destinations (EE)
+> - Add `dns_blocklists.max_list_domains` config option to set the maximum number of domains in a custom DNS list, and raise the default from 500,000 to 550,000 (EE)
+> - Improve error pages for unavailable resources by returning JSON, XML, or plain text when the client asks for it
+> …
+
 ### [1.29.0](https://github.com/fosrl/pangolin/releases/tag/1.29.0)
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.29: Error Pages, Okta and JumpCloud, MCP Server, and AI App Governance](https://pangolin.net/news/1-29-release)
@@ -47,7 +58,7 @@
 > …
 
 ### [1.29.0-rc.0](https://github.com/fosrl/pangolin/releases/tag/1.29.0-rc.0) _(pre-release)_
-<sub>2026-12-19 · 9d ago</sub>
+<sub>2026-12-19 · 10d ago</sub>
 
 > **RC**
 > A Release Candidate (RC) is a near-final software version, stable but undergoing last tests before official release. It has all features and no known bugs.
@@ -58,7 +69,7 @@
 > …
 
 ### [1.28.3](https://github.com/fosrl/pangolin/releases/tag/1.28.3)
-<sub>2026-12-09 · 19d ago</sub>
+<sub>2026-12-09 · 20d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -69,7 +80,7 @@
 > …
 
 ### [1.28.2](https://github.com/fosrl/pangolin/releases/tag/1.28.2)
-<sub>2026-12-08 · 20d ago</sub>
+<sub>2026-12-08 · 21d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -79,31 +90,20 @@
 > **How to Update**
 > …
 
-### [1.28.1](https://github.com/fosrl/pangolin/releases/tag/1.28.1)
-<sub>2026-12-08 · 20d ago</sub>
-
-> **Read the Announcement**
-> Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
-> **What's Changed**
-> * Default allow_local_site_internal_targets to true on self hosted
-> **How to Update**
-> > [!IMPORTANT]
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [Merge pull request #4411 from fosrl/dev](https://github.com/fosrl/pangolin/commit/25d49322d75e7c23e25f466fbd8923412fe08d9a) | oschwartz10612 |
-| 2026-12-28 | [Translate 176 new strings and 14 changed strings](https://github.com/fosrl/pangolin/commit/7c0d00a405100b29c00dc94b94d1f5b984c1a7cc) | oschwartz10612 |
-| 2026-12-28 | [add mcp migrations to 1-29](https://github.com/fosrl/pangolin/commit/29914fd7af3aa2dc0088e30ea15b3e5a00b5d75f) | miloschwartz |
-| 2026-12-28 | [Add new bandwidthLimit to migration](https://github.com/fosrl/pangolin/commit/b59c4be8db7c50ca9ca765e5ff556b52eed6445c) | oschwartz10612 |
-| 2026-12-28 | [Update paths](https://github.com/fosrl/pangolin/commit/ed2d72b92aa0a4440cfdad13fc4aff6b6e7f1df2) | oschwartz10612 |
-| 2026-12-28 | [Retry health check status writes](https://github.com/fosrl/pangolin/commit/5ff6c44555a87c9c8063620efa14a214ce44288c) | oschwartz10612 |
-| 2026-12-28 | [Merge commit from fork](https://github.com/fosrl/pangolin/commit/a0f990f12ddf751c220f7fe64b8fc3810f2b4fc4) | oschwartz10612 |
-| 2026-12-27 | [test(ssh): cover the sign-key response to a malformed key](https://github.com/fosrl/pangolin/commit/f39b5674707c23df39f111186c04126d40bf9aec) | dephekt |
-| 2026-12-27 | [refactor(ssh): derive the certificate type from the key type](https://github.com/fosrl/pangolin/commit/36b30b8d64f86f40eb8ffa421f92c27011e69427) | dephekt |
-| 2026-12-22 | [improve governance hint](https://github.com/fosrl/pangolin/commit/ff9aa28fddc6b1d07d7b5155cd21719cfae131e1) | miloschwartz |
+| 2026-12-29 | [Merge pull request #4260 from fosrl/dependabot/npm_and_yarn/minimatch…](https://github.com/fosrl/pangolin/commit/782e4d48e5f15c1895cb28078ea06137e62dc4c4) | oschwartz10612 |
+| 2026-12-29 | [Merge pull request #4414 from fosrl/dependabot/npm_and_yarn/node-forg…](https://github.com/fosrl/pangolin/commit/ac23f5f5668dc6b4c26c546f7c8a191276504917) | oschwartz10612 |
+| 2026-12-29 | [Merge pull request #4326 from fosrl/dependabot/go_modules/install/go-…](https://github.com/fosrl/pangolin/commit/b17d69764788af65e7b69447f714512111219c78) | oschwartz10612 |
+| 2026-12-29 | [Bump actions/setup-node (#4261)](https://github.com/fosrl/pangolin/commit/2a6694c4dcce2d34ee7d0e38e470dbc024b6381b) | dependabot[bot] |
+| 2026-12-29 | [Bump es-toolkit from 1.52.0 to 1.54.0 (#4398)](https://github.com/fosrl/pangolin/commit/c11b0a88a2c832f51814d0e7197a49bec5c28784) | dependabot[bot] |
+| 2026-12-29 | [Bump axios from 1.21.1 to 1.23.0 (#4402)](https://github.com/fosrl/pangolin/commit/09c1063951503081d4d3977790b83494e86baf69) | dependabot[bot] |
+| 2026-12-29 | [Merge pull request #4422 from fosrl/dev](https://github.com/fosrl/pangolin/commit/6d4671745a969d28d266f0430afdc86abd6db2e2) | oschwartz10612 |
+| 2026-12-29 | [New translations](https://github.com/fosrl/pangolin/commit/1870db1a285e3cded32f4acacf434f84cbb2e1da) | oschwartz10612 |
+| 2026-12-29 | [Merge pull request #4421 from fosrl/dev](https://github.com/fosrl/pangolin/commit/75820331d801a5835f17cc68cdb89c7667cf70cc) | oschwartz10612 |
+| 2026-12-29 | [Fix status history timeout for resources with many events](https://github.com/fosrl/pangolin/commit/4fc92740316e992897765ee75074020b9927b2e1) | oschwartz10612 |
 
 [See all commits ↗](https://github.com/fosrl/pangolin/commits)
 

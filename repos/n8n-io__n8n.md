@@ -20,76 +20,80 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 215.9k |
+| ⭐ **Stars** | 216.0k |
 | 🍴 **Forks** | 62.0k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/n8n-io/n8n/issues) |
 | 💻 **Languages** | TypeScript 92% · Vue 6% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `automation` `ipaas` `n8n` `workflow` `typescript` `self-hosted` `integrations` `workflow-automation` `cli` `development` `low-code` `data-flow` `integration-framework` `apis` `low-code-platform` `no-code` `ai` `mcp` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2019-06-22 |
-| 📦 **Latest release** | [n8n@1.123.113](https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.113) — 2026-12-29 |
+| 📦 **Latest release** | [v2](https://github.com/n8n-io/n8n/releases/tag/v2) — 2026-12-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1053.1 MB |
+| 💾 **Size** | 1062.9 MB |
 | 🌐 **Website** | https://n8n.io |
 
 ## 📦 Recent releases
 
-### [n8n@1.123.113](https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.113)
-<sub>2026-12-29 · today</sub>
-
-> **[1.123.113](https://github.com/n8n-io/n8n/compare/n8n@1.123.112...n8n@1.123.113) (2026-12-29)**
-> **Bug Fixes**
-> * Bump axios, undici, vue-i18n, vite and other dependencies on 1.x ([#48026](https://github.com/n8n-io/n8n/issues/48026)) ([fa529d1](https://github.com/n8n-io/n8n/commit/fa529d1bfa95441388874255391508ae2dbb8a72))
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48890?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
-
 ### [v2](https://github.com/n8n-io/n8n/releases/tag/v2)
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-30 · today</sub>
 
-> **[2.50.21](https://github.com/n8n-io/n8n/compare/n8n@2.50.20...n8n@2.50.21) (2026-12-29)**
-> **Features**
-> * **core:** Let pruning remove workflow versions saved over MCP ([#48857](https://github.com/n8n-io/n8n/issues/48857)) ([182104f](https://github.com/n8n-io/n8n/commit/182104f6fbb8e895467273adfc5c2ef99cb2ae77))
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48891?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
-
-### [n8n@2.50.21](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.21)
-<sub>2026-12-29 · today</sub>
-
-> **[2.50.21](https://github.com/n8n-io/n8n/compare/n8n@2.50.20...n8n@2.50.21) (2026-12-29)**
-> **Features**
-> * **core:** Let pruning remove workflow versions saved over MCP ([#48857](https://github.com/n8n-io/n8n/issues/48857)) ([182104f](https://github.com/n8n-io/n8n/commit/182104f6fbb8e895467273adfc5c2ef99cb2ae77))
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48891?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
-
-### [n8n@2.50.20](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.20)
-<sub>2026-12-24 · 5d ago</sub>
-
-> **[2.50.20](https://github.com/n8n-io/n8n/compare/n8n@2.50.19...n8n@2.50.20) (2026-12-24)**
+> **[2.50.22](https://github.com/n8n-io/n8n/compare/n8n@2.50.21...n8n@2.50.22) (2026-12-30)**
 > **Bug Fixes**
-> * **core:** Send Content-MD5 on S3 DeleteObjects requests ([#48492](https://github.com/n8n-io/n8n/issues/48492)) ([e03db37](https://github.com/n8n-io/n8n/commit/e03db3720deebce03ef37aebf4291b87d4a58d26))
-> * **Linear Node:** Mark the API key as required ([#48624](https://github.com/n8n-io/n8n/issues/48624)) ([e81b24f](https://github.com/n8n-io/n8n/commit/e81b24f9aa5c176bd9149d2d20eac4f5c491b367))
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48678?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
+> * **core, editor:** Fix slow workflow lists that filter by trigger node type ([#48914](https://github.com/n8n-io/n8n/issues/48914)) ([4e405b0](https://github.com/n8n-io/n8n/commit/4e405b09e342ecd74e8b094dfb5dc25943437ee0))
+> * **editor:** Keep expressions when typing with an IME ([#48895](https://github.com/n8n-io/n8n/issues/48895)) ([48cc127](https://github.com/n8n-io/n8n/commit/48cc127030e34d928587f4fe9d82b4b8e915bf5a))
+> * **Microsoft SQL Node:** Update tedious to 20.6.0 ([#48588](https://github.com/n8n-io/n8n/issues/48588)) ([9e34c79](https://github.com/n8n-io/n8n/commit/9e34c798915567d228a7aef07ba00632f2611d53))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48988?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
+
+### [n8n@2.50.22](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.22)
+<sub>2026-12-30 · today</sub>
+
+> **[2.50.22](https://github.com/n8n-io/n8n/compare/n8n@2.50.21...n8n@2.50.22) (2026-12-30)**
+> **Bug Fixes**
+> * **core, editor:** Fix slow workflow lists that filter by trigger node type ([#48914](https://github.com/n8n-io/n8n/issues/48914)) ([4e405b0](https://github.com/n8n-io/n8n/commit/4e405b09e342ecd74e8b094dfb5dc25943437ee0))
+> * **editor:** Keep expressions when typing with an IME ([#48895](https://github.com/n8n-io/n8n/issues/48895)) ([48cc127](https://github.com/n8n-io/n8n/commit/48cc127030e34d928587f4fe9d82b4b8e915bf5a))
+> * **Microsoft SQL Node:** Update tedious to 20.6.0 ([#48588](https://github.com/n8n-io/n8n/issues/48588)) ([9e34c79](https://github.com/n8n-io/n8n/commit/9e34c798915567d228a7aef07ba00632f2611d53))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48988?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
+
+### [stable](https://github.com/n8n-io/n8n/releases/tag/stable)
+<sub>2026-12-30 · today</sub>
+
+> **[3.7.7](https://github.com/n8n-io/n8n/compare/n8n@3.7.6...n8n@3.7.7) (2026-12-30)**
+> **Bug Fixes**
+> * **editor:** Keep expressions when typing with an IME ([#48894](https://github.com/n8n-io/n8n/issues/48894)) ([5fc7125](https://github.com/n8n-io/n8n/commit/5fc7125be8a5ca70db2c0ddc057f7f39d8482184))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48987?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
+
+### [n8n@3.7.7](https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.7)
+<sub>2026-12-30 · today</sub>
+
+> **[3.7.7](https://github.com/n8n-io/n8n/compare/n8n@3.7.6...n8n@3.7.7) (2026-12-30)**
+> **Bug Fixes**
+> * **editor:** Keep expressions when typing with an IME ([#48894](https://github.com/n8n-io/n8n/issues/48894)) ([5fc7125](https://github.com/n8n-io/n8n/commit/5fc7125be8a5ca70db2c0ddc057f7f39d8482184))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48987?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [beta](https://github.com/n8n-io/n8n/releases/tag/beta) _(pre-release)_
-<sub>2026-12-24 · 5d ago</sub>
+<sub>2026-12-30 · today</sub>
 
-> **[3.8.2](https://github.com/n8n-io/n8n/compare/n8n@3.8.1...n8n@3.8.2) (2026-12-24)**
+> **[3.8.3](https://github.com/n8n-io/n8n/compare/n8n@3.8.2...n8n@3.8.3) (2026-12-30)**
 > **Bug Fixes**
-> * **core:** Remove SSO project access when the project roles claim is missing ([#48594](https://github.com/n8n-io/n8n/issues/48594)) ([617b8a2](https://github.com/n8n-io/n8n/commit/617b8a265501fe6b7f2dab3be4fad20ca5616d5e))
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48677?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
+> * **ai-builder:** Fix Assistant browser approvals not showing until the page is refreshed ([#48896](https://github.com/n8n-io/n8n/issues/48896)) ([46f9998](https://github.com/n8n-io/n8n/commit/46f9998393bba4094f97d63dd638bfcd1e957852))
+> * **editor:** Keep expressions when typing with an IME ([#48893](https://github.com/n8n-io/n8n/issues/48893)) ([de920d8](https://github.com/n8n-io/n8n/commit/de920d893e5c657b2d37b272a74998b966114b72))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48986?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [fix(API, core, editor): Keep Promote and Apply working when a workflo…](https://github.com/n8n-io/n8n/commit/825f5c6ea0ebaff76cb8adbaece4e5728e0e62f4) | kgrhartlage |
-| 2026-12-29 | [fix: Round exponential-notation numbers with decimal points in smartD…](https://github.com/n8n-io/n8n/commit/219a4e718acd8ced70534ace30b9cf5f0ed1a332) | Hollyhuan |
-| 2026-12-29 | [feat(core): Use the AI Gym by default in agent test chats (no-changel…](https://github.com/n8n-io/n8n/commit/4c36a5d6a282c7a3c790040ac869d07fdaac1e57) | sudoish |
-| 2026-12-29 | [feat: Add n8n-node translations extract and copy translations in the …](https://github.com/n8n-io/n8n/commit/f9d85e1e224014159e2bedc821fd3e22185f3b4f) | uddish |
-| 2026-12-29 | [fix(API): Copy full endpoint URLs in the embedded public API docs (#4…](https://github.com/n8n-io/n8n/commit/f17f4801dc2aad8efda70acf5a3bcc7fe6210f84) | n8n-cat-bot[bot] |
-| 2026-12-29 | [ci: Route Relay and Knowledge reviews to Context (no-changelog) (#48925)](https://github.com/n8n-io/n8n/commit/293eaf45bdb9df05ddf81ddcdf6ecebf0b73ba24) | ShireenMissi |
-| 2026-12-29 | [fix(core): Send one start event per agent test chat across mains (no-…](https://github.com/n8n-io/n8n/commit/945f028896a8f8455927122724b9d8649697aef9) | sudoish |
-| 2026-12-29 | [test(editor): Fix flaky Code node e2e test with the focus panel open …](https://github.com/n8n-io/n8n/commit/2ef711045e81a688c31673c54779eae8c408c9f0) | git-antonyuk |
-| 2026-12-29 | [fix(editor): Localize the hardcoded labels in the source control push…](https://github.com/n8n-io/n8n/commit/f49d3efb424dec43b1ac85c67c035c64861eb412) | Mattenhaim |
-| 2026-12-29 | [fix(core): Clarify sub-workflow input requirements (#48912)](https://github.com/n8n-io/n8n/commit/eef51547699f8c0523367354c69095591234496c) | dariacodes |
+| 2026-12-30 | [test: Add AI Gym to Playwright for Slack Send and Wait tests (#48454)](https://github.com/n8n-io/n8n/commit/84a89be52d714d8b7301c41a934857279a20717a) | shortstacked |
+| 2026-12-30 | [fix(core): Run Assistant agent tests when safe testing is off (#49008)](https://github.com/n8n-io/n8n/commit/0f31a7e1895bd70236a3c01f108be3b292ae8302) | sudoish |
+| 2026-12-30 | [fix(ai-builder): Accept a partial outcome in Assistant browser task r…](https://github.com/n8n-io/n8n/commit/a1abd8bc436d284bbad3e7574f936b7eb50f8f26) | amesinp |
+| 2026-12-30 | [feat(ai-builder): Let the Assistant cancel its background tasks (#48924)](https://github.com/n8n-io/n8n/commit/82d6c853028376f9b55ca4da40ef7766e98c718e) | amesinp |
+| 2026-12-30 | [test: Remove and merge duplicate E2E tests outside the editor (no-cha…](https://github.com/n8n-io/n8n/commit/1645085661e584b5cdaac7aec691e4ee630cd23a) | CharlieKolb |
+| 2026-12-30 | [test(editor): Remove and merge duplicate workflow editor E2E tests (n…](https://github.com/n8n-io/n8n/commit/24831b75d28d6105e28bc17fa3cc16c173956c0c) | CharlieKolb |
+| 2026-12-30 | [test(editor): Add unit tests for behavior that only E2E tests covered…](https://github.com/n8n-io/n8n/commit/0ff79b008e603bffcaafb4637cb4e6291f4953ba) | CharlieKolb |
+| 2026-12-30 | [test: Remove downloads and default request interception from E2E test…](https://github.com/n8n-io/n8n/commit/32558f505ba0a38175cb08677ac93f986ab426fa) | CharlieKolb |
+| 2026-12-30 | [test: Share container stacks between E2E specs (no-changelog) (#48959)](https://github.com/n8n-io/n8n/commit/175d913ed2ce3577052873a93d5e3e0bea3dd444) | CharlieKolb |
+| 2026-12-30 | [build: Run type-aware lint on tsrs-lint (#48921)](https://github.com/n8n-io/n8n/commit/31530ecf80b8b6cf880f612b38e051898c5473e9) | alexgrozav |
 
 [See all commits ↗](https://github.com/n8n-io/n8n/commits)
 

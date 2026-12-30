@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 88.6k |
+| ⭐ **Stars** | 88.9k |
 | 🍴 **Forks** | 7.9k |
-| 🐞 **Open issues + PRs** | [64](https://github.com/mvanhorn/last30days-skill/issues) |
+| 🐞 **Open issues + PRs** | [76](https://github.com/mvanhorn/last30days-skill/issues) |
 | 💻 **Languages** | Python 95% · HTML 2% · Go 2% · Rust 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `reddit` `twitter` `youtube` `instagram` `tiktok` `agent-skills` `artificial-intelligence` `llms` `osint` `python3` `automation` `codex` `claude-code-plugin` `claude-code-skills` `claude-skills` `cursor` `mcp-server` `openclaw` `ai-agent` `dsh-plugin` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | [v5.1.2](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.2) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v5.1.2](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.2)
-<sub>2026-12-21 · 7d ago</sub>
+<sub>2026-12-21 · 8d ago</sub>
 
 > **Fixed**
 > - OpenRouter reasoning now defaults to Gemini 3.1 Flash Lite GA before the preview retires. Explicit model pins and custom gateway defaults stay unchanged.
@@ -57,7 +57,7 @@
 > …
 
 ### [v5.1.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.0)
-<sub>2026-12-19 · 9d ago</sub>
+<sub>2026-12-19 · 10d ago</sub>
 
 > **Added**
 > - Track current GitHub repository momentum in research and discovery with `--search trendshift` or `INCLUDE_SOURCES=trendshift`. No key is required. Default and deep runs include the configured source when a host plan leaves it unnamed, unless explicitly excluded. ([#861](https://github.com/mvanhorn/last30days-skill/issues/861))
@@ -68,7 +68,7 @@
 > …
 
 ### [v5.0.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.0.1)
-<sub>2026-12-18 · 11d ago</sub>
+<sub>2026-12-18 · 12d ago</sub>
 
 > **What's Changed**
 > * fix(person): read a LinkedIn posts miss as zero posts, confirm identity against --company by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1930
@@ -76,7 +76,7 @@
 > **Full Changelog**: https://github.com/mvanhorn/last30days-skill/compare/v5.0.0...v5.0.1
 
 ### [v5.0.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.0.0)
-<sub>2026-12-18 · 11d ago</sub>
+<sub>2026-12-18 · 12d ago</sub>
 
 > **What's Changed**
 > * fix(amazon): serve Amazon from treg first, read product names from URL slugs by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1860
@@ -90,6 +90,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [chore(docs): move translated READMEs into i18n/ to declutter repo roo…](https://github.com/mvanhorn/last30days-skill/commit/9e8da8e096b8c15d1e93406d649b7ca80a78f94c) | mvanhorn |
+| 2026-12-29 | [docs(readme): add @mvanhorn X badge and link footer handles (#2063)](https://github.com/mvanhorn/last30days-skill/commit/075889b8bb5e1c6f042b0b370d9af4cb90f8bde6) | mvanhorn |
 | 2026-12-29 | [feat(x): add --min-likes floor, warn on dropped X operators, and note…](https://github.com/mvanhorn/last30days-skill/commit/6f07341cf39f934bb44383212801395f7d64ab4a) | mvanhorn |
 | 2026-12-21 | [chore(release): bump version to 5.1.2 (#2006)](https://github.com/mvanhorn/last30days-skill/commit/d95277f2d684b4004383158cd71772e82dfd5cdb) | github-actions[bot] |
 | 2026-12-21 | [fix: migrate the OpenRouter reasoning default off Gemini Flash Lite P…](https://github.com/mvanhorn/last30days-skill/commit/54066b8d5828fb541cc3dfcca37b96fce0b6c55d) | Anandb71 |
@@ -98,8 +100,6 @@
 | 2026-12-21 | [chore(deps): bump github.com/mark3labs/mcp-go from 1.7.0 to 1.9.0 in …](https://github.com/mvanhorn/last30days-skill/commit/ce386cbe3497205486bdbc6d9aacc367afd6a6fe) | dependabot[bot] |
 | 2026-12-21 | [fix(rust): keep fractional measurements from merging unrelated story …](https://github.com/mvanhorn/last30days-skill/commit/b55cfb5d8fa1c29ec5584e832ed6c9a4c3b76dfd) | mvanhorn |
 | 2026-12-21 | [fix(core): explain a direct launch instead of showing an empty consol…](https://github.com/mvanhorn/last30days-skill/commit/5662c1421571025d22b8e18b51afb9251165ad07) | guinhoshuto |
-| 2026-12-21 | [fix(trendshift): date live snapshots in UTC so east-of-UTC runs keep …](https://github.com/mvanhorn/last30days-skill/commit/b41b0e0f551b9be12e6f46f53000ae5b84255a5f) | SuperMarioYL |
-| 2026-12-21 | [fix: keep missing Instagram and TikTok counts distinct from zero (#2004)](https://github.com/mvanhorn/last30days-skill/commit/25107895503fe20ef3226d4b9a8d5a52accb0654) | mvanhorn |
 
 [See all commits ↗](https://github.com/mvanhorn/last30days-skill/commits)
 

@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.9k |
-| 🍴 **Forks** | 159 |
-| 🐞 **Open issues + PRs** | [4](https://github.com/swiftbar/SwiftBar/issues) |
-| 💻 **Languages** | Swift 97% · Shell 1% · Just 1% |
+| 🍴 **Forks** | 161 |
+| 🐞 **Open issues + PRs** | [6](https://github.com/swiftbar/SwiftBar/issues) |
+| 💻 **Languages** | Swift 98% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `productivity` `macos` `scripting` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2020-10-25 |
-| 📦 **Latest release** | [v2.1.2-beta-7](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-7) — 2026-12-28 |
+| 📦 **Latest release** | [v2.1.2-beta-8](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-8) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4.6 MB |
+| 💾 **Size** | 4.9 MB |
 | 🌐 **Website** | https://swiftbar.app |
 
 ## 📦 Recent releases
 
+### [v2.1.2-beta-8](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-8) — 2.1.2 BETA 8 _(pre-release)_
+<sub>2026-12-29 · today</sub>
+
+> **SwiftBar 2.1.2 beta 8**
+> This beta fixes many problems found in a full review of the code, in running plugins, menus, `swiftbar://` links, and plugin folders. Some behavior changes, so please read the first section before updating. All changes are in #629.
+> **Behavior changes**
+> - **Cron schedules now use your Mac's time zone.** They were calculated in UTC, so existing schedules can run at a different hour. Some valid dates were also calculated incorrectly.
+> - **Eight-digit hex colors are now `#RRGGBBAA`**, as in CSS. They were read as `#AARRGGBB`.
+> - **`swiftbar://` links ask before they do something risky:**
+> …
+
 ### [v2.1.2-beta-7](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-7) — 2.1.2 BETA 7 _(pre-release)_
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > **SwiftBar 2.1.2 beta 7**
 > This beta fixes menu opening for plugins that refresh on open, and adds Turkish and more complete translations.
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.1.2-beta-6](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-6) — 2.1.2 BETA 6 _(pre-release)_
-<sub>2026-12-28 · yesterday</sub>
+<sub>2026-12-28 · 2d ago</sub>
 
 > **SwiftBar 2.1.2 beta 6**
 > This beta updates the updater framework and fixes crashes, plugin streaming, menu rendering, and Terminal actions.
@@ -79,21 +90,12 @@
 > * The stale-update ⚠️ no longer fires after wake from sleep — sleep time is excluded from staleness checks. [#540](https://github.com/swiftbar/SwiftBar/issues/540) [#551](https://github.com/swiftbar/SwiftBar/issues/551) [#561](https://github.com/swiftbar/SwiftBar/pull/561)
 > …
 
-### [v2.1.2-beta-3](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-3) — 2.1.2 BETA 3 _(pre-release)_
-<sub>2026-08-15 · 4mo ago</sub>
-
-> **SwiftBar 2.1.2 beta 3**
-> This beta adds two macOS 26 menu-rendering fixes since beta 2.
-> **Fixes**
-> * Preserved explicit SF Symbol palette, hierarchical, and multicolor rendering instead of applying template tint over configured colors. [#532](https://github.com/swiftbar/SwiftBar/issues/532) [#537](https://github.com/swiftbar/SwiftBar/pull/537)
-> * Corrected multiline title alignment after inline Base64 images and redrew tracked menu colors without replacing attributed titles. [#533](https://github.com/swiftbar/SwiftBar/issues/533) [#538](https://github.com/swiftbar/SwiftBar/pull/538)
-> Please test SF Symbols with `sfconfig`, multiline menu rows with Base64 images, and hover colors on macOS 26 before the stable release.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-29 | [chore(release): prepare 2.1.2 beta 8 build 630 (#630)](https://github.com/swiftbar/SwiftBar/commit/cf1bb5a90934893e64634d4b3f7ee8b662c33c14) | melonamin |
+| 2026-12-29 | [fix: plugin execution, menu, link and folder loading fixes from a ful…](https://github.com/swiftbar/SwiftBar/commit/82fe3b0a4e673c061086de98b48d3179d2e9f34f) | melonamin |
 | 2026-12-28 | [chore(release): prepare 2.1.2 beta 7 build 629 (#625)](https://github.com/swiftbar/SwiftBar/commit/98739881e5aba652cf1f7b40b94d8f0d605a21ca) | melonamin |
 | 2026-12-28 | [fix(menu): don't show a stale menu when a plugin hides itself on open…](https://github.com/swiftbar/SwiftBar/commit/b7876ab277820a3ed4ecc82fe9b6a55a3817abed) | melonamin |
 | 2026-12-28 | [fix(menu): adapt fold headers to native menu row height (#609)](https://github.com/swiftbar/SwiftBar/commit/6bfce6c91d015049879ccb28519931bc0757af1c) | mooons |
@@ -102,8 +104,6 @@
 | 2026-12-28 | [feat(plugin): create menu bar items in name order (#610)](https://github.com/swiftbar/SwiftBar/commit/a4ad9ee5f590cb8daac49e63912cfb5dab5dcb7a) | arifd |
 | 2026-12-28 | [fix(webview): don't flash white when a web popover opens (#614)](https://github.com/swiftbar/SwiftBar/commit/6ce3a2300ec8840ca3eaf15940ac15f3338d1e57) | denis-osochenko |
 | 2026-12-28 | [feat(l10n): add Turkish localization (#617)](https://github.com/swiftbar/SwiftBar/commit/232508c3685c9ba49e599121de825e45edf374f8) | tarikkemalyanik |
-| 2026-12-28 | [fix(release): save smoke captures to a visible filename (#620)](https://github.com/swiftbar/SwiftBar/commit/98f4c21ab06a037f8fac8bda422db4f71446ee2d) | melonamin |
-| 2026-12-28 | [chore(release): prepare 2.1.2 beta 6 build 628 (#619)](https://github.com/swiftbar/SwiftBar/commit/02be5889031ba1feee33022fe0d8424aa8465b9f) | melonamin |
 
 [See all commits ↗](https://github.com/swiftbar/SwiftBar/commits)
 

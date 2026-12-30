@@ -26,7 +26,7 @@
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2016-06-17 |
 | 📦 **Latest release** | [1.60.0](https://github.com/casey/just/releases/tag/1.60.0) — 2026-12-20 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.60.0](https://github.com/casey/just/releases/tag/1.60.0)
-<sub>2026-12-20 · 9d ago</sub>
+<sub>2026-12-20 · 10d ago</sub>
 
 > **Changed**
 > - Replace `dotenvy` with a recursive descent parser ([#3807](https://github.com/casey/just/pull/3807) by [casey](https://github.com/casey))
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [Rename `Justfile` to `Module` (#3837)](https://github.com/casey/just/commit/54984023f64b1f35dceb82955ac245233f557ac0) | casey |
 | 2026-12-29 | [Hide dotenv error context by default (#3836)](https://github.com/casey/just/commit/192be38435e45c0502bc860ee696038da77e176c) | casey |
 | 2026-12-29 | [Apply unexports to parent exports and not parameters (#3835)](https://github.com/casey/just/commit/512890b08d1c5e7ee2fa1ca0ba5b0416c3a89c5b) | casey |
 | 2026-12-29 | [Hide exports from the current scope from functions in assignments (#3…](https://github.com/casey/just/commit/c12174b48a8ab6899e6ecfdb1f5dd3ccda51f6c1) | casey |
@@ -103,7 +104,6 @@
 | 2026-12-25 | [Don't take completion prefix from arguments after current (#3826)](https://github.com/casey/just/commit/d3ddfb5f461a56d4ff12682e00365f039e536ca8) | casey |
 | 2026-12-25 | [Handle completions with a search dir prefix correctly (#3825)](https://github.com/casey/just/commit/50874795302673d3b7faa28eae6386984e4cd031) | casey |
 | 2026-12-24 | [Fix single-quoted string escape example (#3824)](https://github.com/casey/just/commit/13b12753ba88e0b978f66139e8468e7d8a43672b) | casey |
-| 2026-12-24 | [Remove Chinese readme translation (#3823)](https://github.com/casey/just/commit/64490128bf3421a165004dafa61921759b19e098) | casey |
 
 [See all commits ↗](https://github.com/casey/just/commits)
 

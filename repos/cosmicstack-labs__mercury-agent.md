@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.4k |
-| 🍴 **Forks** | 458 |
-| 🐞 **Open issues + PRs** | [42](https://github.com/cosmicstack-labs/mercury-agent/issues) |
-| 💻 **Languages** | TypeScript 68% · Kotlin 11% · Swift 10% · Rust 4% · MDX 4% |
+| 🍴 **Forks** | 460 |
+| 🐞 **Open issues + PRs** | [43](https://github.com/cosmicstack-labs/mercury-agent/issues) |
+| 💻 **Languages** | TypeScript 69% · Kotlin 10% · Swift 10% · Rust 4% · MDX 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-assistant` `llm` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-04-20 |
-| 📦 **Latest release** | [v1.5.7](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.7) — 2026-12-24 |
+| 📦 **Latest release** | [v1.5.8](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.8) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 109.6 MB |
+| 💾 **Size** | 112.8 MB |
 | 🌐 **Website** | https://mercuryagent.sh/ |
 
 ## 📦 Recent releases
 
+### [v1.5.8](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.8) — Mercury v1.5.8
+<sub>2026-12-30 · today</sub>
+
+> **☿ Mercury Agent v1.5.8**
+> Run one task headless for scripts and benchmarks, use agents hosted on Mercury Cloud, open Mercury in a browser, and connect Mercury Desktop with a pairing code.
+> **Headless runs**
+> - **`mercury run "<task>"`** runs one task with the full agent and exits: answer on stdout, `--json` for scripts, exit codes for CI. `--permissions allow-all` (the default), `auto` or `ask-me`, for that run only. Reading your keys file and the hidden-instruction guard are still refused when nobody can answer.
+> - **`MAX_OUTPUT_TOKENS` and `CONTEXT_WINDOW`** for every provider, and **`MERCURY_NO_UPDATE_CHECK=1`**. See [Headless runs and benchmarks](https://mercuryagent.sh/docs/reference/headless-run).
+> **Mercury Cloud**
+> …
+
 ### [v1.5.7](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.7) — Mercury v1.5.7
-<sub>2026-12-24 · 5d ago</sub>
+<sub>2026-12-24 · 6d ago</sub>
 
 > **☿ Mercury Agent v1.5.7**
 > Undo any task in one step, Auto mode that stops interrupting, memory that recalls by meaning, and Windows that works like macOS.
@@ -77,31 +88,20 @@
 > **Fewer prompts**
 > …
 
-### [v1.5.3](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.3) — Mercury v1.5.3
-<sub>2026-11-17 · 1mo ago</sub>
-
-> **☿ Mercury Agent v1.5.3**
-> Ready for Mercury on your phone, Google Workspace in one command, and bots that can't be steered by what they read.
-> **Mercury on your phone**
-> The native iPhone and Android apps connect to this release. They aren't in the app stores yet.
-> - **Real-time voice calls.** The phone gets a short-lived token from your Mercury and runs Mercury's own voice engine, so a call answers in about two seconds. Your API keys never leave your computer.
-> - **Calls hear you, not the room.** Background talk and noise don't count as you speaking.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Merge pull request #401 from cosmicstack-labs/fix/release-bar](https://github.com/cosmicstack-labs/mercury-agent/commit/6f6d1dbb819248b6e661287421bf1aa6ae4cb487) | hotheadhacker |
-| 2026-12-29 | [site: the top bar is for the latest release; the arena stays in the h…](https://github.com/cosmicstack-labs/mercury-agent/commit/1a313e3f1fe5d9079d442ef1b53a4db33c87d8f6) | hotheadhacker |
-| 2026-12-29 | [Merge pull request #400 from cosmicstack-labs/feat/arena-vote](https://github.com/cosmicstack-labs/mercury-agent/commit/cadaea34b22f2628f20f0a20f64cef725ac8a286) | hotheadhacker |
-| 2026-12-29 | [fix: 'OpenAI Compatible' in mercury doctor; fallback docs match the c…](https://github.com/cosmicstack-labs/mercury-agent/commit/f672ca93aa87a9571e0a9642b8ac219ebfb63e00) | hotheadhacker |
-| 2026-12-29 | [site: temporary Harness Arena campaign (README, announcement bar, hom…](https://github.com/cosmicstack-labs/mercury-agent/commit/200bf9af4549b9dc85a3b00644a5d96674f10bde) | hotheadhacker |
-| 2026-12-29 | [blog: MCP servers, Ollama, supported models, Mercury Weekly #6; 1.5.7…](https://github.com/cosmicstack-labs/mercury-agent/commit/88ffd585c0cc69390d320a7ec64832dfa3f98dd5) | tashiriskhan |
-| 2026-12-29 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/863e7238c7b972fd3c5441faf4fc1c2c0951966b) | mercuryagent |
-| 2026-12-28 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/80e0a677bb2dacb77ef6db41ecb7554a2c0dc10e) | mercuryagent |
-| 2026-12-28 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/f063e39d634f93123dd7b862fd417043df93c84f) | mercuryagent |
-| 2026-12-27 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/63d4b6bc8f9d479717e3b668844dcc5e6098d268) | mercuryagent |
+| 2026-12-30 | [feat(run): --trajectory writes the run as an ATIF trajectory (#412)](https://github.com/cosmicstack-labs/mercury-agent/commit/44a16a897abc5eb90cccad86d61710779e9d5593) | hotheadhacker |
+| 2026-12-30 | [release: v1.5.8 on mercuryagent.sh (downloads, updates, docs)](https://github.com/cosmicstack-labs/mercury-agent/commit/200be8ebb4d58ed58b3b410f6cb4d54d258a2ec3) | mercuryagent |
+| 2026-12-30 | [Mercury 1.5.8: headless runs for scripts and benchmarks, hosted agent…](https://github.com/cosmicstack-labs/mercury-agent/commit/d39f9ea0d720ebebe505216fb4a9bb421933b782) | hotheadhacker |
+| 2026-12-30 | [fix(deps): security updates for bundled packages (hono, undici, ws, a…](https://github.com/cosmicstack-labs/mercury-agent/commit/937eb0b71b68ddc700857fe1497d0887a107b26b) | hotheadhacker |
+| 2026-12-30 | [Merge pull request #408 from cosmicstack-labs/feat/cloud-merge](https://github.com/cosmicstack-labs/mercury-agent/commit/5eee09074123da5defa91dbf24348a415911d1e0) | hotheadhacker |
+| 2026-12-30 | [fix(desktop): connect with a pairing code or a device token (#407)](https://github.com/cosmicstack-labs/mercury-agent/commit/96e0ffff52780b6c1a5548d36385f3ed2e6a5801) | hotheadhacker |
+| 2026-12-30 | [Merge main (mercury run, bots API checks) into feat/cloud-merge](https://github.com/cosmicstack-labs/mercury-agent/commit/1a180d0ab9ba1f221c926e3791077a2b9ad23323) | hotheadhacker |
+| 2026-12-30 | [mercury run: one task headless, for scripts and benchmarks (ADR-056) …](https://github.com/cosmicstack-labs/mercury-agent/commit/c98185bb1cf2f3f06219e2c17035c7e36ea772de) | hotheadhacker |
+| 2026-12-30 | [MA-77: remove any from the bots web API and check request bodies (#399)](https://github.com/cosmicstack-labs/mercury-agent/commit/01985fb784c181b0b472aa27f7da35138b736b08) | asyfdzakycosmic |
+| 2026-12-30 | [chore(lint): drop an unused import; the Cloud pairing wizard's three …](https://github.com/cosmicstack-labs/mercury-agent/commit/d997e7094217435f619d22e665784c40b4aff148) | hotheadhacker |
 
 [See all commits ↗](https://github.com/cosmicstack-labs/mercury-agent/commits)
 

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 14.9k |
 | 🍴 **Forks** | 1.3k |
-| 🐞 **Open issues + PRs** | [207](https://github.com/openai/codex-security/issues) |
-| 💻 **Languages** | TypeScript 95% · JavaScript 4% |
+| 🐞 **Open issues + PRs** | [202](https://github.com/openai/codex-security/issues) |
+| 💻 **Languages** | TypeScript 95% · JavaScript 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-security` `application-security` `cli` `code-scanning` `codex` `codex-security` `cybersecurity` `devsecops` `nodejs` `npm` `openai` `sdk` `security` `typescript` `vulnerability-scanning` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-07-13 |
 | 📦 **Latest release** | [action-v0.17.0](https://github.com/openai/codex-security/releases/tag/action-v0.17.0) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 120.0 MB |
+| 💾 **Size** | 122.8 MB |
 | 🌐 **Website** | https://developers.openai.com/codex/security |
 
 ## 📦 Recent releases
 
 ### [action-v0.17.0](https://github.com/openai/codex-security/releases/tag/action-v0.17.0) — Codex Security GitHub Action 0.17.0
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > GitHub Action for [Codex Security 0.17.0](https://github.com/openai/codex-security/releases/tag/npm-v0.17.0).
 > Installs `@openai/codex-security@0.17.0`.
@@ -45,7 +45,7 @@
 > ```
 
 ### [npm-v0.17.0](https://github.com/openai/codex-security/releases/tag/npm-v0.17.0) — Codex Security 0.17.0
-<sub>2026-12-23 · 5d ago</sub>
+<sub>2026-12-23 · 6d ago</sub>
 
 > **Highlights**
 > `cs patch --mode multi-pass` now applies the best reviewed patch even if every candidate scores below 7/10. The CLI shows the score and the judge’s full feedback in the terminal and in draft pull or merge requests. The [multi-pass skill](https://github.com/openai/codex-security/blob/npm-v0.17.0/docs/multi-pass.md#propose-a-patch-in-the-plugin) returns the reviewed diff and leaves your checkout unchanged.
@@ -56,7 +56,7 @@
 > …
 
 ### [action-v0.16.0](https://github.com/openai/codex-security/releases/tag/action-v0.16.0) — Codex Security GitHub Action 0.16.0
-<sub>2026-12-22 · 6d ago</sub>
+<sub>2026-12-22 · 7d ago</sub>
 
 > GitHub Action for [Codex Security 0.16.0](https://github.com/openai/codex-security/releases/tag/npm-v0.16.0).
 > Installs `@openai/codex-security@0.16.0`.
@@ -65,7 +65,7 @@
 > ```
 
 ### [npm-v0.16.0](https://github.com/openai/codex-security/releases/tag/npm-v0.16.0) — Codex Security 0.16.0
-<sub>2026-12-22 · 6d ago</sub>
+<sub>2026-12-22 · 7d ago</sub>
 
 > **Highlights**
 > `cs optimize-container` is now a regular CLI command. It can compare services deployed together, test batch jobs and estimate storage across hosts.
@@ -76,7 +76,7 @@
 > …
 
 ### [action-v0.15.1](https://github.com/openai/codex-security/releases/tag/action-v0.15.1) — Codex Security GitHub Action 0.15.1
-<sub>2026-12-21 · 7d ago</sub>
+<sub>2026-12-21 · 8d ago</sub>
 
 > GitHub Action for [Codex Security 0.15.1](https://github.com/openai/codex-security/releases/tag/npm-v0.15.1).
 > Installs `@openai/codex-security@0.15.1`.
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [fix(inventory): read relative cnpm tarballs in pnpm lockfiles (#4432)](https://github.com/openai/codex-security/commit/4d94a682fa8ca001a28f2b342e2a9834b2ab9ecf) | 001AM |
-| 2026-12-28 | [fix(validation): evaluate advisory ranges for Pub packages (#4461)](https://github.com/openai/codex-security/commit/3168e49e6c2c6055e384e124a68ad726e6dfc69b) | Jaivansh-777 |
-| 2026-12-28 | [fix(inventory): read npm releases from npmmirror CDN tarballs (#4429)](https://github.com/openai/codex-security/commit/431d1335236571aa4410a751f927550278823571) | 001AM |
-| 2026-12-28 | [fix(inventory): resolve unambiguous Maven project coordinates (#4428)](https://github.com/openai/codex-security/commit/bb13e5b6127382b8b07b6c4f57a8cc8178a93cdc) | 001AM |
-| 2026-12-28 | [fix(inventory): keep go.mod pins beside workspace modules (#4430)](https://github.com/openai/codex-security/commit/ccf10af338b2a299458f01aaed066cefbe3a553a) | 001AM |
-| 2026-12-28 | [fix(dependency-trace): find packages in Dockerfile.prod and similar f…](https://github.com/openai/codex-security/commit/d583fe3e0bcc20b3a33758226204ffeb9ca30c8d) | ChinmayShringi |
-| 2026-12-27 | [fix(patch): support shallow clones in multi-pass role checkouts (#4402)](https://github.com/openai/codex-security/commit/e46fc53091fabec9a7e0486e20a125e686908f0e) | biru-codeastromer |
-| 2026-12-27 | [fix(validation): accept BOM-prefixed findings and output schema files…](https://github.com/openai/codex-security/commit/8061c1b634464ec5d5731471835db576f1eec5d1) | ioleksiuk |
-| 2026-12-27 | [fix(imports): accept Snyk's previous link on the first page (#4396)](https://github.com/openai/codex-security/commit/9558a079de032547d910442f57616c4b81da995b) | biru-codeastromer |
-| 2026-12-27 | [fix(workbench): keep missing scan lookups from creating a database (#…](https://github.com/openai/codex-security/commit/65aa05626003f8ec86037bd8e90bb826fe3f13f4) | ioleksiuk |
+| 2026-12-30 | [fix(linear): exclude duplicate issues from project imports by default…](https://github.com/openai/codex-security/commit/87b3e6040cf353c13d3151c6cfc457c6962f2384) | biru-codeastromer |
+| 2026-12-30 | [fix(cli): complete commands after global options with separate values…](https://github.com/openai/codex-security/commit/bacf4eb18f2074f7235f4a9b9a474de18e4e84ed) | Hughhhhcoder |
+| 2026-12-30 | [fix(validation): distinguish RubyGems platforms from prerelease label…](https://github.com/openai/codex-security/commit/3dd33172ae9023604f6e30ea9e317b1bedf57e8e) | thylinao1 |
+| 2026-12-30 | [fix(imports): reject impossible Endor dates before UTC conversion (#4…](https://github.com/openai/codex-security/commit/9b0ef2738b82b8d7fc13a3394d5f722e7c22bd52) | dipeshbabu |
+| 2026-12-30 | [fix(publish): accept ChatGPT logins with a saved API key for Cloud (#…](https://github.com/openai/codex-security/commit/8a04cb9c8c03fb503728793d1f1581cda31b0ec1) | biru-codeastromer |
+| 2026-12-30 | [fix(cli): align patch inventory and risk assessment for supplied issu…](https://github.com/openai/codex-security/commit/0ca99588b3f5fa8ca988e5eeda1bb5570a9a6e4d) | biru-codeastromer |
+| 2026-12-30 | [fix(publish): prevent truncated Linear publication JSON on Node 22 (#…](https://github.com/openai/codex-security/commit/851ff61331872a627406f46ead1d94dab12a52ec) | biru-codeastromer |
+| 2026-12-30 | [fix(validation): copy reports when hard links are unsupported (#4497)](https://github.com/openai/codex-security/commit/92fe0e4b7640a562d7bab25cd6ff4bce0563e27f) | biru-codeastromer |
+| 2026-12-30 | [fix(reports): show distinct reproduction and reachability summaries i…](https://github.com/openai/codex-security/commit/ef70808be86ce581dbb80f441d6678f089dcac0f) | biru-codeastromer |
+| 2026-12-30 | [fix(workbench): complete draft scans when findings share a writeup (#…](https://github.com/openai/codex-security/commit/b3051a54bf72007bb4caf8090a785b6ca1e3c938) | biru-codeastromer |
 
 [See all commits ↗](https://github.com/openai/codex-security/commits)
 

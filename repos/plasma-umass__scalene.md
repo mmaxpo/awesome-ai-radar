@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.6k |
-| 🍴 **Forks** | 464 |
-| 🐞 **Open issues + PRs** | [158](https://github.com/plasma-umass/scalene/issues) |
+| 🍴 **Forks** | 465 |
+| 🐞 **Open issues + PRs** | [148](https://github.com/plasma-umass/scalene/issues) |
 | 💻 **Languages** | Python 62% · JavaScript 15% · C++ 9% · TypeScript 7% · Lean 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `profiling` `performance-analysis` `cpu-profiling` `profiler` `python-profilers` `gpu-programming` `scalene` `profiles-memory` `performance-cpu` `cpu` `memory-allocation` `gpu` `memory-consumption` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2019-12-17 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/plasma-umass/scalene/releases/tag/v2.4.0) — 2026-10-23 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 19.8 MB |
+| 💾 **Size** | 20.5 MB |
 
 ## 📦 Recent releases
 
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Fix CI: numpy 2.6 breaks TensorFlow; don't lose CPU timer signals (#1…](https://github.com/plasma-umass/scalene/commit/1954b2ab05e7e263ad7c23b254a17df03e7bdfa9) | emeryberger |
-| 2026-12-25 | [Die from SIGTERM instead of exiting with status 143 (#1191)](https://github.com/plasma-umass/scalene/commit/941f4cc0e1e67211852da15a4ab5c69e2c0488b7) | emeryberger |
-| 2026-12-25 | [Accept what the original functions accept in eval, compile, join and …](https://github.com/plasma-umass/scalene/commit/de5280f16aab188c0315be75d69562954978e581) | Bembaby |
-| 2026-12-24 | [Exit with the profiled program's status for sys.exit() and messages (…](https://github.com/plasma-umass/scalene/commit/be6f15ccf93c1f01bf75e8cc63704b1de37884a1) | Bembaby |
-| 2026-12-23 | [Give async functions, async for loops and async with blocks their reg…](https://github.com/plasma-umass/scalene/commit/a2c90884c962f02a5af78990a0a175b3d4c57872) | emeryberger |
-| 2026-12-23 | [Merge child processes' memory averages, growth, peak Python share, ta…](https://github.com/plasma-umass/scalene/commit/d2280d63b2f86c98eebec2ed7a1ca6af77035f86) | emeryberger |
-| 2026-12-22 | [Don't stop torch's profiler inside a trace callback; probe macOS arch…](https://github.com/plasma-umass/scalene/commit/180efa64158817299ea9a54b374ca7630fcf703f) | emeryberger |
-| 2026-12-21 | [Start library profilers only for programs that use them; cut torch pr…](https://github.com/plasma-umass/scalene/commit/40d00e9ab171ba05a3c0a5b02fe5e452a96a4630) | emeryberger |
-| 2026-12-20 | [Keep GPU sample weights local to each function summary (#1172)](https://github.com/plasma-umass/scalene/commit/406d1ba8d7f1bad0c7f5249c2210e23876059462) | Chorispora |
-| 2026-12-19 | [Merge per-line CPU and core utilization across workers (#1176)](https://github.com/plasma-umass/scalene/commit/cf674b0490533c3389247d8399dad36f7f397b80) | Bembaby |
+| 2026-12-30 | [Fail, don't skip, when Scalene hangs in test_tracer.py (fixes #1030) …](https://github.com/plasma-umass/scalene/commit/d97fe4b8ffdb3fd1f24e591eaa353e672483fa92) | emeryberger |
+| 2026-12-30 | [Keep every sample with equal probability in the reservoir (#1200)](https://github.com/plasma-umass/scalene/commit/712e1286dc992191bdba5e84b4b63e139b7422af) | tokenlesss |
+| 2026-12-30 | [Keep peaks and quiet phases in memory timelines (#1201)](https://github.com/plasma-umass/scalene/commit/a58e142453bb2d436a35f5c1f85e0faa1ddac0ff) | emeryberger |
+| 2026-12-29 | [Pass --cpu-sampling-rate on to child processes (#1199)](https://github.com/plasma-umass/scalene/commit/4c7ed7b4153d3bfce04f4f2530e4cc0d05fd0d57) | PettingFishV |
+| 2026-12-29 | [Re-arm the timer when a program's handler raises; accept on/off in co…](https://github.com/plasma-umass/scalene/commit/902146869857e5a15101df59989b18a43baccb85) | emeryberger |
+| 2026-12-29 | [Don't join a signal queue twice when SIGTERM interrupts stop() (#1196)](https://github.com/plasma-umass/scalene/commit/6927a39fb7dfd2d18190f34bdeddb427c6c33120) | SpiliosDimakopoulos |
+| 2026-12-29 | [Don't turn the profiled program's annotations into strings (#1195)](https://github.com/plasma-umass/scalene/commit/5dfcb7ffe5457d306fe447e9c0cd6e22d2327cc9) | maralski |
+| 2026-12-29 | [Fire a program's one-shot setitimer() timer only once (#1194)](https://github.com/plasma-umass/scalene/commit/910e1bdf270087f7a32c9922c49201fa750420ee) | maralski |
+| 2026-12-29 | [Let typed options win over --config even at their default value (#1193)](https://github.com/plasma-umass/scalene/commit/0b7663aaaa8a496166fea92d00a6463d623768f8) | PettingFishV |
+| 2026-12-29 | [Document profiling a module with -m (#1192)](https://github.com/plasma-umass/scalene/commit/fc2480a7cca2a64da595e888bbab82d6ea9b946f) | prassu017 |
 
 [See all commits ↗](https://github.com/plasma-umass/scalene/commits)
 

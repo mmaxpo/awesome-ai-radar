@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 26.5k |
+| ⭐ **Stars** | 26.6k |
 | 🍴 **Forks** | 2.6k |
-| 🐞 **Open issues + PRs** | [652](https://github.com/jundot/omlx/issues) |
+| 🐞 **Open issues + PRs** | [651](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 83% · Swift 7% · HTML 4% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.10.dev1](https://github.com/jundot/omlx/releases/tag/v0.8.10.dev1) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 113.1 MB |
+| 💾 **Size** | 114.6 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.10.dev1](https://github.com/jundot/omlx/releases/tag/v0.8.10.dev1) — 0.8.10.dev1
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-27 · 2d ago</sub>
 
 > **oMLX 0.8.10.dev1**
 > > This is a development release. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose). If you need a stable release, please use [oMLX 0.8.9](https://github.com/jundot/omlx/releases/tag/v0.8.9).
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.9](https://github.com/jundot/omlx/releases/tag/v0.8.9) — 0.8.9
-<sub>2026-12-23 · 6d ago</sub>
+<sub>2026-12-23 · 7d ago</sub>
 
 > **oMLX 0.8.9**
 > oMLX 0.8.9 brings Prefill Accelerator V2, which makes prefill 1.9x faster with the same 10 GB GPU. Muse Glimmer and Qwen4 decode faster, most of all with several requests at once, and long sessions need less memory.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.8](https://github.com/jundot/omlx/releases/tag/v0.8.8) — 0.8.8
-<sub>2026-12-21 · 7d ago</sub>
+<sub>2026-12-21 · 8d ago</sub>
 
 > **oMLX 0.8.8**
 > oMLX 0.8.8 is a short follow-up to 0.8.7. It makes Mistral 5 NemoChonk and Muse Glimmer faster and more stable, cuts NemoChonk Flash memory by 30 GB, and lets one loaded model switch LoRA adapters per request.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7) — 0.8.7
-<sub>2026-12-18 · 10d ago</sub>
+<sub>2026-12-18 · 11d ago</sub>
 
 > > **Hotfix release:** Fixes NemoChonk using too much memory on long prompts in hot cache only mode (#6605), and maps its `reasoning_effort` to the levels the model knows (#6607). The rest of the notes are the same as 0.8.6.
 > **oMLX 0.8.7**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.6](https://github.com/jundot/omlx/releases/tag/v0.8.6) — 0.8.6
-<sub>2026-12-18 · 11d ago</sub>
+<sub>2026-12-18 · 12d ago</sub>
 
 > > **A hotfix, [oMLX 0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7), is out.** It fixes NemoChonk using too much memory on long prompts in hot cache only mode (#6605). The download links below get 0.8.7.
 > **oMLX 0.8.6**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [perf(qwen4): split long QSA block selections across threadgroups (#7157)](https://github.com/jundot/omlx/commit/c8a0164ccbeeb0e097db1902b65af381dbd2f188) | dennis777 |
-| 2026-12-29 | [perf(mistral_large5): speed up MTP decode with 3-bit NemoChonk expert…](https://github.com/jundot/omlx/commit/0ba2e6191c518b20cab4e219199a128f77b4125e) | jundot |
-| 2026-12-29 | [perf(mtp): queue the next Qwen4 draft before reading the verify resul…](https://github.com/jundot/omlx/commit/2640c6de111f8071c72719dc9c8757a3eb0329b0) | dennis777 |
-| 2026-12-29 | [fix(ane): give each async slot its own completion event](https://github.com/jundot/omlx/commit/2c9f94a158d68f6cff7869f50d6608ae1c8ccf1d) | jundot |
-| 2026-12-29 | [fix(scheduler): keep full prefill chunks after a short prompt (#7147)…](https://github.com/jundot/omlx/commit/de76ad1404f4faddda5e0607813a6a329f335232) | jundot |
-| 2026-12-29 | [fix(moe-offload): keep Qwen4 decode from failing when offloaded exper…](https://github.com/jundot/omlx/commit/4b3d24d7f130791769045ef279b81949392be73d) | jundot |
-| 2026-12-29 | [feat(oqh): support muse_glimmer trellis v2 checkpoints (#6999)](https://github.com/jundot/omlx/commit/8a0fadacb07343d621bda5a4f641b909ef1f34db) | bleugreen |
-| 2026-12-29 | [fix(muse_glimmer): wrap grammar-constrained output in channel structu…](https://github.com/jundot/omlx/commit/fd9f2c7b7607daf26037b3c8d1691c5ee979ede5) | sepahead |
-| 2026-12-29 | [perf(scheduler): finish cold prefills in due order (#7017)](https://github.com/jundot/omlx/commit/b542df40c6caf8c43581288b976d19a2d363f89c) | nick-delirium |
-| 2026-12-29 | [fix(memory): avoid counting compressed graphics twice in prefill (#7153)](https://github.com/jundot/omlx/commit/adaf00ab447ea5336c845c4387de8c4ff7ae6986) | avifenesh |
+| 2026-12-30 | [fix(thinking): keep think tags inside tool-call arguments (#7064)](https://github.com/jundot/omlx/commit/99c5373074777d44068b765605f3611971a880bf) | nonpapfif |
+| 2026-12-30 | [perf(mistral_large5): use the wide prefill step for offloaded NemoCho…](https://github.com/jundot/omlx/commit/aadf06ddda0a0541f6b01c62ece13fa135222c17) | jundot |
+| 2026-12-30 | [fix(grammar): let thinking models reason before JSON output (#7231)](https://github.com/jundot/omlx/commit/f6916fb048f5bf881faa25a3cd96c77bacb6c322) | nonpapfif |
+| 2026-12-30 | [feat(decision): support Perplexity Decider v1.3 (#7234)](https://github.com/jundot/omlx/commit/4d2cf8928fbe2d140780357279153a64357a3a83) | dialogbox |
+| 2026-12-30 | [fix(muse_glimmer): stop mlx-lm's parser from turning quoted calls int…](https://github.com/jundot/omlx/commit/b42e59bb3db461912292df65620325f556c33c77) | jundot |
+| 2026-12-30 | [perf(mtp): copy context drafts from JSON-escaped, line-numbered tool …](https://github.com/jundot/omlx/commit/bdefd3787cf2010a0bad722524100ae3b1b763cd) | zviratko |
+| 2026-12-30 | [fix(scheduler): re-raise Metal command buffer errors when storing a f…](https://github.com/jundot/omlx/commit/4d8f387125bdbf89e0f12b8c9022e464aafb1b27) | jundot |
+| 2026-12-30 | [feat(lora): allow DFlash with a LoRA adapter (#6973)](https://github.com/jundot/omlx/commit/57a2ab15746069d71311223dcd8c798c8c6a2694) | yoyo930021 |
+| 2026-12-30 | [fix(moe-offload): prevent Metal timeouts when loading resident expert…](https://github.com/jundot/omlx/commit/055b539d5db1d162006b9e8136ef2d1aa5c4816b) | iggerask |
+| 2026-12-30 | [feat(dory2): support Nemotron-Labs Dory2.0 4B (#7232)](https://github.com/jundot/omlx/commit/1def10786843196dc565338414154a8e4d548cc5) | wrknme |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

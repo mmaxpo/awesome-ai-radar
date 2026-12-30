@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.7k |
+| ⭐ **Stars** | 82.8k |
 | 🍴 **Forks** | 6.6k |
-| 🐞 **Open issues + PRs** | [451](https://github.com/headroomlabs-ai/headroom/issues) |
-| 💻 **Languages** | Python 81% · Rust 13% · JavaScript 3% · TypeScript 3% |
+| 🐞 **Open issues + PRs** | [363](https://github.com/headroomlabs-ai/headroom/issues) |
+| 💻 **Languages** | Python 81% · Rust 12% · JavaScript 3% · TypeScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-01-07 |
 | 📦 **Latest release** | [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 117.4 MB |
+| 💾 **Size** | 121.7 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — Release v0.46.0
-<sub>2026-12-09 · 19d ago</sub>
+<sub>2026-12-09 · 20d ago</sub>
 
 > **[0.46.0](https://github.com/headroomlabs-ai/headroom/compare/v0.45.0...v0.46.0) (2026-12-09)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [deps: clear the pip-audit and npm audit failures on main (#5415)](https://github.com/headroomlabs-ai/headroom/commit/3249bb0de80f23eec91e6c68a50ac537c7b05844) | chopratejas |
-| 2026-12-26 | [ci(security): label the weekly CodeQL triage issue with a priority (#…](https://github.com/headroomlabs-ai/headroom/commit/0192e36b8a5ae6d58cd92537f2088ae8076e2483) | chopratejas |
-| 2026-12-24 | [feat(docker): add a compose file that serves a shared proxy over HTTP…](https://github.com/headroomlabs-ai/headroom/commit/43cfe556b3717d78876c742ef6a031c52b29ff55) | chopratejas |
-| 2026-12-22 | [fix(security): require litellm 1.114.2 for the December 2026 proxy ad…](https://github.com/headroomlabs-ai/headroom/commit/28b03933cebde35596cd806410e61ea5d577f54a) | KennethWKZ |
-| 2026-12-22 | [feat: retrieve original tool output over authenticated HTTP through g…](https://github.com/headroomlabs-ai/headroom/commit/15ab0a98285e79a741b5c7aa69507f0608fb173f) | chopratejas |
-| 2026-12-21 | [perf(gateway): reduce repeated token counting and response serializat…](https://github.com/headroomlabs-ai/headroom/commit/3a9f05c40b597b9e1769a499b3edd3f863aa6041) | chopratejas |
-| 2026-12-20 | [perf(proxy): reduce hook accounting, LiteLLM blocking and remote comp…](https://github.com/headroomlabs-ai/headroom/commit/33b1fbfd908631b030f1267ac5aa5b04977f6bd5) | chopratejas |
-| 2026-12-20 | [fix(router): route line-numbered code views away from Kompress (#5263)](https://github.com/headroomlabs-ai/headroom/commit/774a2bd5cae020cc34d6d3e26d3b3fe05a869611) | chopratejas |
-| 2026-12-20 | [fix(transforms): support psql pipe tables and lossless constant-colum…](https://github.com/headroomlabs-ai/headroom/commit/4372d712809c757b0f92d1352decf2d81bca5721) | chopratejas |
-| 2026-12-20 | [feat(lite): deterministic rule-based compression for tool output when…](https://github.com/headroomlabs-ai/headroom/commit/9cc1fe63bca863fcb161fc87d10f7fc5e677ec72) | chopratejas |
+| 2026-12-30 | [fix(security): load proxy extensions and compressors only when opted …](https://github.com/headroomlabs-ai/headroom/commit/1d6130143ffcdfee7f2ef28684eef99ee465949f) | chopratejas |
+| 2026-12-30 | [fix(security): bound Rust simhash clustering and search-line scanning…](https://github.com/headroomlabs-ai/headroom/commit/013476a54e45a78c694ea8780a32ee1e72f90940) | chopratejas |
+| 2026-12-30 | [fix(security): confine project memory/learn writes and reject symlink…](https://github.com/headroomlabs-ai/headroom/commit/ff9c40f918348474a3c0f885b60c3e3072bf8ae4) | chopratejas |
+| 2026-12-30 | [feat(core): read per-turn features from a request body (#5118)](https://github.com/headroomlabs-ai/headroom/commit/dd17f1cae9984405321f4bed96e0d88b8cdd0fbd) | chopratejas |
+| 2026-12-30 | [fix(ccr): answer headroom_retrieve on streaming chat, Responses and G…](https://github.com/headroomlabs-ai/headroom/commit/13b20b1a42efd1b294e1ba0a4ee585ab381eccdd) | chopratejas |
+| 2026-12-30 | [fix(ci): keep branch scripts and the release token in separate jobs (…](https://github.com/headroomlabs-ai/headroom/commit/1956228c75075e8cea96badcd2e9f3db4ea86ad5) | chopratejas |
+| 2026-12-30 | [fix(security): remove quadratic transform regex and read-lifecycle pa…](https://github.com/headroomlabs-ai/headroom/commit/b0b200dd8b85284f6b73489a75559263373691e6) | chopratejas |
+| 2026-12-30 | [fix(router): read review requests sent as message parts (#5483)](https://github.com/headroomlabs-ai/headroom/commit/29bc0335ef4c7d5c6a5df0332e3de00ec4095728) | chopratejas |
+| 2026-12-30 | [docker: Bump python from `e48f59c` to `8ecf205` (#5473)](https://github.com/headroomlabs-ai/headroom/commit/245dfb9f8e7e424155789ff8976132f8a9487c4b) | dependabot[bot] |
+| 2026-12-30 | [docker: Bump pypa/manylinux_2_28_x86_64 from `d086f64` to `277f0f3` i…](https://github.com/headroomlabs-ai/headroom/commit/d4637b2a08fada9ceffe4a77274b41efd52f8ace) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

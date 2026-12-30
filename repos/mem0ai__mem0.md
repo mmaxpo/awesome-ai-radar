@@ -14,21 +14,23 @@
 | **Why it's worth a look** | Drop-in memory layer for AI agents |
 | **Added** | 2026-11-15 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 71.1k |
+| ⭐ **Stars** | 71.2k |
 | 🍴 **Forks** | 8.5k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/mem0ai/mem0/issues) |
 | 💻 **Languages** | Python 58% · TypeScript 41% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `chatgpt` `llm` `python` `rag` `long-term-memory` `memory` `memory-management` `state-management` `ai-agents` `agents` `genai` `agentic-memory` `agentic-memory-system` |
-| 🕒 **Last activity** | 2026-12-16 (13d ago) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2023-06-20 |
 | 📦 **Latest release** | [ts-v3.3.1](https://github.com/mem0ai/mem0/releases/tag/ts-v3.3.1) — 2026-09-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 68.4 MB |
+| 💾 **Size** | 68.9 MB |
 | 🌐 **Website** | https://mem0.ai |
 
 ## 📦 Recent releases

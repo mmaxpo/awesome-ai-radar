@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 10.2k |
-| 🍴 **Forks** | 753 |
-| 🐞 **Open issues + PRs** | [25](https://github.com/getopenscreen/openscreen/issues) |
+| ⭐ **Stars** | 10.3k |
+| 🍴 **Forks** | 759 |
+| 🐞 **Open issues + PRs** | [30](https://github.com/getopenscreen/openscreen/issues) |
 | 💻 **Languages** | TypeScript 48% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `electron` `open-source` `screen-capture` `screen-recorder` `cross-platform` `ffmpeg` `product-demo` `rust` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-03-14 |
-| 📦 **Latest release** | [0.0.0-native.3.0.0.rc.15](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.15) — 2026-12-29 |
+| 📦 **Latest release** | [0.0.0-native.3.0.0.rc.17](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.17) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 344.2 MB |
+| 💾 **Size** | 345.7 MB |
 | 🌐 **Website** | https://getopenscreen.com/ |
 
 ## 📦 Recent releases
 
-### [0.0.0-native.3.0.0.rc.15](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.15) — OpenScreen 3.0.0-rc.15 (Native Preview) _(pre-release)_
+### [0.0.0-native.3.0.0.rc.17](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.17) — OpenScreen 3.0.0-rc.17 (Native V3) _(pre-release)_
+<sub>2026-12-30 · today</sub>
+
+> **OpenScreen 3.0.0-rc.17 (Native V3 Pre-Release)**
+> Signed & Apple-notarized Native V3 release candidate built from commit `2e180b45d1c2eccabc16a6a8037ce35da35f8cf4` via [release-native.yml run #52661388347](https://github.com/getopenscreen/openscreen/actions/runs/52661388347).
+> **Highlights Since 3.0.0-rc.16**
+> - **Purple Freeze-Hold Clip Scrub Performance (#1883):** Pinned static `is_synth_speech()` screen decode to frame 0 (bucket 0) on Windows & Linux live preview bridges while keeping real camera, L1 GOP cache, programme time, captions, cursor, and animations advancing; switched freeze-frame holds (`settings_store`) and MCP image stills (`mcp_runtime`) to scrub-friendly short GOPs (`-g 12`, no B-frames) across all 3 OSes; propagated `WebcamDecodeResp.real_fps` into stream caches; decoupled `cam_fast_keyframe`; and deferred intermediate `present_committed()` calls in `timeline_walk::decode_seek_forward`.
+> - **Linux GTK4 Timeline Marker Crash Fix (#1883):** Fixed P0 `RefCell already borrowed` panic on Delete/BackSpace/Escape for selected timeline markers (`widgets/timeline.rs`) plus sibling `RefMut` fixes in `widgets/hud.rs` and `gpu_surface.rs`.
+> - **Linux PangoCairo RTL Shaping & Fallback (#1883):** Migrated timeline text rendering to `pangocairo` for full HarfBuzz Persian (`fa`) RTL shaping and Latin/symbol fallback (zero tofu boxes), plus localized `Audio` prompt and cold-boot `Output` badge.
+> …
+
+### [0.0.0-native.3.0.0.rc.16](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.16) — OpenScreen 3.0.0-rc.16 (Native Preview) _(pre-release)_
 <sub>2026-12-29 · today</sub>
+
+> **OpenScreen 3.0.0-rc.16 (Native Preview)**
+> Native V3 preview release for **Windows x64**, **macOS Apple Silicon (Developer ID signed & notarized)**, and **Linux x86_64** built from `697cbb203` (`codex/rc3-native-integration`).
+> **Highlights**
+> - **Mix Stereo → Mono (`#1868`):** Non-destructive Audio Inspector toggle (`aud.mix_to_mono`) downmixing stereo inputs (`m = 0.5 * (L + R)` into L & R) before DeepFilterNet3 Voice Enhance, loudness metering, and true-peak limiting across Windows WASAPI, macOS CoreAudio, Linux PipeWire, timeline waveforms, MCP, and export — fixing single-channel R-only / L-only XLR & audio-interface captures with zero unilateral silence.
+> - **Selectable LUFS Loudness Normalization Presets (`#1853`, `#1860`):** Choose between **Off**, **Broadcast (−23 LUFS)**, **Podcast (−16 LUFS, default)**, **YouTube (−14 LUFS)**, and **Loud (−12 LUFS)** across Audio Inspector (`aud.loudness_preset`), live playback on all 3 OSes, timeline waveforms, Style Presets, MCP, and export — preserving exact `-16 LUFS` default parity and post-mono BS.1770-4 accuracy.
+> - **Voice Enhance Precision & ACP Cancellation (`#1852`, `#1867`):** Upgraded DeepFilterNet3 attenuation thresholds (`-15 / 35 / 35`) and 30 ms (`1440`-sample) offline export lookahead alignment + final partial-hop flush; ACP `session/cancel` immediately answers pending and late in-flight permission requests cleanly.
+> …
+
+### [0.0.0-native.3.0.0.rc.15](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.15) — OpenScreen 3.0.0-rc.15 (Native Preview) _(pre-release)_
+<sub>2026-12-29 · yesterday</sub>
 
 > **OpenScreen 3.0.0-rc.15 (Native Preview)**
 > Native V3 preview release for **Windows x64**, **macOS Apple Silicon (Developer ID signed & notarized)**, and **Linux x86_64** built from `d27a5c1f6` (`codex/rc3-native-integration`).
@@ -47,7 +69,7 @@
 > …
 
 ### [v0.0.0-onnxruntime-1.27.1-coreml](https://github.com/getopenscreen/openscreen/releases/tag/v0.0.0-onnxruntime-1.27.1-coreml) — ONNX Runtime 1.27.1 (CoreML + CPU), macOS arm64 (internal) _(pre-release)_
-<sub>2026-12-28 · today</sub>
+<sub>2026-12-28 · yesterday</sub>
 
 > ﻿**Not a product release.** A place to host one build dependency on a permanent public URL, the same way `v0.0.0-onnxruntime-1.27.1` and `v0.0.0-stt-models` host prebuilt runtime assets. `v0.0.0-*` tags are excluded from `build.yml`'s release matrix and this is marked as a prerelease, so no package-manager workflow acts on it.
 > `v0.0.0-onnxruntime-1.27.1` (CPU-only) is intentionally preserved untouched so older commits keep building.
@@ -58,7 +80,7 @@
 > …
 
 ### [0.0.0-native.3.0.0.rc.14](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.14) — OpenScreen 3.0.0-rc.14 (Native Preview) _(pre-release)_
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-27 · 2d ago</sub>
 
 > **OpenScreen 3.0.0-rc.14 (Native Preview)**
 > Built from commit `adf5330b0213206299b5276d4e6df4f82c45b5ec` (`qa/v3.0.0-rc.14`), Developer ID signed and Apple-notarized on macOS.
@@ -66,28 +88,6 @@
 > - **Windows ACP Permission & Auth Cards on Compact Chat Heights (#1858):** Fixed `acp-perm-card-suppressed-below-400px-chat-height`, caught during RC13 Windows QA (`1320x790` viewport / `392x341` ACP chat panel height with a pinned Plan). Introduced the `compute_acp_chat_chrome_layout` vertical priority solver in `crates/openscreen-win/src/acp_ui.rs` and wired it into `crates/openscreen-win/src/ui_model.rs` so active permission request cards (`Allow once` / `Allow always` / `Deny`) and authentication remediation cards always stay inside panel bounds, non-overlapping, rendered, and UIA-clickable across all window sizes and layout tiers.
 > - **Regression Coverage:** Added unit and geometry/UIA regression tests covering compact chat heights, multi-viewport tiers, and auth remediation card visibility (289/289 `openscreen-win` tests passing).
 > **Checksums (SHA-256)**
-> …
-
-### [0.0.0-native.3.0.0.rc.13](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.13) — OpenScreen 3.0.0-rc.13 (Native Preview) _(pre-release)_
-<sub>2026-12-27 · yesterday</sub>
-
-> **OpenScreen 3.0.0-rc.13 (Native Preview)**
-> Built from commit `98bf807daa557a9e729ce1302e3498f5dbf649d7` (`qa/v3.0.0-rc.13`), Developer ID signed and Apple-notarized on macOS.
-> **Highlights since 3.0.0-rc.12**
-> **P0 Blockers Fixed (#1856)**
-> - **OpenCode Managed Install `SHA256SUMS` 404 & Archive Extraction (Shared):** Point `opencode_managed_install_spec` at `SHA256SUMS` with an automatic HTTP 404 fallback to `checksums.txt`, unify GNU/BSD/relative-path checksum manifest parsing in `openscreen-acp`, and fix Windows PowerShell `Expand-Archive` fallback in `acp_runtime.rs`.
-> - **Bounded Streaming `getAudioReport` (Shared):** Remove the hardcoded `86400s` `decode_clip_audio` decode path in `audio_report.rs` that caused multi-gigabyte OOM spikes and replace full-file PCM buffering with bounded 20-second sliding-window streaming (<25 MB peak RAM) and FFmpeg pipe streaming.
-> …
-
-### [0.0.0-native.3.0.0.rc.12](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.12) — OpenScreen 3.0.0-rc.12 (Native Preview) _(pre-release)_
-<sub>2026-12-26 · 2d ago</sub>
-
-> **OpenScreen 3.0.0-rc.12 (Native Preview)**
-> Built from commit `6824180489ec1670802d537ba1d178c83785620b` (`qa/v3.0.0-rc.12`), Developer ID signed and Apple-notarized on macOS.
-> **Highlights since 3.0.0-rc.11**
-> - **Live Native V3 MCP Server & 100% v2.5 Tool + Embedded Skills Parity (#1848):** Real-time editing on open Studio projects over loopback HTTP and stdio (`mcp-app.json` Named Pipe / Unix domain socket forwarding) with atomic `Ctrl+Z`/`Cmd+Z` undo, multimodal MCP `image` responses (`getFrames`, `getContactSheet`, `getBeforeAfter`), all 94 MCP tools, and embedded read-only skills (`listSkills`/`getSkill`).
-> - **Unified Pure-Rust ACP Client & OpenDesign-Style Harness Wizard (#1848):** Replaced the legacy multi-provider LLM chat loop across Windows, macOS, and Linux with a single Rust ACP client (`openscreen-acp`), 6-harness onboarding wizard (with first-class isolated **OpenCode + `fal.ai`** flow), ephemeral Live MCP auto-binding, live tool/thinking/permission cards, and explicit shared `fal.ai` key confirmation UX.
-> - **Volume Curve Right-Click Context Menu (#1848):** Fixed right-click inside timeline volume curve lanes across macOS, Linux, and Windows to open the volume menu instead of the clip menu.
 > …
 
 ## 🔨 Latest commits

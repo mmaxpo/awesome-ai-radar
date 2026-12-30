@@ -20,7 +20,7 @@
 |---|---|
 | ⭐ **Stars** | 13.8k |
 | 🍴 **Forks** | 2.1k |
-| 🐞 **Open issues + PRs** | [8](https://github.com/FareedKhan-dev/kimi-k3-in-c/issues) |
+| 🐞 **Open issues + PRs** | [9](https://github.com/FareedKhan-dev/kimi-k3-in-c/issues) |
 | 💻 **Languages** | C 69% · Python 23% · Shell 4% · Makefile 3% · CMake 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `avx2` `c99` `cpu-inference` `deep-learning` `from-scratch` `inference-engine` `kimi-k3` `linear-attention` `llm` `llm-inference` `machine-learning` `memory-efficient` `mixture-of-experts` `moe` `mxfp4` `quantization` `simd` `systems-programming` `transformer` `zero-dependencies` |
@@ -67,7 +67,7 @@
 > …
 
 ### [v0.1.0](https://github.com/FareedKhan-dev/kimi-k3-in-c/releases/tag/v0.1.0)
-<sub>2026-08-02 · 4mo ago</sub>
+<sub>2026-08-02 · 5mo ago</sub>
 
 > _No notes._
 

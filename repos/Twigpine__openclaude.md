@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 34.9k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [26](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [19](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-04-01 |
 | 📦 **Latest release** | [v0.40.0](https://github.com/Twigpine/openclaude/releases/tag/v0.40.0) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 43.6 MB |
+| 💾 **Size** | 43.9 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
 ### [v0.40.0](https://github.com/Twigpine/openclaude/releases/tag/v0.40.0)
-<sub>2026-12-28 · yesterday</sub>
+<sub>2026-12-28 · 2d ago</sub>
 
 > **[0.40.0](https://github.com/Twigpine/openclaude/compare/v0.39.1...v0.40.0) (2026-12-28)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.39.1](https://github.com/Twigpine/openclaude/releases/tag/v0.39.1)
-<sub>2026-12-21 · 8d ago</sub>
+<sub>2026-12-21 · 9d ago</sub>
 
 > **[0.39.1](https://github.com/Twigpine/openclaude/compare/v0.39.0...v0.39.1) (2026-12-20)**
 > **Bug Fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.39.0](https://github.com/Twigpine/openclaude/releases/tag/v0.39.0)
-<sub>2026-12-16 · 13d ago</sub>
+<sub>2026-12-16 · 14d ago</sub>
 
 > **[0.39.0](https://github.com/Twigpine/openclaude/compare/v0.38.0...v0.39.0) (2026-12-15)**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
-<sub>2026-12-02 · 27d ago</sub>
+<sub>2026-12-02 · 28d ago</sub>
 
 > **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [fix(redaction): redact private keys split across JSON strings in shel…](https://github.com/Twigpine/openclaude/commit/b28881667578ddc688efb910fc04c5075ea23a68) | jatmn |
+| 2026-12-30 | [fix(compact): scale the reserved context for small windows (#2825)](https://github.com/Twigpine/openclaude/commit/4cdbb1f317324fb47c208ed01c760423f0ba04d8) | kevincodex1 |
+| 2026-12-30 | [test: restore real modules after AgentTool and StartupScreen mocks (#…](https://github.com/Twigpine/openclaude/commit/88fee676b36ef8d3d2892d3fcaa784fda6699768) | jatmn |
+| 2026-12-30 | [fix(api): show the provider's message when a context overflow is not …](https://github.com/Twigpine/openclaude/commit/ac547df957f8f9d3c8cda72c5b5b0c32e2e70e22) | gnanam1990 |
+| 2026-12-30 | [fix(plugins): keep a plugin's known hooks when one event is unknown (…](https://github.com/Twigpine/openclaude/commit/fd7bdbf3c9653142da7303660c8028942cacdabf) | gnanam1990 |
+| 2026-12-30 | [fix(cron): keep scheduled tasks when the file cannot be read (#2793)](https://github.com/Twigpine/openclaude/commit/b9fa6ad43de32d6f9d9cd6dbe1dfcd7f804f89d0) | gnanam1990 |
+| 2026-12-29 | [fix(skills): avoid $-pattern corruption in skill directory substituti…](https://github.com/Twigpine/openclaude/commit/a48818e7db7e3e4c79189b4a2a3f70554a8a0b9e) | pcbeingused33 |
+| 2026-12-29 | [fix(oauth): ignore invalid loopback callbacks instead of aborting log…](https://github.com/Twigpine/openclaude/commit/3ffce265b8aad4b74b963644c1599646f3d7e0cc) | pcbeingused33 |
+| 2026-12-29 | [fix(security): create .credentials.json with 0600 and tighten before …](https://github.com/Twigpine/openclaude/commit/9165c1593eddefb6f93f503fb5490ed101d0f695) | jatmn |
 | 2026-12-29 | [fix(openai): recover streamed XML tool calls after buffered prefixes …](https://github.com/Twigpine/openclaude/commit/e4aee7db977c0fd50af2a8b7408f79382565fe3f) | jatmn |
-| 2026-12-29 | [fix(security): require workspace trust in non-interactive sessions (#…](https://github.com/Twigpine/openclaude/commit/1bf5a930148db4fd83c61e4fc4f65eaf3f6537ce) | jatmn |
-| 2026-12-28 | [fix: keep CodeRabbit reviews focused on in-scope blockers (#2815)](https://github.com/Twigpine/openclaude/commit/b860d89049603cf852071ba244bebf9cdcbc6745) | jatmn |
-| 2026-12-28 | [fix(redaction): redact JSON-escaped slashes and plus signs in shell k…](https://github.com/Twigpine/openclaude/commit/41b7c855dfab3069b4dd9b94599f7d0c022e65ca) | jatmn |
-| 2026-12-28 | [fix(commandcode): send a session ID with every request (#2810)](https://github.com/Twigpine/openclaude/commit/87858c133f26e2851bd1840bc11289812a802646) | gnanam1990 |
-| 2026-12-28 | [fix(repl): try the terminal title only once per session (#2811)](https://github.com/Twigpine/openclaude/commit/f892027451774ab0878cda250972c0cd42adaa3f) | jatmn |
-| 2026-12-28 | [fix(context): read the context window from llama.cpp servers (#2805)](https://github.com/Twigpine/openclaude/commit/b36ed0ae9d60998d22c0e08c0ddb8e8c2bc4b630) | kevincodex1 |
-| 2026-12-28 | [fix(mcp): accept -e and -H before the server name (#2808)](https://github.com/Twigpine/openclaude/commit/e7a731db070c8b38bd3956ed5b1b873509caf348) | gnanam1990 |
-| 2026-12-28 | [fix(session): stop blocking 30 seconds on our own transcript lock (#2…](https://github.com/Twigpine/openclaude/commit/b785c09e3e5d1623eaba7fa2bd70e4423e0b5892) | kevincodex1 |
-| 2026-12-28 | [fix(compact): recover when a provider rejects an oversized conversati…](https://github.com/Twigpine/openclaude/commit/2121a03e458dd6d32b88a08ca431d95acc1b169c) | kevincodex1 |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 

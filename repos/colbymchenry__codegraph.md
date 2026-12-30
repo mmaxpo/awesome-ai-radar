@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.4k |
+| ⭐ **Stars** | 81.5k |
 | 🍴 **Forks** | 5.4k |
-| 🐞 **Open issues + PRs** | [475](https://github.com/colbymchenry/codegraph/issues) |
+| 🐞 **Open issues + PRs** | [488](https://github.com/colbymchenry/codegraph/issues) |
 | 💻 **Languages** | TypeScript 75% · Rust 18% · JavaScript 5% · Svelte 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 79.7 MB |
+| 💾 **Size** | 82.7 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
 
 ### [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7)
-<sub>2026-11-30 · 28d ago</sub>
+<sub>2026-11-30 · 29d ago</sub>
 
 > **[1.6.7] - 2026-11-30**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.6](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.6)
-<sub>2026-11-30 · 29d ago</sub>
+<sub>2026-11-30 · 1mo ago</sub>
 
 > **[1.6.6] - 2026-11-30**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [fix(sync): remove stale links when directories replace tracked files …](https://github.com/colbymchenry/codegraph/commit/1bce83593437f145593944840e0d9ab68e1d5ce5) | colbymchenry |
-| 2026-12-29 | [fix(sync): refresh Shopify section links when the owning theme change…](https://github.com/colbymchenry/codegraph/commit/d9f11cbadbdfbc4c558d0e7f4c3cd1f753bba6b7) | colbymchenry |
-| 2026-12-29 | [fix(mcp): verify source slices after edits that preserve file timesta…](https://github.com/colbymchenry/codegraph/commit/2476a31081b333a5760239ea9eafd7ed858eacc0) | colbymchenry |
-| 2026-12-29 | [fix(sync): keep unreadable callers linked after a path mapping change…](https://github.com/colbymchenry/codegraph/commit/a02d6d4a25ed86147640cb415c26879db0605f7d) | colbymchenry |
-| 2026-12-29 | [fix(resolution): follow explicit Python base imports in class calls (…](https://github.com/colbymchenry/codegraph/commit/1f15b64147df9a04ba8aac7ee71f86ed979630e9) | colbymchenry |
-| 2026-12-29 | [fix(sync): retain call targets when a caller becomes unreadable durin…](https://github.com/colbymchenry/codegraph/commit/800ecffdc993958b1a8d330d217aa0226a01e5a8) | colbymchenry |
-| 2026-12-29 | [fix(locks): serialize writer handover with release (#3961)](https://github.com/colbymchenry/codegraph/commit/eead4aa06750d722b0594a85317d88f85b78bb01) | colbymchenry |
-| 2026-12-29 | [fix(watch): allow live updates to resume after SQLite contention (#3959)](https://github.com/colbymchenry/codegraph/commit/e3883e8d57663d50ae8ac77a6a37e99623b5985d) | colbymchenry |
-| 2026-12-29 | [fix(cli): explain interrupted SQLite recovery on read commands (#3958)](https://github.com/colbymchenry/codegraph/commit/3e18ad95c51216d1af3cf5a46ce67cd4e77b4281) | colbymchenry |
-| 2026-12-28 | [fix(installer): preserve custom server settings during refresh (#3947)](https://github.com/colbymchenry/codegraph/commit/c0cf8180a8b519dff4b5ffdc075dd1e5fff50f9b) | colbymchenry |
+| 2026-12-30 | [fix(cfml): keep enclosing methods around literal tag names with hashe…](https://github.com/colbymchenry/codegraph/commit/7b6bf85c1a6d8ab182596ab236201ac8e9c7448e) | colbymchenry |
+| 2026-12-30 | [fix(cfml): keep calls around HTML void elements in dynamic tags (#4010)](https://github.com/colbymchenry/codegraph/commit/6973eb991c40badc7629fcc84bd9de277932f269) | colbymchenry |
+| 2026-12-30 | [fix(cfml): recover adjacent expressions in closing tag names (#4009)](https://github.com/colbymchenry/codegraph/commit/f3f2e903a3c764b9341a81aa279bad4b5907f216) | colbymchenry |
+| 2026-12-30 | [fix(ruby): verify long Unicode heredoc markers before resuming extrac…](https://github.com/colbymchenry/codegraph/commit/84428f9836c126e8fff812c0e4bb592d0bc3f13f) | colbymchenry |
+| 2026-12-30 | [fix(ruby): recognize unambiguous empty quoted heredoc terminators (#4…](https://github.com/colbymchenry/codegraph/commit/e03961f22dba0565fc4c247efd91d88ec33de01b) | colbymchenry |
+| 2026-12-30 | [fix(swift): keep fields between regex literals on one line (#4006)](https://github.com/colbymchenry/codegraph/commit/538af5ebd5c0eabc9950cd89642464da6a9a7faf) | colbymchenry |
+| 2026-12-30 | [fix(swift): keep declarations after slash-leading regex patterns (#4005)](https://github.com/colbymchenry/codegraph/commit/3dcb2b46f97a161c8f43f05081f793ed23d59b61) | colbymchenry |
+| 2026-12-30 | [fix(cfml): keep calls inside a query nested in an SQL expression (#4004)](https://github.com/colbymchenry/codegraph/commit/359ed63924a0aac8e632f859458543c3aab1aaa6) | colbymchenry |
+| 2026-12-30 | [fix(cfml): find calls inside query strings and dynamic tag names (#4003)](https://github.com/colbymchenry/codegraph/commit/7e9e6076e27d7b604616682d73579487f119830e) | colbymchenry |
+| 2026-12-30 | [fix(ruby): retain heredoc interpolations separated by literal hashes …](https://github.com/colbymchenry/codegraph/commit/79cbbaa158ebff94f356c7996cb22206143c2a0d) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

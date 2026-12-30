@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 55.4k |
+| ⭐ **Stars** | 55.5k |
 | 🍴 **Forks** | 2.9k |
 | 🐞 **Open issues + PRs** | [8](https://github.com/DavidHDev/react-bits/issues) |
 | 💻 **Languages** | JavaScript 57% · TypeScript 38% · CSS 4% |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2024-08-06 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 591.0 MB |
+| 💾 **Size** | 589.9 MB |
 | 🌐 **Website** | https://reactbits.dev |
 
 ## 📦 Recent releases

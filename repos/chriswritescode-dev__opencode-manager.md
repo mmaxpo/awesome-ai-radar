@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 1.1k |
 | 🍴 **Forks** | 137 |
-| 🐞 **Open issues + PRs** | [25](https://github.com/chriswritescode-dev/opencode-manager/issues) |
+| 🐞 **Open issues + PRs** | [21](https://github.com/chriswritescode-dev/opencode-manager/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `web` `mobile` `ai-agents` `ai-coding` `coding-agent` `developer-tools` `docker` `llm` `opencode` `pwa` `react` `remote-development` `self-hosted` `terminal` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2025-11-24 |
 | 📦 **Latest release** | [v1.2.1](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.2.1) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 40.3 MB |
+| 💾 **Size** | 40.4 MB |
 | 🌐 **Website** | https://opencodemanager.app |
 
 ## 📦 Recent releases
 
 ### [v1.2.1](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.2.1) — OpenCode Manager v1.2.1
-<sub>2026-12-26 · 3d ago</sub>
+<sub>2026-12-26 · 4d ago</sub>
 
 > **Highlights**
 > - **Background session popups** on desktop and mobile when another session needs permission, asks a question, or finishes. Includes inline replies, dictation, queued popups with a “more” badge, muted and automated session filtering, and mobile bottom sheets.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.2.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.2.0) — OpenCode Manager v1.2.0
-<sub>2026-12-22 · 7d ago</sub>
+<sub>2026-12-22 · 8d ago</sub>
 
 > **Highlights**
 > - **Two-surface mobile/PWA experience**: swipe session drawer, morphing composer with inline permission and form docks, session details sheet, media/files/links browser, unified dictation/TTS, and iOS PWA fixes.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Merge pull request #538 from chriswritescode-dev/feat/usage-analytics…](https://github.com/chriswritescode-dev/opencode-manager/commit/f391fcd7279ad05699242a7408972b6c5b42bb1e) | chriswritescode-dev |
-| 2026-12-28 | [Fix usage tooltip wrapping and headline type token found validating O…](https://github.com/chriswritescode-dev/opencode-manager/commit/2637bbea28e1a3748e35c6049c47adf6107f4617) | Forge Sandbox |
-| 2026-12-28 | [Fix usage totals, hero card and bar tooltip found validating OM-270](https://github.com/chriswritescode-dev/opencode-manager/commit/983eff6acc07ae30c72ac1a59cb675c1ff44d130) | Forge Sandbox |
-| 2026-12-28 | [Bound session usage requests and fix usage chart sizing](https://github.com/chriswritescode-dev/opencode-manager/commit/d9ee3df490d8410d0da4835b7c4ca15d25f3a28c) | chriswritescode-dev |
-| 2026-12-28 | [End-to-end proof, full checks and proposals](https://github.com/chriswritescode-dev/opencode-manager/commit/4d44d607979ae6350e1616d0be19c440f36cbbf7) | chriswritescode-dev |
-| 2026-12-28 | [Session usage summary](https://github.com/chriswritescode-dev/opencode-manager/commit/dc3f461a55eae49010dca79e8f282c63be35f053) | chriswritescode-dev |
-| 2026-12-28 | [Global Usage dashboard](https://github.com/chriswritescode-dev/opencode-manager/commit/6777359664dec629b30d58b46b9ea13bf6b3d2c9) | chriswritescode-dev |
-| 2026-12-28 | [Session usage API](https://github.com/chriswritescode-dev/opencode-manager/commit/95bec098011b8637d3cee60c01f327f5ac696cf2) | chriswritescode-dev |
-| 2026-12-28 | [Usage report API](https://github.com/chriswritescode-dev/opencode-manager/commit/eab4fe9a8c093dfe2bdb19d494fe97cd711af8e9) | chriswritescode-dev |
-| 2026-12-26 | [Merge pull request #535 from chriswritescode-dev/feat/customizable-po…](https://github.com/chriswritescode-dev/opencode-manager/commit/9d7b4d4cf6be43e43f58ca3d655eeda8f30c2473) | chriswritescode-dev |
+| 2026-12-30 | [Merge pull request #541 from chriswritescode-dev/fix/steer-delivery-a…](https://github.com/chriswritescode-dev/opencode-manager/commit/aa86cfe9043fae8a4a59d5811f7553fad931e60e) | chriswritescode-dev |
+| 2026-12-30 | [Merge remote-tracking branch 'origin/main' into fix/steer-delivery-an…](https://github.com/chriswritescode-dev/opencode-manager/commit/f6e4d88cd8b51d3c8c51a16065e3766d143bd6d3) | chriswritescode-dev |
+| 2026-12-30 | [Merge pull request #540 from chriswritescode-dev/merge/prs-536-537-539](https://github.com/chriswritescode-dev/opencode-manager/commit/813cc5f545c9e106ca7a8762209633e9f1ffc663) | chriswritescode-dev |
+| 2026-12-29 | [test(composer): expect shell endpoint for bash mode while active](https://github.com/chriswritescode-dev/opencode-manager/commit/a771956da83c7c5df990473eab448a104f4aff21) | chriswritescode-dev |
+| 2026-12-29 | [fix(composer): route active-session bash mode through shell endpoint](https://github.com/chriswritescode-dev/opencode-manager/commit/433c8784fbfc31bf1bf0832036961ec2e7e16a04) | chriswritescode-dev |
+| 2026-12-29 | [fix(composer): default busy sends to steer and add queued message act…](https://github.com/chriswritescode-dev/opencode-manager/commit/cc04fe597ad4dc4f2ebe66f6b216138530a136e7) | chriswritescode-dev |
+| 2026-12-29 | [Merge PR #539: feat(tts): single overlay speaker icon with sentence-l…](https://github.com/chriswritescode-dev/opencode-manager/commit/564a9422da591afd541b5da49f6d2c35ca93c653) | chriswritescode-dev |
+| 2026-12-29 | [Merge PR #537: fix(session): focus project search and draft prompt](https://github.com/chriswritescode-dev/opencode-manager/commit/7609bc533a38e6b4ccda2b794390b9fee8325e1c) | chriswritescode-dev |
+| 2026-12-29 | [Merge PR #536: fix(ui): show all toasts at the top and reuse Sonner f…](https://github.com/chriswritescode-dev/opencode-manager/commit/428abd0977941f25f85cbcee35fab42c688fb723) | chriswritescode-dev |
+| 2026-12-29 | [fix(tts): resolve pr-agent review findings for priority, retry reset,…](https://github.com/chriswritescode-dev/opencode-manager/commit/4e0a610700c9debc8b003f18d3d72a53191b83ad) | chriswritescode-dev |
 
 [See all commits ↗](https://github.com/chriswritescode-dev/opencode-manager/commits)
 

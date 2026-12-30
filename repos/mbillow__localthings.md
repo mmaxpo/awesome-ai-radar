@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 2.3k |
-| 🍴 **Forks** | 247 |
-| 🐞 **Open issues + PRs** | [118](https://github.com/mbillow/localthings/issues) |
+| ⭐ **Stars** | 2.4k |
+| 🍴 **Forks** | 254 |
+| 🐞 **Open issues + PRs** | [133](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-06-30 |
-| 📦 **Latest release** | [v0.44.0](https://github.com/mbillow/localthings/releases/tag/v0.44.0) — 2026-12-28 |
+| 📦 **Latest release** | [v0.45.0](https://github.com/mbillow/localthings/releases/tag/v0.45.0) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 10.7 MB |
+| 💾 **Size** | 9.8 MB |
 
 ## 📦 Recent releases
 
+### [v0.45.0](https://github.com/mbillow/localthings/releases/tag/v0.45.0)
+<sub>2026-12-30 · today</sub>
+
+> **🚀 Highlights**
+> - **Setup no longer times out in the browser.** Slow setups show a progress screen, then the real result, instead of "Unknown error occurred". (#1339, for #742, #1302)
+> - **Unreachable appliances show as unavailable.** One that's on the network but refuses to connect no longer keeps its old values. Thanks to @DavidGao520! (#1299, fixes #1298)
+> - **Refused commands raise an error.** An appliance that accepts a command but doesn't apply it no longer looks like it worked. Thanks to @javiermatv! (#1310)
+> - **Refrigerator repairs.** LocalThings notices a misread freezer door, or power that reads 10 to 20 times too high, and offers a fix. Not yet confirmed on hardware. (#1341, for #1322, #1156)
+> - **Washer Extra care.** Extra care select and Keep laundry tumbling switch. Thanks to @cddu33! (#1359)
+> …
+
 ### [v0.44.0](https://github.com/mbillow/localthings/releases/tag/v0.44.0)
-<sub>2026-12-28 · yesterday</sub>
+<sub>2026-12-28 · 2d ago</sub>
 
 > **🚀 Highlights**
 > - **Dishwashers keep your settings.** Changing one option no longer turns off drying or Storm Wash. (#1318, for #1317)
@@ -46,7 +57,7 @@
 > …
 
 ### [v0.43.0](https://github.com/mbillow/localthings/releases/tag/v0.43.0)
-<sub>2026-12-23 · 6d ago</sub>
+<sub>2026-12-23 · 7d ago</sub>
 
 > **🚀 Highlights**
 > - **Safer diagnostics.** Downloads now redact Wi-Fi passwords, remote-management PINs and other credentials, including inside embedded JSON. See the upgrade notes. Thanks to @Supremumguru! (#1235, #1153, for #1117)
@@ -57,7 +68,7 @@
 > …
 
 ### [v0.42.0](https://github.com/mbillow/localthings/releases/tag/v0.42.0)
-<sub>2026-12-17 · 12d ago</sub>
+<sub>2026-12-17 · 13d ago</sub>
 
 > **🚀 Highlights**
 > - **Family Hub fridges.** The `25K_REF_LCD_FHUB10.0` sets up over Owner-PSK, with an ephemeral source port and per-href reads. Thanks to @Supremumguru and @davewilliamson! (#900, #1081)
@@ -68,7 +79,7 @@
 > …
 
 ### [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0)
-<sub>2026-12-06 · 22d ago</sub>
+<sub>2026-12-06 · 23d ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbar announcements.** `tts.speak`, `media_player.play_media` and announcements play on the soundbar, without the cloud. Samsung's chime always plays first, and clips stop at about 41 s. Thanks to @vmonkey! (#912)
@@ -78,31 +89,20 @@
 > - **Smart Monitors.** Media player (power, volume, input, sound mode, cast), remote, open app and screen off. Thanks to @joinwind! (#937, fixes #936)
 > …
 
-### [v0.40.0](https://github.com/mbillow/localthings/releases/tag/v0.40.0)
-<sub>2026-11-26 · 1mo ago</sub>
-
-> **🚀 Highlights**
-> - **Powered-off appliances stay off after a restart.** A washer that drops off Wi-Fi once it turns itself off now shows off, not unavailable. Thanks to @vshijiav! (#845)
-> - **TV Wake-on-LAN with a single network adapter.** The magic packet now also goes to the subnet broadcast. Confirmed on a The Frame QN75LS03B. Thanks to @eduardobittencourt! (#872)
-> - **Devices on different subnets with the same last IP octet** (`10.0.0.99`, `10.0.1.99`) no longer break each other's connections. (#925, fixes #918)
-> - **Cooking permissions.** `start_cooking` checks that a non-admin user may control that oven cavity. Thanks to @leejaew! (#778)
-> **✨ Added**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [Bump version to 0.45.0](https://github.com/mbillow/localthings/commit/8ca98a3518336f1c8dab885ad0d2b7a755ef499b) | mbillow |
+| 2026-12-30 | [Fix triaged issues: shared download slots, POWERbot pause, TV pop-ups…](https://github.com/mbillow/localthings/commit/aa3e64cf1f5bd551441ec4552b77a6c896438e91) | mbillow |
+| 2026-12-30 | [Keep a dryer's Stay connected when its reminder changes](https://github.com/mbillow/localthings/commit/e3a20d97fd5188235054778f941a39dfa2e590bc) | mbillow |
+| 2026-12-30 | [Gate a port search on the host being up and its endpoint gone (#977) …](https://github.com/mbillow/localthings/commit/1a6e3d06b5bd817d62ef2129dc37889daff3f8b5) | sir-Unknown |
+| 2026-12-30 | [Add SmartThings' Extra care settings to washers (#1359)](https://github.com/mbillow/localthings/commit/2478b562c649c21244da602c6a341a3227e12bcb) | cddu33 |
+| 2026-12-29 | [Enhance README with installation and setup instructions](https://github.com/mbillow/localthings/commit/4ccd64f18665f638c549cd6eec57bdeecec9b2c3) | mbillow |
+| 2026-12-29 | [docs: note reading encrypted iPhone backups on Windows (#1343)](https://github.com/mbillow/localthings/commit/4949192dce848500bae1b2905f2eb39b793822ad) | Crooklar |
 | 2026-12-29 | [Offer repairs for a refrigerator's freezer door and power readings (#…](https://github.com/mbillow/localthings/commit/f28dd1db381f808a11b87aaa54a32e66dd84a35f) | mbillow |
 | 2026-12-29 | [docs(troubleshooting): Say why some older TVs refuse a correct key (#…](https://github.com/mbillow/localthings/commit/f6ce8ed9395007877cbb3ec52264b5c2cfe5cb4d) | mbillow |
 | 2026-12-29 | [Fix triaged issues: refrigerator self-check copy, soundbar keys in th…](https://github.com/mbillow/localthings/commit/c6b100b3ce1ac2b619422329a919ba320190c9c9) | mbillow |
-| 2026-12-29 | [Move slow setup probes behind a progress screen (#1339)](https://github.com/mbillow/localthings/commit/51439c5473d36c94e2809ab58e839d734b9950a3) | mbillow |
-| 2026-12-29 | [Keep an unreachable appliance unavailable until it answers again](https://github.com/mbillow/localthings/commit/bcee55201383ccfcc27ffe05516a2f01713855cc) | mbillow |
-| 2026-12-29 | [Mark an appliance unavailable when it answers the network but opens n…](https://github.com/mbillow/localthings/commit/d9547768e181c33c1def261b09d0cd92b0335bbe) | DavidGao520 |
-| 2026-12-29 | [Report a command an appliance refused inside a 2.04 (#1310)](https://github.com/mbillow/localthings/commit/f7c2069214689ee5cb745503036612bc4bb510fe) | javiermatv |
-| 2026-12-29 | [Keep sub-polling readings the appliance has shown it doesn't push (#1…](https://github.com/mbillow/localthings/commit/0f6dc760f7bb8b513a47b8d58fd746a1b473997d) | KadenThomp36 |
-| 2026-12-29 | [Add switches for all advanced audio modes of soundbars (#1326)](https://github.com/mbillow/localthings/commit/7f1750d35140b3fe0b7a0c084a2166eed06e162d) | poettig |
-| 2026-12-29 | [Cover the platform plumbing any appliance can advertise (#1321)](https://github.com/mbillow/localthings/commit/83331cb3b1f1466fd796618c0e016aed64f0d3bd) | ben-j-h |
 
 [See all commits ↗](https://github.com/mbillow/localthings/commits)
 

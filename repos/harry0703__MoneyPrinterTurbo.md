@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 151.3k |
+| ⭐ **Stars** | 151.4k |
 | 🍴 **Forks** | 24.5k |
-| 🐞 **Open issues + PRs** | [123](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
+| 🐞 **Open issues + PRs** | [125](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2024-03-11 |
 | 📦 **Latest release** | [v1.3.14](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.14) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 534.4 MB |
+| 💾 **Size** | 534.3 MB |
 
 ## 📦 Recent releases
 
 ### [v1.3.14](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.14)
-<sub>2026-12-26 · 3d ago</sub>
+<sub>2026-12-26 · 4d ago</sub>
 
 > [English](#en-v1.3.14) | [中文](#cn-v1.3.14)
 > <h2 id="en-v1.3.14">Highlights</h2>
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13)
-<sub>2026-12-15 · 14d ago</sub>
+<sub>2026-12-15 · 15d ago</sub>
 
 > [English](#en-v1.3.13) | [中文](#cn-v1.3.13)
 > <h2 id="en-v1.3.13">Highlights</h2>
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12)
-<sub>2026-12-08 · 21d ago</sub>
+<sub>2026-12-08 · 22d ago</sub>
 
 > [English](#en-v1.3.12) | [中文](#cn-v1.3.12)
 > <h2 id="en-v1.3.12">Highlights</h2>
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [merge main into Flatkey provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/f7045ec6bbfebfcc670db2033c3ba238d96e1f58) | harry0703 |
-| 2026-12-29 | [Merge pull request #2035 from pcaarvalho/add-scrokroad](https://github.com/harry0703/MoneyPrinterTurbo/commit/c4f5778c3c7d9a9eb48c63ed0f69db7f1d43a2b7) | harry0703 |
-| 2026-12-29 | [Merge pull request #2060 from langrenlibai/fix/subtitle-black-tail](https://github.com/harry0703/MoneyPrinterTurbo/commit/b2fb04484b2ab4c48b8ee36a7e80e80561d148af) | harry0703 |
-| 2026-12-29 | [Merge pull request #2059 from liugedragon/fix/mp3-bgm-loop-padding-1229](https://github.com/harry0703/MoneyPrinterTurbo/commit/31842875942587d373d981e43e7dfc6232053739) | harry0703 |
-| 2026-12-29 | [Merge pull request #2055 from liugedragon/fix/native-image-zoom-alpha…](https://github.com/harry0703/MoneyPrinterTurbo/commit/bfebda7bc12dccce8e620c7d8ecb23e88908dfea) | harry0703 |
-| 2026-12-29 | [Merge pull request #2047 from Jameslaim/fix/korean-subtitles](https://github.com/harry0703/MoneyPrinterTurbo/commit/aafde375a4c15c2c64312b6a08d7f0237074f6cc) | harry0703 |
-| 2026-12-29 | [Merge pull request #2062 from liugedragon/fix/cli-validate-local-mate…](https://github.com/harry0703/MoneyPrinterTurbo/commit/60b66af3324338328f8cf35e47aefb881cce073b) | harry0703 |
-| 2026-12-29 | [merge main into Turkish subtitle fix](https://github.com/harry0703/MoneyPrinterTurbo/commit/58f5f02e97d6d913301f630cadd3ddf75b9e71b5) | harry0703 |
-| 2026-12-29 | [Merge pull request #2058 from liugedragon/fix/finish-keyword-round-af…](https://github.com/harry0703/MoneyPrinterTurbo/commit/454beaa79f5530c2e1737badbd8120260d42ed2c) | harry0703 |
-| 2026-12-29 | [Merge pull request #2057 from liugedragon/fix/compose-hangul-narration](https://github.com/harry0703/MoneyPrinterTurbo/commit/f0ffed6ee5f23fffbf8415a8e11bb2b46cadd726) | harry0703 |
+| 2026-12-30 | [Merge pull request #2064 from tanecoli/fix/skip-empty-subtitle-overlay](https://github.com/harry0703/MoneyPrinterTurbo/commit/bcd9bdb78fa761ffbdb95edc864330a5a577e914) | harry0703 |
+| 2026-12-30 | [fix(subtitle): render missing numeric glyphs](https://github.com/harry0703/MoneyPrinterTurbo/commit/3146d4870c988af4fca3f9cd49d062c91fee7d17) | harry0703 |
+| 2026-12-30 | [fix(subtitle): render missing numeric glyphs](https://github.com/harry0703/MoneyPrinterTurbo/commit/66d58f88df358bc9f32c94ead3a6baa04858ab09) | harry0703 |
+| 2026-12-30 | [Merge pull request #2072 from liugedragon/fix/webui-task-folder-uris](https://github.com/harry0703/MoneyPrinterTurbo/commit/71cff67175794ead22dc868a9cca939ccd628187) | harry0703 |
+| 2026-12-30 | [Merge pull request #2075 from Aman4563/fix/webui-saved-font-size](https://github.com/harry0703/MoneyPrinterTurbo/commit/57adee5dcdae0621707de2151a1422af32e69111) | harry0703 |
+| 2026-12-30 | [Merge pull request #2087 from liugedragon/fix/reject-empty-project-re…](https://github.com/harry0703/MoneyPrinterTurbo/commit/9f5bcc7e2e392539155acba02ed4770da188531e) | harry0703 |
+| 2026-12-30 | [Merge pull request #2065 from liugedragon/fix/reject-partial-project-…](https://github.com/harry0703/MoneyPrinterTurbo/commit/ff83ef7cc22056566a018041d0e7bac31e1db1ce) | harry0703 |
+| 2026-12-30 | [Merge pull request #2088 from iskhakovzak/fix/whisper-caption-abbrevi…](https://github.com/harry0703/MoneyPrinterTurbo/commit/b598486033561b5e9291fa30d9e8dc3d94868902) | harry0703 |
+| 2026-12-30 | [Merge pull request #2085 from Jameslaim/fix/indic-abbreviations](https://github.com/harry0703/MoneyPrinterTurbo/commit/8ba1ab4699df572b9cb0565647b9a51889792e37) | harry0703 |
+| 2026-12-30 | [Merge pull request #2083 from liugedragon/fix/wrap-decomposed-hangul-…](https://github.com/harry0703/MoneyPrinterTurbo/commit/85a1252df9e47675312ebae357f2dfe0fb205d67) | harry0703 |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

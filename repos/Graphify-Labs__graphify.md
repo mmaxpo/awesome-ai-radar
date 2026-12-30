@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 166.3k |
+| ⭐ **Stars** | 166.9k |
 | 🍴 **Forks** | 16.1k |
 | 🐞 **Open issues + PRs** | [2.1k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `graphrag` `knowledge-graph` `codex` `openclaw` `skills` `antigravity` `gemini` `leiden` `rag` `tree-sitter` `ai-agents` `ast` `code-analysis` `code-search` `cursor` `developer-tools` `llm` `mcp` `graphify` |
-| 🕒 **Last activity** | 2026-12-28 (today) |
+| 🕒 **Last activity** | 2026-12-29 (today) |
 | 📅 **Created** | 2026-04-03 |
-| 📦 **Latest release** | [v0.9.137](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.137) — 2026-12-28 |
+| 📦 **Latest release** | [v0.9.138](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.138) — 2026-12-29 |
 | 🌿 **Default branch** | `v8` |
-| 💾 **Size** | 40.7 MB |
+| 💾 **Size** | 41.5 MB |
 | 🌐 **Website** | graphify.com |
 
 ## 📦 Recent releases
 
+### [v0.9.138](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.138) — graphify 0.9.138
+<sub>2026-12-29 · today</sub>
+
+> Call-binding accuracy fixes across several languages, a path-traversal fix in the terse CLI commands, and a bitemporal history correctness fix. The C#, PHP, Swift, Ruby, Kotlin, Java, Scala, C++, and Python changes alter AST-cached extraction output, so the AST cache schema is bumped (72 to 73) and cached extractions for those languages re-run on the first build after upgrading.
+> **Security**
+> - **terse** `graphify def` and `graphify chain` read a node's source line by joining the node's `source_file` field to the graph root with no confinement check, so a crafted or shared `graph.json` pointing at `../`, an absolute path, or an in-root symlink could make the command print the contents of files outside the graph root. The read now goes through the same `_resolve_inside` confinement helper the section reader uses, which resolves the path (normalizing `..` and following symlinks) and refuses anything that lands outside the root, while legitimate in-root reads are unaffected. #6379. Thanks @Ayushdevo.
+> **Call graph**
+> - **csharp** A same-file `new Type()` or `new Ns.Type()` bound to whichever same-named type was declared last in the file, ignoring namespaces, because the lookup used a file-wide bare-name map. It now binds to the type in scope for the caller's namespace (walking outward and failing closed when ambiguous), and qualified `new Ns.Type()` matches the full path. #6373. Thanks @Gaurav-meena95.
+> - **php** A bare `foo()` call could bind to a same-named class method, and a later-defined method could shadow a real free function. PHP is now excluded from method binding for bare calls on both the in-file and cross-file paths, so a bare call reaches only a free function while `$obj->foo()` and `Class::foo()` still bind to the method. #6374. Thanks @Gaurav-meena95.
+> …
+
 ### [v0.9.137](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.137) — v0.9.137 — Blood AST extractor and constructor call edges
-<sub>2026-12-28 · yesterday</sub>
+<sub>2026-12-28 · 2d ago</sub>
 
 > Upgrades the Blood extractor to a real tree-sitter AST pass behind an optional dependency, and points construction call edges at the constructor in five more languages. Cached extractions for affected files re-run on the first build after upgrading (the AST cache is namespaced by version); no schema bump.
 > **Blood**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.9.136](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.136) — v0.9.136 — Bitemporal history layer
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-27 · 2d ago</sub>
 
 > **Bitemporal history layer**
 > graphify can now keep an append-only **bitemporal history** beside `graph.json` so you can query the graph over time. Add `--history` and every rebuild folds into `graphify-out/history.json`, across three independent axes — **valid time**, **transaction time**, and **git commit** — and facts are never deleted (a symbol or edge that disappears has its interval closed; every prior version stays queryable).
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.9.135](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.135)
-<sub>2026-12-27 · yesterday</sub>
+<sub>2026-12-27 · 2d ago</sub>
 
 > **0.9.135**
 > Adds **Blood** as a new extractable language.
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.9.134](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.134) — 0.9.134
-<sub>2026-12-26 · 2d ago</sub>
+<sub>2026-12-26 · 3d ago</sub>
 
 > A new-language receiver-resolution wave plus a set of incremental/watch correctness fixes. The Scala, Ruby, Zig, Dart, OCaml, PowerShell and Rust extractor changes alter extraction output, so the AST cache schema bumps (71 to 72) and those inputs re-extract on the first build after upgrading; the bare JS/TS call fix also re-extracts cached Astro files. The remaining incremental/watch fixes need no rebuild.
 > **New-language call resolution**
@@ -79,31 +90,20 @@
 > - **rust** a method call on a chained field receiver (`Builder::new().build().run()`, `self.helper().ping()`) resolves through its return type and fails closed when the type is unresolved (#6311, thanks @Gaurav-meena95).
 > …
 
-### [v0.9.133](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.133) — 0.9.133
-<sub>2026-12-23 · 5d ago</sub>
-
-> A resolver-accuracy and incremental-correctness release across Rust, Kotlin, Java, C#, Objective-C, Pascal, Python, TypeScript/JavaScript and PHP, plus a set of watch/incremental fixes. The Rust, Kotlin, Java, C#, Objective-C, Pascal and Python extractor changes alter extraction output, so the AST cache schema bumps (70 to 71) and those inputs re-extract on the first build after upgrading; the TS/JS fixes and the watch/incremental fixes need no rebuild.
-> **Rust**
-> - Method calls resolve on struct-literal receivers (#6243) and chained factory receivers (#6245). Thanks @Gaurav-meena95.
-> **Kotlin**
-> - Same-file object calls resolve through their declared owner (#6234); chained calls no longer bind to unrelated anonymous objects (#6235); a parameter that shadows a member call is respected (#6237). Thanks @xiongjianxu. `super.method()` resolves along the base chain (#6238, thanks @Gaurav-meena95).
-> **Java**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [feat: Blood AST extractor, dotted-call dispatch, and constructor call…](https://github.com/Graphify-Labs/graphify/commit/1ecd1cd3829bd02332ef0f11e3ea66ded9602560) | safishamsi |
-| 2026-12-27 | [docs(readme): convert dense env-var and labeling sections to tables (…](https://github.com/Graphify-Labs/graphify/commit/422a14e288d63f53c623c2fa937d54a068842e7a) | safishamsi |
-| 2026-12-27 | [Bump pypdf floor to 7.2.0 (fixes CMap memory-exhaustion DoS) (#6370)](https://github.com/Graphify-Labs/graphify/commit/0f4dcb5987de5cebb388b9666c6a11c07a6c74a0) | safishamsi |
-| 2026-12-27 | [Release 0.9.136: bitemporal history layer and Blood extractor refinem…](https://github.com/Graphify-Labs/graphify/commit/3bd47f0a484eb7639b5ad72045c7544460b64461) | safishamsi |
-| 2026-12-27 | [chore(release): 0.9.135](https://github.com/Graphify-Labs/graphify/commit/7944ad69ac8293b9c39ed345de0f5b47b6b06ab7) | safishamsi |
-| 2026-12-27 | [feat(blood): add Blood language extractor](https://github.com/Graphify-Labs/graphify/commit/844e7afee599fb898468d3368018553da1cbbd44) | safishamsi |
-| 2026-12-26 | [chore(release): 0.9.134](https://github.com/Graphify-Labs/graphify/commit/64c17f0f08cccbb0ac08a538d5879ddf136c4352) | safishamsi |
-| 2026-12-26 | [fix(js): keep the calls edge when a file imports and calls the same s…](https://github.com/Graphify-Labs/graphify/commit/ffa17e5e1cdfd2933db85320a426c06789d413d0) | ibraheem-latif |
-| 2026-12-26 | [fix(extract): do not bind bare JS/TS calls to class methods (#6298)](https://github.com/Graphify-Labs/graphify/commit/4c83209671e9a575a8ad6b3efba4663fb26a761d) | krishna-bairagi |
-| 2026-12-26 | [chore(schema): bump AST cache 71->72 for the new-language + bare-call…](https://github.com/Graphify-Labs/graphify/commit/e6f192841ab038d95b2e608ebde60650a783ef1c) | safishamsi |
+| 2026-12-29 | [Merge pull request #6415 from Graphify-Labs/fix/history-batch](https://github.com/Graphify-Labs/graphify/commit/5e47ba759087462481ac1903a94134d394b83c48) | TPAteeq |
+| 2026-12-29 | [docs(changelog): say what older histories and stores need](https://github.com/Graphify-Labs/graphify/commit/e47bca84cace2dc7cb7a5889541eda1aeefbcefa) | TPAteeq |
+| 2026-12-29 | [chore: bump version to 0.9.139 and sync plugin manifests](https://github.com/Graphify-Labs/graphify/commit/62986d70884135f0cfc15c6a4796a57bb9216fc5) | TPAteeq |
+| 2026-12-29 | [docs(changelog): 0.9.139](https://github.com/Graphify-Labs/graphify/commit/68e279ea88560e593dde86acdc7fc6528fcb1512) | TPAteeq |
+| 2026-12-29 | [Merge #6385](https://github.com/Graphify-Labs/graphify/commit/54dafca66707f46077bfc0a1cbfc7d517a5144e0) | TPAteeq |
+| 2026-12-29 | [Merge #6406](https://github.com/Graphify-Labs/graphify/commit/66666ad49592f070044eaf9e9d9f09f499e0b24b) | TPAteeq |
+| 2026-12-29 | [Merge #6405](https://github.com/Graphify-Labs/graphify/commit/a398db74d0e204833febe0b25f2d3c25085d4bca) | TPAteeq |
+| 2026-12-29 | [Merge #6384](https://github.com/Graphify-Labs/graphify/commit/813a5396f279087a40f474215eab6a6d7862a794) | TPAteeq |
+| 2026-12-29 | [chore: sync plugin manifests to 0.9.138](https://github.com/Graphify-Labs/graphify/commit/e235b99993c606bdf8af904784fb4562b80e2d79) | safishamsi |
+| 2026-12-29 | [chore: bump version to 0.9.138](https://github.com/Graphify-Labs/graphify/commit/978cd21b80b090c1139b202c10f3373ff6ba7ffc) | safishamsi |
 
 [See all commits ↗](https://github.com/Graphify-Labs/graphify/commits)
 

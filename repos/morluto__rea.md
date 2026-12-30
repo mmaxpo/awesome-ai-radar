@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 515.1k |
-| 🍴 **Forks** | 122.0k |
+| ⭐ **Stars** | 516.6k |
+| 🍴 **Forks** | 122.2k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/morluto/rea/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 5% · Python 2% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `java` `cpp` `rust` `react` `html` `blood` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 462.9 MB |
+| 💾 **Size** | 483.2 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
 ### [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — rea-agents: v7.2.0
-<sub>2026-12-17 · 12d ago</sub>
+<sub>2026-12-17 · 13d ago</sub>
 
 > **[7.2.0](https://github.com/morluto/rea/compare/rea-agents-7.1.0...rea-agents-7.2.0) (2026-12-16)**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — rea-agents: v7.1.0
-<sub>2026-12-09 · 19d ago</sub>
+<sub>2026-12-09 · 20d ago</sub>
 
 > **[7.1.0](https://github.com/morluto/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-09)**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
-<sub>2026-11-30 · 29d ago</sub>
+<sub>2026-11-30 · 1mo ago</sub>
 
 > **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [fix(setup): keep the suggested command free of blocked agents](https://github.com/morluto/rea/commit/21172f37755b0652edfe47a67bbd806ea7751398) | gensokyo-dev |
-| 2026-12-29 | [fix(setup): name detected agents that cannot use REA](https://github.com/morluto/rea/commit/bc70b5c4a5a4a5cd847edda0c7c53baa9d47932e) | gensokyo-dev |
-| 2026-12-29 | [fix(setup): say how to continue when an agent cannot be set up](https://github.com/morluto/rea/commit/44407b541e81f1cf0b20308baf16de8c95e74dbe) | gensokyo-dev |
-| 2026-12-29 | [fix(setup): say where a settings file is broken in plain words](https://github.com/morluto/rea/commit/289e60e9e630a293f395cd87ca2d6f38cbe46982) | gensokyo-dev |
-| 2026-12-29 | [fix(setup): say that pkexec is missing](https://github.com/morluto/rea/commit/4fecc4ea463eef72fac5e3165cdf14589dabb415) | gensokyo-dev |
-| 2026-12-29 | [refactor(hopper): record which install program is missing](https://github.com/morluto/rea/commit/a3d6688ba46ef5148dd012dc8d672e5da4b41ead) | gensokyo-dev |
-| 2026-12-29 | [docs(install): state which Bun release runs REA](https://github.com/morluto/rea/commit/a5a8f0d2f6fb39d7102dd97f0813ea2f33d82831) | gensokyo-dev |
-| 2026-12-29 | [fix(cli): name the Bun release REA needs](https://github.com/morluto/rea/commit/a08dc2956f7b59bbc447652904fef475a46d2795) | gensokyo-dev |
-| 2026-12-29 | [fix(website): install the latest release from the setup page](https://github.com/morluto/rea/commit/37d62ba987434cd55e7e9e17da47ad31b5ca90ff) | gensokyo-dev |
-| 2026-12-29 | [docs(install): install the latest release in the curl example](https://github.com/morluto/rea/commit/5c2092cfd84775d3d8bf6d9bc0124a36008063f9) | gensokyo-dev |
+| 2026-12-30 | [test(ghidra): share the Java probe setup (#26827)](https://github.com/morluto/rea/commit/ffd27c1e144f44cfb05b684465e4eba029cb7baa) | morluto |
+| 2026-12-30 | [fix(lfs): report pointers with blank lines as Git LFS files (#26814)](https://github.com/morluto/rea/commit/d286926b7c4b3252060bb1113b5059428f144be2) | XiaoBinGan |
+| 2026-12-30 | [test(artifact): drop repeated directory identity cases (#26826)](https://github.com/morluto/rea/commit/bfda597b5f958c9fa86c0817ad0d5a8e36358d44) | morluto |
+| 2026-12-30 | [test(evidence): drop repeated reference source cases (#26824)](https://github.com/morluto/rea/commit/edb7a7b0ed151914d2654f4ff790cf80d323bfe5) | morluto |
+| 2026-12-30 | [test(setup): set fixture permissions independently of umask (#26823)](https://github.com/morluto/rea/commit/e9ebc8485fe88343522aaf714feb919ff0484456) | vincentkoc |
+| 2026-12-30 | [fix(setup): keep agent selection available with --skill=false (#26620)](https://github.com/morluto/rea/commit/1d106ba361b06aa42da01de0395be88813f03e5e) | Alok-mad98 |
+| 2026-12-30 | [fix(javascript): show semantic precision keys and defaults across CLI…](https://github.com/morluto/rea/commit/69311b55e367252a80f4c5448a86bce4cc3ed80f) | 2SinceJuly |
+| 2026-12-30 | [fix(ghidra): stop Ghidra when REA is killed (#25808)](https://github.com/morluto/rea/commit/421ad2d048d6d7565f9d2bcd04f8dc91d7f07c54) | mzyazuan12 |
+| 2026-12-30 | [test(javascript): drop a repeated source map path case (#26822)](https://github.com/morluto/rea/commit/4ea38b115b6e8e2670a12057ecc212343f61b460) | morluto |
+| 2026-12-30 | [test(lint): check rule configuration in two linter runs (#26818)](https://github.com/morluto/rea/commit/1843798461fcafb8f20a8241120cbe9c7c813fa6) | morluto |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 
