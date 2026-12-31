@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [6](https://github.com/pypa/pipenv/issues) |
+| 🐞 **Open issues + PRs** | [28](https://github.com/pypa/pipenv/issues) |
 | 💻 **Languages** | Python 85% · HTML 15% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2017-01-20 |
 | 📦 **Latest release** | [v2026.20.3](https://github.com/pypa/pipenv/releases/tag/v2026.20.3) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 240.7 MB |
+| 💾 **Size** | 240.6 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
 ### [v2026.20.3](https://github.com/pypa/pipenv/releases/tag/v2026.20.3) — Release v2026.20.3
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Bug Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.20.2](https://github.com/pypa/pipenv/releases/tag/v2026.20.2) — Release v2026.20.2
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Bug Fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.20.1](https://github.com/pypa/pipenv/releases/tag/v2026.20.1) — Release v2026.20.1
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Bug Fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [v2026.20.0](https://github.com/pypa/pipenv/releases/tag/v2026.20.0) — Release v2026.20.0
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Bug Fixes**
@@ -80,7 +80,7 @@
 > …
 
 ### [v2026.19.0](https://github.com/pypa/pipenv/releases/tag/v2026.19.0) — Release v2026.19.0
-<sub>2026-12-28 · 2d ago</sub>
+<sub>2026-12-28 · 3d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **What's New**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [Merge pull request #7155 from leninworld/fix/script-signal-status](https://github.com/pypa/pipenv/commit/6b82950a28ff002e8599703ebb079fe2503c3315) | matteius |
-| 2026-12-30 | [Merge pull request #7158 from pypa/fix/python-316-prerelease](https://github.com/pypa/pipenv/commit/307c40b335bb29ee0cb87674c1007a0ca2bb068b) | matteius |
-| 2026-12-30 | [fix: preserve Python prereleases when locking and creating projects](https://github.com/pypa/pipenv/commit/1403c946cb4fbe3ce7ffc7133aeb514d70da4ca5) | matteius |
-| 2026-12-30 | [fix: report signals as 128 plus their number in script lists](https://github.com/pypa/pipenv/commit/d94b28c51b8eb265eeb975954d56e67f36d4b7e7) | leninworld |
-| 2026-12-30 | [Merge pull request #7153 from pypa/ci/python-316-alpha](https://github.com/pypa/pipenv/commit/b08036f82cb56150786e3bfc26ba4b16492ddd88) | matteius |
-| 2026-12-30 | [chore: link the Python 3.16 CI release note to #7153](https://github.com/pypa/pipenv/commit/3e226d332d1a45df02a5d1fef8ed5e50f60867aa) | matteius |
-| 2026-12-30 | [chore: test Python 3.16 prereleases on Linux, macOS and Windows](https://github.com/pypa/pipenv/commit/473c39c0cbe8496825ab5f4248edc0dda650a8e5) | matteius |
-| 2026-12-30 | [Merge pull request #7151 from pypa/fix/default-transitive-index](https://github.com/pypa/pipenv/commit/fde96dca1968eddeaeff4c714ecabcb5c8c59087) | matteius |
-| 2026-12-30 | [chore: link the index fix release note to #7151](https://github.com/pypa/pipenv/commit/497791679b72b9314a3a57796ef0d2a14fe141bd) | matteius |
-| 2026-12-30 | [fix: restrict pure-Python resolution to the selected index](https://github.com/pypa/pipenv/commit/65e4cd579a8ddf07caae0efb8833b4605e376d80) | matteius |
+| 2026-12-31 | [Merge pull request #7198 from leninworld/test-activated-restores-state](https://github.com/pypa/pipenv/commit/bede693beca3b9fb31fb375690d3eb3a8b0eb22d) | matteius |
+| 2026-12-31 | [Merge pull request #7199 from leninworld/test-sync-pin-checks](https://github.com/pypa/pipenv/commit/aa26f442291ac26ebd04750234d84697f1435de1) | matteius |
+| 2026-12-31 | [test: check that Environment.activated restores interpreter state](https://github.com/pypa/pipenv/commit/87868c16a475e6ab49d875216f5a9c2b60274f1d) | leninworld |
+| 2026-12-31 | [test: cover sync pin checks for string pins and direct references](https://github.com/pypa/pipenv/commit/3091c5a691a5fb5618c9d0f11ac615294fc70a12) | leninworld |
+| 2026-12-31 | [Merge pull request #7186 from Roshan-w/fix/skip-empty-pip-phase](https://github.com/pypa/pipenv/commit/dff637b256cc0d51c14af0101516caab138b52b7) | matteius |
+| 2026-12-31 | [fix: do not run pip on an empty requirements file](https://github.com/pypa/pipenv/commit/31ca885851e3036cbb3fcd345e410afee3e476a6) | Roshan-w |
+| 2026-12-31 | [Merge pull request #7185 from pypa/fix/twine-wrapped-reports](https://github.com/pypa/pipenv/commit/6fb499d2b8fb04774824735222f235e1472ba4c0) | matteius |
+| 2026-12-31 | [fix: recognize wrapped Twine filenames in publish reports](https://github.com/pypa/pipenv/commit/bc3f32631105bf9ad77486836c1b04414f0a4894) | matteius |
+| 2026-12-31 | [Merge pull request #7160 from Mort1d/fix/upgrade-dev-locked-default-pins](https://github.com/pypa/pipenv/commit/30450660fc3bf9c6f0e7e840799961144b863d6a) | matteius |
+| 2026-12-31 | [fix: keep transitive pins under inactive direct requirements](https://github.com/pypa/pipenv/commit/0e59aa013a9e8de1c7b8726589d83f15508cf4fc) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

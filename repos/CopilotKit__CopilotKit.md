@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 39.5k |
-| 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [531](https://github.com/CopilotKit/CopilotKit/issues) |
+| 🍴 **Forks** | 5.0k |
+| 🐞 **Open issues + PRs** | [538](https://github.com/CopilotKit/CopilotKit/issues) |
 | 💻 **Languages** | TypeScript 80% · Python 6% · MDX 5% · JavaScript 2% · C# 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript` `agent` `agents` `ai-agent` `ai-assistant` `assistant` `copilot` `copilot-chat` `agent-native` `agentic-ai` `assistant-chat-bots` `generative-ui` `js` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | [v1.93.2](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.2) — 2026-12-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 933.0 MB |
+| 💾 **Size** | 932.1 MB |
 | 🌐 **Website** | https://docs.copilotkit.ai |
 
 ## 📦 Recent releases
 
 ### [v1.93.2](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.2)
-<sub>2026-12-26 · 4d ago</sub>
+<sub>2026-12-26 · 5d ago</sub>
 
 > **Fixes**
 > - runtime: checking a frontend tool's arguments now has a fixed upper limit on work. The server no longer checks some JSON Schema keywords (for example pattern, format, uniqueItems, if); check them in your handler if you rely on them. (#8935)
@@ -44,7 +44,7 @@
 > - shared: tool schemas with many nested references no longer lose fields after them. (#8935)
 
 ### [v1.93.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.1)
-<sub>2026-12-20 · 10d ago</sub>
+<sub>2026-12-20 · 11d ago</sub>
 
 > This release fixes a realtime reconnection bug that caused CopilotKit clients to repeatedly fail reconnecting to the realtime gateway, keeping memory, thread, and agent realtime channels alive through gateway and runtime deploys.
 > **Fixes**
@@ -55,7 +55,7 @@
 > …
 
 ### [channels/v0.13.1](https://github.com/CopilotKit/CopilotKit/releases/tag/channels/v0.13.1)
-<sub>2026-12-19 · 10d ago</sub>
+<sub>2026-12-19 · 11d ago</sub>
 
 > This release hardens the WhatsApp webhook server against oversized and slow requests, and fixes channel startup in Worker runtimes like Cloudflare Workers. It also includes a security fix—upgrading is recommended.
 > **Fixes**
@@ -66,7 +66,7 @@
 > …
 
 ### [v1.93.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.0)
-<sub>2026-12-16 · 14d ago</sub>
+<sub>2026-12-16 · 15d ago</sub>
 
 > This release updates the MCP Apps widget sandbox in `@copilotkit/mcp-apps-renderer` ([#8830](https://github.com/CopilotKit/CopilotKit/pull/8830)). We recommend upgrading.
 > **Breaking Changes**
@@ -77,7 +77,7 @@
 > …
 
 ### [v1.92.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.1)
-<sub>2026-12-13 · 17d ago</sub>
+<sub>2026-12-13 · 18d ago</sub>
 
 > This release improves streaming reliability and run handling in the runtime, adds accessibility and production polish to the A2UI and Inspector surfaces, and fixes several chat input and message-queueing issues in React. It also includes a security fix — upgrading is recommended.
 > **Features**
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [fix(showcase): raise aimock substring-shadow ceiling to 143 for #7221…](https://github.com/CopilotKit/CopilotKit/commit/b6c87101d988960d2abe7bb4e7d25ffd8333a757) | jpr5 |
-| 2026-12-29 | [fix(showcase): raise aimock substring-shadow ceiling to 143 for #7221…](https://github.com/CopilotKit/CopilotKit/commit/269bd90c69f91f5edf02205fdce89637ad043d54) | jpr5 |
-| 2026-12-29 | [fix(vue,angular): surface failed MCP Apps tool calls in the activity …](https://github.com/CopilotKit/CopilotKit/commit/3b6a186694e58a7cac7d13412f2d645d6d6ea6ed) | jpr5 |
-| 2026-12-29 | [fix(react-core): surface MCP app tool-call failures instead of an emp…](https://github.com/CopilotKit/CopilotKit/commit/6ee5679f576b04274a6f60a51bcd3c20d5a191fa) | jpr5 |
-| 2026-12-29 | [fix(showcase): preserve LangGraph Python async note results across tu…](https://github.com/CopilotKit/CopilotKit/commit/a82e161fc1f17abe2a0ec8db3692cec650133732) | jpr5 |
-| 2026-12-29 | [fix(release): make AI release-notes fallback loud in GitHub Actions (…](https://github.com/CopilotKit/CopilotKit/commit/4d9ecf56848c447b7f8108e4636c5016ea542bbf) | jpr5 |
-| 2026-12-29 | [ci(ghcr-audit): alert Slack when the audit fails; require a classic P…](https://github.com/CopilotKit/CopilotKit/commit/4dad5b8373957f5d6d3012a7c3dfd87c7e630e9d) | jpr5 |
-| 2026-12-28 | [fix(runtime): use @ag-ui/core 1.0.9 (#8970)](https://github.com/CopilotKit/CopilotKit/commit/b828c0336d1e498fe1407e1ad78489e079b46d75) | jpr5 |
-| 2026-12-28 | [fix(showcase): archive old Omnara fixture agents (#8967)](https://github.com/CopilotKit/CopilotKit/commit/ab699430dfd361fe573a0d1944c92a3a31e645cc) | jpr5 |
-| 2026-12-28 | [fix(showcase): read every environment in the compatibility report (#8…](https://github.com/CopilotKit/CopilotKit/commit/5741d6b7f5813542468c68003c0aed345061b4a8) | jpr5 |
+| 2026-12-31 | [fix(runtime): keep run events until Intelligence accepts them (#9011)](https://github.com/CopilotKit/CopilotKit/commit/019f143ba2b9b4e061b84427b85dd512de7318ef) | jpr5 |
+| 2026-12-31 | [fix(runtime): keep run events until Intelligence accepts them](https://github.com/CopilotKit/CopilotKit/commit/246e0e5c7d69b2af0ed60ce06b6c43ba75d20b3f) | jpr5 |
+| 2026-12-30 | [fix(runtime-ruby): track MCP tool calls per run (#9009)](https://github.com/CopilotKit/CopilotKit/commit/f3063f350872357d947bebbdd51d9d8d47265eb6) | jpr5 |
+| 2026-12-30 | [fix(runtime-ruby): track MCP tool calls per run](https://github.com/CopilotKit/CopilotKit/commit/a3413edb11d859c6e7ce5c10a32b13d81860acfc) | jpr5 |
+| 2026-12-30 | [fix(runtime): run only MCP tool calls issued in the current run (Pyth…](https://github.com/CopilotKit/CopilotKit/commit/01a8a6e4a56e29995b847668cf7fbd9db0c92ea0) | jpr5 |
+| 2026-12-30 | [fix(runtime-go): execute an MCP call started more than once at most once](https://github.com/CopilotKit/CopilotKit/commit/981a15cc82d4572ec73cb4d5aa011087dd6d90bb) | jpr5 |
+| 2026-12-30 | [fix(runtime-dotnet): keep MCP calls started again without arguments open](https://github.com/CopilotKit/CopilotKit/commit/9575e822a400078dd05a0e7a2ba8ca907e4cb3bc) | jpr5 |
+| 2026-12-30 | [fix(runtime-ruby): track MCP calls across several runs in one stream](https://github.com/CopilotKit/CopilotKit/commit/36fcafad4098895e496625b7845ed9feb9f91dbd) | jpr5 |
+| 2026-12-30 | [fix(runtime-python): track MCP calls across several runs in one stream](https://github.com/CopilotKit/CopilotKit/commit/a5a41ed5b8b7205ca165f38cc4c92cc23033b25d) | jpr5 |
+| 2026-12-30 | [fix(runtime-go): leave a call started again without its arguments open](https://github.com/CopilotKit/CopilotKit/commit/f92246e6f49d2eebe82101880ed111790db8860a) | jpr5 |
 
 [See all commits ↗](https://github.com/CopilotKit/CopilotKit/commits)
 

@@ -22,29 +22,29 @@
 |---|---|
 | ⭐ **Stars** | 51.2k |
 | 🍴 **Forks** | 4.8k |
-| 🐞 **Open issues + PRs** | [286](https://github.com/mudler/LocalAI/issues) |
+| 🐞 **Open issues + PRs** | [316](https://github.com/mudler/LocalAI/issues) |
 | 💻 **Languages** | Go 72% · JavaScript 17% · C++ 3% · TypeScript 2% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `ai` `llm` `stable-diffusion` `api` `tts` `musicgen` `audio-generation` `image-generation` `text-generation` `rerank` `distributed` `libp2p` `decentralized` `object-detection` `mcp` `agents` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2023-03-18 |
 | 📦 **Latest release** | [v5.3.1](https://github.com/mudler/LocalAI/releases/tag/v5.3.1) — 2026-12-23 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 317.8 MB |
+| 💾 **Size** | 315.0 MB |
 | 🌐 **Website** | https://localai.io |
 
 ## 📦 Recent releases
 
-### [dev-master](https://github.com/mudler/LocalAI/releases/tag/dev-master) — Development build (822d47c) _(pre-release)_
-<sub>2026-12-15 · 14d ago</sub>
+### [dev-master](https://github.com/mudler/LocalAI/releases/tag/dev-master) — Development build (f5cfe4a) _(pre-release)_
+<sub>2026-12-15 · 15d ago</sub>
 
-> Commit: 822d47cf00c68959ff70a78472ba345b1c1c9f38
-> Date: 2026-12-30T07:09:00Z
-> Subject: docs(llama-cpp): record the GB10 check of the expert tiles kernel
+> Commit: f5cfe4a85c3730f0aba35a28e9b0156479cbd444
+> Date: 2026-12-31T12:30:53Z
+> Subject: perf(llama-cpp): draft at every step with one DFlash stream
 > This is an unsupported development build of the master branch. Use a release for anything that matters.
 
 ### [v5.3.1](https://github.com/mudler/LocalAI/releases/tag/v5.3.1)
-<sub>2026-12-23 · 6d ago</sub>
+<sub>2026-12-23 · 7d ago</sub>
 
 > LocalAI 5.3.1 is out!
 > A patch release for 5.3.0. It fixes high host memory use in the llama.cpp backend and collects fixes for the APIs, gallery installs and several backends.
@@ -55,7 +55,7 @@
 > …
 
 ### [v5.3.0](https://github.com/mudler/LocalAI/releases/tag/v5.3.0)
-<sub>2026-12-18 · 11d ago</sub>
+<sub>2026-12-18 · 12d ago</sub>
 
 > <p align="center">
 >   <em><img width="1600" height="640" alt="header-banner" src="https://github.com/user-attachments/assets/e591078d-9e1c-4100-a206-77d189242242" /></em>
@@ -66,7 +66,7 @@
 > …
 
 ### [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)
-<sub>2026-12-05 · 25d ago</sub>
+<sub>2026-12-05 · 26d ago</sub>
 
 > <h1 align="center">
 >   <br>
@@ -77,7 +77,7 @@
 > …
 
 ### [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1)
-<sub>2026-11-30 · 29d ago</sub>
+<sub>2026-11-30 · 1mo ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [fix(distributed): probe a replica again after a call that found no co…](https://github.com/mudler/LocalAI/commit/ed1e008b489f83523a423af004730d9cbe9e12f4) | mudler |
-| 2026-12-30 | [fix(distributed): promote a node only when a route works](https://github.com/mudler/LocalAI/commit/4019e1ef235b4c49c020c34e26b883536fbbc55e) | mudler |
-| 2026-12-30 | [test(e2e): cover the cluster copy with two workers](https://github.com/mudler/LocalAI/commit/1e9f0cc100b1d4e6b87c78931314fb25a672880f) | mudler |
-| 2026-12-30 | [feat(ui): add the cluster copy settings and status](https://github.com/mudler/LocalAI/commit/bd640465ad6947f8d430a873df0d7860aa2fe2c5) | mudler |
-| 2026-12-30 | [feat(prompt-cache): keep a cluster copy of the disk prompt cache](https://github.com/mudler/LocalAI/commit/9c7f8deb360accdf87ad986d87f55e59452f0307) | mudler |
-| 2026-12-30 | [feat(llama-cpp): prepare the disk prompt cache for use by several nodes](https://github.com/mudler/LocalAI/commit/48d79525cc3dfdfa042e954f3f984414b506e9d0) | mudler |
-| 2026-12-30 | [fix(worker): let the ordered shutdown end before the process exits](https://github.com/mudler/LocalAI/commit/eb83b4739fb4c87d695202ba445f2fbec7d998e7) | mudler |
-| 2026-12-30 | [fix(distributed): write the sha256 sidecar of a file staged from S3](https://github.com/mudler/LocalAI/commit/f18e8c90b7f9de2ae0d96337c57e128deb018df3) | mudler |
-| 2026-12-30 | [fix(llama-cpp): copy two missing tests into the grpc-server tree](https://github.com/mudler/LocalAI/commit/789ef8a33593b784ead5c26611406531ac352ccb) | mudler |
-| 2026-12-30 | [feat(addons): add `local-ai addons lint` (LAI-56 F1) (#14375)](https://github.com/mudler/LocalAI/commit/ccce85dfc65bf77a335392ac8c2518fb808e59a4) | rapidfix |
+| 2026-12-31 | [perf(llama-cpp): draft at every step with one DFlash stream](https://github.com/mudler/LocalAI/commit/f5cfe4a85c3730f0aba35a28e9b0156479cbd444) | mudler |
+| 2026-12-31 | [perf(llama-cpp): use the 4096 prompt chunk on a default load, with th…](https://github.com/mudler/LocalAI/commit/cc068fbcff08d8eb195884640ba06613556306ce) | mudler |
+| 2026-12-31 | [fix(ui): style the gallery simulator and move it next to model import…](https://github.com/mudler/LocalAI/commit/3ea6904c40a96266d27b4e3967b70a02b6f17c5c) | mudler-agent |
+| 2026-12-31 | [feat: MiniCPM-o 5.5 any-to-any (chat audio output, tools, realtime) o…](https://github.com/mudler/LocalAI/commit/0e8a4dc942a744da4b01a97d0f6231bff6013acd) | mudler-agent |
+| 2026-12-31 | [feat(llama-cpp): add the act_type option for --act-type (#14417)](https://github.com/mudler/LocalAI/commit/324a3405341b1684661ada97c667bf5f90ff5189) | rapidfix |
+| 2026-12-31 | [fix(ci): Qwen-Image 2.1 Turbo in the model library, host independent …](https://github.com/mudler/LocalAI/commit/e1b33169916b196aa156816d65ef95a4687cd632) | rapidfix |
+| 2026-12-31 | [fix(ui): list localai_verify_ids once in the GB10 runtime fixture](https://github.com/mudler/LocalAI/commit/84ca080c3cd0967df1a49fceee0ee27145f39409) | mudler |
+| 2026-12-31 | [feat(llama-cpp): pick the tokens of the verify rows on the GPU](https://github.com/mudler/LocalAI/commit/89e4b6859e3ed549d370090ff4ee401233f51e85) | mudler |
+| 2026-12-31 | [perf(llama-cpp): use the 4096 prompt chunk with one slot on shared-me…](https://github.com/mudler/LocalAI/commit/4512a944bcf93c88179e0a4af850c4c384f6dc87) | mudler |
+| 2026-12-31 | [perf(llama-cpp): run the attention gate fusion on GB10 again (0366)](https://github.com/mudler/LocalAI/commit/5bd8cc39c9eb435d13a300e06fde206aa2c2cd32) | mudler |
 
 [See all commits ↗](https://github.com/mudler/LocalAI/commits)
 

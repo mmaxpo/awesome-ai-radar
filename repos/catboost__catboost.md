@@ -26,7 +26,7 @@
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Update contrib/libs/flatbuffers to 24.12.23](https://github.com/catboost/catboost/commit/23da643cd2463f0ab2692cc591f7c56bb7a2edd7) | robot-piglet |
-| 2026-12-29 | [Detect occupied IPv4 and IPv6 ports on macOS in Python PortManager](https://github.com/catboost/catboost/commit/6d3aa9eebb329a987ae4ed75df08a76a171045c7) | stupidhobbit |
-| 2026-12-29 | [Register PyOS_getsig and PyOS_setsig in library/python/symbols](https://github.com/catboost/catboost/commit/4353c9b5f957cda6ac540ebd8254dff9d87d3e18) | shadchin |
-| 2026-12-28 | [Intermediate changes](https://github.com/catboost/catboost/commit/47bc2706cbacad49fd5a4ad7e83a21bb017af6ea) | robot-piglet |
-| 2026-12-28 | [Ждать завершения процесса по pidfd в yatest на Linux](https://github.com/catboost/catboost/commit/59a6016703e75a2864f81793f1f60185d9816857) | oleksii |
-| 2026-12-28 | [Choose between dynamic and static linking using environment variables…](https://github.com/catboost/catboost/commit/d4cba59b815ca8f7083e0ffe3b25cda12315bf80) | andrey-khropov |
-| 2026-12-28 | [Fix and generalize bindings generation and linking options for static…](https://github.com/catboost/catboost/commit/9686b2e1d6a5a35be87320d4394e30ee4302eec9) | andrey-khropov |
-| 2026-12-28 | [Use Y_NO_UNIQUE_ADDRESS instead [[no_unique_address]] for Windows builds](https://github.com/catboost/catboost/commit/7077bc9bdbf4acd7ecd63e92445d1071edda261e) | yuri-pechatnov |
-| 2026-12-28 | [YTFLOW: Allow empty deleters to share storage in ref-counted wrappers](https://github.com/catboost/catboost/commit/9310a6e1652ab58ef3b8e2010644d1ed7b6a7b3d) | yuri-pechatnov |
-| 2026-12-28 | [Make CatBoost LDA projections deterministic for ranking and regression](https://github.com/catboost/catboost/commit/5ba3991ce6f08be1051f997a24990deff20c05b1) | tobo |
+| 2026-12-31 | [Don't sync contrib/crates.](https://github.com/catboost/catboost/commit/4dc89263441059ff4ae2d9917b38ac171d7442ba) | andrey-khropov |
+| 2026-12-31 | [Don't sync build/sysincl.](https://github.com/catboost/catboost/commit/5ef208b0d607886d2a48c64e6399a94cf9092c47) | andrey-khropov |
+| 2026-12-31 | [Exclude python 3.9 and 3.10 packages from releases.](https://github.com/catboost/catboost/commit/8a1627e176c97111e67439728f61c3a505088584) | andrey-khropov |
+| 2026-12-31 | [Use multliple JDK versions for Spark deployment.](https://github.com/catboost/catboost/commit/c64971a7a60bafb87554c70868d9c6795e8d6b60) | andrey-khropov |
+| 2026-12-31 | [Retry in PortManager.get_tcp_and_udp_port when the UDP port is busy](https://github.com/catboost/catboost/commit/8aac9b2683c3bd199dab2be5eba4c4a1dc640045) | shadchin |
+| 2026-12-31 | [[Rust] Pass the macOS SDK to build scripts targeting macOS](https://github.com/catboost/catboost/commit/cf958fd4065202099327e90df2bb0c83278af28d) | 4JustMe4 |
+| 2026-12-30 | [Bump ws from 8.23.1 to 8.23.4 in /catboost/python-package/catboost/wi…](https://github.com/catboost/catboost/commit/f7575ed5a3e4b5e3756c2f22c174dc19e10ac67a) | dependabot[bot] [49699333+dependabot |
+| 2026-12-30 | [Bump postcss-selector-parser from 6.1.5 to 6.1.6 in /catboost/python-…](https://github.com/catboost/catboost/commit/7872247e8343ea7ee1ca7bb240815e74801e56c1) | dependabot[bot] [49699333+dependabot |
+| 2026-12-30 | [Preserve JVM crash logs and Surefire reports on CI failures](https://github.com/catboost/catboost/commit/1781277cf310b113cffd3b48fa3ebfe964ec82cb) | SergeevVladislav |
+| 2026-12-30 | [remove conversation stack -> registers -> stack -> registers in some …](https://github.com/catboost/catboost/commit/4e5405bb67e87e822128672a9f865bb2efbc7b63) | ilnurkh |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

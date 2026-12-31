@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 14.9k |
+| ⭐ **Stars** | 15.0k |
 | 🍴 **Forks** | 1.3k |
-| 🐞 **Open issues + PRs** | [202](https://github.com/openai/codex-security/issues) |
+| 🐞 **Open issues + PRs** | [192](https://github.com/openai/codex-security/issues) |
 | 💻 **Languages** | TypeScript 95% · JavaScript 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-security` `application-security` `cli` `code-scanning` `codex` `codex-security` `cybersecurity` `devsecops` `nodejs` `npm` `openai` `sdk` `security` `typescript` `vulnerability-scanning` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-07-13 |
 | 📦 **Latest release** | [action-v0.17.0](https://github.com/openai/codex-security/releases/tag/action-v0.17.0) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 122.8 MB |
+| 💾 **Size** | 122.7 MB |
 | 🌐 **Website** | https://developers.openai.com/codex/security |
 
 ## 📦 Recent releases
 
 ### [action-v0.17.0](https://github.com/openai/codex-security/releases/tag/action-v0.17.0) — Codex Security GitHub Action 0.17.0
-<sub>2026-12-23 · 6d ago</sub>
+<sub>2026-12-23 · 7d ago</sub>
 
 > GitHub Action for [Codex Security 0.17.0](https://github.com/openai/codex-security/releases/tag/npm-v0.17.0).
 > Installs `@openai/codex-security@0.17.0`.
@@ -45,7 +45,7 @@
 > ```
 
 ### [npm-v0.17.0](https://github.com/openai/codex-security/releases/tag/npm-v0.17.0) — Codex Security 0.17.0
-<sub>2026-12-23 · 6d ago</sub>
+<sub>2026-12-23 · 7d ago</sub>
 
 > **Highlights**
 > `cs patch --mode multi-pass` now applies the best reviewed patch even if every candidate scores below 7/10. The CLI shows the score and the judge’s full feedback in the terminal and in draft pull or merge requests. The [multi-pass skill](https://github.com/openai/codex-security/blob/npm-v0.17.0/docs/multi-pass.md#propose-a-patch-in-the-plugin) returns the reviewed diff and leaves your checkout unchanged.
@@ -56,7 +56,7 @@
 > …
 
 ### [action-v0.16.0](https://github.com/openai/codex-security/releases/tag/action-v0.16.0) — Codex Security GitHub Action 0.16.0
-<sub>2026-12-22 · 7d ago</sub>
+<sub>2026-12-22 · 8d ago</sub>
 
 > GitHub Action for [Codex Security 0.16.0](https://github.com/openai/codex-security/releases/tag/npm-v0.16.0).
 > Installs `@openai/codex-security@0.16.0`.
@@ -65,7 +65,7 @@
 > ```
 
 ### [npm-v0.16.0](https://github.com/openai/codex-security/releases/tag/npm-v0.16.0) — Codex Security 0.16.0
-<sub>2026-12-22 · 7d ago</sub>
+<sub>2026-12-22 · 8d ago</sub>
 
 > **Highlights**
 > `cs optimize-container` is now a regular CLI command. It can compare services deployed together, test batch jobs and estimate storage across hosts.
@@ -76,7 +76,7 @@
 > …
 
 ### [action-v0.15.1](https://github.com/openai/codex-security/releases/tag/action-v0.15.1) — Codex Security GitHub Action 0.15.1
-<sub>2026-12-21 · 8d ago</sub>
+<sub>2026-12-21 · 9d ago</sub>
 
 > GitHub Action for [Codex Security 0.15.1](https://github.com/openai/codex-security/releases/tag/npm-v0.15.1).
 > Installs `@openai/codex-security@0.15.1`.
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [fix(linear): exclude duplicate issues from project imports by default…](https://github.com/openai/codex-security/commit/87b3e6040cf353c13d3151c6cfc457c6962f2384) | biru-codeastromer |
-| 2026-12-30 | [fix(cli): complete commands after global options with separate values…](https://github.com/openai/codex-security/commit/bacf4eb18f2074f7235f4a9b9a474de18e4e84ed) | Hughhhhcoder |
-| 2026-12-30 | [fix(validation): distinguish RubyGems platforms from prerelease label…](https://github.com/openai/codex-security/commit/3dd33172ae9023604f6e30ea9e317b1bedf57e8e) | thylinao1 |
-| 2026-12-30 | [fix(imports): reject impossible Endor dates before UTC conversion (#4…](https://github.com/openai/codex-security/commit/9b0ef2738b82b8d7fc13a3394d5f722e7c22bd52) | dipeshbabu |
-| 2026-12-30 | [fix(publish): accept ChatGPT logins with a saved API key for Cloud (#…](https://github.com/openai/codex-security/commit/8a04cb9c8c03fb503728793d1f1581cda31b0ec1) | biru-codeastromer |
-| 2026-12-30 | [fix(cli): align patch inventory and risk assessment for supplied issu…](https://github.com/openai/codex-security/commit/0ca99588b3f5fa8ca988e5eeda1bb5570a9a6e4d) | biru-codeastromer |
-| 2026-12-30 | [fix(publish): prevent truncated Linear publication JSON on Node 22 (#…](https://github.com/openai/codex-security/commit/851ff61331872a627406f46ead1d94dab12a52ec) | biru-codeastromer |
-| 2026-12-30 | [fix(validation): copy reports when hard links are unsupported (#4497)](https://github.com/openai/codex-security/commit/92fe0e4b7640a562d7bab25cd6ff4bce0563e27f) | biru-codeastromer |
-| 2026-12-30 | [fix(reports): show distinct reproduction and reachability summaries i…](https://github.com/openai/codex-security/commit/ef70808be86ce581dbb80f441d6678f089dcac0f) | biru-codeastromer |
-| 2026-12-30 | [fix(workbench): complete draft scans when findings share a writeup (#…](https://github.com/openai/codex-security/commit/b3051a54bf72007bb4caf8090a785b6ca1e3c938) | biru-codeastromer |
+| 2026-12-30 | [test: consolidate SDK, CLI, scanner and release contract checks (#4540)](https://github.com/openai/codex-security/commit/a843a8ccf00260c06a853838d94bee989088efaa) | mldangelo-oai |
+| 2026-12-30 | [test: verify Workbench state and worker recovery directly (#4541)](https://github.com/openai/codex-security/commit/27d0a0d4de1120514ea4cfe3620036c2841d85eb) | mldangelo-oai |
+| 2026-12-30 | [test(dedupe): verify home settings when a scan selects a managed logi…](https://github.com/openai/codex-security/commit/e7a4396ae863ff31f429375d15e28d433c2d1ddc) | mldangelo-oai |
+| 2026-12-30 | [refactor(sdk): validate saved patch runs and type CLI and plugin inte…](https://github.com/openai/codex-security/commit/6b3330dd8564f0eb44c2564ceda56f2047b6c3f2) | mldangelo-oai |
+| 2026-12-30 | [refactor(sdk): share patch review and publication state (#4410)](https://github.com/openai/codex-security/commit/8768d18969313c0da02b4cb8c9e99fb36a1b9e83) | mldangelo-oai |
+| 2026-12-30 | [fix(cli)!: make MCP info use only server-selected configuration (#4450)](https://github.com/openai/codex-security/commit/21c9d2e4500b474d8cf4a657bf77946498427b88) | mldangelo-oai |
+| 2026-12-30 | [fix(cli): keep the bulk scan inventory in the reviewed directory (#4424)](https://github.com/openai/codex-security/commit/9a1060a33c9904ab8fff8c43c8687dfb81ff47bd) | mldangelo-oai |
+| 2026-12-30 | [fix(sdk): preserve Linear publication errors when Codex cannot spawn …](https://github.com/openai/codex-security/commit/fa1303b29d33d7b0b676981a4e6d288a9fa6ff5d) | mldangelo-oai |
+| 2026-12-30 | [refactor(validation): share numeric version comparisons across ecosys…](https://github.com/openai/codex-security/commit/6b514f58542fecabe1ca8a82a61187b600c2a6cb) | mldangelo-oai |
+| 2026-12-30 | [chore(deps): trim triage eval dependencies and reuse CI tool setup (#…](https://github.com/openai/codex-security/commit/d578c1130647d0b5a6552659b27c1d2125632da2) | mldangelo-oai |
 
 [See all commits ↗](https://github.com/openai/codex-security/commits)
 

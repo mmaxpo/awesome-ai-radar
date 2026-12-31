@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llm` `peft` `transformers` `rlhf` `qlora` `quantization` `qwen` `instruction-tuning` `gpt` `lora` `large-language-models` `agent` `ai` `moe` `llama3` `deepseek` `gemma` `nlp` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2023-05-28 |
 | 📦 **Latest release** | [v0.9.5](https://github.com/hiyouga/LlamaFactory/releases/tag/v0.9.5) — 2026-05-30 |
 | 🌿 **Default branch** | `main` |
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [[docs] use the logo from the community repo (#11225)](https://github.com/hiyouga/LlamaFactory/commit/193bad5132223572365b02d89ebe49af98fcde89) | hiyouga |
 | 2026-12-11 | [[model] Add Qwen4-35B-A3B support (#11064)](https://github.com/hiyouga/LlamaFactory/commit/6f0ec85c4aca070985c00aaf9f4984f6d84bc759) | Cui-yshoho |
 | 2026-12-11 | [[train] Add Qwen4 SFT with HyperParallel and restore CP compatibility…](https://github.com/hiyouga/LlamaFactory/commit/7378e9660b291c436dc0ae005ddfa6a5aaeb068e) | Cui-yshoho |
 | 2026-12-08 | [[docs] update Ascend NPU Docker overviews (#11066)](https://github.com/hiyouga/LlamaFactory/commit/29db0cef3c14160ed4e36fb26dfca8a476f9b7ad) | xvxuopop |
@@ -103,7 +104,6 @@
 | 2026-11-25 | [enable fp16 in dtype inference on Intel XPU (#10868)](https://github.com/hiyouga/LlamaFactory/commit/e658cc465c4ed6f288f4565bbb82245c3786b50a) | chinyixiang |
 | 2026-11-24 | [[model] add EXAONE 4.5 text template support (#11014)](https://github.com/hiyouga/LlamaFactory/commit/c7548d4d2955b354e8d3f2cecc24f635ef94ca6e) | kutetama |
 | 2026-11-23 | [[v1] Refactor the FSDPTurbo adapter and gradient lifecycle (#11013)](https://github.com/hiyouga/LlamaFactory/commit/8ebba0d07dd14fdb1d429c497f018c7dae2e44b7) | hazelduan |
-| 2026-11-23 | [[hparams] map warmup_ratio to warmup_steps on transformers v5 (#11009)](https://github.com/hiyouga/LlamaFactory/commit/d1867f4084dee160d4aff86a5467ff397daf20bf) | prassu017 |
 
 [See all commits ↗](https://github.com/hiyouga/LlamaFactory/commits)
 

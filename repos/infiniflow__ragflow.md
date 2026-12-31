@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 97.0k |
+| ⭐ **Stars** | 97.4k |
 | 🍴 **Forks** | 11.9k |
-| 🐞 **Open issues + PRs** | [947](https://github.com/infiniflow/ragflow/issues) |
-| 💻 **Languages** | Go 72% · TypeScript 22% · C++ 2% · Python 2% |
+| 🐞 **Open issues + PRs** | [640](https://github.com/infiniflow/ragflow/issues) |
+| 💻 **Languages** | Go 72% · TypeScript 23% · C++ 2% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 216.4 MB |
+| 💾 **Size** | 217.8 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from c98cedfb4a6c6b026bbd84983b1708ea74566770 at 2026-12-29 13:13:30+00:00
+> Release nightly created from 7f054ecaa10dcad7a5bfc2f388dd58c88f1c77d8 at 2026-12-30 13:11:33+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · 23d ago</sub>
+<sub>2026-12-07 · 24d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [refactor(memory): decouple raw ingestion from fact extraction and uni…](https://github.com/infiniflow/ragflow/commit/7f054ecaa10dcad7a5bfc2f388dd58c88f1c77d8) | luanchang-zh |
-| 2026-12-30 | [fix(deepdoc): sync the code from EE to OSS (#24547)](https://github.com/infiniflow/ragflow/commit/d7ef986ec1b2e30a9cefe715968871deae4466ce) | JinHai-CN |
-| 2026-12-30 | [fix(desktop): harden sync writes and manual scan wakeups and add back…](https://github.com/infiniflow/ragflow/commit/f10c93883f2c076b12b9bc3140cfce6bac9f4e92) | yingfeng |
-| 2026-12-30 | [fix(syncer): make the BigQuery data source work with the real client …](https://github.com/infiniflow/ragflow/commit/a4b2ea2d74d2458e1ae682d537e306ece4eec73f) | iskhakovzak |
-| 2026-12-30 | [fix(sdk): populate Chunk.document_name from docnm_kwd (#24520)](https://github.com/infiniflow/ragflow/commit/c2df4993eaf1a084d807943c16c2b6ca925f366d) | TR2335 |
-| 2026-12-30 | [fix(sdk): preserve pinned pipeline versions on datasets (#23533)](https://github.com/infiniflow/ragflow/commit/9fe6cfc2a528403a2c08f3cd31a962583e5b2953) | DX39062 |
-| 2026-12-30 | [feat(agent): add Automatio web search tool (#24463)](https://github.com/infiniflow/ragflow/commit/24ef96674f290775758d9329d8d71607239c97ac) | shtefcs |
-| 2026-12-30 | [fix(deepdoc): rejoin words hyphenated on consecutive PDF lines (#24384)](https://github.com/infiniflow/ragflow/commit/9085f5693d5594bdece5b556d9dc045d37adcd10) | VeerbhadraMahant |
-| 2026-12-30 | [fix: Q&A chunk parsing zero chunks (#23118) (#24432)](https://github.com/infiniflow/ragflow/commit/b210c4e0c8216dd0103746a56e6e5e7eaa005312) | zzy89216-gif |
-| 2026-12-30 | [fix(web): only keep "<...>" runs that are rendered tags (#23553)](https://github.com/infiniflow/ragflow/commit/854707d6f1fd47043802c90f7889e4cf488ecc3a) | swjtuhuangjunfu |
+| 2026-12-31 | [chore(deps): bump ws from 8.23.1 to 8.23.4 in /internal/channels/what…](https://github.com/infiniflow/ragflow/commit/d8a33069c8102ae4b33b2cbd22583982279fdd42) | dependabot[bot] |
+| 2026-12-31 | [fix(file): remove MAX_FILE_NUM_PER_USER (#24620)](https://github.com/infiniflow/ragflow/commit/304f59d685d5dc98ec09d56b8fd7b4da876bf565) | Lynn-Inf |
+| 2026-12-31 | [fix(web): portal hover card content to escape clipping containers (#2…](https://github.com/infiniflow/ragflow/commit/f604b5740a01a05b4060477671e70f2758e798a9) | cike8899 |
+| 2026-12-31 | [fix(chunker): preserve PDF layout in text chunk previews (#24615)](https://github.com/infiniflow/ragflow/commit/e56573849c4a693385eaded5ed9b01483d3678e6) | jay77721 |
+| 2026-12-31 | [feat(ee-sync): add manual knowledge graph editing with version histor…](https://github.com/infiniflow/ragflow/commit/408bc70b7eeaaefa46231700137d9544c0e14438) | qinling0210 |
+| 2026-12-31 | [fix(storage): honor the configured GCS bucket and prefix_path (#24558)](https://github.com/infiniflow/ragflow/commit/4094dc7902d8f259240bb30af78f17c5ff120a88) | filippolmt |
+| 2026-12-31 | [fix(parser): resolve regional XLSX date and time formats before chunk…](https://github.com/infiniflow/ragflow/commit/f5b91c03418899f49ac5a18b6b3d9ddf0ffc92c7) | lucky-y8 |
+| 2026-12-31 | [fix(agent): preserve completed Loop body outputs across user input pa…](https://github.com/infiniflow/ragflow/commit/6de144f332f29066f91fe74a41d68775e66f999c) | WangJinyangX |
+| 2026-12-31 | [fix(sdk): keep Session history aliases synchronized after update (#24…](https://github.com/infiniflow/ragflow/commit/a1261f8d129f20fd408fcdfda290b5cd34db0226) | HaseebUllahButt |
+| 2026-12-31 | [fix(retrieval): keep doc_aggs order stable for documents with equal c…](https://github.com/infiniflow/ragflow/commit/e50b791a7c8cf3bf9f3d42483107c670b5d91ea1) | yan-debuger |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 41.3k |
-| 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [33](https://github.com/virgiliojr94/book-to-skill/issues) |
+| ⭐ **Stars** | 41.4k |
+| 🍴 **Forks** | 4.5k |
+| 🐞 **Open issues + PRs** | [37](https://github.com/virgiliojr94/book-to-skill/issues) |
 | 💻 **Languages** | Python 90% · JavaScript 6% · CSS 2% · HTML 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `context-engineering` `document-processing` `edtech` `knowledge-base` `knowledge-management` `llm` `pdf-to-markdown` `rag` `self-study` `study-tools` `book-to-skill` |
-| 🕒 **Last activity** | 2026-12-28 (yesterday) |
+| 🕒 **Last activity** | 2026-12-28 (2d ago) |
 | 📅 **Created** | 2026-05-01 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.2.0) — 2026-12-20 |
 | 🌿 **Default branch** | `master` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v2.2.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.2.0) — v2.2.0 — Book-to-Skill Studio
-<sub>2026-12-20 · 10d ago</sub>
+<sub>2026-12-20 · 11d ago</sub>
 
 > **Book-to-Skill Studio**
 > v2.2.0 adds **Book-to-Skill Studio**, an optional local web interface in `ui/`. Upload a book, review the chapters the extractor found, pick your agent (Claude Code, Codex or Gemini CLI) and a model, and follow the conversion live.
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.1.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.1.0)
-<sub>2026-12-03 · 26d ago</sub>
+<sub>2026-12-03 · 27d ago</sub>
 
 > **Added**
 > - Add PD-04 offline runner with dry-run, budget gate and fixture adapter (#372)

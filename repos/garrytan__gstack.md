@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 146.5k |
+| ⭐ **Stars** | 146.7k |
 | 🍴 **Forks** | 21.6k |
-| 🐞 **Open issues + PRs** | [72](https://github.com/garrytan/gstack/issues) |
-| 💻 **Languages** | TypeScript 92% · Shell 5% · Go Template 2% |
+| 🐞 **Open issues + PRs** | [73](https://github.com/garrytan/gstack/issues) |
+| 💻 **Languages** | TypeScript 92% · Shell 5% · Go Template 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-03-11 |
 | 📦 **Latest release** | [v1.116.2.0](https://github.com/garrytan/gstack/releases/tag/v1.116.2.0) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 353.9 MB |
+| 💾 **Size** | 355.1 MB |
 
 ## 📦 Recent releases
 
 ### [v1.116.2.0](https://github.com/garrytan/gstack/releases/tag/v1.116.2.0) — gstack v1.116.2.0
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-29 · yesterday</sub>
 
 > **gstack 1.116.2.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.116.1.0](https://github.com/garrytan/gstack/releases/tag/v1.116.1.0) — gstack v1.116.1.0
-<sub>2026-12-28 · yesterday</sub>
+<sub>2026-12-28 · 2d ago</sub>
 
 > **gstack 1.116.1.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.116.0.0](https://github.com/garrytan/gstack/releases/tag/v1.116.0.0) — gstack v1.116.0.0
-<sub>2026-12-27 · 2d ago</sub>
+<sub>2026-12-27 · 3d ago</sub>
 
 > **gstack 1.116.0.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.115.0.0](https://github.com/garrytan/gstack/releases/tag/v1.115.0.0) — gstack v1.115.0.0
-<sub>2026-12-26 · 4d ago</sub>
+<sub>2026-12-26 · 5d ago</sub>
 
 > **gstack 1.115.0.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.114.1.0](https://github.com/garrytan/gstack/releases/tag/v1.114.1.0) — gstack v1.114.1.0
-<sub>2026-12-24 · 6d ago</sub>
+<sub>2026-12-24 · 7d ago</sub>
 
 > **gstack 1.114.1.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [/office-hours finds what an idea stands or falls on; /spec writes an …](https://github.com/garrytan/gstack/commit/9d992431514cb481dcc87e9b262c752214694cf9) | garrytan |
+| 2026-12-31 | [Record which free tests a pull request needed, without changing what …](https://github.com/garrytan/gstack/commit/31879c795ac5d3252f0735e6600d9124c8e6f3f5) | garrytan |
+| 2026-12-31 | [/plan-design-review gives a real reason for its first question, and t…](https://github.com/garrytan/gstack/commit/b6ebc84ff1f16cb4edeeebedbcc96d2915baf530) | garrytan |
+| 2026-12-30 | [/plan-ceo-review and /autoplan: a harm they find has to leave the pla…](https://github.com/garrytan/gstack/commit/1a7fd64352b70bafc6d294116ea3af7378e3a34f) | garrytan |
+| 2026-12-30 | [The test check finds Minitest tests, and Xcode archives stay searchab…](https://github.com/garrytan/gstack/commit/63a5acfd39b77327eb29a43a392be78b6c000758) | garrytan |
+| 2026-12-30 | [browse text <selector> reads that element or fails, never the whole p…](https://github.com/garrytan/gstack/commit/14bb0b37c72e5fb258135c45b713493a237a8436) | garrytan |
+| 2026-12-30 | [README: the independent test of /plan-ceo-review showed no benefit (#…](https://github.com/garrytan/gstack/commit/ecd9c4ba807b3358510e7f879a60e13e134de9f2) | garrytan |
 | 2026-12-30 | [Say only that an independent test of /plan-ceo-review and /autoplan i…](https://github.com/garrytan/gstack/commit/ba4d4468a997035a5d74eaa86bc7953d0883a7fd) | garrytan |
 | 2026-12-30 | [/review: four separate readers, one repair pass, and what stays open …](https://github.com/garrytan/gstack/commit/30079cdc8948e3e3046f9814a598598e8e56924c) | garrytan |
 | 2026-12-30 | [/plan-ceo-review is one page that asks whether a plan is the right th…](https://github.com/garrytan/gstack/commit/13d75c485a4427374526bf73a0936ffdfe4852f1) | garrytan |
-| 2026-12-30 | [Turning usage counts off deletes what wasn't sent yet (#6019)](https://github.com/garrytan/gstack/commit/cf75dcdb25ce1da73ace69ba92a3e17b86544711) | garrytan |
-| 2026-12-30 | [/plan-devex-review, /devex-review, /test-audit and /modernize are one…](https://github.com/garrytan/gstack/commit/6cca3837c035eabdbe07eafc353605b8901e55f4) | garrytan |
-| 2026-12-30 | [/design-html leaves no placeholders on the page and tries every contr…](https://github.com/garrytan/gstack/commit/d83c09ed449e9f6b0c2fc31b8b57f25de36f6e40) | garrytan |
-| 2026-12-30 | [/retro and /landing-report are one page each, and check what is reall…](https://github.com/garrytan/gstack/commit/a3b1cabb6bdc3b99ac54f7bad7f3341fb7882a16) | garrytan |
-| 2026-12-30 | [Two workers can share a folder when their files can't collide (#6013)](https://github.com/garrytan/gstack/commit/488e36f07a0b37872d3ae81f217f85891f68032b) | garrytan |
-| 2026-12-30 | [/captain asks for a decision without holding up the rest of the work …](https://github.com/garrytan/gstack/commit/241a5d8868cd7738bc936dbc36bb59aba82e596b) | garrytan |
-| 2026-12-30 | [/captain looks at what is left of the day before it plans a new job (…](https://github.com/garrytan/gstack/commit/dd8942438c0dbac0e6a56289079fa69a8dab687e) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

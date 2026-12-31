@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 41.3k |
+| ⭐ **Stars** | 41.4k |
 | 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [45](https://github.com/elementalsouls/Claude-BugHunter/issues) |
+| 🐞 **Open issues + PRs** | [47](https://github.com/elementalsouls/Claude-BugHunter/issues) |
 | 💻 **Languages** | Python 93% · PowerShell 4% · Shell 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-security` `anthropic` `application-security` `bug-bounty` `bugbounty` `bugcrowd` `claude` `claude-code` `claude-skills` `ethical-hacking` `hackerone` `offensive-security` `pentesting` `red-team` `security-tools` `web-security` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-05-05 |
 | 📦 **Latest release** | [v2.1.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.1.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1.1) — v2.1.1 — security + feature release
-<sub>2026-12-15 · 14d ago</sub>
+<sub>2026-12-15 · 15d ago</sub>
 
 > Security + feature release. Ships the four GitHub Security Advisories fixed on `main` after the v2.1.0 tag (which lagged 118 commits):
 > - **GHSA-4wf7-g5hc-fwv5**, **GHSA-vf2h-gj32-wqpj** — dashboard DNS-rebinding (Host-header validation)
@@ -71,6 +71,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/62fb146c61d97b9d047f702db37ddfc85d7150b0) | github-actions[bot] |
 | 2026-12-30 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/b9d91cba3c1c6de347f0c48ad7dbd8b045bb3b64) | github-actions[bot] |
 | 2026-12-29 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/d0feb02cc4a06924a1a8ee0a5195c103eba58d64) | github-actions[bot] |
 | 2026-12-28 | [feat(memory): finding death-condition — TTL + re-verify for carried f…](https://github.com/elementalsouls/Claude-BugHunter/commit/7d9dee9660c4427ffa3c9bf9fe3f19b5b051e11b) | elementalsouls |
@@ -80,7 +81,6 @@
 | 2026-12-26 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/b33858bbaccb43c0ce6bbfe05230be3f0ba8b808) | github-actions[bot] |
 | 2026-12-25 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/09c9e52071ce32380b81dbacc534b80b51c50fec) | github-actions[bot] |
 | 2026-12-24 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/03d9b39dd521ca48d0fa19c4485fd7ca5c91d5fd) | github-actions[bot] |
-| 2026-12-23 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/bffea524abb2a9e5c841e9019d36c57ce5494bbd) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/elementalsouls/Claude-BugHunter/commits)
 

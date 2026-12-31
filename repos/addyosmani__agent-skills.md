@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 127.5k |
+| ⭐ **Stars** | 127.7k |
 | 🍴 **Forks** | 13.3k |
-| 🐞 **Open issues + PRs** | [131](https://github.com/addyosmani/agent-skills/issues) |
+| 🐞 **Open issues + PRs** | [135](https://github.com/addyosmani/agent-skills/issues) |
 | 💻 **Languages** | JavaScript 77% · Shell 21% · Python 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `antigravity` `claude-code` `cursor` `skills` `codex` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-30 (yesterday) |
 | 📅 **Created** | 2026-02-15 |
 | 📦 **Latest release** | [0.6.22](https://github.com/addyosmani/agent-skills/releases/tag/0.6.22) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [0.6.22](https://github.com/addyosmani/agent-skills/releases/tag/0.6.22) — Agent Skills 0.6.22
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > Agent Skills 0.6.22 corrects eight examples and instructions that failed or misled when followed, stops two hooks and the accessibility audit from getting results wrong, and teaches the floor guard to spot focused tests.
 > **Skills**
@@ -47,7 +47,7 @@
 > …
 
 ### [0.6.21](https://github.com/addyosmani/agent-skills/releases/tag/0.6.21) — Agent Skills 0.6.21
-<sub>2026-12-22 · 7d ago</sub>
+<sub>2026-12-22 · 8d ago</sub>
 
 > Agent Skills 0.6.21 fixes a hook bug that could leave stray text in Python, shell and LaTeX files, corrects four examples that caused trouble when copied, and lets the TDD skill follow a repository's own policy on full test runs.
 > **Skills**
@@ -58,7 +58,7 @@
 > …
 
 ### [0.6.20](https://github.com/addyosmani/agent-skills/releases/tag/0.6.20) — Agent Skills 0.6.20
-<sub>2026-12-19 · 10d ago</sub>
+<sub>2026-12-19 · 11d ago</sub>
 
 > Agent Skills 0.6.20 fixes code examples and constraint gates that did not work as written, points `/webperf` at a trace instead of an audit that leaves out performance, and keeps behavioral evals from reading the contributor's own Claude Code setup.
 > **Skills**
@@ -69,7 +69,7 @@
 > …
 
 ### [0.6.19](https://github.com/addyosmani/agent-skills/releases/tag/0.6.19) — Agent Skills 0.6.19
-<sub>2026-12-03 · 27d ago</sub>
+<sub>2026-12-03 · 28d ago</sub>
 
 > Agent Skills 0.6.19 makes the performance skill fire on pasted slow code, fixes a drift check that called stale docs current in shallow clones, keeps two skills from being blocked by skill scanners, and closes an SSRF hole in the docs-cache hook.
 > **Skills**

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 35.3k |
+| ⭐ **Stars** | 35.4k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [994](https://github.com/davila7/claude-code-templates/issues) |
+| 🐞 **Open issues + PRs** | [1.0k](https://github.com/davila7/claude-code-templates/issues) |
 | 💻 **Languages** | Python 38% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 366.4 MB |
+| 💾 **Size** | 368.2 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/7f8e0814e365b64a069e79fd6000921231fc6a50) | github-actions[bot] |
+| 2026-12-31 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/8714b2272fbf4bad4745a284207b7016c864065b) | github-actions[bot] |
+| 2026-12-31 | [post-quantum-cryptography-check: follow the 2026-12-30 USG statement …](https://github.com/davila7/claude-code-templates/commit/486751fe01ca6105cd1e0eea702454054b16a6a1) | davila7 |
+| 2026-12-30 | [docs: add Exa to the README supporters row and the site footer (#2426)](https://github.com/davila7/claude-code-templates/commit/b104e8613c7c83b972bfe633c0d3ec016e68d379) | davila7 |
+| 2026-12-30 | [docs: list Exa as a sponsor in the README and on /supporters (#2425)](https://github.com/davila7/claude-code-templates/commit/385a1a16be681ff19df7548e93536428bf0fe4e3) | davila7 |
 | 2026-12-30 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/eddb3e287e83e2bf26e9675e9cc7d918b1475003) | github-actions[bot] |
 | 2026-12-29 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/fba3ae8cc8ea7f928c7cf916f996f1137fec4f02) | github-actions[bot] |
 | 2026-12-29 | [fix(ade): Deploys & CI logs of runs that need approval, repo names in…](https://github.com/davila7/claude-code-templates/commit/d97ca6a3f22f4f2771dd925279af290383ae195a) | davila7 |
 | 2026-12-29 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/20dbaacd8eb6ea6ea99b8e456a2b6675ba554fff) | github-actions[bot] |
 | 2026-12-29 | [fix(ade): agents start with the user's PATH, logs and catalog keys wo…](https://github.com/davila7/claude-code-templates/commit/941db1d8d7c2428d59a212a90c25a8b5fb0a3948) | davila7 |
-| 2026-12-29 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/1637b5e84c41b3ff0b6e91c7c3c55519ddf01bb8) | github-actions[bot] |
-| 2026-12-29 | [fix(ade): Enter brings back closed panes, no banner box; release 1.35…](https://github.com/davila7/claude-code-templates/commit/fda3e3ec5080589bb6e910d4538d5432a2b3b96f) | davila7 |
-| 2026-12-29 | [release: 1.35.1 (one-command Rex plugins) (#2399)](https://github.com/davila7/claude-code-templates/commit/cc43991bc4ad878eb48b1810d27bf8ac95340492) | davila7 |
-| 2026-12-29 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/68b1a3f0c2f05750be94cbf7ed64a1638ba67066) | github-actions[bot] |
-| 2026-12-29 | [feat(ade): one command installs and opens a Rex plugin; pick the righ…](https://github.com/davila7/claude-code-templates/commit/bb2e42e5a76656788404292e26da6537bac16aec) | davila7 |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

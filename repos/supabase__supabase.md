@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 116.6k |
-| 🍴 **Forks** | 14.8k |
-| 🐞 **Open issues + PRs** | [1.7k](https://github.com/supabase/supabase/issues) |
+| ⭐ **Stars** | 116.7k |
+| 🍴 **Forks** | 14.9k |
+| 🐞 **Open issues + PRs** | [1.8k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2527.5 MB |
+| 💾 **Size** | 2528.8 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.26.03](https://github.com/supabase/supabase/releases/tag/v1.26.03) — Developer Update - March 2026
-<sub>2026-03-05 · 9mo ago</sub>
+<sub>2026-03-05 · 10mo ago</sub>
 
 > Here’s everything that happened with Supabase in the last month:
 > **Webinar: Ship Fast, Stay Safe**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [Adds an onClear prop for the Input component (#56043)](https://github.com/supabase/supabase/commit/a36b6298c1199029d07e58adaaee52e5b85b0951) | joshenlim |
-| 2026-12-30 | [Joshenlim/fe 5414 deprecate formsection (#56095)](https://github.com/supabase/supabase/commit/d31324028bacff4f4892df08ebee54a21dbdbcda) | joshenlim |
-| 2026-12-30 | [fix(studio): validate publishable API key names before submitting (#5…](https://github.com/supabase/supabase/commit/e62ad28740b71a87c0544a9c168d2a647fd881f8) | claude[bot] |
-| 2026-12-30 | [[FE-3191] (part 11/17) – refactor(studio): remove nuqs & add ESLint g…](https://github.com/supabase/supabase/commit/fc33e71dc08cdf43f775461d1390f41ba8d552a9) | alaister |
-| 2026-12-30 | [fix: broken links from the Web 404 Review, week of 2026-11-30 (#54737)](https://github.com/supabase/supabase/commit/a996ae207117b012a2d9b8a1a07f6dc7de3054a2) | claude[bot] |
-| 2026-12-30 | [fix(billing): plan picker (#56064)](https://github.com/supabase/supabase/commit/6450e244bfde6eaa62f0ca65f90a93fe549c5c01) | antlio |
-| 2026-12-30 | [[FE-3191] (part 10/17) – refactor(studio): migrate Org, Account & Aut…](https://github.com/supabase/supabase/commit/5a1ecef26bab9da3d19199faf37179ae7220c74a) | alaister |
-| 2026-12-30 | [[FE-3191] (part 9/17) – refactor(studio): migrate Integrations & Sett…](https://github.com/supabase/supabase/commit/0b8548fd740b84246e498dc41f9058f3bbc2fa20) | alaister |
-| 2026-12-29 | [fix(docs): copy button divider (#56036)](https://github.com/supabase/supabase/commit/7b325765ec4c46986819a29066fcedf502949ffb) | antlio |
-| 2026-12-29 | [feat: update mgmt api docs (#55757)](https://github.com/supabase/supabase/commit/95c4dbd34823f7c3e326f18d9f06f15f0ec20011) | supabase-supabase-autofixer[bot] |
+| 2026-12-31 | [docs(www): MPPA Version 2 (effective December 31, 2026) (#56189)](https://github.com/supabase/supabase/commit/48066597272830662995122d1681b3e6ae82a1cc) | claude[bot] |
+| 2026-12-31 | [feat(studio): chart OrioleDB undo log size ORI-212 (#51783)](https://github.com/supabase/supabase/commit/87e8e286fcca7ff11fd20e7a4d2bc5b47556cf9e) | jordienr |
+| 2026-12-31 | [perf(studio): don't hold table rows/count queries for read replicas (…](https://github.com/supabase/supabase/commit/f581da93a0a4fe10f3fcba75f974d74475716ebc) | drewm |
+| 2026-12-31 | [perf(studio): define the Monaco theme with the editor instead of the …](https://github.com/supabase/supabase/commit/96731f763f1a7235b3cc52f328046a98325dfa8f) | drewm |
+| 2026-12-31 | [perf(studio): import cn from ui instead of @graphiql/react (#55789)](https://github.com/supabase/supabase/commit/83619868b735a89c940039aebb959efff8fd7321) | drewm |
+| 2026-12-31 | [feat(reference-beta): prompt component (#56101)](https://github.com/supabase/supabase/commit/462db7f633755ee69a5ea0c7d5f1d2268389cd3a) | antlio |
+| 2026-12-31 | [docs(auth): make the Auth email limit statements consistent (#56178)](https://github.com/supabase/supabase/commit/3795c0d3474aebfcd52fd07a78a800bacdb46cc7) | supabase-vercel-tedd[bot] |
+| 2026-12-30 | [chore(deps): bump tar to 8.2.2 (#56147)](https://github.com/supabase/supabase/commit/2932e164f3f35323d050c769cced34451e70e6ac) | supabase-vercel-tedd[bot] |
+| 2026-12-30 | [feat(www): add December 30, 2026 subprocessor list (#56171)](https://github.com/supabase/supabase/commit/96cdb6db8cadc3425289c0d046ddf5a189b4e39d) | claude[bot] |
+| 2026-12-30 | [docs: say that a default db dump has no data on the backups page (#54…](https://github.com/supabase/supabase/commit/0cd7791a50b7226ad5605a702ce5cfd54f0a6a64) | supabase-vercel-tedd[bot] |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

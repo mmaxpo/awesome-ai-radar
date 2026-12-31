@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 38.3k |
+| ⭐ **Stars** | 38.4k |
 | 🍴 **Forks** | 2.9k |
-| 🐞 **Open issues + PRs** | [732](https://github.com/meta/astryx/issues) |
-| 💻 **Languages** | TypeScript 67% · JavaScript 25% · Objective-C++ 3% · Kotlin 3% |
+| 🐞 **Open issues + PRs** | [694](https://github.com/meta/astryx/issues) |
+| 💻 **Languages** | TypeScript 68% · JavaScript 25% · Objective-C++ 3% · Kotlin 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-01-09 |
 | 📦 **Latest release** | [v0.7.36](https://github.com/meta/astryx/releases/tag/v0.7.36) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1445.2 MB |
+| 💾 **Size** | 1433.2 MB |
 | 🌐 **Website** | http://astryx.atmeta.com |
 
 ## 📦 Recent releases
 
 ### [v0.7.36](https://github.com/meta/astryx/releases/tag/v0.7.36)
-<sub>2026-12-25 · 4d ago</sub>
+<sub>2026-12-25 · 5d ago</sub>
 
 > **Astryx v0.7.36**
 > Upgrade every Astryx package your app uses to `0.7.36`, then run:
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.7.35](https://github.com/meta/astryx/releases/tag/v0.7.35)
-<sub>2026-12-24 · 5d ago</sub>
+<sub>2026-12-24 · 6d ago</sub>
 
 > **Astryx v0.7.35**
 > Upgrade every Astryx package your app uses to `0.7.35`, then run:
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.7.34](https://github.com/meta/astryx/releases/tag/v0.7.34)
-<sub>2026-12-23 · 6d ago</sub>
+<sub>2026-12-23 · 7d ago</sub>
 
 > **Astryx v0.7.34**
 > Upgrade every Astryx package your app uses to `0.7.34`, then run:
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.7.33](https://github.com/meta/astryx/releases/tag/v0.7.33)
-<sub>2026-12-22 · 7d ago</sub>
+<sub>2026-12-22 · 8d ago</sub>
 
 > Upgrade every Astryx package your app uses to `0.7.33`, then run:
 > ```bash
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.7.32](https://github.com/meta/astryx/releases/tag/v0.7.32)
-<sub>2026-12-21 · 8d ago</sub>
+<sub>2026-12-21 · 9d ago</sub>
 
 > **Astryx v0.7.32**
 > Upgrade every Astryx package your app uses to `0.7.32`, then run:
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [fix(core): show no focus ring on focus that Astryx moves into or back…](https://github.com/meta/astryx/commit/80022d1ce71fd5fbbb752968b98480f46463b177) | cixzhang |
-| 2026-12-30 | [feat(Table): the sticky prop keeps headers and footers in view, and a…](https://github.com/meta/astryx/commit/286c42ca5c1f9e9488643366cda58a0883a7338c) | cixzhang |
-| 2026-12-29 | [chore(cli): build the CLI's bundled theme copies at install and pack,…](https://github.com/meta/astryx/commit/8b1632e79a8d4317a003fb935e13f0f8cf19a49b) | cixzhang |
-| 2026-12-29 | [spec(AST-149): generated files live only in __generated__ directories…](https://github.com/meta/astryx/commit/2e0e46b52bf049b470def9b0b84dde21acdc919a) | cixzhang |
-| 2026-12-29 | [fix(AppShell): the content that fades out as the side nav collapses k…](https://github.com/meta/astryx/commit/87a584727a31fb89f60b886c1b47734ddbc4fafd) | ejhammond |
-| 2026-12-28 | [fix(SideNav): the selected item's label reads under forced colors (#1…](https://github.com/meta/astryx/commit/1f1938acf3d2cef6a757046930b07caf39912f49) | cixzhang |
-| 2026-12-28 | [fix(reorder): a reorder session places its rows in a collection's ful…](https://github.com/meta/astryx/commit/9f624f51d4276397b15514eddb7de5c84b9bd4b7) | humbertovirtudes |
-| 2026-12-28 | [feat(Table): render grouped column headers and keep them opaque with …](https://github.com/meta/astryx/commit/781f399b493955aef340339e768b7349936082f5) | humbertovirtudes |
-| 2026-12-28 | [ci: refresh the recorded interaction test times (#15706)](https://github.com/meta/astryx/commit/f8d49a4809d42567f7dd338939c389cbabd31292) | github-actions[bot] |
-| 2026-12-28 | [docs(i18n): what to do for a locale the browser has no Intl date data…](https://github.com/meta/astryx/commit/47712c80d8b0e0656e9e5814c17745bf13348cae) | cixzhang |
+| 2026-12-31 | [fix(CommandPalette): highlight the current value when groups reorder …](https://github.com/meta/astryx/commit/6cdd510c624005381b1c4584d6ee00a161d587b0) | dante01yoon |
+| 2026-12-31 | [fix(ci): a focused visual plan over its budget, or with no stable sto…](https://github.com/meta/astryx/commit/69abb31746ce60ee97c6c4af0c3d29baee187af0) | cixzhang |
+| 2026-12-31 | [fix(react-native lab): on a phone, a date field's bottom-sheet calend…](https://github.com/meta/astryx/commit/44f2402d86575b16d60e41f462c9002ea2f77023) | imdreamrunner |
+| 2026-12-31 | [fix(cli): wrap ancestor realpathSync in ProtectionSourceError for sta…](https://github.com/meta/astryx/commit/cb86ad816e76f3e80eea10f879578c3643a4a06d) | SajanGhimire1 |
+| 2026-12-31 | [fix(theme): preserve the document theme when an independent React roo…](https://github.com/meta/astryx/commit/5287364584d318423b5fb5c0ba61f90b68a69e9c) | nachogris-mafer |
+| 2026-12-31 | [fix(NumberInput): stepping no longer stalls on a decimal grid that st…](https://github.com/meta/astryx/commit/8be12e6857d282ef0ea4f35bf52531e6b5e89d74) | xkjr |
+| 2026-12-31 | [fix(core): AvatarGroupOverflow and ComplexSelector keep their default…](https://github.com/meta/astryx/commit/e1061a058d7b92f2e09a34b41f4af27633e09fdf) | qaicore |
+| 2026-12-31 | [fix(CodeBlock): every line of a multi-line block comment, docstring, …](https://github.com/meta/astryx/commit/1e2d31c80f0319b12a07fb4d4046c185e2b8f64e) | rudycelekli |
+| 2026-12-31 | [fix(core): enforce strict rgb() syntax and clamp/round formatColor al…](https://github.com/meta/astryx/commit/6dff202f98e3c119c94da1dc9f546a215ae1317b) | KRISHNA-MANOHAR123 |
+| 2026-12-31 | [fix(theme): validate light-dark() and color-mix() parsing in tokenVal…](https://github.com/meta/astryx/commit/d2bc1c409de6d5383c541b940e480293b12d5f5f) | KRISHNA-MANOHAR123 |
 
 [See all commits ↗](https://github.com/meta/astryx/commits)
 

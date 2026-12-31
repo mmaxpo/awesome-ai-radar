@@ -26,7 +26,7 @@
 | 💻 **Languages** | TypeScript 82% · SCSS 5% · HTML 5% · Python 4% · JavaScript 2% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `aws` `aws-credentials` `aws-creds` `cloud` `credential-manager` `saml-sso-url` `azure` `azure-cli` `temporary-credentials` `hacktoberfest` `electron` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-30 (yesterday) |
 | 📅 **Created** | 2020-07-28 |
 | 📦 **Latest release** | [v0.26.2](https://github.com/Noovolari/leapp/releases/tag/v0.26.2) — 2026-12-30 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.26.2](https://github.com/Noovolari/leapp/releases/tag/v0.26.2)
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > Full changelog & Downloads ⇒ https://www.leapp.cloud/releases
 

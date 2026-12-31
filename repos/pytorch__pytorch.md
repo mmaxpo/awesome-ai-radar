@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 106.6k |
 | 🍴 **Forks** | 30.4k |
-| 🐞 **Open issues + PRs** | [20.1k](https://github.com/pytorch/pytorch/issues) |
+| 🐞 **Open issues + PRs** | [20.0k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1767.2 MB |
+| 💾 **Size** | 1769.2 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
 
 ### [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — PyTorch 2.16.0 Release
-<sub>2026-12-17 · 12d ago</sub>
+<sub>2026-12-17 · 13d ago</sub>
 
 > **PyTorch 2.16.0 Release Notes**
 > - [Highlights](#highlights)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [[Inductor] Preserve CPU scalars broadcast to a singleton in nested lo…](https://github.com/pytorch/pytorch/commit/f451d4e76f46f1dc217f85acc97e4de2096d6d43) | luochao-dev |
-| 2026-12-30 | [[Testcase Refactoring] Add HardwareClassification.GENERIC to dynamo t…](https://github.com/pytorch/pytorch/commit/08e23a1149024696c79f7b78099ec8d92e3d5b3b) | littlexiaozhang |
-| 2026-12-30 | [[pr-review] Encode the PR conversation so example credentials don't b…](https://github.com/pytorch/pytorch/commit/64f35ecaa7ddf477dc4890ef3997e8a5b7056fb2) | izaitsevfb |
-| 2026-12-30 | [Eliminate a DtoH transfer in `Tensor.bincount` (#208673)](https://github.com/pytorch/pytorch/commit/037e016241647a875de6fbe139ce2a004813a2c7) | lakshayg |
-| 2026-12-30 | [[Testcase Refactoring] Make test_sharder device-generic and add hw_cl…](https://github.com/pytorch/pytorch/commit/52a7719f0c5e530d6077668789e9ff6adc2a010b) | youlituao |
-| 2026-12-30 | [[caffe2] Validate state_steps dtype, count and device in CUDA fused o…](https://github.com/pytorch/pytorch/commit/cd778f3c6a80c5c0a632a9fa78c03c05d631d0d7) | leimao |
-| 2026-12-30 | [Pass llvm-bolt flags to nvcc and restrict their scope to target (#210…](https://github.com/pytorch/pytorch/commit/366bbabd01996d29703ddd154e9a05631910a646) | lakshayg |
-| 2026-12-30 | [[Testcase Refactoring] Add hw_classification tags to test_max_autotun…](https://github.com/pytorch/pytorch/commit/6c1afa9b41fed427a88b4feba386273c35e607ff) | leewayx |
-| 2026-12-30 | [[test] Keep tau in [-2, 2] for householder_product OpInfo samples (#2…](https://github.com/pytorch/pytorch/commit/5443800400e014ac2ceaac0a2d821999fee62f3a) | yimoj |
-| 2026-12-30 | [[FakeTensor] Make constructing a FakeTensor cheaper (#202555)](https://github.com/pytorch/pytorch/commit/9eae0747a5986de0613f33a9794bfa885aa29c08) | aorenste |
+| 2026-12-31 | [[dynamo] Do not swallow IndexError in FOR_ITER (#208587)](https://github.com/pytorch/pytorch/commit/66a76783ca5be9c5df14a91137970f358654f6c0) | Driller-Killer |
+| 2026-12-31 | [Fix overflow in the linear upsample decomposition (#211181)](https://github.com/pytorch/pytorch/commit/82d5e3e8d733929178f5629bdaf77b5dac58fbb6) | souvikDevloper |
+| 2026-12-31 | [[Testcase Refactoring] Decouple test_c10d_logger from the FSDP global…](https://github.com/pytorch/pytorch/commit/de3e46e29e41891bcd0747d11647e7ff7cf1be7c) | twthighd |
+| 2026-12-31 | [[Testcase Refactoring] Label test_fsdp_clip_grad_norm and decouple fr…](https://github.com/pytorch/pytorch/commit/59b8cf6556e39033ed135c0e5455bfcabd2eb5ad) | twthighd |
+| 2026-12-31 | [[fake tensor] Move the constant propagation steps out of FakeTensorMo…](https://github.com/pytorch/pytorch/commit/01b25c0f007f0a88ced5fafa3068fb81babe5085) | bobrenjc93 |
+| 2026-12-31 | [[fake tensor] Split FakeTensor.__new__ into named steps (#212019)](https://github.com/pytorch/pytorch/commit/a6cc5ce42b4c3f2e7ae19b4892e88efda8f47a2f) | bobrenjc93 |
+| 2026-12-31 | [[fake tensor] Split FakeTensorConverter.from_real_tensor into named s…](https://github.com/pytorch/pytorch/commit/a694fa05070f684c8038fd1180e151ccbd0a779f) | bobrenjc93 |
+| 2026-12-31 | [Update Metamates merge rule (#211885)](https://github.com/pytorch/pytorch/commit/18e9f6d7b93a7a7d949119cefd6a3e5d48a77fab) | pytorchupdatebot |
+| 2026-12-31 | [[inductor] Include current accelerator device in cache key when graph…](https://github.com/pytorch/pytorch/commit/306d33d4217465b4badc3903e4388b9d3dde0248) | hsthanb4 |
+| 2026-12-31 | [[fx] Defer traceback linecache lookups until after frame filtering (#…](https://github.com/pytorch/pytorch/commit/adda74a8f5eb996228dd3f31510ef7da07aa69ee) | amruth-rivos |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

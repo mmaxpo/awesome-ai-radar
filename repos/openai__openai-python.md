@@ -22,35 +22,46 @@
 |---|---|
 | ⭐ **Stars** | 32.5k |
 | 🍴 **Forks** | 5.2k |
-| 🐞 **Open issues + PRs** | [97](https://github.com/openai/openai-python/issues) |
+| 🐞 **Open issues + PRs** | [101](https://github.com/openai/openai-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `openai` `python` |
-| 🕒 **Last activity** | 2026-12-29 (yesterday) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2020-10-25 |
-| 📦 **Latest release** | [v3.76.1](https://github.com/openai/openai-python/releases/tag/v3.76.1) — 2026-12-23 |
+| 📦 **Latest release** | [v3.77.0](https://github.com/openai/openai-python/releases/tag/v3.77.0) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 34.5 MB |
+| 💾 **Size** | 32.5 MB |
 | 🌐 **Website** | https://pypi.org/project/openai/ |
 
 ## 📦 Recent releases
 
+### [v3.77.0](https://github.com/openai/openai-python/releases/tag/v3.77.0)
+<sub>2026-12-30 · today</sub>
+
+> **[3.77.0](https://github.com/openai/openai-python/compare/v3.76.1...v3.77.0) (2026-12-29)**
+> **Compatibility notes**
+> * **Video inputs.** In stable and beta Responses requests, omit `prompt_cache_breakpoint` when you do not need it. The field remains optional, but type checkers now reject an explicit `None`.
+> * **Model pagination.** On a Models page, `next_page_info()` still returns `None` for compatibility. Use `next_page_info(include_cursor=True)` to inspect the next request or `has_next_page()` to check for more results. Both clients support these methods.
+> **Features**
+> * **Models.** List models with cursor pagination and automatic iteration. Use `after`, `limit`, and `order` to control the results. ([#4546](https://github.com/openai/openai-python/issues/4546)) ([0804861](https://github.com/openai/openai-python/commit/0804861b046b819b56c0ad619a0db4ca06c7a235))
+> …
+
 ### [v3.76.1](https://github.com/openai/openai-python/releases/tag/v3.76.1)
-<sub>2026-12-23 · 7d ago</sub>
+<sub>2026-12-23 · 8d ago</sub>
 
 > **[3.76.1](https://github.com/openai/openai-python/compare/v3.76.0...v3.76.1) (2026-12-23)**
 > **Bug Fixes**
 > * **api:** remove source fields from project rate limits ([#4549](https://github.com/openai/openai-python/issues/4549)) ([bd0b6f5](https://github.com/openai/openai-python/commit/bd0b6f51b859466393fbefa0a4ec46d689efd795))
 
 ### [v3.76.0](https://github.com/openai/openai-python/releases/tag/v3.76.0)
-<sub>2026-12-23 · 7d ago</sub>
+<sub>2026-12-23 · 8d ago</sub>
 
 > **[3.76.0](https://github.com/openai/openai-python/compare/v3.75.0...v3.76.0) (2026-12-23)**
 > **Features**
 > * **api:** show which project rate limits inherit organization defaults ([#4547](https://github.com/openai/openai-python/issues/4547)) ([11629a3](https://github.com/openai/openai-python/commit/11629a3033f0bbaaf8249eccd5c2a6c0be7eaab7))
 
 ### [v3.75.0](https://github.com/openai/openai-python/releases/tag/v3.75.0)
-<sub>2026-12-22 · 7d ago</sub>
+<sub>2026-12-22 · 8d ago</sub>
 
 > **[3.75.0](https://github.com/openai/openai-python/compare/v3.74.1...v3.75.0) (2026-12-22)**
 > **Features**
@@ -61,7 +72,7 @@
 > …
 
 ### [v3.74.1](https://github.com/openai/openai-python/releases/tag/v3.74.1)
-<sub>2026-12-18 · 11d ago</sub>
+<sub>2026-12-18 · 12d ago</sub>
 
 > **[3.74.1](https://github.com/openai/openai-python/compare/v3.74.0...v3.74.1) (2026-12-18)**
 > **Performance Improvements**
@@ -71,19 +82,12 @@
 > * consider the combined size of inline images ([#4498](https://github.com/openai/openai-python/issues/4498)) ([644a9c1](https://github.com/openai/openai-python/commit/644a9c12bff29fd8e9ce8815b0fa24c02689eb0a))
 > …
 
-### [v3.74.0](https://github.com/openai/openai-python/releases/tag/v3.74.0)
-<sub>2026-12-18 · 11d ago</sub>
-
-> **[3.74.0](https://github.com/openai/openai-python/compare/v3.73.0...v3.74.0) (2026-12-18)**
-> **Features**
-> * **api:** add Live speech eagerness, audio delegation and WebRTC video ([#4469](https://github.com/openai/openai-python/issues/4469)) ([e5c61a9](https://github.com/openai/openai-python/commit/e5c61a964e4c0a20a5018d2bbdc1d17c220ed327))
-> * **api:** support Responses tool updates and preserve replayed fields ([#4459](https://github.com/openai/openai-python/issues/4459)) ([1675455](https://github.com/openai/openai-python/commit/16754553ca4abc146c08a5be9e64ce29d44bda0c))
-> * **examples:** share embedding billing pauses across local workers ([#4467](https://github.com/openai/openai-python/issues/4467)) ([a271f60](https://github.com/openai/openai-python/commit/a271f60225a19749441079d7bcb7ba2685c477d2))
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [chore(api): clarify PDF uploads and file expiration (#4596)](https://github.com/openai/openai-python/commit/3b72e6a13e23e746405fd3fe0b30746cda2c5532) | jbeckwith-oai |
+| 2026-12-30 | [release: 3.77.0 (#4552)](https://github.com/openai/openai-python/commit/c1ee46e954813e38003f6c892360dd2b61a9c257) | openai-sdks[bot] |
 | 2026-12-29 | [chore(api): separate fresh and saved image edit examples (#4584)](https://github.com/openai/openai-python/commit/bf69c6d0b4cd2891da381c2caff3f16048f998b3) | jbeckwith-oai |
 | 2026-12-29 | [chore(api): clarify PDF uploads and audio translation inputs (#4583)](https://github.com/openai/openai-python/commit/a44f21b02af2982727e5fa7b58f3be820e58115c) | jbeckwith-oai |
 | 2026-12-28 | [chore(deps): bump the python-maintenance group with 4 updates (#4569)](https://github.com/openai/openai-python/commit/253c13aa809269857f2f6f9164fe005b1d9b43a8) | dependabot[bot] |
@@ -92,8 +96,6 @@
 | 2026-12-28 | [chore(deps): bump actions/create-github-app-token from 3.4.0 to 3.5.0…](https://github.com/openai/openai-python/commit/0474c8fc18f136d0a34be627e10d9637733a651e) | dependabot[bot] |
 | 2026-12-28 | [chore(deps): bump the codeql group with 2 updates (#4570)](https://github.com/openai/openai-python/commit/afa7ba95353001646332e3aca6c9bcc0073951ea) | dependabot[bot] |
 | 2026-12-27 | [feat(api): expand model listing, agent, media, and admin APIs (#4546)](https://github.com/openai/openai-python/commit/0804861b046b819b56c0ad619a0db4ca06c7a235) | dpiet-oai |
-| 2026-12-24 | [feat(api): support organization profiles and policy settings (#4551)](https://github.com/openai/openai-python/commit/feea9da036222246eecef6fcdd8778c57734be6b) | jbeckwith-oai |
-| 2026-12-23 | [chore(deps-dev): bump the python-maintenance group with 5 updates (#4…](https://github.com/openai/openai-python/commit/3e432ed070623e8b2ea7e131d06b297ca0d36b73) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/openai/openai-python/commits)
 

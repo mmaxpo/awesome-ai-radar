@@ -26,17 +26,22 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2022-05-04 |
-| 📦 **Latest release** | [v3.3.6](https://github.com/agno-agi/agno/releases/tag/v3.3.6) — 2026-12-23 |
+| 📦 **Latest release** | [v3.3.7](https://github.com/agno-agi/agno/releases/tag/v3.3.7) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 353.4 MB |
+| 💾 **Size** | 354.1 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
+### [v3.3.7](https://github.com/agno-agi/agno/releases/tag/v3.3.7)
+<sub>2026-12-31 · today</sub>
+
+> _No notes._
+
 ### [v3.3.6](https://github.com/agno-agi/agno/releases/tag/v3.3.6)
-<sub>2026-12-23 · 6d ago</sub>
+<sub>2026-12-23 · 7d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -47,7 +52,7 @@
 > …
 
 ### [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5)
-<sub>2026-12-18 · 11d ago</sub>
+<sub>2026-12-18 · 12d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -58,7 +63,7 @@
 > …
 
 ### [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4)
-<sub>2026-12-14 · 15d ago</sub>
+<sub>2026-12-14 · 16d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -69,7 +74,7 @@
 > …
 
 ### [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3)
-<sub>2026-12-11 · 18d ago</sub>
+<sub>2026-12-11 · 19d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -79,31 +84,20 @@
 > - **Checkpoint-aware queue retries:** durable-queue retries for Agents and Teams using `checkpoint="tool-batch"` resume from the latest completed tool-batch checkpoint under the same run ID instead of restarting the whole run. Reclaims, errors, timeouts, shutdown requeues, and operator requeues are supported. ([#12074](https://github.com/agno-agi/agno/pull/12074))
 > …
 
-### [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2)
-<sub>2026-12-08 · 21d ago</sub>
-
-> **Changelog**
-> **New Features**
-> - **NanoBananaTools**: ([#12263](https://github.com/agno-agi/agno/pull/12263))
->   - Nano Banana 3 is the default model (`gemini-nano-banana-3`). `gemini-2.5-flash-image` is still accepted when passed explicitly.
->   - `create_image` uses the images attached to the run as reference images, so an agent can edit or restyle a photo instead of only generating from text. See [cookbook](https://github.com/agno-agi/agno/blob/main/cookbook/91_tools/nano_banana_tools.py).
-> - **Company Attention Sources**: each item from `GET /company/attention/items` has `sources`, a list of `{source_id, type, reference, link}` naming the GitHub issue, Slack thread or other Source a Routine proposed the Task from. It is empty for Tasks a person created, for Projects, and for callers without `sources:read`. ([#12236](https://github.com/agno-agi/agno/pull/12236))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [fix: clamp negative num_stories in HackerNewsTools to zero (#12737)](https://github.com/agno-agi/agno/commit/cf4304a83722a263acedd936573ab2517613d73b) | abdullahtools90-hub |
-| 2026-12-30 | [fix: pin chonkie below 2 so the unit test shards import chonkie, lanc…](https://github.com/agno-agi/agno/commit/bc47b61efbfdcc99b9f0fd8e42b09c482cccc5d7) | Himanshu040604 |
-| 2026-12-30 | [feat: let any async tool report its progress while it runs, including…](https://github.com/agno-agi/agno/commit/f42d7bfc90a2d7f3325447528ef4b084947eff26) | sannya-singal |
-| 2026-12-29 | [feat: make db the preferred database parameter for Knowledge (#12723)](https://github.com/agno-agi/agno/commit/37b2ca0532c8b0f2a5cf41893b253123ce0e7177) | ashpreetbedi |
-| 2026-12-29 | [fix: require the GET route's scopes for HEAD requests (#12735)](https://github.com/agno-agi/agno/commit/7d692d79bc8ab0ee37c851768a44d9e00338fe9e) | sannya-singal |
-| 2026-12-29 | [fix: keep eval suite runs usable when a custom metric raises (#12653)](https://github.com/agno-agi/agno/commit/d1619641abef0fca8a2e3984c8532b96ee296e88) | ysolanky |
-| 2026-12-29 | [feat: add sticky fallback models (#11493)](https://github.com/agno-agi/agno/commit/aadadc1404f06c18007bb343c65e5a12bf07fd8d) | ysolanky |
-| 2026-12-28 | [feat: add intelligent website ingestion to Knowledge (#12632)](https://github.com/agno-agi/agno/commit/394164cda7aa76a6bca1325cc4a320b2c17db460) | ashpreetbedi |
-| 2026-12-28 | [feat: support elicitation and tasks for workflows on the AgentOS MCP …](https://github.com/agno-agi/agno/commit/4028a119b2e581e63675b65bf3155d2cf259ec27) | sannya-singal |
-| 2026-12-28 | [cookbook: serve the MCP link pause agent on AgentOS (#12502)](https://github.com/agno-agi/agno/commit/19f8f8e58d4b5c0639b9d32e2aa12a9fd6db3121) | sannya-singal |
+| 2026-12-31 | [fix: forward limit as keyword argument in Reranker.arerank (#12242)](https://github.com/agno-agi/agno/commit/f5a928e4f3b3903c3976ddec9a86578d34777219) | themanoj-025 |
+| 2026-12-31 | [[fix] Sort SQLite knowledge contents with asc()/desc() (#12641)](https://github.com/agno-agi/agno/commit/7553dd73e591087433e4b029712b6e1fe6a50f9d) | kun654 |
+| 2026-12-31 | [cookbook: Add Unstructured Transform MCP example for hosted document …](https://github.com/agno-agi/agno/commit/4edb8ccccdf01bf72d4a7acf06cf4521e11360d9) | ryannikolaidis |
+| 2026-12-31 | [chore: release 3.3.7 (#12780)](https://github.com/agno-agi/agno/commit/10852708ffd69dcdc11dafb07d81c5c8bfb041b0) | ysolanky |
+| 2026-12-31 | [fix: system and developer messages reach the model and are handled al…](https://github.com/agno-agi/agno/commit/1dab9f5fc42e05de8fa85f9f187d4b715e60cc4e) | ysolanky |
+| 2026-12-31 | [fix: a run whose input is a Message with image bytes no longer fails …](https://github.com/agno-agi/agno/commit/09cfb19bd71fcb6f4a8c186062926ae35e544d52) | ysolanky |
+| 2026-12-31 | [fix: a rejected approval stops the tool on every continue path (#12514)](https://github.com/agno-agi/agno/commit/828507e21eec50d60af2d657c1102fa1abc64f83) | ysolanky |
+| 2026-12-30 | [fix: validate TypedDict container inputs and preserve JSON arrays (#1…](https://github.com/agno-agi/agno/commit/2e8a340093bfe3876a4ca0941ac412e78f60d9da) | kausmeows |
+| 2026-12-30 | [fix: persist session renames across database adapters (#12772)](https://github.com/agno-agi/agno/commit/bc2476c319f0e5b64f289e262bae2792a589f630) | kausmeows |
+| 2026-12-30 | [fix: stop parallel workflow streams on cancellation (#12771)](https://github.com/agno-agi/agno/commit/2da8bc5d861ed297dc218139cded9fdb2b2b707e) | kausmeows |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

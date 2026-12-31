@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 64.5k |
 | 🍴 **Forks** | 19.8k |
-| 🐞 **Open issues + PRs** | [519](https://github.com/keras-team/keras/issues) |
+| 🐞 **Open issues + PRs** | [530](https://github.com/keras-team/keras/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `tensorflow` `neural-networks` `machine-learning` `data-science` `python` `jax` `pytorch` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2015-03-28 |
 | 📦 **Latest release** | [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 59.2 MB |
+| 💾 **Size** | 59.1 MB |
 | 🌐 **Website** | http://keras.io/ |
 
 ## 📦 Recent releases
 
 ### [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — Keras 3.16.0
-<sub>2026-12-03 · 26d ago</sub>
+<sub>2026-12-03 · 27d ago</sub>
 
 > **Keras 3.16.0 Release Notes**
 > <p align="center">
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.16.0.dev0](https://github.com/keras-team/keras/releases/tag/v3.16.0.dev0) — Keras 3.16.0.dev0 _(pre-release)_
-<sub>2026-12-03 · 26d ago</sub>
+<sub>2026-12-03 · 27d ago</sub>
 
 > **What's Changed**
 > * Bump GPU tests timeout to 3 hours. by @hertschuh in https://github.com/keras-team/keras/pull/23156
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [Use tensordot for high-rank dot in JAX and NumPy backends (#24828)](https://github.com/keras-team/keras/commit/0394b2f2b4727a615785bc4bb2a59cf94c1dfdb9) | JyotinderSingh |
+| 2026-12-30 | [Use float32 CPU inference for the OpenVINO unused-input export test (…](https://github.com/keras-team/keras/commit/534a33b2860538fcf0e4081d46a7b4fa62f8fb89) | JyotinderSingh |
 | 2026-12-29 | [Validate custom layers and quantization strategies before use (#24799)](https://github.com/keras-team/keras/commit/56da88a8abd1bf0fda352b376ce17c91761f04b3) | JyotinderSingh |
 | 2026-12-29 | [Fix duplicated 'if' in hard_sigmoid and hard_silu docstrings (#24796)](https://github.com/keras-team/keras/commit/db1b5e41a823f168f1f3739526dae2b74dbd4ddd) | shivamkm55 |
 | 2026-12-29 | [Fix regularization losses in a stateless scope that does not map the …](https://github.com/keras-team/keras/commit/0156b9e836c8051570fddf7b35d8a90470813946) | MarcosAsh |
@@ -102,8 +104,6 @@
 | 2026-12-29 | [Fix SwapEMAWeights(swap_on_epoch=True) on early termination (#24643)](https://github.com/keras-team/keras/commit/302746c4286a8815c4346aad904ed0968078165f) | vnayakde |
 | 2026-12-29 | [Write model saves only from process 0 in multi-process PyTorch runs (…](https://github.com/keras-team/keras/commit/7c1e24c2c54444f2495fcb9d90582b9d327ed9ce) | JyotinderSingh |
 | 2026-12-29 | [Delegate JAX cap to jax2onnx>=0.22.0 and link TF NumPy 2.6 PR (#24808)](https://github.com/keras-team/keras/commit/7c7a990461bf284865ec88c3e32ebb1acc16d4e5) | JyotinderSingh |
-| 2026-12-28 | [Test every quantizable layer against every mode it supports (#24716)](https://github.com/keras-team/keras/commit/20ed602798fd43d222aab2cf72049e0e4943e199) | JyotinderSingh |
-| 2026-12-23 | [Decompose only aten.subtract aliases for Torch OpenVINO export (#24733)](https://github.com/keras-team/keras/commit/95fa416b7f1ec67a3aa6127185be7148325c1351) | jeffcarp |
 
 [See all commits ↗](https://github.com/keras-team/keras/commits)
 

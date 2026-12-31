@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 37.2k |
+| ⭐ **Stars** | 37.3k |
 | 🍴 **Forks** | 911 |
 | 🐞 **Open issues + PRs** | [167](https://github.com/casey/just/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-30 (yesterday) |
 | 📅 **Created** | 2016-06-17 |
 | 📦 **Latest release** | [1.60.0](https://github.com/casey/just/releases/tag/1.60.0) — 2026-12-20 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.60.0](https://github.com/casey/just/releases/tag/1.60.0)
-<sub>2026-12-20 · 10d ago</sub>
+<sub>2026-12-20 · 11d ago</sub>
 
 > **Changed**
 > - Replace `dotenvy` with a recursive descent parser ([#3807](https://github.com/casey/just/pull/3807) by [casey](https://github.com/casey))

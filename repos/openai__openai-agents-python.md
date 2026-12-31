@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 31.7k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [8](https://github.com/openai/openai-agents-python/issues) |
+| 🐞 **Open issues + PRs** | [6](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2025-03-11 |
 | 📦 **Latest release** | [v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 217.9 MB |
+| 💾 **Size** | 220.2 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
 ### [v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0)
-<sub>2026-12-24 · 6d ago</sub>
+<sub>2026-12-24 · 7d ago</sub>
 
 > **[0.30.0](https://github.com/openai/openai-agents-python/compare/v0.29.0...v0.30.0) (2026-12-24)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.29.0](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)
-<sub>2026-12-21 · 8d ago</sub>
+<sub>2026-12-21 · 9d ago</sub>
 
 > **[0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)
-<sub>2026-12-18 · 11d ago</sub>
+<sub>2026-12-18 · 12d ago</sub>
 
 > **[0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18)**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) — OpenAI Agents SDK v1.0.0-alpha.7 _(pre-release)_
-<sub>2026-12-14 · 15d ago</sub>
+<sub>2026-12-14 · 16d ago</sub>
 
 > **OpenAI Agents SDK for Python v1.0.0-alpha.7**
 > Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arrive. The experimental Temporal adapter adds specialists, concurrent children and searchable tool catalogs.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)
-<sub>2026-12-09 · 20d ago</sub>
+<sub>2026-12-09 · 21d ago</sub>
 
 > **[0.27.0](https://github.com/openai/openai-agents-python/compare/v0.26.2...v0.27.0) (2026-12-09)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [fix(examples): limit web search citations to the final answer (#7139)](https://github.com/openai/openai-agents-python/commit/36e7ad2f84872dfd42ebc2c7f4c2c6b91bfcbe15) | seratch |
-| 2026-12-30 | [fix: preserve sandbox snapshots when the stream reader is cancelled (…](https://github.com/openai/openai-agents-python/commit/d3839c56bd38743dd704208509ad7b89472a211d) | seratch |
-| 2026-12-30 | [fix: omit placeholder assistant IDs from Responses compaction input (…](https://github.com/openai/openai-agents-python/commit/528f409c852ed4eadfae114554d83716ee2a4a35) | seratch |
-| 2026-12-30 | [fix(examples): verify the resumed memory summary before the follow-up…](https://github.com/openai/openai-agents-python/commit/2578684a6ae255e52bb961a5b0664f3df3a364c6) | seratch |
-| 2026-12-30 | [test: update provider tests to GPT-6 Luna and stabilize logprob asser…](https://github.com/openai/openai-agents-python/commit/52a26f5ae9db88435c2ed54d8feb92690c27a706) | seratch |
-| 2026-12-30 | [fix: show effective function arguments before tool approval (#7133)](https://github.com/openai/openai-agents-python/commit/b6c10cae94e7f898c64b27e3418960606491012a) | seratch |
-| 2026-12-30 | [fix(examples): verify the GTM hypothesis and multi-agent sandbox tran…](https://github.com/openai/openai-agents-python/commit/af31df2aeb1e7d86582c2b69f5388bc466048a22) | seratch |
-| 2026-12-30 | [fix(examples): use one UTC cutoff per financial research run (#7131)](https://github.com/openai/openai-agents-python/commit/416843e2be836ff26e8de2a28c2941790e300c0a) | seratch |
-| 2026-12-30 | [fix: preserve filtered handoff messages and fix example workflows (#7…](https://github.com/openai/openai-agents-python/commit/8cdc1eb24a371811d9033fc380c40379dc70571c) | seratch |
-| 2026-12-30 | [fix: preserve PTY ownership when process IDs are reused (#7127)](https://github.com/openai/openai-agents-python/commit/e3b476e963b14f31e7f3c6b7de51135aa1afed0c) | seratch |
+| 2026-12-31 | [fix: preserve SQLAlchemy session history when custom decoding fails (…](https://github.com/openai/openai-agents-python/commit/01052a9cb24562db8c5511ffa83262ccf1a963f1) | seratch |
+| 2026-12-31 | [fix: check the click target in the computer use example (#7159)](https://github.com/openai/openai-agents-python/commit/3263a0551df33371fcbcd04e69c3c1ef3dedd488) | seratch |
+| 2026-12-31 | [fix: isolate converted messages for each input guardrail (#7155)](https://github.com/openai/openai-agents-python/commit/be98104e8998e890d48122ea3eeb57687c793aa8) | seratch |
+| 2026-12-31 | [fix: preserve RunState ownership across default model updates (#7153)](https://github.com/openai/openai-agents-python/commit/f6987b825e15e5a67462d2f942db5b7fa9b7f7a2) | seratch |
+| 2026-12-31 | [fix: prevent declared handoffs from redirecting approvals and workspa…](https://github.com/openai/openai-agents-python/commit/f608b22132b08b390016043a27e34cbe3ffccbfb) | seratch |
+| 2026-12-31 | [fix: prevent stale inline compaction from hiding concurrent Session t…](https://github.com/openai/openai-agents-python/commit/8cb8402ff1aaca57a2935c9479a80d2d0764be1e) | seratch |
+| 2026-12-31 | [fix(examples): stop renewal recommendations when required reviews fai…](https://github.com/openai/openai-agents-python/commit/2f244af56b428f6252d44d8fd076a3a64b3583ec) | seratch |
+| 2026-12-31 | [fix: rebind approval and enablement methods on copied function tools …](https://github.com/openai/openai-agents-python/commit/2cba5e78f4781ed04ef909191015f14a097a967e) | seratch |
+| 2026-12-31 | [test: exercise the airline FAQ and surface required healthcare review…](https://github.com/openai/openai-agents-python/commit/66f3ca382d1bcb97850aaf7fbb8ecd7627d01a87) | seratch |
+| 2026-12-30 | [fix: prevent resuming paused runs after a failed sandbox save (#7145)](https://github.com/openai/openai-agents-python/commit/e1fc984a8e041484a37b80a6507b96ae031162b9) | seratch |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

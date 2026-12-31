@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.9k |
-| 🍴 **Forks** | 279 |
-| 🐞 **Open issues + PRs** | [564](https://github.com/restatedev/restate/issues) |
+| 🍴 **Forks** | 280 |
+| 🐞 **Open issues + PRs** | [563](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.2](https://github.com/restatedev/restate/releases/tag/v1.8.2) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 123.8 MB |
+| 💾 **Size** | 124.0 MB |
 | 🌐 **Website** | https://docs.restate.dev |
 
 ## 📦 Recent releases
 
 ### [v1.8.2](https://github.com/restatedev/restate/releases/tag/v1.8.2)
-<sub>2026-12-17 · 13d ago</sub>
+<sub>2026-12-17 · 14d ago</sub>
 
 > **Restate v1.8.2**
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.2-rc.3](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.3) _(pre-release)_
-<sub>2026-12-15 · 14d ago</sub>
+<sub>2026-12-15 · 15d ago</sub>
 
 > **Restate v1.8.2-rc.3**
 > **Install**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.8.2-rc.2](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.2) _(pre-release)_
-<sub>2026-12-08 · 21d ago</sub>
+<sub>2026-12-08 · 22d ago</sub>
 
 > **Restate v1.8.2-rc.2**
 > **Install**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.8.2-rc.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.1) _(pre-release)_
-<sub>2026-12-07 · 22d ago</sub>
+<sub>2026-12-07 · 23d ago</sub>
 
 > **Restate v1.8.2-rc.1**
 > **Install**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.8.2-preview.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-preview.1) _(pre-release)_
-<sub>2026-12-02 · 27d ago</sub>
+<sub>2026-12-02 · 28d ago</sub>
 
 > **Restate v1.8.2-preview.1**
 > **Install**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [[UI] Updating Restate UI to v1.1.23 published at https://github.com/r…](https://github.com/restatedev/restate/commit/04914aede5427db099ccb8adbad7601b5c077e5c) | restatedev-web-ui[bot] |
 | 2026-12-29 | [[Query] Show the affinity deployment in the vqueue tables (#6390)](https://github.com/restatedev/restate/commit/61e187a234785d0b1b31b8a02b69dbdf7908baae) | muhamadazmy |
 | 2026-12-28 | [[UI] Updating Restate UI to v1.1.21 published at https://github.com/r…](https://github.com/restatedev/restate/commit/8eb0bd2dd920b9acf27a7318426a53a655bea09b) | restatedev-web-ui[bot] |
 | 2026-12-28 | [[PartitionStore] Count deployment affinity in sys_deployment_stats (#…](https://github.com/restatedev/restate/commit/53d6c773387313a17cba6ad950f1e661c48a603f) | muhamadazmy |
@@ -103,7 +104,6 @@
 | 2026-12-23 | [[Worker] Fix crash on delayed sends applied with the vqueues barrier](https://github.com/restatedev/restate/commit/4db7345de632d900040059e4c9355e903093bd42) | tillrohrmann |
 | 2026-12-23 | [[UI] Updating Restate UI to v1.1.20 published at https://github.com/r…](https://github.com/restatedev/restate/commit/bd477e3d5af76a21952463a8c006d805345c386e) | restatedev-web-ui[bot] |
 | 2026-12-23 | [[Invoker] Count suspended invocation attempts by reason (#6353)](https://github.com/restatedev/restate/commit/aa59e35a90198c59f83db3c240173e6525354624) | rielas |
-| 2026-12-21 | [[invoker] Resolve affinity calls against the caller's deployment (#6371)](https://github.com/restatedev/restate/commit/c9ec13e60ed1227e1925d81d838c928e8fdebd47) | muhamadazmy |
 
 [See all commits ↗](https://github.com/restatedev/restate/commits)
 

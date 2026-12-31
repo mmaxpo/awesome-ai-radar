@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 31.7k |
-| 🍴 **Forks** | 3.4k |
-| 🐞 **Open issues + PRs** | [822](https://github.com/cursor/plugins/issues) |
+| ⭐ **Stars** | 33.7k |
+| 🍴 **Forks** | 3.6k |
+| 🐞 **Open issues + PRs** | [823](https://github.com/cursor/plugins/issues) |
 | 💻 **Languages** | TypeScript 85% · Lean 4% · JavaScript 4% · Mermaid 2% · TLA 2% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 30.9 MB |
+| 💾 **Size** | 31.3 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [Merge pull request #1622 from cursor/feat/dec30-consolidated-plugins-v3](https://github.com/cursor/plugins/commit/6806285baa693aa11896f68bdb1b9d12d54ff779) | sahasravellanki1 |
+| 2026-12-31 | [feat(third_party): add Twinkle AI, Financial Datasets and testee.ai p…](https://github.com/cursor/plugins/commit/caf73b7568441e96cf6105285ee8dbfa9002d54f) | sahasravellanki1 |
+| 2026-12-31 | [feat(third_party): add Fixus and OpenRush plugins](https://github.com/cursor/plugins/commit/bd4ae17c4f6dbc21fc615b4a7dc5d410ac527533) | sahasravellanki1 |
+| 2026-12-30 | [feat(third_party): add Caseconnective plugin](https://github.com/cursor/plugins/commit/92fd86468f996e8af9aeb852c1168326a4dfe8e2) | sahasravellanki1 |
+| 2026-12-30 | [feat(third_party): add Wayfind and Wunderscan plugins](https://github.com/cursor/plugins/commit/0cf0cddd12231990e05e148b83e3edd9991fd149) | sahasravellanki1 |
+| 2026-12-30 | [feat(third_party): add Fiscal Flowcast plugin](https://github.com/cursor/plugins/commit/9a593b06048aebebb5c6a97ba471f73022317879) | sahasravellanki1 |
+| 2026-12-30 | [feat(third_party): add MyBestSim plugin](https://github.com/cursor/plugins/commit/f28f69788ac5f9e53eeab4a83d667f433aae4c92) | sahasravellanki1 |
+| 2026-12-30 | [fix(third_party): update TaxAI, SeePM, LandData and Cayzu listings](https://github.com/cursor/plugins/commit/b1454d63c93a9164b55eb93e20359b5f5efe45d2) | sahasravellanki1 |
+| 2026-12-30 | [feat(third_party): add 20 hosted MCP plugins and update 10 listings](https://github.com/cursor/plugins/commit/d6b119a72a5a3bb557072c1b811aed9b8e09e87d) | sahasravellanki1 |
 | 2026-12-29 | [Merge pull request #1617 from edkimmel/feat/gopuff-connector-keywords](https://github.com/cursor/plugins/commit/af458a9b16b38f5777f6961c27cd628910380dfa) | minupalaniappan |
-| 2026-12-29 | [feat(gopuff): add a skill for the connected shopping session](https://github.com/cursor/plugins/commit/b677a52d80623608164188ab10a767f38e01c32e) | jrdb |
-| 2026-12-29 | [feat(gopuff): describe the connector by the order people ask for](https://github.com/cursor/plugins/commit/40b981e0c7a8915e5adc0680ef6afe10a16ab8e0) | jrdb |
-| 2026-12-29 | [feat(gopuff): match connector keywords to what people order](https://github.com/cursor/plugins/commit/82ddb4c67f63c0882aca463c65764d1fd11a6725) | jrdb |
-| 2026-12-29 | [Merge pull request #1614 from cursor/feat/dec29-consolidated-plugins](https://github.com/cursor/plugins/commit/21a2ea88a5d73022a8f8079f6a710399e343113b) | sahasravellanki1 |
-| 2026-12-29 | [feat(third_party): add 6 hosted MCP plugins and update 8 listings](https://github.com/cursor/plugins/commit/65b8e2bd95884531bedd7ed473600057d2503760) | sahasravellanki1 |
-| 2026-12-29 | [Merge pull request #1613 from cursor/feat/add-4-hosted-mcp-plugins-dec29](https://github.com/cursor/plugins/commit/572c11662fb2a377c3704d21a73bd0ab1034459f) | sahasravellanki1 |
-| 2026-12-29 | [feat(third_party): add 23 hosted MCP plugins](https://github.com/cursor/plugins/commit/11950a50c02bbdd8caa15475b4542cb658b6edb0) | sahasravellanki1 |
-| 2026-12-28 | [Merge pull request #1611 from cursor/engine-light-logo](https://github.com/cursor/plugins/commit/515153c48278e228906827ef27ff4b20584603b8) | sahasravellanki1 |
-| 2026-12-28 | [Merge pull request #1609 from cursor/feat/consolidate-unmerged-hosted…](https://github.com/cursor/plugins/commit/5c659ccae591a23dd459999925ac3d5c4fe89ef5) | sahasravellanki1 |
 
 [See all commits ↗](https://github.com/cursor/plugins/commits)
 

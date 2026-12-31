@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/letta-ai/letta)
 
-> Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.
+> Build stateful agents: AI that can learn and self-improve over time.
 
 ## 📝 Notes
 
@@ -29,7 +29,6 @@
 | 📦 **Latest release** | [0.16.8](https://github.com/letta-ai/letta/releases/tag/0.16.8) — 2026-05-14 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 286.8 MB |
-| 🌐 **Website** | https://docs.letta.com/ |
 
 ## 📦 Recent releases
 

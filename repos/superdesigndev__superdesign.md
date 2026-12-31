@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.8k |
-| 🍴 **Forks** | 798 |
+| 🍴 **Forks** | 800 |
 | 🐞 **Open issues + PRs** | [74](https://github.com/superdesigndev/superdesign/issues) |
 | 💻 **Languages** | TypeScript 86% · CSS 13% |
 | 📜 **License** | Other |

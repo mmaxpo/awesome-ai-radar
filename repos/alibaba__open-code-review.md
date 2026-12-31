@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 62.4k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [346](https://github.com/alibaba/open-code-review/issues) |
+| 🐞 **Open issues + PRs** | [347](https://github.com/alibaba/open-code-review/issues) |
 | 💻 **Languages** | Go 69% · TypeScript 11% · JavaScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-05-18 |
 | 📦 **Latest release** | [v1.15.6](https://github.com/alibaba/open-code-review/releases/tag/v1.15.6) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 63.2 MB |
+| 💾 **Size** | 63.3 MB |
 | 🌐 **Website** | https://open-codereview.ai |
 
 ## 📦 Recent releases
 
 ### [v1.15.6](https://github.com/alibaba/open-code-review/releases/tag/v1.15.6)
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > **🚀 Features**
 > - feat(agent): show rename paths and mode changes in review summaries (#2538)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.15.5](https://github.com/alibaba/open-code-review/releases/tag/v1.15.5)
-<sub>2026-12-29 · yesterday</sub>
+<sub>2026-12-29 · 2d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(pages): improve docs navigation and search focus (#2528)
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.15.4](https://github.com/alibaba/open-code-review/releases/tag/v1.15.4)
-<sub>2026-12-28 · 2d ago</sub>
+<sub>2026-12-28 · 3d ago</sub>
 
 > **🚀 Features**
 > - feat(agent): resolve review groups locally from file relationships and model suggestions (#2468)
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.15.3](https://github.com/alibaba/open-code-review/releases/tag/v1.15.3)
-<sub>2026-12-27 · 3d ago</sub>
+<sub>2026-12-27 · 4d ago</sub>
 
 > **🚀 Features**
 > - feat(dsh): add OCR reviews and previews to DeepSeek Harness (#2466)
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.15.2](https://github.com/alibaba/open-code-review/releases/tag/v1.15.2)
-<sub>2026-12-25 · 4d ago</sub>
+<sub>2026-12-25 · 5d ago</sub>
 
 > **🚀 Features**
 > - feat(config): allow unsetting LLM and provider request overrides (#2459)
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [perf(viewer): reuse completed session summaries across listings (#2408)](https://github.com/alibaba/open-code-review/commit/1781368811e4f3f99ba2af81f01c6e144da7007b) | Hanaroku152 |
+| 2026-12-31 | [perf(preview): skip per-file content reads during diff previews (#2555)](https://github.com/alibaba/open-code-review/commit/ee1d7acd1db8d7e7b98068d152a8d157281b1eba) | xiaochen-zhou |
+| 2026-12-30 | [feat(pages): generate a shared provider catalog for all documentation…](https://github.com/alibaba/open-code-review/commit/34d4de49d02571a686dc661277767a4ca101bad4) | foolcz |
 | 2026-12-30 | [fix(gerrit_ci): don't post LGTM summary on failed or partial review (…](https://github.com/alibaba/open-code-review/commit/7825c167a20482c38c2f16f8383a8ff1b9f84bee) | tanlei888 |
 | 2026-12-30 | [fix(agent): skip diffs without a hunk instead of reviewing them (#2101)](https://github.com/alibaba/open-code-review/commit/9f43761505492093221db9496ea268b653d30165) | alex09x |
 | 2026-12-29 | [refactor(review): share planning and streamline review and scan execu…](https://github.com/alibaba/open-code-review/commit/6b811e1eb01efb9dc5512e2c879af69ae5db1af3) | lizhengfeng101 |
@@ -101,9 +104,6 @@
 | 2026-12-29 | [fix(scan): reject rooted paths before selecting files (#2492)](https://github.com/alibaba/open-code-review/commit/16ca10430d0ea2a283326e67af4ff7ee0ba1c718) | Renakoni |
 | 2026-12-29 | [fix(scan): skip empty files instead of reviewing them (#2455)](https://github.com/alibaba/open-code-review/commit/3f4aa811ee5e45f544d6c6e2ebda48d7f0212947) | yan-debuger |
 | 2026-12-29 | [docs(pages): streamline the developer guide and update localized setu…](https://github.com/alibaba/open-code-review/commit/2489bc07f5bf5055f0497f09187f6d306f07f94b) | lizhengfeng101 |
-| 2026-12-29 | [test(session): cover successful tool duration recording (#2532)](https://github.com/alibaba/open-code-review/commit/7d2d83126aeaca2fab64444148f0331bc76cd9fe) | zyiyi-dev |
-| 2026-12-29 | [fix(session): retain elapsed time for successful synchronous tool cal…](https://github.com/alibaba/open-code-review/commit/ddb9ff6b536a27c0f121ff3e9a82cb048b734aee) | foolcz |
-| 2026-12-29 | [fix(pages): improve docs navigation and search focus (#2528)](https://github.com/alibaba/open-code-review/commit/fcc59d0f86d7ea7249d9678eb3efa71327c42576) | lizhengfeng101 |
 
 [See all commits ↗](https://github.com/alibaba/open-code-review/commits)
 

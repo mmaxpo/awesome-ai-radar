@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 150.0k |
+| ⭐ **Stars** | 150.2k |
 | 🍴 **Forks** | 22.2k |
-| 🐞 **Open issues + PRs** | [29](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
-| 💻 **Languages** | Python 47% · JavaScript 23% · TypeScript 17% · HTML 10% · CSS 3% |
+| 🐞 **Open issues + PRs** | [23](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
+| 💻 **Languages** | Python 48% · JavaScript 23% · TypeScript 17% · HTML 9% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `llms` `rag` `python` `agents` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2024-04-29 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 225.8 MB |
+| 💾 **Size** | 226.1 MB |
 | 🌐 **Website** | https://x.com/Saboo_Shubham_ |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [Merge pull request #1722 from liugedragon/fix/open-capture-transparen…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/a43857976bbbcb025b6a678cffc3d7fd3d7bfb08) | Shubhamsaboo |
-| 2026-12-30 | [Merge pull request #1724 from liugedragon/fix/excaliflow-preserve-red…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/835a4a5417cd590f40a2de63ea595f0aa6c706b8) | Shubhamsaboo |
-| 2026-12-30 | [Merge pull request #1725 from liugedragon/fix/starter-trip-calendar-i…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/30c855dcc3ee7393e796b480dfaf95a9aed4e38e) | Shubhamsaboo |
-| 2026-12-30 | [Merge pull request #1733 from liugedragon/fix/release-radar-python-ma…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/acf11cef5f593f02e12cff3435afc175b31520bd) | Shubhamsaboo |
-| 2026-12-30 | [Merge pull request #1734 from liugedragon/fix/video-finder-chroma-wri…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/ee81f051253c9d5e16927f04b161145bccddb75e) | Shubhamsaboo |
-| 2026-12-30 | [Merge pull request #1741 from liugedragon/fix/archaeologist-head-files](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/0a31a6f7db8c721689e959c77011a2ff1abb93d9) | Shubhamsaboo |
-| 2026-12-30 | [Merge pull request #1746 from liugedragon/fix/adk-signed-elapsed-units](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b42d879963b64763b259b213e0bb1b0d32c28d79) | Shubhamsaboo |
-| 2026-12-30 | [Merge pull request #1749 from ramizwebti/fix/graph-rag-entity-excerpts](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/9cdc3ee71e92cb80e49201c885c0c3decf9eac2b) | Shubhamsaboo |
-| 2026-12-29 | [fix(graph-rag): show the cited entity in its source excerpt](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/763431ded39168951a573687dbf89cd19f2b9515) | ramizwebti |
-| 2026-12-29 | [fix(utility): count complete elapsed units for reversed dates](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e9a433de394138cfac2ecb66e6058559bdac529b) | liugedragon |
+| 2026-12-31 | [Merge pull request #1750 from Honorllq/fix/radar-github-shorthand](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/62dad4a76f8167589955324128a0ede796626cd1) | Shubhamsaboo |
+| 2026-12-31 | [Merge pull request #1759 from thejesh23/fix/notary-bare-slash](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/008866d104a8ea35fad6f57e3f7c6d03bf67e038) | Shubhamsaboo |
+| 2026-12-31 | [Merge pull request #1772 from s-a-s-k-i-a/fix/local-hybrid-rag-search…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/ffa3c3c0ef30679713e188e443dc0b7b22a98f8d) | Shubhamsaboo |
+| 2026-12-31 | [Merge pull request #1761 from thejesh23/fix/notary-windows-stdin](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/015069cdfc547fc20971a91c6a127848ae265816) | Shubhamsaboo |
+| 2026-12-30 | [Merge pull request #1735 from Jivhesh/shift-brief-env-lookups](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/d4fc5b02767829b9c9c0b4aa67373c2e96366edd) | Shubhamsaboo |
+| 2026-12-30 | [fix(shift-brief): restrict lookup exemptions and flag literal fallbacks](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/5230ff98ec81964af04c43b69f86f33b77201b07) | ci |
+| 2026-12-30 | [fix(hybrid-rag): skip general answers when document search fails](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/50dc7c120d0dc242dbd2966fe3a0993f8c30ad66) | s-a-s-k-i-a |
+| 2026-12-30 | [Merge pull request #1732 from s-a-s-k-i-a/fix/data-analyst-compact-dates](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/d56ee67f05ce41a477db3c0067dcfc7b3858f01b) | Shubhamsaboo |
+| 2026-12-30 | [Merge main into fix/data-analyst-compact-dates (keep ISO timestamp re…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/cb723d8d9ac7a810c83a35c31cd7ab6aa2f8362c) | ci |
+| 2026-12-30 | [Merge pull request #1748 from kolusukarthik94-source/fix/preserve-lea…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/9f2b67c2c7edb85d43fbdc2997b289ed3df09526) | Shubhamsaboo |
 
 [See all commits ↗](https://github.com/Shubhamsaboo/awesome-llm-apps/commits)
 

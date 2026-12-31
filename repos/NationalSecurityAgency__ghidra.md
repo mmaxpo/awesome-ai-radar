@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 104.4k |
+| ⭐ **Stars** | 104.5k |
 | 🍴 **Forks** | 12.0k |
 | 🐞 **Open issues + PRs** | [2.3k](https://github.com/NationalSecurityAgency/ghidra/issues) |
 | 💻 **Languages** | Java 87% · C++ 6% · HTML 4% · C 2% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `software-analysis` `disassembler` `reverse-engineering` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2019-03-01 |
 | 📦 **Latest release** | [Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) — 2026-10-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 418.6 MB |
+| 💾 **Size** | 419.1 MB |
 
 ## 📦 Recent releases
 
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [Merge remote-tracking branch 'origin/GP-0_dev747368_PR-10650_dactDMA_…](https://github.com/NationalSecurityAgency/ghidra/commit/b886eb4be099642afacbabe54fe600f47a18212e) | ryanmkurtz |
-| 2026-12-30 | [Merge remote-tracking branch 'origin/GP-0_dev747368_PR-10667_Ali-Raza…](https://github.com/NationalSecurityAgency/ghidra/commit/290111cebef194e1d45c54cb9614573eb7f03abf) | ryanmkurtz |
-| 2026-12-30 | [Merge remote-tracking branch 'origin/GP-0_dev747368_PR-10666_Ali-Raza…](https://github.com/NationalSecurityAgency/ghidra/commit/26adfd0e629e98be60cfb441739e50f0476e2aac) | ryanmkurtz |
-| 2026-12-30 | [Merge remote-tracking branch 'origin/GP-0_dev747368_PR-10665_Ali-Raza…](https://github.com/NationalSecurityAgency/ghidra/commit/13fa322e44fd5c69172819cbcede64635d44f604) | ryanmkurtz |
-| 2026-12-29 | [GP-0 add logging and test for new GET method exist check](https://github.com/NationalSecurityAgency/ghidra/commit/72765ffc794d23ca8fa265db359bb54f7d3c2ba7) | dev747368 |
-| 2026-12-29 | [GP-0 file cert whitespace](https://github.com/NationalSecurityAgency/ghidra/commit/b9c8c6cd3dd4a9ad3eb92dd73731386bc66af34b) | dev747368 |
-| 2026-12-29 | [Merge branch](https://github.com/NationalSecurityAgency/ghidra/commit/75f4a28aec57de59443ab01b2cf8a9142031efed) | ryanmkurtz |
-| 2026-12-29 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/4474c05027c4f5f3c1c2d2407fb4565e65a0ccd8) | ryanmkurtz |
-| 2026-12-29 | [Merge remote-tracking branch 'origin/GP-7742_Dan_speedUpAssemblerCons…](https://github.com/NationalSecurityAgency/ghidra/commit/5c2d2acc0ac2b59d9b84b901e50a94a73d648005) | ryanmkurtz |
-| 2026-12-29 | [GP-7742: Speed up assembler construction (don't use List.indexOf)](https://github.com/NationalSecurityAgency/ghidra/commit/1a51cf1d62b1982d0b6ead19b13775bb18431f7f) | nsadeveloper789 |
+| 2026-12-31 | [Merge branch 'GP-0_ryanmkurtz_PR-10461_pkill37_feature_ghidra-docker-…](https://github.com/NationalSecurityAgency/ghidra/commit/270101150d4e0ae0995150d39705fab7b7aae3cb) | ryanmkurtz |
+| 2026-12-31 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/f2474e37d7c1306850fdff4ad15d9bb55f222ad2) | ryanmkurtz |
+| 2026-12-31 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/0377f7f9643bb6b7faed242a9137b8cb64093f2d) | ryanmkurtz |
+| 2026-12-31 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/1a473862af73851fafe76f575bc71abe0928d547) | ryanmkurtz |
+| 2026-12-31 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/cc38c505d6a72c9f12510cf664acfdb3dced42ca) | ryanmkurtz |
+| 2026-12-31 | [Merge remote-tracking branch 'origin/GP-0_dev747368_PR-10674_Ali-Raza…](https://github.com/NationalSecurityAgency/ghidra/commit/307985d2d3faeaf47ae17b271ac3eeecd7f416c3) | ryanmkurtz |
+| 2026-12-31 | [Merge remote-tracking branch 'origin/GP-0_dev747368_PR-10675_Ali-Raza…](https://github.com/NationalSecurityAgency/ghidra/commit/1c20a867d9dcab217ed4f2ffd9756eb0c045f311) | ryanmkurtz |
+| 2026-12-31 | [Merge remote-tracking branch 'origin/GP-0_dev747368_PR-10676_Ali-Raza…](https://github.com/NationalSecurityAgency/ghidra/commit/b5d4fca1fc4e4146089bc264e8fdb0ee7c98f65c) | ryanmkurtz |
+| 2026-12-30 | [GP-0 cert white space](https://github.com/NationalSecurityAgency/ghidra/commit/d3372608161f51b1e699314d8db17e3adb49106b) | dev747368 |
+| 2026-12-30 | [GP-0 cert whitespace](https://github.com/NationalSecurityAgency/ghidra/commit/75510af733d971e3aaa03dc3b61f7341b429fd8b) | dev747368 |
 
 [See all commits ↗](https://github.com/NationalSecurityAgency/ghidra/commits)
 

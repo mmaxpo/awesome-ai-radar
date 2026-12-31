@@ -26,11 +26,11 @@
 | 💻 **Languages** | Cython 52% · Python 42% · C 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `cython` `cpython` `cpython-extensions` `c` `cpp` `performance` `big-data` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-30 (yesterday) |
 | 📅 **Created** | 2010-11-21 |
 | 📦 **Latest release** | [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1) — 2026-11-25 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 79.7 MB |
+| 💾 **Size** | 79.8 MB |
 | 🌐 **Website** | https://cython.org |
 
 ## 📦 Recent releases

@@ -24,7 +24,7 @@
 | 💻 **Languages** | TypeScript 89% · Python 4% · CSS 4% · JavaScript 2% · Jupyter Notebook 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `jupyterlab` `jupyter` |
-| 🕒 **Last activity** | 2026-12-23 (7d ago) |
+| 🕒 **Last activity** | 2026-12-23 (8d ago) |
 | 📅 **Created** | 2016-06-03 |
 | 📦 **Latest release** | [v4.7.0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v4.7.0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0)
-<sub>2026-12-14 · 15d ago</sub>
+<sub>2026-12-14 · 16d ago</sub>
 
 > **4.7.0**
 > - [Full Release Notes](https://jupyterlab.readthedocs.io/en/latest/getting_started/changelog.html#v4-7)
@@ -45,7 +45,7 @@
 > …
 
 ### [v4.7.0rc2](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc2) _(pre-release)_
-<sub>2026-12-14 · 16d ago</sub>
+<sub>2026-12-14 · 17d ago</sub>
 
 > **4.7.0rc2**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0rc1...1e08870a4d34a92541e10586c45ba4a654f987d9))
@@ -56,7 +56,7 @@
 > …
 
 ### [v4.7.0rc1](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc1) _(pre-release)_
-<sub>2026-12-10 · 20d ago</sub>
+<sub>2026-12-10 · 21d ago</sub>
 
 > **4.7.0rc1**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0rc0...07ed39c333c15c3852a3ea458e1af2200aeceb2e))
@@ -67,7 +67,7 @@
 > …
 
 ### [v4.7.0rc0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc0) _(pre-release)_
-<sub>2026-12-03 · 26d ago</sub>
+<sub>2026-12-03 · 27d ago</sub>
 
 > **4.7.0rc0**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b3...4ff4874528bef2b89a271e4ae353d9a6a843fa0a))
@@ -78,7 +78,7 @@
 > …
 
 ### [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7)
-<sub>2026-12-03 · 26d ago</sub>
+<sub>2026-12-03 · 27d ago</sub>
 
 > **4.6.7**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.6...12689ee4c863b8247f73a6ac4e773760a359965f))

@@ -22,88 +22,88 @@
 |---|---|
 | ⭐ **Stars** | 16.4k |
 | 🍴 **Forks** | 2.8k |
-| 🐞 **Open issues + PRs** | [542](https://github.com/horizon-rust/horizon/issues) |
+| 🐞 **Open issues + PRs** | [469](https://github.com/horizon-rust/horizon/issues) |
 | 💻 **Languages** | Rust 87% · Python 10% · Java 2% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `game-engine` `linux` `minecraft` `reimplementation` `rust` `vulkan` `wgpu` `gamedev` `minecraft-java` `voxel` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-10-03 |
-| 📦 **Latest release** | [launcher@0.2.164](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.164) — 2026-12-30 |
+| 📦 **Latest release** | [launcher@0.2.170](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.170) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 926.8 MB |
+| 💾 **Size** | 938.6 MB |
 | 🌐 **Website** | https://playhorizon.dev |
 
 ## 📦 Recent releases
 
-### [launcher@0.2.164](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.164) — Horizon launcher 0.2.164
-<sub>2026-12-30 · today</sub>
+### [launcher@0.2.170](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.170) — Horizon launcher 0.2.170
+<sub>2026-12-31 · today</sub>
 
 > **New**
-> - Players on vanilla Minecraft can join a shared world (#30574, fixes #25574)
-> - Let a mod block or item name the vanilla one it becomes without its mod (#31361, fixes #30612)
-> - Read, add and remove the player's saved servers (#31376, fixes #30929)
-> **Fixed**
-> - Escape Linux desktop entry arguments through both layers (#31366, fixes #31355)
-> …
-
-### [launcher@0.2.163](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.163) — Horizon launcher 0.2.163
-<sub>2026-12-29 · today</sub>
-
-> **New**
-> - Support helpers, clock and options in terrain shadow files (#30981, fixes #30967)
-> **Fixed**
-> - Release a mod folder's lock at once (#31491)
-> - Share startup reads and pause display polling while hidden (#31486, fixes #31476)
+> - Check cross-release compatibility before install (#32159)
 > **Contributors**
-> …
-
-### [launcher@0.2.162](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.162) — Horizon launcher 0.2.162
-<sub>2026-12-29 · today</sub>
-
-> **Fixed**
-> - Compile Undergarden’s published dimension settings again (#31430, fixes #31425)
-> - Keep mod update holds through reinstalls and show compatibility per mod (#31410, fixes #31401)
-> **Contributors**
-> Thanks to @NikitaMGrimm.
-> Your launcher updates itself. New here? On Linux take the .AppImage below, make it executable and run it; on Windows and macOS download the archive, extract it and run `horizon-launcher` (Horizon.app on macOS). Website: https://playhorizon.dev
-> …
-
-### [launcher@0.2.161](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.161) — Horizon launcher 0.2.161
-<sub>2026-12-29 · today</sub>
-
-> **Fixed**
-> - Preserve Unix game signals and avoid graphics fallback on SIGKILL (#31344)
-> **Contributors**
-> Thanks to @NikitaMGrimm.
+> Thanks to @TheApple05.
 > Your launcher updates itself. New here? On Linux take the .AppImage below, make it executable and run it; on Windows and macOS download the archive, extract it and run `horizon-launcher` (Horizon.app on macOS). Website: https://playhorizon.dev
 > ---
 > …
 
-### [launcher@0.2.160](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.160) — Horizon launcher 0.2.160
-<sub>2026-12-29 · today</sub>
+### [launcher@0.2.169](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.169) — Horizon launcher 0.2.169
+<sub>2026-12-31 · today</sub>
 
-> **Fixed**
-> - Stop promising CurseForge downloads (#31292, fixes #31279)
-> - refactor(registry): retire combined native build service (#31287, fixes #31281)
-> - Make Latest follow Nightlies only (#31298, fixes #31282)
-> - Launch instance shortcuts from percent paths (#31330, fixes #31320)
-> - Roll back failed pack imports (#31311, fixes #31289)
+> **New**
+> - Show library ranges and explain incompatible installs (#30538, fixes #30269)
+> - Let Horizon modpacks ship config defaults for listed mods (#32083, fixes #32079)
+> - Prepare a compatible game build before switching an instance (#30442, fixes #30235)
+> - Assemble standard jigsaws in registered structure types (#31536, fixes #30540)
+> - Add custom raiders to selected raid waves (#31544, fixes #31436)
+> …
+
+### [nightly](https://github.com/horizon-rust/horizon/releases/tag/nightly) — Nightly 2026-12-31 · b7fad5b _(pre-release)_
+<sub>2026-12-31 · today</sub>
+
+> <h1>Want to play? Download the <a href="https://playhorizon.dev">Horizon launcher</a>.</h1><h1>Do NOT run the files below. They will not work on their own.</h1><p>The launcher installs this version and keeps it up to date. You need your own copy of Minecraft: Java Edition. The files below are what the launcher installs, and the dedicated server for people who host one.</p>
+> Nightly 2026-12-31 · b7fad5b: main (b7fad5b), built from `nightly/build-2026-12-31-1` (b7fad5b4222906033b3a3621924169e9256b1eee).
+> Source: commit b7fad5b4222906033b3a3621924169e9256b1eee, kept for good as the tag `nightly-source/2026-12-31-b7fad5b`; horizon-source.tar.gz is its tree. Native mods built for this Nightly pin that commit.
+> The launcher installs it by itself; your worlds stay as they are. A Nightly can include pull requests the Team picked before they are merged (below). Report bugs with the version the game shows ("Nightly <date> · <commit>").
+> **New**
+> - Show library ranges and explain incompatible installs (#30538, fixes #30269)
+> …
+
+### [sdk-b7fad5b4222906033b3a3621924169e9256b1eee](https://github.com/horizon-rust/horizon/releases/tag/sdk-b7fad5b4222906033b3a3621924169e9256b1eee) — Mod SDK b7fad5b422 _(pre-release)_
+<sub>2026-12-31 · today</sub>
+
+> Exact-build SDK for b7fad5b4222906033b3a3621924169e9256b1eee; sdk.json inventories every asset and SHA256SUMS is signed for sdk-b7fad5b4222906033b3a3621924169e9256b1eee.
+> **Changes since `sdk-66610a21ef0f07dd79a9c333f58d96a10c3b4186`**
+>     Items: behaviour:crafted_map_handouts
+>     Why: A crafted filled map handed to a player now applies its scale or lock instruction once, to the accepted stack, and credits that player. A refused write or aborted transaction no longer consumes the instruction or an id. A result preview and an ordinary move of the finished map do not craft it again.
+>     Migrate: Pass the source map id and minecraft:map_post_processing on the result. Do not separately make a copy or award the crafted statistic. No signature or wire format changed.
+>     Items: handle:Registrar::register_pool_element_type, method:GenerationContext::add_pool_piece, method:GenerationContext::assemble_jigsaw, method:GenerationContext::template_pool, method:PieceContext::place_feature, trait:PoolElementType, type:JigsawSettings, type:PoolElement, type:TemplatePool
+> …
+
+### [nightly-2026-12-30](https://github.com/horizon-rust/horizon/releases/tag/nightly-2026-12-30) — Nightly 2026-12-30 · 66610a2 _(pre-release)_
+<sub>2026-12-30 · today</sub>
+
+> <h1>Want to play? Download the <a href="https://playhorizon.dev">Horizon launcher</a>.</h1><h1>Do NOT run the files below. They will not work on their own.</h1><p>The launcher installs this version and keeps it up to date. You need your own copy of Minecraft: Java Edition. The files below are what the launcher installs, and the dedicated server for people who host one.</p>
+> Nightly 2026-12-30 · 66610a2: main (66610a2), built from `nightly/build-2026-12-30-2` (66610a21ef0f07dd79a9c333f58d96a10c3b4186).
+> Source: commit 66610a21ef0f07dd79a9c333f58d96a10c3b4186, kept for good as the tag `nightly-source/2026-12-30-66610a2`; horizon-source.tar.gz is its tree. Native mods built for this Nightly pin that commit.
+> The launcher installs it by itself; your worlds stay as they are. A Nightly can include pull requests the Team picked before they are merged (below). Report bugs with the version the game shows ("Nightly <date> · <commit>").
+> **New**
+> - Draw the vanilla hurt flash on custom entity models (#31089, fixes #30984, fixes #30997)
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [bug(input): keep Windows menus drawing during sustained mouse movemen…](https://github.com/horizon-rust/horizon/commit/9010432602442361035b4587320f04ccadffd749) | NikitaMGrimm |
-| 2026-12-30 | [perf(streaming): drop a column's sections with one lookup (#31520)](https://github.com/horizon-rust/horizon/commit/2b709dca39c6773a630b03e8445a5d119c4867ea) | bangavi |
-| 2026-12-30 | [bug(polytone): load dimension lightmaps from polytone/lightmaps (#31917)](https://github.com/horizon-rust/horizon/commit/09b9cd7ab3b73bb76a808e1922a62b57947b3832) | NikitaRTN |
-| 2026-12-30 | [bug(polytone): load post-processing definitions from polytone/post_sh…](https://github.com/horizon-rust/horizon/commit/ed5b68adb0c4e8de68ed75e4a6e3d3eeb467c5e4) | NikitaRTN |
-| 2026-12-30 | [bug(server): give a client from before a restart the new log lines (#…](https://github.com/horizon-rust/horizon/commit/48ed736da8288dfa338062a1ab5c0c3f23566033) | ThribhuwanR |
-| 2026-12-30 | [tooling(bots): refuse numbers the bots' options can't use (#31907)](https://github.com/horizon-rust/horizon/commit/586005233c0905dec0da7f8116c9f53f45dd730d) | ThribhuwanR |
-| 2026-12-30 | [bug(launcher): take MCP tool values that start with a dash (#31906)](https://github.com/horizon-rust/horizon/commit/4e24ca8301668fb538558969e03dfafa56152e36) | ThribhuwanR |
-| 2026-12-30 | [bug(friends): read UPnP answers with an empty URLBase or an open conn…](https://github.com/horizon-rust/horizon/commit/7194c8ae63d5472c3b5c3e86571bfa755047df0c) | ThribhuwanR |
-| 2026-12-30 | [bug(server): send management replies longer than 64 KiB over TLS (#31…](https://github.com/horizon-rust/horizon/commit/07416f4712a8b25bc3f1caeb207fcf017242864e) | ThribhuwanR |
-| 2026-12-30 | [bug(server): read the control API's queries and bodies as the client …](https://github.com/horizon-rust/horizon/commit/c6776187e983f7adb14499c9c41e5a1219ec7e1b) | ThribhuwanR |
+| 2026-12-31 | [perf(saves): shorten autosave pauses for player statistics and advanc…](https://github.com/horizon-rust/horizon/commit/be6640c2bbde1c7b1791a5e1823f04be64f3f2f8) | NikitaMGrimm |
+| 2026-12-31 | [bug(rendering): keep the Windows loading surface at the current windo…](https://github.com/horizon-rust/horizon/commit/8a72d0a47aa5f4ae0855f69c723e9a83530b0138) | NikitaMGrimm |
+| 2026-12-31 | [perf(server): shorten pauses when opening chests with exploration map…](https://github.com/horizon-rust/horizon/commit/400ddf10ce758bc05d42cbf7420c419048c18c85) | NikitaMGrimm |
+| 2026-12-31 | [feature(mods): check cross-release compatibility before install (#32159)](https://github.com/horizon-rust/horizon/commit/301d1374b9e8fadcbcb90d97a246bc114d16096b) | TheApple05 |
+| 2026-12-31 | [bug(multiplayer): stop flagging delayed landings on piston lifts (#32…](https://github.com/horizon-rust/horizon/commit/7365a2a9f07967bdc460ddd595806a8130a167a0) | NikitaMGrimm |
+| 2026-12-31 | [bug(launcher): allow modpacks to pin shaders and resource packs (#32374)](https://github.com/horizon-rust/horizon/commit/6b5ad9ce5361c8fb5255c530d0223312d156c5ad) | NikitaMGrimm |
+| 2026-12-31 | [tooling(ci): check the staged native mod SDK before merging (#32330)](https://github.com/horizon-rust/horizon/commit/480e361470ab66448efc3bdc88307715a607fbdd) | NikitaMGrimm |
+| 2026-12-31 | [tooling(mods): preserve conditional declarations during SDK staging (…](https://github.com/horizon-rust/horizon/commit/38a47f0949af43bd857b8e5a1c7ce6a6fc96ef10) | NikitaMGrimm |
+| 2026-12-31 | [tooling(nightly): build the native mod SDK across source splits (#32304)](https://github.com/horizon-rust/horizon/commit/b7fad5b4222906033b3a3621924169e9256b1eee) | NikitaMGrimm |
+| 2026-12-31 | [parity(maps): process creative copies of crafting results (#32322)](https://github.com/horizon-rust/horizon/commit/71c18e254a428407972f2bb93de190c42fbabc5a) | NikitaMGrimm |
 
 [See all commits ↗](https://github.com/horizon-rust/horizon/commits)
 

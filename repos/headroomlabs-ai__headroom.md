@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 82.8k |
 | 🍴 **Forks** | 6.6k |
-| 🐞 **Open issues + PRs** | [363](https://github.com/headroomlabs-ai/headroom/issues) |
-| 💻 **Languages** | Python 81% · Rust 12% · JavaScript 3% · TypeScript 2% |
+| 🐞 **Open issues + PRs** | [381](https://github.com/headroomlabs-ai/headroom/issues) |
+| 💻 **Languages** | Python 81% · Rust 12% · JavaScript 2% · TypeScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-01-07 |
 | 📦 **Latest release** | [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 121.7 MB |
+| 💾 **Size** | 120.1 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — Release v0.46.0
-<sub>2026-12-09 · 20d ago</sub>
+<sub>2026-12-09 · 21d ago</sub>
 
 > **[0.46.0](https://github.com/headroomlabs-ai/headroom/compare/v0.45.0...v0.46.0) (2026-12-09)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [fix(security): load proxy extensions and compressors only when opted …](https://github.com/headroomlabs-ai/headroom/commit/1d6130143ffcdfee7f2ef28684eef99ee465949f) | chopratejas |
-| 2026-12-30 | [fix(security): bound Rust simhash clustering and search-line scanning…](https://github.com/headroomlabs-ai/headroom/commit/013476a54e45a78c694ea8780a32ee1e72f90940) | chopratejas |
-| 2026-12-30 | [fix(security): confine project memory/learn writes and reject symlink…](https://github.com/headroomlabs-ai/headroom/commit/ff9c40f918348474a3c0f885b60c3e3072bf8ae4) | chopratejas |
-| 2026-12-30 | [feat(core): read per-turn features from a request body (#5118)](https://github.com/headroomlabs-ai/headroom/commit/dd17f1cae9984405321f4bed96e0d88b8cdd0fbd) | chopratejas |
-| 2026-12-30 | [fix(ccr): answer headroom_retrieve on streaming chat, Responses and G…](https://github.com/headroomlabs-ai/headroom/commit/13b20b1a42efd1b294e1ba0a4ee585ab381eccdd) | chopratejas |
-| 2026-12-30 | [fix(ci): keep branch scripts and the release token in separate jobs (…](https://github.com/headroomlabs-ai/headroom/commit/1956228c75075e8cea96badcd2e9f3db4ea86ad5) | chopratejas |
-| 2026-12-30 | [fix(security): remove quadratic transform regex and read-lifecycle pa…](https://github.com/headroomlabs-ai/headroom/commit/b0b200dd8b85284f6b73489a75559263373691e6) | chopratejas |
-| 2026-12-30 | [fix(router): read review requests sent as message parts (#5483)](https://github.com/headroomlabs-ai/headroom/commit/29bc0335ef4c7d5c6a5df0332e3de00ec4095728) | chopratejas |
-| 2026-12-30 | [docker: Bump python from `e48f59c` to `8ecf205` (#5473)](https://github.com/headroomlabs-ai/headroom/commit/245dfb9f8e7e424155789ff8976132f8a9487c4b) | dependabot[bot] |
-| 2026-12-30 | [docker: Bump pypa/manylinux_2_28_x86_64 from `d086f64` to `277f0f3` i…](https://github.com/headroomlabs-ai/headroom/commit/d4637b2a08fada9ceffe4a77274b41efd52f8ace) | dependabot[bot] |
+| 2026-12-31 | [fix(security): clear npm audit failures in opencode and e2e wrap tool…](https://github.com/headroomlabs-ai/headroom/commit/a828de21879f24d4739858b4939e82bc74a94a17) | devin-ai-integration[bot] |
+| 2026-12-31 | [fix(ccr): do not compress an original the agent fetched back (#5495)](https://github.com/headroomlabs-ai/headroom/commit/76256bb833ad423334388e129d0da6510fdbdd88) | chopratejas |
+| 2026-12-31 | [feat(proxy): report per-turn telemetry through the beacon (#5121)](https://github.com/headroomlabs-ai/headroom/commit/509c89a8c3400d8c4395b65456194bb824c414ac) | chopratejas |
+| 2026-12-31 | [feat(beacon): add a per-turn section to the session event (#5120)](https://github.com/headroomlabs-ai/headroom/commit/634d92be842eb3806cb4024d5427bdac84f58db1) | chopratejas |
+| 2026-12-31 | [fix(gateway): bring /v1/compress to proxy parity, multi-replica safe,…](https://github.com/headroomlabs-ai/headroom/commit/0eeab560adc33081ac24e6df7122daba90814789) | chopratejas |
+| 2026-12-31 | [feat(beacon): accept a turns section in the worker allowlist (#5119)](https://github.com/headroomlabs-ai/headroom/commit/64d29ce47690ac030315b6cf22ca718b367d12c2) | chopratejas |
+| 2026-12-30 | [fix(oauth2): withhold minted bearer from untrusted destinations (#5419)](https://github.com/headroomlabs-ai/headroom/commit/0e2855d7edc97c0b58eab62e46607d71b15a8ebc) | chopratejas |
+| 2026-12-30 | [fix(proxy): require exact same-origin and loopback Host for browser r…](https://github.com/headroomlabs-ai/headroom/commit/7323355b712e656a942e7d1fe977d3f392f5a156) | chopratejas |
+| 2026-12-30 | [fix(cli): keep cwd off Python and executable search paths (#5376)](https://github.com/headroomlabs-ai/headroom/commit/2684f631393b2189b0ce7ca65a51fdcf782b47c9) | chopratejas |
+| 2026-12-30 | [fix(security): bound streaming buffers and make SSE scanning linear (…](https://github.com/headroomlabs-ai/headroom/commit/71d74a442b5a3f876aa22e3628ecfbb073df6d52) | chopratejas |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

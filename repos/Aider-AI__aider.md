@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 50.6k |
+| ⭐ **Stars** | 50.7k |
 | 🍴 **Forks** | 5.2k |
 | 🐞 **Open issues + PRs** | [2.1k](https://github.com/Aider-AI/aider/issues) |
 | 💻 **Languages** | Python 80% · CSS 4% · Shell 4% · Tree-sitter Query 4% · JavaScript 4% |

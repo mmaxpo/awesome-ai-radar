@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 69.8k |
 | 🍴 **Forks** | 8.0k |
-| 🐞 **Open issues + PRs** | [447](https://github.com/Mintplex-Labs/anything-llm/issues) |
+| 🐞 **Open issues + PRs** | [369](https://github.com/Mintplex-Labs/anything-llm/issues) |
 | 💻 **Languages** | JavaScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `rag` `localai` `vector-database` `llm` `ai-agents` `multimodal` `agent-harness` `agentic-ai` `hermes-agent` `local-ai` `self-hosted-ai` `agent-computer` `computer-use` `agent-orchestration` `agentic-workflow` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2023-06-04 |
 | 📦 **Latest release** | [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 97.1 MB |
+| 💾 **Size** | 97.0 MB |
 | 🌐 **Website** | https://anythingllm.com |
 
 ## 📦 Recent releases
 
 ### [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — AnythingLLM v1.21.0
-<sub>2026-12-11 · 19d ago</sub>
+<sub>2026-12-11 · 20d ago</sub>
 
 > ![AnythingLLM v1.21.0](https://github.com/user-attachments/assets/f6225875-16c5-425e-a4b7-b378b8cdc46f)
 > **Highlights**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.17.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.17.0) — AnythingLLM v1.17.0
-<sub>2026-10-01 · 2mo ago</sub>
+<sub>2026-10-01 · 3mo ago</sub>
 
 > **What's Changed**
 > * fix(collector): read spreadsheet dates as dates, not serial numbers by @L4XB in https://github.com/Mintplex-Labs/anything-llm/pull/6478
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [Update Sponsors README](https://github.com/Mintplex-Labs/anything-llm/commit/9b5e3f1c3f12e7a8e99bccd27ff4dcf016167f35) | timothycarambat |
-| 2026-12-24 | [feat(privatemode): Update Privatemode support (#7878)](https://github.com/Mintplex-Labs/anything-llm/commit/14df84ade8d8e830a5f1b15e99245c87d312e586) | ziplantil |
-| 2026-12-24 | [fix: keep date columns on the stored day in the SQL agent (#7910)](https://github.com/Mintplex-Labs/anything-llm/commit/77f4f68aae6d283235710acec48cf2f4f9343329) | davidcelekli |
-| 2026-12-24 | [fix: cache the Groq STT key under STT_GROQ_API_KEY after listing mode…](https://github.com/Mintplex-Labs/anything-llm/commit/2cff9a0b19fc11c9901df2e6656da30f5be3a743) | corawz |
-| 2026-12-24 | [fix: draw agent charts when the value field is not named "value" (#7908)](https://github.com/Mintplex-Labs/anything-llm/commit/096550037654f3aaa967250ffc1a1cbc3f26013d) | davidcelekli |
-| 2026-12-24 | [fix: skip folders matched by GitHub File Ignores instead of walking t…](https://github.com/Mintplex-Labs/anything-llm/commit/f157501e4786dc924639b02b487e3cd6b4b45fa7) | pgqihere |
-| 2026-12-24 | [fix: use the shared tokenizer for Obsidian vault token estimates (#7904)](https://github.com/Mintplex-Labs/anything-llm/commit/c4ff021f7eadec3935531c345bd9b520d88eaf6b) | corawz |
-| 2026-12-24 | [fix: rerank workspace memories by the prompt in OpenAI-compatible cha…](https://github.com/Mintplex-Labs/anything-llm/commit/10fae895d89405390f4b5ff9e19449d58488b9e5) | corawz |
-| 2026-12-24 | [fix: return the error from Outlook getMailboxStats when the profile r…](https://github.com/Mintplex-Labs/anything-llm/commit/0c055cb420a25e36bf8242d7b9a6817ded164a61) | corawz |
-| 2026-12-24 | [fix: include files attached to the thread in developer API chats (#7900)](https://github.com/Mintplex-Labs/anything-llm/commit/c3097ab10a4b0d45d8759e1412cb0d39295e48b6) | corawz |
+| 2026-12-31 | [fix: keep room for the document when reranking with a long query (#8100)](https://github.com/Mintplex-Labs/anything-llm/commit/3d4c1f1655eab8d9f34a9180a81f7b9cb694bd7b) | Umais-Adeed |
+| 2026-12-31 | [fix(i18n): correct Arabic descriptions of email and calendar skills (…](https://github.com/Mintplex-Labs/anything-llm/commit/7bb5ce47b96c67ff9a98b8d645a09f2244b79407) | ahugais |
+| 2026-12-31 | [fix: keep the server running when Telegram refuses a bot reply (#8088)](https://github.com/Mintplex-Labs/anything-llm/commit/541670ab5c30fa14965d115c97ea23131edc1d19) | timothycarambat |
+| 2026-12-31 | [fix: keep line breaks and tabs when importing pptx, odt and odp files…](https://github.com/Mintplex-Labs/anything-llm/commit/a69ef77e4dcdf3f41538b0ab837234bd6e03a97c) | Umais-Adeed |
+| 2026-12-31 | [fix: report password protected and damaged PDFs and clean up the uplo…](https://github.com/Mintplex-Labs/anything-llm/commit/2da0681753607f7c4762f0cdb5eb15bdcef386f5) | Umais-Adeed |
+| 2026-12-31 | [fix: return PGVector vector counts as numbers (#7941)](https://github.com/Mintplex-Labs/anything-llm/commit/748e2227ba89e158c5cf3d07c437224d71eb9ca9) | pgqihere |
+| 2026-12-31 | [fix: skip empty citations when backfilling RAG context (#7971)](https://github.com/Mintplex-Labs/anything-llm/commit/29d5d6f6135170dd173beb52c0af8e4825d10e91) | WangJinyangX |
+| 2026-12-31 | [fix: reject incomplete OpenAI Realtime TTS responses in ttsStream (#8…](https://github.com/Mintplex-Labs/anything-llm/commit/c7d5f56c2fadedebd56f99a2fd17b7bee0494dbc) | shotsan |
+| 2026-12-31 | [fix: send the chat ID for non-streaming agent direct output (#7969)](https://github.com/Mintplex-Labs/anything-llm/commit/88d81fc7ad147e849c3898b929496119f3f80005) | WangJinyangX |
+| 2026-12-31 | [fix(gemini-imggen): include nano-banana models in Gemini image model …](https://github.com/Mintplex-Labs/anything-llm/commit/10bc5747e4f72e4550a6578cfddfbf9b0a49c5d9) | krishna-bairagi |
 
 [See all commits ↗](https://github.com/Mintplex-Labs/anything-llm/commits)
 

@@ -20,28 +20,38 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 133.5k |
+| ⭐ **Stars** | 134.5k |
 | 🍴 **Forks** | 8.2k |
-| 🐞 **Open issues + PRs** | [81](https://github.com/pbakaus/impeccable/issues) |
+| 🐞 **Open issues + PRs** | [87](https://github.com/pbakaus/impeccable/issues) |
 | 💻 **Languages** | Rust 70% · JavaScript 27% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai` `anti-slop` `design` `slop` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2025-11-16 |
 | 📦 **Latest release** | [engine-v0.1.58](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.58) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 990.7 MB |
+| 💾 **Size** | 990.2 MB |
 | 🌐 **Website** | https://impeccable.style |
 
 ## 📦 Recent releases
 
+### [cli-v4.13.23](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.13.23) — CLI 4.13.23 (beta) _(pre-release)_
+<sub>2026-12-31 · today</sub>
+
+> Impeccable CLI 4.13.23 (beta): npx impeccable@beta. What's new: https://impeccable.style/changelog/#cli-v4.13.23
+
+### [skill-v4.13.23](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.13.23) — Skill 4.13.23 (beta) _(pre-release)_
+<sub>2026-12-31 · today</sub>
+
+> Impeccable 4.13.23 (beta). What's new: https://impeccable.style/changelog/#v4.13.23. Beta users: npx impeccable@beta update --channel beta
+
 ### [engine-v0.1.58](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.58) — impeccable engine engine-v0.1.58
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-29 · yesterday</sub>
 
 > Prebuilt impeccable engine binaries (engine-v0.1.58). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.style
 
 ### [ext-v1.5.8](https://github.com/pbakaus/impeccable/releases/tag/ext-v1.5.8) — Extension 1.5.8
-<sub>2026-12-28 · yesterday</sub>
+<sub>2026-12-28 · 2d ago</sub>
 
 > - **Questions stay on a phone screen.** When a phone-size Journey asks before deleting, paying or sending, a long question now wraps, with No, Yes and Stop in reach.
 > - **Clear where to answer.** If a question is still too long for the page and the side panel is closed, the on-page pill tells you to click the Impeccable icon.
@@ -50,19 +60,9 @@
 > - **More cookie banners handled.** Journeys recognize more kinds of cookie banner, with updated rules from the open source autoconsent library.
 
 ### [cli-v4.13.22](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.13.22) — CLI 4.13.22 (beta)
-<sub>2026-12-28 · 2d ago</sub>
+<sub>2026-12-28 · 3d ago</sub>
 
 > Impeccable CLI 4.13.22 (beta): npx impeccable@beta. What's new: https://impeccable.style/changelog/#cli-v4.13.22
-
-### [skill-v4.13.22](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.13.22) — Skill 4.13.22 (beta)
-<sub>2026-12-28 · 2d ago</sub>
-
-> Impeccable 4.13.22 (beta). What's new: https://impeccable.style/changelog/#v4.13.22. Beta users: npx impeccable@beta update --channel beta
-
-### [engine-v0.1.57](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.57) — impeccable engine engine-v0.1.57
-<sub>2026-12-27 · 3d ago</sub>
-
-> Prebuilt impeccable engine binaries (engine-v0.1.57). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.style
 
 ## 🔨 Latest commits
 

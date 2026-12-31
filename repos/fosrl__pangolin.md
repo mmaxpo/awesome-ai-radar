@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 24.5k |
-| 🍴 **Forks** | 932 |
+| 🍴 **Forks** | 933 |
 | 🐞 **Open issues + PRs** | [159](https://github.com/fosrl/pangolin/issues) |
 | 💻 **Languages** | TypeScript 98% |
 | 📜 **License** | Other |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2024-09-27 |
 | 📦 **Latest release** | [1.29.1](https://github.com/fosrl/pangolin/releases/tag/1.29.1) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 110.0 MB |
+| 💾 **Size** | 90.0 MB |
 | 🌐 **Website** | https://pangolin.net |
 
 ## 📦 Recent releases
 
 ### [1.29.1](https://github.com/fosrl/pangolin/releases/tag/1.29.1)
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-29 · yesterday</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.29: Error Pages, Okta and JumpCloud, MCP Server, and AI App Governance](https://pangolin.net/news/1-29-release)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.29.0](https://github.com/fosrl/pangolin/releases/tag/1.29.0)
-<sub>2026-12-28 · yesterday</sub>
+<sub>2026-12-28 · 2d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.29: Error Pages, Okta and JumpCloud, MCP Server, and AI App Governance](https://pangolin.net/news/1-29-release)
@@ -58,7 +58,7 @@
 > …
 
 ### [1.29.0-rc.0](https://github.com/fosrl/pangolin/releases/tag/1.29.0-rc.0) _(pre-release)_
-<sub>2026-12-19 · 10d ago</sub>
+<sub>2026-12-19 · 11d ago</sub>
 
 > **RC**
 > A Release Candidate (RC) is a near-final software version, stable but undergoing last tests before official release. It has all features and no known bugs.
@@ -69,7 +69,7 @@
 > …
 
 ### [1.28.3](https://github.com/fosrl/pangolin/releases/tag/1.28.3)
-<sub>2026-12-09 · 20d ago</sub>
+<sub>2026-12-09 · 21d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -80,7 +80,7 @@
 > …
 
 ### [1.28.2](https://github.com/fosrl/pangolin/releases/tag/1.28.2)
-<sub>2026-12-08 · 21d ago</sub>
+<sub>2026-12-08 · 22d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 39.7k |
+| ⭐ **Stars** | 39.9k |
 | 🍴 **Forks** | 3.7k |
 | 🐞 **Open issues + PRs** | [1.0k](https://github.com/stanfordnlp/dspy/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-28 (2d ago) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 187.0 MB |
+| 💾 **Size** | 186.8 MB |
 | 🌐 **Website** | https://dspy.ai |
 
 ## 📦 Recent releases
 
 ### [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1)
-<sub>2026-12-18 · 11d ago</sub>
+<sub>2026-12-18 · 12d ago</sub>
 
 > **DSPy 3.5.1**
 > DSPy 3.5.1 removes `orjson` as a direct dependency and raises the managed Deno runtime minimum to 2.9.9 for an upstream V8 security fix. It also repairs an upgrade-time disk-cache miss introduced by the JSON switch and includes interpreter, adapter, and optimizer fixes.
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [fix(dspy): make MultiChainComparison and n > 1 work with newer models…](https://github.com/stanfordnlp/dspy/commit/5ba8e0d0872d00ed72242fee035034392b69fbeb) | michaelisaac-dev |
+| 2026-12-30 | [fix(dspy): count the tokens of slow items that were started again (#1…](https://github.com/stanfordnlp/dspy/commit/0f30c07d031017484b984750bab64a4b7d6b2912) | michaelisaac-dev |
+| 2026-12-30 | [fix(dspy): reject submit call when another tool call failed in the sa…](https://github.com/stanfordnlp/dspy/commit/0182cfd79aaf4b8e03951760d86dcf3b5962714c) | hari-p02 |
 | 2026-12-28 | [fix(rlm): include OutputField descriptions in action system prompt (#…](https://github.com/stanfordnlp/dspy/commit/c4e2fbddae79fc6aa7a13b61095af98494dbb090) | dbreunig |
 | 2026-12-27 | [fix(dspy): pair tool results in a History with their calls in any ord…](https://github.com/stanfordnlp/dspy/commit/a2b11f7e0ba3a27d6ee8b63539a3756daa97a3a1) | michaelisaac-dev |
 | 2026-12-26 | [fix(dspy): refuse values the sub-LM can't read in RLM's llm_query (#1…](https://github.com/stanfordnlp/dspy/commit/d6efe94560c759487afc4c7f746f3cd9ad74e128) | michaelisaac-dev |
@@ -101,9 +104,6 @@
 | 2026-12-26 | [fix(dspy): prevent recursion errors after repeated signature edits (#…](https://github.com/stanfordnlp/dspy/commit/aa25b07241b89ac8bd30b65aa03633df7b3a6e64) | isaacbmiller |
 | 2026-12-26 | [refactor(dspy): build each RLM signature once (#11291)](https://github.com/stanfordnlp/dspy/commit/1f958097eb4f9e42731ec79ab4bb303cca13021a) | isaacbmiller |
 | 2026-12-26 | [docs: remove stale TwoStepAdapter scheduled removal (#11290)](https://github.com/stanfordnlp/dspy/commit/6dbed9cb6dc4ea8095f4cabe2c3f9723cd8aea82) | isaacbmiller |
-| 2026-12-26 | [fix(dspy): keep images, audio and files made in RLM and Flex code typ…](https://github.com/stanfordnlp/dspy/commit/4e96a9a2e73945ed365c25d26f35085f3d228977) | michaelisaac-dev |
-| 2026-12-26 | [refactor(dspy): Build GEPA's proposal signature once in prompt order …](https://github.com/stanfordnlp/dspy/commit/5e43dd8765142a5743df38121175fb4d392a5af2) | isaacbmiller |
-| 2026-12-26 | [chore(dspy): update the dspy version in uv.lock at each release (#11286)](https://github.com/stanfordnlp/dspy/commit/e4bbc45b26594ea068fe4aafb0a66ad19d9c4b35) | michaelisaac-dev |
 
 [See all commits ↗](https://github.com/stanfordnlp/dspy/commits)
 

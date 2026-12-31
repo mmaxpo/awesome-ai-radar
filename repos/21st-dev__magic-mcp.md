@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.3k |
-| 🍴 **Forks** | 645 |
+| 🍴 **Forks** | 651 |
 | 🐞 **Open issues + PRs** | [16](https://github.com/21st-dev/magic-mcp/issues) |
 | 💻 **Languages** | TypeScript 96% · Dockerfile 4% |
 | 📜 **License** | ISC |
 | 🏷 **Topics** | `21st` `claude` `cursor` `mcp` `model-context-protocol` `react` `tailwindcss` `ui-components` `ai-agents` `codex` `cursor-plugin` `design` `shadcn-ui` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2025-02-19 |
 | 📦 **Latest release** | [v0.2.3](https://github.com/21st-dev/magic-mcp/releases/tag/v0.2.3) — 2026-09-09 |
 | 🌿 **Default branch** | `main` |
@@ -47,6 +47,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [21st plugin 1.2.5](https://github.com/21st-dev/magic-mcp/commit/94ae77ce43bb51281e50cb892b65c868c59bff77) | serafimcloud |
+| 2026-12-30 | [21st plugin 1.2.4](https://github.com/21st-dev/magic-mcp/commit/889659bdc93eab2fb7636cf196cd4676b487c0df) | serafimcloud |
 | 2026-12-29 | [21st plugin 1.2.4](https://github.com/21st-dev/magic-mcp/commit/eaa049934af947e668fc529bcf9580a6f9070955) | serafimcloud |
 | 2026-12-29 | [21st plugin 1.2.3](https://github.com/21st-dev/magic-mcp/commit/9579d1a98110a90732fd4b765ef9be6d55e68726) | serafimcloud |
 | 2026-12-28 | [21st plugin 1.2.2](https://github.com/21st-dev/magic-mcp/commit/d88f4c188518eecc006bec65bcc1d511bdff01b9) | serafimcloud |
@@ -55,8 +57,6 @@
 | 2026-12-24 | [Contact address: support@21st.dev (#101)](https://github.com/21st-dev/magic-mcp/commit/fb1a4d1288850a018561dff73a6cde31e3310bc2) | serafimcloud |
 | 2026-12-23 | [21st plugin 1.2.0](https://github.com/21st-dev/magic-mcp/commit/256ec4d2e1a6acd911fb9f8e10f5db9bcf41dc1a) | serafimcloud |
 | 2026-12-23 | [21st plugin 1.2.0](https://github.com/21st-dev/magic-mcp/commit/713bf2b7fffaef9a537fe7f533aae74ec5d2d33a) | serafimcloud |
-| 2026-12-07 | [Ship all nine 21st skills and sign in without an API key (#94)](https://github.com/21st-dev/magic-mcp/commit/4c9de1cef4d47d37a5a5a02880c93e4a8c3b0847) | Rahuchpred |
-| 2026-09-09 | [ci: publish release archives with npm trusted publishing](https://github.com/21st-dev/magic-mcp/commit/6b5299e8a83ceffa73d4fc4e148905bb3eeeeb55) | serafimcloud |
 
 [See all commits ↗](https://github.com/21st-dev/magic-mcp/commits)
 

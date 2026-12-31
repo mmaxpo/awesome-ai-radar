@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 51.1k |
 | 🍴 **Forks** | 8.9k |
-| 🐞 **Open issues + PRs** | [443](https://github.com/HKUDS/nanobot/issues) |
+| 🐞 **Open issues + PRs** | [447](https://github.com/HKUDS/nanobot/issues) |
 | 💻 **Languages** | Python 53% · TypeScript 43% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-agents` `openclaw` `agent-framework` `chatbot` `chatops` `discord-bot` `llm-agents` `llms` `local-llm` `mcp` `model-context-protocol` `multi-agent` `openai-compatible` `personal-ai-assistant` `python` `self-hosted` `telegram-bot-ai-assistant` `webui` `workflow-automation` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-02-01 |
 | 📦 **Latest release** | [v0.5.1](https://github.com/HKUDS/nanobot/releases/tag/v0.5.1) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 161.5 MB |
+| 💾 **Size** | 163.3 MB |
 | 🌐 **Website** | https://nanobot.wiki |
 
 ## 📦 Recent releases
 
 ### [v0.5.1](https://github.com/HKUDS/nanobot/releases/tag/v0.5.1)
-<sub>2026-12-14 · 15d ago</sub>
+<sub>2026-12-14 · 16d ago</sub>
 
 > This patch reduces repeated work in long conversations and improves recovery when a connection drops.
 > - **Sessions and tools.** nanobot reuses stable prompt content between tool calls and writes less data at recovery checkpoints. The token counter now includes the `cl100k_base` vocabulary for offline use.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.0](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0) — v0.5.0: Brand New Day
-<sub>2026-12-07 · 22d ago</sub>
+<sub>2026-12-07 · 23d ago</sub>
 
 > *Meanwhile, in your workspace…*
 > Last night you left nanobot reviewing a patch and switched chats to plan a release. This morning the review is in. Open **Chats**: the reply is waiting, and neither conversation has moved. Pick up the thread.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [fix(sdk): keep compacted turns out of restored model history (#7762)](https://github.com/HKUDS/nanobot/commit/1cf27f6fa4903fe1cf6c08f7a112929e05669173) | chengyongru |
-| 2026-12-30 | [fix(sdk): preserve indentation in runtime context blocks (#7761)](https://github.com/HKUDS/nanobot/commit/cf09a459830d57909f70a6a605f9ab53097f193e) | chengyongru |
-| 2026-12-30 | [fix(webui): show when Ctrl+K is still searching (#7756)](https://github.com/HKUDS/nanobot/commit/548a1524f401b5c985ba3c6068ed00005927d467) | chengyongru |
-| 2026-12-30 | [fix(webui): keep action icons visible and centered on touchscreens (#…](https://github.com/HKUDS/nanobot/commit/4a4a91be1ae58e4488d3eaa587da64e087bba70c) | chengyongru |
-| 2026-12-29 | [fix(cron): keep the next run empty when a job is disabled during a ru…](https://github.com/HKUDS/nanobot/commit/7e74a87d0c05d1e15b4017f4156742e670fed2aa) | shakewingo |
-| 2026-12-29 | [fix(webui): replay Responses tool calls in channel conversations (#7747)](https://github.com/HKUDS/nanobot/commit/737cdf87b9caf46d9e778e49a10fcb2bfa360c41) | chengyongru |
-| 2026-12-29 | [refactor(webui): persist recovery transitions before notifying client…](https://github.com/HKUDS/nanobot/commit/5fea652d5db1918bd126791610351fc296d7406a) | chengyongru |
-| 2026-12-29 | [refactor(mcp): share cursor handling across catalog discovery (#7745)](https://github.com/HKUDS/nanobot/commit/eaf149687a7d7ccb262ef94636778daded152984) | chengyongru |
-| 2026-12-29 | [refactor(session): unify metadata commits and session retirement (#7744)](https://github.com/HKUDS/nanobot/commit/f304c4c233600c6bab05313f63482bc37f4f4e9c) | chengyongru |
-| 2026-12-29 | [refactor(providers): share Responses routing across chat and streamin…](https://github.com/HKUDS/nanobot/commit/dad894663ddd5a63bc39605e57d4eb4797b3eeb3) | chengyongru |
+| 2026-12-31 | [feat(desktop): follow the WebUI language in the Windows tray (#7777)](https://github.com/HKUDS/nanobot/commit/e3cf538ef8ab996d72a9f4b6301eb07acf6450ec) | chengyongru |
+| 2026-12-31 | [ feat(desktop): replace Windows DWM cutout with capsule window contro…](https://github.com/HKUDS/nanobot/commit/63745d068bc85dc0204f016cfc7e09788e9f4a99) | chengyongru |
+| 2026-12-31 | [Fix silent Windows upgrades that leave the old launcher installed (#7…](https://github.com/HKUDS/nanobot/commit/2576dbdbf4fa24f6743a6ca154bc96d17df6452b) | chengyongru |
+| 2026-12-31 | [fix(exec): skip Windows drive and UNC matching on POSIX (#7775)](https://github.com/HKUDS/nanobot/commit/ac6b14a38b8c980cbb6a83c926e83d8e20d515b2) | KailBug |
+| 2026-12-31 | [fix(mcp): find tools by Chinese and Japanese keywords (#7766)](https://github.com/HKUDS/nanobot/commit/8fc6c57cedae1e259d4362069c5cc11ea8b12a7d) | chengyongru |
+| 2026-12-31 | [fix(cron): reject schedules that a subagent creates but can never run…](https://github.com/HKUDS/nanobot/commit/3ab635968746cb030cc170540cfe7b5d5241e275) | hxdflying |
+| 2026-12-31 | [fix(cli): require Typer 0.33 and use inclusive option bounds (#7770)](https://github.com/HKUDS/nanobot/commit/fbd587d0b445a997f3847a1fcce984559b089610) | chengyongru |
+| 2026-12-30 | [fix(webui): keep search matches in view as Markdown loads](https://github.com/HKUDS/nanobot/commit/447167a40f66edfcbebb55f6ed62da468c231bf5) | chengyongru |
+| 2026-12-30 | [fix(tui): protect config drafts on close and keep access and back hin…](https://github.com/HKUDS/nanobot/commit/90daf5bdf8c81fa2cb4aa44895713b4340a2def1) | chengyongru |
+| 2026-12-30 | [fix(tui): fit draft actions on narrow screens and simplify usage sele…](https://github.com/HKUDS/nanobot/commit/340fe1fb4a016daa00c1846c8f78ca760f33c1d1) | chengyongru |
 
 [See all commits ↗](https://github.com/HKUDS/nanobot/commits)
 

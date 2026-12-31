@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.4k |
-| 🍴 **Forks** | 460 |
-| 🐞 **Open issues + PRs** | [43](https://github.com/cosmicstack-labs/mercury-agent/issues) |
+| 🍴 **Forks** | 463 |
+| 🐞 **Open issues + PRs** | [44](https://github.com/cosmicstack-labs/mercury-agent/issues) |
 | 💻 **Languages** | TypeScript 69% · Kotlin 10% · Swift 10% · Rust 4% · MDX 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-assistant` `llm` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-04-20 |
 | 📦 **Latest release** | [v1.5.8](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.8) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 112.8 MB |
+| 💾 **Size** | 113.0 MB |
 | 🌐 **Website** | https://mercuryagent.sh/ |
 
 ## 📦 Recent releases
 
 ### [v1.5.8](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.8) — Mercury v1.5.8
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > **☿ Mercury Agent v1.5.8**
 > Run one task headless for scripts and benchmarks, use agents hosted on Mercury Cloud, open Mercury in a browser, and connect Mercury Desktop with a pairing code.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.7](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.7) — Mercury v1.5.7
-<sub>2026-12-24 · 6d ago</sub>
+<sub>2026-12-24 · 7d ago</sub>
 
 > **☿ Mercury Agent v1.5.7**
 > Undo any task in one step, Auto mode that stops interrupting, memory that recalls by meaning, and Windows that works like macOS.
@@ -92,6 +92,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/4bb1ed0b976b1645350455e63a9dceca1c87720c) | mercuryagent |
+| 2026-12-30 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/b0550906d2da9ea57dcd30146bf22f119df38a61) | mercuryagent |
+| 2026-12-30 | [ci: run the macOS jobs on Intel Macs (#414)](https://github.com/cosmicstack-labs/mercury-agent/commit/245d2fdffeea62cd2471e861e8e78b94d1312c36) | hotheadhacker |
 | 2026-12-30 | [feat(run): --trajectory writes the run as an ATIF trajectory (#412)](https://github.com/cosmicstack-labs/mercury-agent/commit/44a16a897abc5eb90cccad86d61710779e9d5593) | hotheadhacker |
 | 2026-12-30 | [release: v1.5.8 on mercuryagent.sh (downloads, updates, docs)](https://github.com/cosmicstack-labs/mercury-agent/commit/200be8ebb4d58ed58b3b410f6cb4d54d258a2ec3) | mercuryagent |
 | 2026-12-30 | [Mercury 1.5.8: headless runs for scripts and benchmarks, hosted agent…](https://github.com/cosmicstack-labs/mercury-agent/commit/d39f9ea0d720ebebe505216fb4a9bb421933b782) | hotheadhacker |
@@ -99,9 +102,6 @@
 | 2026-12-30 | [Merge pull request #408 from cosmicstack-labs/feat/cloud-merge](https://github.com/cosmicstack-labs/mercury-agent/commit/5eee09074123da5defa91dbf24348a415911d1e0) | hotheadhacker |
 | 2026-12-30 | [fix(desktop): connect with a pairing code or a device token (#407)](https://github.com/cosmicstack-labs/mercury-agent/commit/96e0ffff52780b6c1a5548d36385f3ed2e6a5801) | hotheadhacker |
 | 2026-12-30 | [Merge main (mercury run, bots API checks) into feat/cloud-merge](https://github.com/cosmicstack-labs/mercury-agent/commit/1a180d0ab9ba1f221c926e3791077a2b9ad23323) | hotheadhacker |
-| 2026-12-30 | [mercury run: one task headless, for scripts and benchmarks (ADR-056) …](https://github.com/cosmicstack-labs/mercury-agent/commit/c98185bb1cf2f3f06219e2c17035c7e36ea772de) | hotheadhacker |
-| 2026-12-30 | [MA-77: remove any from the bots web API and check request bodies (#399)](https://github.com/cosmicstack-labs/mercury-agent/commit/01985fb784c181b0b472aa27f7da35138b736b08) | asyfdzakycosmic |
-| 2026-12-30 | [chore(lint): drop an unused import; the Cloud pairing wizard's three …](https://github.com/cosmicstack-labs/mercury-agent/commit/d997e7094217435f619d22e665784c40b4aff148) | hotheadhacker |
 
 [See all commits ↗](https://github.com/cosmicstack-labs/mercury-agent/commits)
 

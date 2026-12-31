@@ -28,15 +28,26 @@
 | 🏷 **Topics** | `agent` `web` `mobile` `ai-agents` `ai-coding` `coding-agent` `developer-tools` `docker` `llm` `opencode` `pwa` `react` `remote-development` `self-hosted` `terminal` |
 | 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2025-11-24 |
-| 📦 **Latest release** | [v1.2.1](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.2.1) — 2026-12-26 |
+| 📦 **Latest release** | [v1.3.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.3.0) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 40.4 MB |
 | 🌐 **Website** | https://opencodemanager.app |
 
 ## 📦 Recent releases
 
+### [v1.3.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.3.0) — OpenCode Manager v1.3.0
+<sub>2026-12-30 · today</sub>
+
+> **Highlights**
+> - **Usage analytics in Web/PWA (PR #538):** a new **Usage** dashboard with Cost/Tokens toggle, 24h/7d/30d/90d ranges, provider/model breakdowns, filters, cache-savings totals, and all-servers aggregation, plus a per-session usage summary and new Manager usage API endpoints.
+> - **Sentence-level text-to-speech overlay (PR #539):** a single read-aloud speaker control in the session header and readable sheets, dialogs and tool panels, with sentence highlighting, a player bar, and improved TTS coordination.
+> - **Composer and queue fixes (PR #541):** busy sends now default to steering, queued messages can be steered or cancelled directly from the transcript, and active-session bash mode routes through the shell endpoint.
+> - **UX fixes:** toasts now appear at the top-center and reuse Sonner for custom notices, including dismissing the update toast when the app shell unmounts (#536); project search focus and draft-prompt fixes (#537).
+> **What's Changed**
+> …
+
 ### [v1.2.1](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.2.1) — OpenCode Manager v1.2.1
-<sub>2026-12-26 · 4d ago</sub>
+<sub>2026-12-26 · 5d ago</sub>
 
 > **Highlights**
 > - **Background session popups** on desktop and mobile when another session needs permission, asks a question, or finishes. Includes inline replies, dictation, queued popups with a “more” badge, muted and automated session filtering, and mobile bottom sheets.
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.2.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.2.0) — OpenCode Manager v1.2.0
-<sub>2026-12-22 · 8d ago</sub>
+<sub>2026-12-22 · 9d ago</sub>
 
 > **Highlights**
 > - **Two-surface mobile/PWA experience**: swipe session drawer, morphing composer with inline permission and form docks, session details sheet, media/files/links browser, unified dictation/TTS, and iOS PWA fixes.
@@ -79,21 +90,11 @@
 > - **Session picker tabs**: switch between Active, Sessions and Projects with `Ctrl+S`.
 > …
 
-### [v1.0.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.0.0) — OpenCode Manager v1.0.0
-<sub>2026-10-09 · 2mo ago</sub>
-
-> **Highlights**
-> - **Desktop tool panel**: Files, Source Control, Terminal, Walkthrough, Preview, MCP, Skills, Actions and Schedules dock in a right-side panel on desktop. Mobile keeps its drawers.
-> - **Change walkthroughs**: an agent explains a session's changes stop by stop. You can walk through the session, uncommitted, staged, unstaged, branch or pull request changes, and an agent can open the walkthrough itself.
-> - **Multi-run fusion**: combine two to five completed multi-run results into one fused session, from a new runs sheet.
-> - **App-wide keyboard shortcuts**, with import of your OpenCode TUI keybinds.
-> - **Model selection that matches the TUI**: chat, schedules, agents, the goal auditor and the walkthrough all share the TUI's model preferences, favorites and recents.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [chore(release): bump manager to 1.3.0](https://github.com/chriswritescode-dev/opencode-manager/commit/b3df694f9268f85b09aa527ec8c1196a13dcf120) | chriswritescode-dev |
 | 2026-12-30 | [Merge pull request #541 from chriswritescode-dev/fix/steer-delivery-a…](https://github.com/chriswritescode-dev/opencode-manager/commit/aa86cfe9043fae8a4a59d5811f7553fad931e60e) | chriswritescode-dev |
 | 2026-12-30 | [Merge remote-tracking branch 'origin/main' into fix/steer-delivery-an…](https://github.com/chriswritescode-dev/opencode-manager/commit/f6e4d88cd8b51d3c8c51a16065e3766d143bd6d3) | chriswritescode-dev |
 | 2026-12-30 | [Merge pull request #540 from chriswritescode-dev/merge/prs-536-537-539](https://github.com/chriswritescode-dev/opencode-manager/commit/813cc5f545c9e106ca7a8762209633e9f1ffc663) | chriswritescode-dev |
@@ -103,7 +104,6 @@
 | 2026-12-29 | [Merge PR #539: feat(tts): single overlay speaker icon with sentence-l…](https://github.com/chriswritescode-dev/opencode-manager/commit/564a9422da591afd541b5da49f6d2c35ca93c653) | chriswritescode-dev |
 | 2026-12-29 | [Merge PR #537: fix(session): focus project search and draft prompt](https://github.com/chriswritescode-dev/opencode-manager/commit/7609bc533a38e6b4ccda2b794390b9fee8325e1c) | chriswritescode-dev |
 | 2026-12-29 | [Merge PR #536: fix(ui): show all toasts at the top and reuse Sonner f…](https://github.com/chriswritescode-dev/opencode-manager/commit/428abd0977941f25f85cbcee35fab42c688fb723) | chriswritescode-dev |
-| 2026-12-29 | [fix(tts): resolve pr-agent review findings for priority, retry reset,…](https://github.com/chriswritescode-dev/opencode-manager/commit/4e0a610700c9debc8b003f18d3d72a53191b83ad) | chriswritescode-dev |
 
 [See all commits ↗](https://github.com/chriswritescode-dev/opencode-manager/commits)
 

@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 81.5k |
-| 🍴 **Forks** | 5.4k |
-| 🐞 **Open issues + PRs** | [488](https://github.com/colbymchenry/codegraph/issues) |
+| 🍴 **Forks** | 5.5k |
+| 🐞 **Open issues + PRs** | [492](https://github.com/colbymchenry/codegraph/issues) |
 | 💻 **Languages** | TypeScript 75% · Rust 18% · JavaScript 5% · Svelte 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 82.7 MB |
+| 💾 **Size** | 83.0 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
 
 ### [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7)
-<sub>2026-11-30 · 29d ago</sub>
+<sub>2026-11-30 · 1mo ago</sub>
 
 > **[1.6.7] - 2026-11-30**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [fix(cfml): keep enclosing methods around literal tag names with hashe…](https://github.com/colbymchenry/codegraph/commit/7b6bf85c1a6d8ab182596ab236201ac8e9c7448e) | colbymchenry |
-| 2026-12-30 | [fix(cfml): keep calls around HTML void elements in dynamic tags (#4010)](https://github.com/colbymchenry/codegraph/commit/6973eb991c40badc7629fcc84bd9de277932f269) | colbymchenry |
-| 2026-12-30 | [fix(cfml): recover adjacent expressions in closing tag names (#4009)](https://github.com/colbymchenry/codegraph/commit/f3f2e903a3c764b9341a81aa279bad4b5907f216) | colbymchenry |
-| 2026-12-30 | [fix(ruby): verify long Unicode heredoc markers before resuming extrac…](https://github.com/colbymchenry/codegraph/commit/84428f9836c126e8fff812c0e4bb592d0bc3f13f) | colbymchenry |
-| 2026-12-30 | [fix(ruby): recognize unambiguous empty quoted heredoc terminators (#4…](https://github.com/colbymchenry/codegraph/commit/e03961f22dba0565fc4c247efd91d88ec33de01b) | colbymchenry |
-| 2026-12-30 | [fix(swift): keep fields between regex literals on one line (#4006)](https://github.com/colbymchenry/codegraph/commit/538af5ebd5c0eabc9950cd89642464da6a9a7faf) | colbymchenry |
-| 2026-12-30 | [fix(swift): keep declarations after slash-leading regex patterns (#4005)](https://github.com/colbymchenry/codegraph/commit/3dcb2b46f97a161c8f43f05081f793ed23d59b61) | colbymchenry |
-| 2026-12-30 | [fix(cfml): keep calls inside a query nested in an SQL expression (#4004)](https://github.com/colbymchenry/codegraph/commit/359ed63924a0aac8e632f859458543c3aab1aaa6) | colbymchenry |
-| 2026-12-30 | [fix(cfml): find calls inside query strings and dynamic tag names (#4003)](https://github.com/colbymchenry/codegraph/commit/7e9e6076e27d7b604616682d73579487f119830e) | colbymchenry |
-| 2026-12-30 | [fix(ruby): retain heredoc interpolations separated by literal hashes …](https://github.com/colbymchenry/codegraph/commit/79cbbaa158ebff94f356c7996cb22206143c2a0d) | colbymchenry |
+| 2026-12-31 | [fix(explore): skip a redundant read when a source outgrows the index …](https://github.com/colbymchenry/codegraph/commit/de8baa1c0f81499d9e47c23f068e0a0020ecdc84) | colbymchenry |
+| 2026-12-31 | [fix(status): report template changes when a Shopify marker is unreada…](https://github.com/colbymchenry/codegraph/commit/c2853529a0d29752a66e69f841cc795f96b4e962) | colbymchenry |
+| 2026-12-31 | [fix(status): keep unreadable files out of reported removals (#4045)](https://github.com/colbymchenry/codegraph/commit/f3623e3f74d42693e84e160f1243ee3416dd948f) | colbymchenry |
+| 2026-12-31 | [fix(status): detect directories replacing explicitly included files (…](https://github.com/colbymchenry/codegraph/commit/1dc76adfd4c912cad432ed2c80df2d85a9a9d245) | colbymchenry |
+| 2026-12-31 | [fix(sync): skip missing Git entries after unstaged deletions (#4042)](https://github.com/colbymchenry/codegraph/commit/05955c3720f637365523eb6ab8feea14354bd63f) | colbymchenry |
+| 2026-12-31 | [fix(status): report tracked deletions before they are staged (#4041)](https://github.com/colbymchenry/codegraph/commit/ea08dfb8d8966c53a82c7e8befbe4fc3726799ed) | colbymchenry |
+| 2026-12-31 | [fix(status): retain indexed files when Git cannot list their folder (…](https://github.com/colbymchenry/codegraph/commit/f9d7c7d01f572badea224d7d2e157547b54bf48f) | colbymchenry |
+| 2026-12-31 | [fix(status): retain inaccessible files during a non-Git scan (#4038)](https://github.com/colbymchenry/codegraph/commit/af3fd8efb9f2d3e3638330889feb314c932b4dc3) | colbymchenry |
+| 2026-12-31 | [fix(status): keep indexed Shopify templates when a full scan cannot r…](https://github.com/colbymchenry/codegraph/commit/ec8fba76b7c730fa83d6e7b07b20f08b5510258a) | colbymchenry |
+| 2026-12-31 | [fix(cfml): keep calls with quoted arguments inside SQL expressions (#…](https://github.com/colbymchenry/codegraph/commit/14b05d6f5d09f4bf5ae718335f927f74d1509258) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

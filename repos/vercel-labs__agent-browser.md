@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 57.1k |
-| 🍴 **Forks** | 3.9k |
-| 🐞 **Open issues + PRs** | [551](https://github.com/vercel-labs/agent-browser/issues) |
+| 🍴 **Forks** | 4.0k |
+| 🐞 **Open issues + PRs** | [552](https://github.com/vercel-labs/agent-browser/issues) |
 | 💻 **Languages** | Rust 95% · TypeScript 3% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-29 (yesterday) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-01-11 |
 | 📦 **Latest release** | [v0.45.1](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 47.6 MB |
+| 💾 **Size** | 46.5 MB |
 | 🌐 **Website** | https://agent-browser.dev |
 
 ## 📦 Recent releases
 
 ### [v0.45.1](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1)
-<sub>2026-12-15 · 15d ago</sub>
+<sub>2026-12-15 · 16d ago</sub>
 
 > **New Features**
 > - Added **post-action delta observations (`--observe`)**: opt in via `--observe`, `AGENT_BROWSER_OBSERVE`, `observe` in config, or the typed `observe` argument on 30 page-changing MCP tools and `batch` to return bounded multi-hunk snapshot deltas after actions and `wait` commands, settle triggered CDP requests while surfacing failed HTTP responses and uncaught page errors, and render compact `treeChange`-only deltas as readable diffs (#2881, #2886, #2927, #2928, #2929, #2934)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [feat(cli): scope snapshot -s to a ref on Safari (#3108)](https://github.com/vercel-labs/agent-browser/commit/e8d8cd2531f4b945c2d442b23cdadad7f80d3b80) | lahfir |
+| 2026-12-30 | [feat(cli): scope snapshot -s to a ref on Firefox (#3107)](https://github.com/vercel-labs/agent-browser/commit/a1b24943cecaff32c43c185d22f7124784fcc6c1) | lahfir |
+| 2026-12-30 | [feat(cli): scope snapshot -s to a ref on Chrome (#3106)](https://github.com/vercel-labs/agent-browser/commit/031f67a92c857506ae61ce4621067aaf5d3f2b62) | lahfir |
+| 2026-12-30 | [feat(cli): report stale refs with a stale_ref code (#3105)](https://github.com/vercel-labs/agent-browser/commit/fd6f44d0ffcd6d8b7518a979a93078eab4ca92fb) | lahfir |
 | 2026-12-26 | [fix(state): keep saved state out of a browser attached with --cdp (#3…](https://github.com/vercel-labs/agent-browser/commit/e461e8e92fc8b90d1952259f52b0351045ee6594) | Railly |
 | 2026-12-26 | [feat(flow): passively record local JSON workflows and distill flows o…](https://github.com/vercel-labs/agent-browser/commit/bd448ace895740e990477d2513c9c6b78b08fc81) | Railly |
 | 2026-12-26 | [fix(recording): use bool::then_some in frame_scale (#3095)](https://github.com/vercel-labs/agent-browser/commit/494e1f1cfab663d9d6b7c7f4357675883caa8b94) | Railly |
 | 2026-12-25 | [Harden dashboard request handling (#2989)](https://github.com/vercel-labs/agent-browser/commit/83f67cf3efe34f91c8e6aa78f89cf1a19f79e689) | lahfir |
 | 2026-12-24 | [fix(daemon): bound the runtime shutdown so a normal exit cannot hang …](https://github.com/vercel-labs/agent-browser/commit/335ab46ba904ae5f899f7024edbcd93d2464e705) | Railly |
 | 2026-12-24 | [perf(diff): decode once when screenshots match (#3077)](https://github.com/vercel-labs/agent-browser/commit/9e068c8645f512f8854337d19bb93e831ac10979) | Railly |
-| 2026-12-24 | [fix(install): compare Chrome versions numerically (#3036)](https://github.com/vercel-labs/agent-browser/commit/30f7ad58f67643d101c52749ab0d6e88287c8ad3) | Railly |
-| 2026-12-24 | [perf(eve): probe the sandbox agent-browser version once per session (…](https://github.com/vercel-labs/agent-browser/commit/292faa5d04c2ea784aae34881383a3a97c533639) | Railly |
-| 2026-12-22 | [fix(keyboard): send key events when the focus takes no text (#3054)](https://github.com/vercel-labs/agent-browser/commit/4afc37cda839e2b6c6811c8967cfea98e8193492) | Railly |
-| 2026-12-22 | [Add a floating window to watch and take over the active session (#2466)](https://github.com/vercel-labs/agent-browser/commit/c9af3ac1032af9293a28b166622d2dc6845ee879) | Railly |
 
 [See all commits ↗](https://github.com/vercel-labs/agent-browser/commits)
 

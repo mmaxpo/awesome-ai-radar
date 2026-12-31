@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 131.0k |
-| 🍴 **Forks** | 11.7k |
-| 🐞 **Open issues + PRs** | [326](https://github.com/Panniantong/Agent-Reach/issues) |
+| ⭐ **Stars** | 131.6k |
+| 🍴 **Forks** | 11.8k |
+| 🐞 **Open issues + PRs** | [333](https://github.com/Panniantong/Agent-Reach/issues) |
 | 💻 **Languages** | Python 98% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-infrastructure` `ai-agent` `ai-search` `automation` `bilibili` `claude-code` `cli` `cursor` `free-api` `llm-tools` `mcp` `python` `reddit-scraper` `twitter-scraper` `web-scraper` `xiaohongshu` `youtube-transcript` |
-| 🕒 **Last activity** | 2026-12-28 (2d ago) |
+| 🕒 **Last activity** | 2026-12-28 (3d ago) |
 | 📅 **Created** | 2026-02-24 |
 | 📦 **Latest release** | [v1.6.3](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.3) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.6.3](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.3)
-<sub>2026-12-22 · 8d ago</sub>
+<sub>2026-12-22 · 9d ago</sub>
 
 > 中文：
 > - YouTube 字幕不再默认先抢机器翻译，避免频繁触发限流；点开播放列表里的视频链接，也只读你给的那一条，避免为展开整个列表而超时或拿错字幕。
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.2](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2)
-<sub>2026-12-12 · 18d ago</sub>
+<sub>2026-12-12 · 19d ago</sub>
 
 > 中文：
 > - 修好了几处安全问题：B站只打开真正的 B站短链接，不会再被借道去打开你电脑上的文件或内网地址；B站登录只用 Agent Reach 自己存的那一份，不会去读你自己浏览器里的登录。感谢一位私下报告问题的安全研究者。
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.6.1](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1)
-<sub>2026-11-01 · 1mo ago</sub>
+<sub>2026-11-01 · 2mo ago</sub>
 
 > 中文：
 > - 全网搜索、Reddit、小红书、B站在 1.6.0 里会出现的几种"明明能查却报错"或"显示成功但内容是空的"，这版都修好了。

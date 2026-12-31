@@ -26,7 +26,7 @@
 | 💻 **Languages** | Swift 98% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `productivity` `macos` `scripting` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-29 (yesterday) |
 | 📅 **Created** | 2020-10-25 |
 | 📦 **Latest release** | [v2.1.2-beta-8](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-8) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.1.2-beta-8](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-8) — 2.1.2 BETA 8 _(pre-release)_
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-29 · yesterday</sub>
 
 > **SwiftBar 2.1.2 beta 8**
 > This beta fixes many problems found in a full review of the code, in running plugins, menus, `swiftbar://` links, and plugin folders. Some behavior changes, so please read the first section before updating. All changes are in #629.
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.1.2-beta-7](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-7) — 2.1.2 BETA 7 _(pre-release)_
-<sub>2026-12-28 · yesterday</sub>
+<sub>2026-12-28 · 2d ago</sub>
 
 > **SwiftBar 2.1.2 beta 7**
 > This beta fixes menu opening for plugins that refresh on open, and adds Turkish and more complete translations.
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.1.2-beta-6](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-6) — 2.1.2 BETA 6 _(pre-release)_
-<sub>2026-12-28 · 2d ago</sub>
+<sub>2026-12-28 · 3d ago</sub>
 
 > **SwiftBar 2.1.2 beta 6**
 > This beta updates the updater framework and fixes crashes, plugin streaming, menu rendering, and Terminal actions.

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 87.6k |
+| ⭐ **Stars** | 88.0k |
 | 🍴 **Forks** | 12.6k |
-| 🐞 **Open issues + PRs** | [932](https://github.com/bytedance/deer-flow/issues) |
-| 💻 **Languages** | Python 81% · TypeScript 14% · MDX 3% |
+| 🐞 **Open issues + PRs** | [961](https://github.com/bytedance/deer-flow/issues) |
+| 💻 **Languages** | Python 82% · TypeScript 14% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 135.9 MB |
+| 💾 **Size** | 136.4 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [fix(uploads): keep later same-name files when a rejected batch rolls …](https://github.com/bytedance/deer-flow/commit/2638760367bd9f686423100a3c5c6b0c25197fbf) | xiaoqianbaobao |
+| 2026-12-31 | [fix(summarization): preserve tool execution status in compaction inpu…](https://github.com/bytedance/deer-flow/commit/4012a66bc50de02f2d7ee2de138e181044623387) | PHLIH |
+| 2026-12-31 | [feat(sandbox): decouple provider consumers and guard core boundaries …](https://github.com/bytedance/deer-flow/commit/0bed5c23514b10f200db36fd8fc5b15b9f51a842) | Loveca |
+| 2026-12-31 | [fix(models): preserve Gemini tool-call thought signatures across Open…](https://github.com/bytedance/deer-flow/commit/86099b02c72fcde62b9181826e1e29a53d681fe7) | HYYAlex |
+| 2026-12-31 | [feat(extensions): install extensions into a persistent overlay direct…](https://github.com/bytedance/deer-flow/commit/a8c9ba4c803170b35331bdf3c3ba7aa446387a3d) | zhfeng |
+| 2026-12-30 | [perf(agents): skip fully superseded durable updates during compaction…](https://github.com/bytedance/deer-flow/commit/5ea6d16786a70ee3bb2346790c7e0201fa47c28f) | StormTian |
+| 2026-12-30 | [fix(config): ignore generated extensions config state (#10006)](https://github.com/bytedance/deer-flow/commit/3876161109553966fdf2bb23e3690280926e861a) | he-yufeng |
+| 2026-12-30 | [fix(sandbox): keep acquire rollback off the default executor (#9992)](https://github.com/bytedance/deer-flow/commit/9a5c4d554b48a1fa800bbd31d8bc8f34b6464edb) | zHaooJ |
 | 2026-12-30 | [fix(scheduler): keep the recovered cron slot when a launch response a…](https://github.com/bytedance/deer-flow/commit/9e30379a5581e3fa4c3b468732de9edc9f1b3ddb) | XiShuFan |
 | 2026-12-30 | [fix(approvals): recover from a stored tool approval mode the policy d…](https://github.com/bytedance/deer-flow/commit/46e47379f72129b8ebce28ad4a684c5526a331e0) | hyeonsang010716 |
-| 2026-12-30 | [feat(sandbox): unify process-wide sandbox binding and startup orderin…](https://github.com/bytedance/deer-flow/commit/0fd130643cb3f452912b1bd679755b45f6e7403c) | Loveca |
-| 2026-12-30 | [fix(runtime): journal goto-only and tuple channel tool commands (#10070)](https://github.com/bytedance/deer-flow/commit/da3192c2b6b25be989e6c7c3271cc7d16979f006) | ymx-coder |
-| 2026-12-30 | [fix(feishu): keep code blocks rendering across card splits (#9783)](https://github.com/bytedance/deer-flow/commit/947027f497b35eb359f99afe180391c1a823a9ca) | terrorgeek |
-| 2026-12-30 | [perf(agents): send only changed artifact handles in durable updates (…](https://github.com/bytedance/deer-flow/commit/66e0a62854145099e0c9efcc3482541dc032fede) | daierenao |
-| 2026-12-30 | [fix(guardrails): catch RecursionError in TypeSafe preflight and synch…](https://github.com/bytedance/deer-flow/commit/32831ed226b4b4d750fb2df990eb64bbf0f21001) | xiaoyuCR7 |
-| 2026-12-30 | [fix(summarization): size the default trigger from the run model's con…](https://github.com/bytedance/deer-flow/commit/5ee04537c66bdcddfeb24e49f38f6aaef71a02b6) | sharabash |
-| 2026-12-30 | [fix(projects): key document character counts by serving path (#9583)](https://github.com/bytedance/deer-flow/commit/f35205af4c777e64d8f11e43938267d1cf39777f) | lawrence |
-| 2026-12-30 | [fix(mcp): retain detached owner teardown tasks in close_all_sync (#9917)](https://github.com/bytedance/deer-flow/commit/9d31e4b91130cb4f1ed49a73718cf335859f401b) | buguoshixc |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

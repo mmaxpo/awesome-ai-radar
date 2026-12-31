@@ -21,19 +21,27 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 3.0k |
-| 🍴 **Forks** | 303 |
+| 🍴 **Forks** | 305 |
 | 🐞 **Open issues + PRs** | [0](https://github.com/roryclear/clearcam/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `object-detection` `tinygrad` `selfhosted` `nvr` `rtsp` `yolov9` `cctv` `clip` `ai` |
-| 🕒 **Last activity** | 2026-12-29 (yesterday) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2025-01-04 |
-| 📦 **Latest release** | [0.2.8](https://github.com/roryclear/clearcam/releases/tag/0.2.8) — 2026-08-31 |
+| 📦 **Latest release** | [0.2.9](https://github.com/roryclear/clearcam/releases/tag/0.2.9) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 91.1 MB |
+| 💾 **Size** | 92.9 MB |
 | 🌐 **Website** | https://clearcam.org |
 
 ## 📦 Recent releases
+
+### [0.2.9](https://github.com/roryclear/clearcam/releases/tag/0.2.9)
+<sub>2026-12-30 · today</sub>
+
+> - Improved settings storage
+> - Improved object detection performance
+> - SelfNotif added
+> - PaddleOCR added
 
 ### [0.2.8](https://github.com/roryclear/clearcam/releases/tag/0.2.8)
 <sub>2026-08-31 · 4mo ago</sub>
@@ -59,27 +67,20 @@
 
 > Face recognition added
 
-### [0.2.4](https://github.com/roryclear/clearcam/releases/tag/0.2.4)
-<sub>2026-02-20 · 10mo ago</sub>
-
-> - Stable playback and scrubbing
-> - Inference efficiency (wait for frame)
-> - New descriptive alerts
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-30 | [Readmeocr2 (#216)](https://github.com/roryclear/clearcam/commit/4e9af6a2c87aeb2a2dbd28db86e1b03815503625) | roryclear |
+| 2026-12-30 | [save img if object gets bigger](https://github.com/roryclear/clearcam/commit/0e31a0e3ae1ccd946ad582d58ee9e5f431fb8e3e) | roryclear |
+| 2026-12-30 | [dont show search for text results](https://github.com/roryclear/clearcam/commit/866b93172540512bc40a588dcb62991f4d08a60d) | roryclear |
+| 2026-12-30 | [Paddle5 (#214)](https://github.com/roryclear/clearcam/commit/dca2ad19f0e041b6a03a5f4db978332cf32864f8) | roryclear |
 | 2026-12-29 | [Paddle4 (#213)](https://github.com/roryclear/clearcam/commit/88a6d14f1595836dd959ac9c21e8ef3eb4ca2be0) | roryclear |
 | 2026-12-28 | [revert](https://github.com/roryclear/clearcam/commit/d03b66ac32042e41a320dcd6301272a41c0aad7f) | roryclear |
 | 2026-12-28 | [clip doesnt need self.embeddings](https://github.com/roryclear/clearcam/commit/da5d9c69f28cdf4556b582fbf223f563138206bc) | roryclear |
 | 2026-12-28 | [init faces](https://github.com/roryclear/clearcam/commit/d3026b5079f6ff018209963aa18bae78d0acf3fa) | roryclear |
 | 2026-12-28 | [tinygrad 0.15.0 (#212)](https://github.com/roryclear/clearcam/commit/7ba62108fd3973a95785e59b2c59880b23056999) | roryclear |
 | 2026-12-27 | [Paddle3 (#211)](https://github.com/roryclear/clearcam/commit/deba70299423265df0d6732afca909e3bd3905bd) | roryclear |
-| 2026-12-23 | [Paddle2 (#209)](https://github.com/roryclear/clearcam/commit/de9cdc014cf4e54fcb1fe8e0067ca07cba165f3a) | roryclear |
-| 2026-12-23 | [Paddle (#208)](https://github.com/roryclear/clearcam/commit/0d1fedd4e754475afe9e50e3b4243d55ca0f66ad) | roryclear |
-| 2026-12-18 | [higher tol in test](https://github.com/roryclear/clearcam/commit/1ce752df9628656fe7a52d8a7899ba080d82152e) | roryclear |
-| 2026-11-30 | [test blaze and ada face too](https://github.com/roryclear/clearcam/commit/f178cafaec7a745755b9cd0fbb25999e27a7b298) | roryclear |
 
 [See all commits ↗](https://github.com/roryclear/clearcam/commits)
 

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 42.0k |
+| ⭐ **Stars** | 42.1k |
 | 🍴 **Forks** | 3.8k |
 | 🐞 **Open issues + PRs** | [4.9k](https://github.com/tailscale/tailscale/issues) |
 | 💻 **Languages** | Go 97% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `wireguard` `oauth` `sso` `2fa` `vpn` `tailscale` |
-| 🕒 **Last activity** | 2026-12-28 (yesterday) |
+| 🕒 **Last activity** | 2026-12-28 (2d ago) |
 | 📅 **Created** | 2020-01-31 |
 | 📦 **Latest release** | [v1.106.7](https://github.com/tailscale/tailscale/releases/tag/v1.106.7) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
@@ -36,27 +36,27 @@
 ## 📦 Recent releases
 
 ### [v1.106.7](https://github.com/tailscale/tailscale/releases/tag/v1.106.7)
-<sub>2026-12-16 · 13d ago</sub>
+<sub>2026-12-16 · 14d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.6](https://github.com/tailscale/tailscale/releases/tag/v1.106.6)
-<sub>2026-12-15 · 15d ago</sub>
+<sub>2026-12-15 · 16d ago</sub>
 
 > https://tailscale.com/changelog
 
 ### [v1.106.5](https://github.com/tailscale/tailscale/releases/tag/v1.106.5)
-<sub>2026-12-11 · 18d ago</sub>
+<sub>2026-12-11 · 19d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.4](https://github.com/tailscale/tailscale/releases/tag/v1.106.4)
-<sub>2026-12-04 · 26d ago</sub>
+<sub>2026-12-04 · 27d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.3](https://github.com/tailscale/tailscale/releases/tag/v1.106.3)
-<sub>2026-12-02 · 27d ago</sub>
+<sub>2026-12-02 · 28d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 

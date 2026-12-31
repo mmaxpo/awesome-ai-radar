@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 88.9k |
+| ⭐ **Stars** | 89.1k |
 | 🍴 **Forks** | 7.9k |
-| 🐞 **Open issues + PRs** | [76](https://github.com/mvanhorn/last30days-skill/issues) |
+| 🐞 **Open issues + PRs** | [27](https://github.com/mvanhorn/last30days-skill/issues) |
 | 💻 **Languages** | Python 95% · HTML 2% · Go 2% · Rust 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `reddit` `twitter` `youtube` `instagram` `tiktok` `agent-skills` `artificial-intelligence` `llms` `osint` `python3` `automation` `codex` `claude-code-plugin` `claude-code-skills` `claude-skills` `cursor` `mcp-server` `openclaw` `ai-agent` `dsh-plugin` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | [v5.1.2](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.2) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 62.1 MB |
+| 💾 **Size** | 63.7 MB |
 
 ## 📦 Recent releases
 
 ### [v5.1.2](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.2)
-<sub>2026-12-21 · 8d ago</sub>
+<sub>2026-12-21 · 9d ago</sub>
 
 > **Fixed**
 > - OpenRouter reasoning now defaults to Gemini 3.1 Flash Lite GA before the preview retires. Explicit model pins and custom gateway defaults stay unchanged.
@@ -46,7 +46,7 @@
 > …
 
 ### [v5.1.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.1)
-<sub>2026-12-21 · 8d ago</sub>
+<sub>2026-12-21 · 9d ago</sub>
 
 > **Fixed**
 > - Opening `last30days-core-windows-amd64.exe` directly now explains that it is a helper program rather than an installer and waits for Enter, instead of showing an empty console window. Release pages now say which file to download. ([#1932](https://github.com/mvanhorn/last30days-skill/issues/1932))
@@ -57,7 +57,7 @@
 > …
 
 ### [v5.1.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.0)
-<sub>2026-12-19 · 10d ago</sub>
+<sub>2026-12-19 · 11d ago</sub>
 
 > **Added**
 > - Track current GitHub repository momentum in research and discovery with `--search trendshift` or `INCLUDE_SOURCES=trendshift`. No key is required. Default and deep runs include the configured source when a host plan leaves it unnamed, unless explicitly excluded. ([#861](https://github.com/mvanhorn/last30days-skill/issues/861))
@@ -68,7 +68,7 @@
 > …
 
 ### [v5.0.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.0.1)
-<sub>2026-12-18 · 12d ago</sub>
+<sub>2026-12-18 · 13d ago</sub>
 
 > **What's Changed**
 > * fix(person): read a LinkedIn posts miss as zero posts, confirm identity against --company by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1930
@@ -76,7 +76,7 @@
 > **Full Changelog**: https://github.com/mvanhorn/last30days-skill/compare/v5.0.0...v5.0.1
 
 ### [v5.0.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.0.0)
-<sub>2026-12-18 · 12d ago</sub>
+<sub>2026-12-18 · 13d ago</sub>
 
 > **What's Changed**
 > * fix(amazon): serve Amazon from treg first, read product names from URL slugs by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1860
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [chore(docs): move translated READMEs into i18n/ to declutter repo roo…](https://github.com/mvanhorn/last30days-skill/commit/9e8da8e096b8c15d1e93406d649b7ca80a78f94c) | mvanhorn |
-| 2026-12-29 | [docs(readme): add @mvanhorn X badge and link footer handles (#2063)](https://github.com/mvanhorn/last30days-skill/commit/075889b8bb5e1c6f042b0b370d9af4cb90f8bde6) | mvanhorn |
-| 2026-12-29 | [feat(x): add --min-likes floor, warn on dropped X operators, and note…](https://github.com/mvanhorn/last30days-skill/commit/6f07341cf39f934bb44383212801395f7d64ab4a) | mvanhorn |
-| 2026-12-21 | [chore(release): bump version to 5.1.2 (#2006)](https://github.com/mvanhorn/last30days-skill/commit/d95277f2d684b4004383158cd71772e82dfd5cdb) | github-actions[bot] |
-| 2026-12-21 | [fix: migrate the OpenRouter reasoning default off Gemini Flash Lite P…](https://github.com/mvanhorn/last30days-skill/commit/54066b8d5828fb541cc3dfcca37b96fce0b6c55d) | Anandb71 |
-| 2026-12-21 | [chore(release): bump version to 5.1.1 (#2005)](https://github.com/mvanhorn/last30days-skill/commit/efda968391308b2a9427433f9559650de0661f72) | github-actions[bot] |
-| 2026-12-21 | [chore(deps-dev): bump pytest-xdist from 3.8.0 to 3.9.0 (#2001)](https://github.com/mvanhorn/last30days-skill/commit/416d972344802433e0af8e904922729df459ea2c) | dependabot[bot] |
-| 2026-12-21 | [chore(deps): bump github.com/mark3labs/mcp-go from 1.7.0 to 1.9.0 in …](https://github.com/mvanhorn/last30days-skill/commit/ce386cbe3497205486bdbc6d9aacc367afd6a6fe) | dependabot[bot] |
-| 2026-12-21 | [fix(rust): keep fractional measurements from merging unrelated story …](https://github.com/mvanhorn/last30days-skill/commit/b55cfb5d8fa1c29ec5584e832ed6c9a4c3b76dfd) | mvanhorn |
-| 2026-12-21 | [fix(core): explain a direct launch instead of showing an empty consol…](https://github.com/mvanhorn/last30days-skill/commit/5662c1421571025d22b8e18b51afb9251165ad07) | guinhoshuto |
+| 2026-12-30 | [fix(snippet): keep context when a long body ends on a search term (#2…](https://github.com/mvanhorn/last30days-skill/commit/9b89f81a79a0669066d2fcb3345424435c377040) | Steadfast11 |
+| 2026-12-30 | [fix(trendshift): match the topic before applying the depth limit (#2081)](https://github.com/mvanhorn/last30days-skill/commit/41752f43717e651e5a4352e25e654e0668055b69) | Steadfast11 |
+| 2026-12-30 | [docs: add structured documentation metadata (#1957)](https://github.com/mvanhorn/last30days-skill/commit/cb0777649019e8a81828bfd896aaf17775799865) | salmonumbrella |
+| 2026-12-30 | [feat(cookies): read X and Reddit cookies from ego lite (#1869)](https://github.com/mvanhorn/last30days-skill/commit/937a53af496801b29f62dc31de01b86cf30329e9) | jihun0801 |
+| 2026-12-30 | [fix: support Microsoft Edge CDP cookies for X and Reddit (#2038)](https://github.com/mvanhorn/last30days-skill/commit/df245e29a26abdecec7034c6162c93ec253a4783) | nhannht |
+| 2026-12-30 | [fix(store): key watchlist topics on a normalized name so case variant…](https://github.com/mvanhorn/last30days-skill/commit/de3720d432c4f276206365c72ca71728595299fd) | SuperMarioYL |
+| 2026-12-30 | [docs: add Traditional Chinese (zh-TW) README (#2031)](https://github.com/mvanhorn/last30days-skill/commit/0173ebf2d9f25c8e30fcd670159612598d1c4e40) | momolly1024 |
+| 2026-12-30 | [feat(cookies): read cookies from Zen Browser (#1662)](https://github.com/mvanhorn/last30days-skill/commit/e68e756c8e66defc12b756fd54edf4d063c006d9) | kidesleo |
+| 2026-12-30 | [fix(snippet): pick the matching passage in unspaced CJK text (#2066)](https://github.com/mvanhorn/last30days-skill/commit/280a5ec43123d724133b9954580d722d6d311b0e) | tjddnjs124 |
+| 2026-12-30 | [fix(jobs): count offset-bearing posting dates in UTC (#2074)](https://github.com/mvanhorn/last30days-skill/commit/c4c4311147f9a0a6c094c79ca7ab5eeb42537263) | Vladic20 |
 
 [See all commits ↗](https://github.com/mvanhorn/last30days-skill/commits)
 

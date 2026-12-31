@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 16.5k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [419](https://github.com/PyO3/pyo3/issues) |
+| 🐞 **Open issues + PRs** | [407](https://github.com/PyO3/pyo3/issues) |
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2017-05-13 |
 | 📦 **Latest release** | [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 63.0 MB |
+| 💾 **Size** | 63.4 MB |
 | 🌐 **Website** | https://pyo3.rs |
 
 ## 📦 Recent releases
@@ -75,7 +75,7 @@
 > …
 
 ### [v0.29.1](https://github.com/PyO3/pyo3/releases/tag/v0.29.1) — PyO3 0.29.1
-<sub>2026-08-02 · 4mo ago</sub>
+<sub>2026-08-02 · 5mo ago</sub>
 
 > This patch is a stack of fixes for PyO3 0.29. Particular themes include:
 > - Fixes addressing build failures with newer interpreters such as GraalPy 3.13 and CPython 3.15
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [docs: document how macro-generated classes are registered in declarat…](https://github.com/PyO3/pyo3/commit/a6290730c6325919bf611166e36607c8c5389fd2) | lorenzozanee |
-| 2026-12-29 | [ci: amortize volatility in `getattr` benches (#6728)](https://github.com/PyO3/pyo3/commit/d38ad334fbdb342872cb7ac56cebf57a15baba46) | davidhewitt |
-| 2026-12-29 | [Optimize `Py_INCREF` / `Py_DECREF` on the free-threaded build (#6697)](https://github.com/PyO3/pyo3/commit/851462b92763cc9a52a47afbaf81fc268faf7144) | exg |
-| 2026-12-29 | [Update MSRV lockfile (#6717)](https://github.com/PyO3/pyo3/commit/431ebe9d2b8c9dfb24d57d0b26ca52c61ef26090) | github-actions[bot] |
-| 2026-12-29 | [ci: cache `ffi-check` in builds (#6721)](https://github.com/PyO3/pyo3/commit/654205917b36338bee2ea80a2a8568968c7392f0) | davidhewitt |
-| 2026-12-29 | [build(deps): bump the github-actions group across 3 directories with …](https://github.com/PyO3/pyo3/commit/2e717de77d14bb82238c2eeabfa656221d3f5531) | dependabot[bot] |
-| 2026-12-28 | [Stabilize `PyStaticExpr`, `PyTypeInfo::TYPE_HINT`, `FromPyObject::INP…](https://github.com/PyO3/pyo3/commit/2ba0358e2027c989c3c11e78eae2c33be496679c) | Tpt |
-| 2026-12-28 | [Fix mismatches between CPython and pyo3 in refcount headers (#6709)](https://github.com/PyO3/pyo3/commit/bbca109d653ffd6ae7cdbd9b74baaca48d4af95b) | ngoldbaum |
-| 2026-12-28 | [redo thread_local without once_cell crate (#6512)](https://github.com/PyO3/pyo3/commit/be0a11ec542921d895c3f50241b4a6736777206d) | Person-93 |
-| 2026-12-28 | [Drop support for PyPy 3.11 (#6722)](https://github.com/PyO3/pyo3/commit/2536a93ab65d68ef9faa74465cb0b248ea4efe19) | davidhewitt |
+| 2026-12-31 | [convert ffi examples to uv, add cache keys (#6741)](https://github.com/PyO3/pyo3/commit/160c3ee62efa75b13ce95e4e0c96241b22e7d0dc) | davidhewitt |
+| 2026-12-30 | [build(deps): bump ws from 8.23.1 to 8.23.4 in /ci/tools/netlify (#6740)](https://github.com/PyO3/pyo3/commit/0a4d10c485b42d26f718d14f7a346c1cbb69d841) | dependabot[bot] |
+| 2026-12-30 | [build(deps): bump the github-actions group across 2 directories with …](https://github.com/PyO3/pyo3/commit/a33ccb0c552cb15b9dda3c193dab4298ad121777) | dependabot[bot] |
+| 2026-12-30 | [build(deps): bump netlify-cli (#6739)](https://github.com/PyO3/pyo3/commit/24ffe99df84a82a4e1826105bc9fea58f0dbe63d) | dependabot[bot] |
+| 2026-12-30 | [docs: describe PyBackedStr and PyBackedBytes in the guide (#6690)](https://github.com/PyO3/pyo3/commit/c86da3fc558024a193d5af36379f6fa9edca7aa7) | VyankateshRohokale |
+| 2026-12-30 | [fix: zero-pad short index slices in PyBuffer::get_ptr (#6705)](https://github.com/PyO3/pyo3/commit/0c04333ebff02584266f546d52655c4934465242) | 4evour |
+| 2026-12-30 | [ci: fix lockfile for `pyo3-verify-nostd` (#6736)](https://github.com/PyO3/pyo3/commit/ca3ccb63a5cd28e9d6ca1d3c17e43c0f0285099a) | davidhewitt |
+| 2026-12-30 | [Use uv lock file when installing dependencies in noxfile (#6561)](https://github.com/PyO3/pyo3/commit/33e7c0fea50cb6a00e26fe6d948df44e19e7b5b7) | bschoenmaeckers |
+| 2026-12-30 | [ci: add benchmarks for vec extraction (#6735)](https://github.com/PyO3/pyo3/commit/0aae42399e4a37b2cf8adc4b197b256c72733e34) | davidhewitt |
+| 2026-12-30 | [docs: add FAQ entry for libpython "cannot open shared object file" (#…](https://github.com/PyO3/pyo3/commit/91534cb66c4958e0daccad0e7d749d367e432d46) | MohamedQiqa |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

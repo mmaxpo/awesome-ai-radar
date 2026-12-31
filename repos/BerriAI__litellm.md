@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 66.4k |
+| ⭐ **Stars** | 66.5k |
 | 🍴 **Forks** | 14.6k |
-| 🐞 **Open issues + PRs** | [6.5k](https://github.com/BerriAI/litellm/issues) |
+| 🐞 **Open issues + PRs** | [6.6k](https://github.com/BerriAI/litellm/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 10% · Rust 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `anthropic` `langchain` `llm` `llmops` `openai` `ai-gateway` `azure-openai` `bedrock` `gateway` `openai-proxy` `vertex-ai` `llm-gateway` `litellm` `mcp-gateway` `rust` `rust-ai` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2023-07-27 |
 | 📦 **Latest release** | [v1.108.36](https://github.com/BerriAI/litellm/releases/tag/v1.108.36) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3972.9 MB |
+| 💾 **Size** | 4022.4 MB |
 | 🌐 **Website** | https://docs.litellm.ai/docs/ |
 
 ## 📦 Recent releases
 
 ### [v1.108.36](https://github.com/BerriAI/litellm/releases/tag/v1.108.36) — 1.108.36 (LTS)
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > > [!TIP]
 > > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.117.0-rc.1](https://github.com/BerriAI/litellm/releases/tag/v1.117.0-rc.1) _(pre-release)_
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > **Verify this release**
 > ```bash
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.116.0](https://github.com/BerriAI/litellm/releases/tag/v1.116.0)
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-29 · yesterday</sub>
 
 > **Verify Docker Image Signature**
 > ```bash
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.114.3](https://github.com/BerriAI/litellm/releases/tag/v1.114.3)
-<sub>2026-12-25 · 5d ago</sub>
+<sub>2026-12-25 · 6d ago</sub>
 
 > **Verify this release**
 > ```bash
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.115.1](https://github.com/BerriAI/litellm/releases/tag/v1.115.1)
-<sub>2026-12-25 · 5d ago</sub>
+<sub>2026-12-25 · 6d ago</sub>
 
 > **Verify this release**
 > ```bash
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [fix(mcp): skip the response cache on a keyed request's chat and Respo…](https://github.com/BerriAI/litellm/commit/b0839b672f956a325d9a46f58957daa446210592) | mateo-berri |
-| 2026-12-30 | [fix(auth): answer 403 when a team-less caller's access group only rea…](https://github.com/BerriAI/litellm/commit/6ee2e68b81327afe7fb57b70c0b1789f1f677c70) | devin-ai-integration[bot] |
-| 2026-12-30 | [fix(responses): stop a non-string user from failing streamed bridge t…](https://github.com/BerriAI/litellm/commit/6cddf1707336aeb7e58b507ef28242d807a17547) | mateo-berri |
-| 2026-12-30 | [feat(guardrails): add Ed25519 JWKS support and A2A signing groundwork…](https://github.com/BerriAI/litellm/commit/bd264cca9cf2a74efc241ed8660ac3d93ba6d1d2) | hirthickraj2015 |
-| 2026-12-30 | [fix(bedrock): leave the external id out of the web identity STS login…](https://github.com/BerriAI/litellm/commit/d5b40dede2aee920ecbbc8648f2a7ecc1d3eafd1) | mateo-berri |
-| 2026-12-30 | [fix(router): keep a deployment's own AWS credentials when a request s…](https://github.com/BerriAI/litellm/commit/704edef7333cdc3cc6298f0a159c9cd65e59e482) | mateo-berri |
-| 2026-12-30 | [feat(model-catalog): read the _latency_optimized price fields so rows…](https://github.com/BerriAI/litellm/commit/56e6fe30d36feb95ac5465df74d5c5ac2a7954ce) | mateo-berri |
-| 2026-12-30 | [docs(agents): fix the root cause of a bug instead of patching around …](https://github.com/BerriAI/litellm/commit/7718a149580b865a30c2139d6850aea58e3634f1) | mateo-berri |
-| 2026-12-30 | [fix(proxy): drop client-sent callback credentials on the queue route …](https://github.com/BerriAI/litellm/commit/848c60a284a94abbb0c4f32938c521f1f18ec71a) | mateo-berri |
-| 2026-12-30 | [fix(bedrock): honor an explicit aws_session_name when aws_role_name i…](https://github.com/BerriAI/litellm/commit/4524e64c559ab472402e092f8ad182f6c3e838d2) | mateo-berri |
+| 2026-12-31 | [fix(decisions): send a global drop_params to the next LiteLLM proxy o…](https://github.com/BerriAI/litellm/commit/ff6ab1459e9f186d937b48d61d1f89e096dea6cc) | devin-ai-integration[bot] |
+| 2026-12-31 | [feat(roles): make role endpoints work for callers without a user (#62…](https://github.com/BerriAI/litellm/commit/c2753296094758e6b786e622aee1af71b1474fb3) | shrey-berri |
+| 2026-12-31 | [feat(model-catalog): read the bedrock_supports_converse_tool_result_s…](https://github.com/BerriAI/litellm/commit/48f97d2e5d218698dea98998ac8526d8daf7ffde) | mateo-berri |
+| 2026-12-31 | [feat(vscode-extension): sign in with SSO, connect the Copilot seat, r…](https://github.com/BerriAI/litellm/commit/33303ed7dcd356337870516f5e1d03de4a79dd5d) | devin-ai-integration[bot] |
+| 2026-12-31 | [docs(fine-tuning): fix the create and cancel examples in the API refe…](https://github.com/BerriAI/litellm/commit/d23a3d36782aaabaa8eae63c24ed9e930f2cf47e) | devin-ai-integration[bot] |
+| 2026-12-31 | [fix(spend-logs): stop the stored request body cleanup at the depth sa…](https://github.com/BerriAI/litellm/commit/acd5a1fd9f885f7dcb94cc861424c974877442f3) | mateo-berri |
+| 2026-12-31 | [feat(model-catalog): read the xai_supports_none_reasoning_effort cost…](https://github.com/BerriAI/litellm/commit/f60eee684fe1d0bec492c7c3301ac09ae9971ec0) | mateo-berri |
+| 2026-12-31 | [fix(aws_textract): answer 401 instead of 500 when OCR's AWS credentia…](https://github.com/BerriAI/litellm/commit/acde35177f45134cc77a254b2994f1e400bae493) | mateo-berri |
+| 2026-12-31 | [fix(proxy): list a tool set providers accept on the hosted admin MCP …](https://github.com/BerriAI/litellm/commit/1cd52e32f7a42eddf8d83a0940c0e25341154d36) | mateo-berri |
+| 2026-12-31 | [fix(sandbox): build the code execution result model on Python 3.14 (#…](https://github.com/BerriAI/litellm/commit/408f6fc68884b66a3ae92a8e39b94c03593dc99b) | devin-ai-integration[bot] |
 
 [See all commits ↗](https://github.com/BerriAI/litellm/commits)
 

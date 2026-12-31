@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 423.8 MB |
+| 💾 **Size** | 424.4 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 29d ago</sub>
+<sub>2026-11-30 · 1mo ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [BUG: fix segfault in resample with a column named "_cache" (#73222)](https://github.com/pandas-dev/pandas/commit/359127de8d6d03cc9113efa5d305a09d467d7831) | DiegoCraft26 |
-| 2026-12-29 | [BUG: Respect the color cycle in grouped scatter plots #59846 (#73341)](https://github.com/pandas-dev/pandas/commit/dfd0262a9309ef730959ca486f503474882beee4) | DeepRushil |
-| 2026-12-29 | [BUG: Fix read_stata with tuple columns (#73225)](https://github.com/pandas-dev/pandas/commit/e958c27775e4ea023daa3b5efcff5add16c57dae) | haseeb621 |
-| 2026-12-29 | [BUG: DataFrame.align and Series.align accept invalid join values (#73…](https://github.com/pandas-dev/pandas/commit/7463557a10dc33bcb40f3b53a69c74a53264fc56) | rashedrana |
-| 2026-12-29 | [BUG: sort_values reorders ties in already-sorted data (GH#59092) (#72…](https://github.com/pandas-dev/pandas/commit/e281233494437bbdf6d0bbbc738a8e2f839aea4f) | jbrockmendel |
-| 2026-12-28 | [DOC clarify and expand weights parameter in plot.kde (#72376)](https://github.com/pandas-dev/pandas/commit/784e1bab7bf51a49de967e02395e9bd6352886be) | var12958 |
-| 2026-12-28 | [ENH: add numeric_only to GroupBy.diff and GroupBy.pct_change (GH#5694…](https://github.com/pandas-dev/pandas/commit/5dedc922537c7a54f2ffc9df87c4f2f0ca15c54f) | jbrockmendel |
-| 2026-12-27 | [CI: Update pixi.lock (#73311)](https://github.com/pandas-dev/pandas/commit/e398c4f39b69f77267604d3497d8a5d25175c459) | github-actions[bot] |
-| 2026-12-25 | [BUG: DataFrame(dict) not copying object str arrays inferred as python…](https://github.com/pandas-dev/pandas/commit/f6b3856d5baf960c829c804278301d07d730e34d) | jbrockmendel |
-| 2026-12-25 | [DEPR: positional option arguments in read_sql, read_sql_query, read_s…](https://github.com/pandas-dev/pandas/commit/519bb2edaac1f3c5648ff6c231cb6679f5aa77f5) | jbrockmendel |
+| 2026-12-31 | [BUG: read_html including rows of nested tables in the outer table (#7…](https://github.com/pandas-dev/pandas/commit/3937f1ba05a5b5bacd707472d0c978d6ee8adaec) | arnabdas1999 |
+| 2026-12-31 | [BUG: DataFrame.__setitem__ with a dictionary view as the key (#73208)](https://github.com/pandas-dev/pandas/commit/018af2c2b3c95d30e04bc9a4fadb032508456028) | Vasudev-Sharma-13 |
+| 2026-12-31 | [BUG: json_normalize raising TypeError for a null partway along record…](https://github.com/pandas-dev/pandas/commit/4332bd53bc86efac179799091b166b5ce53014cd) | kpdagrt22 |
+| 2026-12-31 | [BUG: read_csv with converters reads serially again (GH#72466) (#72974)](https://github.com/pandas-dev/pandas/commit/d0b3d069802409ecd804195b619a51dec9c7a725) | jbrockmendel |
+| 2026-12-31 | [BUG: date_range and timedelta_range with periods returning inexact va…](https://github.com/pandas-dev/pandas/commit/902585ab72967cc519b110d1d0c76c78669c3674) | jbrockmendel |
+| 2026-12-31 | [BUG: qcut placing values on a quantile in the wrong bin (GH#16585) (#…](https://github.com/pandas-dev/pandas/commit/cd97228d8f7b49ad7ad9471e320524b607e08c36) | jbrockmendel |
+| 2026-12-31 | [CI: fix Pyodide build with python-calamine 0.12 and numpy 2.6 (#73373)](https://github.com/pandas-dev/pandas/commit/2413d0e09a3ab39d79d4a712906d2c4dbab392e8) | jbrockmendel |
+| 2026-12-31 | [BUG: Fix Stata weekly export at year boundaries (#73143)](https://github.com/pandas-dev/pandas/commit/6a62687c20d5b8421cf86fed6cde04e84a9209a1) | requirebuzz |
+| 2026-12-30 | [DOC: fix unsubstituted %(klass)s in Series/Index.transpose docstring …](https://github.com/pandas-dev/pandas/commit/ca0c74c5590ae3aa8880adb0700d741973a5d02f) | Samy-in |
+| 2026-12-30 | [BUG: datetime and string labels inside a multiplied-freq Period (GH#1…](https://github.com/pandas-dev/pandas/commit/80271fae7b44112eb575b72e99622a184148e998) | jbrockmendel |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

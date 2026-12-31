@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 116.7k |
-| 🍴 **Forks** | 11.3k |
-| 🐞 **Open issues + PRs** | [277](https://github.com/heygen-com/hyperframes/issues) |
+| ⭐ **Stars** | 117.4k |
+| 🍴 **Forks** | 11.5k |
+| 🐞 **Open issues + PRs** | [282](https://github.com/heygen-com/hyperframes/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `animation` `ffmpeg` `gsap` `html` `mcp` `puppeteer` `rendering` `typescript` `ai-agents` `claude-code` `html-to-video` `motion-graphics` `video-editor` `agent-skills` `ai-video` `ai-video-editor` `remotion-alternative` `video-editing` `video-generation` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-03-10 |
-| 📦 **Latest release** | [v0.10.82](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.82) — 2026-12-30 |
+| 📦 **Latest release** | [v0.10.84](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.84) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 596.9 MB |
+| 💾 **Size** | 600.9 MB |
 | 🌐 **Website** | https://hyperframes.studio |
 
 ## 📦 Recent releases
 
-### [v0.10.82](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.82)
+### [v0.10.84](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.84)
+<sub>2026-12-31 · today</sub>
+
+> **HyperFrames v0.10.84**
+> Released on 2026-12-31.
+> More commands leave your source files intact. In Studio, undoing an edit leaves another writer's change in place.
+> **Files**
+> - Capturing a local page, transcription, background removal and media generation no longer replace the page, recording or media you give them. ([b850db437e](https://github.com/heygen-com/hyperframes/commit/b850db437ef90292cf2a84c7e74907497e09881d), [#11288](https://github.com/heygen-com/hyperframes/pull/11288))
+> - Cloud render downloads, `measure frames` and `measure events` no longer replace your page, clips or source video. ([9f653559d0](https://github.com/heygen-com/hyperframes/commit/9f653559d0bc327d5f33e9bdb93ea06bb1ac2d4a), [#11289](https://github.com/heygen-com/hyperframes/pull/11289))
+> …
+
+### [v0.10.83](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.83)
 <sub>2026-12-30 · today</sub>
+
+> **HyperFrames v0.10.83**
+> Released on 2026-12-30.
+> Renders and snapshots leave your source files intact. In Studio, clips land where you drop them on long timelines, and preview audio plays through a split without a gap.
+> **Files and sharing**
+> - Renders, batches and comparisons preserve source files, frames and playlists. ([43b724697a](https://github.com/heygen-com/hyperframes/commit/43b724697ae11ba6959942b23bfd9c26a68c6a22), [#11286](https://github.com/heygen-com/hyperframes/pull/11286))
+> - Snapshots preserve input pages and existing contact sheets. ([a25b04ae40](https://github.com/heygen-com/hyperframes/commit/a25b04ae40d2cc28b3e47722f4d36af6390b8458), [#11265](https://github.com/heygen-com/hyperframes/pull/11265))
+> …
+
+### [v0.10.82](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.82)
+<sub>2026-12-30 · yesterday</sub>
 
 > **HyperFrames v0.10.82**
 > Released on 2026-12-29.
@@ -47,7 +69,7 @@
 > …
 
 ### [v0.10.81](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.81)
-<sub>2026-12-29 · yesterday</sub>
+<sub>2026-12-29 · 2d ago</sub>
 
 > **HyperFrames v0.10.81**
 > Released on 2026-12-29.
@@ -58,7 +80,7 @@
 > …
 
 ### [v0.10.80](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.80)
-<sub>2026-12-28 · 2d ago</sub>
+<sub>2026-12-28 · 3d ago</sub>
 
 > **HyperFrames v0.10.80**
 > Released on 2026-12-28.
@@ -68,42 +90,20 @@
 > - `hyperframes diff` now writes each moment's cell, original and yours pictures to `worst-cells/` in the `--out` folder. The sheet stays at `worst.jpg`, and a run with no worst moments removes it. Read the paths from `worst[].cell.picture` and `sheet` in the `--json` result. Pictures left at the top level by earlier versions are not removed or updated. ([24d6e14a12](https://github.com/heygen-com/hyperframes/commit/24d6e14a12860d9c538c83027d4905c6eaa68d77), [#11153](https://github.com/heygen-com/hyperframes/pull/11153))
 > …
 
-### [v0.10.79](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.79)
-<sub>2026-12-27 · 2d ago</sub>
-
-> **HyperFrames v0.10.79**
-> Released on 2026-12-27.
-> Exports keep sound that is embedded in the page, the US, world and Spain map blocks no longer miss their map in an export when a download fails, and quick edits to an animation in Studio no longer replace each other. Repeated `snapshot` and `check` calls are faster.
-> **Known issues**
-> - **Render:** If a cut starts in a gap where the source file has no sound, the next sound can play early in the export. It was found in the review of [#11059](https://github.com/heygen-com/hyperframes/pull/11059).
-> - **Editing:** When an image is added to a file that is open in the Code editor, typing there next can remove the image again. A fix is under review ([#11057](https://github.com/heygen-com/hyperframes/pull/11057)).
-> …
-
-### [v0.10.78](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.78)
-<sub>2026-12-27 · 3d ago</sub>
-
-> **HyperFrames v0.10.78**
-> Released on 2026-12-27.
-> Distributed renders have a new option that draws the slow parts of a film in larger tiles. Scenes with a camera zoomed into strong glows can finish in about half the time.
-> **New option**
-> - **Render:** `renderChunk` and `renderChunkV2` accept `largeRasterTiles: true`. A part of a chunk is then drawn in larger tiles, and so is a whole chunk when it is tried again after its capture stalled. The option is off by default, and renders on your own computer do not use it ([8e8987097b](https://github.com/heygen-com/hyperframes/commit/8e8987097b96183d5635bb5c200e2ed1b0e70a0f), [#11064](https://github.com/heygen-com/hyperframes/pull/11064)).
-> **Full changelog**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [fix(registry): keep the carousel and three titles in sync when they s…](https://github.com/heygen-com/hyperframes/commit/5f22c7d692a1ab2b87de4f9c2e947c8c8fa002ec) | miguel-heygen |
-| 2026-12-30 | [fix(studio): no "unused" label when a film loads its own script file …](https://github.com/heygen-com/hyperframes/commit/c33f653f5146baad01a14b9cef55fde40893a546) | jrusso1020 |
-| 2026-12-30 | [fix(studio): capture and thumbnails show the previewed variable value…](https://github.com/heygen-com/hyperframes/commit/d6f417fc95850f240224cd8ed9587d57a2294530) | jrusso1020 |
-| 2026-12-30 | [fix(cli): preserve page edits when auto next refuses a saved library …](https://github.com/heygen-com/hyperframes/commit/de701303120ce83e764c34655252328c76adbf18) | miguel-heygen |
-| 2026-12-30 | [fix(studio-server): retry a failed video probe once before delaying p…](https://github.com/heygen-com/hyperframes/commit/e436c62a95511c9364b64ce2d50333019d1adf51) | miguel-heygen |
-| 2026-12-30 | [test(producer): check rendered color patches against their authored v…](https://github.com/heygen-com/hyperframes/commit/620520197a508a69633a0101cb00784b63d1bb3d) | miguel-heygen |
-| 2026-12-30 | [fix(core): let charts load after a D3 transition is interrupted (#11279)](https://github.com/heygen-com/hyperframes/commit/e4fa012cf2e768c83b9f755b9a7ef9e97815be29) | miguel-heygen |
-| 2026-12-30 | [fix(lint): keep small labels out of the full-screen flash warning (#1…](https://github.com/heygen-com/hyperframes/commit/752b829427523e5da28c5e02c63b3b5936119214) | miguel-heygen |
-| 2026-12-30 | [fix(registry): draw each Exploded Stack on its own canvas (#11281)](https://github.com/heygen-com/hyperframes/commit/427caa5ee81a01bec85a3a4a3f1d0ca20b3a78e5) | miguel-heygen |
-| 2026-12-30 | [test(cli): reuse identical clip reads in segment comparisons (#11278)](https://github.com/heygen-com/hyperframes/commit/043c5a8586a1db56f03a33b323cfab67f56203d7) | miguel-heygen |
+| 2026-12-31 | [chore(catalog): publish generated catalog (#11316)](https://github.com/heygen-com/hyperframes/commit/b091a57706427a78f4cd726f586db7e374536c82) | heygen-ci-sync[bot] |
+| 2026-12-31 | [fix(docs): keep apostrophes in the catalog's copy-paste examples (#11…](https://github.com/heygen-com/hyperframes/commit/87c38af42a5fd093db01f893347548504372e987) | jrusso1020 |
+| 2026-12-31 | [fix(docs): show the panel on catalog pages that only have a recorded …](https://github.com/heygen-com/hyperframes/commit/94bbc8d97f8870dcab361821a6e9a3b9d60bc3be) | jrusso1020 |
+| 2026-12-31 | [fix(registry): show a plain apostrophe in the Chat Thread default mes…](https://github.com/heygen-com/hyperframes/commit/fac922613eaec94df92d3f48b697bea54fc1c4c5) | jrusso1020 |
+| 2026-12-31 | [docs(determinism): say which frames can still differ between renders …](https://github.com/heygen-com/hyperframes/commit/28237ed7e82f60b412720f2ec8e76fe97b20c9ff) | miguel-heygen |
+| 2026-12-31 | [chore: release v0.10.84 (#11314)](https://github.com/heygen-com/hyperframes/commit/4dd2af4ff563dc07decdb00600a71f67bc340331) | miguel-heygen |
+| 2026-12-31 | [test(engine): stall page counts pass in any test order (#11309)](https://github.com/heygen-com/hyperframes/commit/0a49bfbf7d9ae8bfc3f9c3aea8672060382e93d0) | miguel-heygen |
+| 2026-12-30 | [chore(catalog): publish generated catalog (#10718)](https://github.com/heygen-com/hyperframes/commit/0a4e9f54e12448b0d9e22de4dd6093311ac2f4b8) | heygen-ci-sync[bot] |
+| 2026-12-30 | [fix(engine): make BeginFrame frames independent of the frames drawn b…](https://github.com/heygen-com/hyperframes/commit/fc0454cbdfb4ee45fcb635747dcab0e52152d846) | miguel-heygen |
+| 2026-12-30 | [fix(docs): make catalog previews load in current player versions (#11…](https://github.com/heygen-com/hyperframes/commit/222131bce54207a36b24f393a3323dc616b210f2) | jrusso1020 |
 
 [See all commits ↗](https://github.com/heygen-com/hyperframes/commits)
 

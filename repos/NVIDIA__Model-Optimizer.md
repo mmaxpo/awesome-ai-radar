@@ -21,28 +21,28 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.9k |
-| 🍴 **Forks** | 907 |
-| 🐞 **Open issues + PRs** | [723](https://github.com/NVIDIA/Model-Optimizer/issues) |
+| 🍴 **Forks** | 910 |
+| 🐞 **Open issues + PRs** | [732](https://github.com/NVIDIA/Model-Optimizer/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2024-04-23 |
 | 📦 **Latest release** | [0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 191.8 MB |
+| 💾 **Size** | 192.9 MB |
 | 🌐 **Website** | https://nvidia.github.io/Model-Optimizer/ |
 
 ## 📦 Recent releases
 
 ### [0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) — ModelOpt 0.48.1 Release
-<sub>2026-12-09 · 20d ago</sub>
+<sub>2026-12-09 · 21d ago</sub>
 
 > **Bug Fixes**
 > - Fix NVFP4 fake quantization (e.g. ``NVFP4_DEFAULT_CFG``) with Triton 3.9, as in the PyTorch 26.11 container, on GPUs with compute capability 8.9 or newer: it failed with ``NotImplementedError: Block pointers have been removed in favor of the tensor descriptor API``.
 
 ### [0.48.1rc0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1rc0) _(pre-release)_
-<sub>2026-12-09 · 20d ago</sub>
+<sub>2026-12-09 · 21d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -50,7 +50,7 @@
 > ```
 
 ### [0.49.0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0) — ModelOpt 0.49.0 Release
-<sub>2026-12-09 · 20d ago</sub>
+<sub>2026-12-09 · 21d ago</sub>
 
 > **New Features**
 > **Quantization - ONNX**
@@ -61,7 +61,7 @@
 > …
 
 ### [0.49.0rc2](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc2) _(pre-release)_
-<sub>2026-12-08 · 21d ago</sub>
+<sub>2026-12-08 · 22d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -69,7 +69,7 @@
 > ```
 
 ### [0.49.0rc1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc1) _(pre-release)_
-<sub>2026-12-01 · 28d ago</sub>
+<sub>2026-12-01 · 29d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -80,6 +80,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [Support Megatron SSA operand quantization for PTQ (#3981)](https://github.com/NVIDIA/Model-Optimizer/commit/56e0f13a042f8791b2bab23131d148193a51dc49) | yueshen2016 |
+| 2026-12-31 | [Fix GatedDeltaNet fake quantization with fla-core 0.6.1 and 0.6.2 (#4…](https://github.com/NVIDIA/Model-Optimizer/commit/32fe5471cbb12c4d14e613a2935ef4d7db7aa438) | LfWhat |
 | 2026-12-30 | [feat(speculative): train EAGLE-3 drafts at a width other than the tar…](https://github.com/NVIDIA/Model-Optimizer/commit/cd1fc2345e95d31f6779c394303eb4b681883bee) | avalliappan-nvidia |
 | 2026-12-30 | [Fix HF PTQ preflight device placement (#3723)](https://github.com/NVIDIA/Model-Optimizer/commit/32306d8ae6ada1897c63f888286c2b6ce8e9fa01) | Tracy-123-dev |
 | 2026-12-30 | [Migrate Wan2.2 T2V A14B deploy cases to TRT-LLM VisualGen (#3998)](https://github.com/NVIDIA/Model-Optimizer/commit/b4262b2e3404b1892feceec9f08b108b5446548f) | yingguo-trt |
@@ -88,8 +90,6 @@
 | 2026-12-29 | [Add TRT-LLM VisualGen deploy cases for MiniMax-H3 NVFP4 and FP8 (#3952)](https://github.com/NVIDIA/Model-Optimizer/commit/1c74ff1cb2791f3c670462ca6b86575b3b5d5d25) | yingguo-trt |
 | 2026-12-23 | [Share global QKV weight scales when HF export skips the MTP head (#3959)](https://github.com/NVIDIA/Model-Optimizer/commit/bcfdb89af648fb2a474929591d7fd459c842f9ab) | meenchen |
 | 2026-12-22 | [Note the Megatron export models dropped from nemo:27.02 in the change…](https://github.com/NVIDIA/Model-Optimizer/commit/ccc70515d50a70f19a6fa3cbe6b26f3c20db1ada) | kevalmorabia97 |
-| 2026-12-22 | [Add NVFP4 deploy cases for Qwen4-35B, Step-3.7-Flash, and K-EXAONE-2.…](https://github.com/NVIDIA/Model-Optimizer/commit/00217cca67a2f617773ab48306cf09c12d82f890) | yingguo-trt |
-| 2026-12-21 | [[NVBug 7128605] Fix Qwen3.5 W4A8 AutoQuantize QKV loading in TensorRT…](https://github.com/NVIDIA/Model-Optimizer/commit/3f0dba668941fd674db1f7b4c708453c547a93d3) | meenchen |
 
 [See all commits ↗](https://github.com/NVIDIA/Model-Optimizer/commits)
 

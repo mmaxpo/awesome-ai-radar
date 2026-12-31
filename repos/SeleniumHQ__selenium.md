@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 34.7k |
-| 🍴 **Forks** | 8.7k |
-| 🐞 **Open issues + PRs** | [197](https://github.com/SeleniumHQ/selenium/issues) |
+| 🍴 **Forks** | 8.8k |
+| 🐞 **Open issues + PRs** | [201](https://github.com/SeleniumHQ/selenium/issues) |
 | 💻 **Languages** | Java 33% · C# 14% · JavaScript 11% · Python 10% · C++ 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `selenium` `webdriver` `java` `ruby` `python` `javascript` `dotnet` `rust` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2013-01-14 |
 | 📦 **Latest release** | [selenium-4.55.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.55.0) — 2026-12-10 |
 | 🌿 **Default branch** | `trunk` |
-| 💾 **Size** | 2373.1 MB |
+| 💾 **Size** | 2373.2 MB |
 | 🌐 **Website** | https://selenium.dev |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) — Nightly _(pre-release)_
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-31 · today</sub>
 
 > **What's Changed**
 > * [py] Fix the RGB value of rebeccapurple in Color by @jaduichirag in https://github.com/SeleniumHQ/selenium/pull/18467
@@ -47,7 +47,7 @@
 > …
 
 ### [selenium-4.55.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.55.0) — Selenium 4.55.0
-<sub>2026-12-10 · 19d ago</sub>
+<sub>2026-12-10 · 20d ago</sub>
 
 > **Detailed Changelogs by Component**
 > <img src="https://www.selenium.dev/images/programming/java.svg" width="20" height="20"> **[Java](https://github.com/SeleniumHQ/selenium/blob/trunk/java/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/python.svg" width="20" height="20"> **[Python](https://github.com/SeleniumHQ/selenium/blob/trunk/py/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/dotnet.svg" width="20" height="20"> **[DotNet](https://github.com/SeleniumHQ/selenium/blob/trunk/dotnet/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/ruby.svg" width="20" height="20"> **[Ruby](https://github.com/SeleniumHQ/selenium/blob/trunk/rb/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/javascript.svg" width="20" height="20"> **[JavaScript](https://github.com/SeleniumHQ/selenium/blob/trunk/javascript/selenium-webdriver/CHANGES.md)**

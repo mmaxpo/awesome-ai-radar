@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 277.9k |
-| 🍴 **Forks** | 63.9k |
-| 🐞 **Open issues + PRs** | [58.3k](https://github.com/NousResearch/hermes-agent/issues) |
-| 💻 **Languages** | Python 68% · TypeScript 28% · JavaScript 2% |
+| ⭐ **Stars** | 278.5k |
+| 🍴 **Forks** | 64.0k |
+| 🐞 **Open issues + PRs** | [57.7k](https://github.com/NousResearch/hermes-agent/issues) |
+| 💻 **Languages** | Python 68% · TypeScript 29% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-agents` `llm` `anthropic` `chatgpt` `claude` `claude-code` `codex` `hermes` `hermes-agent` `nous-research` `openai` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2025-07-22 |
-| 📦 **Latest release** | [v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2) — 2026-12-28 |
+| 📦 **Latest release** | [canary.20261231T064742Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1883.3 MB |
+| 💾 **Size** | 1921.6 MB |
 | 🌐 **Website** | https://hermesagent.com |
 
 ## 📦 Recent releases
 
+### [canary.20261231T064742Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2) — Hermes Agent canary canary.20261231T064742Z-v1.1.2 _(pre-release)_
+<sub>2026-12-31 · today</sub>
+
+> **Hermes Agent v1.1.2+canary.20261231T064742Z (canary.20261231T064742Z-v1.1.2)**
+> **Release Date:** December 31, 2026
+> **Downloads**
+> **Hermes Desktop**
+> | OS | Architecture | Download |
+> |---|---|---|
+> …
+
 ### [canary.20261230T064714Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2) — Hermes Agent canary canary.20261230T064714Z-v1.1.2 _(pre-release)_
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > **Hermes Agent v1.1.2+canary.20261230T064714Z (canary.20261230T064714Z-v1.1.2)**
 > **Release Date:** December 30, 2026
@@ -47,7 +58,7 @@
 > …
 
 ### [canary.20261229T064713Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2) — Hermes Agent canary canary.20261229T064713Z-v1.1.2 _(pre-release)_
-<sub>2026-12-29 · yesterday</sub>
+<sub>2026-12-29 · 2d ago</sub>
 
 > **Hermes Agent v1.1.2+canary.20261229T064713Z (canary.20261229T064713Z-v1.1.2)**
 > **Release Date:** December 29, 2026
@@ -58,7 +69,7 @@
 > …
 
 ### [canary.20261228T065539Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2) — Hermes Agent canary canary.20261228T065539Z-v1.1.2 _(pre-release)_
-<sub>2026-12-28 · 2d ago</sub>
+<sub>2026-12-28 · 3d ago</sub>
 
 > **Hermes Agent v1.1.2+canary.20261228T065539Z (canary.20261228T065539Z-v1.1.2)**
 > **Release Date:** December 28, 2026
@@ -69,7 +80,7 @@
 > …
 
 ### [canary.20261228T024322Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T024322Z-v1.1.2) — Hermes Agent canary canary.20261228T024322Z-v1.1.2 _(pre-release)_
-<sub>2026-12-28 · 2d ago</sub>
+<sub>2026-12-28 · 3d ago</sub>
 
 > **Hermes Agent v1.1.2+canary.20261228T024322Z (canary.20261228T024322Z-v1.1.2)**
 > **Release Date:** December 28, 2026
@@ -79,31 +90,20 @@
 > |---|---|---|
 > …
 
-### [v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2) — Hermes Agent v1.1.2
-<sub>2026-12-28 · 2d ago</sub>
-
-> **Hermes Agent v1.1.2**
-> **Release Date:** December 27, 2026
-> > Patch release. This tag rolls up the 343 PRs merged since v1.1.1 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.2.0.
-> **Desktop downloads**
-> | Platform | Installer |
-> |---|---|
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [fix(skills): an unreadable external skills folder no longer fails eve…](https://github.com/NousResearch/hermes-agent/commit/e660b36f88c52fa117b084d066c40fb18a4a83eb) | teknium1 |
-| 2026-12-30 | [fix(skills): skip unreadable directory links in index walk](https://github.com/NousResearch/hermes-agent/commit/4655dbff41ea8ef5a3db24e946b4547eddf01470) | vicsonyang |
-| 2026-12-30 | [test(mcp): fail when a process or login inside a test ends early](https://github.com/NousResearch/hermes-agent/commit/dde1e2c64363f6d6d9ca354e82a862396433c715) | unsupportedpastels |
-| 2026-12-30 | [fix(mcp): save discovered metadata after the sign-in it decides about](https://github.com/NousResearch/hermes-agent/commit/cb9cd1426cb5706cf7e4389951e8106b9e067975) | unsupportedpastels |
-| 2026-12-30 | [test(mcp): prove by event order that a saving device login is waited for](https://github.com/NousResearch/hermes-agent/commit/594281c290eb6f9e9cb52243d06fc6b59bc0a322) | unsupportedpastels |
-| 2026-12-30 | [fix(mcp): start over when a sign-in is replaced during discovery](https://github.com/NousResearch/hermes-agent/commit/e7bd0a8893f37cd6d4f54e4b088e1c2947e336ea) | unsupportedpastels |
-| 2026-12-30 | [fix(mcp): keep a sign-in with the server its saved details name](https://github.com/NousResearch/hermes-agent/commit/71e55c1c7af2d4093db544e1c0d2c2c2d5469665) | unsupportedpastels |
-| 2026-12-30 | [test(mcp): cover resource metadata that lists no sign-in server](https://github.com/NousResearch/hermes-agent/commit/5dcb5efbee560bb6eec05a0bdc5b1ec8437ce773) | unsupportedpastels |
-| 2026-12-30 | [fix(mcp): discover replaced sign-in details when a refresh needs them](https://github.com/NousResearch/hermes-agent/commit/7bf0528a5c4cb58c9c33ab15c5ed9c9e67179203) | unsupportedpastels |
-| 2026-12-30 | [fix(mcp): remember which host provided saved sign-in details](https://github.com/NousResearch/hermes-agent/commit/1564c23f2b7a528cb2dec755f077ac2fe54e9d03) | unsupportedpastels |
+| 2026-12-31 | [fix: a reply cut inside a leaked DeepSeek call keeps its continuation](https://github.com/NousResearch/hermes-agent/commit/4eee7717c22ad404f1ddc84b96376209decc5f20) | teknium1 |
+| 2026-12-31 | [fix: keep an answer that shows DSML inside less common Markdown code](https://github.com/NousResearch/hermes-agent/commit/ceed043966d19e57dcf40e832d4a17df4e42733c) | teknium1 |
+| 2026-12-31 | [fix: hide leaked DeepSeek tool markup while it streams, not only in t…](https://github.com/NousResearch/hermes-agent/commit/1c6dcb26af697d45b08a4e925d1d7ef630c94149) | teknium1 |
+| 2026-12-31 | [test: remove issue-numbered DSML strip test (renamed to test_dsml_lea…](https://github.com/NousResearch/hermes-agent/commit/f948df733f8305bca54f9713ff4c66ab6a41f73c) | teknium1 |
+| 2026-12-31 | [fix(agent): strip the DeepSeek V4.1 DSML dialect too (spaced tags, ca…](https://github.com/NousResearch/hermes-agent/commit/7587e2e9de5d93a4aab62374002c446c7142e671) | RafaelSantana0 |
+| 2026-12-31 | [test: drop issue number from DSML strip test filename (tree-layout ch…](https://github.com/NousResearch/hermes-agent/commit/6d7e878ba6bff0a321143760482a01b592283cfd) | teknium1 |
+| 2026-12-31 | [fix: strip the Bedrock DSML function_calls fragment too; trim tests t…](https://github.com/NousResearch/hermes-agent/commit/6570285447ea0225c17e37181d2e1806836e71e7) | teknium1 |
+| 2026-12-31 | [Strip leaked DeepSeek DSML markup instead of dying on it](https://github.com/NousResearch/hermes-agent/commit/91f48519457a60894308c8d27d69ce169b550a23) | Finn763 |
+| 2026-12-31 | [fix(stt): a bump on the microphone no longer gets a quiet voice cut out](https://github.com/NousResearch/hermes-agent/commit/dd038cf553b1170ab3dc6ae7c7e56e1168dd29ac) | teknium1 |
+| 2026-12-31 | [fix(stt): quiet voice notes keep their words, and a note without text…](https://github.com/NousResearch/hermes-agent/commit/5f5b59a6c7142818b8ef1df34ec4b37ebc976a45) | teknium1 |
 
 [See all commits ↗](https://github.com/NousResearch/hermes-agent/commits)
 

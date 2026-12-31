@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 29.9k |
 | 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [662](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [657](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v1.2.1](https://github.com/charmbracelet/crush/releases/tag/v1.2.1) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 54.3 MB |
+| 💾 **Size** | 54.4 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-31 · today</sub>
 
 > ---
 > <details>
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.2.1](https://github.com/charmbracelet/crush/releases/tag/v1.2.1)
-<sub>2026-12-24 · 5d ago</sub>
+<sub>2026-12-24 · 6d ago</sub>
 
 > **Holiday Bonus**
 > Right after the last release, @cdancy piped up [and said](https://github.com/charmbracelet/crush/pull/4670) the world needs his Cyberpunk theme for Christmas. So, here it is.
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.2.0](https://github.com/charmbracelet/crush/releases/tag/v1.2.0)
-<sub>2026-12-24 · 5d ago</sub>
+<sub>2026-12-24 · 6d ago</sub>
 
 > **Speed, much smaller system prompt, and ACP!**
 > So much good stuff in this one. Crush now works right inside editors like Zed and JetBrains IDEs. It also sends about half as many tokens before you've typed a word, uses less memory, and comes with a very large pile of fixes. Onward!
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0)
-<sub>2026-12-17 · 12d ago</sub>
+<sub>2026-12-17 · 13d ago</sub>
 
 > **Secret redaction, images, and more**
 > This release redacts secrets from the model model, adds image support in chat, and adds a cute little attachment viewer for text and image. Let's go!
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-<sub>2026-12-10 · 19d ago</sub>
+<sub>2026-12-10 · 20d ago</sub>
 
 > [Crush](https://github.com/charmbracelet/crush), is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. In runs in a TUI by default but is very powerful headless.
 > For more on Crush see, the [README](https://github.com/charmbracelet/crush), or read on for the v1.0.0 release notes.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [chore(legal): @four1er has signed the CLA](https://github.com/charmbracelet/crush/commit/dbcde3ff08a5330163f7a89835d9259c94514ce6) | charmcli |
-| 2026-12-30 | [chore(legal): @ducnt3 has signed the CLA](https://github.com/charmbracelet/crush/commit/b97e2cce1646ced0bcce9429ddc1ac8035cd56e9) | charmcli |
-| 2026-12-30 | [chore(legal): @ashishdhillon has signed the CLA](https://github.com/charmbracelet/crush/commit/ef116203f761010767172087e0b85fdcedd5c2f5) | charmcli |
-| 2026-12-30 | [fix(ui): say when the context is nearly full, instead of showing a W …](https://github.com/charmbracelet/crush/commit/ad9f4093c583319dbe5269fcfe77a75ebf2de0f0) | taciturnaxolotl |
-| 2026-12-29 | [perf(db): read a session's messages in order without sorting them (#4…](https://github.com/charmbracelet/crush/commit/0729d3339475b08c964569ce29eb4a35c791ac96) | taciturnaxolotl |
-| 2026-12-29 | [perf(ui): only keep pictures near the viewport decoded (#4966)](https://github.com/charmbracelet/crush/commit/eaf0ee95d2fb7528310bf83868fdd86cbe1e6ed0) | taciturnaxolotl |
-| 2026-12-29 | [perf(terminal): keep a finished terminal's scrollback as text (#4968)](https://github.com/charmbracelet/crush/commit/f0f084d757805c3828de0cdabe6e0cb6308a5ad2) | taciturnaxolotl |
-| 2026-12-29 | [test(server): keep all events in the resume boundary test (#4962)](https://github.com/charmbracelet/crush/commit/65d4ec1c91a4551bb5f6038a9c794046c0280191) | taciturnaxolotl |
-| 2026-12-29 | [chore(deps): bump glamour to v2.3.0 (#4961)](https://github.com/charmbracelet/crush/commit/15d1e871aea7db6d4937e2830851a7f4314a55bc) | taciturnaxolotl |
-| 2026-12-29 | [chore(legal): @joelzwarrington has signed the CLA](https://github.com/charmbracelet/crush/commit/e662ce06d329001c407867fab697542d3e4d1604) | charmcli |
+| 2026-12-31 | [test: wait on signals instead of racing timers (#4985)](https://github.com/charmbracelet/crush/commit/3c9d72dca61fb24fa67cdaa403746f3fe3b7aec9) | taciturnaxolotl |
+| 2026-12-30 | [fix(compaction): leave room for thinking so summaries are not cut off](https://github.com/charmbracelet/crush/commit/06a0c72f964fe65770e10d8bcb0fbbefc28ebb69) | taciturnaxolotl |
+| 2026-12-30 | [fix(ui): let the external editor and permission-only mode steps run m…](https://github.com/charmbracelet/crush/commit/406b972ae61b2f25ec2aebe9c59f4ce63e30672d) | taciturnaxolotl |
+| 2026-12-30 | [fix(ui): select the word that was double-clicked in reports and shell…](https://github.com/charmbracelet/crush/commit/ec32563ae0a8eb3027a15f37bc997e1d7f5780b2) | taciturnaxolotl |
+| 2026-12-30 | [feat(agent): report background jobs to the subagent that started them](https://github.com/charmbracelet/crush/commit/820f936f321a14df202054343ab284e6f93e9d4e) | taciturnaxolotl |
+| 2026-12-30 | [feat(ui): show what is attached to queued prompts](https://github.com/charmbracelet/crush/commit/f66ec56d5f436a20f21c359e1751dced45e5e4fb) | taciturnaxolotl |
+| 2026-12-30 | [fix(ui): name every queued item and step through the lists with ctrl+t](https://github.com/charmbracelet/crush/commit/da2f4c0fc6d0d84962c9a3ee880db6c09171632c) | taciturnaxolotl |
+| 2026-12-30 | [feat: resume interrupted subagents and say which jobs were lost](https://github.com/charmbracelet/crush/commit/40c10eeea8c6e31164805c7f27f8feb0c8c46d11) | taciturnaxolotl |
+| 2026-12-30 | [feat(agent): keep the todo list current and follow through on it](https://github.com/charmbracelet/crush/commit/bef096d291284437e05baa01d816ba2d8160ffb1) | taciturnaxolotl |
+| 2026-12-30 | [fix(agent): warm the prompt cache on time after a long reply](https://github.com/charmbracelet/crush/commit/a9e1c7eecfc3d11082f7083156e27f676e34d9e5) | taciturnaxolotl |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

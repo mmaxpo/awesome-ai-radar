@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 176.3k |
-| 🍴 **Forks** | 18.2k |
-| 🐞 **Open issues + PRs** | [264](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
+| ⭐ **Stars** | 177.1k |
+| 🍴 **Forks** | 18.3k |
+| 🐞 **Open issues + PRs** | [301](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 8% · JavaScript 6% · HTML 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-skills` `antigravity` `claude` `claude-code` `command-line` `copilot` `cursor-ai` `html5` `kiro` `landing-page` `mobile-ui` `react` `tailwindcss` `ui-design` `uikit` `windsurf-ai` `codex` `qoder` `trae` |
-| 🕒 **Last activity** | 2026-12-29 (yesterday) |
+| 🕒 **Last activity** | 2026-12-29 (2d ago) |
 | 📅 **Created** | 2025-11-30 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0) — 2026-08-13 |
 | 🌿 **Default branch** | `main` |
@@ -62,7 +62,7 @@
 > **[2.14.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/compare/v2.13.0...v2.14.0) (2026-08-06)**
 
 ### [v2.13.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.13.0)
-<sub>2026-08-03 · 4mo ago</sub>
+<sub>2026-08-03 · 5mo ago</sub>
 
 > **[2.13.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/compare/v2.12.0...v2.13.0) (2026-08-03)**
 

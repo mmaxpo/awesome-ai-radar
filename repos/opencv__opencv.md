@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 92.3k |
+| ⭐ **Stars** | 92.4k |
 | 🍴 **Forks** | 57.2k |
 | 🐞 **Open issues + PRs** | [3.2k](https://github.com/opencv/opencv/issues) |
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
@@ -58,7 +58,7 @@
 > **NOTE:** Windows-on-Arm binaries have been validated on Qualcomm Snapdragon devices. Devices with private L2 caches, PPL auto-partitioning may fail in some cases. For those, we recommend building with OpenMP and using it instead.
 
 ### [4.13.0](https://github.com/opencv/opencv/releases/tag/4.13.0) — OpenCV 4.13.0
-<sub>2025-12-31 · 12mo ago</sub>
+<sub>2025-12-31 · 1y ago</sub>
 
 > OpenCV 4.13.0 has been released.
 > :hammer_and_wrench: Change log is [here](https://github.com/opencv/opencv/wiki/OpenCV-Change-Logs#version4130).

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 225.8k |
+| ⭐ **Stars** | 226.9k |
 | 🍴 **Forks** | 11.8k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/firecrawl/firecrawl/issues) |
-| 💻 **Languages** | TypeScript 57% · Python 16% · Rust 11% · Java 4% · PHP 3% |
+| 💻 **Languages** | TypeScript 55% · Python 15% · Rust 14% · Java 4% · PHP 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 195.3 MB |
+| 💾 **Size** | 195.6 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.8.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.8.0)
-<sub>2026-02-03 · 10mo ago</sub>
+<sub>2026-02-03 · 11mo ago</sub>
 
 > **v2.8.0**
 > **Firecrawl v2.8.0 is here!**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [feat(html-transformer): upgrade opt-in GBDT main-content pruner to 12…](https://github.com/firecrawl/firecrawl/commit/3e2c88348f54b023c370a46d1c8d2aa48797ed13) | PhantomInTheWire |
+| 2026-12-31 | [fix(html-transformer): add hidden-DOM body-share guard and empty-outp…](https://github.com/firecrawl/firecrawl/commit/edb17a35742e53e1b5879b69be46c6a2c50a3f1c) | PhantomInTheWire |
+| 2026-12-31 | [perf(api): share credits reads between status polls of a running job …](https://github.com/firecrawl/firecrawl/commit/703211b23bd5be69acae479e0c5c19ad4e7a7870) | abimaelmartell |
+| 2026-12-31 | [fix(api): minimize scrape trace payloads (#6737)](https://github.com/firecrawl/firecrawl/commit/4ef7c59a317566dcbe890bace548b1f168001b18) | abimaelmartell |
+| 2026-12-31 | [fix(nuq-postgres): stop the nightly queue_scrape reindexes that never…](https://github.com/firecrawl/firecrawl/commit/35b0ed03c531acc38b9c101734a1ef421201c4b9) | mogery |
+| 2026-12-31 | [fix(html-transformer): tighten GBDT main-content pruning, table prese…](https://github.com/firecrawl/firecrawl/commit/8f18ddf676deafb1c146143dc433a50a3babe083) | PhantomInTheWire |
+| 2026-12-30 | [fix(go-html-to-md): preserve inter-element whitespace and split-price…](https://github.com/firecrawl/firecrawl/commit/fb17b5f2203761c76769d57e5216b890d60b775a) | PhantomInTheWire |
+| 2026-12-30 | [feat(html-transformer): add opt-in GBDT byte-span main-content DOM pr…](https://github.com/firecrawl/firecrawl/commit/db34ff6d21a38e1f8a31325f0547fbffa6c54c39) | PhantomInTheWire |
+| 2026-12-30 | [Scope CODEOWNERS to review-control files; re-request Cubic review on …](https://github.com/firecrawl/firecrawl/commit/07d5b51e039d287a6df4833c79ed1ddf794173e4) | micahstairs |
 | 2026-12-30 | [refactor(map): remove brittle redirect heuristics from resolveRedirec…](https://github.com/firecrawl/firecrawl/commit/c05bb810aed50e463e10b5f9db840bb6c859053c) | PhantomInTheWire |
-| 2026-12-30 | [fix(map): preserve redirected host recall and validate redirect targe…](https://github.com/firecrawl/firecrawl/commit/eaf067e513740ddd1a23e76ced751195b69b679d) | PhantomInTheWire |
-| 2026-12-29 | [feat(api/search): forward requestedLimit and relaxedOperators on Sear…](https://github.com/firecrawl/firecrawl/commit/7badcba56cce2daee871ed7ef6d0dadfff32e8ae) | mogery |
-| 2026-12-28 | [docs(api): correct the dpaRestricted team flag comment (#6746)](https://github.com/firecrawl/firecrawl/commit/dc89231329ee47833ef13ef96e6f4bf87066a900) | Chadha93 |
-| 2026-12-28 | [feat(api/v2): report sitemapFound on /map and stop applying maxDiscov…](https://github.com/firecrawl/firecrawl/commit/2ffdd0b490e0ecb896ce24994842fc515bc75abc) | Chadha93 |
-| 2026-12-25 | [fix(js-sdk): keep the client timeout for prompt interact calls (#6644)](https://github.com/firecrawl/firecrawl/commit/f9f78beab42ab2d645514b072b978137822a5146) | Chadha93 |
-| 2026-12-22 | [README: keyless is a per-IP daily cap, not 1,000 credits a month (#6235)](https://github.com/firecrawl/firecrawl/commit/25528c1c5e872a67638ddabebeffc331f6d77db2) | ericciarla |
-| 2026-12-22 | [fix(api): report unrecognized document formats as unsupported files (…](https://github.com/firecrawl/firecrawl/commit/16d94e5b2d984ff905b1bc32662c96d380799db0) | Chadha93 |
-| 2026-12-22 | [fix(search): fall back to host-only site: matching when path prefix d…](https://github.com/firecrawl/firecrawl/commit/40941b74d19f30fd52c11d6f6f0cb6937e20ee0d) | rafaelsideguide |
-| 2026-12-21 | [fix(api): return pdf-parse fallback markdown without HTML entities (#…](https://github.com/firecrawl/firecrawl/commit/f3149aa88cb3b62b6b6851cbf3863c927a357c3f) | alexnucci |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

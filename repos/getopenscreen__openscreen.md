@@ -21,22 +21,44 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 10.3k |
-| 🍴 **Forks** | 759 |
-| 🐞 **Open issues + PRs** | [30](https://github.com/getopenscreen/openscreen/issues) |
+| 🍴 **Forks** | 762 |
+| 🐞 **Open issues + PRs** | [32](https://github.com/getopenscreen/openscreen/issues) |
 | 💻 **Languages** | TypeScript 48% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `electron` `open-source` `screen-capture` `screen-recorder` `cross-platform` `ffmpeg` `product-demo` `rust` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-03-14 |
-| 📦 **Latest release** | [0.0.0-native.3.0.0.rc.17](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.17) — 2026-12-30 |
+| 📦 **Latest release** | [0.0.0-native.3.0.0.rc.19](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.19) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 345.7 MB |
+| 💾 **Size** | 346.7 MB |
 | 🌐 **Website** | https://getopenscreen.com/ |
 
 ## 📦 Recent releases
 
-### [0.0.0-native.3.0.0.rc.17](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.17) — OpenScreen 3.0.0-rc.17 (Native V3) _(pre-release)_
+### [0.0.0-native.3.0.0.rc.19](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.19) — OpenScreen 3.0.0-rc.19 (Native V3) _(pre-release)_
+<sub>2026-12-31 · today</sub>
+
+> ﻿# OpenScreen 3.0.0-rc.19 (Native V3 Pre-Release)
+> Signed & Apple-notarized Native V3 release candidate built from commit `4c48c5fb4696f495ed744e7043a2f003887b3862` via [release-native.yml run #52879537691](https://github.com/getopenscreen/openscreen/actions/runs/52879537691).
+> **Highlights Since 3.0.0-rc.18**
+> - **Windows Flat Primary CTAs (#1889):** Removed offset green glow rectangles and specular rims from active `Export` and `Start Recording` buttons, matching macOS/Linux flat `brand` / `brand_lo` pills with homogeneous dark `accent_on` ink on both icon/dot and label (preserving `1.5px` high-contrast borders when `prefers_opaque()` and muted `surface_2` + `1px` border when export is disabled).
+> - **Windows Sober Borders (#1889):** Replaced directional specular rims on inline header controls (`Media | Edit | Record` mode switcher and `Presets`) with clean uniform `1.0px` `tokens.border` (`1.5px` high-contrast when `prefers_opaque()`), and toned down Dark-mode elevated floating surface top highlights from `0.16`/`0.12` to `0.06` (`elevated`) / `tokens.border` (`!elevated`) with a gentler `(0.0, 0.35, 1.0)` gradient stop.
+> - **Windows Centered Caption Buttons (#1889):** Replaced `46×57` full-height hit rects with balanced `40×30` vertically centered pills (`4px` gap, `10px` edge inset, preserving `138px` reserve in LTR & RTL), crisp rounded hover/pressed pills, and exact geometric glyph centering (`—`, `□`/`❐`, `×`) while keeping surrounding titlebar space draggable (`HTCAPTION`).
+> …
+
+### [0.0.0-native.3.0.0.rc.18](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.18) — OpenScreen 3.0.0-rc.18 (Native V3) _(pre-release)_
 <sub>2026-12-30 · today</sub>
+
+> ﻿# OpenScreen 3.0.0-rc.18 (Native V3 Pre-Release)
+> Signed & Apple-notarized Native V3 release candidate built from commit `1d3835bbf833508965ce50576a5981850ef630a8` via [release-native.yml run #52757499741](https://github.com/getopenscreen/openscreen/actions/runs/52757499741).
+> **Highlights Since 3.0.0-rc.17**
+> - **Windows Multi-Line HUD Tooltips (#1887):** Wrapped long HUD button tooltips (e.g. Cursor, Open Studio, Hide recording bar) cleanly onto multiple lines inside HUD bounds in both horizontal and vertical modes with zero left/right clipping.
+> - **OS Taskbar & Dock Persistence on HUD Hide (#1887):** Preserved a single OpenScreen Taskbar/Dock icon when hiding or minimizing the HUD across Windows, macOS, and Linux, with clean restoration on Taskbar/Dock/Tray click, macOS startup Dock registration and HUD visibility on deactivate, Windows preview camera handoff guard across capture startup, and Linux unminimize() cleanup before remap.
+> - **Standalone Foreground Tray About & Diagnostics (#1887):** Opening About OpenScreen from the system tray while in HUD mode now opens a standalone themed foreground About window without launching the Editor or unhiding/closing the HUD, including standalone Diagnostics-saved confirmation on Linux when the HUD is hidden or minimized.
+> …
+
+### [0.0.0-native.3.0.0.rc.17](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.17) — OpenScreen 3.0.0-rc.17 (Native V3) _(pre-release)_
+<sub>2026-12-30 · yesterday</sub>
 
 > **OpenScreen 3.0.0-rc.17 (Native V3 Pre-Release)**
 > Signed & Apple-notarized Native V3 release candidate built from commit `2e180b45d1c2eccabc16a6a8037ce35da35f8cf4` via [release-native.yml run #52661388347](https://github.com/getopenscreen/openscreen/actions/runs/52661388347).
@@ -47,7 +69,7 @@
 > …
 
 ### [0.0.0-native.3.0.0.rc.16](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.16) — OpenScreen 3.0.0-rc.16 (Native Preview) _(pre-release)_
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-29 · yesterday</sub>
 
 > **OpenScreen 3.0.0-rc.16 (Native Preview)**
 > Native V3 preview release for **Windows x64**, **macOS Apple Silicon (Developer ID signed & notarized)**, and **Linux x86_64** built from `697cbb203` (`codex/rc3-native-integration`).
@@ -58,7 +80,7 @@
 > …
 
 ### [0.0.0-native.3.0.0.rc.15](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.15) — OpenScreen 3.0.0-rc.15 (Native Preview) _(pre-release)_
-<sub>2026-12-29 · yesterday</sub>
+<sub>2026-12-29 · 2d ago</sub>
 
 > **OpenScreen 3.0.0-rc.15 (Native Preview)**
 > Native V3 preview release for **Windows x64**, **macOS Apple Silicon (Developer ID signed & notarized)**, and **Linux x86_64** built from `d27a5c1f6` (`codex/rc3-native-integration`).
@@ -66,28 +88,6 @@
 > - **Pro Webcam Cutout + Apple Silicon CoreML ANE & Cross-OS Export Acceleration:** Offline Apache-2.0 `pp_humansegv2_lite_320x192.onnx` bundled across all 3 OSes, `RGBA16Float` 3×3 RGB Color Guided Filter, 8-tap in-shader edge decontamination, mask-weighted Vogel background blur (zero foreground bleed), macOS CoreML-enabled ONNX Runtime `1.27.1` (`minos 13.0`), 3-OS async non-blocking preview ping-pong, and lookahead parallel export segmentation (`+1.8%` vs Cutout OFF on Apple M1 VideoToolbox + CoreML, `2.00×` speedup on Windows `h264_nvenc`, `+8.6%` on Linux `h264_vaapi`).
 > - **Pure-Rust Speaker Echo Cancellation (AEC3 SSOT across Win/Mac/Linux):** Separated 48 kHz `-voice.wav` and `-system.wav` stems (`sonora` WebRTC AEC3), zero OS volume ducking / Bluetooth A2DP downgrade, non-destructive Audio Inspector toggle, DeepFilterNet3 & Whisper STT synergy, and Preview == Export parity.
 > - **Linux 4K60 PipeWire DMA-BUF/VA-API & Full Hyprland IPC Support:** LINEAR DMA-BUF real `lseek` sizing to VA-API import, threaded `sws_scale_frame`, arrival-slot frame timestamping, instant Device Settings camera/mic stream release, and Hyprland-gated IPC cursor telemetry + `restore_token` + Restart guard.
-> …
-
-### [v0.0.0-onnxruntime-1.27.1-coreml](https://github.com/getopenscreen/openscreen/releases/tag/v0.0.0-onnxruntime-1.27.1-coreml) — ONNX Runtime 1.27.1 (CoreML + CPU), macOS arm64 (internal) _(pre-release)_
-<sub>2026-12-28 · yesterday</sub>
-
-> ﻿**Not a product release.** A place to host one build dependency on a permanent public URL, the same way `v0.0.0-onnxruntime-1.27.1` and `v0.0.0-stt-models` host prebuilt runtime assets. `v0.0.0-*` tags are excluded from `build.yml`'s release matrix and this is marked as a prerelease, so no package-manager workflow acts on it.
-> `v0.0.0-onnxruntime-1.27.1` (CPU-only) is intentionally preserved untouched so older commits keep building.
-> **What this is**
-> `libonnxruntime` **1.27.1** for macOS arm64, built from source with **CoreML EP + CPU EP** (`-Donnxruntime_USE_COREML=ON`) and the deployment target pinned to `13.0` (`minimumSystemVersion` in `electron-builder.json5`).
-> Microsoft's own `onnxruntime-osx-arm64-1.27.1.tgz` is built for **macOS 14**, which `scripts/before-pack.cjs` refuses to package against our `13.0` floor. Enabling CoreML EP lets OpenScreen's bundled pro portrait matting run on Apple Silicon's Apple Neural Engine (~4–6 ms, 0 GPU contention) while preserving `minos 13.0` (with macOS 14.4+/15+ CoreML classes weak-imported behind `@available` guards) and automatic CPU EP fallback.
-> **Provenance**
-> …
-
-### [0.0.0-native.3.0.0.rc.14](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.14) — OpenScreen 3.0.0-rc.14 (Native Preview) _(pre-release)_
-<sub>2026-12-27 · 2d ago</sub>
-
-> **OpenScreen 3.0.0-rc.14 (Native Preview)**
-> Built from commit `adf5330b0213206299b5276d4e6df4f82c45b5ec` (`qa/v3.0.0-rc.14`), Developer ID signed and Apple-notarized on macOS.
-> **Highlights since 3.0.0-rc.13**
-> - **Windows ACP Permission & Auth Cards on Compact Chat Heights (#1858):** Fixed `acp-perm-card-suppressed-below-400px-chat-height`, caught during RC13 Windows QA (`1320x790` viewport / `392x341` ACP chat panel height with a pinned Plan). Introduced the `compute_acp_chat_chrome_layout` vertical priority solver in `crates/openscreen-win/src/acp_ui.rs` and wired it into `crates/openscreen-win/src/ui_model.rs` so active permission request cards (`Allow once` / `Allow always` / `Deny`) and authentication remediation cards always stay inside panel bounds, non-overlapping, rendered, and UIA-clickable across all window sizes and layout tiers.
-> - **Regression Coverage:** Added unit and geometry/UIA regression tests covering compact chat heights, multi-viewport tiers, and auth remediation card visibility (289/289 `openscreen-win` tests passing).
-> **Checksums (SHA-256)**
 > …
 
 ## 🔨 Latest commits

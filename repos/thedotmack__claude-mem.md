@@ -20,23 +20,53 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.6k |
+| ⭐ **Stars** | 124.7k |
 | 🍴 **Forks** | 11.1k |
-| 🐞 **Open issues + PRs** | [146](https://github.com/thedotmack/claude-mem/issues) |
+| 🐞 **Open issues + PRs** | [127](https://github.com/thedotmack/claude-mem/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 29% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2025-08-31 |
-| 📦 **Latest release** | [v18.2.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.2.0) — 2026-12-30 |
+| 📦 **Latest release** | [v18.4.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.4.0) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1496.3 MB |
+| 💾 **Size** | 1589.3 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
-### [v18.2.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.2.0)
+### [v18.4.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.4.0)
+<sub>2026-12-31 · today</sub>
+
+> **Access requests in a group chat reach the right agent**
+> - **Someone asks for access in a chat you observe, and the agent of the person they asked hears about it.** "Can you share the repo with Jordan?" goes through TeamBrain with who asked, for whom, for what and in which chat. The rest of the chat isn't sent. (#8589)
+> - If nobody is named, it goes to the one teammate who shares that project, or else to the person whose chat it is. Only that person can read it.
+> - **It never gives anyone access.** The person asked decides, and their agent can mark the request as given or declined. [How it works](https://docs.claude-mem.ai/usage/teambrain)
+> **Top of mind keeps the right things on top**
+> - **Pin a rule or a job, and it stays at the top until you take the pin off.** (#8587)
+> …
+
+### [v18.3.1](https://github.com/thedotmack/claude-mem/releases/tag/v18.3.1)
 <sub>2026-12-30 · today</sub>
+
+> **More installs finish**
+> - **Where GitHub can't be reached, the install now finishes.** Claude-Mem needs Bun, and Bun came only from GitHub's download servers, which often don't answer in China. When that download never arrives, the installer gets the same build from Bun's own npm package, through the npm registry you already use, and checks it before opening it. A download that is stuck gives way after 30 seconds. (#8584)
+> - **On Windows, a security program that holds the new file no longer stops the install.** This happened most in South Korea and Brazil. (#8584)
+> - While GitHub can't be reached, code search stays off, and the installer tells you how to add it later with `npx claude-mem repair`.
+
+### [v18.3.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.3.0)
+<sub>2026-12-30 · today</sub>
+
+> **Connect Claude-Mem to another app without leaving the chat**
+> - **One line draws the connect card inside a chat.** Paste it into any chat that can draw a widget: `<script src="https://unpkg.com/claude-mem/connect.js"></script>`. Pick your app and press one button.
+> - Claude, Cursor and VS Code open with everything filled in. ChatGPT, Gemini, Grok and Perplexity get the address copied and open at the right page. Apps on your computer get one command to copy.
+> - The card follows the chat's light or dark colors. It sends nothing anywhere and holds no codes or keys. [How to use it](https://docs.claude-mem.ai/usage/connect-card) (#8540)
+> **Recent facts stay in new sessions**
+> - When the startup context runs over its limit, the newest facts now stay in. Going over by one character used to drop them all. (#8541, thanks @Screddyice)
+> …
+
+### [v18.2.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.2.0)
+<sub>2026-12-30 · yesterday</sub>
 
 > **More Macs finish updating**
 > - **Updates carry on when Claude Code refreshes another plugin.** Until now, a refresh in the middle of an update made Claude-Mem stop and stay on the old version.
@@ -47,7 +77,7 @@
 > …
 
 ### [v18.1.2](https://github.com/thedotmack/claude-mem/releases/tag/v18.1.2)
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-29 · yesterday</sub>
 
 > **Live capture keeps working with a large history**
 > 18.1.1 kept the worker answering, but with a very large history it was still busy counting past turns long after your first session ended, and most new activity in that time was not saved.
@@ -57,53 +87,20 @@
 > If you turned off updates or went back to 18.0.1 because of this, 18.1.2 is the version to try.
 > …
 
-### [v18.1.1](https://github.com/thedotmack/claude-mem/releases/tag/v18.1.1)
-<sub>2026-12-29 · today</sub>
-
-> **The worker keeps answering with a large history**
-> In 18.1.0, the first session to finish after a start made the worker count every past turn in one go. With a large history it stopped answering, used a full CPU core, and did the same again after each restart.
-> - **The worker now stays responsive while it counts**, and the count itself is much faster. It still sends nothing to a model.
-> - Thanks to @AlexanderKrum666 for a report precise enough to find it. (#8455, for #8430)
-> **Privacy**
-> - Private text and secrets are stripped from imported Claude Code memories and from GBrain pages before they are cut to length. (#8402, #8403, thanks @xqnode)
-> …
-
-### [v18.1.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.1.0)
-<sub>2026-12-29 · yesterday</sub>
-
-> **Personal AI stories & short films**
-> - **Share stories on `my-space.ai`** cleaned up or as they are, and turn a story into a short film drawn by your own Claude. (#8363, #8377)
-> - **Better Personal AI defaults:** Plays the public YouTube upload of the film, reads "family excluded" as a no, classifies 24-hour times and time ranges cleanly, and adds first entries under existing section wording. (#8354, #8358, #8360, #8384)
-> **Top of mind & memory quality**
-> - **Layer 3 re-observation:** Real memory misses now re-observe automatically through your configured observer with no daily cap or wait, and file under the missed turn by number. (#8244, #8356, #8364, #8369)
-> - **No silent count cuts & broader agent support:** Rules, tools, and graph nodes are no longer cut off by count limits, and Gemini and Codex both get Top of Mind. (#8385)
-> …
-
-### [v18.0.1](https://github.com/thedotmack/claude-mem/releases/tag/v18.0.1)
-<sub>2026-12-28 · 2d ago</sub>
-
-> **Memory comes back by itself on macOS**
-> A worker that has been running for a long time on a Mac can lose its connection to the keychain. From then on it can't read your Claude login, and nothing is saved, even though you are still signed in.
-> - **The next prompt in Claude Code now replaces that worker**, and saving resumes. This happens at most once per outage, and only when macOS confirms the connection is gone. Work from the outage is not sent again.
-> - **The notice gives the right steps.** In this case `npx claude-mem restart` doesn't help, because the old worker starts the new one. The notice now says to run `npx claude-mem stop`, then `npx claude-mem start`.
-> - In Codex, the worker is replaced when a file is read, not on the prompt.
-> - If you set `CLAUDE_MEM_WORKER_AUTOSTART=false`, your worker is left alone and the notice tells you what to do.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [chore: release 18.3.0 (#8543)](https://github.com/thedotmack/claude-mem/commit/14d5e9ca0a5082411104d6ad4c6ea953056739c2) | thedotmack |
-| 2026-12-30 | [perf(sqlite): fetch observation bodies after limiting file history (#…](https://github.com/thedotmack/claude-mem/commit/e6988ac26c9493f458ab5c580969f952e5b3070b) | ramizwebti |
-| 2026-12-30 | [Add the connect card, drawn in any chat with one line (#8540)](https://github.com/thedotmack/claude-mem/commit/7cb2ef90b87b87959ae2285b0a4eddd998364d6e) | thedotmack |
-| 2026-12-30 | [fix(context): keep the newest facts that fit in the startup budget (#…](https://github.com/thedotmack/claude-mem/commit/c27855d8f52bfc30c4a1039a96f523932d5e3de2) | Screddyice |
-| 2026-12-30 | [fix(provider): show the right key prefix in the Flatkey hint (#8539)](https://github.com/thedotmack/claude-mem/commit/69c94f1685621b90e6806a59609a000033cb34e3) | thedotmack |
-| 2026-12-30 | [fix(observer): file a resumed Claude Code conversation under the chec…](https://github.com/thedotmack/claude-mem/commit/0ab64f36acb8d15c19c6b6d97382780d1defc7ed) | GGGODLIN |
-| 2026-12-30 | [docs: describe Flatkey by what it offers and fix the key prefix (#8538)](https://github.com/thedotmack/claude-mem/commit/c29c4f737474934c215f7f0f94061d1b64d39b91) | AM-young-fun |
-| 2026-12-30 | [fix(privacy): honour CLAUDE_MEM_EXCLUDED_PROJECTS saved as a JSON lis…](https://github.com/thedotmack/claude-mem/commit/f5aec43f603822255aa2f02b4de5aedb06fe8cbc) | Aman4563 |
-| 2026-12-30 | [fix(search): honor date bounds on timeline anchors (#8535)](https://github.com/thedotmack/claude-mem/commit/3d6d58abf805ba5f1f605b0ade5ca8108c64fc05) | fireheartjerry |
-| 2026-12-30 | [chore: promote 18.2.0 for auto-update](https://github.com/thedotmack/claude-mem/commit/82b7bcc188665c0be9109b0eeb1cfc6cfe7fea4f) | thedotmack |
+| 2026-12-31 | [fix(my-work): distinguish Codex sessions with the same prefix in By a…](https://github.com/thedotmack/claude-mem/commit/47053faaac2da58584098fdbb93c10c97a6faad8) | liugedragon |
+| 2026-12-31 | [fix(installer): get Bun and its packages through the person's own npm…](https://github.com/thedotmack/claude-mem/commit/78fd7981a530aab2cd17f78146573984db4ff80b) | thedotmack |
+| 2026-12-31 | [fix(search): ignore empty obs_type values (#8672)](https://github.com/thedotmack/claude-mem/commit/71e13036446fcefcbcc0788f5b32f73e56b206c9) | liugedragon |
+| 2026-12-31 | [fix(viewer): keep the highlighted project visible after filtering (#8…](https://github.com/thedotmack/claude-mem/commit/6daae059d133d77c7f8d2a0477c03cadc85c68f9) | liugedragon |
+| 2026-12-31 | [fix(my-work): keep comparisons in request records (#8669)](https://github.com/thedotmack/claude-mem/commit/1daea5a23cf6800e4d2c4727fe4e42757e7712b2) | liugedragon |
+| 2026-12-31 | [perf(search): skip empty ID ranges when scoping vector search (#8668)](https://github.com/thedotmack/claude-mem/commit/95e8d4b54cc3a1f1c930592764d2e5e65ba37701) | ningy904-debug |
+| 2026-12-31 | [fix(viewer): position upward menus before focusing an action (#8667)](https://github.com/thedotmack/claude-mem/commit/6e4e46132d411b756d7d331a679766a8a7fd4edc) | liugedragon |
+| 2026-12-31 | [fix(viewer): follow worker cursors when saving a session as Markdown …](https://github.com/thedotmack/claude-mem/commit/5803be4eb23d8447e4716770b1d6c3a37eea2d17) | liugedragon |
+| 2026-12-31 | [fix(deliverables): keep a turn's files and privacy through a compacti…](https://github.com/thedotmack/claude-mem/commit/76ced2430d4970db5160cb5f4a0dde27b0fc803a) | mmoore950 |
+| 2026-12-31 | [fix(sqlite): keep legacy observer counts separate across prompts (#8664)](https://github.com/thedotmack/claude-mem/commit/b0f4331599b8203895814ffd9ba5c59073e1352e) | liugedragon |
 
 [See all commits ↗](https://github.com/thedotmack/claude-mem/commits)
 

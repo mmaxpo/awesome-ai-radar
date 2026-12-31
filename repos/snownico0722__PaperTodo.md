@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 3.0k |
-| 🍴 **Forks** | 159 |
-| 🐞 **Open issues + PRs** | [42](https://github.com/snownico0722/PaperTodo/issues) |
+| 🍴 **Forks** | 161 |
+| 🐞 **Open issues + PRs** | [43](https://github.com/snownico0722/PaperTodo/issues) |
 | 💻 **Languages** | C# 92% · C 5% · JavaScript 1% · HTML 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `avalonedit` `csharp` `markdown` `minimalist` `notes` `todo` `windows` `wpf` `desktop` `note-taking` `productivity` `sticky-notes` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-05-27 |
 | 📦 **Latest release** | [v3.40](https://github.com/snownico0722/PaperTodo/releases/tag/v3.40) — 2026-10-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 116.3 MB |
+| 💾 **Size** | 116.4 MB |
 
 ## 📦 Recent releases
 
@@ -93,6 +93,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [Package 自动打包保留 1 天，手动打包可选 1、3、7、14 或 30 天 (#518)](https://github.com/snownico0722/PaperTodo/commit/0a9657fd3df44e1b2303f6befde930ab837a0a5c) | snownico0722 |
+| 2026-12-30 | [校正快捷键不透明度、启动错误与窗口等中文提示](https://github.com/snownico0722/PaperTodo/commit/ff20ea457835af78a32b23a9c89629dfce89d63d) | snownico0722 |
 | 2026-12-29 | [快捷键页支持侧边胶囊分键盘启动与浏览、新建笔记直接输入 (#512)](https://github.com/snownico0722/PaperTodo/commit/ba3d37c353505577475a423d60a95c6c889f18ba) | snownico0722 |
 | 2026-12-29 | [按 Markdown 渲染档位管理语义与呈现，降低编辑和重绘开销 (#499)](https://github.com/snownico0722/PaperTodo/commit/318db485dd741e4acbeed4d07d5fa49d3a605cf0) | snownico0722 |
 | 2026-12-29 | [合并各语言资源，支持从程序目录加载自定义 Strings.resx (#516)](https://github.com/snownico0722/PaperTodo/commit/b2e1a65abb7fe973ecf0a37af5b506605d2a7341) | snownico0722 |
@@ -101,8 +103,6 @@
 | 2026-12-29 | [测试：在窗口恢复期间按关联按钮的实时位置定位鼠标 [ci]](https://github.com/snownico0722/PaperTodo/commit/9934887e4afdf83b1acf7426eeed0330b8ee7c3b) | snownico0722 |
 | 2026-12-29 | [按语言和词条记录校对状态，明确资源维护规则 [ci]](https://github.com/snownico0722/PaperTodo/commit/bf9f75ea1f97f9f79cdf933b7aceff426fff8c93) | snownico0722 |
 | 2026-12-29 | [统一通过 resx 读取原先写在业务代码和补充字典中的四语文案](https://github.com/snownico0722/PaperTodo/commit/c10fa265635f2e4102de72eba44e511f0a4ef4f7) | snownico0722 |
-| 2026-12-26 | [任务栏收起遵守纸片交互锁和置底穿透状态 [ci]](https://github.com/snownico0722/PaperTodo/commit/c9d3469875854192388d66c2d4f9cda73640ea5a) | snownico0722 |
-| 2026-12-26 | [验证任务栏收起及重新展开的动画与原生窗口状态 [ci]](https://github.com/snownico0722/PaperTodo/commit/9479c6d609779552c3329e8c79f9d2cd68c8bb8a) | snownico0722 |
 
 [See all commits ↗](https://github.com/snownico0722/PaperTodo/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 200.4k |
+| ⭐ **Stars** | 200.5k |
 | 🍴 **Forks** | 76.8k |
 | 🐞 **Open issues + PRs** | [3.7k](https://github.com/tensorflow/tensorflow/issues) |
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1) — 2026-12-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1452.2 MB |
+| 💾 **Size** | 1453.1 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1) — TensorFlow 2.22.1
-<sub>2026-12-22 · 8d ago</sub>
+<sub>2026-12-22 · 9d ago</sub>
 
 > **Release 2.22.1**
 > **TensorFlow**
@@ -44,7 +44,7 @@
 > * **XLA GPU Compiler (`AlgebraicSimplifierVisitor::HandleReduceWindow`):** Preserves element-type conversions and scalar constants during `cumsum` `ReduceWindow` simplification, fixing an XLA GPU `CHECK` failure when compiling models such as KerasHub's `DiffusionGemmaBlockDiffusionLM` ([#131345](https://github.com/tensorflow/tensorflow/issues/131345), [#131447](https://github.com/tensorflow/tensorflow/pull/131447)).
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 29d ago</sub>
+<sub>2026-11-30 · 1mo ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [[XLA:GPU] Run triton_test_correctness with and without poisoned out-o…](https://github.com/tensorflow/tensorflow/commit/4c48b5a1540303c7d37aff2bb529b78ea5b1b4ad) | metaflow |
-| 2026-12-30 | [Use Normal region simplification in GluonSimplifyControlFlow.](https://github.com/tensorflow/tensorflow/commit/c8b57c3fc575a43099495d8e29a4f4eb26cd0201) | mydatascience |
-| 2026-12-30 | [[XLA] Make SetterForRepeatedEnum atomic and remove all duplicates](https://github.com/tensorflow/tensorflow/commit/cc11db55937d18ff3bfbdf5e157c4855197186de) | metaflow |
-| 2026-12-30 | [[XLA][XTile] Replace "lane" with "batch element" / "element" in xtile…](https://github.com/tensorflow/tensorflow/commit/30a98c928771b2ab7a4f2d92e56784a72564db5f) | pifon2a |
-| 2026-12-30 | [[XLA:Tiling] Keep symbolic expressions unchanged on int64 overflow](https://github.com/tensorflow/tensorflow/commit/ad70af23cb1808768384ecbd9a18c5aef0599ad3) | metaflow |
-| 2026-12-30 | [Heap-allocate thread_local mt19937_64 in tfcompile RngSeedThunk](https://github.com/tensorflow/tensorflow/commit/f1895af0257786bdb83c6649ef3587a03e61ac4c) | tensorflower-gardener |
-| 2026-12-30 | [[XLA] Use SymbolicExprContext in emitter indexing and coalescing anal…](https://github.com/tensorflow/tensorflow/commit/8df416c869d2a0a38b5a8d227f8293ea9eaa5846) | pifon2a |
-| 2026-12-30 | [[XLA] Fix a cycle from a stale reachability map in CollectivePermuteCSE.](https://github.com/tensorflow/tensorflow/commit/37345d90882c8cf7172f69839ac24f5e431717a0) | wsmoses |
-| 2026-12-30 | [[XLA:SPMD] Localize narrow updates read from transposed sources.](https://github.com/tensorflow/tensorflow/commit/0719ead95f78ff14d2ff299e06364e3aafaaa760) | tensorflower-gardener |
-| 2026-12-30 | [Update GraphDef version to 2822.](https://github.com/tensorflow/tensorflow/commit/5c52f4cb1bcdacdd2f1dca69a933ff81bd327ace) | tensorflower-gardener |
+| 2026-12-31 | [[XLA:GPU] Remove unused GetSourceTargetPairs(mlir::DictionaryAttr) he…](https://github.com/tensorflow/tensorflow/commit/485e061d44a4b584f57410bb2a074149f965f91a) | pifon2a |
+| 2026-12-31 | [Keep small transposed narrow-load upcasts in SMEM for MMAv3 and MMAv5.](https://github.com/tensorflow/tensorflow/commit/35a440bb51ac8e14869c76f95e622cb2679a28c2) | mydatascience |
+| 2026-12-31 | [compat: Update forward compatibility horizon to 2026-12-31](https://github.com/tensorflow/tensorflow/commit/98e5d7a5c83755b657c91c81dc54540beb6a9e12) | tensorflower-gardener |
+| 2026-12-31 | [Update GraphDef version to 2823.](https://github.com/tensorflow/tensorflow/commit/1fa91f6ab69312a31521f1906b1da9ec20db4b83) | tensorflower-gardener |
+| 2026-12-31 | [[XLA] Subsume permutes with a subset of the pairs in CollectivePermut…](https://github.com/tensorflow/tensorflow/commit/7f4dd96f7af9d56bb789570b9ff0aab7cbd85f02) | wsmoses |
+| 2026-12-31 | [[XLA:SPMD] Localize non-splat constants and constant broadcasts.](https://github.com/tensorflow/tensorflow/commit/19642e8320d735f652606b655cf72a873d5277b3) | wsmoses |
+| 2026-12-31 | [[XLA] Match permute windows through concatenates in CollectivePermute…](https://github.com/tensorflow/tensorflow/commit/78a9c97b9cf263d3fbc225f248e7bfdc5636f05b) | wsmoses |
+| 2026-12-31 | [Integrate LLVM at llvm/llvm-project@98b2966e5ed3](https://github.com/tensorflow/tensorflow/commit/770a1c3ffbb695fdad5734aa27fc565d2bc9ad00) | tensorflower-gardener |
+| 2026-12-31 | [[XLA] Do not CSE cross-partition with cross-replica collective-permutes.](https://github.com/tensorflow/tensorflow/commit/faf3bd0cc0daafd7ed7dc2bd687466bd0e44df69) | wsmoses |
+| 2026-12-31 | [Replace the target tuple slot for shared AllocateBuffer in HostOffloader](https://github.com/tensorflow/tensorflow/commit/980413330705dcef1b363edbec59f1d42008c502) | Kevin Wang |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

@@ -19,12 +19,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.5k |
-| 🍴 **Forks** | 106 |
-| 🐞 **Open issues + PRs** | [72](https://github.com/RandomNinjaAtk/arr-scripts/issues) |
+| 🍴 **Forks** | 107 |
+| 🐞 **Open issues + PRs** | [73](https://github.com/RandomNinjaAtk/arr-scripts/issues) |
 | 💻 **Languages** | Shell 95% · Python 5% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `bash-script` `lidarr` `radarr` `sabnzbd` `scripts` `sonarr` `emby` `jellyfin` `kodi` `plex` `lidarr-extended` `radarr-extended` `sabnzbd-extended` `sonarr-extended` `readarr` `readarr-extended` |
-| 🕒 **Last activity** | 2026-10-01 (2mo ago) |
+| 🕒 **Last activity** | 2026-10-01 (3mo ago) |
 | 📅 **Created** | 2023-03-18 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

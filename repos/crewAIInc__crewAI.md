@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2023-10-27 |
 | 📦 **Latest release** | [1.15.56](https://github.com/crewAIInc/crewAI/releases/tag/1.15.56) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 311.1 MB |
+| 💾 **Size** | 311.6 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
 ### [1.15.56](https://github.com/crewAIInc/crewAI/releases/tag/1.15.56)
-<sub>2026-12-27 · 2d ago</sub>
+<sub>2026-12-27 · 3d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [1.15.55](https://github.com/crewAIInc/crewAI/releases/tag/1.15.55)
-<sub>2026-12-26 · 3d ago</sub>
+<sub>2026-12-26 · 4d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [1.15.54](https://github.com/crewAIInc/crewAI/releases/tag/1.15.54)
-<sub>2026-12-19 · 11d ago</sub>
+<sub>2026-12-19 · 12d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [1.15.53](https://github.com/crewAIInc/crewAI/releases/tag/1.15.53)
-<sub>2026-12-18 · 11d ago</sub>
+<sub>2026-12-18 · 12d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52)
-<sub>2026-12-11 · 18d ago</sub>
+<sub>2026-12-11 · 19d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [fix(openai): translate chat content parts for the Responses API (#11719)](https://github.com/crewAIInc/crewAI/commit/c31e61e119aa5bece18cea1ac2bb48c507c86621) | joaomdmoura |
+| 2026-12-31 | [feat(agent): one short line first when a streamed chat turn will take…](https://github.com/crewAIInc/crewAI/commit/76a6d3079a72e6edfe90bb0da2b3d187cbe16bc3) | joaomdmoura |
 | 2026-12-27 | [[docs-freeze] docs: snapshot and changelog for v1.15.56 (#11612)](https://github.com/crewAIInc/crewAI/commit/7122963e4f05905a6c9581f8669830f362b4c5a6) | joaomdmoura |
 | 2026-12-27 | [feat: bump versions to 1.15.56 (#11611)](https://github.com/crewAIInc/crewAI/commit/908243fa4c1e1c163ea0d0a738a4b7924dca4bdb) | joaomdmoura |
 | 2026-12-27 | [chore: update litellm model catalog for v1.15.56 (#11610)](https://github.com/crewAIInc/crewAI/commit/4e0b36a2a033406e00c3100364e643e55dc7cbda) | joaomdmoura |
@@ -102,8 +104,6 @@
 | 2026-12-27 | [fix(schema): harden create_model_from_schema against untrusted schema…](https://github.com/crewAIInc/crewAI/commit/f8bfd4758d72a38bde4371687842bea724864f54) | Vidit-Ostwal |
 | 2026-12-27 | [fix(tools): send the SeleniumScrapingTool cookie only to its own site…](https://github.com/crewAIInc/crewAI/commit/3376cf2a132dc282d399468b37966f17aec1d43a) | joaomdmoura |
 | 2026-12-27 | [feat(agent): a model in the llm object can have its own settings (#11…](https://github.com/crewAIInc/crewAI/commit/d9550449d269d6bad6c36ce68df1dbe9e4a3fd63) | joaomdmoura |
-| 2026-12-27 | [fix(planning): a planned chat turn keeps its tool results and can use…](https://github.com/crewAIInc/crewAI/commit/ed94e8a8c205682965544f5edb6b35fb6fc097d9) | joaomdmoura |
-| 2026-12-26 | [[docs-freeze] docs: snapshot and changelog for v1.15.55 (#11548)](https://github.com/crewAIInc/crewAI/commit/6927863361c29d8aee70bffd7865728af3f0c7e4) | joaomdmoura |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

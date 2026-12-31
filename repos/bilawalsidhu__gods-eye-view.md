@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 70.7k |
+| ⭐ **Stars** | 70.9k |
 | 🍴 **Forks** | 14.1k |
-| 🐞 **Open issues + PRs** | [415](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [414](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 366.4 MB |
+| 💾 **Size** | 373.6 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 26d ago</sub>
+<sub>2026-12-04 · 27d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.1.1](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.1.1) — v0.1.1 — Installation and live-data fixes
-<sub>2026-09-01 · 3mo ago</sub>
+<sub>2026-09-01 · 4mo ago</sub>
 
 > v0.1.1 is a reliability patch for one-click setup and live-data ingestion.
 > **Fixed**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [Merge pull request #2763 from bilawalsidhu/fix/spotlight-in-view](https://github.com/bilawalsidhu/gods-eye-view/commit/864eac7d9f312ff1d8ab5630a3ba6fcc0f94a963) | samehkhamis |
-| 2026-12-30 | [docs(changelog): a highlight of what the camera shows](https://github.com/bilawalsidhu/gods-eye-view/commit/a99f429c47259330ef7849190b2b46746d52a74a) | samehkhamis |
-| 2026-12-30 | [fix(spotlight): a highlight can ask for what the camera shows](https://github.com/bilawalsidhu/gods-eye-view/commit/c714a56a4b1650f98360419d5ca9d82882afcf1a) | samehkhamis |
-| 2026-12-30 | [Merge pull request #2762 from bilawalsidhu/feat/theme-picker](https://github.com/bilawalsidhu/gods-eye-view/commit/818e3937521f2805cdec95896de518d58d299ae6) | samehkhamis |
-| 2026-12-30 | [fix(ui): the corner pickers close cleanly and follow a theme set else…](https://github.com/bilawalsidhu/gods-eye-view/commit/65f914152147a479c250e3190045b0082ba0c8d4) | samehkhamis |
-| 2026-12-30 | [docs: changelog for #2762](https://github.com/bilawalsidhu/gods-eye-view/commit/f0ea477ddfb170d4f53596126fc1192b39e3a357) | samehkhamis |
-| 2026-12-30 | [feat(ui): choose the color theme on the page, beside the language](https://github.com/bilawalsidhu/gods-eye-view/commit/d33f619cc46502bab4eec7bc31f2a00b418dceba) | samehkhamis |
-| 2026-12-30 | [Merge pull request #2759 from bilawalsidhu/feat/theme-switch](https://github.com/bilawalsidhu/gods-eye-view/commit/448a4015312a4b9ed8ce6c26e92a75aa4020d6eb) | samehkhamis |
-| 2026-12-30 | [Merge remote-tracking branch 'origin/main' into feat/theme-switch](https://github.com/bilawalsidhu/gods-eye-view/commit/d39fc4588acb07d9620c54eb1d71f09704e9e375) | samehkhamis |
-| 2026-12-30 | [Merge pull request #2761 from bilawalsidhu/perf/follow-space-station](https://github.com/bilawalsidhu/gods-eye-view/commit/babef51c65f1897865b537b64eb709b80cc22f6d) | samehkhamis |
+| 2026-12-31 | [Merge pull request #2751 from ZloyS/denis/header-place-name](https://github.com/bilawalsidhu/gods-eye-view/commit/661cd4479dfdfdf4caa777ae76b3a7211dd636a2) | ZloyS |
+| 2026-12-31 | [Merge branch 'main' into denis/header-place-name](https://github.com/bilawalsidhu/gods-eye-view/commit/9353c0984d4b6a8cfcc35f53c4b402653fc8292b) | ZloyS |
+| 2026-12-31 | [Merge pull request #2774 from bilawalsidhu/fix/setup-place-field-look](https://github.com/bilawalsidhu/gods-eye-view/commit/e2b2b22e2597e2d053d95c1df023e2cf31f41347) | ZloyS |
+| 2026-12-31 | [Merge remote-tracking branch 'refs/remotes/origin/main' into denis/he…](https://github.com/bilawalsidhu/gods-eye-view/commit/05d8470650fe8091b1ab372b42eaeccfd658fadd) | ZloyS |
+| 2026-12-31 | [fix(workflows): a place field in Setup looks like the form's other fi…](https://github.com/bilawalsidhu/gods-eye-view/commit/36d3b10f94229919049439fe653acc352e781f1d) | ZloyS |
+| 2026-12-31 | [Merge pull request #2769 from bilawalsidhu/perf/context-area-bounds](https://github.com/bilawalsidhu/gods-eye-view/commit/28debdaf2fba6f00ca866d9ebac1ea18cbed5c73) | samehkhamis |
+| 2026-12-31 | [docs(changelog): Context reads fewer outlines](https://github.com/bilawalsidhu/gods-eye-view/commit/138680ab880cfcbadf36435ec419f5ea2ee88a7c) | samehkhamis |
+| 2026-12-31 | [perf(context): skip outlines that cannot be on screen or among the ro…](https://github.com/bilawalsidhu/gods-eye-view/commit/d114d49d5ff18d936482963cf5d406973320b163) | samehkhamis |
+| 2026-12-31 | [Merge pull request #2770 from bilawalsidhu/fix/color-theme-in-visual](https://github.com/bilawalsidhu/gods-eye-view/commit/24104520594b804922b146b60786bb924761c6b2) | asturksever |
+| 2026-12-31 | [Add the changelog entry](https://github.com/bilawalsidhu/gods-eye-view/commit/90957ce557597986c030fa68f4dd1947c6d7cca0) | asturksever |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

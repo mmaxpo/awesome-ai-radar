@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 23.0k |
+| ⭐ **Stars** | 23.2k |
 | 🍴 **Forks** | 3.2k |
-| 🐞 **Open issues + PRs** | [18](https://github.com/JuneYaooo/rea-video/issues) |
+| 🐞 **Open issues + PRs** | [68](https://github.com/JuneYaooo/rea-video/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai-video` `aigc-detection` `claude-code` `codex` `ffmpeg` `prompt-engineering` `remotion` `reverse-engineering` `short-video` `shot-detection` `subtitles` `video-analysis` `video-breakdown` `video-editing` `video-generation` `vlm` `videomd` |
-| 🕒 **Last activity** | 2026-12-28 (yesterday) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-10-29 |
 | 📦 **Latest release** | [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0) — 2026-11-11 |
 | 🌿 **Default branch** | `main` |
@@ -50,16 +50,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-28 | [Give a hanging Gemini listener four minutes](https://github.com/JuneYaooo/rea-video/commit/fc2879f92e7392311aa312bbba2fe5c1a7c30362) | JuneYaooo |
-| 2026-12-28 | [Let a video model watch shots with complex camera moves](https://github.com/JuneYaooo/rea-video/commit/357da0acf03683c267528c3feb5c5cf1a4c30630) | JuneYaooo |
-| 2026-12-28 | [Restore the pipeline and let Gemini listen in it](https://github.com/JuneYaooo/rea-video/commit/f0de8e6273ab102b415348ef4f769ad586683484) | JuneYaooo |
-| 2026-12-28 | [Let Gemini hear the whole video when the agents cannot](https://github.com/JuneYaooo/rea-video/commit/c46d5ccf88935aeb8154b68ae2bfe4e4a4df829b) | JuneYaooo |
-| 2026-12-28 | [Keep the whole answer when a stray brace closes it early](https://github.com/JuneYaooo/rea-video/commit/ce560917a7df95ecef8435d7da338b0afe8ad55c) | JuneYaooo |
-| 2026-12-28 | [Separate vocals on the GPU on Macs](https://github.com/JuneYaooo/rea-video/commit/27234de43999d8ccf9b7cf79aa334aaabd0f228a) | JuneYaooo |
-| 2026-12-28 | [Listen again when Codex heard no sound, and never cache that answer](https://github.com/JuneYaooo/rea-video/commit/1313a69f8464f7a08773f9f928db0d480d62e6de) | JuneYaooo |
-| 2026-12-28 | [fix(media): honor non-square pixels in probe and report aspect ratio](https://github.com/JuneYaooo/rea-video/commit/b851b628e8319adb444c7284b60b9937af54da3a) | maxazure |
-| 2026-12-28 | [fix(videomd): preserve literal text in WebVTT transcripts](https://github.com/JuneYaooo/rea-video/commit/8cdce1ccbe0b5dd961cc8a15f5d068477bb48301) | maxazure |
-| 2026-12-28 | [fix(gemini): scope cached answers to the configured gateway](https://github.com/JuneYaooo/rea-video/commit/73d0b5642c5db542ab7a180d3f44b5113b7b6e04) | maxazure |
+| 2026-12-30 | [fix(faces): spread shot_faces picks evenly across all sampled frames](https://github.com/JuneYaooo/rea-video/commit/52d2e0a2007272dc565961aba6fd198feba99139) | XMbht |
+| 2026-12-30 | [fix(media): fall back to actual last frame for missing batch stills](https://github.com/JuneYaooo/rea-video/commit/b5b1b46adf5ce99e42fdd8f006646f1f6506155a) | XMbht |
+| 2026-12-30 | [fix(vlm): reject non-finite times in _sec](https://github.com/JuneYaooo/rea-video/commit/6136deb93a3b4f33b990f2c488441b76deb8f4aa) | XMbht |
+| 2026-12-30 | [fix(vlm): reject non-finite times in _sec](https://github.com/JuneYaooo/rea-video/commit/a7d0831a715f0484c14403a5632013b10562238f) | XMbht |
+| 2026-12-30 | [fix(pdf): open folded <details> tags that carry attributes](https://github.com/JuneYaooo/rea-video/commit/61a4f14f1cdfcfe640d56fe53d4ed7c00ea568a8) | XMbht |
+| 2026-12-30 | [fix(vlm): coerce non-string music style, genre and mood in normalize_…](https://github.com/JuneYaooo/rea-video/commit/4cf6d1aaeab1b60d857bc46a0e6cc85ef85cd30c) | XMbht |
+| 2026-12-30 | [fix(agy): load the reader on Python 3.10 and 3.11](https://github.com/JuneYaooo/rea-video/commit/fe19cf07310b161000dd200c0bc57d0945129a98) | xfurqan0 |
+| 2026-12-30 | [fix(moments): reject invalid pin indices and handle blank answers](https://github.com/JuneYaooo/rea-video/commit/6c6e7f6788cfcb727d06338de6f2ffa0ea71d798) | maxazure |
+| 2026-12-30 | [fix(memory): preserve preferences in UTF-8 BOM files](https://github.com/JuneYaooo/rea-video/commit/0716d55a15cba057ef4f03cf4223b4dd3dd4c2df) | maxazure |
+| 2026-12-30 | [fix(acting): crop the selected video stream](https://github.com/JuneYaooo/rea-video/commit/ac2303a0c083cf2895f76279dfb58ea3087fdac0) | maxazure |
 
 [See all commits ↗](https://github.com/JuneYaooo/rea-video/commits)
 

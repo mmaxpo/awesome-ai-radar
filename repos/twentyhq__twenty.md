@@ -22,21 +22,43 @@
 |---|---|
 | ⭐ **Stars** | 63.0k |
 | 🍴 **Forks** | 10.6k |
-| 🐞 **Open issues + PRs** | [190](https://github.com/twentyhq/twenty/issues) |
-| 💻 **Languages** | TypeScript 84% · MDX 15% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [199](https://github.com/twentyhq/twenty/issues) |
+| 💻 **Languages** | TypeScript 84% · MDX 14% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2022-12-01 |
-| 📦 **Latest release** | [twenty/v2.76.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.76.0) — 2026-12-29 |
+| 📦 **Latest release** | [twenty/v2.77.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.77.0) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4580.2 MB |
+| 💾 **Size** | 4620.8 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
+### [twenty/v2.77.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.77.0)
+<sub>2026-12-30 · today</sub>
+
+> **⚠️ Breaking changes**
+> - [BREAKING_CHANGE] Let admins extend an installed app's record access from an Access tab ([#34546](https://github.com/twentyhq/twenty/pull/34546)) by @prastoin
+> **✨ New features**
+> - feat(applications): add commands to clean up duplicated OAuth applications ([#34605](https://github.com/twentyhq/twenty/pull/34605)) by @FelixMalfait
+> **💅 Improvements & UX**
+> - Use channel status in inbox list views ([#33622](https://github.com/twentyhq/twenty/pull/33622)) by @bosiraphael
+> …
+
+### [sdk/v2.77.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.77.0)
+<sub>2026-12-30 · today</sub>
+
+> **⚠️ Breaking changes**
+> - [BREAKING_CHANGE] Let admins extend an installed app's record access from an Access tab ([#34546](https://github.com/twentyhq/twenty/pull/34546)) by @prastoin
+> **💅 Improvements & UX**
+> - Write text sizes and line heights in pixels and name them after where they sit ([#34024](https://github.com/twentyhq/twenty/pull/34024)) by @jocelyncaron
+> - Remove the admin channel write access restore flag ([#34550](https://github.com/twentyhq/twenty/pull/34550)) by @charlesBochet
+> - [2.77] Let a conversation follow record changes ([#34572](https://github.com/twentyhq/twenty/pull/34572)) by @FelixMalfait
+> …
+
 ### [twenty/v2.76.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.76.0)
-<sub>2026-12-29 · yesterday</sub>
+<sub>2026-12-29 · 2d ago</sub>
 
 > **⚠️ Breaking changes**
 > - Resolve the applications a caller can use in one place ([#34192](https://github.com/twentyhq/twenty/pull/34192)) by @FelixMalfait
@@ -47,7 +69,7 @@
 > …
 
 ### [sdk/v2.76.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.76.0)
-<sub>2026-12-29 · yesterday</sub>
+<sub>2026-12-29 · 2d ago</sub>
 
 > **⚠️ Breaking changes**
 > - Resolve the applications a caller can use in one place ([#34192](https://github.com/twentyhq/twenty/pull/34192)) by @FelixMalfait
@@ -58,7 +80,7 @@
 > …
 
 ### [twenty/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.75.0)
-<sub>2026-12-23 · 6d ago</sub>
+<sub>2026-12-23 · 7d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Add the Icon field type on the server ([#34001](https://github.com/twentyhq/twenty/pull/34001)) by @bosiraphael
@@ -68,42 +90,20 @@
 > - [BREAKING_CHANGE] Add the Avatar field type on the server ([#34096](https://github.com/twentyhq/twenty/pull/34096)) by @bosiraphael
 > …
 
-### [sdk/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.75.0)
-<sub>2026-12-23 · 6d ago</sub>
-
-> **⚠️ Breaking changes**
-> - [BREAKING_CHANGE] Add the Icon field type on the server ([#34001](https://github.com/twentyhq/twenty/pull/34001)) by @bosiraphael
-> - [BREAKING_CHANGE] Revert the Icon field type added in #34001 ([#34091](https://github.com/twentyhq/twenty/pull/34091)) by @bosiraphael
-> - [BREAKING_CHANGE] Add the Avatar field type on the server ([#34096](https://github.com/twentyhq/twenty/pull/34096)) by @bosiraphael
-> - Write application prices one at a time ([#34166](https://github.com/twentyhq/twenty/pull/34166)) by @martmull
-> - [BREAKING_CHANGE] Remove the deprecated billing prices list from the registration billing update ([#34193](https://github.com/twentyhq/twenty/pull/34193)) by @martmull
-> …
-
-### [twenty/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.74.0)
-<sub>2026-12-18 · 11d ago</sub>
-
-> **⚠️ Breaking changes**
-> - [BREAKING_CHANGE] Require direction on calls and role on call participants at creation ([#33698](https://github.com/twentyhq/twenty/pull/33698)) by @ehconitin
-> **✨ New features**
-> - feat(workflow): set the assignee from the Send to Inbox step ([#33625](https://github.com/twentyhq/twenty/pull/33625)) by @etiennejouan
-> - feat(sdk): let apps read their workspace subscription ([#33771](https://github.com/twentyhq/twenty/pull/33771)) by @etiennejouan
-> **💅 Improvements & UX**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [[2.78] Let admins restrict OAuth clients to the ones they installed (…](https://github.com/twentyhq/twenty/commit/e7656241c024c8d421142e70c3a5d28e9ff7aac4) | FelixMalfait |
-| 2026-12-30 | [i18n - translations (#34691)](https://github.com/twentyhq/twenty/commit/678e7b8d4e02f1bf93d2137944852b8a42da7ddd) | twenty-pr[bot] |
-| 2026-12-30 | [[2.78] Show who a workflow and its runs act as (#34266)](https://github.com/twentyhq/twenty/commit/cb96bc4052e16d6a377b5adbf383ad15ef39ec4e) | FelixMalfait |
-| 2026-12-30 | [i18n - docs translations (#34693)](https://github.com/twentyhq/twenty/commit/8cdc23adfe59e163252f3eabc3586e55b085bf4e) | twenty-pr[bot] |
-| 2026-12-30 | [[2.78] Refuse runs with no stored identity instead of falling back to…](https://github.com/twentyhq/twenty/commit/553e4deb157064ebf8afa11214f4925fc868073e) | FelixMalfait |
-| 2026-12-30 | [[2.78] Deprecate the older ways to declare a trigger, and other legac…](https://github.com/twentyhq/twenty/commit/74f9b42c005f28c5964fe9b1a8d3cea7f0900eed) | FelixMalfait |
-| 2026-12-30 | [[2.78] Author triggers with one editor on agents, functions and workf…](https://github.com/twentyhq/twenty/commit/d88e28210ef6cd1e30bee5e27843610224932d86) | FelixMalfait |
-| 2026-12-30 | [[2.78] Edit triggers on their own: API, AI tools and a triggers list …](https://github.com/twentyhq/twenty/commit/a609c671efd5dd50cbb905d1d51039fccd39e605) | FelixMalfait |
-| 2026-12-30 | [[2.78] Identify trigger runs by their trigger row (#34618)](https://github.com/twentyhq/twenty/commit/a0084f6cf84632c42b97e64699a917bbd754a3c6) | FelixMalfait |
-| 2026-12-30 | [i18n - translations (#34686)](https://github.com/twentyhq/twenty/commit/14f12c8dce633cda2492cf85a16e6a1e4375b440) | twenty-pr[bot] |
+| 2026-12-31 | [Open records on the right from widgets and every left pane page (#34790)](https://github.com/twentyhq/twenty/commit/a80459952453667f0c1e931ba6d42db6aee3fc42) | bosiraphael |
+| 2026-12-31 | [Make Helm, k8s and Terraform workers wait for the server's migrations…](https://github.com/twentyhq/twenty/commit/cb2a9d27e4458d3e7dcc92d8a2badde27cbc03c9) | FelixMalfait |
+| 2026-12-31 | [i18n - translations (#34786)](https://github.com/twentyhq/twenty/commit/1c86b219b15111397a6c7ae5df81995f6db3e570) | twenty-pr[bot] |
+| 2026-12-31 | [Allow workflows, agents, layout pages and Getting started as the left…](https://github.com/twentyhq/twenty/commit/9393d1799da14c1228955c95be59b55402c73c90) | bosiraphael |
+| 2026-12-31 | [Replace PandaDoc with BoldSign and SignNow and add Sentry to the MCP …](https://github.com/twentyhq/twenty/commit/e4f6e94ebe19edcc4d22a2f34be6a5645df434fb) | FelixMalfait |
+| 2026-12-31 | [i18n - docs translations (#34784)](https://github.com/twentyhq/twenty/commit/07d03f1ab1a0746bd580851ab8f68e0502a9dad4) | twenty-pr[bot] |
+| 2026-12-31 | [i18n - translations (#34783)](https://github.com/twentyhq/twenty/commit/f91a47098ca7b1e1bc2ea56e905c3cb3d459927f) | twenty-pr[bot] |
+| 2026-12-31 | [Show agent triggers and turns without the Inbox flag (#34752)](https://github.com/twentyhq/twenty/commit/e6bda086596cd1b370a58fb73f1da3cff186d318) | FelixMalfait |
+| 2026-12-31 | [Ask for the event permission when resuming a trigger, and list events…](https://github.com/twentyhq/twenty/commit/4bab494ba9d85ace02380949059f812d0fc7e63b) | FelixMalfait |
+| 2026-12-31 | [Remove defineInstalledApplication (#34781)](https://github.com/twentyhq/twenty/commit/467c18c9060001fd4470357d7c090fc5694e1d2a) | prastoin |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

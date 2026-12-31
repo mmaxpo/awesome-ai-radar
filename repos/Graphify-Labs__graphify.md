@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 166.9k |
-| 🍴 **Forks** | 16.1k |
+| ⭐ **Stars** | 167.4k |
+| 🍴 **Forks** | 16.2k |
 | 🐞 **Open issues + PRs** | [2.1k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `graphrag` `knowledge-graph` `codex` `openclaw` `skills` `antigravity` `gemini` `leiden` `rag` `tree-sitter` `ai-agents` `ast` `code-analysis` `code-search` `cursor` `developer-tools` `llm` `mcp` `graphify` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-30 (today) |
 | 📅 **Created** | 2026-04-03 |
-| 📦 **Latest release** | [v0.9.138](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.138) — 2026-12-29 |
+| 📦 **Latest release** | [v0.9.139](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.139) — 2026-12-30 |
 | 🌿 **Default branch** | `v8` |
-| 💾 **Size** | 41.5 MB |
+| 💾 **Size** | 41.1 MB |
 | 🌐 **Website** | graphify.com |
 
 ## 📦 Recent releases
 
+### [v0.9.139](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.139) — graphify 0.9.139
+<sub>2026-12-30 · today</sub>
+
+> Fixes for the bitemporal history layer and a stable order for graph diffs, call-binding and name-matching accuracy fixes across several languages, and a fix for an orphaned backup file after a concurrent atomic write. The Python import-rebinding change, a C++ parsing fix for Qt QML macros, and a node-id fix for a nested type colliding with a same-cased method all alter AST-cached extraction output, so the AST cache schema is bumped (73 to 74) and cached extractions re-run on the first build after upgrading; the constructor-resolution and non-ASCII name-matching fixes run in post-cache resolution passes and need no rebuild. History files and SQLite stores written by earlier versions still load; run `graphify history export-sqlite` again on a store exported by 0.9.137 or earlier, so its times are in UTC like the queries (#6404).
+> **Call graph**
+> - **python** After the 0.9.138 fix that resolves a capitalized module alias (`import m as M; M.f()`), a later module-level `class` or `def` that rebinds the same name was ignored, so `import mathlib as M` followed by `class M:` still resolved `M.f()` to the module instead of the local class. Each import edge now records whether a later top-level class, def or assignment rebinds the name, and the resolver drops rebound bindings, failing closed across `if`/`else` branches where the binding is conditional. A capitalized alias with no shadowing local still resolves to the module. #6428, #6427. Thanks @Aman-kumar-git12.
+> - **extract** A `new X()` whose class declared a static method named like the constructor (a JS/TS `static constructor()`) retargeted the construction edge onto that static method instead of the class. Static methods are now excluded when building the class-to-constructor map, so the edge stays on the class and a direct `X.constructor()` call still binds. #6425, #6419. Thanks @azizur100389.
+> - **php** PHP method names are case-insensitive, so a constructor written `__Construct` or `__CONSTRUCT` was not matched as the constructor and a `new X()` edge was not retargeted to it. The constructor lookup now case-folds the method name for PHP (ASCII only, original label preserved), while exact matches keep the existing path. #6426, #6420. Thanks @azizur100389.
+> - **extract** Non-ASCII letters (Cyrillic, Greek, accented Latin, CJK) were stripped from the keys used to match a call to its definition, so a call to a non-ASCII-named function or type lost its edge, and two different non-ASCII names could collapse to the same empty key and fabricate a wrong edge. The shared match key now keeps non-ASCII letters across scripts, with NFC normalization so differently composed spellings match, case folded like node ids (`Straße` and `Strasse` stay distinct), and the Greek final sigma folded to a regular sigma. ASCII behavior is unchanged. #6372. Thanks @Elifanny.
+> …
+
 ### [v0.9.138](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.138) — graphify 0.9.138
-<sub>2026-12-29 · today</sub>
+<sub>2026-12-29 · yesterday</sub>
 
 > Call-binding accuracy fixes across several languages, a path-traversal fix in the terse CLI commands, and a bitemporal history correctness fix. The C#, PHP, Swift, Ruby, Kotlin, Java, Scala, C++, and Python changes alter AST-cached extraction output, so the AST cache schema is bumped (72 to 73) and cached extractions for those languages re-run on the first build after upgrading.
 > **Security**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.9.137](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.137) — v0.9.137 — Blood AST extractor and constructor call edges
-<sub>2026-12-28 · 2d ago</sub>
+<sub>2026-12-28 · 3d ago</sub>
 
 > Upgrades the Blood extractor to a real tree-sitter AST pass behind an optional dependency, and points construction call edges at the constructor in five more languages. Cached extractions for affected files re-run on the first build after upgrading (the AST cache is namespaced by version); no schema bump.
 > **Blood**
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.9.136](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.136) — v0.9.136 — Bitemporal history layer
-<sub>2026-12-27 · 2d ago</sub>
+<sub>2026-12-27 · 3d ago</sub>
 
 > **Bitemporal history layer**
 > graphify can now keep an append-only **bitemporal history** beside `graph.json` so you can query the graph over time. Add `--history` and every rebuild folds into `graphify-out/history.json`, across three independent axes — **valid time**, **transaction time**, and **git commit** — and facts are never deleted (a symbol or edge that disappears has its interval closed; every prior version stays queryable).
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.9.135](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.135)
-<sub>2026-12-27 · 2d ago</sub>
+<sub>2026-12-27 · 3d ago</sub>
 
 > **0.9.135**
 > Adds **Blood** as a new extractable language.
@@ -79,31 +90,20 @@
 > - **raw identifiers** — `std.r#test.Asserts` is `std.test.Asserts`, and the escaped keyword is not read as an item;
 > …
 
-### [v0.9.134](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.134) — 0.9.134
-<sub>2026-12-26 · 3d ago</sub>
-
-> A new-language receiver-resolution wave plus a set of incremental/watch correctness fixes. The Scala, Ruby, Zig, Dart, OCaml, PowerShell and Rust extractor changes alter extraction output, so the AST cache schema bumps (71 to 72) and those inputs re-extract on the first build after upgrading; the bare JS/TS call fix also re-extracts cached Astro files. The remaining incremental/watch fixes need no rebuild.
-> **New-language call resolution**
-> - **scala** a member call binds by the receiver's declared type instead of by name alone, so `repo.save()` no longer records a self-call; an untyped or ambiguous receiver emits no edge (#6338, thanks @aryanbonigala).
-> - **ruby** a member call binds by the receiver's class rather than by name, and `self.class.m()` resolves to a singleton method; an untyped or ambiguous receiver emits no edge (#6319, thanks @aryanbonigala).
-> - **zig** a dotted method call binds to its receiver's type instead of the first same-named method, so `Lexer.init()` and `std.heap.ArenaAllocator.init()` no longer bind to `Parser.init`; an external or unknown receiver fabricates no local edge, and same-named nested types stay distinct (#6315, thanks @Ayushraj06-bit).
-> - **rust** a method call on a chained field receiver (`Builder::new().build().run()`, `self.helper().ping()`) resolves through its return type and fails closed when the type is unresolved (#6311, thanks @Gaurav-meena95).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Merge pull request #6415 from Graphify-Labs/fix/history-batch](https://github.com/Graphify-Labs/graphify/commit/5e47ba759087462481ac1903a94134d394b83c48) | TPAteeq |
-| 2026-12-29 | [docs(changelog): say what older histories and stores need](https://github.com/Graphify-Labs/graphify/commit/e47bca84cace2dc7cb7a5889541eda1aeefbcefa) | TPAteeq |
-| 2026-12-29 | [chore: bump version to 0.9.139 and sync plugin manifests](https://github.com/Graphify-Labs/graphify/commit/62986d70884135f0cfc15c6a4796a57bb9216fc5) | TPAteeq |
-| 2026-12-29 | [docs(changelog): 0.9.139](https://github.com/Graphify-Labs/graphify/commit/68e279ea88560e593dde86acdc7fc6528fcb1512) | TPAteeq |
-| 2026-12-29 | [Merge #6385](https://github.com/Graphify-Labs/graphify/commit/54dafca66707f46077bfc0a1cbfc7d517a5144e0) | TPAteeq |
-| 2026-12-29 | [Merge #6406](https://github.com/Graphify-Labs/graphify/commit/66666ad49592f070044eaf9e9d9f09f499e0b24b) | TPAteeq |
-| 2026-12-29 | [Merge #6405](https://github.com/Graphify-Labs/graphify/commit/a398db74d0e204833febe0b25f2d3c25085d4bca) | TPAteeq |
-| 2026-12-29 | [Merge #6384](https://github.com/Graphify-Labs/graphify/commit/813a5396f279087a40f474215eab6a6d7862a794) | TPAteeq |
-| 2026-12-29 | [chore: sync plugin manifests to 0.9.138](https://github.com/Graphify-Labs/graphify/commit/e235b99993c606bdf8af904784fb4562b80e2d79) | safishamsi |
-| 2026-12-29 | [chore: bump version to 0.9.138](https://github.com/Graphify-Labs/graphify/commit/978cd21b80b090c1139b202c10f3373ff6ba7ffc) | safishamsi |
+| 2026-12-30 | [docs(changelog): add the constructor, Blood, Qt QML, and id-collision…](https://github.com/Graphify-Labs/graphify/commit/ceb04c798b4043608bfa890b1eb2483cd0abc16f) | safishamsi |
+| 2026-12-30 | [fix(ids): register reused ids in lookup index when requested (#6362)](https://github.com/Graphify-Labs/graphify/commit/7225a10023e21675f67c8b6ef2654080fb2b704f) | mohitdixit02 |
+| 2026-12-30 | [fix(extract): keep nested type and same-cased method ids distinct (#6…](https://github.com/Graphify-Labs/graphify/commit/24cf8b5aa88e8a30671e2e6afa2948cc0c25536b) | mohitdixit02 |
+| 2026-12-30 | [fix(extract): use the effective file extension for constructor resolu…](https://github.com/Graphify-Labs/graphify/commit/177cd9f0145ef089edc6369506f29dce16858710) | azizur100389 |
+| 2026-12-30 | [fix(extract): keep distinct call sites when redirecting to constructors](https://github.com/Graphify-Labs/graphify/commit/216ab731fcd5cc7b09ae44856d2b590c0dcdf5be) | azizur100389 |
+| 2026-12-30 | [fix(extract): blank only Qt's own QML_* registration macros](https://github.com/Graphify-Labs/graphify/commit/13d714cb2be0b809b8d2221c669f8949eb72cc0d) | OscarLawrence |
+| 2026-12-30 | [fix(extract): keep C++ classes that use Qt QML_* macros](https://github.com/Graphify-Labs/graphify/commit/d97135cfd052d99f29b49044d8b26d2098d208fd) | OscarLawrence |
+| 2026-12-30 | [fix(blood): preserve each qualified call site during dispatch](https://github.com/Graphify-Labs/graphify/commit/781aca5001069e97e8f8894e0f6eee83895da740) | azizur100389 |
+| 2026-12-30 | [docs(changelog): fold the call-binding, non-ASCII key, and backup fix…](https://github.com/Graphify-Labs/graphify/commit/6c582f14c771e5d8c60e67b6d9691408e008de0f) | safishamsi |
+| 2026-12-30 | [fix(python): decide import rebinding by module scope, fail closed acr…](https://github.com/Graphify-Labs/graphify/commit/a7393f5a19f2011130da686929a82f0ef77946a4) | Aman-kumar-git12 |
 
 [See all commits ↗](https://github.com/Graphify-Labs/graphify/commits)
 

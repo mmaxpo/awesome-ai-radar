@@ -20,8 +20,8 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 516.6k |
-| 🍴 **Forks** | 122.2k |
+| ⭐ **Stars** | 517.9k |
+| 🍴 **Forks** | 122.3k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/morluto/rea/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 5% · Python 2% · HTML 1% |
 | 📜 **License** | MIT |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 483.2 MB |
+| 💾 **Size** | 485.4 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
 ### [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — rea-agents: v7.2.0
-<sub>2026-12-17 · 13d ago</sub>
+<sub>2026-12-17 · 14d ago</sub>
 
 > **[7.2.0](https://github.com/morluto/rea/compare/rea-agents-7.1.0...rea-agents-7.2.0) (2026-12-16)**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — rea-agents: v7.1.0
-<sub>2026-12-09 · 20d ago</sub>
+<sub>2026-12-09 · 21d ago</sub>
 
 > **[7.1.0](https://github.com/morluto/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-09)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [test(ghidra): share the Java probe setup (#26827)](https://github.com/morluto/rea/commit/ffd27c1e144f44cfb05b684465e4eba029cb7baa) | morluto |
-| 2026-12-30 | [fix(lfs): report pointers with blank lines as Git LFS files (#26814)](https://github.com/morluto/rea/commit/d286926b7c4b3252060bb1113b5059428f144be2) | XiaoBinGan |
-| 2026-12-30 | [test(artifact): drop repeated directory identity cases (#26826)](https://github.com/morluto/rea/commit/bfda597b5f958c9fa86c0817ad0d5a8e36358d44) | morluto |
-| 2026-12-30 | [test(evidence): drop repeated reference source cases (#26824)](https://github.com/morluto/rea/commit/edb7a7b0ed151914d2654f4ff790cf80d323bfe5) | morluto |
-| 2026-12-30 | [test(setup): set fixture permissions independently of umask (#26823)](https://github.com/morluto/rea/commit/e9ebc8485fe88343522aaf714feb919ff0484456) | vincentkoc |
-| 2026-12-30 | [fix(setup): keep agent selection available with --skill=false (#26620)](https://github.com/morluto/rea/commit/1d106ba361b06aa42da01de0395be88813f03e5e) | Alok-mad98 |
-| 2026-12-30 | [fix(javascript): show semantic precision keys and defaults across CLI…](https://github.com/morluto/rea/commit/69311b55e367252a80f4c5448a86bce4cc3ed80f) | 2SinceJuly |
-| 2026-12-30 | [fix(ghidra): stop Ghidra when REA is killed (#25808)](https://github.com/morluto/rea/commit/421ad2d048d6d7565f9d2bcd04f8dc91d7f07c54) | mzyazuan12 |
-| 2026-12-30 | [test(javascript): drop a repeated source map path case (#26822)](https://github.com/morluto/rea/commit/4ea38b115b6e8e2670a12057ecc212343f61b460) | morluto |
-| 2026-12-30 | [test(lint): check rule configuration in two linter runs (#26818)](https://github.com/morluto/rea/commit/1843798461fcafb8f20a8241120cbe9c7c813fa6) | morluto |
+| 2026-12-30 | [test(desktop): table state roles (#26943)](https://github.com/morluto/rea/commit/ec47190da03da0f7022cb23c2f8bcf3c95c120a9) | morluto |
+| 2026-12-30 | [test(plist): table binary truncations (#26942)](https://github.com/morluto/rea/commit/b1f02e2babc4e8c8d464b13011c61d02f09578c8) | morluto |
+| 2026-12-30 | [fix(cli): check only emitted Markdown keys for invalid text (#26909)](https://github.com/morluto/rea/commit/184c74ae516e93f7ad0ce5267615e2e3ae3f2d27) | 2SinceJuly |
+| 2026-12-30 | [fix(jadx): cancel Java module probes during retained cleanup (#26920)](https://github.com/morluto/rea/commit/d28697c5908dd35a9913c68091af875e7de800ef) | XiaoBinGan |
+| 2026-12-30 | [fix(cli): name ELF files in the inspect-cpp-classes path help (#26907)](https://github.com/morluto/rea/commit/fe0f588d33c8be3299748dd2db0df30f61d8583d) | Anurag-5ingh |
+| 2026-12-30 | [fix(cli): retain separate NTFS journal and MFT cursors in CSV and TSV…](https://github.com/morluto/rea/commit/03138d5f544a6f4b4f10edf95dc15323631ff56f) | ShuaixinHuang |
+| 2026-12-30 | [fix(uefi): cancel inspections waiting for retained cleanup (#26922)](https://github.com/morluto/rea/commit/e783d2b1aca843fddb1bfb69116039d1a9a11210) | XiaoBinGan |
+| 2026-12-30 | [test(process): track launched groups across fixture startup timeouts …](https://github.com/morluto/rea/commit/c365c06bafe2700e7b78bf1283c27ccf283b93fb) | vincentkoc |
+| 2026-12-30 | [fix(test): give shared CLI workers room to finish (#26936)](https://github.com/morluto/rea/commit/5de65668d45cdba9260f9111ad2d55b3f27b7fc7) | morluto |
+| 2026-12-30 | [fix(jvm): cancel member pages while retained cleanup retries (#26916)](https://github.com/morluto/rea/commit/8f44875546ed50853a20cd419f7de87d84f4af98) | XiaoBinGan |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

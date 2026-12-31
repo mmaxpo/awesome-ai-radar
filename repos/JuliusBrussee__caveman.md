@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 129.6k |
+| ⭐ **Stars** | 129.7k |
 | 🍴 **Forks** | 7.6k |
-| 🐞 **Open issues + PRs** | [232](https://github.com/JuliusBrussee/caveman/issues) |
+| 🐞 **Open issues + PRs** | [241](https://github.com/JuliusBrussee/caveman/issues) |
 | 💻 **Languages** | Go 51% · JavaScript 25% · TypeScript 14% · Python 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `anthropic` `caveman` `claude` `claude-code` `llm` `meme` `prompt-engineering` `skill` `tokens` |
-| 🕒 **Last activity** | 2026-12-29 (today) |
+| 🕒 **Last activity** | 2026-12-29 (yesterday) |
 | 📅 **Created** | 2026-04-04 |
 | 📦 **Latest release** | [v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |

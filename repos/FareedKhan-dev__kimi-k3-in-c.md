@@ -45,7 +45,7 @@
 > …
 
 ### [v1.1.0](https://github.com/FareedKhan-dev/kimi-k3-in-c/releases/tag/v1.1.0)
-<sub>2026-10-02 · 2mo ago</sub>
+<sub>2026-10-02 · 3mo ago</sub>
 
 > Chat, native Windows builds, an 8 GB class mode for the complete model, NEON kernels for ARM, and a round of hardening on everything that parses checkpoint files. Output is unchanged wherever it was already defined: every oracle gate still matches the PyTorch reference exactly.
 > **One compatibility note:** `--save-state` files are now version 2, with a checksum. A version 1 file is refused rather than read; regenerate it with `--gen 0 --incremental --save-state`.

@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.4k |
+| ⭐ **Stars** | 62.6k |
 | 🍴 **Forks** | 8.2k |
-| 🐞 **Open issues + PRs** | [2.4k](https://github.com/multica-ai/multica/issues) |
+| 🐞 **Open issues + PRs** | [2.5k](https://github.com/multica-ai/multica/issues) |
 | 💻 **Languages** | Go 51% · TypeScript 40% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2026-01-13 |
-| 📦 **Latest release** | [v0.19.1](https://github.com/multica-ai/multica/releases/tag/v0.19.1) — 2026-12-30 |
+| 📦 **Latest release** | [v0.19.2](https://github.com/multica-ai/multica/releases/tag/v0.19.2) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 531.6 MB |
+| 💾 **Size** | 529.9 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
+### [v0.19.2](https://github.com/multica-ai/multica/releases/tag/v0.19.2)
+<sub>2026-12-31 · today</sub>
+
+> **Changelog**
+> * 0d6a1045616e0914172a88103cf64d46a6d58217 MUL-11308 fix(daemon): use merged pull requests to decide early checkout cleanup (#12837) (@multica-team[bot], @multica-staging[bot], @Bohan-J, and @ADanMan)
+> * 88c2c27dfcafa429ed3a039a801a4921a18b630f chore(release): add v0.19.2 changelog (MUL-12741) (#14402) (@multica-team[bot] and @Bohan-J)
+> * 0795006def12d7c284c85c23bc4f4c7e7c9956aa docs: cover email code, MCP and embedding limits (MUL-12692) (#14357) (@multica-team[bot] and @forrestchang)
+> * 264c011402a2d007537af498402fdd416c86d8a8 feat(layout): show unread Inbox counts in the workspace switcher (#14233) (@chaneray and @myfjdthink)
+> * ddbb5ba36535cfc8fe1cdbf0adf86dd338c84b4c feat(projects): turn the new Projects on for every workspace (MUL-12655) (#14320) (@multica-team[bot] and @forrestchang)
+> …
+
 ### [v0.19.1](https://github.com/multica-ai/multica/releases/tag/v0.19.1)
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > **Changelog**
 > * 7202ae10eee0c4d3f26ca617681b8fc1ff00340e MUL-12581: persist first-touch signup attribution and close PostHog/DB funnel seam (#14220) (@multica-team[bot] and @forrestchang)
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.19.0](https://github.com/multica-ai/multica/releases/tag/v0.19.0)
-<sub>2026-12-29 · yesterday</sub>
+<sub>2026-12-29 · 2d ago</sub>
 
 > **Changelog**
 > * 2945d5a79a03f050c90f47980139ab7f3aac6dd5 MUL-10419: fix(agent): explain ZCode account sign-in failures (#14122) (@multica-team[bot] and @Bohan-J)
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.18.0](https://github.com/multica-ai/multica/releases/tag/v0.18.0)
-<sub>2026-12-28 · 2d ago</sub>
+<sub>2026-12-28 · 3d ago</sub>
 
 > **Changelog**
 > * 20798ef04615a0f5a76aadc297d5e63cc1939773 Keep unread Updates visible below long Needs me lists (MUL-12256) (#13854) (@multica-team[bot] and @forrestchang)
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.17.4](https://github.com/multica-ai/multica/releases/tag/v0.17.4)
-<sub>2026-12-25 · 5d ago</sub>
+<sub>2026-12-25 · 6d ago</sub>
 
 > **Changelog**
 > * 4c9a2c445fcbc8537a190534371cd55bdb2d22e2 MUL-12193 Mask credential name/value pairs in YAML and JSON (#13773) (@multica-team[bot], @forrestchang, and @ldnvnbl)
@@ -79,31 +90,20 @@
 > * f7e1e881079b47016ccbb0f5a8e936ea72a409ff MUL-12225 Remove the extra gap after Issue board in project chat (#13814) (@multica-team[bot] and @forrestchang)
 > …
 
-### [v0.17.3](https://github.com/multica-ai/multica/releases/tag/v0.17.3)
-<sub>2026-12-24 · 6d ago</sub>
-
-> **Changelog**
-> * e9faee601dfcf0cb8acfa8a8ce7d02ec1ed17217 Confirm Desktop quit and allow skipping idle prompts (MUL-12152) (#13721) (@multica-team[bot] and @forrestchang)
-> * c917fbceec62f7b65716579cf8f9df8d3f0b0f03 Expose theme hooks for property pills and control indicators (MUL-12139) (#13710) (@multica-team[bot] and @forrestchang)
-> * 75449ef0847e3fecc83496b623058f0be7dac63d Use 16 px display icons in the Docs tree and split project view (MUL-12109) (#13689) (@multica-team[bot] and @forrestchang)
-> * e726d3091b12056dc40a48c2db5b8a35406da4af chore(changelog): release 0.17.3 (MUL-12132) (#13708) (@multica-team[bot] and @Bohan-J)
-> * 7e67516a73d9a47bd8a68f598c216c49b860f177 docs(cli): correct wakeup finish, chat search and squad import wording (MUL-12081) (#13677) (@multica-team[bot] and @Bohan-J)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [feat(runs): confirm an agent's instruction changes from the Inbox (MU…](https://github.com/multica-ai/multica/commit/b0b6039e0738b6cc182273c4e8082a1c2f81d5a7) | multica-team[bot] |
-| 2026-12-30 | [fix(runtimes): clearer two-step verification for runs, announced in t…](https://github.com/multica-ai/multica/commit/98f82d25ebcbb6de25272703246563fd1640ba07) | multica-team[bot] |
-| 2026-12-30 | [chore(release): add v0.19.1 changelog (MUL-12648) (#14299)](https://github.com/multica-ai/multica/commit/54933bffa71faefa01d14655274a40a8cbb6ca2d) | multica-team[bot] |
-| 2026-12-30 | [fix(auth): clean up verification code rows on a schedule, not on each…](https://github.com/multica-ai/multica/commit/76d2270fff8aec6dad25a16de01200a8ca97b278) | multica-team[bot] |
-| 2026-12-30 | [fix(views): keep a failed image in place in the preview (MUL-12534) (…](https://github.com/multica-ai/multica/commit/187d0ac3c04aa757f9d57f9690f847d1dc49b341) | multica-team[bot] |
-| 2026-12-30 | [feat(integrations): confirm before linking a chat account, and let us…](https://github.com/multica-ai/multica/commit/ca60971893014b5a04d495e6cbbe22f2efa4b4c9) | multica-team[bot] |
-| 2026-12-30 | [fix(agent): close gaps in mid-run session ID reporting (MUL-12380) (#…](https://github.com/multica-ai/multica/commit/3009ae3b98dad7ff03bd28091f0e7b80029b1476) | multica-team[bot] |
-| 2026-12-30 | [feat(agents): add an opt-in minimal runtime brief for issue runs (MUL…](https://github.com/multica-ai/multica/commit/0abee38c2601fa1003cfadc338cd502780fbfa75) | multica-team[bot] |
-| 2026-12-30 | [fix(auth): issue verification codes in one step and add a daily limit…](https://github.com/multica-ai/multica/commit/bc80d22ec83d949966ec396a175e7edabe8871b7) | multica-team[bot] |
-| 2026-12-30 | [chore(server): drop the finished pending list from txconncheck (MUL-1…](https://github.com/multica-ai/multica/commit/1b98bd1685b32e240451461e9ff953f1fd57f1d9) | multica-team[bot] |
+| 2026-12-31 | [chore(release): add v0.19.2 changelog (MUL-12741) (#14402)](https://github.com/multica-ai/multica/commit/88c2c27dfcafa429ed3a039a801a4921a18b630f) | multica-team[bot] |
+| 2026-12-31 | [perf(server): look up only a usage rollup batch's own agents (MUL-127…](https://github.com/multica-ai/multica/commit/bd01727c7a89f74c8538e55bc4d7d5cf78331c40) | multica-team[bot] |
+| 2026-12-31 | [fix(channels): contain a panic to the chat message that caused it (MU…](https://github.com/multica-ai/multica/commit/62790e99e9dc41d732cb3d0e3644985e0777800c) | multica-team[bot] |
+| 2026-12-31 | [fix(telegram): preserve Unicode text around bot mentions (#14374)](https://github.com/multica-ai/multica/commit/29b357d064a8cfcf628a81d1e8f46b1c0de38dc0) | daydream-like |
+| 2026-12-31 | [fix(chat): focus the composer when pressing the blank area around a d…](https://github.com/multica-ai/multica/commit/d4a725c69f11a229939ac4a0016cbc705dbf0cca) | Haorran |
+| 2026-12-31 | [fix(ui): upgrade input-otp so code inputs clean up their timers (MUL-…](https://github.com/multica-ai/multica/commit/c9f114ce1b82b87cd49e019861721d117f12c539) | multica-team[bot] |
+| 2026-12-31 | [fix(cli): stop using the GitHub API to check for updates (MUL-12674) …](https://github.com/multica-ai/multica/commit/e9b65bc61f3bd413f1ce405d0835cca8de73eeb6) | multica-team[bot] |
+| 2026-12-31 | [MUL-11308 fix(daemon): use merged pull requests to decide early check…](https://github.com/multica-ai/multica/commit/0d6a1045616e0914172a88103cf64d46a6d58217) | multica-team[bot] |
+| 2026-12-31 | [fix(issues): stop batch toolbar labels overlapping in narrow lists (M…](https://github.com/multica-ai/multica/commit/bfe3cee51dd3a191e3e2c898dd462582c4eb05a0) | multica-team[bot] |
+| 2026-12-31 | [fix(mobile): keep iOS Inbox detail title and body from overlapping (#…](https://github.com/multica-ai/multica/commit/231dd533d1a48e77e1208a12d1e09e945044ca59) | hengyang-bai |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 
