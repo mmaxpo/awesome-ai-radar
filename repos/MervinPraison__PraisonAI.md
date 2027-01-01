@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 10.7k |
 | 🍴 **Forks** | 1.8k |
-| 🐞 **Open issues + PRs** | [106](https://github.com/MervinPraison/PraisonAI/issues) |
-| 💻 **Languages** | Python 75% · TypeScript 17% · Rust 6% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [95](https://github.com/MervinPraison/PraisonAI/issues) |
+| 💻 **Languages** | Python 76% · TypeScript 16% · Rust 6% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `aiagents` `framework` `ai-agent-framework` `ai-agents` `multi-agent` `multi-agent-system` `multi-agents` `ai-agent-sdk` `ai-agents-sdk` `openclaw` `air-gapped` `llm` `on-premise` `private-ai` `python` `regulated-industries` `self-hosted` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2024-03-19 |
-| 📦 **Latest release** | [v4.13.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.13.0) — 2026-12-30 |
+| 📦 **Latest release** | [v4.14.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.14.0) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 179.0 MB |
+| 💾 **Size** | 184.2 MB |
 | 🌐 **Website** | https://praison.ai |
 
 ## 📦 Recent releases
 
+### [v4.14.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.14.0) — PraisonAI v4.14.0
+<sub>2026-12-31 · today</sub>
+
+> Upgrade with `pip install -U praisonai`. Packages: praisonai 4.14.0, praisonaiagents 1.14.0, and 0.3.17 of the seven smaller packages.
+> **Highlights**
+> - Fast Python mode is now the default: the first streamed word comes sooner and uses less memory.
+> - A2A and AG-UI: each conversation has its own history, AG-UI passes context and state, and A2A can follow a running task.
+> - `max_budget` now counts every paid model reply.
+> - Email bot: can check the sender with your mail server.
+> …
+
 ### [v4.13.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.13.0) — PraisonAI v4.13.0
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > Upgrade with `pip install -U praisonai`. Packages: praisonai 4.13.0, praisonaiagents 1.13.0, and 0.3.16 of the seven smaller packages.
 > **Highlights**
@@ -47,17 +58,17 @@
 > …
 
 ### [v4.12.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.12.0) — PraisonAI v4.12.0
-<sub>2026-12-25 · 5d ago</sub>
+<sub>2026-12-25 · 6d ago</sub>
 
 > Release v4.12.0
 
 ### [v4.11.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.11.0) — PraisonAI v4.11.0
-<sub>2026-12-25 · 5d ago</sub>
+<sub>2026-12-25 · 7d ago</sub>
 
 > Release v4.11.0
 
 ### [v4.10.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.10.0) — PraisonAI v4.10.0
-<sub>2026-12-25 · 6d ago</sub>
+<sub>2026-12-25 · 7d ago</sub>
 
 > Release v4.10.0
 > Upgrade with `pip install -U praisonai`. Packages: praisonai 4.10.0, praisonaiagents 1.10.0, and 0.3.13 of the seven smaller packages.
@@ -67,25 +78,20 @@
 > - One time limit covers the whole turn.
 > …
 
-### [v4.9.12](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.12) — PraisonAI v4.9.12
-<sub>2026-12-21 · 9d ago</sub>
-
-> Release v4.9.12
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [fix(steward): require collaborator author association by default for …](https://github.com/MervinPraison/PraisonAI/commit/b92f3d1b6e7c617c77c13781bdd846eb128c66bb) | MervinPraison |
-| 2026-12-31 | [fix(managed): enforce strict boolean confirmation, error denial, and …](https://github.com/MervinPraison/PraisonAI/commit/56870c9cdb86dd95341685263f7964d98673ecdd) | MervinPraison |
-| 2026-12-31 | [fix(browser): honor explicit BROWSER_CORS_ORIGINS and enforce configu…](https://github.com/MervinPraison/PraisonAI/commit/dc69cb0b5a4d6387095ada5c97156ca99baef607) | MervinPraison |
-| 2026-12-31 | [fix(agent): prefer active conversation context over auto-generated hi…](https://github.com/MervinPraison/PraisonAI/commit/0aecb8d1388f89c37089b4af8c9e71f7795ed4b2) | MervinPraison |
-| 2026-12-31 | [fix(workflows): filter workflow YAML MCP servers through mcp trust ru…](https://github.com/MervinPraison/PraisonAI/commit/9c0b2134a993ab1e1dd51bd2a4d2231ec265f4a5) | MervinPraison |
-| 2026-12-31 | [fix(agent,memory): offload memory prompt building in achat() and reus…](https://github.com/MervinPraison/PraisonAI/commit/3bef9a80e9570c64040b77db4eb63744cfbaf640) | FFXFF1 |
-| 2026-12-31 | [fix(scheduler): parse "each day at 9am" like "every day at 9am" (#8894)](https://github.com/MervinPraison/PraisonAI/commit/aef9e0bfe6a3c72873bad0922919aebc8a743b6c) | kstanghere |
-| 2026-12-31 | [fix(knowledge): allow vector_store.config without a provider (#8897)](https://github.com/MervinPraison/PraisonAI/commit/f459726b3e3542b273b1595bb3130e0b881cb6e2) | pgqihere |
-| 2026-12-31 | [fix(mcp): treat X / None like Optional[X] in MCP tool schemas (#8899)](https://github.com/MervinPraison/PraisonAI/commit/f71a35b4b722741c14dd2010c95efb7e699a1e9e) | pgqihere |
-| 2026-12-31 | [fix(llm): send assistant text to the Responses API as output_text (#8…](https://github.com/MervinPraison/PraisonAI/commit/2170814ce4b45239614b655eb745015f6006d217) | kstanghere |
+| 2027-01-01 | [docs: auto-update feature parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/830c69fd6cedc3ca02716b5808d0a349bda090a2) | MervinPraison |
+| 2027-01-01 | [fix(llm): stream OpenAI Responses API events and hide LiteLLM text to…](https://github.com/MervinPraison/PraisonAI/commit/146322b74a4cd111953c76a94c2679f7d1fb1d5f) | MervinPraison |
+| 2027-01-01 | [fix(agents,llm,sandbox): Tier 1 LLM provider registry (TRI-99), auton…](https://github.com/MervinPraison/PraisonAI/commit/176ada0693caca9702689680399b8da58d92af5c) | MervinPraison |
+| 2027-01-01 | [docs: auto-update api.md [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/9f73b043bdd45ed293f5838bf7a809566b7b8f8b) | MervinPraison |
+| 2027-01-01 | [fix(ts): AgentOS subclass private fields, ComputerUse options, planni…](https://github.com/MervinPraison/PraisonAI/commit/bff317ca0bbed4d749554e40a337b27e33aefb21) | MervinPraison |
+| 2027-01-01 | [refactor(release): use shared _release_lib.py CLI in pypi-release.yml…](https://github.com/MervinPraison/PraisonAI/commit/2ff486456524af59f1089b53c0d1f84301ddc3ac) | MervinPraison |
+| 2027-01-01 | [fix(wrapper): resolve #9100 defaults/inheritance/scheduler DRY, recip…](https://github.com/MervinPraison/PraisonAI/commit/658be760046513ebd73da622536d78d451900c27) | MervinPraison |
+| 2027-01-01 | [fix(code): respect --no-save for session usage and persist CLI backen…](https://github.com/MervinPraison/PraisonAI/commit/4889ced7280cb33afb0e1a3658999c08a48cb9b9) | MervinPraison |
+| 2027-01-01 | [refactor(ts): deduplicate CLI errors, MCP wrappers, embeddings, and u…](https://github.com/MervinPraison/PraisonAI/commit/644c8d3238da4aafc5a938a2a6848a293472e363) | MervinPraison |
+| 2027-01-01 | [fix(bot): avoid replaying split replies on partial failure and harden…](https://github.com/MervinPraison/PraisonAI/commit/e3c7e99be0c72dc41080172b4822f49d11601fec) | MervinPraison |
 
 [See all commits ↗](https://github.com/MervinPraison/PraisonAI/commits)
 

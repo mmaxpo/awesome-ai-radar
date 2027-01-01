@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 13.9k |
 | 🍴 **Forks** | 1.5k |
-| 🐞 **Open issues + PRs** | [42](https://github.com/assistant-ui/assistant-ui/issues) |
+| 🐞 **Open issues + PRs** | [50](https://github.com/assistant-ui/assistant-ui/issues) |
 | 💻 **Languages** | TypeScript 85% · MDX 10% · JavaScript 3% · Python 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `conversational-ai` `radix-ui` `shadcn` `ui-components` `copilot` `chatbot` `vercel-ai-sdk` `ai-chatbot` `react-chatbot` `base-ui` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2023-11-22 |
 | 📦 **Latest release** | [@assistant-ui/trajectory@0.1.7](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/trajectory%400.1.7) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 293.4 MB |
+| 💾 **Size** | 295.2 MB |
 | 🌐 **Website** | https://www.assistant-ui.com |
 
 ## 📦 Recent releases
 
 ### [@assistant-ui/trajectory@0.1.7](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/trajectory%400.1.7)
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > **Patch Changes**
 > - [#12037](https://github.com/assistant-ui/assistant-ui/pull/12037) [`994c5ad`](https://github.com/assistant-ui/assistant-ui/commit/994c5ad768b4f163dd318b829402c29ec90b3cd0) - feat(trajectory): what another Codex agent wrote to this one is a message of its own, from that agent, in readMessages and in a converted document ([@Yonom](https://github.com/Yonom))
@@ -46,7 +46,7 @@
 > - [#12036](https://github.com/assistant-ui/assistant-ui/pull/12036) [`155fcba`](https://github.com/assistant-ui/assistant-ui/commit/155fcba67e3f3898ccdb22c61f7e24ae7bd6c8c0) - feat(trajectory): codexStart finds where a Codex sub-agent's own lines begin, and logFormats.codex takes it as `start`, so the copy of the parent's history is no longer shown as the sub-agent's conversation ([@Yonom](https://github.com/Yonom))
 
 ### [@assistant-ui/trajectory@0.1.6](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/trajectory%400.1.6)
-<sub>2026-12-29 · yesterday</sub>
+<sub>2026-12-29 · 2d ago</sub>
 
 > **Patch Changes**
 > - [#12011](https://github.com/assistant-ui/assistant-ui/pull/12011) [`3a6b70f`](https://github.com/assistant-ui/assistant-ui/commit/3a6b70faf0eb52a140904885eb1b097ffe5e1329) - feat(trajectory): the events harness-launcher gives Codex are messages of their own, signed words the person's; what Codex tells only the model is left out of readMessages ([@Yonom](https://github.com/Yonom))
@@ -57,13 +57,13 @@
 > …
 
 ### [cmdfold@0.2.4](https://github.com/assistant-ui/assistant-ui/releases/tag/cmdfold%400.2.4)
-<sub>2026-12-29 · yesterday</sub>
+<sub>2026-12-29 · 2d ago</sub>
 
 > **Patch Changes**
 > - [#12006](https://github.com/assistant-ui/assistant-ui/pull/12006) [`59d119e`](https://github.com/assistant-ui/assistant-ui/commit/59d119e3186e9052d718a58e24e5d2084c3ba8bd) - fix(cmdfold): fold long lines of semicolons, deep groups and deep substitutions without stalling or overflowing the stack ([@Yonom](https://github.com/Yonom))
 
 ### [@assistant-ui/vue@0.0.10](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/vue%400.0.10)
-<sub>2026-12-29 · yesterday</sub>
+<sub>2026-12-29 · 2d ago</sub>
 
 > **Patch Changes**
 > - [#11909](https://github.com/assistant-ui/assistant-ui/pull/11909) [`fd89b2a`](https://github.com/assistant-ui/assistant-ui/commit/fd89b2a44c0bb2633600332b758f8582576bafb3) - fix: preserve indentation in default text renderers with `white-space: pre-wrap` ([@nawazish2](https://github.com/nawazish2))
@@ -74,7 +74,7 @@
 > …
 
 ### [@assistant-ui/variants@0.0.8](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/variants%400.0.8)
-<sub>2026-12-29 · yesterday</sub>
+<sub>2026-12-29 · 2d ago</sub>
 
 > **Patch Changes**
 > - [#11741](https://github.com/assistant-ui/assistant-ui/pull/11741) [`097a462`](https://github.com/assistant-ui/assistant-ui/commit/097a4626b6fd74545f9eeb6d9e87e24a9441d2db) - keep MDX notes on live variants after links and preserve inline JSX when inserting notes ([@jimmyallinai](https://github.com/jimmyallinai))
@@ -88,6 +88,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [chore: update versions (#12048)](https://github.com/assistant-ui/assistant-ui/commit/f410aee1181d0e9a027c6d7d5104f6a309a216f6) | assistant-ui-bot[bot] |
+| 2027-01-01 | [feat(chat-tree): conversations stream as renderable trees (#11491)](https://github.com/assistant-ui/assistant-ui/commit/5b5b1f9ed16aec56c481ca31af4eeccc4098f2dc) | Yonom |
+| 2027-01-01 | [fix(docs): embedded examples follow the docs theme (#12085)](https://github.com/assistant-ui/assistant-ui/commit/87a04fb4d1715725061b8e7bb7133e634e21afaa) | Yonom |
 | 2026-12-31 | [fix(ui): keep long filenames inside attachment tooltips (#11933)](https://github.com/assistant-ui/assistant-ui/commit/0fa7d04d045cb77f9b7dfb79e53a35a4757d7e06) | PohTeyToe |
 | 2026-12-31 | [fix(store): switching conversations during a scroll opens the latest …](https://github.com/assistant-ui/assistant-ui/commit/90f63c332415323821f1a746d1aa46a174158ad6) | PohTeyToe |
 | 2026-12-31 | [fix(generative-ui): omit invalid Slack and empty Teams images (#11981)](https://github.com/assistant-ui/assistant-ui/commit/e8af39c347e5ba8ae0d02e2dc22cebc54af7d2d7) | greglum |
@@ -95,9 +98,6 @@
 | 2026-12-31 | [fix(react-a2a): task filters and history limits reach A2A servers (#1…](https://github.com/assistant-ui/assistant-ui/commit/648739621be89cc577829e10b9611122743ae2b6) | kim-fung |
 | 2026-12-31 | [fix(vue): keep the textarea aligned with corrected drafts (#12050)](https://github.com/assistant-ui/assistant-ui/commit/ae1c8b823182bb4dfe7d603bc7cfdd66fb3a32dd) | dante01yoon |
 | 2026-12-31 | [fix(react-ag-ui): send non-http image URLs as url sources (#12061)](https://github.com/assistant-ui/assistant-ui/commit/7a27924db7ed259afdd1980e1de103b4f98aceeb) | greglum |
-| 2026-12-31 | [fix(trajectory): shows accurate shell commands and structured MCP out…](https://github.com/assistant-ui/assistant-ui/commit/e5a793fc34fac1dbc9fe55cd9d41358e11e78a27) | PohTeyToe |
-| 2026-12-30 | [chore(docs): board update checks use alto-os.com (#12059)](https://github.com/assistant-ui/assistant-ui/commit/e8099c301a7bf8ebcde6397d74cb76db6df3fa44) | Yonom |
-| 2026-12-30 | [fix(ui): keeps code punctuation at line ends on RTL pages (#11983)](https://github.com/assistant-ui/assistant-ui/commit/c6c05dc5812fbda4c0acb6af3a122e4fc6f50ac8) | PohTeyToe |
 
 [See all commits ↗](https://github.com/assistant-ui/assistant-ui/commits)
 

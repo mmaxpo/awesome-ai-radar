@@ -21,21 +21,21 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 9.9k |
-| 🍴 **Forks** | 804 |
-| 🐞 **Open issues + PRs** | [2.5k](https://github.com/ranxianglei/billion-context/issues) |
+| 🍴 **Forks** | 803 |
+| 🐞 **Open issues + PRs** | [2.6k](https://github.com/ranxianglei/billion-context/issues) |
 | 💻 **Languages** | TypeScript 95% · JavaScript 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-08-06 |
 | 📦 **Latest release** | [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219) — 2026-12-06 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 122.8 MB |
+| 💾 **Size** | 126.0 MB |
 
 ## 📦 Recent releases
 
 ### [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219)
-<sub>2026-12-06 · 25d ago</sub>
+<sub>2026-12-06 · 26d ago</sub>
 
 > **What's Changed**
 > * [PR] kernel: Remove crush tool result rewriter (owner directive) — mark config keys as INERT, synchronously remove invariant- | kernel: 移除 crush 工具结果重写器（owner 指令）— 配置键 INERT 化，invariant-judge 豁免同步删除 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7966
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [Merge pull request #9792 from ranxianglei/feat/protection-rules-removal](https://github.com/ranxianglei/billion-context/commit/a1e66d5a70837707ed249b87f031a2f480a5e7ab) | ranxianglei |
-| 2026-12-31 | [fix(kernel): remove reference to an unrelated issue from protection-r…](https://github.com/ranxianglei/billion-context/commit/b5f9ee69847efb072ee168c9a9768e0ea0b35c90) | ranxianglei |
-| 2026-12-31 | [chore(kernel): bump to 0.0.254 (recent-message protection removal)](https://github.com/ranxianglei/billion-context/commit/6759a9e3393ad2f642f353af314d2ed07a3d0a7a) | ranxianglei |
-| 2026-12-31 | [feat(compress): drop recent-message protection in computeProtectedRefs](https://github.com/ranxianglei/billion-context/commit/cbd9a701d3e796f48d01bfb5ed600dacf006dd68) | ranxianglei |
-| 2026-12-31 | [Merge pull request #9775 from ranxianglei/fix/web-tree-coveredranges-…](https://github.com/ranxianglei/billion-context/commit/65bbeac2a0c8e0bc321fef36d3b1a3316ca024cd) | ranxianglei |
-| 2026-12-31 | [test(web): pin the tick-authoritative coverage merge (#9774)](https://github.com/ranxianglei/billion-context/commit/d820ba1b468981262529248ad14062152b6376e5) | ranxianglei |
-| 2026-12-31 | [fix(web): review round-2 — mirror server validation, ordered labels, …](https://github.com/ranxianglei/billion-context/commit/e56ab6c2c136bb78a575e252a9a59985cdd75e46) | ranxianglei |
-| 2026-12-31 | [fix(web): review round-1 — pin the runtime-winning refRangeOf, intege…](https://github.com/ranxianglei/billion-context/commit/3cbd86b28306c5dce566d687eceeaa2df19dfd33) | ranxianglei |
-| 2026-12-31 | [fix(web): block tree labels draw coveredRanges, not the overlapping r…](https://github.com/ranxianglei/billion-context/commit/c853f705b735f2efaaae74d5bbf982bd5fecb958) | ranxianglei |
-| 2026-12-31 | [Merge pull request #9772 from ranxianglei/fix/v1-plugin-deadlock](https://github.com/ranxianglei/billion-context/commit/85d9ef01974708f60a01b0a1f3b3091cfb8684f2) | ranxianglei |
+| 2027-01-01 | [Merge pull request #9937 from ranxianglei/fix/probe-lookalike-uniquen…](https://github.com/ranxianglei/billion-context/commit/8d1703b51e06a652ad5bbe881bd85872021e918c) | ranxianglei |
+| 2027-01-01 | [fix(egress): exclude tool look-alikes from the anchor uniqueness coun…](https://github.com/ranxianglei/billion-context/commit/0817456a1678c537357e4dc201b509e135c8dea6) | ranxianglei |
+| 2027-01-01 | [Merge pull request #9931 from ranxianglei/feat/log-error-filter](https://github.com/ranxianglei/billion-context/commit/6c30371a9ac61eed3d5b08b3b16aa591c6d9ff7b) | ranxianglei |
+| 2027-01-01 | [Merge pull request #9933 from ranxianglei/fix/probe-skip-tool-msg-anc…](https://github.com/ranxianglei/billion-context/commit/1b2d3d3b9da766586012b15b6030564c2450c8eb) | ranxianglei |
+| 2027-01-01 | [fix(egress): skip duplicated docstring look-alike anchors on tool-res…](https://github.com/ranxianglei/billion-context/commit/116fa5ba5c97f4c256b37d3952ba036449e34dd2) | ranxianglei |
+| 2027-01-01 | [fix(logs): review round-1 — theme-var reds + order-independent combin…](https://github.com/ranxianglei/billion-context/commit/837ae99ad4cd55afd78b7bdaa426454e5ce30a12) | ranxianglei |
+| 2027-01-01 | [feat(logs): errors-only filter + red marking of [error] rows — level=…](https://github.com/ranxianglei/billion-context/commit/efb619865d94e8b1a588bb8f9d4d03e8d8fa1aed) | ranxianglei |
+| 2027-01-01 | [Merge pull request #9914 from ranxianglei/test/9732-migrate-issue1086](https://github.com/ranxianglei/billion-context/commit/c7860a067b39b9c6d781caf46d579a5affb58ec3) | ranxianglei |
+| 2027-01-01 | [Merge pull request #9909 from ranxianglei/test/9732-scope-preflight-4…](https://github.com/ranxianglei/billion-context/commit/cfe7dc4ce76dbef017f49c91c1bc321955cd2ad3) | ranxianglei |
+| 2027-01-01 | [Merge pull request #9908 from ranxianglei/test/9732-migrate-batch3](https://github.com/ranxianglei/billion-context/commit/1aa1d294f1a2df538bf4a704b68f5c573a6b14d3) | ranxianglei |
 
 [See all commits ↗](https://github.com/ranxianglei/billion-context/commits)
 

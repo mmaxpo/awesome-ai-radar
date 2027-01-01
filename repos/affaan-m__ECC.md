@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 332.5k |
+| ⭐ **Stars** | 332.9k |
 | 🍴 **Forks** | 48.4k |
-| 🐞 **Open issues + PRs** | [326](https://github.com/affaan-m/ECC/issues) |
-| 💻 **Languages** | JavaScript 76% · Python 11% · Rust 10% · Shell 2% |
+| 🐞 **Open issues + PRs** | [340](https://github.com/affaan-m/ECC/issues) |
+| 💻 **Languages** | JavaScript 76% · Python 11% · Rust 10% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm` `mcp` `productivity` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v2.2.3](https://github.com/affaan-m/ECC/releases/tag/v2.2.3) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 69.4 MB |
+| 💾 **Size** | 69.8 MB |
 | 🌐 **Website** | https://ecc.tools |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [fix(opencode): read coverage-final.json in the check-coverage tool (#…](https://github.com/affaan-m/ECC/commit/e9d7b7fea1f123b175ae11730b3ddb9af27930d9) | MohitDesabathina |
-| 2026-12-31 | [docs(opencode): link to official installation instructions (#4533)](https://github.com/affaan-m/ECC/commit/7e3676fc8a22ccf69e78c358bf08357f931130bb) | terminalchai |
-| 2026-12-30 | [Merge pull request #4642 from affaan-m/maintainer/merge-pass-reliability](https://github.com/affaan-m/ECC/commit/e6e43109fa6c1226ccdfa479bb968d3fa311b21e) | haelyra |
-| 2026-12-30 | [Merge remote-tracking branch 'origin/main' into maintainer/merge-pass…](https://github.com/affaan-m/ECC/commit/a90245991597cb7e178a862dbf0d380277440d96) | haelyra |
-| 2026-12-30 | [Merge pull request #4641 from affaan-m/maintainer/hook-canvas-input-f…](https://github.com/affaan-m/ECC/commit/cee93380560afc2de2105d5e9f25ff724a6bad3c) | haelyra |
-| 2026-12-30 | [test(utils): assert shell-specific quote behavior](https://github.com/affaan-m/ECC/commit/7b2118b8a23dc36bdf8a448795f17a48e90e0291) | haelyra |
-| 2026-12-30 | [fix(hooks): preserve nested heredoc scan context](https://github.com/affaan-m/ECC/commit/8b6ea82ad50430ee996343501bd9f5e33c0324e8) | haelyra |
-| 2026-12-30 | [fix(memory-vault): skip unrelated prefixes before budget use](https://github.com/affaan-m/ECC/commit/68322c07ca380df86dcb6c43df269f8f1be9cf05) | haelyra |
-| 2026-12-30 | [fix(memory-vault): recognize JSON whitespace and Markdown JWTs](https://github.com/affaan-m/ECC/commit/126ae9ad113850fcfe31ec1da2f63b5879783d29) | haelyra |
-| 2026-12-30 | [fix(hooks): share heredoc body range scanning](https://github.com/affaan-m/ECC/commit/8f52ebdc640877f1dfa8811e66af2d9d68f5f987) | haelyra |
+| 2027-01-01 | [Merge pull request #4626 from affaan-m/maintainer/context-discovery-l…](https://github.com/affaan-m/ECC/commit/72d0fe2643fa32c3f985304b926201df52b23c6e) | haelyra |
+| 2027-01-01 | [test(context): clean up synced fixture formatting](https://github.com/affaan-m/ECC/commit/786797c778072476663d803f69ba0aabb2e335bd) | haelyra |
+| 2027-01-01 | [Merge main into maintainer/context-discovery-listing](https://github.com/affaan-m/ECC/commit/13cd7e6b3f47c8bffa020e06b1b630f11d111a52) | haelyra |
+| 2027-01-01 | [test(context): anchor Latin-1 fixture insertion](https://github.com/affaan-m/ECC/commit/8992e13d87ea227c698524de6538f830f2a7d4dd) | haelyra |
+| 2027-01-01 | [Merge pull request #4675 from affaan-m/stewardship/audio-state-work-i…](https://github.com/affaan-m/ECC/commit/229a81add4eb409e1f2ad102782ebcb6a29530ae) | haelyra |
+| 2027-01-01 | [fix(hooks): return PostToolUse warnings as additionalContext (#4645)](https://github.com/affaan-m/ECC/commit/5f4c295bc1d4b8fc0196e2f5ae18a8a8392649e0) | akshit9162 |
+| 2027-01-01 | [fix(claw): keep reply text after a horizontal rule (#4535)](https://github.com/affaan-m/ECC/commit/3b1d096f631c2f14f219ee6c8b3d23f5dfd31d48) | mmoore950 |
+| 2027-01-01 | [chore: preserve trigger manifest formatting](https://github.com/affaan-m/ECC/commit/e6f428a3fdf54619180dd7938fc5a5011ed86ac7) | haelyra |
+| 2027-01-01 | [fix: keep bypass out of audio recall comparisons](https://github.com/affaan-m/ECC/commit/3a3f79ef1a0380ebccb2af410ae9519fd482d1c7) | haelyra |
+| 2027-01-01 | [fix: report unverified work item closures](https://github.com/affaan-m/ECC/commit/afc749a25f0672280973d292413f79d9bb012ea0) | haelyra |
 
 [See all commits ↗](https://github.com/affaan-m/ECC/commits)
 

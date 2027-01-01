@@ -26,7 +26,7 @@
 | 💻 **Languages** | PHP 66% · Python 17% · JavaScript 7% · CSS 6% · Shell 4% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `arp-scan` `security` `self-hosted` `pi-hole` `pialert` `network-security` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-30 (yesterday) |
 | 📅 **Created** | 2022-05-20 |
 | 📦 **Latest release** | [v2026-10-16](https://github.com/leiweibau/Pi.Alert/releases/tag/v2026-10-16) — 2026-10-16 |
 | 🌿 **Default branch** | `main` |
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026-09-01](https://github.com/leiweibau/Pi.Alert/releases/tag/v2026-09-01) — Pi.Alert v2026-09-01
-<sub>2026-09-03 · 3mo ago</sub>
+<sub>2026-09-03 · 4mo ago</sub>
 
 > New:
 > * If both "REPORT_TO_MQTT = True" and "PUBLISH_MQTT_SUBNET_STATUS = True" are set, Pi. Alert identifies the IPv4 subnets directly available on the local network interfaces, assigns the hosts managed in "Devices" and "ICMP_Mon" to exactly one of these subnets based on their IP addresses, and publishes nine counters per subnet. (https://github.com/leiweibau/Pi.Alert/issues/621)

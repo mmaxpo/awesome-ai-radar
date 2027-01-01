@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 31.7k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [6](https://github.com/openai/openai-agents-python/issues) |
+| 🐞 **Open issues + PRs** | [9](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2025-03-11 |
 | 📦 **Latest release** | [v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 220.2 MB |
+| 💾 **Size** | 220.9 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
 ### [v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0)
-<sub>2026-12-24 · 7d ago</sub>
+<sub>2026-12-24 · 8d ago</sub>
 
 > **[0.30.0](https://github.com/openai/openai-agents-python/compare/v0.29.0...v0.30.0) (2026-12-24)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.29.0](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)
-<sub>2026-12-21 · 9d ago</sub>
+<sub>2026-12-21 · 10d ago</sub>
 
 > **[0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)
-<sub>2026-12-18 · 12d ago</sub>
+<sub>2026-12-18 · 13d ago</sub>
 
 > **[0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18)**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) — OpenAI Agents SDK v1.0.0-alpha.7 _(pre-release)_
-<sub>2026-12-14 · 16d ago</sub>
+<sub>2026-12-14 · 17d ago</sub>
 
 > **OpenAI Agents SDK for Python v1.0.0-alpha.7**
 > Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arrive. The experimental Temporal adapter adds specialists, concurrent children and searchable tool catalogs.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)
-<sub>2026-12-09 · 21d ago</sub>
+<sub>2026-12-09 · 22d ago</sub>
 
 > **[0.27.0](https://github.com/openai/openai-agents-python/compare/v0.26.2...v0.27.0) (2026-12-09)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [fix(deps): bump googleapis/release-please-action from 5.0.0 to 5.0.4 …](https://github.com/openai/openai-agents-python/commit/1f447a8bb80038fcd9e7db494eb5b86b84a4d34b) | dependabot[bot] |
+| 2027-01-01 | [fix(deps): bump the codeql group with 2 updates (#7169)](https://github.com/openai/openai-agents-python/commit/b1a448196450e030f3c6563ae7c8fba517c1971b) | dependabot[bot] |
+| 2027-01-01 | [fix(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2 (#7172)](https://github.com/openai/openai-agents-python/commit/ecf0439a7e1eac135f79602dc237b77cbb64c51b) | dependabot[bot] |
+| 2027-01-01 | [fix(deps): bump actions/create-github-app-token from 3.4.0 to 3.5.0 (…](https://github.com/openai/openai-agents-python/commit/4ab262d37c332d46cf1cda7a632eeb2a580fdbcd) | dependabot[bot] |
+| 2027-01-01 | [docs: preserve reference link spacing and explain Markdown translatio…](https://github.com/openai/openai-agents-python/commit/15df15ea3d3958eee09cf4a2ab16494335f2cde5) | seratch |
+| 2027-01-01 | [fix: preserve RunState approval ownership with default model settings…](https://github.com/openai/openai-agents-python/commit/e1cacc183baa0b1204099218d8115c78f8b6ac97) | seratch |
+| 2027-01-01 | [fix: preserve literal trailing carriage returns in V4A patches (#7164)](https://github.com/openai/openai-agents-python/commit/d82f5cd98e57201d9fe740558a336faaf12b7a0e) | seratch |
+| 2026-12-31 | [fix: prevent sandbox handoffs from overwriting workspace snapshots (#…](https://github.com/openai/openai-agents-python/commit/cbd64444f9a92c7b757eb0dd238295ffb19d6044) | seratch |
 | 2026-12-31 | [fix: preserve SQLAlchemy session history when custom decoding fails (…](https://github.com/openai/openai-agents-python/commit/01052a9cb24562db8c5511ffa83262ccf1a963f1) | seratch |
 | 2026-12-31 | [fix: check the click target in the computer use example (#7159)](https://github.com/openai/openai-agents-python/commit/3263a0551df33371fcbcd04e69c3c1ef3dedd488) | seratch |
-| 2026-12-31 | [fix: isolate converted messages for each input guardrail (#7155)](https://github.com/openai/openai-agents-python/commit/be98104e8998e890d48122ea3eeb57687c793aa8) | seratch |
-| 2026-12-31 | [fix: preserve RunState ownership across default model updates (#7153)](https://github.com/openai/openai-agents-python/commit/f6987b825e15e5a67462d2f942db5b7fa9b7f7a2) | seratch |
-| 2026-12-31 | [fix: prevent declared handoffs from redirecting approvals and workspa…](https://github.com/openai/openai-agents-python/commit/f608b22132b08b390016043a27e34cbe3ffccbfb) | seratch |
-| 2026-12-31 | [fix: prevent stale inline compaction from hiding concurrent Session t…](https://github.com/openai/openai-agents-python/commit/8cb8402ff1aaca57a2935c9479a80d2d0764be1e) | seratch |
-| 2026-12-31 | [fix(examples): stop renewal recommendations when required reviews fai…](https://github.com/openai/openai-agents-python/commit/2f244af56b428f6252d44d8fd076a3a64b3583ec) | seratch |
-| 2026-12-31 | [fix: rebind approval and enablement methods on copied function tools …](https://github.com/openai/openai-agents-python/commit/2cba5e78f4781ed04ef909191015f14a097a967e) | seratch |
-| 2026-12-31 | [test: exercise the airline FAQ and surface required healthcare review…](https://github.com/openai/openai-agents-python/commit/66f3ca382d1bcb97850aaf7fbb8ecd7627d01a87) | seratch |
-| 2026-12-30 | [fix: prevent resuming paused runs after a failed sandbox save (#7145)](https://github.com/openai/openai-agents-python/commit/e1fc984a8e041484a37b80a6507b96ae031162b9) | seratch |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

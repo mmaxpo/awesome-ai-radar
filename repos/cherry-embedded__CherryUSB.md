@@ -26,7 +26,7 @@
 | 💻 **Languages** | C 97% · Python 1% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `usb-host` `usb-device` `usb` `cdc` `hid` `uvc` `uac` `dfu` `ehci` `hub` `rndis` `musb` `dwc2` `xhci` `cherryusb` `cdns2` `cdns3` `ohci` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2021-07-10 |
 | 📦 **Latest release** | [v1.7.0](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.7.0) — 2026-12-25 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.7.0](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.7.0) — CherryUSB v1.7.0
-<sub>2026-12-25 · 6d ago</sub>
+<sub>2026-12-25 · 7d ago</sub>
 
 > **Common**
 > - feat(demo): split config to fs & hs, add other speed desc
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [fix(ci): bind hpm sdk to v1.13.0](https://github.com/cherry-embedded/CherryUSB/commit/bb0fcc4db623e399bbf104917b6d0cc70527e903) | sakumisu |
+| 2027-01-01 | [fix(port/dwc2/usb_dc_dwc2): fix usbd_ep_close for out ep in slave mod…](https://github.com/cherry-embedded/CherryUSB/commit/58d270d48ae5809219f7ea97f2bd32c52f8ed0cc) | sakumisu |
 | 2026-12-30 | [feat(port/sunxi): add sunxi port code](https://github.com/cherry-embedded/CherryUSB/commit/f50dee17c388abaaf791d8d4e75da59b39863995) | sakumisu |
 | 2026-12-29 | [feat(class/hub): start enumeration again after a port reset when it f…](https://github.com/cherry-embedded/CherryUSB/commit/322063771ff48078089b2d9b2b6e332981c20eed) | IDC-Dragon |
 | 2026-12-29 | [fix(cmake): keep freertos include dir private in esp-idf](https://github.com/cherry-embedded/CherryUSB/commit/2b886ac308cfc5048bbdcdd8e4a0bee073b6874d) | dobairoland |
@@ -102,8 +104,6 @@
 | 2026-12-27 | [feat: support cherryusb host run in wsl,linux,windows](https://github.com/cherry-embedded/CherryUSB/commit/0ab4df224d09c53b0479106950aef148c9db7aa4) | sakumisu |
 | 2026-12-25 | [docs: release v1.7.0](https://github.com/cherry-embedded/CherryUSB/commit/b8558218b2b6477665c8c618917f16d0ad9d7dda) | sakumisu |
 | 2026-12-25 | [update(desc): ignore intf num increments](https://github.com/cherry-embedded/CherryUSB/commit/1fe62fb34d9f4e1eaf0b628866b7fc45fd3f5202) | sakumisu |
-| 2026-12-25 | [style: adjust code position](https://github.com/cherry-embedded/CherryUSB/commit/6e7c90dce85a8417ed1ece54d9f388f659d1884b) | sakumisu |
-| 2026-12-25 | [chore: update kconfig and ci](https://github.com/cherry-embedded/CherryUSB/commit/d72791b8dce76c42d8ddc42a816a451f2a251f55) | sakumisu |
 
 [See all commits ↗](https://github.com/cherry-embedded/CherryUSB/commits)
 

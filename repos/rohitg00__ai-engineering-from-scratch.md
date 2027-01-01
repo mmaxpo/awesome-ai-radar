@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 84.8k |
-| 🍴 **Forks** | 15.3k |
-| 🐞 **Open issues + PRs** | [106](https://github.com/rohitg00/ai-engineering-from-scratch/issues) |
+| 🍴 **Forks** | 15.4k |
+| 🐞 **Open issues + PRs** | [104](https://github.com/rohitg00/ai-engineering-from-scratch/issues) |
 | 💻 **Languages** | Python 38% · JavaScript 29% · TypeScript 15% · HTML 9% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `ai-engineering` `computer-vision` `course` `deep-learning` `from-scratch` `llm` `machine-learning` `mcp` `python` `reinforcement-learning` `rust` `tutorial` `typescript` `rea` `dsh` `agent-swarm` `genai` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-03-18 |
 | 📦 **Latest release** | [v2026.12.2](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.2) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 210.1 MB |
+| 💾 **Size** | 210.9 MB |
 | 🌐 **Website** | https://aiengineeringfromscratch.com |
 
 ## 📦 Recent releases
 
 ### [v2026.12.2](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.2) — Edition 2026.12.2: AWS and Google Cloud Labs, RAG Guides and Free Credits
-<sub>2026-12-18 · 13d ago</sub>
+<sub>2026-12-18 · 14d ago</sub>
 
 > You can now prepare for 11 AWS and 7 Google Cloud certifications. Try a model rollout, test a refund bot against its sources or watch gradient descent overshoot on the homepage.
 > [Choose a track](https://aiengineeringfromscratch.com/certifications) · [Browse 542 course lessons](https://aiengineeringfromscratch.com/catalog) · [Find free credits](https://aiengineeringfromscratch.com/free-credits)
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.12.1](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.1) — Edition 2026.12.1: SGLang 1.0, Trace Replay and Agent-Ready Pages
-<sub>2026-12-06 · 24d ago</sub>
+<sub>2026-12-06 · 25d ago</sub>
 
 > The SGLang manual moves to SGLang 1.0 with fresh measurements on two L4 GPUs. You can now load your own agent traces and benchmark records into the 3D machine pages. The site answers agents better: Markdown, JSON errors and clearer 404s. Quiz answers no longer give themselves away by length.
 > [Start learning](https://aiengineeringfromscratch.com) · [SGLang 101](https://aiengineeringfromscratch.com/manual-sglang-101) · [Learning paths](https://aiengineeringfromscratch.com/learning-paths)
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [chore(site): rebuild data.js](https://github.com/rohitg00/ai-engineering-from-scratch/commit/daefabb88091d15d57c81ae998cfbc224e73f96e) | github-actions[bot] |
+| 2026-12-31 | [feat(credits): add missing OSS programs (#980)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/1869ebcfd61f27eb3b3b8065e25cf514cc04e728) | rohitg00 |
+| 2026-12-31 | [docs: add Token Quest and Kubesimplify further reading (#977)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/d4c7d65b1befa4b3a5edcd215850e0ed7d128837) | rohitg00 |
 | 2026-12-30 | [chore(site): rebuild data.js](https://github.com/rohitg00/ai-engineering-from-scratch/commit/84cd2571e6946d679671e83239899043b2e0f638) | github-actions[bot] |
 | 2026-12-30 | [feat(credits): real logos, OSS/ambassadors, and weekly tracker (#975)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/9ccde8a4677afeef314199c1b38a76bfe0f8a851) | rohitg00 |
 | 2026-12-28 | [chore(site): rebuild data.js](https://github.com/rohitg00/ai-engineering-from-scratch/commit/9aea51d1da44431424bd1198e59ce25a63db3a5a) | github-actions[bot] |
@@ -101,9 +104,6 @@
 | 2026-12-28 | [landscape: add Fluence (#969)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/0d30f6351945791810c8b2e0154b3805d0d74e43) | danielsdlv |
 | 2026-12-28 | [feat(landscape): add Zipline (#966)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/c4edb43296639849a2c3a10fd5d61b29d8275af7) | shmuelhizmi |
 | 2026-12-28 | [feat(landscape): add Apache APISIX (#967)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/bc0bc1c57f42af84e1b27f6562d410c71cef8462) | Yilialinn |
-| 2026-12-28 | [feat(landscape): update Depot description to cover sandboxes (#959)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/0c462d50e18929ea7804d195083d88440d7d34f5) | garrett-serviss |
-| 2026-12-28 | [chore(site): rebuild data.js](https://github.com/rohitg00/ai-engineering-from-scratch/commit/1e9bed6dd425ca6ee9a187649d1db4dd4b191bcf) | github-actions[bot] |
-| 2026-12-28 | [feat: add Product Hunt, Star History, and Trendshift badges (#970)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/e60a3f92ccf4bd3e8dc7bfef3c5d39fedcb6e563) | rohitg00 |
 
 [See all commits ↗](https://github.com/rohitg00/ai-engineering-from-scratch/commits)
 

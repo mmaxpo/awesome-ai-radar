@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 114.2k |
-| 🍴 **Forks** | 12.7k |
+| ⭐ **Stars** | 114.3k |
+| 🍴 **Forks** | 12.8k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/nexu-io/open-design/issues) |
 | 💻 **Languages** | TypeScript 72% · HTML 21% · CSS 4% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-design` `byok` `design-systems` `claude-design` `hermes-agent` `agent-skills` `desktop-app` `figma-alternative` `prototyping` `ui-generator` `claude-code-for-design` `codex-design` `cursor-design` `deepseek-harness` `dsh-plugin` `dsh` `deepseek` `desktop-apps` `local-first` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-04-28 |
-| 📦 **Latest release** | [desktop-next-v1.0.0-beta.7](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.7) — 2026-12-30 |
+| 📦 **Latest release** | [desktop-next-v1.0.0-beta.10](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.10) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 2155.0 MB |
+| 💾 **Size** | 2157.4 MB |
 | 🌐 **Website** | https://open-design.ai |
 
 ## 📦 Recent releases
 
+### [desktop-next-v1.0.0-beta.10](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.10) — OpenDesign 1.0.0-beta.10 _(pre-release)_
+<sub>2026-12-31 · today</sub>
+
+> **OpenDesign 1.0.0-beta.10**
+> **What’s new**
+> - **Windows** — You’ll see the OpenDesign logo instead of a blank window while Studio loads.
+> - **Drafts** — Before you close a window, quit, switch accounts or restart for an update, OpenDesign checks with Studio to see whether your draft is saved. The check includes attachments even if you haven’t typed anything, as well as text you’re still composing. If Studio confirms your draft is saved, OpenDesign skips the warning unless you’re switching accounts and the draft is saved only on this device.
+> - **Continue Last Project** — If a page stops responding while OpenDesign checks for unsaved work, you can now try again or quit. Before, the app could stay stuck.
+> **Crash and stability reports**
+> …
+
 ### [desktop-next-v1.0.0-beta.7](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.7) — OpenDesign 1.0.0-beta.7 _(pre-release)_
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > **OpenDesign 1.0.0-beta.7**
 > **What’s new**
@@ -47,7 +58,7 @@
 > …
 
 ### [desktop-next-v1.0.0-beta.6](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.6) — OpenDesign 1.0.0-beta.6 _(pre-release)_
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **OpenDesign 1.0.0-beta.6**
 > **What’s new**
@@ -58,7 +69,7 @@
 > …
 
 ### [desktop-next-v1.0.0-beta.5](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.5) — OpenDesign 1.0.0-beta.5 _(pre-release)_
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **OpenDesign 1.0.0-beta.5**
 > **What’s new**
@@ -69,7 +80,7 @@
 > …
 
 ### [desktop-next-v1.0.0-beta.4](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.4) — OpenDesign 1.0.0-beta.4 _(pre-release)_
-<sub>2026-12-27 · 4d ago</sub>
+<sub>2026-12-27 · 5d ago</sub>
 
 > **OpenDesign 1.0.0-beta.4**
 > **What’s new**
@@ -77,17 +88,6 @@
 > - On Mac, OpenDesign keeps running in the background when you close the last window, so your downloads continue. Click the Dock icon to return to the same window. To quit OpenDesign completely, choose **OpenDesign → Quit** or press **⌘Q**.
 > - OpenDesign checks for unsent text before you close a project, switch accounts or restart for an update. You can cancel and return to your work.
 > - If a Studio page fails to load, you can retry it. After a session expires, signing back in with the same account lets OpenDesign try to restore your open projects.
-> …
-
-### [desktop-next-v1.0.0-beta.3](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.3) — OpenDesign 1.0.0-beta.3 _(pre-release)_
-<sub>2026-12-26 · 5d ago</sub>
-
-> **OpenDesign 1.0.0-beta.3**
-> **What’s new**
-> - **First Windows beta** — Tested only on virtual machines so far, with no results yet from physical PCs. Please report any problems.
-> - **Downloads** — When quitting or switching accounts, the default is to wait for downloads to finish. Cancel interrupted downloads even offline, or reconnect to resume supported files.
-> - **Project recovery** — If your session expires, sign back in with the same account so OpenDesign can try to reopen your Studio project.
-> - **Updates** — Manual checks now explain network, disk space and verification errors. If OpenDesign recorded an unfinished update, the next normal launch offers **Retry** or **Later**.
 > …
 
 ## 🔨 Latest commits

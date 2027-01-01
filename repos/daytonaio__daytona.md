@@ -26,7 +26,7 @@
 | 💻 **Languages** | — |
 | 📜 **License** | — |
 | 🏷 **Topics** | `developer-tools` `agentic-workflow` `ai` `ai-agents` `ai-runtime` `code-execution` `code-interpreter` `ai-sandboxes` |
-| 🕒 **Last activity** | 2026-12-30 (yesterday) |
+| 🕒 **Last activity** | 2026-12-30 (2d ago) |
 | 📅 **Created** | 2024-02-06 |
 | 📦 **Latest release** | [v0.190.0](https://github.com/daytonaio/daytona/releases/tag/v0.190.0) — 2026-06-23 |
 | 🌿 **Default branch** | `main` |

@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 29.3k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [510](https://github.com/dmlc/xgboost/issues) |
+| 🐞 **Open issues + PRs** | [514](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 16% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.5.0](https://github.com/dmlc/xgboost/releases/tag/v3.5.0) — Release 3.5.0 stable
-<sub>2026-12-21 · 10d ago</sub>
+<sub>2026-12-21 · 11d ago</sub>
 
 > **Release notes**
 > https://xgboost.readthedocs.io/en/latest/changes/v3.5.0.html
@@ -68,7 +68,7 @@
 > …
 
 ### [v3.4.0](https://github.com/dmlc/xgboost/releases/tag/v3.4.0) — Release 3.4.0 stable
-<sub>2026-08-04 · 4mo ago</sub>
+<sub>2026-08-04 · 5mo ago</sub>
 
 > **Release notes**
 > https://xgboost.readthedocs.io/en/latest/changes/v3.4.0.html

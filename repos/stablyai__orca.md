@@ -20,34 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 227.6k |
-| 🍴 **Forks** | 14.9k |
-| 🐞 **Open issues + PRs** | [15.2k](https://github.com/stablyai/orca/issues) |
+| ⭐ **Stars** | 229.2k |
+| 🍴 **Forks** | 15.0k |
+| 🐞 **Open issues + PRs** | [15.3k](https://github.com/stablyai/orca/issues) |
 | 💻 **Languages** | TypeScript 96% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `openclaw` `runtime` `swarm` `ade` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-03-17 |
 | 📦 **Latest release** | [v1.4.329](https://github.com/stablyai/orca/releases/tag/v1.4.329) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 7487.1 MB |
+| 💾 **Size** | 7827.6 MB |
 | 🌐 **Website** | https://orca.dev |
 
 ## 📦 Recent releases
 
 ### [v1.4.329](https://github.com/stablyai/orca/releases/tag/v1.4.329)
-<sub>2026-12-31 · today</sub>
+<sub>2026-12-31 · yesterday</sub>
 
+> 🎆 **Happy New Year!**
+> Thank you to everyone in our community for supporting Orca in 2026. Every piece of feedback, every share, and every moment you spent with us kept us going. We wish you all a wonderful 2027!
 > **Edit diffs in chat, a new look on mobile, Linux servers that update themselves**
 > See exactly what an agent wants to change before you say yes, pick up a phone app that looks and moves like iOS 27, and let supervised Linux x64 servers keep themselves up to date once nothing is running on them.
 > > 💡 **Tip: Give a bot a clean slate from your chat app.** Send `!new` in a direct message, outside any thread or topic, to start fresh; the bot keeps its memory. With Claude, Codex, and most other agents, `!compact` sums up a long chat so you can keep going. Claude also lets you steer the summary: `!compact keep the login part`.
 > **New in this release**
-> - **Bots do more in Telegram and Feishu / Lark.** Telegram bots can send files on their own, such as from a morning automation, and name private topics after your first message. Feishu / Lark bots can pin messages and notify the whole group.
-> - **See the edit before you approve it.** When Claude, Codex, or OpenCode asks to edit a file, the first changed lines now show in red and green right on the card. Choose **Details** for the full text.
 > …
 
 ### [android-v0.0.89](https://github.com/stablyai/orca/releases/tag/android-v0.0.89) — Orca Mobile Android android-v0.0.89 _(pre-release)_
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > Thank you so much for using Orca and for your continued support! ❤️
 > **The short version**
@@ -58,12 +58,12 @@
 > …
 
 ### [mobile-ios-symbols-v0.0.89](https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.89) — Orca Mobile iOS symbols mobile-ios-symbols-v0.0.89 _(pre-release)_
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > Source maps and debug symbols for Orca Mobile iOS crash reports. Install the app from the App Store or TestFlight.
 
 ### [v1.4.328](https://github.com/stablyai/orca/releases/tag/v1.4.328)
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > **Custom agents, Workspaces tab on mobile**
 > Install custom ACP and CLI agents in **Settings → Agents**, and open **Workspaces** straight from its own tab on mobile **Home**.
@@ -74,7 +74,7 @@
 > …
 
 ### [android-v0.0.88](https://github.com/stablyai/orca/releases/tag/android-v0.0.88) — Orca Mobile Android android-v0.0.88 _(pre-release)_
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > Thank you so much for using Orca and for your continued support! ❤️
 > **The short version**
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [fix(quick-commands): list a project once when its repo id is on two h…](https://github.com/stablyai/orca/commit/f7c5e2d95d296c120e998e3c2ba36aa0e6fd80f1) | kuldeeprajput-dev |
-| 2026-12-31 | [Say plainly when a terminal's account was removed or could not be rea…](https://github.com/stablyai/orca/commit/c4e1f6da7a809e30e00aca54cda1aa0135127f02) | brennanb2025 |
-| 2026-12-31 | [fix(terminal-links): open a wrapped traceback at its printed line (#7…](https://github.com/stablyai/orca/commit/28db54e85c3fe2abd4bb4503f1ddde48171c3332) | Pr1p |
-| 2026-12-31 | [fix(browser): carry out select all, undo and redo that an agent press…](https://github.com/stablyai/orca/commit/7429b0721a7b5ed37fe21dc33d2e0bd4da2a2dc5) | qiushi-dev |
-| 2026-12-31 | [fix(ports): keep literal quotes in Linux workspace path arguments (#9…](https://github.com/stablyai/orca/commit/f69b07d9697bf396c1efdc89e2a58699ee5db7d5) | JaviChulvi |
-| 2026-12-31 | [fix(browser): let goto leave a page that never answers (#98845)](https://github.com/stablyai/orca/commit/ee5bb49d1f383e81efe0b4054ac994e1343aae01) | qiushi-dev |
-| 2026-12-31 | [fix(browser): keep CRLF together across text insertion chunks (#98891)](https://github.com/stablyai/orca/commit/8ac44deb07b87e05a96fe42c065c26f654e78751) | JaviChulvi |
-| 2026-12-31 | [fix(usage): keep the account in use in view (#95849)](https://github.com/stablyai/orca/commit/1618798c50241aab9796edf235742494a7739a12) | brennanb2025 |
-| 2026-12-31 | [fix(terminal): recover a remote pane when subscribing to its recovere…](https://github.com/stablyai/orca/commit/a263dee11594c20f3c2c429b7464a815c214be9a) | kuldeeprajput-dev |
-| 2026-12-31 | [fix(editor): make Toggle Line Comment work in Julia, Liquid and Tcl f…](https://github.com/stablyai/orca/commit/a9c4ce0996f681a3a4ada58717b2d461682f28f1) | HaseebUllahButt |
+| 2027-01-01 | [refactor(cloud): give the jobs inside six long functions their own na…](https://github.com/stablyai/orca/commit/a37e3cea88080e47a924fbfbbaa0ad73b26cc71e) | nwparker |
+| 2027-01-01 | [fix(ssh): install a server again when its Node program is gone, and l…](https://github.com/stablyai/orca/commit/4997be65c06ea952c549f1cf3b196f4862fa416c) | nwparker |
+| 2027-01-01 | [fix(markdown): cross out the right words beside Chinese, Japanese and…](https://github.com/stablyai/orca/commit/4ed1f21ebc4818390bf5db3c0546d140949ba655) | Calista0429 |
+| 2027-01-01 | [feat(palette): find past chats by name in Cmd+K (#89427)](https://github.com/stablyai/orca/commit/6cbaf3b4c50c9a8723a938d149dec9df8b4f7280) | brennanb2025 |
+| 2027-01-01 | [feat(bots): let bots on a Mac or Linux server work as orca-bots (#101…](https://github.com/stablyai/orca/commit/8161d71fa624578e000ee3a0a3ea97ab09d0d051) | Jinwoo-H |
+| 2027-01-01 | [fix(cli): refuse a whitespace-only --question, --resolution or --obje…](https://github.com/stablyai/orca/commit/3516de0379e5ac81139e06c7f285b2c978fd777c) | NewAmorend |
+| 2027-01-01 | [fix(shortcuts): hold Tasks, board and dashboard shortcuts while a dia…](https://github.com/stablyai/orca/commit/7c1e770fd1858ca62efdc2a36de11c51d06ebe1b) | Pr1p |
+| 2027-01-01 | [refactor(renderer): end five pairs of folders that import each other …](https://github.com/stablyai/orca/commit/2d3bcd8f7ad20ac9fbd50d17157d68a813ee0189) | nwparker |
+| 2027-01-01 | [fix(cli): refuse a whitespace-only --subject or --spec on orchestrati…](https://github.com/stablyai/orca/commit/0b8f0a3a6cffa6bd27ed73663a74889b1fc7099c) | NewAmorend |
+| 2027-01-01 | [fix(orchestration): don't send a message left unsent before a restart…](https://github.com/stablyai/orca/commit/503a772cf262244732e91b213ec3da0c715e5822) | ArcueidMP |
 
 [See all commits ↗](https://github.com/stablyai/orca/commits)
 

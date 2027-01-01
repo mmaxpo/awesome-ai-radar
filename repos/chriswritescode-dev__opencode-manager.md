@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 1.1k |
 | 🍴 **Forks** | 137 |
-| 🐞 **Open issues + PRs** | [21](https://github.com/chriswritescode-dev/opencode-manager/issues) |
+| 🐞 **Open issues + PRs** | [22](https://github.com/chriswritescode-dev/opencode-manager/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `web` `mobile` `ai-agents` `ai-coding` `coding-agent` `developer-tools` `docker` `llm` `opencode` `pwa` `react` `remote-development` `self-hosted` `terminal` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-30 (yesterday) |
 | 📅 **Created** | 2025-11-24 |
 | 📦 **Latest release** | [v1.3.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.3.0) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.3.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.3.0) — OpenCode Manager v1.3.0
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > **Highlights**
 > - **Usage analytics in Web/PWA (PR #538):** a new **Usage** dashboard with Cost/Tokens toggle, 24h/7d/30d/90d ranges, provider/model breakdowns, filters, cache-savings totals, and all-servers aggregation, plus a per-session usage summary and new Manager usage API endpoints.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.2.1](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.2.1) — OpenCode Manager v1.2.1
-<sub>2026-12-26 · 5d ago</sub>
+<sub>2026-12-26 · 6d ago</sub>
 
 > **Highlights**
 > - **Background session popups** on desktop and mobile when another session needs permission, asks a question, or finishes. Includes inline replies, dictation, queued popups with a “more” badge, muted and automated session filtering, and mobile bottom sheets.
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.2.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.2.0) — OpenCode Manager v1.2.0
-<sub>2026-12-22 · 9d ago</sub>
+<sub>2026-12-22 · 10d ago</sub>
 
 > **Highlights**
 > - **Two-surface mobile/PWA experience**: swipe session drawer, morphing composer with inline permission and form docks, session details sheet, media/files/links browser, unified dictation/TTS, and iOS PWA fixes.

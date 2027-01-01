@@ -22,35 +22,35 @@
 |---|---|
 | ⭐ **Stars** | 64.0k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [926](https://github.com/penpot/penpot/issues) |
+| 🐞 **Open issues + PRs** | [929](https://github.com/penpot/penpot/issues) |
 | 💻 **Languages** | Clojure 81% · Rust 5% · TypeScript 5% · JavaScript 4% · SCSS 2% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2015-12-29 |
 | 📦 **Latest release** | [2.19.6](https://github.com/penpot/penpot/releases/tag/2.19.6) — 2026-12-29 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 452.9 MB |
+| 💾 **Size** | 452.3 MB |
 | 🌐 **Website** | https://penpot.app |
 
 ## 📦 Recent releases
 
 ### [2.19.6](https://github.com/penpot/penpot/releases/tag/2.19.6)
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **:lock: Security fixes**
 > - Fix SQL injection through map keys in the legacy (v1) .penpot importer gives any user full database access (https://github.com/penpot/penpot/security/advisories/GHSA-hj6w-xhw9-4j85) (PR: [#14067](https://github.com/penpot/penpot/pull/14067))
 > - Fix credentials set by someone who never proved the address survive the owner's own registration: the owner's verification mail activates the earlier registrant's profile with the earlier registrant's password or provider identity (https://github.com/penpot/penpot/security/advisories/GHSA-rm42-fgjx-722p) (PR: [#14070](https://github.com/penpot/penpot/pull/14070))
 
 ### [2.20.2](https://github.com/penpot/penpot/releases/tag/2.20.2)
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **:lock: Security fixes**
 > - Fix SQL injection through map keys in the legacy (v1) .penpot importer gives any user full database access (https://github.com/penpot/penpot/security/advisories/GHSA-hj6w-xhw9-4j85) (PR: [#14067](https://github.com/penpot/penpot/pull/14067))
 > - Fix credentials set by someone who never proved the address survive the owner's own registration: the owner's verification mail activates the earlier registrant's profile with the earlier registrant's password or provider identity (https://github.com/penpot/penpot/security/advisories/GHSA-rm42-fgjx-722p)
 
 ### [2.20.1](https://github.com/penpot/penpot/releases/tag/2.20.1)
-<sub>2026-12-28 · 2d ago</sub>
+<sub>2026-12-28 · 3d ago</sub>
 
 > **:bug: Bugs**
 > - Fix file export failing and storage GC stalling when media references point to storage objects of another bucket [#12272](https://github.com/penpot/penpot/issues/12272) (PR: [#12273](https://github.com/penpot/penpot/pull/12273))
@@ -61,7 +61,7 @@
 > …
 
 ### [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0)
-<sub>2026-12-09 · 21d ago</sub>
+<sub>2026-12-09 · 22d ago</sub>
 
 > **:boom: Breaking changes & Deprecations**
 > **Make the legacy-db file data backend read-only**
@@ -81,16 +81,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [:recycle: Use DS numeric inputs for typography spacing (#14116)](https://github.com/penpot/penpot/commit/1c868a6bf3bff543d555206f5776f910f1efaeb1) | luisddm |
-| 2026-12-30 | [:recycle: Use the DS modal for the token themes dialog (#14099)](https://github.com/penpot/penpot/commit/b132cbf133719b93bb2153d1ba467d3c5a6be6c6) | luisddm |
-| 2026-12-30 | [Merge remote-tracking branch 'origin/develop' into develop](https://github.com/penpot/penpot/commit/0142619abd43fe307c76b91bd0196062004c0164) | niwinz |
-| 2026-12-30 | [:recycle: Use the DS modal for the token remapping dialog (#14098)](https://github.com/penpot/penpot/commit/63e91db55c4e4aa9bb011938b2a345d4e7ba020a) | luisddm |
-| 2026-12-30 | [:recycle: Use the DS modal for the token export dialog (#13987)](https://github.com/penpot/penpot/commit/2d1f06958bcce00771dc1478a5447c6fb105ad8a) | luisddm |
-| 2026-12-30 | [:recycle: Use the DS modal for the token import dialog (#13991)](https://github.com/penpot/penpot/commit/08c241d5e0118355d44f702ef3ff4dec305b87fe) | luisddm |
-| 2026-12-30 | [:recycle: Use the DS modal for the asset group name dialog (#13972)](https://github.com/penpot/penpot/commit/00b2216ba63a64cc05802f98be3c75388c289537) | luisddm |
-| 2026-12-30 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/8ce97987d849c108063f6ea28c81f7eadd13ae13) | niwinz |
-| 2026-12-30 | [Merge remote-tracking branch 'origin/staging' into staging](https://github.com/penpot/penpot/commit/478d67f25a9289504b0fbf9ef51118ca76a33d84) | niwinz |
-| 2026-12-30 | [Merge remote-tracking branch 'origin/staging-2.20.x' into staging](https://github.com/penpot/penpot/commit/baba8cda0ee4f45499d23d76eaa3f66a316b5fed) | niwinz |
+| 2027-01-01 | [Merge branch 'staging' into develop](https://github.com/penpot/penpot/commit/744ce3e1fe2c9e84dddd92e0e5a6cdbe6fba6ca5) | niwinz |
+| 2027-01-01 | [:books: Distinguish reviewer selection from the start of a review](https://github.com/penpot/penpot/commit/0ac15543c5dc7f6b196729ddda098dd551d7dc8a) | niwinz |
+| 2027-01-01 | [Merge branch 'staging' into develop](https://github.com/penpot/penpot/commit/3eb3ee97209a9b141ade9759d16c452e445638b0) | niwinz |
+| 2027-01-01 | [:books: Share reviewer selection and clarify code review findings](https://github.com/penpot/penpot/commit/2db62db38f0fcdd11e516d65910b49a6644a6abd) | niwinz |
+| 2027-01-01 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/70a2090a03925ba1c5568bd9d6d53d46e7a17b62) | niwinz |
+| 2027-01-01 | [:books: Reuse conflict resolution approval within a Git operation](https://github.com/penpot/penpot/commit/a6e37a1b6ef227c5dfb1cfce4193176b3a12b15c) | niwinz |
+| 2027-01-01 | [:books: Use the question tool to confirm plan execution](https://github.com/penpot/penpot/commit/b53638b166a55df58df1716a7e31fdd4e58371a0) | niwinz |
+| 2027-01-01 | [:books: Explain tradeoffs before closing walkthrough findings](https://github.com/penpot/penpot/commit/9bd79e0c20f3954887f481324302364cbddf1cdb) | niwinz |
+| 2027-01-01 | [:books: Make plan execution resumable and independently reviewed](https://github.com/penpot/penpot/commit/1af47d3e3e896423250a5492406971c5eb883430) | niwinz |
+| 2027-01-01 | [:books: Separate read-only plan review from corrections](https://github.com/penpot/penpot/commit/efb48fe147e09c46e74ef2b432c4852348302807) | niwinz |
 
 [See all commits ↗](https://github.com/penpot/penpot/commits)
 

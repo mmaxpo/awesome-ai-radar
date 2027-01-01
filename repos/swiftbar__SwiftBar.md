@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 4.9k |
 | 🍴 **Forks** | 161 |
-| 🐞 **Open issues + PRs** | [6](https://github.com/swiftbar/SwiftBar/issues) |
+| 🐞 **Open issues + PRs** | [4](https://github.com/swiftbar/SwiftBar/issues) |
 | 💻 **Languages** | Swift 98% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `productivity` `macos` `scripting` |
-| 🕒 **Last activity** | 2026-12-29 (yesterday) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2020-10-25 |
 | 📦 **Latest release** | [v2.1.2-beta-8](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-8) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4.9 MB |
+| 💾 **Size** | 5.0 MB |
 | 🌐 **Website** | https://swiftbar.app |
 
 ## 📦 Recent releases
 
 ### [v2.1.2-beta-8](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-8) — 2.1.2 BETA 8 _(pre-release)_
-<sub>2026-12-29 · yesterday</sub>
+<sub>2026-12-29 · 2d ago</sub>
 
 > **SwiftBar 2.1.2 beta 8**
 > This beta fixes many problems found in a full review of the code, in running plugins, menus, `swiftbar://` links, and plugin folders. Some behavior changes, so please read the first section before updating. All changes are in #629.
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.1.2-beta-7](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-7) — 2.1.2 BETA 7 _(pre-release)_
-<sub>2026-12-28 · 2d ago</sub>
+<sub>2026-12-28 · 3d ago</sub>
 
 > **SwiftBar 2.1.2 beta 7**
 > This beta fixes menu opening for plugins that refresh on open, and adds Turkish and more complete translations.
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.1.2-beta-6](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-6) — 2.1.2 BETA 6 _(pre-release)_
-<sub>2026-12-28 · 3d ago</sub>
+<sub>2026-12-28 · 4d ago</sub>
 
 > **SwiftBar 2.1.2 beta 6**
 > This beta updates the updater framework and fixes crashes, plugin streaming, menu rendering, and Terminal actions.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [Add Japanese localization (#626)](https://github.com/swiftbar/SwiftBar/commit/d32758c136e652fecb594198a09597d3cb00709d) | kazuyahongo |
 | 2026-12-29 | [chore(release): prepare 2.1.2 beta 8 build 630 (#630)](https://github.com/swiftbar/SwiftBar/commit/cf1bb5a90934893e64634d4b3f7ee8b662c33c14) | melonamin |
 | 2026-12-29 | [fix: plugin execution, menu, link and folder loading fixes from a ful…](https://github.com/swiftbar/SwiftBar/commit/82fe3b0a4e673c061086de98b48d3179d2e9f34f) | melonamin |
 | 2026-12-28 | [chore(release): prepare 2.1.2 beta 7 build 629 (#625)](https://github.com/swiftbar/SwiftBar/commit/98739881e5aba652cf1f7b40b94d8f0d605a21ca) | melonamin |
@@ -103,7 +104,6 @@
 | 2026-12-28 | [fix(menu): open refresh-on-open menus with one click when another is …](https://github.com/swiftbar/SwiftBar/commit/89b883fe69b31e7c0bb2d43cc17b06d4cf3c3c94) | melonamin |
 | 2026-12-28 | [feat(plugin): create menu bar items in name order (#610)](https://github.com/swiftbar/SwiftBar/commit/a4ad9ee5f590cb8daac49e63912cfb5dab5dcb7a) | arifd |
 | 2026-12-28 | [fix(webview): don't flash white when a web popover opens (#614)](https://github.com/swiftbar/SwiftBar/commit/6ce3a2300ec8840ca3eaf15940ac15f3338d1e57) | denis-osochenko |
-| 2026-12-28 | [feat(l10n): add Turkish localization (#617)](https://github.com/swiftbar/SwiftBar/commit/232508c3685c9ba49e599121de825e45edf374f8) | tarikkemalyanik |
 
 [See all commits ↗](https://github.com/swiftbar/SwiftBar/commits)
 

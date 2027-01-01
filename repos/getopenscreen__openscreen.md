@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 10.3k |
-| 🍴 **Forks** | 762 |
+| 🍴 **Forks** | 766 |
 | 🐞 **Open issues + PRs** | [32](https://github.com/getopenscreen/openscreen/issues) |
 | 💻 **Languages** | TypeScript 48% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `electron` `open-source` `screen-capture` `screen-recorder` `cross-platform` `ffmpeg` `product-demo` `rust` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-03-14 |
-| 📦 **Latest release** | [0.0.0-native.3.0.0.rc.19](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.19) — 2026-12-31 |
+| 📦 **Latest release** | [0.0.0-native.3.0.0.rc.20](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.20) — 2027-01-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 346.7 MB |
+| 💾 **Size** | 347.6 MB |
 | 🌐 **Website** | https://getopenscreen.com/ |
 
 ## 📦 Recent releases
 
+### [0.0.0-native.3.0.0.rc.20](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.20) — OpenScreen 3.0.0-rc.20 (Native V3) _(pre-release)_
+<sub>2027-01-01 · today</sub>
+
+> **OpenScreen 3.0.0-rc.20 (Native V3 Pre-Release)**
+> Signed & Apple-notarized Native V3 release candidate built from commit `06d7e1ed3276c9b71ce9f90fc2de9460e49604ae` via [release-native.yml run #53052368036](https://github.com/getopenscreen/openscreen/actions/runs/53052368036) (macOS Apple Notary UUIDs: app/zip `5e218242-1bac-423e-8fb8-f4d0df3c5c9e`, DMG `6aca4684-89e8-4d92-9b7a-73f4841d3ef5`; `spctl`: `source=Notarized Developer ID`).
+> **Highlights Since 3.0.0-rc.19**
+> - **Zero-Server Native Cloud Sharing Engine (#1895):** Pure-Rust MIT sharing engine in `openscreen-app` supporting direct Google Drive (`Anyone with the link`) and YouTube Unlisted (`OPENSCREEN_ENABLE_YOUTUBE_SHARE` build flag; `0` in default prod builds) uploads straight from the user's machine with zero OpenScreen backend.
+> - **OS Credential Vault & Security Hardening (#1895):** Stores OAuth tokens in Windows Credential Manager, macOS Keychain, and Linux Secret Service with per-provider Brand Account scope isolation, PKCE S256 + RFC 8252 loopback listener, atomic vault unlink + stale-401 token-identity guards, `0600` temp files for curl headers/responses (CWE-214 / CWE-378), and macOS Keychain generation + drain guards (CWE-613).
+> - **Resumable Upload Recovery & `+faststart` MP4 (#1895):** Handles HTTP `401` token refresh retries (including Drive `/permissions` with cached `file_id` reuse & 404 eviction), HTTP `308` partial `Range` resumes, HTTP `500/502/503/504` resumable session query recovery, `http_exchange_curl` `100-Continue`/stdin hardening, and FFmpeg `-movflags +faststart` for instant web playback.
+> …
+
 ### [0.0.0-native.3.0.0.rc.19](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.19) — OpenScreen 3.0.0-rc.19 (Native V3) _(pre-release)_
-<sub>2026-12-31 · today</sub>
+<sub>2026-12-31 · yesterday</sub>
 
 > ﻿# OpenScreen 3.0.0-rc.19 (Native V3 Pre-Release)
 > Signed & Apple-notarized Native V3 release candidate built from commit `4c48c5fb4696f495ed744e7043a2f003887b3862` via [release-native.yml run #52879537691](https://github.com/getopenscreen/openscreen/actions/runs/52879537691).
@@ -47,7 +58,7 @@
 > …
 
 ### [0.0.0-native.3.0.0.rc.18](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.18) — OpenScreen 3.0.0-rc.18 (Native V3) _(pre-release)_
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > ﻿# OpenScreen 3.0.0-rc.18 (Native V3 Pre-Release)
 > Signed & Apple-notarized Native V3 release candidate built from commit `1d3835bbf833508965ce50576a5981850ef630a8` via [release-native.yml run #52757499741](https://github.com/getopenscreen/openscreen/actions/runs/52757499741).
@@ -58,7 +69,7 @@
 > …
 
 ### [0.0.0-native.3.0.0.rc.17](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.17) — OpenScreen 3.0.0-rc.17 (Native V3) _(pre-release)_
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > **OpenScreen 3.0.0-rc.17 (Native V3 Pre-Release)**
 > Signed & Apple-notarized Native V3 release candidate built from commit `2e180b45d1c2eccabc16a6a8037ce35da35f8cf4` via [release-native.yml run #52661388347](https://github.com/getopenscreen/openscreen/actions/runs/52661388347).
@@ -69,7 +80,7 @@
 > …
 
 ### [0.0.0-native.3.0.0.rc.16](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.16) — OpenScreen 3.0.0-rc.16 (Native Preview) _(pre-release)_
-<sub>2026-12-29 · yesterday</sub>
+<sub>2026-12-29 · 2d ago</sub>
 
 > **OpenScreen 3.0.0-rc.16 (Native Preview)**
 > Native V3 preview release for **Windows x64**, **macOS Apple Silicon (Developer ID signed & notarized)**, and **Linux x86_64** built from `697cbb203` (`codex/rc3-native-integration`).
@@ -79,21 +90,13 @@
 > - **Voice Enhance Precision & ACP Cancellation (`#1852`, `#1867`):** Upgraded DeepFilterNet3 attenuation thresholds (`-15 / 35 / 35`) and 30 ms (`1440`-sample) offline export lookahead alignment + final partial-hop flush; ACP `session/cancel` immediately answers pending and late in-flight permission requests cleanly.
 > …
 
-### [0.0.0-native.3.0.0.rc.15](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.15) — OpenScreen 3.0.0-rc.15 (Native Preview) _(pre-release)_
-<sub>2026-12-29 · 2d ago</sub>
-
-> **OpenScreen 3.0.0-rc.15 (Native Preview)**
-> Native V3 preview release for **Windows x64**, **macOS Apple Silicon (Developer ID signed & notarized)**, and **Linux x86_64** built from `d27a5c1f6` (`codex/rc3-native-integration`).
-> **Highlights**
-> - **Pro Webcam Cutout + Apple Silicon CoreML ANE & Cross-OS Export Acceleration:** Offline Apache-2.0 `pp_humansegv2_lite_320x192.onnx` bundled across all 3 OSes, `RGBA16Float` 3×3 RGB Color Guided Filter, 8-tap in-shader edge decontamination, mask-weighted Vogel background blur (zero foreground bleed), macOS CoreML-enabled ONNX Runtime `1.27.1` (`minos 13.0`), 3-OS async non-blocking preview ping-pong, and lookahead parallel export segmentation (`+1.8%` vs Cutout OFF on Apple M1 VideoToolbox + CoreML, `2.00×` speedup on Windows `h264_nvenc`, `+8.6%` on Linux `h264_vaapi`).
-> - **Pure-Rust Speaker Echo Cancellation (AEC3 SSOT across Win/Mac/Linux):** Separated 48 kHz `-voice.wav` and `-system.wav` stems (`sonora` WebRTC AEC3), zero OS volume ducking / Bluetooth A2DP downgrade, non-destructive Audio Inspector toggle, DeepFilterNet3 & Whisper STT synergy, and Preview == Export parity.
-> - **Linux 4K60 PipeWire DMA-BUF/VA-API & Full Hyprland IPC Support:** LINEAR DMA-BUF real `lseek` sizing to VA-API import, threaded `sws_scale_frame`, arrival-slot frame timestamping, instant Device Settings camera/mic stream release, and Hyprland-gated IPC cursor telemetry + `restore_token` + Restart guard.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [docs(readme): add Simplified Chinese README](https://github.com/getopenscreen/openscreen/commit/192e0553727a4760e1be8f24b1b0f6ec7c077f4e) | traewang |
+| 2026-12-31 | [docs(website): address CodeRabbit review on Google/YouTube legal notices](https://github.com/getopenscreen/openscreen/commit/731f00ba5db2b449d8ca5776654388814fd7a9c9) | EtienneLescot |
+| 2026-12-31 | [docs(website): document optional Google Drive and YouTube API sharing](https://github.com/getopenscreen/openscreen/commit/2ea37ad00b49ef5ae28e1a49b255cad1694d8dad) | EtienneLescot |
 | 2026-12-29 | [docs: align PR template pause wording with CONTRIBUTING.md](https://github.com/getopenscreen/openscreen/commit/ac7432253fc5a1addd341ca4183c360135977e71) | EtienneLescot |
 | 2026-12-29 | [docs: pause Electron issues and PRs until v3.0.0 on Jan 12](https://github.com/getopenscreen/openscreen/commit/a53218879d5ff9db8463cafaf0ec7a7ea3c14e90) | EtienneLescot |
 | 2026-12-28 | [fix(plugin): keep setup and shell instructions out of the directory s…](https://github.com/getopenscreen/openscreen/commit/468e5aa3a595866e2aeb894b29c1cfd945b1334a) | EtienneLescot |
@@ -101,9 +104,6 @@
 | 2026-12-28 | [fix(plugin): keep the Claude directory mirror text-only](https://github.com/getopenscreen/openscreen/commit/b2fe4377d12393c96fa36e687de687dcece8cda0) | EtienneLescot |
 | 2026-12-25 | [fix(plugin): drop the Codex manifest from the directory edition](https://github.com/getopenscreen/openscreen/commit/8ac78012e3d48314f4f1326e00fda43825574af7) | claude |
 | 2026-12-25 | [fix(plugin): split prose blocks on quote depth, setext headings and f…](https://github.com/getopenscreen/openscreen/commit/26104910bf0b6975deed1b387ffe05508525369b) | claude |
-| 2026-12-25 | [fix(plugin): check music wording per Markdown block](https://github.com/getopenscreen/openscreen/commit/66871aa6288b5a9ded3cd5b8c27d07445fcab6f4) | claude |
-| 2026-12-25 | [fix(plugin): keep the music check inside one list item](https://github.com/getopenscreen/openscreen/commit/b5c107c64dad7f425b6ed97fc2352e48963f5d9a) | claude |
-| 2026-12-25 | [fix(plugin): catch music generation across a line break](https://github.com/getopenscreen/openscreen/commit/beb1a1f781dafefab432f8848cad1e3bd2170a37) | claude |
 
 [See all commits ↗](https://github.com/getopenscreen/openscreen/commits)
 

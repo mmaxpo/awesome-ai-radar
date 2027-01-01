@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.3k |
-| 🍴 **Forks** | 136 |
+| 🍴 **Forks** | 137 |
 | 🐞 **Open issues + PRs** | [20](https://github.com/ancsemi/Haven/issues) |
-| 💻 **Languages** | JavaScript 82% · HTML 9% · CSS 8% |
+| 💻 **Languages** | JavaScript 83% · HTML 9% · CSS 7% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v4.34.0](https://github.com/ancsemi/Haven/releases/tag/v4.34.0) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 27.5 MB |
+| 💾 **Size** | 27.6 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
 ### [v4.35.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.35.0-beta.2) — Haven 4.35.0-beta.2 _(pre-release)_
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > This is an early access build. It has the same security fixes as Haven 4.34.0, so everyone on early access should update to it.
 > **Fixed**
@@ -45,7 +45,7 @@
 > Everything else is the same as 4.35.0-beta.1.
 
 ### [v4.34.0](https://github.com/ancsemi/Haven/releases/tag/v4.34.0) — Haven 4.34.0
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > This release has security fixes, so please update when you can. It also collects everything from the 4.34.0 early access builds.
 > Haven Desktop 1.11.0 comes out alongside it.
@@ -56,7 +56,7 @@
 > …
 
 ### [v4.35.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.35.0-beta.1) — Haven 4.35.0-beta.1 _(pre-release)_
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > Early access build, for servers with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image. It has everything in 4.34.0-beta.2, plus:
 > **Added**
@@ -67,7 +67,7 @@
 > …
 
 ### [v4.34.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.34.0-beta.2) — Haven 4.34.0-beta.2 _(pre-release)_
-<sub>2026-12-24 · 6d ago</sub>
+<sub>2026-12-24 · 7d ago</sub>
 
 > Early access build. It has everything in 4.34.0-beta.1, plus:
 > **Changed**
@@ -78,7 +78,7 @@
 > …
 
 ### [v4.34.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.34.0-beta.1) — Haven 4.34.0-beta.1 _(pre-release)_
-<sub>2026-12-24 · 7d ago</sub>
+<sub>2026-12-24 · 8d ago</sub>
 
 > Early access build. It has everything in 4.33.0, plus:
 > **Added**
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [Translate image display settings in Brazilian Portuguese (#6061)](https://github.com/ancsemi/Haven/commit/9780b610c71d44851b06177ef0e17edbc8a45c04) | jepharaujo |
-| 2026-12-30 | [Update donor lists](https://github.com/ancsemi/Haven/commit/4c81cc9569456e1da79e4bd67f2dbcd9ef3ab790) | ancsemi |
-| 2026-12-30 | [Release 4.35.0-beta.2](https://github.com/ancsemi/Haven/commit/214ea38d1e92b33a4ff25e3dffa565643e4c88e8) | ancsemi |
-| 2026-12-30 | [Website and changelog: Haven 4.34.0, Desktop 1.11.0](https://github.com/ancsemi/Haven/commit/0a6eb4698640d0a292d85a3521ea45a9a8b113f5) | ancsemi |
-| 2026-12-30 | [Changelog: security fixes for 4.34.0](https://github.com/ancsemi/Haven/commit/295b3d8be4686c267e8985e9f3ac80f0fa2f7f9a) | ancsemi |
-| 2026-12-30 | [Replace three slow text patterns](https://github.com/ancsemi/Haven/commit/a79ba7d19a1744c7e2e79cb8cd586573d1ce375c) | ancsemi |
-| 2026-12-30 | [Await the address check in the password limit](https://github.com/ancsemi/Haven/commit/a00de2d20b08897428f659a179dc580339a25927) | ancsemi |
-| 2026-12-30 | [Take back everything a role opened when it goes](https://github.com/ancsemi/Haven/commit/22d4e2c1cc10d8336cf989c0adf8c705db8113cd) | ancsemi |
-| 2026-12-30 | [Compare channel roles when managing a bot](https://github.com/ancsemi/Haven/commit/6e9852ac0d13229078da6976e104da80c1883fad) | ancsemi |
-| 2026-12-30 | [Leave hidden sub-channels out when a channel is joined](https://github.com/ancsemi/Haven/commit/71026a7b663cdce0d426acc6954a809f911da31c) | ancsemi |
+| 2026-12-31 | [Add webhooks, import and backups to the changelog (#6060)](https://github.com/ancsemi/Haven/commit/8a6d2effaecfeb6ff4d689b494209465406b9046) | ancsemi |
+| 2026-12-31 | [Run webhooks, import, templates and backups on both databases (#6060)](https://github.com/ancsemi/Haven/commit/81e292ba86c5bcfc03190eb150b16c173fc30b2b) | envention-steve |
+| 2026-12-31 | [Update the changelog for the merged database work](https://github.com/ancsemi/Haven/commit/83cc5bd2d457537b7e9e48bd32a0ec0515517c21) | ancsemi |
+| 2026-12-31 | [Match two Portuguese image hints to the English ones (#6061)](https://github.com/ancsemi/Haven/commit/fc2c41ba0aec97cf0e5751d840f5f6746a159d18) | ancsemi |
+| 2026-12-31 | [Skip two upload tests that Windows cannot run (#6057)](https://github.com/ancsemi/Haven/commit/73ec91e8e4e36e81704dbbf909ba7d37896a5f3a) | ancsemi |
+| 2026-12-31 | [Fix photos keeping their location when Windows locks the file](https://github.com/ancsemi/Haven/commit/fe2a16dab18dca634c8daab2fbf74ac8922fd183) | ancsemi |
+| 2026-12-31 | [Run joining, leaving, inviting and removing on both databases (#6058)](https://github.com/ancsemi/Haven/commit/2b5dd13147cbc570dd896774053a0eaf0883580a) | envention-steve |
+| 2026-12-31 | [Run search, media and scheduled messages on both databases (#6056)](https://github.com/ancsemi/Haven/commit/8d3820a12b30d6eb272ad2f79ce4e1501638662e) | envention-steve |
+| 2026-12-31 | [Run chat files, sounds, emojis and stickers on both databases (#6059)](https://github.com/ancsemi/Haven/commit/2484e2cbee28b3266c00d208ef70d9d1effd3987) | envention-steve |
+| 2026-12-31 | [Support AutoMod actions and media cache clearing on PostgreSQL (#6053)](https://github.com/ancsemi/Haven/commit/b94b13cfdc764b43e3172ca28aa24bd0881c0663) | Slyke |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

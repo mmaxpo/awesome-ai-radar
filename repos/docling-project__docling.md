@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 72.6k |
+| ⭐ **Stars** | 72.7k |
 | 🍴 **Forks** | 5.9k |
-| 🐞 **Open issues + PRs** | [1.6k](https://github.com/docling-project/docling/issues) |
+| 🐞 **Open issues + PRs** | [1.7k](https://github.com/docling-project/docling/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `convert` `documents` `pdf` `tables` `document-parser` `document-parsing` `docx` `html` `markdown` `pdf-converter` `pdf-to-json` `pdf-to-text` `pptx` `xlsx` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2024-07-09 |
 | 📦 **Latest release** | [v2.159.2](https://github.com/docling-project/docling/releases/tag/v2.159.2) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 597.0 MB |
+| 💾 **Size** | 597.2 MB |
 | 🌐 **Website** | https://docling-project.github.io/docling |
 
 ## 📦 Recent releases
 
 ### [v2.159.2](https://github.com/docling-project/docling/releases/tag/v2.159.2)
-<sub>2026-12-23 · 7d ago</sub>
+<sub>2026-12-23 · 8d ago</sub>
 
 > **Fix**
 > * **xlsx:** Keep currency codes and units from number formats ([#6157](https://github.com/docling-project/docling/issues/6157)) ([`3b0ef65`](https://github.com/docling-project/docling/commit/3b0ef6576f34952c1d56011614c701a96b3d09f0))
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.159.1](https://github.com/docling-project/docling/releases/tag/v2.159.1)
-<sub>2026-12-16 · 15d ago</sub>
+<sub>2026-12-16 · 16d ago</sub>
 
 > **Fix**
 > * **models:** Align table cell grid offsets with cell geometry ([#4088](https://github.com/docling-project/docling/issues/4088)) ([`84ea4b8`](https://github.com/docling-project/docling/commit/84ea4b8b212ba2a9545485ab654b6970bbad824d))
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.159.0](https://github.com/docling-project/docling/releases/tag/v2.159.0)
-<sub>2026-12-14 · 17d ago</sub>
+<sub>2026-12-14 · 18d ago</sub>
 
 > **Feature**
 > * **service:** Create service models for extraction APIs ([#4218](https://github.com/docling-project/docling/issues/4218)) ([`a6f2a91`](https://github.com/docling-project/docling/commit/a6f2a9112d9590cdb10d144b4aa8c32acb533d88))
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.158.0](https://github.com/docling-project/docling/releases/tag/v2.158.0)
-<sub>2026-12-10 · 20d ago</sub>
+<sub>2026-12-10 · 21d ago</sub>
 
 > **Feature**
 > * **asr:** Add a preset registry and per-request ASR options ([#5546](https://github.com/docling-project/docling/issues/5546)) ([`54bf06c`](https://github.com/docling-project/docling/commit/54bf06cba7bed67b9fdfc5cee71a93a339285f79))
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.157.0](https://github.com/docling-project/docling/releases/tag/v2.157.0)
-<sub>2026-12-08 · 23d ago</sub>
+<sub>2026-12-08 · 24d ago</sub>
 
 > **Feature**
 > * **forms:** Key form fields with a trained classifier ([#5712](https://github.com/docling-project/docling/issues/5712)) ([`dd1a6ec`](https://github.com/docling-project/docling/commit/dd1a6ec60074bfedc70b6abf484896bcfc1ae85d))
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [fix(latex): drop the repeated page rows of longtable (#6193)](https://github.com/docling-project/docling/commit/1cc07d76297dd89c56924fa713b48bf61fbb10fe) | gogul098 |
+| 2026-12-31 | [ci: raise the line limit per file to 2000 (#6476)](https://github.com/docling-project/docling/commit/543dd3db7955d24830fad382de9ccba7e4dfa36c) | PeterStaar-IBM |
+| 2026-12-31 | [fix(pdf): do not add a space after a line-final hyphen in Indic text …](https://github.com/docling-project/docling/commit/379a842ed667610bb14c30afc4fae79765ced46e) | bandivamsikrishnaeddy |
 | 2026-12-31 | [fix(uspto): keep table cells in their column after a row span (#6143)](https://github.com/docling-project/docling/commit/67b0af96d54f524b3c4b332b280305e446fba551) | RaahilRussell |
 | 2026-12-31 | [fix(jats): retain group and literal authors in element citations (#6174)](https://github.com/docling-project/docling/commit/8eb6ae039d24e7ae8e657e4fa612fa91135e9ba6) | carlomarmo |
 | 2026-12-31 | [fix(uspto): keep APS PAL and PA0 paragraphs outside the abstract (#6218)](https://github.com/docling-project/docling/commit/06df96eb173ec69b44d4ce6b10ec641804cffbc7) | carcangar02 |
@@ -101,9 +104,6 @@
 | 2026-12-31 | [fix(mediawiki): keep text after a block on the same line out of code …](https://github.com/docling-project/docling/commit/ccc08c49a6445de07d6fefb2ad3921e9887106c3) | Muhammad-Hassan123 |
 | 2026-12-31 | [fix(mediawiki): keep a section that holds only pictures (#5779)](https://github.com/docling-project/docling/commit/b679a6ca9870cecda9aad96a0af2d7e036661377) | Bensonluo |
 | 2026-12-31 | [fix(mediawiki): show the text of a transliteration template with a sc…](https://github.com/docling-project/docling/commit/de793430779eea70942f37d56fee70e396303c3f) | Kingswithkings |
-| 2026-12-31 | [fix(uspto): preserve tables with indented or multiline opening tags (…](https://github.com/docling-project/docling/commit/3900d2a8e6bb0fd96b7f1177ab1bb33f36057058) | carlomarmo |
-| 2026-12-31 | [fix(xbrl): distinguish numeric facts from different reporting entitie…](https://github.com/docling-project/docling/commit/b0cf2438c336c37e12f19f53a914a6c2223c751b) | carlomarmo |
-| 2026-12-31 | [perf(xbrl): assemble HTML disclosures in a single pass (#6181)](https://github.com/docling-project/docling/commit/7b8e09ce2a60930d321143395160f6ea51eab2fc) | carlomarmo |
 
 [See all commits ↗](https://github.com/docling-project/docling/commits)
 

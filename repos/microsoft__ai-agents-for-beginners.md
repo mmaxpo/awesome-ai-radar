@@ -14,21 +14,23 @@
 | **Why it's worth a look** | 18-lesson AI agents course from Microsoft |
 | **Added** | 2026-11-15 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 84.5k |
-| 🍴 **Forks** | 27.7k |
-| 🐞 **Open issues + PRs** | [14](https://github.com/microsoft/ai-agents-for-beginners/issues) |
+| ⭐ **Stars** | 84.6k |
+| 🍴 **Forks** | 27.8k |
+| 🐞 **Open issues + PRs** | [17](https://github.com/microsoft/ai-agents-for-beginners/issues) |
 | 💻 **Languages** | Jupyter Notebook 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `agentic-framework` `agentic-rag` `ai-agents` `ai-agents-framework` `autogen` `generative-ai` `semantic-kernel` `foundry` `foundry-local` `microsoft-foundry` |
-| 🕒 **Last activity** | 2026-12-19 (11d ago) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2024-11-28 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4089.0 MB |
+| 💾 **Size** | 4089.3 MB |
 | 🌐 **Website** | https://aka.ms/ai-agents-beginners |
 
 ## 📦 Recent releases

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 135.8k |
-| 🍴 **Forks** | 9.2k |
-| 🐞 **Open issues + PRs** | [103](https://github.com/Leonxlnx/taste-skill/issues) |
+| ⭐ **Stars** | 136.1k |
+| 🍴 **Forks** | 9.3k |
+| 🐞 **Open issues + PRs** | [116](https://github.com/Leonxlnx/taste-skill/issues) |
 | 💻 **Languages** | JavaScript 55% · HTML 37% · CSS 8% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `frontend` `agent-skills` `ai-agents` `anti-slop` `cursor` `design-system` `landing-page` `ui-design` `web-design` |
-| 🕒 **Last activity** | 2026-12-28 (2d ago) |
+| 🕒 **Last activity** | 2026-12-28 (3d ago) |
 | 📅 **Created** | 2026-02-19 |
 | 📦 **Latest release** | [v2.6.0](https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.6.0](https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0) — tasteskill v2.6
-<sub>2026-12-17 · 13d ago</sub>
+<sub>2026-12-17 · 14d ago</sub>
 
 > Taste Skill 2.6 helps your coding agent turn a brief into a working website, portfolio or dashboard. It uses the project’s own stack and checks the result in a browser.
 > **[Try the two demos](https://github.com/Leonxlnx/taste-skill/releases/download/v2.6.0/taste-demos-2.6.0.zip)** · Unzip and open either HTML file. Line up two printing inks in Ink Club or turn the wheels on the Orbit desk calendar. Both examples work offline.

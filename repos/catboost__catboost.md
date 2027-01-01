@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 9.3k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [787](https://github.com/catboost/catboost/issues) |
+| 🐞 **Open issues + PRs** | [785](https://github.com/catboost/catboost/issues) |
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
@@ -90,6 +90,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [Bump org.xerial.snappy:snappy-java from 1.1.10.4 to 1.1.10.9 in /catb…](https://github.com/catboost/catboost/commit/64427a29c129c223978c0fed89d79a0b12d3c472) | dependabot[bot] [49699333+dependabot |
+| 2026-12-31 | [Bump com.google.guava:guava from 32.0.0-jre to 33.7.2-jre in /catboos…](https://github.com/catboost/catboost/commit/54fec40530a2193ad1b8f5201e1b4c83e5287b38) | dependabot[bot] [49699333+dependabot |
 | 2026-12-31 | [Don't sync contrib/crates.](https://github.com/catboost/catboost/commit/4dc89263441059ff4ae2d9917b38ac171d7442ba) | andrey-khropov |
 | 2026-12-31 | [Don't sync build/sysincl.](https://github.com/catboost/catboost/commit/5ef208b0d607886d2a48c64e6399a94cf9092c47) | andrey-khropov |
 | 2026-12-31 | [Exclude python 3.9 and 3.10 packages from releases.](https://github.com/catboost/catboost/commit/8a1627e176c97111e67439728f61c3a505088584) | andrey-khropov |
@@ -98,8 +100,6 @@
 | 2026-12-31 | [[Rust] Pass the macOS SDK to build scripts targeting macOS](https://github.com/catboost/catboost/commit/cf958fd4065202099327e90df2bb0c83278af28d) | 4JustMe4 |
 | 2026-12-30 | [Bump ws from 8.23.1 to 8.23.4 in /catboost/python-package/catboost/wi…](https://github.com/catboost/catboost/commit/f7575ed5a3e4b5e3756c2f22c174dc19e10ac67a) | dependabot[bot] [49699333+dependabot |
 | 2026-12-30 | [Bump postcss-selector-parser from 6.1.5 to 6.1.6 in /catboost/python-…](https://github.com/catboost/catboost/commit/7872247e8343ea7ee1ca7bb240815e74801e56c1) | dependabot[bot] [49699333+dependabot |
-| 2026-12-30 | [Preserve JVM crash logs and Surefire reports on CI failures](https://github.com/catboost/catboost/commit/1781277cf310b113cffd3b48fa3ebfe964ec82cb) | SergeevVladislav |
-| 2026-12-30 | [remove conversation stack -> registers -> stack -> registers in some …](https://github.com/catboost/catboost/commit/4e5405bb67e87e822128672a9f865bb2efbc7b63) | ilnurkh |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

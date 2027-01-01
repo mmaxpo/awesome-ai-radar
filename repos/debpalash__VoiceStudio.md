@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 138.6k |
+| ⭐ **Stars** | 139.1k |
 | 🍴 **Forks** | 15.6k |
-| 🐞 **Open issues + PRs** | [18](https://github.com/debpalash/VoiceStudio/issues) |
+| 🐞 **Open issues + PRs** | [25](https://github.com/debpalash/VoiceStudio/issues) |
 | 💻 **Languages** | Python 55% · TypeScript 28% · Kotlin 5% · Swift 5% · JavaScript 5% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `tts` `voice-cloning` `voice-generation` `voice-ai` `ai` `cuda` `mlx` `huggingface` `transcription` `translate` `workflow` `omnivoice-studio` `dubbing` `audiobook` `elevenlabs-alternative` `local-first` `speech-to-text` `text-to-speech` `voicestudio` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-04-09 |
 | 📦 **Latest release** | [v0.6.4-beta.5](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.5) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 252.9 MB |
+| 💾 **Size** | 254.1 MB |
 | 🌐 **Website** | https://voicestudio.sh |
 
 ## 📦 Recent releases
 
 ### [v0.6.4-beta.5](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.5) — v0.6.4-beta.5 — VoiceStudio _(pre-release)_
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.6.4-beta.4](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.4) — v0.6.4-beta.4 — VoiceStudio _(pre-release)_
-<sub>2026-12-28 · 2d ago</sub>
+<sub>2026-12-28 · 3d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.6.4-beta.3](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.3) — v0.6.4-beta.3 — VoiceStudio _(pre-release)_
-<sub>2026-12-28 · 3d ago</sub>
+<sub>2026-12-28 · 4d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.6.4-beta.2](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.2) — v0.6.4-beta.2 — VoiceStudio _(pre-release)_
-<sub>2026-12-26 · 4d ago</sub>
+<sub>2026-12-26 · 5d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.6.4-beta.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.1) — v0.6.4-beta.1 — VoiceStudio _(pre-release)_
-<sub>2026-12-26 · 5d ago</sub>
+<sub>2026-12-26 · 6d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |

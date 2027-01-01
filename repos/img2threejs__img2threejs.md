@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 24.4k |
+| ⭐ **Stars** | 24.5k |
 | 🍴 **Forks** | 2.1k |
-| 🐞 **Open issues + PRs** | [120](https://github.com/img2threejs/img2threejs/issues) |
-| 💻 **Languages** | Python 89% · JavaScript 11% |
+| 🐞 **Open issues + PRs** | [114](https://github.com/img2threejs/img2threejs/issues) |
+| 💻 **Languages** | Python 89% · JavaScript 10% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `3d` `ai-agents` `claude-code` `computer-graphics` `generative` `image-to-3d` `procedural-generation` `threejs` `typescript` `webgl` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v2.6.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.6.1) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 48.9 MB |
+| 💾 **Size** | 49.0 MB |
 | 🌐 **Website** | https://img2threejs.io |
 
 ## 📦 Recent releases
 
 ### [v2.6.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.6.1)
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **Highlights**
 > - **Wind effects.** The weapon VFX library can now make flying wind blades, a tornado and a sweeping gust, carrying petals or leaves, dust and stones. It has 13 effects and 7 ready-made ultimates. See the [wind guide](https://github.com/img2threejs/img2threejs/blob/v2.6.1/docs/vfx/wind.md).
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.6.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.6.0)
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **Highlights**
 > - **Weapon VFX library.** Twelve independent effects, including branching lightning, fire, smoke, destruction, spirits, weapon trails and sound, plus six ready-made presets. They share one set of mobile-to-cinematic budgets and replay exactly from any point. See the [guide](https://github.com/img2threejs/img2threejs/blob/v2.6.0/docs/weapon-vfx.md).
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.5.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.1)
-<sub>2026-12-28 · 3d ago</sub>
+<sub>2026-12-28 · 4d ago</sub>
 
 > **Highlights**
 > - **Optional action runtime.** One action clock drives a ring that follows a socket and a sound the user explicitly enables. A projected-size triangle budget swaps a static mesh for lighter geometry your application supplies, then restores the original up close. See the [guide and example](https://github.com/img2threejs/img2threejs/blob/v2.5.1/docs/action-runtime.md).
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.5.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.0)
-<sub>2026-12-16 · 15d ago</sub>
+<sub>2026-12-16 · 16d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -77,7 +77,7 @@
 > **Full Changelog**: https://github.com/img2threejs/img2threejs/compare/v2.5...v2.5.0
 
 ### [v2.5](https://github.com/img2threejs/img2threejs/releases/tag/v2.5)
-<sub>2026-12-16 · 15d ago</sub>
+<sub>2026-12-16 · 16d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [feat(gates): check a body's width at declared stations along its leng…](https://github.com/img2threejs/img2threejs/commit/f2a5f3d62133f590eb364402680401e79d8c44b0) | hoainho |
+| 2027-01-01 | [fix(character): use the measured head count and face landmarks (#239)](https://github.com/img2threejs/img2threejs/commit/2483f1d8817635caacd2045de1c49c9d22d7e6f8) | hoainho |
+| 2027-01-01 | [fix(cli): print on consoles that are not UTF-8 (#242)](https://github.com/img2threejs/img2threejs/commit/15eb80cd3007512d78d2a76fc81703b3667338eb) | hoainho |
+| 2027-01-01 | [fix(review): stop small images from hashing invented black cells (#226)](https://github.com/img2threejs/img2threejs/commit/67a8d9f05c82dab7fd16e1cca1ff1a57b902e637) | hoainho |
+| 2027-01-01 | [fix(character): keep the head, face and hands whole when a bone turns…](https://github.com/img2threejs/img2threejs/commit/963f73cb0f0025e12a5250cf60de094882ddd7bd) | hoainho |
+| 2027-01-01 | [fix(generator): build parts at the size in dimensions (#241)](https://github.com/img2threejs/img2threejs/commit/811a8d35d8763e47125ec94ddb0cbf6f68fde8b8) | hoainho |
 | 2026-12-31 | [fix(review): cut the same feature from reference and render (#237)](https://github.com/img2threejs/img2threejs/commit/6ea58e11068dcc4fd4bb57730e23b32e258f56d9) | hoainho |
 | 2026-12-31 | [fix(character): join the built-in figure's parts and seat its face fe…](https://github.com/img2threejs/img2threejs/commit/9b81f82c9c50c454f65cb122b36abaeacdb1bfd0) | hoainho |
 | 2026-12-31 | [Merge pull request #234 from img2threejs/fix/issue-74-character-scaffold](https://github.com/img2threejs/img2threejs/commit/6516ceb7fe9f8ea78c2da9cfffde00b7dc695186) | hoainho |
 | 2026-12-31 | [Merge pull request #233 from img2threejs/fix/issue-33-blockout-eviden…](https://github.com/img2threejs/img2threejs/commit/511e5a10430e1ed1756e82b016e965c42a199816) | hoainho |
-| 2026-12-31 | [Merge pull request #238 from img2threejs/fix/issue-165-keep-forced-fa…](https://github.com/img2threejs/img2threejs/commit/1d7d13b69e1416a2940f9e1055fb440aa840f744) | hoainho |
-| 2026-12-30 | [fix(intake): refuse a metal finish for fabric and record replaced val…](https://github.com/img2threejs/img2threejs/commit/16a211aee2b0466888be6700e42deb4794ce770b) | hoainho |
-| 2026-12-30 | [Merge main into fix/issue-165-keep-forced-factory](https://github.com/img2threejs/img2threejs/commit/707fe7032798b74ed4a752d2bb4b318c780e7c4b) | claude |
-| 2026-12-30 | [Merge main into fix/issue-74-character-scaffold](https://github.com/img2threejs/img2threejs/commit/1931d5ab88e01066d522219f5dc388c89f08a08e) | claude |
-| 2026-12-30 | [Merge main into fix/issue-33-blockout-evidence-contract](https://github.com/img2threejs/img2threejs/commit/dfd9dd220ca967230fc1296d004def927695e8cb) | claude |
-| 2026-12-30 | [fix(surface-pass): say how to judge relief on dark matte materials (#…](https://github.com/img2threejs/img2threejs/commit/aa49110171a766d8ef796d1fd4262e7eed47572e) | hoainho |
 
 [See all commits ↗](https://github.com/img2threejs/img2threejs/commits)
 

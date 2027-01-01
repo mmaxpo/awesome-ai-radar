@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.0k |
-| 🍴 **Forks** | 518 |
+| 🍴 **Forks** | 516 |
 | 🐞 **Open issues + PRs** | [9](https://github.com/oomol-lab/pdf-craft/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `document` `ocr` `pdf` `deepseek-ocr` `book-digitization` `deepseek-ocr-2` `document-processing` `ebook` `epub` `epub-translation` `markdown` `pdf-converter` `pdf-parser` `pdf-to-epub` `pdf-to-markdown` `pdf-translation` `python` `scanned-pdf` `text-extraction` `translation` |
-| 🕒 **Last activity** | 2026-12-30 (yesterday) |
+| 🕒 **Last activity** | 2026-12-30 (2d ago) |
 | 📅 **Created** | 2025-02-12 |
 | 📦 **Latest release** | [v2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1)
-<sub>2026-12-12 · 19d ago</sub>
+<sub>2026-12-12 · 20d ago</sub>
 
 > **PDF Craft v2.7.1**
 > PDF Craft 2.7.1 fixes a security issue in PDF write-back by removing local

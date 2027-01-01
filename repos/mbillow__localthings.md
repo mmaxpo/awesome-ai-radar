@@ -21,21 +21,21 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.4k |
-| 🍴 **Forks** | 261 |
-| 🐞 **Open issues + PRs** | [132](https://github.com/mbillow/localthings/issues) |
+| 🍴 **Forks** | 264 |
+| 🐞 **Open issues + PRs** | [97](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-06-30 |
 | 📦 **Latest release** | [v0.45.0](https://github.com/mbillow/localthings/releases/tag/v0.45.0) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 10.6 MB |
+| 💾 **Size** | 12.0 MB |
 
 ## 📦 Recent releases
 
 ### [v0.45.0](https://github.com/mbillow/localthings/releases/tag/v0.45.0)
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > **🚀 Highlights**
 > - **Setup no longer times out in the browser.** Slow setups show a progress screen, then the real result, instead of "Unknown error occurred". (#1339, for #742, #1302)
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.44.0](https://github.com/mbillow/localthings/releases/tag/v0.44.0)
-<sub>2026-12-28 · 3d ago</sub>
+<sub>2026-12-28 · 4d ago</sub>
 
 > **🚀 Highlights**
 > - **Dishwashers keep your settings.** Changing one option no longer turns off drying or Storm Wash. (#1318, for #1317)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.43.0](https://github.com/mbillow/localthings/releases/tag/v0.43.0)
-<sub>2026-12-23 · 8d ago</sub>
+<sub>2026-12-23 · 9d ago</sub>
 
 > **🚀 Highlights**
 > - **Safer diagnostics.** Downloads now redact Wi-Fi passwords, remote-management PINs and other credentials, including inside embedded JSON. See the upgrade notes. Thanks to @Supremumguru! (#1235, #1153, for #1117)
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.42.0](https://github.com/mbillow/localthings/releases/tag/v0.42.0)
-<sub>2026-12-17 · 14d ago</sub>
+<sub>2026-12-17 · 15d ago</sub>
 
 > **🚀 Highlights**
 > - **Family Hub fridges.** The `25K_REF_LCD_FHUB10.0` sets up over Owner-PSK, with an ephemeral source port and per-href reads. Thanks to @Supremumguru and @davewilliamson! (#900, #1081)
@@ -79,7 +79,7 @@
 > …
 
 ### [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0)
-<sub>2026-12-06 · 24d ago</sub>
+<sub>2026-12-06 · 25d ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbar announcements.** `tts.speak`, `media_player.play_media` and announcements play on the soundbar, without the cloud. Samsung's chime always plays first, and clips stop at about 41 s. Thanks to @vmonkey! (#912)
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [Fix a floor-standing AC's display schedule and progress after Start (…](https://github.com/mbillow/localthings/commit/3b9a89bc7c266254ea2e5738b5dc5cb5c451cb18) | mbillow |
+| 2027-01-01 | [Fix triaged issues: pre-shared key menu, rear speaker switches, S90D,…](https://github.com/mbillow/localthings/commit/eb3a32a9e70361e609653befc5e2168b184f34ad) | mbillow |
+| 2027-01-01 | [Back off from an appliance that keeps refusing the handshake (#1398)](https://github.com/mbillow/localthings/commit/65d39c2ab0cea536c92d1a55f90b6e42d1a1995b) | QuiteYellow |
+| 2027-01-01 | [Search for the appliance's plaintext port when the gate allows it (#1…](https://github.com/mbillow/localthings/commit/a71b1466e85200f1606c6cf1ad5cbeabcf7b3c7e) | sir-Unknown |
+| 2027-01-01 | [Remember a resource's interface across a restart (#1409)](https://github.com/mbillow/localthings/commit/92374a7e3c320fd02bb4459564adcfc86556f5d5) | jharris4 |
+| 2027-01-01 | [Pin checkout and the HACS action to release SHAs (#1401)](https://github.com/mbillow/localthings/commit/e44e8d556329ce775a887cd4e616a57748061a12) | adonispd |
 | 2026-12-31 | [Choose which cycle a dishwasher's Download Cycle runs (#1394)](https://github.com/mbillow/localthings/commit/32dc65b52008195c0e909ed4df906e331516e2e5) | mbillow |
 | 2026-12-31 | [Fix triaged issues: FlexWash, dishwasher settings, soundbar, energy t…](https://github.com/mbillow/localthings/commit/3ae5a46a59f5635214f0f5f589d4c504f51c0f61) | mbillow |
 | 2026-12-31 | [Fix what the merged TV and credential changes missed together](https://github.com/mbillow/localthings/commit/09704e434c1cbda568282c0c955574129d356b6e) | mbillow |
 | 2026-12-31 | [Use a second source port after a TV handshake is cut (#1370)](https://github.com/mbillow/localthings/commit/4a2a43ab03ba0bab1479a44093afd65f7c9410ff) | luiseduardonaves |
-| 2026-12-31 | [Show a TV on from its switch read after a restart (#1371)](https://github.com/mbillow/localthings/commit/4ed8626cf85bb4da4f4dadc902c9374c53005d5e) | luiseduardonaves |
-| 2026-12-31 | [docs(credential-acquisition): add Android 15 emulator + relay and vir…](https://github.com/mbillow/localthings/commit/4195677554642c587190d2802accb5882b4c0ade) | rammium |
-| 2026-12-31 | [Add QE65Q6FNA (2018 Tizen 4.0) support via /oic/res metadata backfill…](https://github.com/mbillow/localthings/commit/79e6aa6849072bec67ba1026a35087d757b1a75c) | olaskjeldal |
-| 2026-12-31 | [Read a soundbar's state one href per session-lock hold (#1368)](https://github.com/mbillow/localthings/commit/8aecf747bec3443b6ae17c77077114b89eb6dd47) | Schnillonski |
-| 2026-12-31 | [Keep the cycle select on the course the course-table resource reports…](https://github.com/mbillow/localthings/commit/c17024d50a0afb775dfbdf9019600a57102ac196) | DavidGao520 |
-| 2026-12-31 | [Send another Wake-on-LAN packet when a TV is turned on again (#1369)](https://github.com/mbillow/localthings/commit/21393ebbcc989ed1fb5e330c107b9bfa0e02504c) | luiseduardonaves |
 
 [See all commits ↗](https://github.com/mbillow/localthings/commits)
 

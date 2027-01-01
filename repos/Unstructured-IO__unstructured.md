@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 16.1k |
 | 🍴 **Forks** | 1.5k |
-| 🐞 **Open issues + PRs** | [346](https://github.com/Unstructured-IO/unstructured/issues) |
+| 🐞 **Open issues + PRs** | [359](https://github.com/Unstructured-IO/unstructured/issues) |
 | 💻 **Languages** | HTML 82% · Python 17% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `document-parsing` `machine-learning` `nlp` `ocr` `information-retrieval` `data-pipelines` `ml` `preprocessing` `pdf-to-text` `natural-language-processing` `pdf` `pdf-to-json` `document-image-analysis` `donut` `document-image-processing` `document-parser` `docx` `langchain` `llm` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [0.27.40](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.40)
-<sub>2026-12-20 · 10d ago</sub>
+<sub>2026-12-20 · 11d ago</sub>
 
 > **What's Changed**
 > **Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [0.27.39](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39)
-<sub>2026-12-02 · 29d ago</sub>
+<sub>2026-12-02 · 1mo ago</sub>
 
 > **What's Changed**
 > **Other changes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [feat(chunking): add split_on_sentences to keep sentences whole when s…](https://github.com/Unstructured-IO/unstructured/commit/bf915c6808ee373ec10a034400ab7ea4c36a6137) | tathyasharma |
+| 2026-12-31 | [fix(docx): keep the labels of lists numbered with Chinese, Japanese o…](https://github.com/Unstructured-IO/unstructured/commit/548f9edad794c083fc880cb46112e17c0f55770d) | SUNGMYEONGGI |
+| 2026-12-31 | [fix: Read JSON and NDJSON with a UTF-8 BOM when encoding="utf-8" is s…](https://github.com/Unstructured-IO/unstructured/commit/bc11ab47033345715b163c298d2e3e98027f8c34) | iamnotokaysinceuleft |
+| 2026-12-31 | [fix: retain literal markup in v2 HTML text (#4765)](https://github.com/Unstructured-IO/unstructured/commit/943183402e015017549f9fc1e21e3c74cd02635e) | Afloat16 |
+| 2026-12-31 | [fix(cleaners): extract .webp image URLs (#5134)](https://github.com/Unstructured-IO/unstructured/commit/640db5597634b1a0638592b249fe86b353baf71c) | gagan-baghel |
+| 2026-12-31 | [fix(text): recognize addresses in Washington, D.C. and in cities with…](https://github.com/Unstructured-IO/unstructured/commit/5f953b8315d8dee1e94fe4b974c30501570828f6) | DungNguyen2203 |
 | 2026-12-31 | [fix: honor rounding=0 in metrics helpers (#4852)](https://github.com/Unstructured-IO/unstructured/commit/caf30c23e0050e0c4f73e28ff10aa6fe520dc47d) | feiiiiii5 |
 | 2026-12-31 | [fix(docx): keep the labels of lists numbered with Korean letters (#5129)](https://github.com/Unstructured-IO/unstructured/commit/d0b716a507987af4eff3ab051ac939bf41434d8b) | SUNGMYEONGGI |
 | 2026-12-31 | [fix(cleaners): recognize space-padded days in email timestamps (#5104)](https://github.com/Unstructured-IO/unstructured/commit/8c07d78d243a1487077b2ebb43367c100c5e8c26) | gubanqi |
 | 2026-12-31 | [fix(metrics): promote narrow coordinates before IoU calculations (#4848)](https://github.com/Unstructured-IO/unstructured/commit/da18c4efa839b13d2f25917aa554607477898da8) | Afloat16 |
-| 2026-12-31 | [fix: preserve complete HTML fragments during export (#4763)](https://github.com/Unstructured-IO/unstructured/commit/141a325db5a1084346e11bdbb3cc73160e8ae02d) | Afloat16 |
-| 2026-12-31 | [fix(api): preserve an empty document in batch responses (#4737)](https://github.com/Unstructured-IO/unstructured/commit/6ed62380b3a1a35d9a9ec30a30d040b7bd5c6384) | Afloat16 |
-| 2026-12-31 | [fix(md): keep footnotes that are a single word or URL (#5003)](https://github.com/Unstructured-IO/unstructured/commit/b196277b9d6a1a108ad9d4b3b390cf8e12cee12c) | kkschauhan |
-| 2026-12-29 | [feat(chunking): optionally record the section title of each chunk whe…](https://github.com/Unstructured-IO/unstructured/commit/af6f4ca27de6185ab6430e34b0909126da17fd8c) | Jotis86 |
-| 2026-12-29 | [fix(html): keep fieldset, legend and search text apart from the text …](https://github.com/Unstructured-IO/unstructured/commit/07921e636a0b32cb35b7671ed8078c5746691b5e) | Marcello00921 |
-| 2026-12-29 | [fix: preserve row boundaries in HtmlTable and spreadsheet text (#5049)](https://github.com/Unstructured-IO/unstructured/commit/bbbd7ed355397aea990d559528143ca44b87d7d5) | shivanshjain456 |
 
 [See all commits ↗](https://github.com/Unstructured-IO/unstructured/commits)
 

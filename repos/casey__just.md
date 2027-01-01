@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 37.3k |
-| 🍴 **Forks** | 911 |
+| 🍴 **Forks** | 912 |
 | 🐞 **Open issues + PRs** | [167](https://github.com/casey/just/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-30 (yesterday) |
+| 🕒 **Last activity** | 2026-12-30 (2d ago) |
 | 📅 **Created** | 2016-06-17 |
 | 📦 **Latest release** | [1.60.0](https://github.com/casey/just/releases/tag/1.60.0) — 2026-12-20 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.60.0](https://github.com/casey/just/releases/tag/1.60.0)
-<sub>2026-12-20 · 11d ago</sub>
+<sub>2026-12-20 · 12d ago</sub>
 
 > **Changed**
 > - Replace `dotenvy` with a recursive descent parser ([#3807](https://github.com/casey/just/pull/3807) by [casey](https://github.com/casey))
@@ -58,7 +58,7 @@
 > …
 
 ### [1.58.0](https://github.com/casey/just/releases/tag/1.58.0)
-<sub>2026-08-03 · 4mo ago</sub>
+<sub>2026-08-03 · 5mo ago</sub>
 
 > **Changed**
 > - Surround interoplation expressions with spaces when formatting ([#3685](https://github.com/casey/just/pull/3685) by [casey](https://github.com/casey))

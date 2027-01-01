@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 98.3k |
+| ⭐ **Stars** | 98.6k |
 | 🍴 **Forks** | 15.8k |
-| 🐞 **Open issues + PRs** | [340](https://github.com/cheaper-inference/OmniRoute/issues) |
+| 🐞 **Open issues + PRs** | [435](https://github.com/cheaper-inference/OmniRoute/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 8% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `a2a` `ai-agents` `ai-gateway` `anthropic` `claude` `claude-code` `cline` `codex` `copilot` `cursor` `deepseek` `free-ai` `gemini` `llm-gateway` `mcp` `openai` `openai-proxy` `qwen` `token-saver` `kimi` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-02-13 |
-| 📦 **Latest release** | [v3.8.56](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.56) — 2026-12-24 |
-| 🌿 **Default branch** | `release/v3.8.57` |
-| 💾 **Size** | 4768.1 MB |
+| 📦 **Latest release** | [v3.8.57](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.57) — 2027-01-01 |
+| 🌿 **Default branch** | `release/v3.8.58` |
+| 💾 **Size** | 4794.6 MB |
 | 🌐 **Website** | https://omniroute.online |
 
 ## 📦 Recent releases
 
+### [v3.8.57](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.57)
+<sub>2027-01-01 · today</sub>
+
+> **OmniRoute v3.8.57**
+> _Full per-change ledger: [`CHANGELOG.md` → `[3.8.57]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.57/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.57.md`._
+> **⚠️ Before you upgrade**
+> - **Kubernetes with the Kustomize overlays:** the overlays no longer publish an Ingress, and a new NetworkPolicy blocks traffic from outside the namespace. Before you run `kubectl apply -k`, enable the `ingress-nginx` or `ingress-traefik` component in your overlay and set your host. If you use your own Ingress, gateway, LoadBalancer or NodePort, or monitor from another namespace, add a NetworkPolicy that allows it. Helm installs do not change. (#21640)
+> - **Retired providers:** Clarifai, Lambda AI, Galadriel, CrofAI, PlayHT, `gitlawb-gmi`, MegaBrain and RenderHour are gone. Their connections are switched off, and a request that names one gets a 410; a combo moves on to the next model. Replace them in your apps and combos. Save a `gitlawb-gmi` key under `gitlawb`. A RenderHour model requested without a provider, such as `wan-3.0`, gets a 400 unless another provider serves it. (#24596, #24301, #24313)
+> - **Custom providers and prefixes:** if your custom provider uses `clarifai`, `playht`, `crof`, `galadriel`, `lambda`, `lambda-ai`, `gitlawb-gmi`, `glb-gmi`, `mb`, `megabrain` or `renderhour` as its prefix, its requests now get a 410. A prefix equal to one of the new speech, transcription or rerank providers, such as `lemonfox`, `pinecone` or `tts-ai`, stops serving those requests. Change the prefix, then update combos and API key model lists, blocked models included. (#24580, #24598, #24596, #24301, #24313)
+> …
+
 ### [v3.8.56](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.56)
-<sub>2026-12-24 · 7d ago</sub>
+<sub>2026-12-24 · 8d ago</sub>
 
 > **OmniRoute v3.8.56**
 > _Full per-change ledger: [`CHANGELOG.md` → `[3.8.56]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.56/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.56.md`._
@@ -47,7 +58,7 @@
 > …
 
 ### [v3.8.55](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55)
-<sub>2026-12-06 · 24d ago</sub>
+<sub>2026-12-06 · 25d ago</sub>
 
 > **OmniRoute v3.8.55**
 > _Full per-change ledger: [`CHANGELOG.md` → `[3.8.55]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.55/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.55.md`._
@@ -79,31 +90,20 @@
 > | | |
 > …
 
-### [v3.8.52](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.52)
-<sub>2026-10-19 · 2mo ago</sub>
-
-> **OmniRoute v3.8.52**
-> **1,442 documented changes** — 135 features, 1,112 fixes and 195 maintenance entries from 1,386 commits in the cycle, with **306 external contributors**. Thank you all.
-> 📄 **Complete release notes** (every entry, full description and credit): attached below as `CHANGELOG-v3.8.52.md`, and in [`CHANGELOG.md` → `[3.8.52]`](https://github.com/diegosouzapw/OmniRoute/blob/v3.8.52/CHANGELOG.md).
-> ⚠️ Known at release time: the i18n mirrors of `docs/reference/ENVIRONMENT.md`, `docs/architecture/RESILIENCE_GUIDE.md` and `docs/security/GUARDRAILS.md` (and 11 more sources) lag the English text; the re-translation wave lands in the next cycle (#15306).
-> **📊 Release by the numbers**
-> | | |
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [Merge PR #25153: fix(usage): keep cache_write_tokens in streamed Chat…](https://github.com/cheaper-inference/OmniRoute/commit/a81addfff7b9b5e54a7085d2b62119c0c6b60750) | diegosouzapw |
-| 2026-12-31 | [Merge PR #25154: fix(usage): price summed usage rows without the long…](https://github.com/cheaper-inference/OmniRoute/commit/d8d0c8d88cfd25d2e3150b68bffaeb87f20e5c2b) | diegosouzapw |
-| 2026-12-31 | [Merge PR #24997: refactor: preserve account types across selection st…](https://github.com/cheaper-inference/OmniRoute/commit/ae73a406e23ebf381128a67532bedf1a310d6df4) | diegosouzapw |
-| 2026-12-31 | [Merge PR #24995: refactor: type accessibility violations and contrast…](https://github.com/cheaper-inference/OmniRoute/commit/80b46e15cc7d005ba19d0ad7649a6a389662f449) | diegosouzapw |
-| 2026-12-31 | [Merge PR #24958: refactor: narrow text parts when hoisting system mes…](https://github.com/cheaper-inference/OmniRoute/commit/befdf30eb4d92f003d918ef36df0a48a97937779) | diegosouzapw |
-| 2026-12-31 | [Merge PR #24950: refactor: validate provider availability windows and…](https://github.com/cheaper-inference/OmniRoute/commit/91171469d4ff944a4b0978c60e6f1da2c23086e3) | diegosouzapw |
-| 2026-12-31 | [Merge PR #25083: test: validate runtime and package metadata in the T…](https://github.com/cheaper-inference/OmniRoute/commit/7397bc33166f30dd7d8a1ab9f13b78c9b1b621b5) | diegosouzapw |
-| 2026-12-31 | [Merge PR #25005: test: type custom endpoint path fixtures (@JxnLexn)](https://github.com/cheaper-inference/OmniRoute/commit/003f84a78f1a59293e30ea2b02f5b73d7e066c3b) | diegosouzapw |
-| 2026-12-31 | [Merge PR #25134: fix(quota): parallel Grok Web quota reads send the l…](https://github.com/cheaper-inference/OmniRoute/commit/cf14b94f249c4e0079d528bfd2c784d831171938) | diegosouzapw |
-| 2026-12-31 | [Merge PR #25129: fix(providers): send source photos to KIE in the fie…](https://github.com/cheaper-inference/OmniRoute/commit/46ee1d72fcf9491c122f4f6e7ca8458d39cf076b) | diegosouzapw |
+| 2027-01-01 | [Merge PR #25237: fix(routing): send each combo step with an account o…](https://github.com/cheaper-inference/OmniRoute/commit/cca4562deb8b2c8482bb867c4951cab4d94ea25e) | diegosouzapw |
+| 2027-01-01 | [Merge PR #25214: fix(api): read the thinking of Ollama chat history a…](https://github.com/cheaper-inference/OmniRoute/commit/97eced894f76e9cdd4f3b80387df8316b97e2b76) | diegosouzapw |
+| 2027-01-01 | [Merge PR #25213: fix(cli): name the file that holds the storage key a…](https://github.com/cheaper-inference/OmniRoute/commit/49f1deb4ae3b1cd14ee4135aca506901eec6087e) | diegosouzapw |
+| 2027-01-01 | [Merge PR #25209: fix(compression): keep distinct system prompts and a…](https://github.com/cheaper-inference/OmniRoute/commit/b03324d47076c808ffca5cd6fd987a719a60d894) | diegosouzapw |
+| 2027-01-01 | [Merge PR #25207: fix(api): list a huge limit or offset on keys, provi…](https://github.com/cheaper-inference/OmniRoute/commit/b4944bf584d261b715f71784afc3990b988e4f71) | diegosouzapw |
+| 2027-01-01 | [Merge PR #22139: fix(a2a): honor returnImmediately in message/send an…](https://github.com/cheaper-inference/OmniRoute/commit/9e28d0024fa9e3e7e7a53d353aa33232228d62ed) | diegosouzapw |
+| 2027-01-01 | [Merge branch 'release/v3.8.58' into fix/combo-step-account-provider-2](https://github.com/cheaper-inference/OmniRoute/commit/bc382fb44f2a0f2fed0bc478367d225c3e5900fa) | diegosouzapw |
+| 2027-01-01 | [Merge pull request #25252 from cheaper-inference/chore/derived-bump-v…](https://github.com/cheaper-inference/OmniRoute/commit/419c7fb8efba20c0c7a07925dd5f8e9590ce70a7) | diegosouzapw |
+| 2027-01-01 | [chore(docs): move the derived-facts version to 3.8.58](https://github.com/cheaper-inference/OmniRoute/commit/32b2fe0ff46da66802452b627a678b658a431ff5) | diegosouzapw |
+| 2027-01-01 | [chore(release): open the v3.8.58 cycle](https://github.com/cheaper-inference/OmniRoute/commit/0aeaa468c72a05493bc63399181b1c153714e14c) | diegosouzapw |
 
 [See all commits ↗](https://github.com/cheaper-inference/OmniRoute/commits)
 

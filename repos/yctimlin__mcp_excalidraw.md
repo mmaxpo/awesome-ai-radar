@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 2.8k |
 | 🍴 **Forks** | 326 |
-| 🐞 **Open issues + PRs** | [44](https://github.com/yctimlin/mcp_excalidraw/issues) |
+| 🐞 **Open issues + PRs** | [45](https://github.com/yctimlin/mcp_excalidraw/issues) |
 | 💻 **Languages** | TypeScript 68% · JavaScript 31% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2026-12-31 (yesterday) |
 | 📅 **Created** | 2025-03-16 |
 | 📦 **Latest release** | [v2.2.1](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.2.1) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.2.1](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.2.1) — v2.2.1 — More Reliable Arrows, Labels & Canvas Editing
-<sub>2026-12-31 · today</sub>
+<sub>2026-12-31 · yesterday</sub>
 
 > - **Edit imported diagrams.** Rename a shape or change a connector label and the next export includes the new text. Multiline labels resize around their centers. Moving a shape brings its bound text and arrows along. ([#169](https://github.com/yctimlin/mcp_excalidraw/pull/169), thanks @ruixingshi)
 > - **Keep arrows on course.** Bound arrows retain intermediate waypoints. Elbow arrows keep their right angles when you move or resize a connected shape. ([#153](https://github.com/yctimlin/mcp_excalidraw/pull/153), thanks @ldele, and [#172](https://github.com/yctimlin/mcp_excalidraw/pull/172))
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.1.0](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.1.0) — v2.1.0 — Headless Rendering
-<sub>2026-10-03 · 2mo ago</sub>
+<sub>2026-10-03 · 3mo ago</sub>
 
 > **What's Changed**
 > * Dev by @yctimlin in https://github.com/yctimlin/mcp_excalidraw/pull/11

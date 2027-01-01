@@ -26,84 +26,84 @@
 | 💻 **Languages** | TypeScript 95% · Go 3% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent` `mcp` `agent-harness` `agent-collaboration` `skills` `loop-engineering` `proactive-agent` `super-agent` `personal-assistant` `task-management` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2023-05-21 |
-| 📦 **Latest release** | [v2.3.13-canary.11](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.11) — 2026-12-31 |
+| 📦 **Latest release** | [v2.3.13-canary.16](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.16) — 2027-01-01 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 783.6 MB |
+| 💾 **Size** | 785.9 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
 
-### [v2.3.13-canary.11](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.11) — Desktop Canary v2.3.13-canary.11 _(pre-release)_
-<sub>2026-12-31 · today</sub>
+### [v2.3.13-canary.16](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.16) — Desktop Canary v2.3.13-canary.16 _(pre-release)_
+<sub>2027-01-01 · today</sub>
 
-> **🐤 Canary Build — v2.3.13-canary.11**
+> **🐤 Canary Build — v2.3.13-canary.16**
 > > Automated canary build from `canary` branch.
 > **Commit Information**
-> - Based on changes since `v2.3.13-canary.10`
-> - Commit count: 0
-> - No new commits recorded.
+> - Based on changes since `v2.3.13-canary.15`
+> - Commit count: 10
+> - `d3c56bda4b` ✨ feat(stream-mac): full-screen viewer with a hidden toolbar and the Dock's swipes on the other Mac (#26497) (Innei)
 > …
 
-### [v0.0.0-nightly.pr26395.47855](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr26395.47855) — PR Build v0.0.0-nightly.pr26395.47855 _(pre-release)_
-<sub>2026-12-31 · today</sub>
+### [v2.3.13-canary.15](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.15) — Desktop Canary v2.3.13-canary.15 _(pre-release)_
+<sub>2027-01-01 · today</sub>
+
+> **🐤 Canary Build — v2.3.13-canary.15**
+> > Automated canary build from `canary` branch.
+> **Commit Information**
+> - Based on changes since `v2.3.13-canary.14`
+> - Commit count: 23
+> - `bcb6bb7ed2` 🐛 fix(stream-mac): keep the LAN picture sharp (#26484) (Innei)
+> …
+
+### [v0.0.0-nightly.pr26469.47990](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr26469.47990) — PR Build v0.0.0-nightly.pr26469.47990 _(pre-release)_
+<sub>2027-01-01 · today</sub>
 
 > **PR Build Information**
-> **Version**: `0.0.0-nightly.pr26395.47855`
-> **Release Time**: `2026-12-31T09:01:29.671Z`
-> **PR**: [#26395](https://github.com/lobehub/lobehub/pull/26395)
+> **Version**: `0.0.0-nightly.pr26469.47990`
+> **Release Time**: `2027-01-01T08:17:38.479Z`
+> **PR**: [#26469](https://github.com/lobehub/lobehub/pull/26469)
 > **⚠️ Important Notice**
 > This is a **development build** specifically created for testing purposes. Please note:
 > …
 
-### [v2.3.13-canary.10](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.10) — Desktop Canary v2.3.13-canary.10 _(pre-release)_
+### [v2.3.13-canary.14](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.14) — Desktop Canary v2.3.13-canary.14 _(pre-release)_
 <sub>2026-12-31 · today</sub>
 
-> **🐤 Canary Build — v2.3.13-canary.10**
+> **🐤 Canary Build — v2.3.13-canary.14**
 > > Automated canary build from `canary` branch.
 > **Commit Information**
-> - Based on changes since `v2.3.13-canary.9`
-> - Commit count: 37
-> - `516123fe34` 🐛 fix(model-runtime): let GPT leave out optional tool arguments (#26387) (Arvin Xu)
+> - Based on changes since `v2.3.13-canary.13`
+> - Commit count: 10
+> - `ca7fc7ed4c` 🐛 fix(stream-mac): keep fusion windows aligned on resize and clear dismissed menus (#26447) (Innei)
 > …
 
-### [v0.0.0-nightly.pr26386.47839](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr26386.47839) — PR Build v0.0.0-nightly.pr26386.47839 _(pre-release)_
+### [v2.3.13-canary.13](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.13) — Desktop Canary v2.3.13-canary.13 _(pre-release)_
 <sub>2026-12-31 · today</sub>
 
-> **PR Build Information**
-> **Version**: `0.0.0-nightly.pr26386.47839`
-> **Release Time**: `2026-12-31T07:31:45.085Z`
-> **PR**: [#26386](https://github.com/lobehub/lobehub/pull/26386)
-> **⚠️ Important Notice**
-> This is a **development build** specifically created for testing purposes. Please note:
-> …
-
-### [v2.3.13-canary.9](https://github.com/lobehub/lobehub/releases/tag/v2.3.13-canary.9) — Desktop Canary v2.3.13-canary.9 _(pre-release)_
-<sub>2026-12-30 · today</sub>
-
-> **🐤 Canary Build — v2.3.13-canary.9**
+> **🐤 Canary Build — v2.3.13-canary.13**
 > > Automated canary build from `canary` branch.
 > **Commit Information**
-> - Based on changes since `v2.3.13-canary.8`
-> - Commit count: 5
-> - `e4d62406b4` ✨ feat(streaming): say why a remote view ended, and ask a PC to turn remote control on (#26331) (Innei)
+> - Based on changes since `v2.3.13-canary.12`
+> - Commit count: 2
+> - `a4fa49478a` ♻️ refactor(webhook): limit a workspace's webhooks in total, not per member (#26366) (Arvin Xu)
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [🐛 fix(tool-execution): fix device skill globFiles parsing and filter …](https://github.com/lobehub/lobehub/commit/41d12f3e18a97e794b0c6a2307d3ce799ab01090) | tjx666 |
-| 2026-12-31 | [🐛 fix(auth): relay landingLoadBeacon through /webapi/handoff (#26406)](https://github.com/lobehub/lobehub/commit/fab42d2c59b39291e5848cab43abce0912947577) | tjx666 |
-| 2026-12-31 | [✨ feat(hetero-agent): show quota pace and a run-out forecast in the q…](https://github.com/lobehub/lobehub/commit/9c54cbf56924aba878c30582cd16f678932ced6c) | Innei |
-| 2026-12-31 | [💄 style(locales): add whole-workspace storage cleanup copy (#26411)](https://github.com/lobehub/lobehub/commit/3bb57461464e526992fdf6b9c762b0de180f98ca) | rdmclin2 |
-| 2026-12-31 | [💄 style(sidebar): start Skills in the "More" menu (#26409)](https://github.com/lobehub/lobehub/commit/17ba0231bfe4817bac0e3879e429d864d6e67eaa) | arvinxx |
-| 2026-12-31 | [💄 style(settings): merge Invoices into Usage and move Referral (#26388)](https://github.com/lobehub/lobehub/commit/c6f3b3b069a8446c1f6f4cc3c43698712c1e63c4) | AmAzing129 |
-| 2026-12-31 | [⚡️ perf(realtime): stop Home refetching on every return while server …](https://github.com/lobehub/lobehub/commit/95da30d0c20e5e6cc55a6f0622d79c0148af78ae) | Innei |
-| 2026-12-31 | [💄 style(agent-driver): flatten engine list into a single tagged grid …](https://github.com/lobehub/lobehub/commit/6223f44e0272e57d8cbea815fdc98c33b10df01b) | rdmclin2 |
-| 2026-12-31 | [💄 style(home): wrap long bubbles before moving the portrait (#26400)](https://github.com/lobehub/lobehub/commit/145ba3e2d2bbff864a85b8fcd876db937e00663c) | AmAzing129 |
-| 2026-12-31 | [⚡️ perf(computer-use): upload captures as downscaled lossy WebP with …](https://github.com/lobehub/lobehub/commit/a9021dd55ab2807979500dda8676e88029b7ec28) | nekomeowww |
+| 2027-01-01 | [🐛 fix(chat-input): keep input suggestions working in a workspace with…](https://github.com/lobehub/lobehub/commit/4168e937cf186dda4c484754bbf7bd333d3988e7) | arvinxx |
+| 2027-01-01 | [🐛 fix(conversation): paint opaque background on desktop conversation …](https://github.com/lobehub/lobehub/commit/b324e609b2138a1f02cb21bb5cb62bdb0472b73e) | AmAzing129 |
+| 2027-01-01 | [✨ feat(eval): support inline system prompt, tool_mode and search_mode…](https://github.com/lobehub/lobehub/commit/fe13b20b3388318bc31c31422f0f5ede30e3fa12) | arvinxx |
+| 2027-01-01 | [🔥 test: prune TDD residue cases that guard no behavior (#26507)](https://github.com/lobehub/lobehub/commit/6c7eb9a20f5a5f099f465212164ed80600ee6da0) | Innei |
+| 2027-01-01 | [🐛 fix(model-runtime): name dropped connections of a model request as …](https://github.com/lobehub/lobehub/commit/9c2bdc3db012bd6b1a39f528ac1638941f90ce97) | arvinxx |
+| 2027-01-01 | [✨ feat(desktop): open LobeHub Remote from the macOS app menu (#26505)](https://github.com/lobehub/lobehub/commit/b7ac9183a5b3272a362e8e3233b900d773e67a88) | Innei |
+| 2027-01-01 | [🐛 fix(resource-events): apply knowledge-base restrictions to document…](https://github.com/lobehub/lobehub/commit/d6fefa43f990bf212d4f300a3e1d5c9a9edfbe70) | nekomeowww |
+| 2027-01-01 | [✨ feat(stream-mac): full-screen viewer with a hidden toolbar and the …](https://github.com/lobehub/lobehub/commit/d3c56bda4bdb61fb75c28663bbcfb8e6cae71f0e) | Innei |
+| 2027-01-01 | [✨ feat(cli): complete CRUD, search, and persona commands for lh memor…](https://github.com/lobehub/lobehub/commit/f376b21a35c095c756c3f9a1c45663a85e73999a) | nekomeowww |
+| 2027-01-01 | [🐛 fix(model): validate the model cards a batch update writes (#26501)](https://github.com/lobehub/lobehub/commit/a5006bd9f7331b63bbd34665c5e587fb15a5e7d9) | arvinxx |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

@@ -22,21 +22,63 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [28](https://github.com/pypa/pipenv/issues) |
+| 🐞 **Open issues + PRs** | [9](https://github.com/pypa/pipenv/issues) |
 | 💻 **Languages** | Python 85% · HTML 15% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2017-01-20 |
-| 📦 **Latest release** | [v2026.20.3](https://github.com/pypa/pipenv/releases/tag/v2026.20.3) — 2026-12-30 |
+| 📦 **Latest release** | [v2027.0.3](https://github.com/pypa/pipenv/releases/tag/v2027.0.3) — 2027-01-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 240.6 MB |
+| 💾 **Size** | 241.8 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
+### [v2027.0.3](https://github.com/pypa/pipenv/releases/tag/v2027.0.3) — Release v2027.0.3
+<sub>2027-01-01 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Bug Fixes**
+> - Fixed an issue where bare directory dependencies were incorrectly resolved as non-local during `lock` and `sync` operations, ensuring they are properly treated as local dependencies.
+> ---
+> 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2027.0.2...v2027.0.3
+
+### [v2027.0.2](https://github.com/pypa/pipenv/releases/tag/v2027.0.2) — Release v2027.0.2
+<sub>2027-01-01 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Bug Fixes**
+> - Fixed lock file writes to correctly follow symlinks instead of replacing them.
+> - Fixed staged lock files from conflicting with their backups when they resolve to the same destination.
+> - Restored the `Pipfile` to its original state when `pipenv install -r` fails partway through.
+> - Fixed digest verification to check `sha384` and `sha512` hashes in archive URLs, in addition to `sha256`.
+> …
+
+### [v2027.0.1](https://github.com/pypa/pipenv/releases/tag/v2027.0.1) — Release v2027.0.1
+<sub>2027-01-01 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Bug Fixes**
+> - Fixed `pipenv check` to accept Python version specifiers ending in `"+"`.
+> - Fixed `pipenv check` to read the required Python version from `pyproject.toml`.
+> - Fixed VCS URL handling to preserve `/@` in repository paths.
+> - Fixed VCS URL parsing to read the git ref from the URL path rather than the query string.
+> …
+
+### [v2027.0.0](https://github.com/pypa/pipenv/releases/tag/v2027.0.0) — Release v2027.0.0
+<sub>2026-12-31 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **What's New**
+> **New Commands & Features**
+> - **`pipenv new`** – Scaffold a new project from authoring templates (library with setuptools/hatchling, or application).
+> - **`pipenv version`** – Manage the project version from the command line.
+> - **`pipenv init --package`** – Initialise a project with a named package.
+> …
+
 ### [v2026.20.3](https://github.com/pypa/pipenv/releases/tag/v2026.20.3) — Release v2026.20.3
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Bug Fixes**
@@ -46,64 +88,20 @@
 > ---
 > …
 
-### [v2026.20.2](https://github.com/pypa/pipenv/releases/tag/v2026.20.2) — Release v2026.20.2
-<sub>2026-12-30 · yesterday</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Bug Fixes**
-> **Dependency Resolution & Locking**
-> - Fixed an issue where distribution links that resolve in a cycle were not properly rejected
-> - Fixed an issue where distribution links cycling through a subpath are now correctly rejected
-> - Fixed repeated use of resolved directory links being incorrectly disallowed
-> …
-
-### [v2026.20.1](https://github.com/pypa/pipenv/releases/tag/v2026.20.1) — Release v2026.20.1
-<sub>2026-12-30 · yesterday</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Bug Fixes**
-> **Installation & Uninstall**
-> - Keep dependencies of pinned packages on uninstall
-> - Add upgraded dev editables to dev-packages
-> **Upgrade**
-> …
-
-### [v2026.20.0](https://github.com/pypa/pipenv/releases/tag/v2026.20.0) — Release v2026.20.0
-<sub>2026-12-30 · yesterday</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Bug Fixes**
-> - Fixed duplicate member detection in distribution archives to correctly recognize tar directory entries during sdist checks.
-> - Fixed `pipenv uninstall --skip-lock` to leave an incomplete lockfile unchanged rather than modifying it.
-> - Fixed `pipenv run` to pass the expanded inline `PATH` to child processes, and to use each script step's own `PATH` when resolving its command.
-> - Fixed the dependency graph (`pipenv graph`) to skip dependencies of ignored packages.
-> …
-
-### [v2026.19.0](https://github.com/pypa/pipenv/releases/tag/v2026.19.0) — Release v2026.19.0
-<sub>2026-12-28 · 3d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **What's New**
-> **New Commands**
-> - **`pipenv build`** – Build source and wheel distributions for your project, with a `--build` convenience flag and distribution metadata inspection helpers.
-> - **`pipenv publish`** – Publish distributions to PyPI or a custom repository, with dry-run support, repository resolution, publisher enforcement, and Twine integration. Prompts are now shown correctly and blank destinations are rejected.
-> - **`pipenv attest`** – Verify PyPI PEP 740 attestations for installed packages.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [Merge pull request #7198 from leninworld/test-activated-restores-state](https://github.com/pypa/pipenv/commit/bede693beca3b9fb31fb375690d3eb3a8b0eb22d) | matteius |
-| 2026-12-31 | [Merge pull request #7199 from leninworld/test-sync-pin-checks](https://github.com/pypa/pipenv/commit/aa26f442291ac26ebd04750234d84697f1435de1) | matteius |
-| 2026-12-31 | [test: check that Environment.activated restores interpreter state](https://github.com/pypa/pipenv/commit/87868c16a475e6ab49d875216f5a9c2b60274f1d) | leninworld |
-| 2026-12-31 | [test: cover sync pin checks for string pins and direct references](https://github.com/pypa/pipenv/commit/3091c5a691a5fb5618c9d0f11ac615294fc70a12) | leninworld |
-| 2026-12-31 | [Merge pull request #7186 from Roshan-w/fix/skip-empty-pip-phase](https://github.com/pypa/pipenv/commit/dff637b256cc0d51c14af0101516caab138b52b7) | matteius |
-| 2026-12-31 | [fix: do not run pip on an empty requirements file](https://github.com/pypa/pipenv/commit/31ca885851e3036cbb3fcd345e410afee3e476a6) | Roshan-w |
-| 2026-12-31 | [Merge pull request #7185 from pypa/fix/twine-wrapped-reports](https://github.com/pypa/pipenv/commit/6fb499d2b8fb04774824735222f235e1472ba4c0) | matteius |
-| 2026-12-31 | [fix: recognize wrapped Twine filenames in publish reports](https://github.com/pypa/pipenv/commit/bc3f32631105bf9ad77486836c1b04414f0a4894) | matteius |
-| 2026-12-31 | [Merge pull request #7160 from Mort1d/fix/upgrade-dev-locked-default-pins](https://github.com/pypa/pipenv/commit/30450660fc3bf9c6f0e7e840799961144b863d6a) | matteius |
-| 2026-12-31 | [fix: keep transitive pins under inactive direct requirements](https://github.com/pypa/pipenv/commit/0e59aa013a9e8de1c7b8726589d83f15508cf4fc) | matteius |
+| 2027-01-01 | [Merge pull request #7239 from GivenFLY/fix/pyproject-install-index](https://github.com/pypa/pipenv/commit/fd610bd5424ad37e6b985209a11bee59dbec0481) | matteius |
+| 2027-01-01 | [fix: let --index switch back to the default index](https://github.com/pypa/pipenv/commit/ce7b2ef9345f43fa34f29b9e7f4a0c86e7daea3c) | GivenFLY |
+| 2027-01-01 | [fix: refuse --index for optional dependencies in upgrade](https://github.com/pypa/pipenv/commit/6aa23d9976ad14d24a4f19260db87479030ff669) | GivenFLY |
+| 2027-01-01 | [Merge pull request #7240 from GivenFLY/fix/extras-lock-markers](https://github.com/pypa/pipenv/commit/cec8330d8ea290c911a2a5c4ba6900ea3645a703) | matteius |
+| 2027-01-01 | [fix: find the markers of a candidate without a name](https://github.com/pypa/pipenv/commit/287606c2601cf4b3bc1444057be17d6104798c0e) | GivenFLY |
+| 2027-01-01 | [fix: lock one marker for a package and its extras](https://github.com/pypa/pipenv/commit/adf2d1fac68586ec119bec2493b3b740ba33e26d) | GivenFLY |
+| 2027-01-01 | [fix: keep --index when installing into pyproject.toml](https://github.com/pypa/pipenv/commit/1e719fe887307f261197e8e35bf7029572e46b42) | GivenFLY |
+| 2027-01-01 | [Release v2027.0.3](https://github.com/pypa/pipenv/commit/7347be32abf1cd873af4d85ee821f899861534e6) | matteius |
+| 2027-01-01 | [Bumped version to 2027.0.3.](https://github.com/pypa/pipenv/commit/40e0dfa67f4ffe4b4c1953cb9296b2f96a5c9597) | matteius |
+| 2027-01-01 | [fix: keep bare directory dependencies local during lock and sync](https://github.com/pypa/pipenv/commit/7659e0d82769217c1fb4980a49b75368655bca01) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

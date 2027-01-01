@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.5k |
+| ⭐ **Stars** | 81.6k |
 | 🍴 **Forks** | 5.5k |
-| 🐞 **Open issues + PRs** | [492](https://github.com/colbymchenry/codegraph/issues) |
+| 🐞 **Open issues + PRs** | [499](https://github.com/colbymchenry/codegraph/issues) |
 | 💻 **Languages** | TypeScript 75% · Rust 18% · JavaScript 5% · Svelte 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 83.0 MB |
+| 💾 **Size** | 83.2 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [fix(explore): skip a redundant read when a source outgrows the index …](https://github.com/colbymchenry/codegraph/commit/de8baa1c0f81499d9e47c23f068e0a0020ecdc84) | colbymchenry |
-| 2026-12-31 | [fix(status): report template changes when a Shopify marker is unreada…](https://github.com/colbymchenry/codegraph/commit/c2853529a0d29752a66e69f841cc795f96b4e962) | colbymchenry |
-| 2026-12-31 | [fix(status): keep unreadable files out of reported removals (#4045)](https://github.com/colbymchenry/codegraph/commit/f3623e3f74d42693e84e160f1243ee3416dd948f) | colbymchenry |
-| 2026-12-31 | [fix(status): detect directories replacing explicitly included files (…](https://github.com/colbymchenry/codegraph/commit/1dc76adfd4c912cad432ed2c80df2d85a9a9d245) | colbymchenry |
-| 2026-12-31 | [fix(sync): skip missing Git entries after unstaged deletions (#4042)](https://github.com/colbymchenry/codegraph/commit/05955c3720f637365523eb6ab8feea14354bd63f) | colbymchenry |
-| 2026-12-31 | [fix(status): report tracked deletions before they are staged (#4041)](https://github.com/colbymchenry/codegraph/commit/ea08dfb8d8966c53a82c7e8befbe4fc3726799ed) | colbymchenry |
-| 2026-12-31 | [fix(status): retain indexed files when Git cannot list their folder (…](https://github.com/colbymchenry/codegraph/commit/f9d7c7d01f572badea224d7d2e157547b54bf48f) | colbymchenry |
-| 2026-12-31 | [fix(status): retain inaccessible files during a non-Git scan (#4038)](https://github.com/colbymchenry/codegraph/commit/af3fd8efb9f2d3e3638330889feb314c932b4dc3) | colbymchenry |
-| 2026-12-31 | [fix(status): keep indexed Shopify templates when a full scan cannot r…](https://github.com/colbymchenry/codegraph/commit/ec8fba76b7c730fa83d6e7b07b20f08b5510258a) | colbymchenry |
-| 2026-12-31 | [fix(cfml): keep calls with quoted arguments inside SQL expressions (#…](https://github.com/colbymchenry/codegraph/commit/14b05d6f5d09f4bf5ae718335f927f74d1509258) | colbymchenry |
+| 2027-01-01 | [fix(index): retry a temporarily blocked replacement rebuild marker (#…](https://github.com/colbymchenry/codegraph/commit/b2a2e3b9cec9f72cb798b75bb70175824c013cc8) | colbymchenry |
+| 2027-01-01 | [fix(cpp): recover declarations after a misparsed comparison in a clas…](https://github.com/colbymchenry/codegraph/commit/4b1002507de961e46e7a0b4f812f2c7519d21472) | colbymchenry |
+| 2027-01-01 | [fix(index): retry temporary cleanup failures after an interrupted reb…](https://github.com/colbymchenry/codegraph/commit/d520f7477feb93f0cde7f31b8b03c757576f67e8) | colbymchenry |
+| 2027-01-01 | [fix(mcp): report a rebuilt project ready once searches can use it (#4…](https://github.com/colbymchenry/codegraph/commit/f4f2ecfa249d570f6c04787dd09ecd303ec7d852) | colbymchenry |
+| 2027-01-01 | [fix(ruby): keep receiver constants with the enclosing method (#4075)](https://github.com/colbymchenry/codegraph/commit/b50ce2f034af360b2903b6dbd36a1f0be91bcc88) | colbymchenry |
+| 2027-01-01 | [fix(cfml): recognize query calls across comments and whitespace (#4072)](https://github.com/colbymchenry/codegraph/commit/5e568f1c70e0bce246751668016c147551ee8695) | colbymchenry |
+| 2027-01-01 | [fix(objcpp): distinguish reference-returning prototypes from calls (#…](https://github.com/colbymchenry/codegraph/commit/1edc68da714260395e18c9b0afef65ebfabfde93) | colbymchenry |
+| 2027-01-01 | [fix(ruby): keep delayed default arguments with their declaring method…](https://github.com/colbymchenry/codegraph/commit/7ffb996d7d83084697eb43e4916728a50249f76a) | colbymchenry |
+| 2027-01-01 | [fix(swift): consume explicit semicolons after whitespace (#4069)](https://github.com/colbymchenry/codegraph/commit/31c9952a8159831ba037d7725b445b3e248b8e34) | colbymchenry |
+| 2027-01-01 | [fix(ruby): retain class and module methods after a quoted append (#4068)](https://github.com/colbymchenry/codegraph/commit/583606cd3a0ba416a7baeb5c67e3d845d1eec008) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 125.9k |
-| 🍴 **Forks** | 20.9k |
-| 🐞 **Open issues + PRs** | [6.8k](https://github.com/paperclipai/paperclip/issues) |
+| ⭐ **Stars** | 126.1k |
+| 🍴 **Forks** | 21.0k |
+| 🐞 **Open issues + PRs** | [6.9k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 93% · JavaScript 3% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0) — 2026-12-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 703.9 MB |
+| 💾 **Size** | 708.8 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0)
-<sub>2026-12-22 · 8d ago</sub>
+<sub>2026-12-22 · 9d ago</sub>
 
 > **Paperclip v2026.1221.0**
 > > Released: 2026-12-21
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0)
-<sub>2026-12-14 · 16d ago</sub>
+<sub>2026-12-14 · 17d ago</sub>
 
 > **Paperclip v2026.1214.0**
 > > Released: 2026-12-14
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · 28d ago</sub>
+<sub>2026-12-03 · 29d ago</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -69,7 +69,7 @@
 > …
 
 ### [v2026.1207.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1207.0)
-<sub>2026-12-08 · 23d ago</sub>
+<sub>2026-12-08 · 24d ago</sub>
 
 > **Paperclip v2026.1207.0**
 > > Released: 2026-12-07
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [fix(e2e): open project tasks from the chat header after reload (#28325)](https://github.com/paperclipai/paperclip/commit/e4793e22dd75b7546d67dd5c193c3ed6e2020902) | cryppadotta |
-| 2026-12-31 | [fix(chat): wait for current run data before restoring Stop (#28326)](https://github.com/paperclipai/paperclip/commit/debf15330b3b53af1e3d91f111fb26654693571c) | cryppadotta |
-| 2026-12-31 | [fix(dot): rescan pending offers between callback attempts (#28324)](https://github.com/paperclipai/paperclip/commit/751163328bae32975c436293ab9baa1460059c5a) | cryppadotta |
-| 2026-12-31 | [fix(observability): measure Dot callback preflight (#28321)](https://github.com/paperclipai/paperclip/commit/69fc32981b719c68e834605ec02cb2ecdc21d79b) | cryppadotta |
-| 2026-12-31 | [fix(muse): distinguish receipt handoff from lost authority (#28309)](https://github.com/paperclipai/paperclip/commit/c4e1384fd0501a1631ce7eb82c20641c4d9a34af) | cryppadotta |
-| 2026-12-31 | [fix(runner): recover Dot and Claude Duet reads during controller hand…](https://github.com/paperclipai/paperclip/commit/e9db44547ea0b67d8cf5fbd21078a7dd75ea61b9) | cryppadotta |
-| 2026-12-31 | [fix(observability): correlate Dot callback attempts with assignment p…](https://github.com/paperclipai/paperclip/commit/140dfc09b8ebb6dff5fd032285ceb4e3b4b74d9d) | cryppadotta |
-| 2026-12-31 | [fix(grok): send prior chat replies once and align completion instruct…](https://github.com/paperclipai/paperclip/commit/ead706f6ab6dcd88a8b61641cf109056925502ed) | cryppadotta |
-| 2026-12-31 | [fix(heartbeat): fallback to active environment on inactive instance d…](https://github.com/paperclipai/paperclip/commit/58cc93253e486813367e883380f16c51cb188379) | cryppadotta |
-| 2026-12-31 | [fix(telemetry): classify low-trust boundary denials as missing_access…](https://github.com/paperclipai/paperclip/commit/77b252345fc0e51157a14efe4a2a90e1b54677dc) | cryppadotta |
+| 2027-01-01 | [fix(runner): preserve last resume error when released claim reconcili…](https://github.com/paperclipai/paperclip/commit/547bcc25c5aebad4a4d128058be81b04bdfc5ecc) | cryppadotta |
+| 2027-01-01 | [fix(github): expire pending actions for superseded automatic reviews …](https://github.com/paperclipai/paperclip/commit/19e0cd36efacefe54f94bf2c737cf74e1a0b01b9) | cryppadotta |
+| 2027-01-01 | [test(server): allow CI scheduling headroom for 50ms DB RTT warm prepa…](https://github.com/paperclipai/paperclip/commit/8b72264151e8c795838124d8c6f7e807ff9223ff) | cryppadotta |
+| 2027-01-01 | [fix(runner): explain how to recover from denied read-only tool search…](https://github.com/paperclipai/paperclip/commit/1435d731783bb00bf9701587a71654d4438a0bb8) | cryppadotta |
+| 2027-01-01 | [fix(runner): show how to filter the list_agents actors array (#28491)](https://github.com/paperclipai/paperclip/commit/6e876c117878c4529c8edb6d20d1e463571cdeca) | cryppadotta |
+| 2027-01-01 | [fix(dot): finish manual plugin setup after connecting first (#28474)](https://github.com/paperclipai/paperclip/commit/db806459128156b75962108486855e27ca4d8e5b) | cryppadotta |
+| 2027-01-01 | [fix(dot): skip pickup reminders while acceptance is unresolved (#28473)](https://github.com/paperclipai/paperclip/commit/e7899d1da6cea38f8e02a3a280d7305ab2c74b01) | cryppadotta |
+| 2027-01-01 | [fix(mcp): link Grok replies to runs and measure request handling for …](https://github.com/paperclipai/paperclip/commit/1c84665f1e7507f4b6697adb9bfc36f2b779ede4) | cryppadotta |
+| 2027-01-01 | [fix(chat): warn before retrying expired Dot and Grok work (#28463)](https://github.com/paperclipai/paperclip/commit/2dcdf242513d218cc1761791b7682b8f35273bbf) | cryppadotta |
+| 2027-01-01 | [perf(issues): bundle blocked-inbox liveness reads and preload blocker…](https://github.com/paperclipai/paperclip/commit/f706fd3519414997881b25754c58551cb87d3535) | cryppadotta |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

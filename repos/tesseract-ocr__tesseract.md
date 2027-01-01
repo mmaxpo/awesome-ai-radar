@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 78.2k |
 | 🍴 **Forks** | 11.0k |
-| 🐞 **Open issues + PRs** | [520](https://github.com/tesseract-ocr/tesseract/issues) |
+| 🐞 **Open issues + PRs** | [521](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 95% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
-| 🕒 **Last activity** | 2026-12-29 (2d ago) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2014-08-12 |
 | 📦 **Latest release** | [5.5.6](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [5.5.6](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6)
-<sub>2026-12-19 · 11d ago</sub>
+<sub>2026-12-19 · 12d ago</sub>
 
 > **What's Changed**
 > This release fixes many crashes, memory errors, endless loops and long run times with crafted images, model files or parameter values. Most of them were found by a security scan and by OSS-Fuzz. All users should update.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-29 | [Correct the comment on ErrorCounter::ComputeRates](https://github.com/tesseract-ocr/tesseract/commit/ede20859cf5d648ffe9f0874763ada25848769b9) | alpargarib |
-| 2026-12-29 | [Print the total error rates in ErrorCounter::ReportErrors](https://github.com/tesseract-ocr/tesseract/commit/1d8114f7d33027f10bc680815f0e0cff5ac393fc) | alpargarib |
-| 2026-12-29 | [Accept a hyphen in commit author names of several words](https://github.com/tesseract-ocr/tesseract/commit/6411df33a58fa2e2ae5a39e44544f6e9ac5d8ceb) | stweil |
-| 2026-12-29 | [Run the commit author check without approval and ask for a real name](https://github.com/tesseract-ocr/tesseract/commit/7f95e5645171df8bf67ea75f44fcd42334e5725a) | stweil |
-| 2026-12-25 | [Remove error handling which cannot fail from Trie](https://github.com/tesseract-ocr/tesseract/commit/a924623e6fde8a75bbbec4c642c9eea509b231e1) | stweil |
-| 2026-12-25 | [Remove unused colour code from ColPartition and ImageFind](https://github.com/tesseract-ocr/tesseract/commit/332bc188cc257c92030dc8cc09e115722e8640d0) | stweil |
-| 2026-12-25 | [Make constructors with one argument explicit](https://github.com/tesseract-ocr/tesseract/commit/b1292d17c8c355c421ecebee20055ca78027b2d5) | stweil |
-| 2026-12-25 | [Remove redundant conditions and assignments](https://github.com/tesseract-ocr/tesseract/commit/c0b4615035653006997877d87072480ebe28fb13) | stweil |
-| 2026-12-25 | [Handle self-assignment in C_OUTLINE::operator=](https://github.com/tesseract-ocr/tesseract/commit/c0b43830d5e69e137f31548a7feeb2297c2f8594) | stweil |
-| 2026-12-25 | [Fix buffer overflow in ScrollView::AddEscapeChars](https://github.com/tesseract-ocr/tesseract/commit/253218a5199a68e8493b0a425a581d75220ef8f8) | stweil |
+| 2027-01-01 | [Initialize all members of PdfWord in the PDF renderer (#4872)](https://github.com/tesseract-ocr/tesseract/commit/fa446d53026e8334331d1c5d9af88b85cda36903) | stweil |
+| 2026-12-31 | [Evaluate conditions only once for debug output and assertion](https://github.com/tesseract-ocr/tesseract/commit/60f3289ef16bef40cd9c0804efb47ba93c166683) | stweil |
+| 2026-12-31 | [Use ASSERT_HOST_MSG for messages followed by ASSERT_HOST(false)](https://github.com/tesseract-ocr/tesseract/commit/dcf811ce5a350ededb124a4131bee62efc43b83f) | stweil |
+| 2026-12-31 | [Remove assertion which cannot fail from fixed_pitch_words](https://github.com/tesseract-ocr/tesseract/commit/7c084aeb4a72fd77728920208b9d9a93a2258a91) | stweil |
+| 2026-12-31 | [Don't abort if the old traineddata cannot be loaded](https://github.com/tesseract-ocr/tesseract/commit/2e99c33e6413f13a93cdf71e4c38bbbf33964012) | stweil |
+| 2026-12-31 | [Make ASSERT_HOST_MSG a single statement and use it more](https://github.com/tesseract-ocr/tesseract/commit/e1edc6a854a30c755d6f3ff3edd6e70fb4149936) | stweil |
+| 2026-12-31 | [Create the fonts for debug images only when they are needed](https://github.com/tesseract-ocr/tesseract/commit/0cd9f8158087cb892631d6030c2ba0bb1ef0aa92) | stweil |
+| 2026-12-31 | [Fix output of --version for Leptonica without image libraries](https://github.com/tesseract-ocr/tesseract/commit/2b7133235e6a79051140a58a2e31d1385cdeecae) | stweil |
+| 2026-12-31 | [Don't throw an exception for a missing tessdata directory](https://github.com/tesseract-ocr/tesseract/commit/4113e182bf3d96bc4f7a2adced45073f689280ff) | stweil |
+| 2026-12-31 | [Delete copy operations of classes which own resources (#4854)](https://github.com/tesseract-ocr/tesseract/commit/2abfcad8dbefed1583d8e861830fb8d321c6d208) | stweil |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 100.0k |
 | 🍴 **Forks** | 27.1k |
-| 🐞 **Open issues + PRs** | [15.0k](https://github.com/vllm-project/vllm/issues) |
-| 💻 **Languages** | Python 86% · Rust 7% · Cuda 3% · C++ 3% |
+| 🐞 **Open issues + PRs** | [15.1k](https://github.com/vllm-project/vllm/issues) |
+| 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 465.6 MB |
+| 💾 **Size** | 466.2 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.36.0](https://github.com/vllm-project/vllm/releases/tag/v0.36.0)
-<sub>2026-12-25 · 6d ago</sub>
+<sub>2026-12-25 · 7d ago</sub>
 
 > **v0.36.0**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · 23d ago</sub>
+<sub>2026-12-08 · 24d ago</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.33.0rc3](https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3) — v0.33.0
-<sub>2026-11-02 · 1mo ago</sub>
+<sub>2026-11-02 · 2mo ago</sub>
 
 > **v0.33.0**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [[XPU][CI] Schedule V1 Executor + Worker job on 24 GiB+ (B60/B70) GPUs…](https://github.com/vllm-project/vllm/commit/a1171507b8dcefa02f6d624dcf9aad34252d2b81) | zhenwei-intel |
-| 2026-12-31 | [[Bugfix] FP8: keep layers inside modules_to_not_convert modules unqua…](https://github.com/vllm-project/vllm/commit/e6830e1a2f56ef2b52d3385d98c00598032a00a0) | nikheal2 |
-| 2026-12-31 | [[MM] Support mm_device_do_normalize for Molmo3 (#75927)](https://github.com/vllm-project/vllm/commit/c59888916aa64b177dce4c85593938e05574315a) | yarikama |
-| 2026-12-31 | [[Misc] Align EVS license notice with Apache-2.0 (#79130)](https://github.com/vllm-project/vllm/commit/7a9a188badefb7ba70ca70c45627dd1ef235ace4) | PeganovAnton |
-| 2026-12-31 | [[Bugfix][KV Offload] Keep KVCR shutdown safe after progress failure (…](https://github.com/vllm-project/vllm/commit/20ead72c7f19a0247b33ed062f943e063600c632) | Viror-Huang |
-| 2026-12-31 | [[Perf][MoE] Tune batch-invariant Qwen3-30B FP8 on Hopper (#78510)](https://github.com/vllm-project/vllm/commit/50d868fc9ddf54a4141afc628eb9c8c5cb45e492) | amazingljd |
-| 2026-12-31 | [[Bugfix][KV Offload] Drop retention lease when refresh prunes all key…](https://github.com/vllm-project/vllm/commit/c43b5581f8613304eccd389e6c80a8fab0e639e7) | kaitzu868 |
-| 2026-12-31 | [[Bugfix][Mistral5] Pad indexer heads when DeepGEMM scoring is active …](https://github.com/vllm-project/vllm/commit/9d63e1a5c4216c4f4eddfacec29d8f6e174a3b89) | he-yufeng |
-| 2026-12-31 | [[Bugfix][KV Offload] Finish pending drains when the manager goes idle…](https://github.com/vllm-project/vllm/commit/2a224176815a58b759e066660d561aed13f860e5) | clud32 |
-| 2026-12-31 | [[Bugfix][Mistral5][PD] Override get_kv_cache_spec for GDP conv state …](https://github.com/vllm-project/vllm/commit/59bea53bf715bd61667f7d7de1cbc3fafb353021) | NickLucche |
+| 2027-01-01 | [[Refactor][MRV2] Match batch shapes before CUDA graph capture (#78041)](https://github.com/vllm-project/vllm/commit/537c0cbd2dfb611dcb7841b1380139688450a2fd) | yiz-liu |
+| 2027-01-01 | [[Hardware] Admit sm_110 (Thor) into SM100-family build and runtime ga…](https://github.com/vllm-project/vllm/commit/2bd4b40edc0d99aff90c8cb5eb1e98f8824eab68) | idemetriss |
+| 2027-01-01 | [[Refactor][MRV2] Let each component release its own CUDA graphs (#76697)](https://github.com/vllm-project/vllm/commit/c125c4055fccec87d4de4b8cc93a364bfeadae89) | yiz-liu |
+| 2027-01-01 | [[Bugfix][AuxOutput] Keep whole-prompt KV loads for windows past the p…](https://github.com/vllm-project/vllm/commit/06d9cb878957df063b8d6b2c21452fa47e630fa3) | aoshen02 |
+| 2027-01-01 | [[Perf][KV Offload] Transfer commit pins directly and batch first-dema…](https://github.com/vllm-project/vllm/commit/04eaaa35cab637a65c5d659ab188c4c0a61fe6c7) | 6Riemann9 |
+| 2027-01-01 | [[Bugfix][KV Offload] Protect pending stores from unordered MultiConne…](https://github.com/vllm-project/vllm/commit/3b007229bd8881d90e838c639b96edf70099245c) | 1ucayu |
+| 2027-01-01 | [[Bugfix][KV Offload] Inherit backpressure defaults in secondary tier …](https://github.com/vllm-project/vllm/commit/7fc8550e6e7c3f0f25706f1f0572f350a3fb6ff1) | junli1026 |
+| 2027-01-01 | [[Fast Start][Refactor] Structure WeightCacheKey into per-config sub-k…](https://github.com/vllm-project/vllm/commit/81bbbf20617a0de269266b99bf06a8685af13c17) | Isotr0py |
+| 2027-01-01 | [[Perf][KV Offload] Skip idle write-candidate tracking and preemption …](https://github.com/vllm-project/vllm/commit/05aa931de1e7e56bccccb4e2290082c42f35f098) | Jad-yehya |
+| 2027-01-01 | [[Refactor][KV Offload] Use public accessors across internal kv_offloa…](https://github.com/vllm-project/vllm/commit/2c464bc9ffe2e3772c8d2d059e3575fc436c28b5) | 6Riemann9 |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

@@ -14,21 +14,23 @@
 | **Why it's worth a look** | SponsorBlock (skip sponsor segments) on TV YouTube apps |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 7.5k |
-| 🍴 **Forks** | 362 |
+| 🍴 **Forks** | 363 |
 | 🐞 **Open issues + PRs** | [91](https://github.com/dmunozv04/iSponsorBlockTV/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `python` `appletv` `youtube` `sponsorblock` `chromecast` `roku` `tizen-tv` `androidtv` `samsungtv` |
-| 🕒 **Last activity** | 2026-12-07 (23d ago) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2022-01-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/dmunozv04/iSponsorBlockTV/releases/tag/v2.11.0) — 2026-08-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 0.6 MB |
+| 💾 **Size** | 0.7 MB |
 
 ## 📦 Recent releases
 

@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 117.4k |
-| 🍴 **Forks** | 11.5k |
-| 🐞 **Open issues + PRs** | [282](https://github.com/heygen-com/hyperframes/issues) |
+| ⭐ **Stars** | 117.9k |
+| 🍴 **Forks** | 11.6k |
+| 🐞 **Open issues + PRs** | [261](https://github.com/heygen-com/hyperframes/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `animation` `ffmpeg` `gsap` `html` `mcp` `puppeteer` `rendering` `typescript` `ai-agents` `claude-code` `html-to-video` `motion-graphics` `video-editor` `agent-skills` `ai-video` `ai-video-editor` `remotion-alternative` `video-editing` `video-generation` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-03-10 |
-| 📦 **Latest release** | [v0.10.84](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.84) — 2026-12-31 |
+| 📦 **Latest release** | [v0.10.85](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.85) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 600.9 MB |
 | 🌐 **Website** | https://hyperframes.studio |
 
 ## 📦 Recent releases
 
-### [v0.10.84](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.84)
+### [v0.10.85](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.85)
 <sub>2026-12-31 · today</sub>
+
+> **HyperFrames v0.10.85**
+> Released on 2026-12-31.
+> On Windows, preview no longer misses saves when many files change at once. Installing every skill no longer copies the docs folder.
+> **Preview**
+> - On Windows, preview no longer misses saves when many files change at once. Before, an open tab could keep showing the old version. ([55c9292a83](https://github.com/heygen-com/hyperframes/commit/55c9292a833dfe36bfc8c906b252c5450185b479), [#11329](https://github.com/heygen-com/hyperframes/pull/11329))
+> - On Windows, preview also notices files saved, deleted or renamed while it is starting up. This gap was found by reading the code and simulating it, and was not measured on Windows. ([e988adeedc](https://github.com/heygen-com/hyperframes/commit/e988adeedce2405a4b464cc926f246ccdea631b6), [#11332](https://github.com/heygen-com/hyperframes/pull/11332))
+> …
+
+### [v0.10.84](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.84)
+<sub>2026-12-31 · yesterday</sub>
 
 > **HyperFrames v0.10.84**
 > Released on 2026-12-31.
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.10.83](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.83)
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > **HyperFrames v0.10.83**
 > Released on 2026-12-30.
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.10.82](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.82)
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > **HyperFrames v0.10.82**
 > Released on 2026-12-29.
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.10.81](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.81)
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **HyperFrames v0.10.81**
 > Released on 2026-12-29.
@@ -79,31 +90,20 @@
 > - When you reopen a project after an interrupted Undo, Studio keeps any newer file saved under the same name. ([11a0859323](https://github.com/heygen-com/hyperframes/commit/11a0859323e875622f03af2b214cf1be46cd0fe4), [#11156](https://github.com/heygen-com/hyperframes/pull/11156))
 > …
 
-### [v0.10.80](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.80)
-<sub>2026-12-28 · 3d ago</sub>
-
-> **HyperFrames v0.10.80**
-> Released on 2026-12-28.
-> Two renders started in the same second now get separate default filenames. Studio and the CLI also preserve edits made while a save or media check is in progress.
-> **Breaking change for scripts**
-> - Default render filenames now include a random suffix after the timestamp so simultaneous renders get separate files. If your script predicts the filename, pass `--output renders/final.mp4` instead. Give concurrent runs distinct paths. For a single background render, read `outputPath` from `--background --json`. ([d92ee43a66](https://github.com/heygen-com/hyperframes/commit/d92ee43a660fdd573ab11afe79436adedaadf991), [#11159](https://github.com/heygen-com/hyperframes/pull/11159))
-> - `hyperframes diff` now writes each moment's cell, original and yours pictures to `worst-cells/` in the `--out` folder. The sheet stays at `worst.jpg`, and a run with no worst moments removes it. Read the paths from `worst[].cell.picture` and `sheet` in the `--json` result. Pictures left at the top level by earlier versions are not removed or updated. ([24d6e14a12](https://github.com/heygen-com/hyperframes/commit/24d6e14a12860d9c538c83027d4905c6eaa68d77), [#11153](https://github.com/heygen-com/hyperframes/pull/11153))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [chore(catalog): publish generated catalog (#11316)](https://github.com/heygen-com/hyperframes/commit/b091a57706427a78f4cd726f586db7e374536c82) | heygen-ci-sync[bot] |
-| 2026-12-31 | [fix(docs): keep apostrophes in the catalog's copy-paste examples (#11…](https://github.com/heygen-com/hyperframes/commit/87c38af42a5fd093db01f893347548504372e987) | jrusso1020 |
-| 2026-12-31 | [fix(docs): show the panel on catalog pages that only have a recorded …](https://github.com/heygen-com/hyperframes/commit/94bbc8d97f8870dcab361821a6e9a3b9d60bc3be) | jrusso1020 |
-| 2026-12-31 | [fix(registry): show a plain apostrophe in the Chat Thread default mes…](https://github.com/heygen-com/hyperframes/commit/fac922613eaec94df92d3f48b697bea54fc1c4c5) | jrusso1020 |
-| 2026-12-31 | [docs(determinism): say which frames can still differ between renders …](https://github.com/heygen-com/hyperframes/commit/28237ed7e82f60b412720f2ec8e76fe97b20c9ff) | miguel-heygen |
-| 2026-12-31 | [chore: release v0.10.84 (#11314)](https://github.com/heygen-com/hyperframes/commit/4dd2af4ff563dc07decdb00600a71f67bc340331) | miguel-heygen |
-| 2026-12-31 | [test(engine): stall page counts pass in any test order (#11309)](https://github.com/heygen-com/hyperframes/commit/0a49bfbf7d9ae8bfc3f9c3aea8672060382e93d0) | miguel-heygen |
-| 2026-12-30 | [chore(catalog): publish generated catalog (#10718)](https://github.com/heygen-com/hyperframes/commit/0a4e9f54e12448b0d9e22de4dd6093311ac2f4b8) | heygen-ci-sync[bot] |
-| 2026-12-30 | [fix(engine): make BeginFrame frames independent of the frames drawn b…](https://github.com/heygen-com/hyperframes/commit/fc0454cbdfb4ee45fcb635747dcab0e52152d846) | miguel-heygen |
-| 2026-12-30 | [fix(docs): make catalog previews load in current player versions (#11…](https://github.com/heygen-com/hyperframes/commit/222131bce54207a36b24f393a3323dc616b210f2) | jrusso1020 |
+| 2027-01-01 | [fix(cli): a render with a browser no longer waits for another Chrome …](https://github.com/heygen-com/hyperframes/commit/b458ab34d1acc6dd497383ac9dd2ccfca9172247) | miguel-heygen |
+| 2027-01-01 | [fix(parsers): match quoted CSS urls that contain parentheses or the o…](https://github.com/heygen-com/hyperframes/commit/871057d253e35c28b66082717dfb49ccb37e9592) | kevin9327 |
+| 2027-01-01 | [test(ci): play a new project's preview in Chrome and fail on an error…](https://github.com/heygen-com/hyperframes/commit/c0bbaa3378f49d4e98899d44aa98d01d72a2ba69) | miguel-heygen |
+| 2027-01-01 | [fix(studio): the gradient strip shows its own colours to the edge (#1…](https://github.com/heygen-com/hyperframes/commit/ef0547fe2781e0638bcbc7d31df343ffc00ed5cf) | miguel-heygen |
+| 2027-01-01 | [ci(skills): fail when an installable skill is over 5 MB (#11328)](https://github.com/heygen-com/hyperframes/commit/867d8934b75c9e68930372dff6af028aa9ebd692) | miguel-heygen |
+| 2027-01-01 | [perf(cli): check walks one page through a still stretch before replay…](https://github.com/heygen-com/hyperframes/commit/e797a9f6846c4124bb9d648eeed5809e108f9a44) | jrusso1020 |
+| 2027-01-01 | [fix(sdk): locate system Chrome for browser tests (#11333)](https://github.com/heygen-com/hyperframes/commit/fc432fcf74e412c4b86f7f32dd6f01c092f63a88) | Prakhar007Pathak |
+| 2027-01-01 | [fix(lint): allow scripts to compare currentTime and muted (#11069)](https://github.com/heygen-com/hyperframes/commit/010bcf21d60a6ec30d92c62e7f8438060615e582) | lorenzespinosa |
+| 2027-01-01 | [fix(producer,lint): keep a page that starts with a comment as its own…](https://github.com/heygen-com/hyperframes/commit/7bd3fdd4435d363d0abbd973fa922eca0facb134) | lorenzespinosa |
+| 2027-01-01 | [fix(lint): stop reading text-transform and fill-opacity as transform …](https://github.com/heygen-com/hyperframes/commit/ad43eea6e716fac8f17712d518669482fae9eae1) | taheerahmed |
 
 [See all commits ↗](https://github.com/heygen-com/hyperframes/commits)
 

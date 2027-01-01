@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 58.1k |
+| ⭐ **Stars** | 58.2k |
 | 🍴 **Forks** | 7.0k |
-| 🐞 **Open issues + PRs** | [162](https://github.com/JustVugg/colibri/issues) |
+| 🐞 **Open issues + PRs** | [170](https://github.com/JustVugg/colibri/issues) |
 | 💻 **Languages** | C 50% · Python 27% · Cuda 8% · C++ 8% · HTML 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-07-01 |
 | 📦 **Latest release** | [v2.5.0](https://github.com/JustVugg/colibri/releases/tag/v2.5.0) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.5.0](https://github.com/JustVugg/colibri/releases/tag/v2.5.0) — colibri v2.5.0
-<sub>2026-12-28 · 2d ago</sub>
+<sub>2026-12-28 · 3d ago</sub>
 
 > colibri 2.5.0: a desktop app, prebuilt engine packages for every system, Intel GPUs, Apple's GPU for the chain engines, DGX Spark, and four new model families. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.5.0/CHANGELOG.md).
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.4.0](https://github.com/JustVugg/colibri/releases/tag/v2.4.0) — colibri v2.4.0
-<sub>2026-12-06 · 24d ago</sub>
+<sub>2026-12-06 · 25d ago</sub>
 
 > colibri 2.4.0: Qwen4-35B-A3B with CUDA, Vulkan and on the CPU, and pictures on the GPU. 13 pull requests, 11 of them from 4 contributors. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.4.0/CHANGELOG.md).
 > Measured on an RTX PRO 4000 Blackwell (24 GB) with an i5-13500 and 62 GB of RAM.
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.3.0](https://github.com/JustVugg/colibri/releases/tag/v2.3.0) — colibri v2.3.0
-<sub>2026-12-03 · 28d ago</sub>
+<sub>2026-12-03 · 29d ago</sub>
 
 > colibri 2.3.0: everything since 2.2.0 (2026-11-22), 189 pull requests, 144 of them from 23 contributors. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.3.0/CHANGELOG.md).
 > colibri is a hierarchical inference engine: what fits stays on the card and in RAM, the rest streams from the SSD, and the CPU computes beside the GPU. This release made every level of that hierarchy faster.

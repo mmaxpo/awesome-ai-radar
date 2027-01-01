@@ -14,26 +14,28 @@
 | **Why it's worth a look** | Makes coding agents give focused, no-fluff answers |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 68.3k |
+| ⭐ **Stars** | 68.4k |
 | 🍴 **Forks** | 4.0k |
-| 🐞 **Open issues + PRs** | [53](https://github.com/ayghri/i-have-adhd/issues) |
+| 🐞 **Open issues + PRs** | [54](https://github.com/ayghri/i-have-adhd/issues) |
 | 💻 **Languages** | Python 86% · TypeScript 6% · JavaScript 5% · PowerShell 1% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `adhd` `claude-` `claude-code-plugin` `claude-skills` `developer-tools` `productivity` |
-| 🕒 **Last activity** | 2026-12-10 (21d ago) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-05-13 |
 | 📦 **Latest release** | [v0.5.0](https://github.com/ayghri/i-have-adhd/releases/tag/v0.5.0) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 0.9 MB |
+| 💾 **Size** | 0.8 MB |
 
 ## 📦 Recent releases
 
 ### [v0.5.0](https://github.com/ayghri/i-have-adhd/releases/tag/v0.5.0)
-<sub>2026-12-06 · 25d ago</sub>
+<sub>2026-12-06 · 26d ago</sub>
 
 > **What's Changed**
 > * Add Devin plugin integration by @TsivataKateryna in https://github.com/ayghri/i-have-adhd/pull/256

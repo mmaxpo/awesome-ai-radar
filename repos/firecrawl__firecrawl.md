@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 226.9k |
-| 🍴 **Forks** | 11.8k |
+| ⭐ **Stars** | 227.9k |
+| 🍴 **Forks** | 11.9k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/firecrawl/firecrawl/issues) |
-| 💻 **Languages** | TypeScript 55% · Python 15% · Rust 14% · Java 4% · PHP 3% |
+| 💻 **Languages** | TypeScript 57% · Python 16% · Rust 11% · Java 4% · PHP 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [refactor(html-transformer): remove experimental opt-in GBDT pruner (#…](https://github.com/firecrawl/firecrawl/commit/c8f9c86df014ae0d0202b69a06a74dc0b8a6746b) | PhantomInTheWire |
+| 2026-12-31 | [fix(nuq-postgres): keep the crawl finisher off nested loop plans (#6868)](https://github.com/firecrawl/firecrawl/commit/ec940138f15c4e46c958b498e635e1c55eb7bf74) | abimaelmartell |
 | 2026-12-31 | [feat(html-transformer): upgrade opt-in GBDT main-content pruner to 12…](https://github.com/firecrawl/firecrawl/commit/3e2c88348f54b023c370a46d1c8d2aa48797ed13) | PhantomInTheWire |
 | 2026-12-31 | [fix(html-transformer): add hidden-DOM body-share guard and empty-outp…](https://github.com/firecrawl/firecrawl/commit/edb17a35742e53e1b5879b69be46c6a2c50a3f1c) | PhantomInTheWire |
 | 2026-12-31 | [perf(api): share credits reads between status polls of a running job …](https://github.com/firecrawl/firecrawl/commit/703211b23bd5be69acae479e0c5c19ad4e7a7870) | abimaelmartell |
@@ -102,8 +104,6 @@
 | 2026-12-31 | [fix(html-transformer): tighten GBDT main-content pruning, table prese…](https://github.com/firecrawl/firecrawl/commit/8f18ddf676deafb1c146143dc433a50a3babe083) | PhantomInTheWire |
 | 2026-12-30 | [fix(go-html-to-md): preserve inter-element whitespace and split-price…](https://github.com/firecrawl/firecrawl/commit/fb17b5f2203761c76769d57e5216b890d60b775a) | PhantomInTheWire |
 | 2026-12-30 | [feat(html-transformer): add opt-in GBDT byte-span main-content DOM pr…](https://github.com/firecrawl/firecrawl/commit/db34ff6d21a38e1f8a31325f0547fbffa6c54c39) | PhantomInTheWire |
-| 2026-12-30 | [Scope CODEOWNERS to review-control files; re-request Cubic review on …](https://github.com/firecrawl/firecrawl/commit/07d5b51e039d287a6df4833c79ed1ddf794173e4) | micahstairs |
-| 2026-12-30 | [refactor(map): remove brittle redirect heuristics from resolveRedirec…](https://github.com/firecrawl/firecrawl/commit/c05bb810aed50e463e10b5f9db840bb6c859053c) | PhantomInTheWire |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.8k |
+| ⭐ **Stars** | 82.9k |
 | 🍴 **Forks** | 6.6k |
-| 🐞 **Open issues + PRs** | [381](https://github.com/headroomlabs-ai/headroom/issues) |
+| 🐞 **Open issues + PRs** | [376](https://github.com/headroomlabs-ai/headroom/issues) |
 | 💻 **Languages** | Python 81% · Rust 12% · JavaScript 2% · TypeScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-01-07 |
-| 📦 **Latest release** | [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — 2026-12-09 |
+| 📦 **Latest release** | [v0.47.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.47.0) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 120.1 MB |
+| 💾 **Size** | 120.8 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
 
+### [v0.47.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.47.0) — Release v0.47.0
+<sub>2026-12-31 · today</sub>
+
+> **[0.47.0](https://github.com/headroomlabs-ai/headroom/compare/v0.46.0...v0.47.0) (2026-12-31)**
+> **Features**
+> * **beacon:** accept a turns section in the worker allowlist ([#5119](https://github.com/headroomlabs-ai/headroom/issues/5119)) ([64d29ce](https://github.com/headroomlabs-ai/headroom/commit/64d29ce47690ac030315b6cf22ca718b367d12c2))
+> * **beacon:** add a per-turn section to the session event ([#5120](https://github.com/headroomlabs-ai/headroom/issues/5120)) ([634d92b](https://github.com/headroomlabs-ai/headroom/commit/634d92be842eb3806cb4024d5427bdac84f58db1))
+> * **ccr:** let agents read saved tool output from local files ([#5305](https://github.com/headroomlabs-ai/headroom/issues/5305)) ([8d60d5a](https://github.com/headroomlabs-ai/headroom/commit/8d60d5a3cc137f76916c6c0033523f10208ea649))
+> * **ccr:** serve retrieval from the request's own history when the store misses ([#5321](https://github.com/headroomlabs-ai/headroom/issues/5321)) ([a9cd2f6](https://github.com/headroomlabs-ai/headroom/commit/a9cd2f65b9f353d3abc620f98c016f476dd807d5))
+> …
+
 ### [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — Release v0.46.0
-<sub>2026-12-09 · 21d ago</sub>
+<sub>2026-12-09 · 22d ago</sub>
 
 > **[0.46.0](https://github.com/headroomlabs-ai/headroom/compare/v0.45.0...v0.46.0) (2026-12-09)**
 > **Features**
@@ -79,31 +90,20 @@
 > * **openclaw:** accept 12-character hashes in headroom_retrieve ([#4640](https://github.com/headroomlabs-ai/headroom/issues/4640)) ([8d3e9e5](https://github.com/headroomlabs-ai/headroom/commit/8d3e9e5ca7cd645eb73084b848edbea5fc796e1a))
 > …
 
-### [v0.43.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.43.0) — Release v0.43.0
-<sub>2026-11-05 · 1mo ago</sub>
-
-> **[0.43.0](https://github.com/headroomlabs-ai/headroom/compare/v0.42.0...v0.43.0) (2026-11-05)**
-> **⚠ BREAKING CHANGES**
-> * **mcp:** port MCP servers to SDK 2.x ([#4603](https://github.com/headroomlabs-ai/headroom/issues/4603))
-> **Features**
-> * **ccr:** answer headroom_retrieve on streaming chat completions ([#4631](https://github.com/headroomlabs-ai/headroom/issues/4631)) ([31dcaf4](https://github.com/headroomlabs-ai/headroom/commit/31dcaf41f7fafaebec0838a05ff328da456faef0))
-> * **mcp:** port MCP servers to SDK 2.x ([#4603](https://github.com/headroomlabs-ai/headroom/issues/4603)) ([ee2252a](https://github.com/headroomlabs-ai/headroom/commit/ee2252a3155c87e948c8893b79af5824eb30e64c))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [fix(security): clear npm audit failures in opencode and e2e wrap tool…](https://github.com/headroomlabs-ai/headroom/commit/a828de21879f24d4739858b4939e82bc74a94a17) | devin-ai-integration[bot] |
-| 2026-12-31 | [fix(ccr): do not compress an original the agent fetched back (#5495)](https://github.com/headroomlabs-ai/headroom/commit/76256bb833ad423334388e129d0da6510fdbdd88) | chopratejas |
-| 2026-12-31 | [feat(proxy): report per-turn telemetry through the beacon (#5121)](https://github.com/headroomlabs-ai/headroom/commit/509c89a8c3400d8c4395b65456194bb824c414ac) | chopratejas |
-| 2026-12-31 | [feat(beacon): add a per-turn section to the session event (#5120)](https://github.com/headroomlabs-ai/headroom/commit/634d92be842eb3806cb4024d5427bdac84f58db1) | chopratejas |
-| 2026-12-31 | [fix(gateway): bring /v1/compress to proxy parity, multi-replica safe,…](https://github.com/headroomlabs-ai/headroom/commit/0eeab560adc33081ac24e6df7122daba90814789) | chopratejas |
-| 2026-12-31 | [feat(beacon): accept a turns section in the worker allowlist (#5119)](https://github.com/headroomlabs-ai/headroom/commit/64d29ce47690ac030315b6cf22ca718b367d12c2) | chopratejas |
-| 2026-12-30 | [fix(oauth2): withhold minted bearer from untrusted destinations (#5419)](https://github.com/headroomlabs-ai/headroom/commit/0e2855d7edc97c0b58eab62e46607d71b15a8ebc) | chopratejas |
-| 2026-12-30 | [fix(proxy): require exact same-origin and loopback Host for browser r…](https://github.com/headroomlabs-ai/headroom/commit/7323355b712e656a942e7d1fe977d3f392f5a156) | chopratejas |
-| 2026-12-30 | [fix(cli): keep cwd off Python and executable search paths (#5376)](https://github.com/headroomlabs-ai/headroom/commit/2684f631393b2189b0ce7ca65a51fdcf782b47c9) | chopratejas |
-| 2026-12-30 | [fix(security): bound streaming buffers and make SSE scanning linear (…](https://github.com/headroomlabs-ai/headroom/commit/71d74a442b5a3f876aa22e3628ecfbb073df6d52) | chopratejas |
+| 2027-01-01 | [fix(install): resolve docker via _docker_command in runtime_alive (#5…](https://github.com/headroomlabs-ai/headroom/commit/2d0fb057b7fdd7367197bf9ee972603c181d06a9) | devin-ai-integration[bot] |
+| 2027-01-01 | [fix(cache): attribute prompt-cache misses across the whole cache key …](https://github.com/headroomlabs-ai/headroom/commit/c47e3d7e634ff12cfefda50259e5e0c7210de679) | mosatch |
+| 2027-01-01 | [fix(cache): honour a top-level cache_control TTL (#5391)](https://github.com/headroomlabs-ai/headroom/commit/684b1b07dc7936237d07e07226f0f0057b6d2600) | mosatch |
+| 2027-01-01 | [refactor(config): make HEADROOM_STATELESS and HEADROOM_BEACON depreca…](https://github.com/headroomlabs-ai/headroom/commit/01d1c47455a63a04c9198e180cae9a09eb05bf26) | krishna-bairagi |
+| 2027-01-01 | [fix(install): keep waiting for a first start that is still downloadin…](https://github.com/headroomlabs-ai/headroom/commit/791272b5be71d109125122e4cbd76fcad6e37932) | Ayushraj06-bit |
+| 2027-01-01 | [fix(codex): remove init's hooks and feature flag on unwrap codex (#5339)](https://github.com/headroomlabs-ai/headroom/commit/cdf78af9030867329b24e4ea1f0ed034e6921a10) | wagonkun |
+| 2027-01-01 | [fix(memory): make imported memories searchable (#5438)](https://github.com/headroomlabs-ai/headroom/commit/0b10a4771c2725d63e749582c1a45fe06b522fb8) | Ayushraj06-bit |
+| 2027-01-01 | [docs: fix Python minimum and document Windows install gaps (#5528)](https://github.com/headroomlabs-ai/headroom/commit/64ae78e6bcf8d78b7cba2fc5c1150cd399bb8270) | chopratejas |
+| 2027-01-01 | [feat(telemetry): describe Codex WebSocket and /v1/compress turns (#5535)](https://github.com/headroomlabs-ai/headroom/commit/813044c318880da469186c58139842b7fcb3035a) | chopratejas |
+| 2027-01-01 | [fix(ccr): do not count proactive expansion as a retrieval (#5533)](https://github.com/headroomlabs-ai/headroom/commit/9a6e646444586009121fd55a5ed1e26768146f5d) | chopratejas |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

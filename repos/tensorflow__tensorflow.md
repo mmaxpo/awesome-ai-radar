@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 200.5k |
-| 🍴 **Forks** | 76.8k |
+| 🍴 **Forks** | 76.9k |
 | 🐞 **Open issues + PRs** | [3.7k](https://github.com/tensorflow/tensorflow/issues) |
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1) — 2026-12-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1453.1 MB |
+| 💾 **Size** | 1454.2 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1) — TensorFlow 2.22.1
-<sub>2026-12-22 · 9d ago</sub>
+<sub>2026-12-22 · 10d ago</sub>
 
 > **Release 2.22.1**
 > **TensorFlow**
@@ -77,7 +77,7 @@
 > …
 
 ### [v2.21.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.21.0) — TensorFlow 2.21.0
-<sub>2026-03-06 · 9mo ago</sub>
+<sub>2026-03-06 · 10mo ago</sub>
 
 > **Release 2.21.0**
 > **TensorFlow**
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [[XLA:GPU] Remove unused GetSourceTargetPairs(mlir::DictionaryAttr) he…](https://github.com/tensorflow/tensorflow/commit/485e061d44a4b584f57410bb2a074149f965f91a) | pifon2a |
-| 2026-12-31 | [Keep small transposed narrow-load upcasts in SMEM for MMAv3 and MMAv5.](https://github.com/tensorflow/tensorflow/commit/35a440bb51ac8e14869c76f95e622cb2679a28c2) | mydatascience |
-| 2026-12-31 | [compat: Update forward compatibility horizon to 2026-12-31](https://github.com/tensorflow/tensorflow/commit/98e5d7a5c83755b657c91c81dc54540beb6a9e12) | tensorflower-gardener |
-| 2026-12-31 | [Update GraphDef version to 2823.](https://github.com/tensorflow/tensorflow/commit/1fa91f6ab69312a31521f1906b1da9ec20db4b83) | tensorflower-gardener |
-| 2026-12-31 | [[XLA] Subsume permutes with a subset of the pairs in CollectivePermut…](https://github.com/tensorflow/tensorflow/commit/7f4dd96f7af9d56bb789570b9ff0aab7cbd85f02) | wsmoses |
-| 2026-12-31 | [[XLA:SPMD] Localize non-splat constants and constant broadcasts.](https://github.com/tensorflow/tensorflow/commit/19642e8320d735f652606b655cf72a873d5277b3) | wsmoses |
-| 2026-12-31 | [[XLA] Match permute windows through concatenates in CollectivePermute…](https://github.com/tensorflow/tensorflow/commit/78a9c97b9cf263d3fbc225f248e7bfdc5636f05b) | wsmoses |
-| 2026-12-31 | [Integrate LLVM at llvm/llvm-project@98b2966e5ed3](https://github.com/tensorflow/tensorflow/commit/770a1c3ffbb695fdad5734aa27fc565d2bc9ad00) | tensorflower-gardener |
-| 2026-12-31 | [[XLA] Do not CSE cross-partition with cross-replica collective-permutes.](https://github.com/tensorflow/tensorflow/commit/faf3bd0cc0daafd7ed7dc2bd687466bd0e44df69) | wsmoses |
-| 2026-12-31 | [Replace the target tuple slot for shared AllocateBuffer in HostOffloader](https://github.com/tensorflow/tensorflow/commit/980413330705dcef1b363edbec59f1d42008c502) | Kevin Wang |
+| 2027-01-01 | [[XLA:GPU] Use GetAllocationSlice in EmitTopKCustomCall.](https://github.com/tensorflow/tensorflow/commit/1be6c903e8e5d59355c205b3631ba504268921da) | mydatascience |
+| 2027-01-01 | [Fix donated-destination handling in CommonPjRtBufferImpl::UpdateSlice.](https://github.com/tensorflow/tensorflow/commit/19d08f7ecf98f98f1b7118590f680027034d6f2e) | junwhanahn |
+| 2027-01-01 | [Update GraphDef version to 2824.](https://github.com/tensorflow/tensorflow/commit/3271f0a33f2ad3d2f7d9afc8ace871f8e5552490) | tensorflower-gardener |
+| 2027-01-01 | [compat: Update forward compatibility horizon to 2027-01-01](https://github.com/tensorflow/tensorflow/commit/67cb9c2bfb5d216158e4711f2e5a6744487c3ef9) | tensorflower-gardener |
+| 2027-01-01 | [[IFRT] Add ShardingSpec::Slice and Sharding::Slice.](https://github.com/tensorflow/tensorflow/commit/97cc026d0fa9f3449a515df0fd4d3d857c847259) | junwhanahn |
+| 2026-12-31 | [[XLA] Roll back tiled im2col evaluation of F32/BF16 convolutions](https://github.com/tensorflow/tensorflow/commit/20d2fc728482232a0586370ae31a2f8a2ea36725) | SlaterLatiao |
+| 2026-12-31 | [Prune ready definition events in DonateToExternalWrite.](https://github.com/tensorflow/tensorflow/commit/2aa03b2749c3afcbc43de5ff7b68eac9183b1fc5) | junwhanahn |
+| 2026-12-31 | [[XLA:SPMD] Sink scalar loop constants before SPMD partitioning.](https://github.com/tensorflow/tensorflow/commit/6d4238517404f53f8a1ddda67c39c7ee24b2a3c9) | tensorflower-gardener |
+| 2026-12-31 | [[XLA:SPMD] Reuse multi-use elementwise sources in narrow halo localiz…](https://github.com/tensorflow/tensorflow/commit/e9305577523ab2d4c10075fc77bef099ab6b2dfa) | tensorflower-gardener |
+| 2026-12-31 | [[XLA] Respect control dependencies in HloCSE::CombineConstants.](https://github.com/tensorflow/tensorflow/commit/cdb705c108a60b879a889f9c202972f00bef3357) | mydatascience |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

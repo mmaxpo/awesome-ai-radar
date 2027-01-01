@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 146.7k |
+| ⭐ **Stars** | 146.8k |
 | 🍴 **Forks** | 21.6k |
-| 🐞 **Open issues + PRs** | [73](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [80](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 5% · Go Template 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-03-11 |
 | 📦 **Latest release** | [v1.116.2.0](https://github.com/garrytan/gstack/releases/tag/v1.116.2.0) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 355.1 MB |
+| 💾 **Size** | 351.2 MB |
 
 ## 📦 Recent releases
 
 ### [v1.116.2.0](https://github.com/garrytan/gstack/releases/tag/v1.116.2.0) — gstack v1.116.2.0
-<sub>2026-12-29 · yesterday</sub>
+<sub>2026-12-29 · 2d ago</sub>
 
 > **gstack 1.116.2.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.116.1.0](https://github.com/garrytan/gstack/releases/tag/v1.116.1.0) — gstack v1.116.1.0
-<sub>2026-12-28 · 2d ago</sub>
+<sub>2026-12-28 · 3d ago</sub>
 
 > **gstack 1.116.1.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.116.0.0](https://github.com/garrytan/gstack/releases/tag/v1.116.0.0) — gstack v1.116.0.0
-<sub>2026-12-27 · 3d ago</sub>
+<sub>2026-12-27 · 4d ago</sub>
 
 > **gstack 1.116.0.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.115.0.0](https://github.com/garrytan/gstack/releases/tag/v1.115.0.0) — gstack v1.115.0.0
-<sub>2026-12-26 · 5d ago</sub>
+<sub>2026-12-26 · 6d ago</sub>
 
 > **gstack 1.115.0.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.114.1.0](https://github.com/garrytan/gstack/releases/tag/v1.114.1.0) — gstack v1.114.1.0
-<sub>2026-12-24 · 7d ago</sub>
+<sub>2026-12-24 · 8d ago</sub>
 
 > **gstack 1.114.1.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [/ios-design-guidelines puts delete buttons where Apple puts them (#6043)](https://github.com/garrytan/gstack/commit/1ec93813b05036cc3e3d9121818985d8acf0cbfd) | garrytan |
+| 2027-01-01 | [Add /ios-design-guidelines: iPhone and iPad screens by Apple's guidel…](https://github.com/garrytan/gstack/commit/463445f9aaa5d4779911790e3e5fbe747966e26b) | garrytan |
+| 2026-12-31 | [/gstack-upgrade finds the newest version after "Never ask again" (#6038)](https://github.com/garrytan/gstack/commit/1be97c98de919650ec97e69bfb7a4e0b6ff06272) | garrytan |
+| 2026-12-31 | [gstack-pregate finds the tests of Python packages under src/ (#6037)](https://github.com/garrytan/gstack/commit/880fe168955d2886d483054d88e29aa28d091dc6) | garrytan |
 | 2026-12-31 | [/office-hours finds what an idea stands or falls on; /spec writes an …](https://github.com/garrytan/gstack/commit/9d992431514cb481dcc87e9b262c752214694cf9) | garrytan |
 | 2026-12-31 | [Record which free tests a pull request needed, without changing what …](https://github.com/garrytan/gstack/commit/31879c795ac5d3252f0735e6600d9124c8e6f3f5) | garrytan |
 | 2026-12-31 | [/plan-design-review gives a real reason for its first question, and t…](https://github.com/garrytan/gstack/commit/b6ebc84ff1f16cb4edeeebedbcc96d2915baf530) | garrytan |
 | 2026-12-30 | [/plan-ceo-review and /autoplan: a harm they find has to leave the pla…](https://github.com/garrytan/gstack/commit/1a7fd64352b70bafc6d294116ea3af7378e3a34f) | garrytan |
 | 2026-12-30 | [The test check finds Minitest tests, and Xcode archives stay searchab…](https://github.com/garrytan/gstack/commit/63a5acfd39b77327eb29a43a392be78b6c000758) | garrytan |
 | 2026-12-30 | [browse text <selector> reads that element or fails, never the whole p…](https://github.com/garrytan/gstack/commit/14bb0b37c72e5fb258135c45b713493a237a8436) | garrytan |
-| 2026-12-30 | [README: the independent test of /plan-ceo-review showed no benefit (#…](https://github.com/garrytan/gstack/commit/ecd9c4ba807b3358510e7f879a60e13e134de9f2) | garrytan |
-| 2026-12-30 | [Say only that an independent test of /plan-ceo-review and /autoplan i…](https://github.com/garrytan/gstack/commit/ba4d4468a997035a5d74eaa86bc7953d0883a7fd) | garrytan |
-| 2026-12-30 | [/review: four separate readers, one repair pass, and what stays open …](https://github.com/garrytan/gstack/commit/30079cdc8948e3e3046f9814a598598e8e56924c) | garrytan |
-| 2026-12-30 | [/plan-ceo-review is one page that asks whether a plan is the right th…](https://github.com/garrytan/gstack/commit/13d75c485a4427374526bf73a0936ffdfe4852f1) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

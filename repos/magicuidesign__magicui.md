@@ -30,7 +30,7 @@
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 86.0 MB |
+| 💾 **Size** | 84.6 MB |
 | 🌐 **Website** | https://magicui.design |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [Revert "fix(docs): remove three exception sources and tag errors from…](https://github.com/magicuidesign/magicui/commit/ef3b3c1e5cbbe06559d6358856a9b1d7e1be38c2) | dillionverma |
+| 2026-12-31 | [fix(docs): remove three exception sources and tag errors from transla…](https://github.com/magicuidesign/magicui/commit/e32e4683658444ea23cbf6c45f88dbefc563835c) | dillionverma |
+| 2026-12-31 | [fix(blog): give the React best practices post one H1 and current advi…](https://github.com/magicuidesign/magicui/commit/8ea1f9957dcd8f3c8bca9fbc5f935518b73eac43) | dillionverma |
+| 2026-12-31 | [fix(flickering-grid): respect reduced motion and pause in hidden tabs…](https://github.com/magicuidesign/magicui/commit/f6e3e9892dbcfc28418bc7b17b21b4833e2520b3) | dillionverma |
+| 2026-12-31 | [fix(registry): fence source files in llms-full.txt (#1256)](https://github.com/magicuidesign/magicui/commit/617ab3b48f326cf80ada1dc97190c597fb275961) | dillionverma |
+| 2026-12-31 | [build(deps): bump minimatch from 11.0.13 to 11.0.31 (#1250)](https://github.com/magicuidesign/magicui/commit/c7a9984b9a3be25672ad480f790c8fe2b6409d94) | dependabot[bot] |
+| 2026-12-31 | [build(deps): bump js-yaml from 4.3.2 to 4.3.3 (#1251)](https://github.com/magicuidesign/magicui/commit/ed9181de24ee85df024fbfb408a59c283b10310a) | dependabot[bot] |
+| 2026-12-31 | [build(deps): bump glob from 14.0.6 to 14.0.9 (#1252)](https://github.com/magicuidesign/magicui/commit/21bc61b22bcd450c8bf0b99d310f9f1db240fd9c) | dependabot[bot] |
+| 2026-12-31 | [fix(docs): confirm clipboard writes before reporting a copy (#1258)](https://github.com/magicuidesign/magicui/commit/3e8c485d84dadd60759a7a8d722428d76deab528) | dillionverma |
 | 2026-12-31 | [feat(analytics): count registry installs, AI reads and menu searches …](https://github.com/magicuidesign/magicui/commit/09eb415382a431f5e635fa4973e9dd060cb898d0) | dillionverma |
-| 2026-12-31 | [fix(analytics): restore copy_source_code and copy_usage_code (#1253)](https://github.com/magicuidesign/magicui/commit/2b07c3577d9a9f190648e55bfd152cc5744bfb51) | dillionverma |
-| 2026-12-31 | [feat(examples): add curated component collections and example guides …](https://github.com/magicuidesign/magicui/commit/516f1b5bf04f057a2c852e8d8f56e31ee7a501cc) | dillionverma |
-| 2026-12-31 | [feat(blog): refresh Tailwind and Motion guides and link component dem…](https://github.com/magicuidesign/magicui/commit/b198c8917ddef727aa58636a8606576615fddd92) | dillionverma |
-| 2026-12-31 | [feat(docs): add page-specific search metadata and related components …](https://github.com/magicuidesign/magicui/commit/ddbcd2f328dc934202dda7657d2251f9dff38aeb) | dillionverma |
-| 2026-12-31 | [fix(seo): allow Next.js assets and correct public page metadata (#1243)](https://github.com/magicuidesign/magicui/commit/3c7debc8872c0d0756a269e5652240485bf5504a) | dillionverma |
-| 2026-12-31 | [feat(analytics): measure Core Web Vitals and preserve copy attributio…](https://github.com/magicuidesign/magicui/commit/67d54518687a971c6a5639326966ae025f4ef395) | dillionverma |
-| 2026-12-31 | [feat(registry): generate a component index for agents and MCP clients…](https://github.com/magicuidesign/magicui/commit/d7268b88592cd8e62bb0d595f2cecb294afc83f8) | dillionverma |
-| 2026-12-30 | [fix(word-rotate): keep the docs title as the only h1 (#1240)](https://github.com/magicuidesign/magicui/commit/2d92361b27c10137b4f130ca9e7fb0bbf2f0777e) | dillionverma |
-| 2026-12-30 | [fix(video-text): respect reduced motion during autoplay (#1239)](https://github.com/magicuidesign/magicui/commit/a45d1d0ea0e58bb505482bf6b62661c8ff262c90) | dillionverma |
 
 [See all commits ↗](https://github.com/magicuidesign/magicui/commits)
 

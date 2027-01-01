@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.4k |
+| ⭐ **Stars** | 62.5k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [347](https://github.com/alibaba/open-code-review/issues) |
+| 🐞 **Open issues + PRs** | [351](https://github.com/alibaba/open-code-review/issues) |
 | 💻 **Languages** | Go 69% · TypeScript 11% · JavaScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-05-18 |
-| 📦 **Latest release** | [v1.15.6](https://github.com/alibaba/open-code-review/releases/tag/v1.15.6) — 2026-12-30 |
+| 📦 **Latest release** | [v1.15.7](https://github.com/alibaba/open-code-review/releases/tag/v1.15.7) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 63.3 MB |
 | 🌐 **Website** | https://open-codereview.ai |
 
 ## 📦 Recent releases
 
+### [v1.15.7](https://github.com/alibaba/open-code-review/releases/tag/v1.15.7)
+<sub>2026-12-31 · today</sub>
+
+> **🚀 Features**
+> - feat(pages): generate a shared provider catalog for all documentation languages (#2540)
+> **🐛 Bug Fixes**
+> - fix(gerrit_ci): don't post LGTM summary on failed or partial review (#2452)
+> - fix(agent): skip diffs without a hunk instead of reviewing them (#2101)
+> **Other Changes**
+> …
+
 ### [v1.15.6](https://github.com/alibaba/open-code-review/releases/tag/v1.15.6)
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > **🚀 Features**
 > - feat(agent): show rename paths and mode changes in review summaries (#2538)
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.15.5](https://github.com/alibaba/open-code-review/releases/tag/v1.15.5)
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(pages): improve docs navigation and search focus (#2528)
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.15.4](https://github.com/alibaba/open-code-review/releases/tag/v1.15.4)
-<sub>2026-12-28 · 3d ago</sub>
+<sub>2026-12-28 · 4d ago</sub>
 
 > **🚀 Features**
 > - feat(agent): resolve review groups locally from file relationships and model suggestions (#2468)
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.15.3](https://github.com/alibaba/open-code-review/releases/tag/v1.15.3)
-<sub>2026-12-27 · 4d ago</sub>
+<sub>2026-12-27 · 5d ago</sub>
 
 > **🚀 Features**
 > - feat(dsh): add OCR reviews and previews to DeepSeek Harness (#2466)
@@ -79,21 +90,11 @@
 > - fix(session): match overlapping LLM responses to their requests (#2377)
 > …
 
-### [v1.15.2](https://github.com/alibaba/open-code-review/releases/tag/v1.15.2)
-<sub>2026-12-25 · 5d ago</sub>
-
-> **🚀 Features**
-> - feat(config): allow unsetting LLM and provider request overrides (#2459)
-> - feat(dsh): add a DeepSeek Harness bundle with OCR health checks (#2218)
-> - feat(llm): make SDK retry limit configurable (#1120)
-> - feat(llm): add Claude Opus 5.6 and Sonnet 5.6 to model suggestions (#2437)
-> **🐛 Bug Fixes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [feat(cli): show analysis elapsed time in text and JSON output (#2562)](https://github.com/alibaba/open-code-review/commit/6f8f8212a0cd3206510fa7ce0902bcb0382b8f0d) | foolcz |
 | 2026-12-31 | [perf(viewer): reuse completed session summaries across listings (#2408)](https://github.com/alibaba/open-code-review/commit/1781368811e4f3f99ba2af81f01c6e144da7007b) | Hanaroku152 |
 | 2026-12-31 | [perf(preview): skip per-file content reads during diff previews (#2555)](https://github.com/alibaba/open-code-review/commit/ee1d7acd1db8d7e7b98068d152a8d157281b1eba) | xiaochen-zhou |
 | 2026-12-30 | [feat(pages): generate a shared provider catalog for all documentation…](https://github.com/alibaba/open-code-review/commit/34d4de49d02571a686dc661277767a4ca101bad4) | foolcz |
@@ -103,7 +104,6 @@
 | 2026-12-29 | [feat(agent): show rename paths and mode changes in review summaries (…](https://github.com/alibaba/open-code-review/commit/0bea475536b8252c37c8e5c0b96d7d0c98b4812d) | lizhengfeng101 |
 | 2026-12-29 | [fix(scan): reject rooted paths before selecting files (#2492)](https://github.com/alibaba/open-code-review/commit/16ca10430d0ea2a283326e67af4ff7ee0ba1c718) | Renakoni |
 | 2026-12-29 | [fix(scan): skip empty files instead of reviewing them (#2455)](https://github.com/alibaba/open-code-review/commit/3f4aa811ee5e45f544d6c6e2ebda48d7f0212947) | yan-debuger |
-| 2026-12-29 | [docs(pages): streamline the developer guide and update localized setu…](https://github.com/alibaba/open-code-review/commit/2489bc07f5bf5055f0497f09187f6d306f07f94b) | lizhengfeng101 |
 
 [See all commits ↗](https://github.com/alibaba/open-code-review/commits)
 

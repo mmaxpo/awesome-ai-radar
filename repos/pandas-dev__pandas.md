@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 51.0k |
+| ⭐ **Stars** | 51.1k |
 | 🍴 **Forks** | 21.0k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/pandas-dev/pandas/issues) |
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 424.4 MB |
+| 💾 **Size** | 424.2 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [BUG/PERF: DataFrame.unstack and Series.unstack with multiple levels i…](https://github.com/pandas-dev/pandas/commit/b83d7d153b6dc6c7c101120cefc161b47d34b49a) | rhshadrach |
+| 2026-12-31 | [DEPR: positional option arguments in GroupBy, Resampler and window me…](https://github.com/pandas-dev/pandas/commit/3b3c30b82c6d673b8d57f6d741f6a51a0df70d5b) | jbrockmendel |
 | 2026-12-31 | [BUG: read_html including rows of nested tables in the outer table (#7…](https://github.com/pandas-dev/pandas/commit/3937f1ba05a5b5bacd707472d0c978d6ee8adaec) | arnabdas1999 |
 | 2026-12-31 | [BUG: DataFrame.__setitem__ with a dictionary view as the key (#73208)](https://github.com/pandas-dev/pandas/commit/018af2c2b3c95d30e04bc9a4fadb032508456028) | Vasudev-Sharma-13 |
 | 2026-12-31 | [BUG: json_normalize raising TypeError for a null partway along record…](https://github.com/pandas-dev/pandas/commit/4332bd53bc86efac179799091b166b5ce53014cd) | kpdagrt22 |
@@ -102,8 +104,6 @@
 | 2026-12-31 | [BUG: qcut placing values on a quantile in the wrong bin (GH#16585) (#…](https://github.com/pandas-dev/pandas/commit/cd97228d8f7b49ad7ad9471e320524b607e08c36) | jbrockmendel |
 | 2026-12-31 | [CI: fix Pyodide build with python-calamine 0.12 and numpy 2.6 (#73373)](https://github.com/pandas-dev/pandas/commit/2413d0e09a3ab39d79d4a712906d2c4dbab392e8) | jbrockmendel |
 | 2026-12-31 | [BUG: Fix Stata weekly export at year boundaries (#73143)](https://github.com/pandas-dev/pandas/commit/6a62687c20d5b8421cf86fed6cde04e84a9209a1) | requirebuzz |
-| 2026-12-30 | [DOC: fix unsubstituted %(klass)s in Series/Index.transpose docstring …](https://github.com/pandas-dev/pandas/commit/ca0c74c5590ae3aa8880adb0700d741973a5d02f) | Samy-in |
-| 2026-12-30 | [BUG: datetime and string labels inside a multiplied-freq Period (GH#1…](https://github.com/pandas-dev/pandas/commit/80271fae7b44112eb575b72e99622a184148e998) | jbrockmendel |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

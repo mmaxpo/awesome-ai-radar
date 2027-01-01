@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 44.3k |
+| ⭐ **Stars** | 44.4k |
 | 🍴 **Forks** | 3.8k |
-| 🐞 **Open issues + PRs** | [2.1k](https://github.com/volcengine/OpenViking/issues) |
-| 💻 **Languages** | Python 44% · TypeScript 21% · JavaScript 19% · Rust 9% · CSS 3% |
+| 🐞 **Open issues + PRs** | [2.2k](https://github.com/volcengine/OpenViking/issues) |
+| 💻 **Languages** | Python 44% · TypeScript 21% · JavaScript 20% · Rust 9% · CSS 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` `magpie-plugin` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-01-05 |
 | 📦 **Latest release** | [openviking-superagent@0.6.0](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.6.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 492.6 MB |
+| 💾 **Size** | 493.8 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
 ### [openviking-superagent@0.6.0](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.6.0) — OpenViking SuperAgent 0.6.0
-<sub>2026-12-24 · 7d ago</sub>
+<sub>2026-12-24 · 8d ago</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):
@@ -47,7 +47,7 @@
 > …
 
 ### [openviking-superagent-windows@0.6.0-windows-preview-b8340cc3dbd1](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.6.0-windows-preview-b8340cc3dbd1) — OpenViking SuperAgent Windows preview 0.6.0-windows-preview-b8340cc3dbd1 _(pre-release)_
-<sub>2026-12-24 · 7d ago</sub>
+<sub>2026-12-24 · 8d ago</sub>
 
 > Windows x64 preview of OpenViking SuperAgent, built for `openviking-superagent@0.6.0` from b8340cc3dbd13414f71f79cd7104233f03887222.
 > Install the current Windows preview:
@@ -58,12 +58,12 @@
 > …
 
 ### [cli@0.5.8](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.8)
-<sub>2026-12-24 · 7d ago</sub>
+<sub>2026-12-24 · 8d ago</sub>
 
 > _No notes._
 
 ### [v0.6.0](https://github.com/volcengine/OpenViking/releases/tag/v0.6.0)
-<sub>2026-12-24 · 7d ago</sub>
+<sub>2026-12-24 · 8d ago</sub>
 
 > **中文**
 > v0.6.0 将 OpenViking SuperAgent 合入主仓库，新增 `viking://buckets` 命名空间并把会话图片持久化到记忆，Compile 统一为一条先规划、再校验的流水线，同时减少检索、存储与 PostgreSQL 链路的冗余 I/O，并移除一批旧接口。
@@ -74,7 +74,7 @@
 > …
 
 ### [python-sdk@0.1.26](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.26)
-<sub>2026-12-24 · 7d ago</sub>
+<sub>2026-12-24 · 8d ago</sub>
 
 > _No notes._
 
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [fix(console): 统一下拉、折叠、间距与 Agent 名称 (#10242)](https://github.com/volcengine/OpenViking/commit/241b1bab9f4ffe196de1a7d8745a42663260ef4e) | ZaynJarvis |
-| 2026-12-31 | [fix(web-studio): keep request-log selected states readable in dark th…](https://github.com/volcengine/OpenViking/commit/313b9d85d5f600121db9f8b6f6a3fd3301cfdfa4) | LIEGU0317 |
-| 2026-12-31 | [perf(ragfs): add native append binding and S3FS append support (#10247)](https://github.com/volcengine/OpenViking/commit/30a560bd20dd93cb9b06c9e7cfbddaa8dd7a1ee9) | zhanglistar |
-| 2026-12-31 | [feat(frontend): add built-in STEP (ISO 10303) 3D preview with Rust/WA…](https://github.com/volcengine/OpenViking/commit/af8250683fb63dc41ea94ce5c907ff0aa1b80192) | LaamGinghong |
-| 2026-12-31 | [fix(studio): clarify connection and optional management API keys (#9897)](https://github.com/volcengine/OpenViking/commit/f331fcba0687aaa638ff363f5210d2f60d5288e7) | cixing5g |
-| 2026-12-31 | [fix(studio): hand over new user keys instead of signing in as the use…](https://github.com/volcengine/OpenViking/commit/26bf73e64d6db710bbe4aa0ef22c59449501ab7b) | mdwsk88 |
-| 2026-12-31 | [refactor(ragfs): remove legacy KVFS/SQLFS/MemFS backends and unused s…](https://github.com/volcengine/OpenViking/commit/97550bfd67ff83c60c65411884276bb425fd90e1) | zhanglistar |
-| 2026-12-31 | [fix(compile): guide workers after invalid tool reads (#10033)](https://github.com/volcengine/OpenViking/commit/f2bf724f5f417822acdaccd3d99ad69c1d15cd53) | Zlongyang |
-| 2026-12-31 | [fix(docker): include pgvector extra in official Docker image (#9886)](https://github.com/volcengine/OpenViking/commit/7547727b53df9c38f74c050ba3f39711082f890d) | first-rhineo |
-| 2026-12-31 | [feat(frontend): display compile schedules in local time and transmit …](https://github.com/volcengine/OpenViking/commit/4d6d1b005b8994614346952fc7a22a42752808fd) | LaamGinghong |
+| 2027-01-01 | [docs: let Safari clicks reach the language menu (#10297)](https://github.com/volcengine/OpenViking/commit/89422c85283fe397144e2e22aba3bf721448c8ef) | ZaynJarvis |
+| 2027-01-01 | [docs: follow the browser theme unless the reader picks one (#10295)](https://github.com/volcengine/OpenViking/commit/94482669af894c3dcd9bfb5adf739c70a14a61cf) | ZaynJarvis |
+| 2027-01-01 | [docs: keep sidebar entries on one line and move VikingBot to SuperAge…](https://github.com/volcengine/OpenViking/commit/604861066ea8f036e2b30fe2d74fd3e4fc166444) | ZaynJarvis |
+| 2027-01-01 | [docs: open navbar menus and search over the chat panel (#10292)](https://github.com/volcengine/OpenViking/commit/5b31af3ae44ea456511869ff14ac26aab7a63f8c) | ZaynJarvis |
+| 2027-01-01 | [docs: fix the ChatGPT and Claude logos in the copy menu (#10291)](https://github.com/volcengine/OpenViking/commit/2c9c1fa7067057fce079014b6965dd7e233cbfb4) | ZaynJarvis |
+| 2027-01-01 | [fix(docs-tos): compare files one by one instead of listing the bucket…](https://github.com/volcengine/OpenViking/commit/a50e581736aeb86b40d94546abbe6665065594ed) | ZaynJarvis |
+| 2027-01-01 | [ci(docs-tos): upload only the files that changed (#10286)](https://github.com/volcengine/OpenViking/commit/9302069415f60e0ca3792fad71e745b62d02bdae) | ZaynJarvis |
+| 2027-01-01 | [ci(docs): skip UI tests when deploying docs (#10287)](https://github.com/volcengine/OpenViking/commit/4d8fd6015cad6f6ac5ae3ab2ce6c6275af2de3c0) | ZaynJarvis |
+| 2027-01-01 | [docs: link the AGPLv3 license instead of font licenses (#10284)](https://github.com/volcengine/OpenViking/commit/680dda7a33037752db11104cd662e97478e1700d) | ZaynJarvis |
+| 2027-01-01 | [docs: take colors from OpenViking UI and keep two web fonts (#10282)](https://github.com/volcengine/OpenViking/commit/03cee3e05654f78ce9711f202cb55783baf69969) | ZaynJarvis |
 
 [See all commits ↗](https://github.com/volcengine/OpenViking/commits)
 

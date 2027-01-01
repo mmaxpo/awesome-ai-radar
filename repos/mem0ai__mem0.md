@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 71.2k |
-| 🍴 **Forks** | 8.5k |
+| ⭐ **Stars** | 71.3k |
+| 🍴 **Forks** | 8.6k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/mem0ai/mem0/issues) |
 | 💻 **Languages** | Python 58% · TypeScript 41% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `chatgpt` `llm` `python` `rag` `long-term-memory` `memory` `memory-management` `state-management` `ai-agents` `agents` `genai` `agentic-memory` `agentic-memory-system` |
-| 🕒 **Last activity** | 2026-12-30 (yesterday) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2023-06-20 |
 | 📦 **Latest release** | [ts-v3.3.1](https://github.com/mem0ai/mem0/releases/tag/ts-v3.3.1) — 2026-09-25 |
 | 🌿 **Default branch** | `main` |
@@ -80,6 +80,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [fix(security): resolve medium Dependabot vulnerabilities (axios, mong…](https://github.com/mem0ai/mem0/commit/2b62faba6575f8a100f380e42c2011c6121cbdef) | harshgupta-mem0 |
 | 2026-12-16 | [fix(llms): replace EOL gpt-5-mini default with gpt-6-luna (OpenAI ret…](https://github.com/mem0ai/mem0/commit/01e71093f862b7a76d83384433f7be3a955da06e) | karthik-indla |
 | 2026-12-16 | [fix(ts): release owned vector stores on reset and Memory.close() (#8333)](https://github.com/mem0ai/mem0/commit/0cb85aede67ed1f814ec3e243f6c02622c902208) | jayburnt |
 | 2026-12-08 | [docs(platform): document search hiding superseded memories by default…](https://github.com/mem0ai/mem0/commit/50d6f4435b39a94fcc410fc25b45e237849d3bc5) | karthik-indla |
@@ -89,7 +90,6 @@
 | 2026-11-24 | [Update README.md (#7996)](https://github.com/mem0ai/mem0/commit/8096993d69396bf97311249206915cadb2eb998f) | deshraj |
 | 2026-11-23 | [fix(security): resolve 22 Vanta HIGH/CRITICAL Dependabot alerts (mong…](https://github.com/mem0ai/mem0/commit/f93aba4b53241ccd9db32903cd19d1ff7f0066f0) | harshgupta-mem0 |
 | 2026-11-18 | [fix(llms): treat bare gpt-5-* and gpt-6* as reasoning models (#7939)](https://github.com/mem0ai/mem0/commit/fff8a6472512d1bc1a4bccab8c645b65a1df7fe5) | vinayb21-work |
-| 2026-11-06 | [fix(security): upgrade @azure/msal-node to 7.x via @azure/identity 4.…](https://github.com/mem0ai/mem0/commit/f1791daa86d469249c9b002f62644d58a1eb96a0) | harshgupta-mem0 |
 
 [See all commits ↗](https://github.com/mem0ai/mem0/commits)
 

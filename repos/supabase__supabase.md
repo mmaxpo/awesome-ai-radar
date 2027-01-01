@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 116.7k |
+| ⭐ **Stars** | 116.8k |
 | 🍴 **Forks** | 14.9k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2528.8 MB |
+| 💾 **Size** | 2527.1 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [Prevent status banner from re-animating when going between org and pr…](https://github.com/supabase/supabase/commit/eebd1f8a849a7c3f8a40cc25d9096982f5e527ed) | joshenlim |
+| 2027-01-01 | [Joshenlim/fe 5430 improve search input ux consistency across (#56181)](https://github.com/supabase/supabase/commit/41d5adc0eec667d2d1787a3991b4767182275d85) | joshenlim |
+| 2026-12-31 | [Add five-minute security checks blog post (#56217)](https://github.com/supabase/supabase/commit/b32c27cfe0cdc31dfae997efed944bdf539f87f7) | kiwicopple |
+| 2026-12-31 | [feat(www): add Referral Addendum page (#56206)](https://github.com/supabase/supabase/commit/18c714d4d54b7b7a6ac77217a416e4643945b880) | claude[bot] |
+| 2026-12-31 | [fix(www): revise Reseller Addendum term sentence (#56199)](https://github.com/supabase/supabase/commit/e8ff22121786a9cabc457f991259ad37e57983d7) | claude[bot] |
+| 2026-12-31 | [docs(www): remove effective date badges from Program Addenda landing …](https://github.com/supabase/supabase/commit/33d5916f6d3c2c08a5f0df16a9e561d981b62745) | claude[bot] |
+| 2026-12-31 | [feat(www): add Reseller Addendum page (#54688)](https://github.com/supabase/supabase/commit/f815b8fe3a6b35a5c58261775ffe0e62d603e50b) | claude[bot] |
 | 2026-12-31 | [docs(www): MPPA Version 2 (effective December 31, 2026) (#56189)](https://github.com/supabase/supabase/commit/48066597272830662995122d1681b3e6ae82a1cc) | claude[bot] |
 | 2026-12-31 | [feat(studio): chart OrioleDB undo log size ORI-212 (#51783)](https://github.com/supabase/supabase/commit/87e8e286fcca7ff11fd20e7a4d2bc5b47556cf9e) | jordienr |
 | 2026-12-31 | [perf(studio): don't hold table rows/count queries for read replicas (…](https://github.com/supabase/supabase/commit/f581da93a0a4fe10f3fcba75f974d74475716ebc) | drewm |
-| 2026-12-31 | [perf(studio): define the Monaco theme with the editor instead of the …](https://github.com/supabase/supabase/commit/96731f763f1a7235b3cc52f328046a98325dfa8f) | drewm |
-| 2026-12-31 | [perf(studio): import cn from ui instead of @graphiql/react (#55789)](https://github.com/supabase/supabase/commit/83619868b735a89c940039aebb959efff8fd7321) | drewm |
-| 2026-12-31 | [feat(reference-beta): prompt component (#56101)](https://github.com/supabase/supabase/commit/462db7f633755ee69a5ea0c7d5f1d2268389cd3a) | antlio |
-| 2026-12-31 | [docs(auth): make the Auth email limit statements consistent (#56178)](https://github.com/supabase/supabase/commit/3795c0d3474aebfcd52fd07a78a800bacdb46cc7) | supabase-vercel-tedd[bot] |
-| 2026-12-30 | [chore(deps): bump tar to 8.2.2 (#56147)](https://github.com/supabase/supabase/commit/2932e164f3f35323d050c769cced34451e70e6ac) | supabase-vercel-tedd[bot] |
-| 2026-12-30 | [feat(www): add December 30, 2026 subprocessor list (#56171)](https://github.com/supabase/supabase/commit/96cdb6db8cadc3425289c0d046ddf5a189b4e39d) | claude[bot] |
-| 2026-12-30 | [docs: say that a default db dump has no data on the backups page (#54…](https://github.com/supabase/supabase/commit/0cd7791a50b7226ad5605a702ce5cfd54f0a6a64) | supabase-vercel-tedd[bot] |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

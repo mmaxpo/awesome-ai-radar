@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 55.7k |
+| ⭐ **Stars** | 56.2k |
 | 🍴 **Forks** | 2.9k |
-| 🐞 **Open issues + PRs** | [8](https://github.com/DavidHDev/react-bits/issues) |
+| 🐞 **Open issues + PRs** | [10](https://github.com/DavidHDev/react-bits/issues) |
 | 💻 **Languages** | JavaScript 57% · TypeScript 38% · CSS 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `animations` `components` `components-library` `components-react` `javascript` `react` `reactjs` `web` `3d` `component-library` `css-animations` `tailwind` `tailwindcss` `ui-components` `ui-library` `react-components` |
-| 🕒 **Last activity** | 2026-12-29 (yesterday) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2024-08-06 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [Show RBP2027 at 20% off through January 14](https://github.com/DavidHDev/react-bits/commit/4c1952cc331503abf366deb89df63eaca81f74d3) | DavidHDev |
 | 2026-12-29 | [turn off advent](https://github.com/DavidHDev/react-bits/commit/9dccc7e0f435e05c78c1464bce375cd37281b7d1) | DavidHDev |
 | 2026-12-26 | [fix white screen issue](https://github.com/DavidHDev/react-bits/commit/7b3b7c299dcb84a213443be19245cbdf9df617a4) | DavidHDev |
 | 2026-12-26 | [Add iOS presets to Glass Surface and fix ripples on tinted glass](https://github.com/DavidHDev/react-bits/commit/43b795261859066fc528b547e0104a1e00524eb3) | DavidHDev |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-24 | [Keep Glass Surface steady and faster on phones](https://github.com/DavidHDev/react-bits/commit/fe3cfe81771372a90ca7803d36b487f7c51a0abf) | DavidHDev |
 | 2026-12-24 | [new NeonText component](https://github.com/DavidHDev/react-bits/commit/ba04f87985fe712174c33dc01c783c718828203b) | DavidHDev |
 | 2026-12-23 | [Position the advent gift without forcing a layout](https://github.com/DavidHDev/react-bits/commit/cce4edecaebd447b2c44f79d9678b1b0967fd6b3) | DavidHDev |
-| 2026-12-23 | [Run analytics right after the first paint](https://github.com/DavidHDev/react-bits/commit/bb500ab707eac19f9c52a4d973a61c03b6933f83) | DavidHDev |
 
 [See all commits ↗](https://github.com/DavidHDev/react-bits/commits)
 

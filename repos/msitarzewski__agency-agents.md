@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 179.3k |
+| ⭐ **Stars** | 179.4k |
 | 🍴 **Forks** | 29.3k |
-| 🐞 **Open issues + PRs** | [303](https://github.com/msitarzewski/agency-agents/issues) |
-| 💻 **Languages** | Shell 87% · Python 13% |
+| 🐞 **Open issues + PRs** | [300](https://github.com/msitarzewski/agency-agents/issues) |
+| 💻 **Languages** | Shell 86% · Python 13% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-29 (yesterday) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2025-10-13 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 5.6 MB |
+| 💾 **Size** | 5.8 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [Merge pull request #1405 from msitarzewski/integrate/skill-engineer-707](https://github.com/msitarzewski/agency-agents/commit/74c8bb7343a5d86dacb5498d866e97fd772104d0) | msitarzewski |
+| 2027-01-01 | [Merge pull request #1404 from msitarzewski/integrate/hermes-stems-1384](https://github.com/msitarzewski/agency-agents/commit/855fd0838ea782353b211fe863c74f5d09137bf9) | msitarzewski |
+| 2027-01-01 | [Merge pull request #1403 from msitarzewski/integrate/translator-1386](https://github.com/msitarzewski/agency-agents/commit/b1fd646700ffb179f9bf8d8021941b91f57d3e46) | msitarzewski |
+| 2026-12-29 | [docs(skill-protocol): correct activation and breaking-change guidance](https://github.com/msitarzewski/agency-agents/commit/11f095d0b40387553e7c2dfa2b43bb1dc0af9b37) | msitarzewski |
+| 2026-12-29 | [Merge #707: add the AI Skill Protocol Engineer agent](https://github.com/msitarzewski/agency-agents/commit/80ffed3acdcb6d7e75d951e778f09259fcf035cf) | msitarzewski |
+| 2026-12-29 | [test(hermes): check that every agent's file name reaches that agent](https://github.com/msitarzewski/agency-agents/commit/7cd84312874604281a81986b388cf51a27998111) | msitarzewski |
+| 2026-12-29 | [Merge #1384: resolve runbook filename stems in the Hermes router](https://github.com/msitarzewski/agency-agents/commit/ae4a4c6ffefaa4f58b6e6dc48b3ff4cf22c7bfd7) | msitarzewski |
+| 2026-12-29 | [chore: regenerate the converted-output manifest for #1386](https://github.com/msitarzewski/agency-agents/commit/bf0d33ed030866a97ebef41ba340e1d19e09868c) | msitarzewski |
+| 2026-12-29 | [Merge #1386: make the translator's Spanish ↔ English scope clear](https://github.com/msitarzewski/agency-agents/commit/b71e54a63891c8a14e76021fd5218e1fc9221040) | msitarzewski |
 | 2026-12-28 | [Merge pull request #1400 from msitarzewski/docs/license-copyright](https://github.com/msitarzewski/agency-agents/commit/fd23acfd643df79c208da537d94a2ba7afc1fe6a) | msitarzewski |
-| 2026-12-28 | [Merge pull request #1398 from kevin9327/fix-antigravity-link](https://github.com/msitarzewski/agency-agents/commit/589a1bbd907d7f78dcd80a4a623fc637fedd67ff) | msitarzewski |
-| 2026-12-27 | [Merge pull request #1397 from msitarzewski/integrate/mcode-1346](https://github.com/msitarzewski/agency-agents/commit/6b6f7029be31e25f07aa6abe4e60eda1094a05c5) | msitarzewski |
-| 2026-12-27 | [Update copyright holder in LICENSE](https://github.com/msitarzewski/agency-agents/commit/df1f31249d881680fb4c0f1796b3ad41e5ff34cb) | msitarzewski |
-| 2026-12-27 | [Fix dead Antigravity link](https://github.com/msitarzewski/agency-agents/commit/a4c069cdc42db50ef2fa506953ea48934ecbe744) | kevin9327 |
-| 2026-12-27 | [fix(install): protect existing MiniMax Code data and skills](https://github.com/msitarzewski/agency-agents/commit/0a604ecf6bd2a1fd9e2c0979c66735c1f01a9e5d) | msitarzewski |
-| 2026-12-27 | [Merge #1346: add MiniMax Code (mcode) skill integration](https://github.com/msitarzewski/agency-agents/commit/67b1d3d1be1216b0016baf1e447da26ab62baeed) | msitarzewski |
-| 2026-12-26 | [Merge pull request #1395 from msitarzewski/docs/sponsor-section](https://github.com/msitarzewski/agency-agents/commit/4f675ffa9dea9397de3e02fc49ac8d2c4c74073e) | msitarzewski |
-| 2026-12-26 | [docs(sponsors): Sustainers choose a project other than The Agency](https://github.com/msitarzewski/agency-agents/commit/fc9a607b8f8945c2a6ad89557545241139c1de2d) | msitarzewski |
-| 2026-12-26 | [docs(sponsors): match the tiers on offer and tighten the policy](https://github.com/msitarzewski/agency-agents/commit/b6506edb5c1d461fbd2fde17e7bb8afa08c11f6e) | msitarzewski |
 
 [See all commits ↗](https://github.com/msitarzewski/agency-agents/commits)
 

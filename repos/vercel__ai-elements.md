@@ -19,12 +19,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.6k |
-| 🍴 **Forks** | 302 |
-| 🐞 **Open issues + PRs** | [124](https://github.com/vercel/ai-elements/issues) |
+| 🍴 **Forks** | 303 |
+| 🐞 **Open issues + PRs** | [125](https://github.com/vercel/ai-elements/issues) |
 | 💻 **Languages** | TypeScript 88% · MDX 12% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `elements` `shadcn-ui` `vercel` |
-| 🕒 **Last activity** | 2026-12-16 (14d ago) |
+| 🕒 **Last activity** | 2026-12-16 (15d ago) |
 | 📅 **Created** | 2025-08-15 |
 | 📦 **Latest release** | [ai-elements@1.9.1](https://github.com/vercel/ai-elements/releases/tag/ai-elements%401.9.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
@@ -57,7 +57,7 @@
 > -   8bdd7fe: React improvements
 
 ### [ai-elements@1.8.3](https://github.com/vercel/ai-elements/releases/tag/ai-elements%401.8.3)
-<sub>2026-02-04 · 10mo ago</sub>
+<sub>2026-02-04 · 11mo ago</sub>
 
 > **Patch Changes**
 > -   f0c9bd5: Migrate to Oxlint

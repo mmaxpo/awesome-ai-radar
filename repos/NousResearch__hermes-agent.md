@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 278.5k |
-| 🍴 **Forks** | 64.0k |
-| 🐞 **Open issues + PRs** | [57.7k](https://github.com/NousResearch/hermes-agent/issues) |
-| 💻 **Languages** | Python 68% · TypeScript 29% · JavaScript 2% |
+| ⭐ **Stars** | 278.7k |
+| 🍴 **Forks** | 64.1k |
+| 🐞 **Open issues + PRs** | [55.9k](https://github.com/NousResearch/hermes-agent/issues) |
+| 💻 **Languages** | Python 67% · TypeScript 29% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-agents` `llm` `anthropic` `chatgpt` `claude` `claude-code` `codex` `hermes` `hermes-agent` `nous-research` `openai` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2025-07-22 |
-| 📦 **Latest release** | [canary.20261231T064742Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2) — 2026-12-31 |
+| 📦 **Latest release** | [canary.20270101T064715Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T064715Z-v1.1.2) — 2027-01-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1921.6 MB |
+| 💾 **Size** | 1931.8 MB |
 | 🌐 **Website** | https://hermesagent.com |
 
 ## 📦 Recent releases
 
+### [canary.20270101T064715Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20270101T064715Z-v1.1.2) — Hermes Agent canary canary.20270101T064715Z-v1.1.2 _(pre-release)_
+<sub>2027-01-01 · today</sub>
+
+> **Hermes Agent v1.1.2+canary.20270101T064715Z (canary.20270101T064715Z-v1.1.2)**
+> **Release Date:** January 01, 2027
+> **Downloads**
+> **Hermes Desktop**
+> | OS | Architecture | Download |
+> |---|---|---|
+> …
+
 ### [canary.20261231T064742Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261231T064742Z-v1.1.2) — Hermes Agent canary canary.20261231T064742Z-v1.1.2 _(pre-release)_
-<sub>2026-12-31 · today</sub>
+<sub>2026-12-31 · yesterday</sub>
 
 > **Hermes Agent v1.1.2+canary.20261231T064742Z (canary.20261231T064742Z-v1.1.2)**
 > **Release Date:** December 31, 2026
@@ -47,7 +58,7 @@
 > …
 
 ### [canary.20261230T064714Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261230T064714Z-v1.1.2) — Hermes Agent canary canary.20261230T064714Z-v1.1.2 _(pre-release)_
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > **Hermes Agent v1.1.2+canary.20261230T064714Z (canary.20261230T064714Z-v1.1.2)**
 > **Release Date:** December 30, 2026
@@ -58,7 +69,7 @@
 > …
 
 ### [canary.20261229T064713Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261229T064713Z-v1.1.2) — Hermes Agent canary canary.20261229T064713Z-v1.1.2 _(pre-release)_
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **Hermes Agent v1.1.2+canary.20261229T064713Z (canary.20261229T064713Z-v1.1.2)**
 > **Release Date:** December 29, 2026
@@ -69,20 +80,9 @@
 > …
 
 ### [canary.20261228T065539Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T065539Z-v1.1.2) — Hermes Agent canary canary.20261228T065539Z-v1.1.2 _(pre-release)_
-<sub>2026-12-28 · 3d ago</sub>
+<sub>2026-12-28 · 4d ago</sub>
 
 > **Hermes Agent v1.1.2+canary.20261228T065539Z (canary.20261228T065539Z-v1.1.2)**
-> **Release Date:** December 28, 2026
-> **Downloads**
-> **Hermes Desktop**
-> | OS | Architecture | Download |
-> |---|---|---|
-> …
-
-### [canary.20261228T024322Z-v1.1.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261228T024322Z-v1.1.2) — Hermes Agent canary canary.20261228T024322Z-v1.1.2 _(pre-release)_
-<sub>2026-12-28 · 3d ago</sub>
-
-> **Hermes Agent v1.1.2+canary.20261228T024322Z (canary.20261228T024322Z-v1.1.2)**
 > **Release Date:** December 28, 2026
 > **Downloads**
 > **Hermes Desktop**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [fix: a reply cut inside a leaked DeepSeek call keeps its continuation](https://github.com/NousResearch/hermes-agent/commit/4eee7717c22ad404f1ddc84b96376209decc5f20) | teknium1 |
-| 2026-12-31 | [fix: keep an answer that shows DSML inside less common Markdown code](https://github.com/NousResearch/hermes-agent/commit/ceed043966d19e57dcf40e832d4a17df4e42733c) | teknium1 |
-| 2026-12-31 | [fix: hide leaked DeepSeek tool markup while it streams, not only in t…](https://github.com/NousResearch/hermes-agent/commit/1c6dcb26af697d45b08a4e925d1d7ef630c94149) | teknium1 |
-| 2026-12-31 | [test: remove issue-numbered DSML strip test (renamed to test_dsml_lea…](https://github.com/NousResearch/hermes-agent/commit/f948df733f8305bca54f9713ff4c66ab6a41f73c) | teknium1 |
-| 2026-12-31 | [fix(agent): strip the DeepSeek V4.1 DSML dialect too (spaced tags, ca…](https://github.com/NousResearch/hermes-agent/commit/7587e2e9de5d93a4aab62374002c446c7142e671) | RafaelSantana0 |
-| 2026-12-31 | [test: drop issue number from DSML strip test filename (tree-layout ch…](https://github.com/NousResearch/hermes-agent/commit/6d7e878ba6bff0a321143760482a01b592283cfd) | teknium1 |
-| 2026-12-31 | [fix: strip the Bedrock DSML function_calls fragment too; trim tests t…](https://github.com/NousResearch/hermes-agent/commit/6570285447ea0225c17e37181d2e1806836e71e7) | teknium1 |
-| 2026-12-31 | [Strip leaked DeepSeek DSML markup instead of dying on it](https://github.com/NousResearch/hermes-agent/commit/91f48519457a60894308c8d27d69ce169b550a23) | Finn763 |
-| 2026-12-31 | [fix(stt): a bump on the microphone no longer gets a quiet voice cut out](https://github.com/NousResearch/hermes-agent/commit/dd038cf553b1170ab3dc6ae7c7e56e1168dd29ac) | teknium1 |
-| 2026-12-31 | [fix(stt): quiet voice notes keep their words, and a note without text…](https://github.com/NousResearch/hermes-agent/commit/5f5b59a6c7142818b8ef1df34ec4b37ebc976a45) | teknium1 |
+| 2027-01-01 | [fix(desktop): retry transient mail availability probe failures with b…](https://github.com/NousResearch/hermes-agent/commit/953163d0e1c3c9210b0eabad24cb8311418c4707) | kshitijk4poor |
+| 2027-01-01 | [fix(desktop): gate Mail sidebar item behind hermes_mail.status availa…](https://github.com/NousResearch/hermes-agent/commit/839e0561b041be2c841d8b473143ae75a9e957c3) | kshitijk4poor |
+| 2027-01-01 | [fix(compaction): copy persist_user_message list so aliased multimodal…](https://github.com/NousResearch/hermes-agent/commit/c6c65b32a9747dedcefcceb6b261fa38e7d1073e) | kshitijk4poor |
+| 2027-01-01 | [fix(compaction): keep an image turn's gained parts and scope the over…](https://github.com/NousResearch/hermes-agent/commit/a0d24dfc3f5fc3e4d029361b38290e4264255493) | kshitijk4poor |
+| 2027-01-01 | [fix(compaction): store the persist override when a commit rewrites th…](https://github.com/NousResearch/hermes-agent/commit/a6dfad1e592c30d0c552ae2473b6b86ef7eced7e) | kshitijk4poor |
+| 2027-01-01 | [refactor(compaction): give the stall record its own module](https://github.com/NousResearch/hermes-agent/commit/5f6f11ac55ff1b542613d96becfe196085b30223) | kshitijk4poor |
+| 2027-01-01 | [fix(compaction): one stall adds one strike when the idle watchdog is on](https://github.com/NousResearch/hermes-agent/commit/52df3b292d8cc3f7117af3b760271e6fdc3eef34) | kshitijk4poor |
+| 2027-01-01 | [fix(compaction): keep the host's stall backoff through a cancelled wo…](https://github.com/NousResearch/hermes-agent/commit/364f1463e480e8da58d03c5ce902cb2146bf0c05) | kshitijk4poor |
+| 2027-01-01 | [fix(compaction): use vars(agent).get('session_id') in session_stamp t…](https://github.com/NousResearch/hermes-agent/commit/0d0a50342cb759cc3a25bb28be21496f4e1e36ed) | kshitijk4poor |
+| 2027-01-01 | [fix(compaction): tolerate missing session_id on minimal stub agents i…](https://github.com/NousResearch/hermes-agent/commit/e35fb8ec12fb4eb291c4615c3002907e0c95a203) | kshitijk4poor |
 
 [See all commits ↗](https://github.com/NousResearch/hermes-agent/commits)
 

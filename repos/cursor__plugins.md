@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 33.7k |
+| ⭐ **Stars** | 34.2k |
 | 🍴 **Forks** | 3.6k |
 | 🐞 **Open issues + PRs** | [823](https://github.com/cursor/plugins/issues) |
 | 💻 **Languages** | TypeScript 85% · Lean 4% · JavaScript 4% · Mermaid 2% · TLA 2% |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 31.3 MB |
+| 💾 **Size** | 31.5 MB |
 
 ## 📦 Recent releases
 

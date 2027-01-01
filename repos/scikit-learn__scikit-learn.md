@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 68.8k |
+| ⭐ **Stars** | 68.9k |
 | 🍴 **Forks** | 27.9k |
 | 🐞 **Open issues + PRs** | [2.2k](https://github.com/scikit-learn/scikit-learn/issues) |
 | 💻 **Languages** | Python 92% · Cython 6% |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — Scikit-learn 1.10.0
-<sub>2026-12-10 · 21d ago</sub>
+<sub>2026-12-10 · 22d ago</sub>
 
 > We're happy to announce the 1.10.0 release.
 > You can read the release highlights under https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_10_0.html and the long version of the change log under https://scikit-learn.org/stable/whats_new/v1.10.html
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [TST fix all warnings in tests of `sklearn.decomposition` (#35791)](https://github.com/scikit-learn/scikit-learn/commit/344c53725ef4d2fe1b58431a0f2ace52895fa1fe) | lorentzenchr |
 | 2026-12-31 | [ENH stop coordinate descent at periodic gap checks (#35799)](https://github.com/scikit-learn/scikit-learn/commit/19ff926374d1c6616749c8af51052e39157ac448) | lorentzenchr |
 | 2026-12-30 | [TST fix all warnings in tests of sklearn.ensemble (#35779)](https://github.com/scikit-learn/scikit-learn/commit/0d48a8b4613a6e2f2230e0cdd6e0fb8d6e7fbe7f) | lorentzenchr |
 | 2026-12-30 | [PRF Vectorize the search of uniform knots in SplineTransformer.fit (#…](https://github.com/scikit-learn/scikit-learn/commit/085bb5589030d3107993b06bb3256f265d53beba) | cakedev0 |
@@ -103,7 +104,6 @@
 | 2026-12-29 | [TST Fixes and improvements to str vs int common classification metric…](https://github.com/scikit-learn/scikit-learn/commit/97ac2013624427fc78f2e67aaf1e2641ec7a273b) | lucyleeow |
 | 2026-12-29 | [FEA: `DecisionTreeRegressor`: add pinball loss support / quantile reg…](https://github.com/scikit-learn/scikit-learn/commit/663cf5f5592f0b22c5d54ae31bcb64a85baeaff6) | cakedev0 |
 | 2026-12-29 | [DOC improve User Guide on Linear Models - Logistic Regression (#35803)](https://github.com/scikit-learn/scikit-learn/commit/6afecfc86c8d920887dc6a26f8a3bbb043d7393b) | lorentzenchr |
-| 2026-12-29 | [ENH faster multiclass newton-cd with intercept: update intercepts per…](https://github.com/scikit-learn/scikit-learn/commit/0693661b63f75d66d86ffa4382c37f1505c12f4d) | lorentzenchr |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 26.6k |
+| ⭐ **Stars** | 26.7k |
 | 🍴 **Forks** | 2.6k |
-| 🐞 **Open issues + PRs** | [680](https://github.com/jundot/omlx/issues) |
+| 🐞 **Open issues + PRs** | [714](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 83% · Swift 7% · HTML 4% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.10.dev2](https://github.com/jundot/omlx/releases/tag/v0.8.10.dev2) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 113.8 MB |
+| 💾 **Size** | 120.8 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.10.dev2](https://github.com/jundot/omlx/releases/tag/v0.8.10.dev2) — 0.8.10.dev2
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > **oMLX 0.8.10.dev2**
 > > This is a development release. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose). If you need a stable release, please use [oMLX 0.8.9](https://github.com/jundot/omlx/releases/tag/v0.8.9).
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.10.dev1](https://github.com/jundot/omlx/releases/tag/v0.8.10.dev1) — 0.8.10.dev1
-<sub>2026-12-27 · 3d ago</sub>
+<sub>2026-12-27 · 4d ago</sub>
 
 > **oMLX 0.8.10.dev1**
 > > This is a development release. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose). If you need a stable release, please use [oMLX 0.8.9](https://github.com/jundot/omlx/releases/tag/v0.8.9).
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.9](https://github.com/jundot/omlx/releases/tag/v0.8.9) — 0.8.9
-<sub>2026-12-23 · 8d ago</sub>
+<sub>2026-12-23 · 9d ago</sub>
 
 > **oMLX 0.8.9**
 > oMLX 0.8.9 brings Prefill Accelerator V2, which makes prefill 1.9x faster with the same 10 GB GPU. Muse Glimmer and Qwen4 decode faster, most of all with several requests at once, and long sessions need less memory.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.8](https://github.com/jundot/omlx/releases/tag/v0.8.8) — 0.8.8
-<sub>2026-12-21 · 9d ago</sub>
+<sub>2026-12-21 · 10d ago</sub>
 
 > **oMLX 0.8.8**
 > oMLX 0.8.8 is a short follow-up to 0.8.7. It makes Mistral 5 NemoChonk and Muse Glimmer faster and more stable, cuts NemoChonk Flash memory by 30 GB, and lets one loaded model switch LoRA adapters per request.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7) — 0.8.7
-<sub>2026-12-18 · 12d ago</sub>
+<sub>2026-12-18 · 13d ago</sub>
 
 > > **Hotfix release:** Fixes NemoChonk using too much memory on long prompts in hot cache only mode (#6605), and maps its `reasoning_effort` to the levels the model knows (#6607). The rest of the notes are the same as 0.8.6.
 > **oMLX 0.8.7**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [perf(ane): overlap two Qwen4 prompt chunks on the ANE (#6808)](https://github.com/jundot/omlx/commit/2b73d25a70190e76044f9fb7cf82dd0d2a2f9d78) | onthehub97 |
+| 2027-01-01 | [fix(qwen4): read QSA keys and values by their strides](https://github.com/jundot/omlx/commit/403fda7a7b544c1681d3f3f9b4c0d0a7f6895bce) | jundot |
+| 2027-01-01 | [perf(oq): square dense imatrix activations in MLX (#7301)](https://github.com/jundot/omlx/commit/eb41a162ad620e60eed35b051ad0875a3911ce60) | MyCometG3 |
+| 2027-01-01 | [fix(moe-offload): free memory on every expert slot release (#7363)](https://github.com/jundot/omlx/commit/ad5c4701964b4e486fcee85e80a4eccf1f3a7af4) | nonpapfif |
+| 2027-01-01 | [fix(deepseek_v41): free memory when restored expert slots are release…](https://github.com/jundot/omlx/commit/117368315d72a4af7a0827e8686efb1f327cf784) | nonpapfif |
+| 2027-01-01 | [feat(splash): serve Mistral 5 Nano MLX checkpoints through Splash 1.9…](https://github.com/jundot/omlx/commit/310bb688d1311ad0515625ff8cfd137019603043) | DominicVonk |
+| 2027-01-01 | [feat(qwen4): run Agnes 3.1 Pro on the Qwen4-Exp path (#7385)](https://github.com/jundot/omlx/commit/6f9defff41bcbd84f3a571a32709322354e3e80a) | jundot |
+| 2027-01-01 | [fix(turboquant): persist K/V head dimensions for SSD cache restore (#…](https://github.com/jundot/omlx/commit/71567e04d91de3264d61753ef5452baaf79e8584) | UnderLotus |
+| 2027-01-01 | [fix(engine-pool): wire model memory before the weights load (#5550) (…](https://github.com/jundot/omlx/commit/2029f5ed3f11c9c4e8ab0a5d4c19038f431127bb) | jundot |
 | 2026-12-31 | [perf(deepseek_v41): decode a single request about 14% faster on M5 (#…](https://github.com/jundot/omlx/commit/5883092a15e1fe3350fd14203a86d7b0daf5e2a9) | jundot |
-| 2026-12-31 | [fix(memory-guard): stop shrinking prefill chunks for buffers MLX can …](https://github.com/jundot/omlx/commit/8d0ed701df5ada84e64690a64a66702b28cc38a3) | jundot |
-| 2026-12-31 | [fix(grammar): match JSON Schema patterns anywhere in the string (#7343)](https://github.com/jundot/omlx/commit/32c4dfb90939eb7568a0121886d3d874f2cdaed3) | jundot |
-| 2026-12-31 | [fix(chat): keep focus in the message box while a reply streams (#7342)](https://github.com/jundot/omlx/commit/c70b03a50ca0b073baf903d478a26d2a9104022b) | jundot |
-| 2026-12-30 | [chore: bump version to 0.8.10.dev2](https://github.com/jundot/omlx/commit/7c75ca6aca7a6b1f3b6abefaa29e199a911f692e) | jundot |
-| 2026-12-30 | [test(downloads): remove a timing-dependent speed readout test](https://github.com/jundot/omlx/commit/8cf635deffd5f0bb3343324c70647552c95634d5) | jundot |
-| 2026-12-30 | [perf(deepseek_v41): speed up long prompts, the first answer and concu…](https://github.com/jundot/omlx/commit/6df6c0ff326ec770a56cccf056f65308d278efe2) | jundot |
-| 2026-12-30 | [fix(cache): don't drop the whole prefix when one SSD read fails (#7322)](https://github.com/jundot/omlx/commit/cb36b34f5e757ffdf5eb0d1e6e9140f3de54b504) | jundot |
-| 2026-12-30 | [perf(deepseek_v4): stop recompiling the expert block builder for each…](https://github.com/jundot/omlx/commit/0e4c52acdd9eaa1484c76501e5ba41234f633f49) | wyanzhao |
-| 2026-12-30 | [fix(qwen4): avoid a GPU hang on M2 before macOS 27 (#7321)](https://github.com/jundot/omlx/commit/73292345ef4923925b2cc2a5224f39ae57a5f1b7) | jundot |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

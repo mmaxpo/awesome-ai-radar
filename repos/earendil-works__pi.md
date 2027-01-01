@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 130.8k |
+| ⭐ **Stars** | 131.0k |
 | 🍴 **Forks** | 17.1k |
 | 🐞 **Open issues + PRs** | [333](https://github.com/earendil-works/pi/issues) |
 | 💻 **Languages** | TypeScript 93% · Swift 2% · HTML 1% · C# 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.12.0](https://github.com/earendil-works/pi/releases/tag/v1.12.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 236.2 MB |
+| 💾 **Size** | 239.6 MB |
 
 ## 📦 Recent releases
 
 ### [v1.12.0](https://github.com/earendil-works/pi/releases/tag/v1.12.0)
-<sub>2026-12-25 · 5d ago</sub>
+<sub>2026-12-25 · 6d ago</sub>
 
 > **Changed**
 > - Changed the Radius MCP install description
@@ -45,7 +45,7 @@
 > - Fixed the `bash` tool's timeout message for a shell that had already exited counting the shell's run time from after the setup that follows `spawn()` instead of from when `spawn()` returned, so slow setup made a shell that ran `sleep 0.2` report "exited with code 3 after 0 seconds" ([#11613](https://github.com/earendil-works/pi/issues/11613))
 
 ### [v1.11.0](https://github.com/earendil-works/pi/releases/tag/v1.11.0)
-<sub>2026-12-21 · 9d ago</sub>
+<sub>2026-12-21 · 10d ago</sub>
 
 > **New Features**
 > - **Decision and image models in `models.json`**: declare them with `"type": "classifier"` or `"type": "image"` on any provider, and adjust built-in ones with `classifierModelOverrides` and `imageModelOverrides`. See [Declare decision and image models](https://github.com/earendil-works/pi/blob/v1.11.0/packages/coding-agent/docs/models.md#declare-decision-and-image-models) and [Use decision models](https://github.com/earendil-works/pi/blob/v1.11.0/packages/coding-agent/docs/models.md#use-decision-models).
@@ -56,7 +56,7 @@
 > …
 
 ### [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0)
-<sub>2026-12-11 · 19d ago</sub>
+<sub>2026-12-11 · 20d ago</sub>
 
 > **New Features**
 > - **GPT-6.3 Astra**: available on the `openai` and `openai-codex` providers. See [Providers](https://github.com/earendil-works/pi/blob/v1.10.0/packages/coding-agent/docs/providers.md).
@@ -67,7 +67,7 @@
 > …
 
 ### [v1.9.1](https://github.com/earendil-works/pi/releases/tag/v1.9.1)
-<sub>2026-12-10 · 20d ago</sub>
+<sub>2026-12-10 · 21d ago</sub>
 
 > **New Features**
 > - Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more [here](https://earendil.com/posts/radius/).
@@ -78,7 +78,7 @@
 > …
 
 ### [v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0)
-<sub>2026-12-09 · 21d ago</sub>
+<sub>2026-12-09 · 22d ago</sub>
 
 > **New Features**
 > - **Google AI Ultra plan sign-in**: `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See [Google AI Ultra plan](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan).
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [feat(roam): the agents' remove tool deletes archived workspaces](https://github.com/earendil-works/pi/commit/65caf26a5a1b7304253c767b6c214742d8b68a92) | badlogic |
-| 2026-12-31 | [fix(env): what the agent runs on macOS and Windows has normal priorit…](https://github.com/earendil-works/pi/commit/58ac65df2476a35430267a9d0c77fb9f9cb9a5a4) | badlogic |
-| 2026-12-30 | [fix(pi-roam): the Radius link backs off to 5 min while another host h…](https://github.com/earendil-works/pi/commit/6549fef836a13f6e9e8a073761c809616e5dd19a) | mitsuhiko |
-| 2026-12-30 | [fix(env): the agent backs off to 5 min while another agent holds its …](https://github.com/earendil-works/pi/commit/ed3cf65fb402dc48990b019e97b828b0b3e85ea9) | mitsuhiko |
-| 2026-12-29 | [test(ai): Copilot's Grok routing is checked on grok-4.7, as Copilot n…](https://github.com/earendil-works/pi/commit/c5896f350e5751bf2a9f95f9b4a4379379635393) | badlogic |
-| 2026-12-29 | [docs(pi-roam): a widget's author is told how it opens files of the pe…](https://github.com/earendil-works/pi/commit/1d33deffc8887752ca63ffcf4732b34264f1e82e) | badlogic |
-| 2026-12-28 | [test(env): the 10,000-file listing test may take two minutes on Windows](https://github.com/earendil-works/pi/commit/d5c6ac060b2949b62a0ff274da7e27fb10ed0cbb) | badlogic |
-| 2026-12-28 | [fix(env): on Windows a cancelled request or ended connection closes i…](https://github.com/earendil-works/pi/commit/4595411f84cdc2246bc374bd0a3d40ca0eba7203) | badlogic |
-| 2026-12-28 | [test(durable,env): the exit time of a command that outran its timeout…](https://github.com/earendil-works/pi/commit/5af5d4a76c24dbf1b3113a935a44be307083e45f) | badlogic |
-| 2026-12-28 | [fix(durable): a cancelled write or edit no longer leaves the file emp…](https://github.com/earendil-works/pi/commit/7b169fb99184f0e89157807742ed3c215f0daa44) | badlogic |
+| 2027-01-01 | [feat(pi-roam): a page can say that it needs another plugin that is mi…](https://github.com/earendil-works/pi/commit/1b2b86ba26ee0624c9538c14824562798e45b07b) | badlogic |
+| 2027-01-01 | [fix(pi-roam): plugin check takes a socket's address made from locatio…](https://github.com/earendil-works/pi/commit/908099a644af9602a1f1bf1e92b4cd6d31f91af6) | badlogic |
+| 2027-01-01 | [feat(pi-roam): plugin check warns about page code that reads location…](https://github.com/earendil-works/pi/commit/078bfc1c2ead66e80e2f7d3fedd142013885faba) | badlogic |
+| 2027-01-01 | [feat(pi-roam): /v1/web tells plugins where the page is (useRoute, cur…](https://github.com/earendil-works/pi/commit/dfdf531a36eb352985e36519e63efad33f310118) | badlogic |
+| 2027-01-01 | [fix(pi-roam): the shared text's page test loads the layout plugin, wh…](https://github.com/earendil-works/pi/commit/ca480fc624ffe811ea113ed18cd2ed7390f4cca1) | badlogic |
+| 2027-01-01 | [feat(pi-roam): plugins add items to a tab's own menu (TabMenuActions)](https://github.com/earendil-works/pi/commit/d4cc4bd9a60b438d495d2b2b9876a2c82637be26) | badlogic |
+| 2027-01-01 | [feat(pi-roam): a RowSheet with pages of its own has an arrow back](https://github.com/earendil-works/pi/commit/7f35da2803aa0d3902eefccb3a16d709e0ce1da7) | badlogic |
+| 2027-01-01 | [feat(pi-roam): a test holds what plugins use to the newest release's …](https://github.com/earendil-works/pi/commit/a82938798e7a06fdc354f3ac01bae57cd7f50e6a) | badlogic |
+| 2027-01-01 | [fix(pi-roam): five settings kinds serve plugins built against their v…](https://github.com/earendil-works/pi/commit/7ae003cffc3c564ca866a0cc002229164bd1c15a) | badlogic |
+| 2027-01-01 | [fix(pi-roam): work on a remote machine gets its environment under any…](https://github.com/earendil-works/pi/commit/ef97b92132587af1e08b49a12d6e9bde7bd153dd) | badlogic |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

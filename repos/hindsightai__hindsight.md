@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 77.4k |
-| 🍴 **Forks** | 9.3k |
-| 🐞 **Open issues + PRs** | [339](https://github.com/hindsightai/hindsight/issues) |
+| ⭐ **Stars** | 78.7k |
+| 🍴 **Forks** | 9.5k |
+| 🐞 **Open issues + PRs** | [348](https://github.com/hindsightai/hindsight/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 17% · MDX 11% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `memory` `agents` `ai-memory` |
-| 🕒 **Last activity** | 2026-12-30 (today) |
+| 🕒 **Last activity** | 2026-12-31 (today) |
 | 📅 **Created** | 2025-10-30 |
 | 📦 **Latest release** | [v1.4.1](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 865.2 MB |
+| 💾 **Size** | 865.0 MB |
 | 🌐 **Website** | https://hindsight.ai/oss |
 
 ## 📦 Recent releases
 
 ### [v1.4.1](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1)
-<sub>2026-12-22 · 8d ago</sub>
+<sub>2026-12-22 · 9d ago</sub>
 
 > **What's Changed**
 > * docs(blog): Sessions API launch post by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7753
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.4.0](https://github.com/hindsightai/hindsight/releases/tag/v1.4.0)
-<sub>2026-12-21 · 9d ago</sub>
+<sub>2026-12-21 · 10d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.3.3 by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7722
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.3.3](https://github.com/hindsightai/hindsight/releases/tag/v1.3.3)
-<sub>2026-12-18 · 12d ago</sub>
+<sub>2026-12-18 · 13d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.3.2 by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7404
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.3.2](https://github.com/hindsightai/hindsight/releases/tag/v1.3.2)
-<sub>2026-12-10 · 20d ago</sub>
+<sub>2026-12-10 · 21d ago</sub>
 
 > **What's Changed**
 > * feat(pydantic-ai): HindsightMemory capability and Pydantic AI 2.x support by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7202
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.3.1](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1)
-<sub>2026-12-02 · 28d ago</sub>
+<sub>2026-12-02 · 29d ago</sub>
 
 > **What's Changed**
 > * feat(obsidian): skip notes by frontmatter tag; pick a retain strategy per vault or note by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/6867
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [chore(deps): lock root workspace for Python 3.11.5+ to drop soupsieve…](https://github.com/hindsightai/hindsight/commit/14fb5c5b0eb5cb9adf256fa2766f7d4327af6dac) | cdbartholomew |
 | 2026-12-30 | [perf(worker): let startup recovery skip schemas with nothing to recov…](https://github.com/hindsightai/hindsight/commit/37c5a45dd2dcba511d8e00ac9e5bf76522b60e58) | cdbartholomew |
 | 2026-12-30 | [fix(memory-defense): only treat numbers that start like a card as cre…](https://github.com/hindsightai/hindsight/commit/0325b8176fcf227c9d217e66a34e97110cac3f25) | cdbartholomew |
 | 2026-12-28 | [chore(deps): replace orjson with pydantic_core (#7938)](https://github.com/hindsightai/hindsight/commit/f96517530ee95852d5a47dcee320c6f61d1c493a) | cdbartholomew |
@@ -103,7 +104,6 @@
 | 2026-12-23 | [feat(agent-framework): per-run bank, stable turn document ids, async …](https://github.com/hindsightai/hindsight/commit/78034bcaeda738fe28099d24390c7612f60139c6) | benfrank241 |
 | 2026-12-23 | [chore(deps): update es-toolkit and postcss-selector-parser in the roo…](https://github.com/hindsightai/hindsight/commit/ff87705fc929ebfad3687e6ab27cba88e5942ee8) | cdbartholomew |
 | 2026-12-23 | [chore(deps): update domutils and css-select in the embed control cent…](https://github.com/hindsightai/hindsight/commit/32ae7fc6eed574df54ab9d461875e462fc582f29) | cdbartholomew |
-| 2026-12-23 | [chore(deps): update hono and postcss-selector-parser in coding-agents…](https://github.com/hindsightai/hindsight/commit/3646f7b2c809751a822c4999896d9e2d979c6f2c) | cdbartholomew |
 
 [See all commits ↗](https://github.com/hindsightai/hindsight/commits)
 

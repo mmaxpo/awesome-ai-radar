@@ -20,84 +20,80 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 37.5k |
+| ⭐ **Stars** | 37.6k |
 | 🍴 **Forks** | 2.9k |
-| 🐞 **Open issues + PRs** | [902](https://github.com/trycua/cua/issues) |
+| 🐞 **Open issues + PRs** | [933](https://github.com/trycua/cua/issues) |
 | 💻 **Languages** | Rust 55% · TypeScript 17% · Python 14% · Swift 9% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `apple` `cua` `lume` `macos` `virtualization` `virtualization-framework` `swift` `ai-agent` `computer-use` `manus` `operator` `agent` `containerization` `windows` `windows-sandbox` `hacktoberfest` `computer-use-agent` `desktop-automation` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2025-01-31 |
-| 📦 **Latest release** | [bench-v0.4.77](https://github.com/trycua/cua/releases/tag/bench-v0.4.77) — 2026-12-31 |
+| 📦 **Latest release** | [bench-v0.4.89](https://github.com/trycua/cua/releases/tag/bench-v0.4.89) — 2027-01-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 890.9 MB |
+| 💾 **Size** | 896.7 MB |
 | 🌐 **Website** | https://cua.ai |
 
 ## 📦 Recent releases
 
-### [bench-v0.4.77](https://github.com/trycua/cua/releases/tag/bench-v0.4.77) — cua-bench v0.4.77
-<sub>2026-12-31 · today</sub>
+### [bench-v0.4.89](https://github.com/trycua/cua/releases/tag/bench-v0.4.89) — cua-bench v0.4.89
+<sub>2027-01-01 · today</sub>
 
-> **Cua Bench 0.4.77**
+> **Cua Bench 0.4.89**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - accept cua-driver 0.92. ([#11592](https://github.com/trycua/cua/pull/11592))
+> - reject candidates that are not a KiCad netlist or schematic. ([#11956](https://github.com/trycua/cua/pull/11956))
 > **Contributors**
 > …
 
-### [lume-v0.11.25](https://github.com/trycua/cua/releases/tag/lume-v0.11.25) — lume: v0.11.25
-<sub>2026-12-31 · today</sub>
+### [cua-spaces-v0.46.75](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.46.75) — cua-spaces: v0.46.75
+<sub>2027-01-01 · today</sub>
 
-> **Lume 0.11.25**
+> **[0.46.75](https://github.com/trycua/cua/compare/cua-spaces-v0.46.74...cua-spaces-v0.46.75) (2027-01-01)**
+> **Bug Fixes**
+> * **cua-spaces-desktop:** hand the drop well's paths over once ([#11931](https://github.com/trycua/cua/issues/11931)) ([f39945f](https://github.com/trycua/cua/commit/f39945fca65e7e4e2cedf0a9d200c1d2fc198466))
+
+### [cua-sdk-v0.36.37](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.36.37) — cua SDK 0.36.37
+<sub>2027-01-01 · today</sub>
+
+> cua SDK 0.36.37 release assets.
+
+### [bench-v0.4.88](https://github.com/trycua/cua/releases/tag/bench-v0.4.88) — cua-bench v0.4.88
+<sub>2027-01-01 · today</sub>
+
+> **Cua Bench 0.4.88**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - end orphaned --vsock-unix connections and close them on the VM queue. ([#11584](https://github.com/trycua/cua/pull/11584))
+> - score a malformed KiCad reference netlist as 0.0. ([#11930](https://github.com/trycua/cua/pull/11930))
 > **Contributors**
 > …
 
-### [cua-sdk-v0.36.30](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.36.30) — cua SDK 0.36.30
-<sub>2026-12-31 · today</sub>
+### [cua-spaces-v0.46.74](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.46.74) — Cua Spaces v0.46.74
+<sub>2027-01-01 · today</sub>
 
-> cua SDK 0.36.30 release assets.
-
-### [cua-spaces-v0.46.64](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.46.64) — Cua Spaces v0.46.64
-<sub>2026-12-31 · today</sub>
-
-> **Cua Spaces 0.46.64**
+> **Cua Spaces 0.46.74**
 > **Summary**
-> This release includes 1 user-facing change.
-> **Performance**
-> - copy Python SDK payloads to Rust in bulk. ([#11573](https://github.com/trycua/cua/pull/11573))
-> **Contributors**
-> …
-
-### [cua-driver-rs-v0.91.0](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.91.0) _(pre-release)_
-<sub>2026-12-31 · today</sub>
-
-> **Cua Driver 0.91.0**
-> **Summary**
-> This release adds 2 features and includes 10 fixes.
-> **Features**
-> - let agents dismiss system security prompts (CUA-5451). ([#11517](https://github.com/trycua/cua/pull/11517))
-> - add native browser-tab inspection and default-browser URL launch. ([#11548](https://github.com/trycua/cua/pull/11548))
+> This release includes 3 fixes.
+> **Fixes**
+> - hide the link of a Share when it is printed. ([#11904](https://github.com/trycua/cua/pull/11904))
+> - start a new agent home from a phone without a deleted home's access. ([#11913](https://github.com/trycua/cua/pull/11913))
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [fix(deps): bump glob to 15.0.14 and minimatch to 11.0.31 (#11605)](https://github.com/trycua/cua/commit/3cdc18044b7ab68931269dc47e2dac3e618e9f64) | f-trycua |
-| 2026-12-31 | [perf(cua-driver): encode large JPEG screenshots on several threads (#…](https://github.com/trycua/cua/commit/48a9792a82854ae2280b587f2aaae07bbbc2050b) | f-trycua |
-| 2026-12-31 | [chore(main): release cua-spacesd 0.28.12 (#11596)](https://github.com/trycua/cua/commit/ba1f9905dbe06c2880a619cd2c6d67cb9fb068fd) | cua-release-bot[bot] |
-| 2026-12-31 | [fix(cua-driver): cancel disconnected calls and share foreground handb…](https://github.com/trycua/cua/commit/df19a554a3d7d192a54ba5a17085983c5c8545a1) | injaneity |
-| 2026-12-31 | [chore(main): release cua-spaces 0.46.66 (#11597)](https://github.com/trycua/cua/commit/8e075be72f441094b875dbfbb104c1d0cc1d8ec8) | cua-release-bot[bot] |
-| 2026-12-31 | [chore(main): release bench 0.4.77 (#11595)](https://github.com/trycua/cua/commit/bbfc700fd71fd0cc600e6931ec2ab92325c9be91) | cua-release-bot[bot] |
-| 2026-12-31 | [chore(main): release cua-sdk 0.36.31 (#11594)](https://github.com/trycua/cua/commit/c95670935559349a5fc83391a6feffc255cf679b) | cua-release-bot[bot] |
-| 2026-12-31 | [fix(spaces-macos): bundle cua 0.36.30 in Cua Spaces (#11589)](https://github.com/trycua/cua/commit/535038d222dbaa011cc38985a460b56d8cbaac7c) | cua-release-bot[bot] |
-| 2026-12-31 | [chore(main): release cua-spaces 0.46.65 (#11593)](https://github.com/trycua/cua/commit/46dfc3992ec12b5f4528aaee8a86ea20e578cd12) | cua-release-bot[bot] |
-| 2026-12-31 | [fix(cua-sandbox): accept cua-driver 0.92 (#11592)](https://github.com/trycua/cua/commit/d12ae01fa0af944227f26e00b574351105250662) | cua-release-bot[bot] |
+| 2027-01-01 | [fix(cua-python): reset the agent-stream empty-poll watchdog when even…](https://github.com/trycua/cua/commit/670a60f8b56bde1479f2a4891522be9f4af9e749) | f-trycua |
+| 2027-01-01 | [fix(cua-driver): isolate macOS panel-service prewarm slot from foregr…](https://github.com/trycua/cua/commit/1a11229a4dff6a906de8de95e401246d8ad747c9) | cua-agents[bot] |
+| 2027-01-01 | [chore(main): release bench 0.4.89 (#11961)](https://github.com/trycua/cua/commit/fafa9360574782ea8d58cfdaabb3e4cb510516e6) | cua-release-bot[bot] |
+| 2027-01-01 | [fix(cua-spaces-web): keep the port in this computer's own direct Spac…](https://github.com/trycua/cua/commit/2d84e1409680cd8c07cbb369bdf97d561e9d5e7c) | f-trycua |
+| 2027-01-01 | [fix(cua-spaces): refuse a bad send_file subdirectory before reading f…](https://github.com/trycua/cua/commit/6e652ac0cf2288a192b1980a1083b99d8e08d99d) | f-trycua |
+| 2027-01-01 | [fix(cua-compat): keep standard JWT claims when extra claims collide (…](https://github.com/trycua/cua/commit/23d1c11d1030dd06b994f31e5441fc808e682988) | f-trycua |
+| 2027-01-01 | [fix(cua-spaces-desktop): reject a bad epoch in teleport.thumbnail ins…](https://github.com/trycua/cua/commit/f8612a34c09b0ae4498009745198ddb176256f5d) | f-trycua |
+| 2027-01-01 | [fix(cua-bench): reject candidates that are not a KiCad netlist or sch…](https://github.com/trycua/cua/commit/c6da41a8cb3ee728d561af85de184da6c9fd7dc7) | f-trycua |
+| 2027-01-01 | [chore(main): release cua-sdk 0.36.38 (#11946)](https://github.com/trycua/cua/commit/2e4b1c758c7bc15b79fd26983367da9002e1e1f1) | cua-release-bot[bot] |
+| 2027-01-01 | [chore(main): release cua-spaces 0.46.78 (#11953)](https://github.com/trycua/cua/commit/e33f4419b750550e1301a3168d4b98ddd0da4c72) | cua-release-bot[bot] |
 
 [See all commits ↗](https://github.com/trycua/cua/commits)
 

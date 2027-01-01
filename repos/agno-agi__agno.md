@@ -26,22 +26,22 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.3.7](https://github.com/agno-agi/agno/releases/tag/v3.3.7) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 354.1 MB |
+| 💾 **Size** | 355.0 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
 ### [v3.3.7](https://github.com/agno-agi/agno/releases/tag/v3.3.7)
-<sub>2026-12-31 · today</sub>
+<sub>2026-12-31 · yesterday</sub>
 
 > _No notes._
 
 ### [v3.3.6](https://github.com/agno-agi/agno/releases/tag/v3.3.6)
-<sub>2026-12-23 · 7d ago</sub>
+<sub>2026-12-23 · 8d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -52,7 +52,7 @@
 > …
 
 ### [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5)
-<sub>2026-12-18 · 12d ago</sub>
+<sub>2026-12-18 · 13d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -63,7 +63,7 @@
 > …
 
 ### [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4)
-<sub>2026-12-14 · 16d ago</sub>
+<sub>2026-12-14 · 17d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -74,7 +74,7 @@
 > …
 
 ### [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3)
-<sub>2026-12-11 · 19d ago</sub>
+<sub>2026-12-11 · 20d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [feat: add a standalone tiktoken extra (#12802)](https://github.com/agno-agi/agno/commit/f68c2e1da859a14bd54e355b149e31d90e839548) | ashpreetbedi |
+| 2027-01-01 | [[cookbook] Add ViewChat OpenInference observability example (#12783)](https://github.com/agno-agi/agno/commit/665830a3d6ceaac951d3408401d200e0142a3e09) | uriva |
+| 2027-01-01 | [feat: discover, ingest and refresh selected knowledge pages (#12788)](https://github.com/agno-agi/agno/commit/d3665b3700a5df435cb77378d81c7277274ce13c) | ashpreetbedi |
+| 2026-12-31 | [feat: add WebsiteKnowledge for synchronized website search and readin…](https://github.com/agno-agi/agno/commit/f4c67f9754b6dc0fe6686e6aaa3a5b961a148ee0) | ashpreetbedi |
+| 2026-12-31 | [fix: persist cancellation of queued workflow continuations (#12792)](https://github.com/agno-agi/agno/commit/5a08836a2ff6f4268112ad4f93175429e97bf59a) | kausmeows |
+| 2026-12-31 | [fix: populate session_state on TeamRunCompletedEvent (#7671)](https://github.com/agno-agi/agno/commit/f77990f802c670e022a32976353f08c925565791) | rodrigocoliveira |
 | 2026-12-31 | [fix: forward limit as keyword argument in Reranker.arerank (#12242)](https://github.com/agno-agi/agno/commit/f5a928e4f3b3903c3976ddec9a86578d34777219) | themanoj-025 |
 | 2026-12-31 | [[fix] Sort SQLite knowledge contents with asc()/desc() (#12641)](https://github.com/agno-agi/agno/commit/7553dd73e591087433e4b029712b6e1fe6a50f9d) | kun654 |
 | 2026-12-31 | [cookbook: Add Unstructured Transform MCP example for hosted document …](https://github.com/agno-agi/agno/commit/4edb8ccccdf01bf72d4a7acf06cf4521e11360d9) | ryannikolaidis |
 | 2026-12-31 | [chore: release 3.3.7 (#12780)](https://github.com/agno-agi/agno/commit/10852708ffd69dcdc11dafb07d81c5c8bfb041b0) | ysolanky |
-| 2026-12-31 | [fix: system and developer messages reach the model and are handled al…](https://github.com/agno-agi/agno/commit/1dab9f5fc42e05de8fa85f9f187d4b715e60cc4e) | ysolanky |
-| 2026-12-31 | [fix: a run whose input is a Message with image bytes no longer fails …](https://github.com/agno-agi/agno/commit/09cfb19bd71fcb6f4a8c186062926ae35e544d52) | ysolanky |
-| 2026-12-31 | [fix: a rejected approval stops the tool on every continue path (#12514)](https://github.com/agno-agi/agno/commit/828507e21eec50d60af2d657c1102fa1abc64f83) | ysolanky |
-| 2026-12-30 | [fix: validate TypedDict container inputs and preserve JSON arrays (#1…](https://github.com/agno-agi/agno/commit/2e8a340093bfe3876a4ca0941ac412e78f60d9da) | kausmeows |
-| 2026-12-30 | [fix: persist session renames across database adapters (#12772)](https://github.com/agno-agi/agno/commit/bc2476c319f0e5b64f289e262bae2792a589f630) | kausmeows |
-| 2026-12-30 | [fix: stop parallel workflow streams on cancellation (#12771)](https://github.com/agno-agi/agno/commit/2da8bc5d861ed297dc218139cded9fdb2b2b707e) | kausmeows |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

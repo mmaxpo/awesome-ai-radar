@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 8.8k |
 | 🍴 **Forks** | 923 |
-| 🐞 **Open issues + PRs** | [309](https://github.com/vastsa/PI-Desktop/issues) |
-| 💻 **Languages** | TypeScript 50% · JavaScript 31% · Rust 15% · CSS 3% |
+| 🐞 **Open issues + PRs** | [299](https://github.com/vastsa/PI-Desktop/issues) |
+| 💻 **Languages** | TypeScript 51% · JavaScript 30% · Rust 15% · CSS 3% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `pi-desktop` `ai-agent` `coding-agent` `desktop-app` `electron` `global` `i18n` `local-first` `mcp` `pi-agent` `plugins` `react` `rust` `typescript` `pi` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2023-03-22 |
 | 📦 **Latest release** | [v0.25.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 248.7 MB |
+| 💾 **Size** | 250.0 MB |
 | 🌐 **Website** | https://www.aiuo.net |
 
 ## 📦 Recent releases
 
 ### [v0.26.0-beta.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.26.0-beta.2) _(pre-release)_
-<sub>2026-12-31 · today</sub>
+<sub>2026-12-31 · yesterday</sub>
 
 > **What's Changed**
 > * fix(desktop): keep collapsed sidebar plugin pages escapable by @gentlelius in https://github.com/vastsa/PI-Desktop/pull/3280
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.26.0-beta.1](https://github.com/vastsa/PI-Desktop/releases/tag/v0.26.0-beta.1) _(pre-release)_
-<sub>2026-12-29 · yesterday</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **What's Changed**
 > * feat(plugins): unify editor layouts, live placement and authoring APIs by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/3245
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.25.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2)
-<sub>2026-12-27 · 4d ago</sub>
+<sub>2026-12-27 · 5d ago</sub>
 
 > **What's Changed**
 > * feat(webui): show the session context card on the LAN WebUI by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/3069
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.25.2-beta.8](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.8) _(pre-release)_
-<sub>2026-12-27 · 4d ago</sub>
+<sub>2026-12-27 · 5d ago</sub>
 
 > **What's Changed**
 > * feat(chat): unify immediate drafts and Send now with a two-second quiet window by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/3190
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.25.2-beta.7](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.2-beta.7) _(pre-release)_
-<sub>2026-12-27 · 4d ago</sub>
+<sub>2026-12-27 · 5d ago</sub>
 
 > **What's Changed**
 > * feat(chat): unify immediate drafts and Send now with a two-second quiet window by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/3190
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [Merge pull request #3346 from vastsa/fix/webui-desktop-density](https://github.com/vastsa/PI-Desktop/commit/e63e8191b007010ad71f71c88686343d5bab47f0) | vastsa |
-| 2026-12-31 | [fix(webui): use Desktop density under a mouse](https://github.com/vastsa/PI-Desktop/commit/f51c5cbc306590927554dc7f84afeec2ef431d52) | vastsa |
-| 2026-12-31 | [Merge pull request #3341 from vastsa/fix/ci-reliability](https://github.com/vastsa/PI-Desktop/commit/079bf0598849b6243f795ee3b9cdb2ff7b524bea) | vastsa |
-| 2026-12-31 | [chore(release): integrate current main before landing](https://github.com/vastsa/PI-Desktop/commit/a713c29be8bf54293ee9881fa3612f95eb6782db) | vastsa |
-| 2026-12-31 | [Merge pull request #3345 from vastsa/feat/webui-phone-workflow](https://github.com/vastsa/PI-Desktop/commit/d088cb20f4ed14a50ecdb50aea363725b47c783b) | vastsa |
-| 2026-12-31 | [feat(webui): protect phone drafts and add touch shortcuts](https://github.com/vastsa/PI-Desktop/commit/343900b7aab9f651963b44adaf468d0fbe0f2e03) | vastsa |
-| 2026-12-31 | [Merge pull request #3342 from vastsa/fix/launcher-windows-native](https://github.com/vastsa/PI-Desktop/commit/d611d67effe5ea52f85eee7dcc1caf54cd4e1d50) | vastsa |
-| 2026-12-31 | [chore(launcher): integrate the current main before validation](https://github.com/vastsa/PI-Desktop/commit/f94dc4272304470885dd95e95c5dd6a707c3913d) | vastsa |
-| 2026-12-31 | [Merge pull request #3343 from vastsa/fix/webui-home-project-picker](https://github.com/vastsa/PI-Desktop/commit/18e040270a9c7b10b897711bec0907cd6dd8f0e6) | vastsa |
-| 2026-12-31 | [fix(launcher): use the shared color space for glass tints](https://github.com/vastsa/PI-Desktop/commit/6aa2ced1f4785d3cda063d097e2ed229ddd96f27) | vastsa |
+| 2027-01-01 | [Merge pull request #3368 from vastsa/chore/release-0.26.0-beta.5](https://github.com/vastsa/PI-Desktop/commit/71ca15eb8f647d6f77562a573549e0bc75182b55) | vastsa |
+| 2027-01-01 | [chore(release): prepare v0.26.0-beta.5](https://github.com/vastsa/PI-Desktop/commit/46c3d74db82fa66fb271968e482773ef5be2a657) | vastsa |
+| 2027-01-01 | [Merge pull request #3367 from gentlelius/fix/windows-distribution-hoo…](https://github.com/vastsa/PI-Desktop/commit/2d57ad0f6b5804ecf21927b653c651c0c0bc7273) | vastsa |
+| 2027-01-01 | [fix(release): keep Windows distribution hook inside desktop workspace](https://github.com/vastsa/PI-Desktop/commit/8ebd2998e3c61901197062b39ee3c1c0c531bf77) | gentlelius |
+| 2027-01-01 | [Merge pull request #3366 from vastsa/fix/project-group-file-index-3282](https://github.com/vastsa/PI-Desktop/commit/50a00969f4b201c617f56179cbed2a13a84cd9ed) | vastsa |
+| 2027-01-01 | [fix(composer): index and search all folders of a project group in @ a…](https://github.com/vastsa/PI-Desktop/commit/e47527bcabdfc70bfca0ea7a15e104d67ba8fca9) | vastsa |
+| 2027-01-01 | [Merge pull request #3365 from vastsa/fix/image-download-proxy-3297](https://github.com/vastsa/PI-Desktop/commit/37f97e330a6db9db9a7dca34e0e1157a2c41d24e) | vastsa |
+| 2027-01-01 | [fix(images): honor session proxy route when downloading generated ima…](https://github.com/vastsa/PI-Desktop/commit/cd5bf7394f198d24b6f1418f4aade6d05c9b3a09) | vastsa |
+| 2027-01-01 | [Merge pull request #3364 from vastsa/fix/project-folder-replace-dupli…](https://github.com/vastsa/PI-Desktop/commit/b9721036b83be53a99870530b47566b5cc9904c8) | vastsa |
+| 2027-01-01 | [fix(projects): rebind sidebar and legacy edits when replacing an exis…](https://github.com/vastsa/PI-Desktop/commit/e4f9e6f485dd3469dce459a23704bac72f9194ff) | vastsa |
 
 [See all commits ↗](https://github.com/vastsa/PI-Desktop/commits)
 

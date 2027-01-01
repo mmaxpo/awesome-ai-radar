@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 116.2k |
+| ⭐ **Stars** | 116.5k |
 | 🍴 **Forks** | 8.0k |
-| 🐞 **Open issues + PRs** | [415](https://github.com/tt-a1i/archify/issues) |
+| 🐞 **Open issues + PRs** | [350](https://github.com/tt-a1i/archify/issues) |
 | 💻 **Languages** | JavaScript 92% · TypeScript 3% · CSS 2% · Astro 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `architecture-diagram` `developer-tools` `system-design` `agent-skills` `codex` `opencode` `deepseek-harness` `dsh-plugin` `coding-agents` `diagrams` `diagrams-as-code` `software-architecture` `ai-agents` `claude-code` `claude-skills` `flowchart` `llm` `mermaid` `visualization` `code-analysis` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-04-15 |
 | 📦 **Latest release** | [v3.5.0](https://github.com/tt-a1i/archify/releases/tag/v3.5.0) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1664.2 MB |
+| 💾 **Size** | 1665.4 MB |
 | 🌐 **Website** | https://archify.si |
 
 ## 📦 Recent releases
 
 ### [v3.5.0](https://github.com/tt-a1i/archify/releases/tag/v3.5.0)
-<sub>2026-12-27 · 3d ago</sub>
+<sub>2026-12-27 · 4d ago</sub>
 
 > **What's Changed**
 > * release: publish v3.4.0 stable update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1967
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.4.0](https://github.com/tt-a1i/archify/releases/tag/v3.4.0)
-<sub>2026-12-18 · 12d ago</sub>
+<sub>2026-12-18 · 13d ago</sub>
 
 > **What's Changed**
 > * seo(website): surface canonical Claude Code/Codex install and align ZH compare by @tt-a1i in https://github.com/tt-a1i/archify/pull/1639
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.5](https://github.com/tt-a1i/archify/releases/tag/v3.3.5)
-<sub>2026-12-06 · 25d ago</sub>
+<sub>2026-12-06 · 26d ago</sub>
 
 > **What's Changed**
 > * release: publish v3.3.4 stable update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1551
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.4](https://github.com/tt-a1i/archify/releases/tag/v3.3.4)
-<sub>2026-12-01 · 29d ago</sub>
+<sub>2026-12-01 · 1mo ago</sub>
 
 > **Highlights**
 > - **Lighter default for one-page Explainers (`offer` mode):** Agents answer in chat first and suggest a one-page Explainer at most once per conversation for complex flows, diagnoses, comparisons, or reports; switch anytime with `[archify explainer: on-demand]`, `proactive`, or `always-on`.
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [docs(readme): sync JA/KO READMEs with Wave 22 MCP, Mermaid converter,…](https://github.com/tt-a1i/archify/commit/8eac8a23ad43c1747da7ded807f40b9cecac1c3a) | tt-a1i |
+| 2026-12-31 | [feat(website,docs): launch bilingual /mcp pages, upgrade /mermaid-edi…](https://github.com/tt-a1i/archify/commit/cbda75c83a56e32508554ddb94c5a7cc2c7c6a77) | tt-a1i |
 | 2026-12-29 | [fix(ci): gate Pages on direct checks and verify live update feeds (#2…](https://github.com/tt-a1i/archify/commit/4e9bcf344738873b4ae4601aee8be5a47262ddfa) | tt-a1i |
 | 2026-12-27 | [release: publish v3.5.0 stable update manifest (#2223)](https://github.com/tt-a1i/archify/commit/4bf3d33a43a7f95e8c0af6c6194eafda4fcc8c87) | tt-a1i |
 | 2026-12-27 | [Merge pull request #2222 from tt-a1i/release/v3.5.0](https://github.com/tt-a1i/archify/commit/e34325a0509413d9e69b4c7a51ad7d79e6f28ab8) | tt-a1i |
@@ -102,8 +104,6 @@
 | 2026-12-27 | [docs(authoring): align fresh Architecture and Workflow drafts on expl…](https://github.com/tt-a1i/archify/commit/3724253e631cd154fbb9e1fcb2c774fa6d259271) | tt-a1i |
 | 2026-12-27 | [fix(renderers): keep diagram captions clear of arrowheads, turns and …](https://github.com/tt-a1i/archify/commit/85f7f6e127a9709df19842d5da70be67e0dfeade) | tt-a1i |
 | 2026-12-27 | [feat(viewer): pure-canvas one-screen framing; remove node index, rout…](https://github.com/tt-a1i/archify/commit/1b4e1956054bc7093430ab21fd6397564a32d176) | tt-a1i |
-| 2026-12-27 | [feat(viewer): redesign node inspector card and polish architecture di…](https://github.com/tt-a1i/archify/commit/9e69337d1ec46c8826106201492d89a181aa220a) | tt-a1i |
-| 2026-12-27 | [docs(sponsors): refresh Modelflare README sponsor banners (main) (#2214)](https://github.com/tt-a1i/archify/commit/877e195f61f44bb814edae533819acb0fe8ef92e) | tt-a1i |
 
 [See all commits ↗](https://github.com/tt-a1i/archify/commits)
 

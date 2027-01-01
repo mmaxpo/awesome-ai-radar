@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 6.6k |
-| 🍴 **Forks** | 912 |
-| 🐞 **Open issues + PRs** | [29](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
+| ⭐ **Stars** | 6.7k |
+| 🍴 **Forks** | 926 |
+| 🐞 **Open issues + PRs** | [28](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
 | 💻 **Languages** | Swift 48% · Kotlin 21% · C 17% · C++ 6% · Go 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `airplay` `computer-use` `esp32` `esp32-s3` `iphone` `llm` `claude-code` `ios` `ios-automation` `mcp` `mcp-server` `mobile-agent` `phone-agent` `screen-mirroring` `xiao-esp32s3` `manina-ai` `iphone-automation` `iphone-mcp` `claude-code-iphone` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-10-11 |
 | 📦 **Latest release** | [android-app-0.2.44](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.44) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [android-app-0.2.44](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.44) — Manina AI for Android 0.2.44 (open-source build)
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > - A task you run again goes faster. The second time the same task finishes and a check of the screen agrees, its steps are learned; later runs follow them step by step, each checked against a fresh screenshot. On our test phone, repeated Settings and Calculator tasks took a median of 56 s instead of 83 s.
 > - If a learned step doesn't match the screen twice in a row, or the service can't be reached, the task goes on the usual way. Steps that pay, send, delete or confirm still wait for you.
@@ -44,7 +44,7 @@
 > [Try the Manina Locate and Act APIs](https://manina.ai/llm?utm_source=github&utm_medium=release&utm_content=esp32-iphone-agent-en-android-notes)
 
 ### [android-app-0.2.43](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.43) — Manina AI for Android 0.2.43 (open-source build)
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > - If the app closes during a task, opening it again lets you continue or end that task. Saved steps are kept, and an action that may already have happened is not sent again.
 > - Calculator tasks keep the whole key sequence and read the result from the screen.
@@ -52,14 +52,14 @@
 > [Try the Manina Locate and Act APIs](https://manina.ai/llm?utm_source=github&utm_medium=release&utm_content=esp32-iphone-agent-en-android-notes)
 
 ### [android-app-0.2.42](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.42) — Manina AI for Android 0.2.42 (open-source build)
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > - If the app closes during a save, task history keeps the last complete step.
 > - If the app closes just after a task finishes, the task keeps its original outcome.
 > [Try the Manina Locate and Act APIs](https://manina.ai/llm?utm_source=github&utm_medium=release&utm_content=esp32-iphone-agent-en-android-notes)
 
 ### [android-app-0.2.41](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.41) — Manina AI for Android 0.2.41 (open-source build)
-<sub>2026-12-28 · 2d ago</sub>
+<sub>2026-12-28 · 3d ago</sub>
 
 > - When Manina says a task is done with an answer (a setting's value, a number it read), it now looks at the screen once more before it ends the run. If the screen doesn't show that answer, it keeps going instead of ending with a wrong one. This happens at most twice in a run.
 > - Words the board can't type, such as a Chinese search in Settings, are now pasted when they are a short search (up to 40 characters). Before, nothing was typed and the run asked you. Punctuation such as an email's `@` or a list's commas is typed when your task has that text word for word.
@@ -68,7 +68,7 @@
 > [Try the Manina Locate and Act APIs](https://manina.ai/llm?utm_source=github&utm_medium=release&utm_content=esp32-iphone-agent-en-android-notes)
 
 ### [v1.0.31](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.31) — Manina AI 1.0.31 (TestFlight)
-<sub>2026-12-28 · 3d ago</sub>
+<sub>2026-12-28 · 4d ago</sub>
 
 > **Faster step settling, fewer redundant screen text reads, and compressed model requests.**
 > - Home Screen jiggle and micro-animations settle without holding the step wait to its cap or turning off look-ahead.
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [Merge pull request #370 from onehumanbeing/onehumanbeing/android-repo…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/bfd795de7256b4721a6187e682f38e656a2d162e) | onehumanbeing |
+| 2027-01-01 | [Android: sign-in waits until the callback or Cancel, and links back t…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/23b3b5767b74f637514757ec3f60707b87591b33) | onehumanbeing |
+| 2027-01-01 | [Android 0.2.45 (vc52): reports without an account reach the server](https://github.com/onehumanbeing/esp32-iphone-agent/commit/8c5f2d572a1b33463a3081ab52733e294b5afe81) | onehumanbeing |
+| 2027-01-01 | [Android: reports without an account reach the server](https://github.com/onehumanbeing/esp32-iphone-agent/commit/cccdb2b1d8fc034bba2a6a6274a3013fdbc74263) | onehumanbeing |
+| 2027-01-01 | [Merge pull request #369 from onehumanbeing/onehumanbeing/firmware-uni…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/d451df808af8a594c03d15d9e0253c3f4e7838d1) | onehumanbeing |
+| 2027-01-01 | [Firmware: reject Unicode HID control chars and protect surrogate pair…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/8d70f07fcbccf2b125c101eaaf677430470234aa) | onehumanbeing |
 | 2026-12-31 | [Merge pull request #368 from onehumanbeing/fix/code-review-20261231](https://github.com/onehumanbeing/esp32-iphone-agent/commit/72f5f49da22390ec7a36141d5070793e04d09d5b) | onehumanbeing |
 | 2026-12-31 | [Fix Android learned repeats default/race, 16MB firmware CI/hint, and …](https://github.com/onehumanbeing/esp32-iphone-agent/commit/992466e4e16976f103aed5d69ed8d60e9dc8aa72) | onehumanbeing |
 | 2026-12-30 | [Merge pull request #367 from onehumanbeing/android-compiled-reflex-flow](https://github.com/onehumanbeing/esp32-iphone-agent/commit/ba2e2756c69e7bf2bc6e6ee394aab0324be2ec22) | onehumanbeing |
 | 2026-12-30 | [Merge branch 'main' into onehumanbeing/android-compiled-reflex-flow](https://github.com/onehumanbeing/esp32-iphone-agent/commit/556579c22c0de5bdb81de7cb7294721c803126e5) | onehumanbeing |
-| 2026-12-30 | [Android: each doc comment above its own function](https://github.com/onehumanbeing/esp32-iphone-agent/commit/cfe29865736f22cee0eb682380c62f57cde20938) | onehumanbeing |
-| 2026-12-30 | [Android 0.2.44 (vc51): learned repeats](https://github.com/onehumanbeing/esp32-iphone-agent/commit/038b427165b0bc31a31a5d9e626ad9864f9a8360) | onehumanbeing |
-| 2026-12-30 | [Android: an answer the last done check read on the screen counts as c…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/a5382f0d4cb94b023486b2bec1725e5b02d192a6) | onehumanbeing |
-| 2026-12-30 | [Android: a tap made on a scroll step is learned, and a replay's end i…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/be161e116f80c3e3c7fd47a6accce253dd205a9a) | onehumanbeing |
-| 2026-12-30 | [Android: learned repeats go faster and learn more often](https://github.com/onehumanbeing/esp32-iphone-agent/commit/5ab80fcd18eaf9e7481dcfc0d7bef65099d87ab6) | onehumanbeing |
-| 2026-12-30 | [Android: a run that comes back to a screen it had left isn't learned](https://github.com/onehumanbeing/esp32-iphone-agent/commit/e0e8dfc7aa978b7f73159b35f370c71203f88e63) | onehumanbeing |
 
 [See all commits ↗](https://github.com/onehumanbeing/esp32-iphone-agent/commits)
 

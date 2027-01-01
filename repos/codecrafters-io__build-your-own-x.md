@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 572.5k |
-| 🍴 **Forks** | 53.3k |
-| 🐞 **Open issues + PRs** | [687](https://github.com/codecrafters-io/build-your-own-x/issues) |
+| ⭐ **Stars** | 572.8k |
+| 🍴 **Forks** | 53.4k |
+| 🐞 **Open issues + PRs** | [689](https://github.com/codecrafters-io/build-your-own-x/issues) |
 | 💻 **Languages** | Markdown 100% |
 | 📜 **License** | — |
 | 🏷 **Topics** | `programming` `tutorials` `tutorial-code` `tutorial-exercises` `free` `awesome-list` |
-| 🕒 **Last activity** | 2026-12-29 (2d ago) |
+| 🕒 **Last activity** | 2026-12-29 (3d ago) |
 | 📅 **Created** | 2018-05-09 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `master` |

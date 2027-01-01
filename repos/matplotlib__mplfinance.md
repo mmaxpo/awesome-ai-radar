@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 4.5k |
 | 🍴 **Forks** | 686 |
-| 🐞 **Open issues + PRs** | [181](https://github.com/matplotlib/mplfinance/issues) |
+| 🐞 **Open issues + PRs** | [183](https://github.com/matplotlib/mplfinance/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ohlc-plot` `finance` `matplotlib` `ohlc` `ohlcv` `ohlc-chart` `candlestick-chart` `candlestick` `mplfinance` `trading-days` `ohlc-data` `intraday-data` `market-data` `candlestickchart` |

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 63.0k |
 | 🍴 **Forks** | 10.6k |
-| 🐞 **Open issues + PRs** | [199](https://github.com/twentyhq/twenty/issues) |
+| 🐞 **Open issues + PRs** | [202](https://github.com/twentyhq/twenty/issues) |
 | 💻 **Languages** | TypeScript 84% · MDX 14% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2022-12-01 |
 | 📦 **Latest release** | [twenty/v2.77.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.77.0) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4620.8 MB |
+| 💾 **Size** | 4820.7 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
 ### [twenty/v2.77.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.77.0)
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Let admins extend an installed app's record access from an Access tab ([#34546](https://github.com/twentyhq/twenty/pull/34546)) by @prastoin
@@ -47,7 +47,7 @@
 > …
 
 ### [sdk/v2.77.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.77.0)
-<sub>2026-12-30 · today</sub>
+<sub>2026-12-30 · yesterday</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Let admins extend an installed app's record access from an Access tab ([#34546](https://github.com/twentyhq/twenty/pull/34546)) by @prastoin
@@ -58,7 +58,7 @@
 > …
 
 ### [twenty/v2.76.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.76.0)
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **⚠️ Breaking changes**
 > - Resolve the applications a caller can use in one place ([#34192](https://github.com/twentyhq/twenty/pull/34192)) by @FelixMalfait
@@ -69,7 +69,7 @@
 > …
 
 ### [sdk/v2.76.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.76.0)
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **⚠️ Breaking changes**
 > - Resolve the applications a caller can use in one place ([#34192](https://github.com/twentyhq/twenty/pull/34192)) by @FelixMalfait
@@ -80,7 +80,7 @@
 > …
 
 ### [twenty/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.75.0)
-<sub>2026-12-23 · 7d ago</sub>
+<sub>2026-12-23 · 8d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Add the Icon field type on the server ([#34001](https://github.com/twentyhq/twenty/pull/34001)) by @bosiraphael
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-31 | [Open records on the right from widgets and every left pane page (#34790)](https://github.com/twentyhq/twenty/commit/a80459952453667f0c1e931ba6d42db6aee3fc42) | bosiraphael |
-| 2026-12-31 | [Make Helm, k8s and Terraform workers wait for the server's migrations…](https://github.com/twentyhq/twenty/commit/cb2a9d27e4458d3e7dcc92d8a2badde27cbc03c9) | FelixMalfait |
-| 2026-12-31 | [i18n - translations (#34786)](https://github.com/twentyhq/twenty/commit/1c86b219b15111397a6c7ae5df81995f6db3e570) | twenty-pr[bot] |
-| 2026-12-31 | [Allow workflows, agents, layout pages and Getting started as the left…](https://github.com/twentyhq/twenty/commit/9393d1799da14c1228955c95be59b55402c73c90) | bosiraphael |
-| 2026-12-31 | [Replace PandaDoc with BoldSign and SignNow and add Sentry to the MCP …](https://github.com/twentyhq/twenty/commit/e4f6e94ebe19edcc4d22a2f34be6a5645df434fb) | FelixMalfait |
-| 2026-12-31 | [i18n - docs translations (#34784)](https://github.com/twentyhq/twenty/commit/07d03f1ab1a0746bd580851ab8f68e0502a9dad4) | twenty-pr[bot] |
-| 2026-12-31 | [i18n - translations (#34783)](https://github.com/twentyhq/twenty/commit/f91a47098ca7b1e1bc2ea56e905c3cb3d459927f) | twenty-pr[bot] |
-| 2026-12-31 | [Show agent triggers and turns without the Inbox flag (#34752)](https://github.com/twentyhq/twenty/commit/e6bda086596cd1b370a58fb73f1da3cff186d318) | FelixMalfait |
-| 2026-12-31 | [Ask for the event permission when resuming a trigger, and list events…](https://github.com/twentyhq/twenty/commit/4bab494ba9d85ace02380949059f812d0fc7e63b) | FelixMalfait |
-| 2026-12-31 | [Remove defineInstalledApplication (#34781)](https://github.com/twentyhq/twenty/commit/467c18c9060001fd4470357d7c090fc5694e1d2a) | prastoin |
+| 2027-01-01 | [Substitute relation filter placeholders in a single pass (#34853)](https://github.com/twentyhq/twenty/commit/825b4b821685dbc6772fb72044f79d64db7f651f) | prastoin |
+| 2027-01-01 | [i18n - translations (#34852)](https://github.com/twentyhq/twenty/commit/dd3f9579aa23f9910178b748ecd23bb343050988) | twenty-pr[bot] |
+| 2027-01-01 | [Require the Organization plan to share workflows, agents, views and p…](https://github.com/twentyhq/twenty/commit/fd2daa04401fb440ee371d041733ccd328df3960) | FelixMalfait |
+| 2027-01-01 | [i18n - translations (#34847)](https://github.com/twentyhq/twenty/commit/6e529e63eb0e253420deec21e68c6817a9725703) | twenty-pr[bot] |
+| 2027-01-01 | [Stop creators from regaining access through a share on their own item…](https://github.com/twentyhq/twenty/commit/dd9a2852b243ba117a1e58ccf0cb7fc2cd2c401e) | FelixMalfait |
+| 2027-01-01 | [List what is shared with a role or a member (#34841)](https://github.com/twentyhq/twenty/commit/09d7f3a05239ddc9b379084ae99b0154d91a42ad) | FelixMalfait |
+| 2027-01-01 | [Match the server's read access rules in the agent trigger warning (#3…](https://github.com/twentyhq/twenty/commit/5e4921849c4dae9bde46ca0bba51229c90e79c05) | FelixMalfait |
+| 2027-01-01 | [Fix first click on Save or Cancel being ignored after adding a dashbo…](https://github.com/twentyhq/twenty/commit/735ec2b0afc593e741c38866d84af67ce61bc430) | FelixMalfait |
+| 2027-01-01 | [i18n - translations (#34844)](https://github.com/twentyhq/twenty/commit/d08d8f2080cd4e1286812ce68bd81662f2283ab0) | twenty-pr[bot] |
+| 2027-01-01 | [Share a channel with a person (#34843)](https://github.com/twentyhq/twenty/commit/3f852b7b95a73227918f7193c4c8a0c093088b40) | FelixMalfait |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

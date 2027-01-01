@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.6k |
-| 🍴 **Forks** | 467 |
-| 🐞 **Open issues + PRs** | [152](https://github.com/plasma-umass/scalene/issues) |
-| 💻 **Languages** | Python 62% · JavaScript 15% · C++ 9% · TypeScript 7% · Lean 6% |
+| 🍴 **Forks** | 468 |
+| 🐞 **Open issues + PRs** | [151](https://github.com/plasma-umass/scalene/issues) |
+| 💻 **Languages** | Python 62% · JavaScript 14% · C++ 9% · TypeScript 7% · Lean 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `profiling` `performance-analysis` `cpu-profiling` `profiler` `python-profilers` `gpu-programming` `scalene` `profiles-memory` `performance-cpu` `cpu` `memory-allocation` `gpu` `memory-consumption` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2019-12-17 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/plasma-umass/scalene/releases/tag/v2.4.0) — 2026-10-23 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 20.0 MB |
+| 💾 **Size** | 20.4 MB |
 
 ## 📦 Recent releases
 
@@ -89,6 +89,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [Update GUI dependencies and Pipfile.lock to clear security alerts (#1…](https://github.com/plasma-umass/scalene/commit/80d740ee78063fe815db0e6a71b1e534b81455f4) | emeryberger |
+| 2026-12-31 | [Update docs that still use the pre-run/view command line (#1206)](https://github.com/plasma-umass/scalene/commit/d436afbb0ef9905062f32d5bd3b8342152fc9c7b) | tiennm99 |
+| 2026-12-31 | [Profile multiprocessing workers on Windows, and check their numbers i…](https://github.com/plasma-umass/scalene/commit/c5cff7de7007e93ca7e3e1b20303a6122114715c) | emeryberger |
 | 2026-12-30 | [Profile multiprocessing spawn workers; keep children from erasing the…](https://github.com/plasma-umass/scalene/commit/2d011a9fb1247f4aac1c7bfdde1ae90ce2d556bd) | emeryberger |
 | 2026-12-30 | [Fail, don't skip, when Scalene hangs in test_tracer.py (fixes #1030) …](https://github.com/plasma-umass/scalene/commit/d97fe4b8ffdb3fd1f24e591eaa353e672483fa92) | emeryberger |
 | 2026-12-30 | [Keep every sample with equal probability in the reservoir (#1200)](https://github.com/plasma-umass/scalene/commit/712e1286dc992191bdba5e84b4b63e139b7422af) | tokenlesss |
@@ -96,9 +99,6 @@
 | 2026-12-29 | [Pass --cpu-sampling-rate on to child processes (#1199)](https://github.com/plasma-umass/scalene/commit/4c7ed7b4153d3bfce04f4f2530e4cc0d05fd0d57) | PettingFishV |
 | 2026-12-29 | [Re-arm the timer when a program's handler raises; accept on/off in co…](https://github.com/plasma-umass/scalene/commit/902146869857e5a15101df59989b18a43baccb85) | emeryberger |
 | 2026-12-29 | [Don't join a signal queue twice when SIGTERM interrupts stop() (#1196)](https://github.com/plasma-umass/scalene/commit/6927a39fb7dfd2d18190f34bdeddb427c6c33120) | SpiliosDimakopoulos |
-| 2026-12-29 | [Don't turn the profiled program's annotations into strings (#1195)](https://github.com/plasma-umass/scalene/commit/5dfcb7ffe5457d306fe447e9c0cd6e22d2327cc9) | maralski |
-| 2026-12-29 | [Fire a program's one-shot setitimer() timer only once (#1194)](https://github.com/plasma-umass/scalene/commit/910e1bdf270087f7a32c9922c49201fa750420ee) | maralski |
-| 2026-12-29 | [Let typed options win over --config even at their default value (#1193)](https://github.com/plasma-umass/scalene/commit/0b7663aaaa8a496166fea92d00a6463d623768f8) | PettingFishV |
 
 [See all commits ↗](https://github.com/plasma-umass/scalene/commits)
 

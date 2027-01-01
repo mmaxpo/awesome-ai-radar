@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 16.5k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [407](https://github.com/PyO3/pyo3/issues) |
+| 🐞 **Open issues + PRs** | [403](https://github.com/PyO3/pyo3/issues) |
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2017-05-13 |
 | 📦 **Latest release** | [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 63.4 MB |
+| 💾 **Size** | 63.5 MB |
 | 🌐 **Website** | https://pyo3.rs |
 
 ## 📦 Recent releases
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [docs: update the limited API section of the free-threading guide for …](https://github.com/PyO3/pyo3/commit/3631fed458af2d4e6a733ff16f6ac55864aec48e) | guidodinello |
+| 2026-12-31 | [deprecate `#[pyclass(unsendable)]` (#6631)](https://github.com/PyO3/pyo3/commit/2751082f3569886cd84bec28e737bc2c9e5efd57) | davidhewitt |
+| 2026-12-31 | [Add z/OS (s390x-ibm-zos) cross-compilation support (#6314)](https://github.com/PyO3/pyo3/commit/c5fd37904bda72aae968715e094985cc799e4be7) | IgorTodorovskiIBM |
+| 2026-12-31 | [build(deps): bump @isaacs/nonrecursive-glob-match in /ci/tools/netlif…](https://github.com/PyO3/pyo3/commit/07f89f3abf1da0ef53996cd777043d4858598b86) | dependabot[bot] |
+| 2026-12-31 | [build(deps): bump the github-actions group across 2 directories with …](https://github.com/PyO3/pyo3/commit/15bb5f8dceb972b14e4efbda3a6147f3255bb6f6) | dependabot[bot] |
 | 2026-12-31 | [convert ffi examples to uv, add cache keys (#6741)](https://github.com/PyO3/pyo3/commit/160c3ee62efa75b13ce95e4e0c96241b22e7d0dc) | davidhewitt |
 | 2026-12-30 | [build(deps): bump ws from 8.23.1 to 8.23.4 in /ci/tools/netlify (#6740)](https://github.com/PyO3/pyo3/commit/0a4d10c485b42d26f718d14f7a346c1cbb69d841) | dependabot[bot] |
 | 2026-12-30 | [build(deps): bump the github-actions group across 2 directories with …](https://github.com/PyO3/pyo3/commit/a33ccb0c552cb15b9dda3c193dab4298ad121777) | dependabot[bot] |
 | 2026-12-30 | [build(deps): bump netlify-cli (#6739)](https://github.com/PyO3/pyo3/commit/24ffe99df84a82a4e1826105bc9fea58f0dbe63d) | dependabot[bot] |
 | 2026-12-30 | [docs: describe PyBackedStr and PyBackedBytes in the guide (#6690)](https://github.com/PyO3/pyo3/commit/c86da3fc558024a193d5af36379f6fa9edca7aa7) | VyankateshRohokale |
-| 2026-12-30 | [fix: zero-pad short index slices in PyBuffer::get_ptr (#6705)](https://github.com/PyO3/pyo3/commit/0c04333ebff02584266f546d52655c4934465242) | 4evour |
-| 2026-12-30 | [ci: fix lockfile for `pyo3-verify-nostd` (#6736)](https://github.com/PyO3/pyo3/commit/ca3ccb63a5cd28e9d6ca1d3c17e43c0f0285099a) | davidhewitt |
-| 2026-12-30 | [Use uv lock file when installing dependencies in noxfile (#6561)](https://github.com/PyO3/pyo3/commit/33e7c0fea50cb6a00e26fe6d948df44e19e7b5b7) | bschoenmaeckers |
-| 2026-12-30 | [ci: add benchmarks for vec extraction (#6735)](https://github.com/PyO3/pyo3/commit/0aae42399e4a37b2cf8adc4b197b256c72733e34) | davidhewitt |
-| 2026-12-30 | [docs: add FAQ entry for libpython "cannot open shared object file" (#…](https://github.com/PyO3/pyo3/commit/91534cb66c4958e0daccad0e7d749d367e432d46) | MohamedQiqa |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 61.2k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [606](https://github.com/MemPalace/mempalace/issues) |
-| 💻 **Languages** | Python 95% · JavaScript 2% · Shell 1% |
+| 🐞 **Open issues + PRs** | [604](https://github.com/MemPalace/mempalace/issues) |
+| 💻 **Languages** | Python 94% · JavaScript 2% · Rust 1% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chromadb` `llm` `mcp` `memory` `python` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-04-05 |
 | 📦 **Latest release** | [v3.12.1](https://github.com/MemPalace/mempalace/releases/tag/v3.12.1) — 2026-12-25 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 37.0 MB |
+| 💾 **Size** | 37.4 MB |
 | 🌐 **Website** | http://mempalaceofficial.com/ |
 
 ## 📦 Recent releases
 
 ### [v3.12.1](https://github.com/MemPalace/mempalace/releases/tag/v3.12.1) — v3.12.1 — new installs work again
-<sub>2026-12-25 · 6d ago</sub>
+<sub>2026-12-25 · 7d ago</sub>
 
 > MemPalace 3.12.1 fixes new installs. 3.12.0 set no upper limit on `tokenizers`, so on Python 3.11 and newer a fresh install picks tokenizers 1.0, and every command that embeds text fails, including mining and search. Nothing else changes from 3.12.0.
 > **Bug fixes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-25 | [Merge pull request #3288 from MemPalace/docs/changelog-3.13.0-missing](https://github.com/MemPalace/mempalace/commit/8815db887bd3c6a078cc9bcdffacecf5f898b408) | domiscd |
-| 2026-12-25 | [Merge pull request #3291 from MemPalace/fix/exchange-timestamps](https://github.com/MemPalace/mempalace/commit/ee9c165b11df30471d1b9e5a1b717bd122168214) | domiscd |
-| 2026-12-25 | [Merge pull request #3275 from MemPalace/fix/short-session-verbatim](https://github.com/MemPalace/mempalace/commit/ae485c0c6cf12726e8fd266fd9d2ea48550f7614) | domiscd |
-| 2026-12-25 | [Merge pull request #3226 from whoashish115/fix/aider-history-markers](https://github.com/MemPalace/mempalace/commit/b0249adf6928935226ec8090b0812c94a475a56e) | domiscd |
-| 2026-12-25 | [Merge pull request #3249 from Wrestle7/fix/replay-closed-fact-alongsi…](https://github.com/MemPalace/mempalace/commit/ce33524b0269ff6e3351f229a596f5bcc1148499) | domiscd |
-| 2026-12-25 | [docs(changelog): cover the fixes merged for 3.13.0](https://github.com/MemPalace/mempalace/commit/30f736003f01edb25e9688f33e22d3716f466a2a) | domiscd |
-| 2026-12-25 | [Merge develop into fix/exchange-timestamps](https://github.com/MemPalace/mempalace/commit/cb61d6c54547226afee8b9ee52f48553fa4b2ae4) | domiscd |
-| 2026-12-25 | [Merge pull request #3262 from MemPalace/fix/moved-drawer-mine-collision](https://github.com/MemPalace/mempalace/commit/a375a5f40525823420749530d09deb10b3b993f9) | domiscd |
-| 2026-12-25 | [Merge pull request #3311 from MemPalace/fix/tunnel-write-bad-record](https://github.com/MemPalace/mempalace/commit/8cf788f5de361b0aebe8244086936aa7bd1eb512) | domiscd |
-| 2026-12-25 | [Merge pull request #3261 from MemPalace/fix/cursor-mine-parser-python](https://github.com/MemPalace/mempalace/commit/f8046f1927c9ec7a5e2baa7877303265d8987464) | domiscd |
+| 2027-01-01 | [Merge pull request #3368 from MemPalace/fix/hook-checkpoint-safepath](https://github.com/MemPalace/mempalace/commit/81905958dbf3935997ac3b222acea9e1bd869d4b) | igorls |
+| 2026-12-31 | [Merge pull request #3373 from MemPalace/fix/deterministic-scan-convos…](https://github.com/MemPalace/mempalace/commit/cf36247a3f2bf550ef6608313523a59bd334c454) | igorls |
+| 2026-12-31 | [fix(convo_miner): sort os.walk traversal in scan_convos for determini…](https://github.com/MemPalace/mempalace/commit/d5edce7e291adebd056ff8ad5b57abb7f6faa048) | igorls |
+| 2026-12-31 | [Merge pull request #3369 from MemPalace/fix/stdio-readonly-hub-guard](https://github.com/MemPalace/mempalace/commit/2e8697914cc994e564ab13032f10ce9b08a27785) | igorls |
+| 2026-12-31 | [Merge pull request #3363 from MemPalace/codex/shared-vectors-sqlite-fts](https://github.com/MemPalace/mempalace/commit/56d81fd62d3f495818bad44ad296663e3e9eeed7) | igorls |
+| 2026-12-31 | [fix(mcp): enforce read-only mode before forwarding stdio calls to hub](https://github.com/MemPalace/mempalace/commit/936a7476d99c5aa93ef4de56dcb7b41fef7ea3ce) | igorls |
+| 2026-12-31 | [fix(hooks): isolate child Python sys.path from open project cwd](https://github.com/MemPalace/mempalace/commit/3cc7de305badcd9ed9b52b2c02f0029f9fce7703) | igorls |
+| 2026-12-31 | [Merge pull request #3341 from therahul-yo/fix/3321-omit-mempalace-rea…](https://github.com/MemPalace/mempalace/commit/f1e8ab3e12fd42f83d966573a4349488e1606e23) | igorls |
+| 2026-12-31 | [Merge pull request #3333 from ohhobo/fix/non-object-tool-input](https://github.com/MemPalace/mempalace/commit/88d108185418254cd5c63b7555a47d10af12e9c3) | igorls |
+| 2026-12-31 | [Merge pull request #3343 from ramizwebti/fix/claude-export-leading-en…](https://github.com/MemPalace/mempalace/commit/d7e6556d0fa52452c8815a9403fbb0eaade2af7b) | igorls |
 
 [See all commits ↗](https://github.com/MemPalace/mempalace/commits)
 

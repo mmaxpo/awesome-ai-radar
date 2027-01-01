@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 57.6k |
 | 🍴 **Forks** | 6.3k |
-| 🐞 **Open issues + PRs** | [27](https://github.com/bmad-code-org/BMAD-METHOD/issues) |
+| 🐞 **Open issues + PRs** | [30](https://github.com/bmad-code-org/BMAD-METHOD/issues) |
 | 💻 **Languages** | Python 93% · JavaScript 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agile` `ai` `context-engineering` `spec-driven-development` `sdlc` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2025-04-13 |
 | 📦 **Latest release** | [v7.3.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.3.0) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v7.3.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.3.0) — BMad Method v7.3.0 · Amelia Forges Her Destiny
-<sub>2026-12-23 · 8d ago</sub>
+<sub>2026-12-23 · 9d ago</sub>
 
 > ![Amelia Forges Her Destiny, BMad 7.3 comic cover. Amelia hammers glowing code on an anvil as reviewers cheer and an owl stamps a green check.](https://github.com/bmad-code-org/BMAD-METHOD/releases/download/v7.3.0/BMad-7.3-02-Comic.png)
 > **🛠️ Meet the new Amelia. Build, debug, test and review with one developer agent.**
@@ -46,7 +46,7 @@
 > …
 
 ### [v7.2.1](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.2.1) — BMad Method v7.2.1
-<sub>2026-12-07 · 24d ago</sub>
+<sub>2026-12-07 · 25d ago</sub>
 
 > **🔧 Update BMad while another session is working**
 > Setup now refreshes the scripts and configuration it owns in place. If another session writes to memory, a rendered skill or a state file during the update, that work stays in the project.
@@ -57,7 +57,7 @@
 > …
 
 ### [v7.2.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.2.0) — BMad Method v7.2.0 · Mission: Traceable
-<sub>2026-12-04 · 27d ago</sub>
+<sub>2026-12-04 · 28d ago</sub>
 
 > ![Mission: Traceable, BMad 7.2 comic cover. A team connects requirements, tickets, code and a final checkmark, with an owl watching.](https://github.com/bmad-code-org/BMAD-METHOD/releases/download/v7.2.0/BMad-7.2-03-Comic.png)
 > **🔎 Follow a requirement from the product spec to the code review**

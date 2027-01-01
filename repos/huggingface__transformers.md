@@ -30,13 +30,13 @@
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 584.0 MB |
+| 💾 **Size** | 584.5 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — Patch release v5.27.1
-<sub>2026-12-11 · 19d ago</sub>
+<sub>2026-12-11 · 20d ago</sub>
 
 > **Patch release v5.27.1**
 > This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:
@@ -46,7 +46,7 @@
 > - Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10
 
 ### [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — Release v5.27.0
-<sub>2026-12-07 · 23d ago</sub>
+<sub>2026-12-07 · 24d ago</sub>
 
 > **Release v5.27.0**
 > **New Model additions**
@@ -57,7 +57,7 @@
 > …
 
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · 27d ago</sub>
+<sub>2026-12-04 · 28d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -68,7 +68,7 @@
 > …
 
 ### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
-<sub>2026-12-02 · 28d ago</sub>
+<sub>2026-12-02 · 29d ago</sub>
 
 > **Patch release v5.25.1**
 > A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:
@@ -79,7 +79,7 @@
 > …
 
 ### [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — Release v5.25.0
-<sub>2026-12-01 · 29d ago</sub>
+<sub>2026-12-01 · 1mo ago</sub>
 
 > **Release v5.25.0**
 > **New Model additions**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-31 | [[serve] Exclude the stop sequence from completions (#51282)](https://github.com/huggingface/transformers/commit/bca8e2bce57fcb10b418a54c37b8585d35449c16) | woooj02 |
+| 2026-12-31 | [[serve] Apply `frequency_penalty` as OpenAI defines it (#50659)](https://github.com/huggingface/transformers/commit/e8aa2cfba67972664fe224cf2326ad6f833a7878) | alhosseinjr |
+| 2026-12-31 | [[serve] Read cached configs as UTF-8 when listing models (#51872)](https://github.com/huggingface/transformers/commit/74a8a17dfcc921d4b2983850b046efc042455d38) | roydonsequeira |
+| 2026-12-31 | [[serve] Fix multi-process startup on Windows (#51417)](https://github.com/huggingface/transformers/commit/f85df66b88b77e45e4f3771e465a4796b9e6070e) | LE0-Lin |
+| 2026-12-31 | [Do not resume from a checkpoint whose re-save was interrupted (#52513)](https://github.com/huggingface/transformers/commit/f34837841fd49d919c6220bd285628225539c915) | asonnino |
 | 2026-12-30 | [[serve] Unwrap processor.tokenizer before passing tokenizer to model.…](https://github.com/huggingface/transformers/commit/ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6) | SindhuRaghuram97 |
 | 2026-12-30 | [[serve] Return 404 instead of 500 for a model that doesn't exist (#51…](https://github.com/huggingface/transformers/commit/a5c4288a7b38d6d39c3199ce4920bbd89d699729) | woooj02 |
 | 2026-12-30 | [[serve] Fix Responses API input classification and reasoning attribut…](https://github.com/huggingface/transformers/commit/2bf699379f1298050f58eb466bfa5c069d78dd44) | crunz-ailab |
 | 2026-12-30 | [[serve] Keep indentation and trailing newlines in Qwen 3.5 tool-call …](https://github.com/huggingface/transformers/commit/515b5fd3ae2b72d91a3699948debfc6638142e7c) | XiaoyuanWang111 |
 | 2026-12-30 | [[serve] Accept integer logit_bias values in /v1/chat/completions (#51…](https://github.com/huggingface/transformers/commit/6d3a3155880436e93826663afaefa86f97ed8377) | woooj02 |
-| 2026-12-30 | [[serve] Fix output indices for streamed Responses API tool calls (#50…](https://github.com/huggingface/transformers/commit/2ef84774c2721f3ba81e95a2340ee567becf8454) | crunz-ailab |
-| 2026-12-30 | [Fix Trainer imports in marimo without IPython (#52468)](https://github.com/huggingface/transformers/commit/d0e3b5a9721d3df6cf6030de8044e681c8ee9e4b) | SunMarc |
-| 2026-12-30 | [Support backend-defined MoE parameter targeting in torchao (#50165)](https://github.com/huggingface/transformers/commit/1a69e1c196bdb58e5a0dafcdd508229bec4114ae) | eryk-roch |
-| 2026-12-30 | [Fix Trainer training past max_steps when resuming a finished run (#52…](https://github.com/huggingface/transformers/commit/368f6c8735123225f2e6fbbaa44ff1a972c4c50e) | CyberRik |
-| 2026-12-30 | [[Trainer] Accept BatchFeature when inferring batch_rebalance lengths …](https://github.com/huggingface/transformers/commit/8601fd6371bebf92b70f5a116cb6433b4be9726c) | GodRayyy |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

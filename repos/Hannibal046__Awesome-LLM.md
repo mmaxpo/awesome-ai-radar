@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 27.6k |
-| 🍴 **Forks** | 2.8k |
-| 🐞 **Open issues + PRs** | [507](https://github.com/Hannibal046/Awesome-LLM/issues) |
+| 🍴 **Forks** | 2.9k |
+| 🐞 **Open issues + PRs** | [510](https://github.com/Hannibal046/Awesome-LLM/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
