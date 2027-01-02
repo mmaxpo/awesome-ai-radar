@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 63.0k |
+| ⭐ **Stars** | 63.1k |
 | 🍴 **Forks** | 10.6k |
-| 🐞 **Open issues + PRs** | [202](https://github.com/twentyhq/twenty/issues) |
+| 🐞 **Open issues + PRs** | [193](https://github.com/twentyhq/twenty/issues) |
 | 💻 **Languages** | TypeScript 84% · MDX 14% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2022-12-01 |
 | 📦 **Latest release** | [twenty/v2.77.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.77.0) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4820.7 MB |
+| 💾 **Size** | 4830.1 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
 ### [twenty/v2.77.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.77.0)
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Let admins extend an installed app's record access from an Access tab ([#34546](https://github.com/twentyhq/twenty/pull/34546)) by @prastoin
@@ -47,7 +47,7 @@
 > …
 
 ### [sdk/v2.77.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.77.0)
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Let admins extend an installed app's record access from an Access tab ([#34546](https://github.com/twentyhq/twenty/pull/34546)) by @prastoin
@@ -80,7 +80,7 @@
 > …
 
 ### [twenty/v2.75.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.75.0)
-<sub>2026-12-23 · 8d ago</sub>
+<sub>2026-12-23 · 9d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Add the Icon field type on the server ([#34001](https://github.com/twentyhq/twenty/pull/34001)) by @bosiraphael
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [Substitute relation filter placeholders in a single pass (#34853)](https://github.com/twentyhq/twenty/commit/825b4b821685dbc6772fb72044f79d64db7f651f) | prastoin |
-| 2027-01-01 | [i18n - translations (#34852)](https://github.com/twentyhq/twenty/commit/dd3f9579aa23f9910178b748ecd23bb343050988) | twenty-pr[bot] |
-| 2027-01-01 | [Require the Organization plan to share workflows, agents, views and p…](https://github.com/twentyhq/twenty/commit/fd2daa04401fb440ee371d041733ccd328df3960) | FelixMalfait |
-| 2027-01-01 | [i18n - translations (#34847)](https://github.com/twentyhq/twenty/commit/6e529e63eb0e253420deec21e68c6817a9725703) | twenty-pr[bot] |
-| 2027-01-01 | [Stop creators from regaining access through a share on their own item…](https://github.com/twentyhq/twenty/commit/dd9a2852b243ba117a1e58ccf0cb7fc2cd2c401e) | FelixMalfait |
-| 2027-01-01 | [List what is shared with a role or a member (#34841)](https://github.com/twentyhq/twenty/commit/09d7f3a05239ddc9b379084ae99b0154d91a42ad) | FelixMalfait |
-| 2027-01-01 | [Match the server's read access rules in the agent trigger warning (#3…](https://github.com/twentyhq/twenty/commit/5e4921849c4dae9bde46ca0bba51229c90e79c05) | FelixMalfait |
-| 2027-01-01 | [Fix first click on Save or Cancel being ignored after adding a dashbo…](https://github.com/twentyhq/twenty/commit/735ec2b0afc593e741c38866d84af67ce61bc430) | FelixMalfait |
-| 2027-01-01 | [i18n - translations (#34844)](https://github.com/twentyhq/twenty/commit/d08d8f2080cd4e1286812ce68bd81662f2283ab0) | twenty-pr[bot] |
-| 2027-01-01 | [Share a channel with a person (#34843)](https://github.com/twentyhq/twenty/commit/3f852b7b95a73227918f7193c4c8a0c093088b40) | FelixMalfait |
+| 2027-01-02 | [Enforce channel visibility on API keys in new workspaces (#34872)](https://github.com/twentyhq/twenty/commit/63e2e9487a54fe804680fefec2e7e6f2e1614915) | charlesBochet |
+| 2027-01-01 | [i18n - docs translations (#34869)](https://github.com/twentyhq/twenty/commit/53b3f77c968949762378a3594983f95cb565e622) | twenty-pr[bot] |
+| 2027-01-01 | [Charge credits for code run by the AI chat and agents (#34854)](https://github.com/twentyhq/twenty/commit/ea57174ce739568891fdfba740d7042f736cfd5d) | FelixMalfait |
+| 2027-01-01 | [i18n - translations (#34867)](https://github.com/twentyhq/twenty/commit/2d0b05d8421d5bf3588397cf17a7fbe32ce65dbf) | twenty-pr[bot] |
+| 2027-01-01 | [i18n - translations (#34866)](https://github.com/twentyhq/twenty/commit/24a45c0c69abddc3df1472caf76e9f113989b3b0) | twenty-pr[bot] |
+| 2027-01-01 | [Test that suspended members cannot finish sign-in and connection flow…](https://github.com/twentyhq/twenty/commit/9f8ed9d7176845f583cbaa8d980396d802c24e96) | abdulrahmancodes |
+| 2027-01-01 | [Stop background work for suspended members (#34684)](https://github.com/twentyhq/twenty/commit/03141725e497c6f0e6fd9ed23b84cc26fe4417b1) | abdulrahmancodes |
+| 2027-01-01 | [i18n - translations (#34865)](https://github.com/twentyhq/twenty/commit/f687f7d552879312f30c3efa6158910fdb397548) | twenty-pr[bot] |
+| 2027-01-01 | [Require a card to use premium AI models during a free trial (#34855)](https://github.com/twentyhq/twenty/commit/e4ab0c7284fadc038aa431b2c6c60267e93c886d) | prastoin |
+| 2027-01-01 | [i18n - translations (#34864)](https://github.com/twentyhq/twenty/commit/571d72e80f00afda94b6b3b50a57df7bcc1c74b8) | twenty-pr[bot] |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.2k |
-| 🍴 **Forks** | 723 |
-| 🐞 **Open issues + PRs** | [417](https://github.com/GoogleChrome/modern-web-guidance-src/issues) |
+| 🍴 **Forks** | 725 |
+| 🐞 **Open issues + PRs** | [418](https://github.com/GoogleChrome/modern-web-guidance-src/issues) |
 | 💻 **Languages** | TypeScript 76% · JavaScript 16% · HTML 4% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2026-01-27 |
 | 📦 **Latest release** | [audit-data](https://github.com/GoogleChrome/modern-web-guidance-src/releases/tag/audit-data) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 178.9 MB |
+| 💾 **Size** | 178.8 MB |
 | 🌐 **Website** | https://goo.gle/modern-web-guidance |
 
 ## 📦 Recent releases
@@ -44,16 +44,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [build(deps): bump glob from 14.0.6 to 15.0.14 (#3894)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/6d23c2f9887e5e44cfebde5ec8b07df9f556635f) | dependabot[bot] |
+| 2027-01-01 | [build(deps): bump the everything group across 2 directories with 7 up…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/8056e3cea74d5131b0a78d7fd8b2053561baf368) | dependabot[bot] |
+| 2027-01-01 | [build(deps): bump actions/upload-pages-artifact from 5.0.0 to 5.0.1 (…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/1b7f7faf9f11894343413ccf97d1c2feeb9dbb11) | dependabot[bot] |
+| 2027-01-01 | [[#1229] responsive disclosure guide (#3648)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/c5048e2955b98ea6c929fc0a858670bea3843c87) | sturobson |
 | 2026-12-22 | [chrome-extensions skill: document CDP screenshot and automation pitfa…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/c51a67c728c91a5ae30a541af1c99cfc36ed8673) | patrickkettner |
 | 2026-12-18 | [fix(harness): never record a core dump as a run's target file (#3868)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/473cb7037e079edfb101076a6e30c33c9d4050cd) | TravenReese |
 | 2026-12-18 | [fix(public-evals): omit oversized legacy targets instead of failing (…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/48f56acc1cf5a93992c354e3b0ab4d8bd4f50e82) | TravenReese |
 | 2026-12-18 | [carousel - removes runtime count clause (#3864)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/0ae15e855f614ea691b056f49d2e9e0e886e66bc) | sturobson |
 | 2026-12-18 | [Clarify non-scrollable overscroll-behavior support and progressive en…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/f63b604ef17dfa599f0f1060f9c91078d405aaed) | bramus |
 | 2026-12-17 | [evals: neutralize Chrome DevTools wording in devtools-times README](https://github.com/GoogleChrome/modern-web-guidance-src/commit/293d721d2c5ac5b8d3e4cc88d15e807d87196f1b) | paulirish |
-| 2026-12-17 | [chore(deps): bump pnpm packageManager from 10.30.3 to 10.34.10 (#3863)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/c04547a2a27556c272ae647ddc5b56a72c99d261) | connorjclark |
-| 2026-12-17 | [docs(consistent-cross-document-transitions): qualify browser-specific…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/0906643c4f587a05e1df2b8cd5d19d65cf8927c1) | bramus |
-| 2026-12-17 | [docs(forms): strengthen autofill, label, and identifier guidance (#3828)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/2596dde9d5f165f8b9d0f5bcc5a07138b567debc) | rowan-m |
-| 2026-12-17 | [fix(quick-sign-ins): add mandatory capabilities.immediateGet guard to…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/52ac44b725b53dbb1d0ce40be2696e9f11137803) | agektmr |
 
 [See all commits ↗](https://github.com/GoogleChrome/modern-web-guidance-src/commits)
 

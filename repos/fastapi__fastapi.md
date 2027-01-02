@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 106.0k |
+| ⭐ **Stars** | 106.1k |
 | 🍴 **Forks** | 10.4k |
-| 🐞 **Open issues + PRs** | [72](https://github.com/fastapi/fastapi/issues) |
+| 🐞 **Open issues + PRs** | [73](https://github.com/fastapi/fastapi/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `json` `openapi` `api` `framework` `async` `pydantic` `json-schema` `fastapi` `rest` `web` `sse` `streaming` `websockets` |
@@ -36,21 +36,21 @@
 ## 📦 Recent releases
 
 ### [0.170.9](https://github.com/fastapi/fastapi/releases/tag/0.170.9)
-<sub>2026-12-31 · today</sub>
+<sub>2026-12-31 · yesterday</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Fixes**
 > * 🐛 Prevent dependency caches from keeping overrides and apps alive. PR [#17082](https://github.com/fastapi/fastapi/pull/17082) by [@tiangolo](https://github.com/tiangolo).
 
 ### [0.170.8](https://github.com/fastapi/fastapi/releases/tag/0.170.8)
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Fixes**
 > * 🐛 Fix OpenAPI generation with more than 128 parameter models. PR [#17076](https://github.com/fastapi/fastapi/pull/17076) by [@tiangolo](https://github.com/tiangolo).
 
 ### [0.170.7](https://github.com/fastapi/fastapi/releases/tag/0.170.7)
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Fixes**
@@ -64,7 +64,7 @@
 > * 🐛 Fix PEP 695 return type aliases for streaming endpoints. PR [#17072](https://github.com/fastapi/fastapi/pull/17072) by [@tiangolo](https://github.com/tiangolo).
 
 ### [0.170.5](https://github.com/fastapi/fastapi/releases/tag/0.170.5)
-<sub>2026-12-30 · 2d ago</sub>
+<sub>2026-12-30 · 3d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Fixes**

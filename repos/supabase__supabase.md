@@ -30,7 +30,7 @@
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2527.1 MB |
+| 💾 **Size** | 2527.2 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases

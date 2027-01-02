@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 238.5k |
-| 🍴 **Forks** | 33.1k |
-| 🐞 **Open issues + PRs** | [3.8k](https://github.com/anomalyco/opencode/issues) |
-| 💻 **Languages** | Rust 46% · TypeScript 31% · MDX 19% · JavaScript 1% · CSS 1% |
+| ⭐ **Stars** | 238.8k |
+| 🍴 **Forks** | 33.2k |
+| 🐞 **Open issues + PRs** | [3.9k](https://github.com/anomalyco/opencode/issues) |
+| 💻 **Languages** | Rust 46% · TypeScript 31% · MDX 19% · JavaScript 2% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2025-04-30 |
 | 📦 **Latest release** | [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0) — 2026-12-29 |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 1098.4 MB |
+| 💾 **Size** | 1098.0 MB |
 | 🌐 **Website** | https://opencode.ai |
 
 ## 📦 Recent releases
 
+### [cli-rs-v0.1.0-preview.12](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12) — opencode-native 0.1.0-preview.12 _(pre-release)_
+<sub>2027-01-01 · today</sub>
+
+> `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
+> **This is a preview.** We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. The macOS, Windows and Linux arm64/musl downloads are built and signed/verified in CI, but we have not interactively tested every platform yet. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
+> **What's new since 0.1.0-preview.11**
+> - **Sign-in & OpenCode Go:** finishes sign-in without waiting for usage limits to reload, bounds the post-login account label lookup so `auth login` does not hang, and offers model selection when OpenCode Go is active without an eligible model.
+> - **TUI:** renders `generate_text`, `generate_image`, `generate_video` (including `generate.*`), and `classify` calls natively (both direct and inside `execute`), skips leading `@input` heredocs in `execute` script previews, keeps the saved sidebar preference when opening or closing the narrow-terminal overlay, and resolves `@` file-reference symlinks by target type.
+> - **Device pairing (experimental):** replaces the experimental `machine` subcommand with `device` (matching TypeScript's `list` columns and details, `remove` warnings and interactive confirmation prompt, `update` filtering including linked desktop workers, and policy/conflict errors) and supports four-word pairing codes (plus `words` responses and bold code text) in `pair` and the TUI Pair dialog. Note: `device` and four-word codes require a newer `dev`/upcoming server with `/api/experimental/device`; standard URL/QR pairing continues to work with the bundled `opencode 2.7.0`.
+> …
+
 ### [cli-rs-v0.1.0-preview.11](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11) — opencode-native 0.1.0-preview.11 _(pre-release)_
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. The macOS, Windows and Linux arm64/musl downloads are built and signed/verified in CI, but we have not interactively tested every platform yet. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.7.0](https://github.com/anomalyco/opencode/releases/tag/v2.7.0)
-<sub>2026-12-29 · 3d ago</sub>
+<sub>2026-12-29 · 4d ago</sub>
 
 > **Highlights**
 > - **Call OpenCode from Code Mode**: Scripts can now call allowlisted OpenCode API routes with `fetch("opencode:///api/...")`, controlled by the new `opencode_api` permission. ([#76688](https://github.com/anomalyco/opencode/pull/76688), [#76081](https://github.com/anomalyco/opencode/pull/76081), [#77067](https://github.com/anomalyco/opencode/pull/77067), [#77072](https://github.com/anomalyco/opencode/pull/77072))
@@ -58,7 +69,7 @@
 > …
 
 ### [cli-rs-v0.1.0-preview.10](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10) — opencode-native 0.1.0-preview.10 _(pre-release)_
-<sub>2026-12-26 · 6d ago</sub>
+<sub>2026-12-26 · 7d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. The macOS, Windows and Linux arm64/musl downloads are built and signed/verified in CI, but we have not interactively tested every platform yet. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -69,7 +80,7 @@
 > …
 
 ### [cli-rs-v0.1.0-preview.9](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9) — opencode-native 0.1.0-preview.9 _(pre-release)_
-<sub>2026-12-23 · 8d ago</sub>
+<sub>2026-12-23 · 9d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. The macOS, Windows and Linux arm64/musl downloads are built and signed/verified in CI, but we have not interactively tested every platform yet. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -79,31 +90,20 @@
 > - **TUI, Mini & ACP parity:** full-page `PageUp`/`PageDown` and half-page scrolling, attaching skills typed directly as `@skill-id` without opening the popup, keeping background subagent activity summaries active while their child runs, stopping pending prompts left by failed runs from keeping tabs busy, hiding staged revert prompts in the fork dialog, applying only the newest queued TUI config save, preserving Mini's active file search when editing `#line` ranges, and preserving verbatim ACP slash-command arguments plus permission hook reasons.
 > …
 
-### [cli-rs-v0.1.0-preview.8](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.8) — opencode-native 0.1.0-preview.8 _(pre-release)_
-<sub>2026-12-22 · 10d ago</sub>
-
-> `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
-> **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
-> **What's new since 0.1.0-preview.7**
-> - **Inline running scripts & code viewer in `Subagents`:** running Code Mode scripts now appear inline under their owning session in the `Subagents` popup (open by default with `agent()` children nested underneath and foldable with `space`). Pressing `Enter` on a running script opens the full `execute` code viewer (`Esc` returns to the popup), `ctrl+d` confirms before stopping a script with active child agents below it, open idle `agent.start()` workers stay visible in `Active`, and working subagents at depth ≥ 2 are discovered reliably.
-> - **Held subagent tracking & parity updates:** keeps held `subagent_join` subagent jobs active across child execution end until `experimental.job.updated` settles them, deprecates the stale `model.dialog.usage` keybind, and updates generated flags and types for shipped named LiteLLM gateways.
-> - **Bundled server:** `opencode 2.6.7` (up from `2.6.6` in `0.1.0-preview.7`).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [fix(server): tighten artifact view site check and skip cold location …](https://github.com/anomalyco/opencode/commit/2ecef5d18eee1d76602b6d5452fb870bbe7b99cc) | neriousy |
-| 2027-01-01 | [fix(tui): keep the sidebar preference when closing the narrow overlay…](https://github.com/anomalyco/opencode/commit/1a22971a45a7438c7d0164cabd87e52be72371b0) | opencodejr[bot] |
-| 2027-01-01 | [fix(cli): keep serve and run alive on SIGUSR2 (#77893)](https://github.com/anomalyco/opencode/commit/c2a7035b686115eb7d4e0176621a2a67554ec416) | opencodejr[bot] |
-| 2027-01-01 | [feat(desktop): accept ui/message and ui/update-model-context from MCP…](https://github.com/anomalyco/opencode/commit/473cf45d582a5b6b58c54fce11e1543590297ca4) | neriousy |
-| 2027-01-01 | [fix(core): refresh Claude Agent models when Claude Code is upgraded w…](https://github.com/anomalyco/opencode/commit/f55ebc34f64eb9ab0340426ac3bcbae61b167f08) | opencodejr[bot] |
-| 2027-01-01 | [fix(desktop): sync model visibility and preferences across windows (#…](https://github.com/anomalyco/opencode/commit/192bcd8269d8714fd31f8bb91e82c71e783bf552) | Hona |
-| 2027-01-01 | [fix(worker): preserve existing file mode on atomic writes (#77944)](https://github.com/anomalyco/opencode/commit/581e12159cfe9bf616429b6cf65f8aee4135d4e6) | rekram1-node |
-| 2027-01-01 | [chore: update nix hashes (#77582)](https://github.com/anomalyco/opencode/commit/1ef0f63788ad88d238dcbd9dcccc24136859dd84) | github-actions[bot] |
-| 2027-01-01 | [chore(ai): refresh models.dev catalogs (#77697)](https://github.com/anomalyco/opencode/commit/537c2ba9860efb9c7184da24a2fcbf1bd5cd0a15) | github-actions[bot] |
-| 2027-01-01 | [fix(worker): inherit worker environment when starting processes (#77927)](https://github.com/anomalyco/opencode/commit/d2ace48764099b08451ccb6ffb7840fbfb9f26e8) | rekram1-node |
+| 2027-01-02 | [feat(desktop): add terminal font size and line height settings (#78204)](https://github.com/anomalyco/opencode/commit/47172f6fcebd04c282eb96129657e99b3de056f0) | neriousy |
+| 2027-01-02 | [fix(core): refresh stale snapshot alternates on reuse (#78230)](https://github.com/anomalyco/opencode/commit/976f08a85359106de2994f9c05cdee3654c6fffd) | rekram1-node |
+| 2027-01-02 | [fix(cli-rs): trim and ignore blank OTEL service env vars (#78085)](https://github.com/anomalyco/opencode/commit/657bf3e1f281431090fb1e530d97c7e5f5b42f3c) | simonklee |
+| 2027-01-02 | [test(cli-rs): update invalid-config parity scenario for link rename (…](https://github.com/anomalyco/opencode/commit/8be474fe5ac575c1d9a0b92f7b115d7887469f8f) | simonklee |
+| 2027-01-02 | [chore: update nix hashes (#78202)](https://github.com/anomalyco/opencode/commit/3d460e63a2454e5037f830c89d29cc3ed770cf2d) | github-actions[bot] |
+| 2027-01-02 | [fix(cli): only preview files inside the workspace in ACP permission a…](https://github.com/anomalyco/opencode/commit/fbb146572d305de93bcabd2b3c632287f8703e25) | opencodejr[bot] |
+| 2027-01-02 | [fix(core): save a rotated OAuth token when the process shuts down (#7…](https://github.com/anomalyco/opencode/commit/76786310091bf6fc5626dc259bf4649b1bf9af3c) | opencodejr[bot] |
+| 2027-01-02 | [fix(core): store an agent selection that matches the last reply (#77657)](https://github.com/anomalyco/opencode/commit/9cd1d9e7a9f24de9f916a3d079e6c0740ef53f3f) | opencodejr[bot] |
+| 2027-01-02 | [fix(acp): remove MCP servers a session load or resume no longer suppl…](https://github.com/anomalyco/opencode/commit/0bacdac51ae0a0e62ba10c39cece4395450bb2f6) | opencodejr[bot] |
+| 2027-01-02 | [fix(cli): revoke ACP grants for symlinked additional directories (#77…](https://github.com/anomalyco/opencode/commit/32c6014f65d9683568c9f14391ab9db21af31f61) | opencodejr[bot] |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

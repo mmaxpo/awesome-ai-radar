@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 34.9k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [21](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [26](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-04-01 |
 | 📦 **Latest release** | [v0.40.0](https://github.com/Twigpine/openclaude/releases/tag/v0.40.0) — 2026-12-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 44.4 MB |
+| 💾 **Size** | 44.3 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
 ### [v0.40.0](https://github.com/Twigpine/openclaude/releases/tag/v0.40.0)
-<sub>2026-12-28 · 4d ago</sub>
+<sub>2026-12-28 · 5d ago</sub>
 
 > **[0.40.0](https://github.com/Twigpine/openclaude/compare/v0.39.1...v0.40.0) (2026-12-28)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.39.1](https://github.com/Twigpine/openclaude/releases/tag/v0.39.1)
-<sub>2026-12-21 · 11d ago</sub>
+<sub>2026-12-21 · 12d ago</sub>
 
 > **[0.39.1](https://github.com/Twigpine/openclaude/compare/v0.39.0...v0.39.1) (2026-12-20)**
 > **Bug Fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.39.0](https://github.com/Twigpine/openclaude/releases/tag/v0.39.0)
-<sub>2026-12-16 · 16d ago</sub>
+<sub>2026-12-16 · 17d ago</sub>
 
 > **[0.39.0](https://github.com/Twigpine/openclaude/compare/v0.38.0...v0.39.0) (2026-12-15)**
 > **Features**

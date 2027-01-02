@@ -20,11 +20,11 @@
 |---|---|
 | ⭐ **Stars** | 8.4k |
 | 🍴 **Forks** | 933 |
-| 🐞 **Open issues + PRs** | [574](https://github.com/lmcinnes/umap/issues) |
+| 🐞 **Open issues + PRs** | [575](https://github.com/lmcinnes/umap/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `umap` `dimensionality-reduction` `visualization` `machine-learning` `topological-data-analysis` |
-| 🕒 **Last activity** | 2026-12-19 (13d ago) |
+| 🕒 **Last activity** | 2026-12-19 (14d ago) |
 | 📅 **Created** | 2017-07-02 |
 | 📦 **Latest release** | [release-0.6.1](https://github.com/lmcinnes/umap/releases/tag/release-0.6.1) — 2026-12-18 |
 | 🌿 **Default branch** | `master` |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [release-0.6.1](https://github.com/lmcinnes/umap/releases/tag/release-0.6.1)
-<sub>2026-12-18 · 13d ago</sub>
+<sub>2026-12-18 · 14d ago</sub>
 
 > **What's Changed**
 > * Make `knn_dists` contiguous in `fuzzy_simplicial_set` by @jan-glx in https://github.com/lmcinnes/umap/pull/1337

@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 205.9k |
+| ⭐ **Stars** | 206.1k |
 | 🍴 **Forks** | 15.9k |
-| 🐞 **Open issues + PRs** | [1.0k](https://github.com/microsoft/markitdown/issues) |
+| 🐞 **Open issues + PRs** | [1.1k](https://github.com/microsoft/markitdown/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `langchain` `openai` `autogen-extension` `autogen` `markdown` `microsoft-office` `pdf` |
-| 🕒 **Last activity** | 2026-12-14 (18d ago) |
+| 🕒 **Last activity** | 2026-12-14 (19d ago) |
 | 📅 **Created** | 2024-11-13 |
 | 📦 **Latest release** | [v0.1.10](https://github.com/microsoft/markitdown/releases/tag/v0.1.10) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
@@ -33,7 +33,7 @@
 ## 📦 Recent releases
 
 ### [v0.1.10](https://github.com/microsoft/markitdown/releases/tag/v0.1.10) — Version 0.1.10
-<sub>2026-12-03 · 29d ago</sub>
+<sub>2026-12-03 · 1mo ago</sub>
 
 > **What's Changed**
 > * feat(doc-intel): expose models, features, query fields, and structured output by @chienyuanchang in https://github.com/microsoft/markitdown/pull/1913
@@ -77,7 +77,7 @@
 > …
 
 ### [v0.1.8b1](https://github.com/microsoft/markitdown/releases/tag/v0.1.8b1) — Version 0.1.8b1 _(pre-release)_
-<sub>2026-09-04 · 3mo ago</sub>
+<sub>2026-09-04 · 4mo ago</sub>
 
 > This prerelease includes numerous small bug fixes. None adds new features or is expected to change output in typical cases. Nevertheless, the volume of changes warrants a cautious rollout.
 > Please report any issues or regressions.

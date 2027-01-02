@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.4k |
+| ⭐ **Stars** | 86.8k |
 | 🍴 **Forks** | 8.1k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/unslothai/unsloth/issues) |
 | 💻 **Languages** | Python 74% · TypeScript 23% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llms` `gemma` `unsloth` `llm` `deepseek` `text-to-speech` `tts` `qwen` `agent` `openai` `reinforcement-learning` `self-hosted` `ui` `image-generation` `stable-diffusion` `chatgpt` `ai` `python` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2023-11-29 |
 | 📦 **Latest release** | [v0.1.945-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.945-beta) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1661.7 MB |
+| 💾 **Size** | 1688.8 MB |
 | 🌐 **Website** | https://unsloth.ai |
 
 ## 📦 Recent releases
@@ -58,14 +58,14 @@
 > …
 
 ### [Windows-signed-files](https://github.com/unslothai/unsloth/releases/tag/Windows-signed-files) — Windows: signed library files
-<sub>2026-12-30 · 2d ago</sub>
+<sub>2026-12-30 · 3d ago</sub>
 
 > Signed copies of the Windows libraries that Unsloth installs. This is not a version of Unsloth, there is nothing to install from here.
 > Windows with Smart App Control can refuse a library without a signature, and most Python packages ship theirs unsigned. Versions of Unsloth after v0.1.943-beta take the same file with the Unsloth certificate from this page. A copy is used only when it is byte for byte the installed file plus the certificate. PCs without Smart App Control download nothing from here.
 > `signed_files.json` is the list that Unsloth reads, `SOURCES.md` names the package, version and address of every file.
 
 ### [v0.1.943-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta) — Unsloth Dynamic v3.5 + Reimagined Images + Audio + Video
-<sub>2026-12-28 · 3d ago</sub>
+<sub>2026-12-28 · 4d ago</sub>
 
 > Images, Video and Audio are now one creative studio, with a new design and all your favorites in one place. Edit any picture in place, turn it into a video, or make podcasts, stories, songs and sound effects in the new Audio page. Unsloth is also faster on NVIDIA, AMD and Windows. There's lots more coming!
 > **Highlights**
@@ -76,7 +76,7 @@
 > …
 
 ### [v0.1.942-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.942-beta) — Git in Chat + New Side Panel + Folders
-<sub>2026-12-24 · 8d ago</sub>
+<sub>2026-12-24 · 9d ago</sub>
 
 > You can now work in your own folders, then commit, push and browse your Git history without leaving the chat. A new side panel keeps your files, changes and side chats next to the conversation, and Activity brings everything about a chat together in one place. There's lots more coming!
 > https://github.com/user-attachments/assets/d40b20e3-50e7-42ea-ba3c-2f58d82fb4de
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [Studio: one chat set as an extra argument gets its full context again…](https://github.com/unslothai/unsloth/commit/de8d4e9c492c3bd5d064171509cd1a09cf04dc83) | danielhanchen |
-| 2027-01-01 | [Tests: four checks no longer depend on test order or timing (#29470)](https://github.com/unslothai/unsloth/commit/92404e74ad50be17f070ce64bac6cbbe91e14ce0) | danielhanchen |
-| 2027-01-01 | [Studio: NemoChonk on 24, 16 and 6 GB NVIDIA cards shared with other p…](https://github.com/unslothai/unsloth/commit/6c4b5df1b37dff19e4d99998097786d155e0a8f6) | danielhanchen |
-| 2027-01-01 | [GLM-5.3-Flash accepts pictures again and Qwen3.6 tool calls write tru…](https://github.com/unslothai/unsloth/commit/f7dfc3d4aebb8645b0ffb849dcac700c7489abc0) | danielhanchen |
-| 2027-01-01 | [Tests: launch plans of a chip with shared memory are skipped where Py…](https://github.com/unslothai/unsloth/commit/d330b587bb5d00b68e82d11a6ba74c4c8fd70c5d) | danielhanchen |
-| 2027-01-01 | [Studio: NemoChonk, Flash-Next and Qwen3.6 35B keep free memory on 16 …](https://github.com/unslothai/unsloth/commit/7144bbf456cfa3c5cdf2bca59274419d2d240906) | danielhanchen |
-| 2027-01-01 | [Tests: the Docker model cache tests end their background loop (#29497)](https://github.com/unslothai/unsloth/commit/a3a1ce26a3918fe652c5fe537fc31ef2e7b23bbb) | danielhanchen |
-| 2027-01-01 | [Studio on Linux: Qwen4 keeps its speed after a long chat on a 16 GB R…](https://github.com/unslothai/unsloth/commit/4de193bf6befff4ae9000f6acb709f5b486d2d0c) | danielhanchen |
-| 2027-01-01 | [Studio on Linux: Inkling 2 Mini reads prompts about twice as fast on …](https://github.com/unslothai/unsloth/commit/3b77f9596c3d6af350a72172f8fdea0e79453a6e) | danielhanchen |
-| 2027-01-01 | [Studio: MiniMax-H3 clips work on a Linux PC with 48 GB of RAM and lit…](https://github.com/unslothai/unsloth/commit/7ce952ac857af4a088d49d669dc21519ea0951af) | danielhanchen |
+| 2027-01-02 | [Studio on Radeon cards with ROCm: DeepSeek V4.1 keeps more video memo…](https://github.com/unslothai/unsloth/commit/47495710cfb424b7ecbda5b5dde2862de9d45f19) | danielhanchen |
+| 2027-01-02 | [Studio: pictures with a transparent palette keep their transparency w…](https://github.com/unslothai/unsloth/commit/1f4232d006f0740dfb79ee339407f3fe11b1b259) | danielhanchen |
+| 2027-01-02 | [SFT no longer trains the padding of rows that were padded before trai…](https://github.com/unslothai/unsloth/commit/143556b5ca0edc5ccfb411fa716fb672979ce7e1) | danielhanchen |
+| 2027-01-02 | [Studio Images: Ideogram 4 loads from a single .safetensors or GGUF fi…](https://github.com/unslothai/unsloth/commit/b9b8354a9b7915e56caa5e93d4f283ad753a496a) | danielhanchen |
+| 2027-01-02 | [Studio Embeddings: an evaluation file whose scores are called `score`…](https://github.com/unslothai/unsloth/commit/ec082cdc8f810a76d0bf5d175f32948c724ad33e) | danielhanchen |
+| 2027-01-02 | [Studio Video: refuse upscalers, Ovi and audio-only files before the d…](https://github.com/unslothai/unsloth/commit/c53c3270a80cc21f5933dd73414a75de96b3d1f6) | danielhanchen |
+| 2027-01-02 | [Keep the installer launcher test out of the real home folder (#29484)](https://github.com/unslothai/unsloth/commit/f5746d68514745db51775f026cd68f4adfc50db1) | shimmyshimmer |
+| 2027-01-02 | [Mac: UnslothVisionDataCollator(train_on_responses_only = True) works …](https://github.com/unslothai/unsloth/commit/9acb7c5c6b1924e0b0cb874bebcac95aecfa3f70) | danielhanchen |
+| 2027-01-02 | [Studio Images: Qwen-Image-2.1 without PyTorch reads the prompt with a…](https://github.com/unslothai/unsloth/commit/82853abd104d61440c6a4cbe6981fc762cb7c34f) | danielhanchen |
+| 2027-01-02 | [Studio: tools and JSON schemas no longer halve the speed of drafts wh…](https://github.com/unslothai/unsloth/commit/6cf15a24bd59f3a6d8e89a958e0a6c2f87e3bb6c) | danielhanchen |
 
 [See all commits ↗](https://github.com/unslothai/unsloth/commits)
 

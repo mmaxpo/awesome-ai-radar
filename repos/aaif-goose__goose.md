@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 58.4k |
+| ⭐ **Stars** | 58.5k |
 | 🍴 **Forks** | 6.9k |
-| 🐞 **Open issues + PRs** | [748](https://github.com/aaif-goose/goose/issues) |
+| 🐞 **Open issues + PRs** | [762](https://github.com/aaif-goose/goose/issues) |
 | 💻 **Languages** | Rust 73% · TypeScript 23% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `mcp` `acp` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2024-08-23 |
 | 📦 **Latest release** | [v1.64.0](https://github.com/aaif-goose/goose/releases/tag/v1.64.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 987.1 MB |
+| 💾 **Size** | 987.2 MB |
 | 🌐 **Website** | https://goose-docs.ai/ |
 
 ## 📦 Recent releases
 
 ### [v1.64.0](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)
-<sub>2026-12-17 · 14d ago</sub>
+<sub>2026-12-17 · 15d ago</sub>
 
 > **✨ Features**
 > - Pass the tool result and the error to PostToolUse hooks [#13624](https://github.com/aaif-goose/goose/pull/13624)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.63.0](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)
-<sub>2026-12-10 · 21d ago</sub>
+<sub>2026-12-10 · 22d ago</sub>
 
 > **🐛 **Bug Fixes****
 > - Deliver subdirectory hints in tool results to preserve the prompt cache [#14144](https://github.com/aaif-goose/goose/pull/14144)
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0)
-<sub>2026-12-04 · 27d ago</sub>
+<sub>2026-12-04 · 28d ago</sub>
 
 > **✨ Features**
 > - Show verified elicitation requesters in CLI [#13926](https://github.com/aaif-goose/goose/pull/13926)

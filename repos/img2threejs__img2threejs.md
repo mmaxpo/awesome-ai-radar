@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 24.5k |
 | 🍴 **Forks** | 2.1k |
-| 🐞 **Open issues + PRs** | [114](https://github.com/img2threejs/img2threejs/issues) |
+| 🐞 **Open issues + PRs** | [113](https://github.com/img2threejs/img2threejs/issues) |
 | 💻 **Languages** | Python 89% · JavaScript 10% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `3d` `ai-agents` `claude-code` `computer-graphics` `generative` `image-to-3d` `procedural-generation` `threejs` `typescript` `webgl` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v2.6.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.6.1) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 49.0 MB |
+| 💾 **Size** | 49.2 MB |
 | 🌐 **Website** | https://img2threejs.io |
 
 ## 📦 Recent releases
 
 ### [v2.6.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.6.1)
-<sub>2026-12-29 · 3d ago</sub>
+<sub>2026-12-29 · 4d ago</sub>
 
 > **Highlights**
 > - **Wind effects.** The weapon VFX library can now make flying wind blades, a tornado and a sweeping gust, carrying petals or leaves, dust and stones. It has 13 effects and 7 ready-made ultimates. See the [wind guide](https://github.com/img2threejs/img2threejs/blob/v2.6.1/docs/vfx/wind.md).
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.6.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.6.0)
-<sub>2026-12-29 · 3d ago</sub>
+<sub>2026-12-29 · 4d ago</sub>
 
 > **Highlights**
 > - **Weapon VFX library.** Twelve independent effects, including branching lightning, fire, smoke, destruction, spirits, weapon trails and sound, plus six ready-made presets. They share one set of mobile-to-cinematic budgets and replay exactly from any point. See the [guide](https://github.com/img2threejs/img2threejs/blob/v2.6.0/docs/weapon-vfx.md).
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.5.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.1)
-<sub>2026-12-28 · 4d ago</sub>
+<sub>2026-12-28 · 5d ago</sub>
 
 > **Highlights**
 > - **Optional action runtime.** One action clock drives a ring that follows a socket and a sound the user explicitly enables. A projected-size triangle budget swaps a static mesh for lighter geometry your application supplies, then restores the original up close. See the [guide and example](https://github.com/img2threejs/img2threejs/blob/v2.5.1/docs/action-runtime.md).
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.5.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.0)
-<sub>2026-12-16 · 16d ago</sub>
+<sub>2026-12-16 · 17d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -77,7 +77,7 @@
 > **Full Changelog**: https://github.com/img2threejs/img2threejs/compare/v2.5...v2.5.0
 
 ### [v2.5](https://github.com/img2threejs/img2threejs/releases/tag/v2.5)
-<sub>2026-12-16 · 16d ago</sub>
+<sub>2026-12-16 · 17d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -89,6 +89,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [docs: record npm CLI 0.3.0 release date (#213)](https://github.com/img2threejs/img2threejs/commit/9d8bc025ebcb301d5bbb8d63277a1fbbe5a2fdbd) | hoainho |
 | 2027-01-01 | [feat(gates): check a body's width at declared stations along its leng…](https://github.com/img2threejs/img2threejs/commit/f2a5f3d62133f590eb364402680401e79d8c44b0) | hoainho |
 | 2027-01-01 | [fix(character): use the measured head count and face landmarks (#239)](https://github.com/img2threejs/img2threejs/commit/2483f1d8817635caacd2045de1c49c9d22d7e6f8) | hoainho |
 | 2027-01-01 | [fix(cli): print on consoles that are not UTF-8 (#242)](https://github.com/img2threejs/img2threejs/commit/15eb80cd3007512d78d2a76fc81703b3667338eb) | hoainho |
@@ -98,7 +99,6 @@
 | 2026-12-31 | [fix(review): cut the same feature from reference and render (#237)](https://github.com/img2threejs/img2threejs/commit/6ea58e11068dcc4fd4bb57730e23b32e258f56d9) | hoainho |
 | 2026-12-31 | [fix(character): join the built-in figure's parts and seat its face fe…](https://github.com/img2threejs/img2threejs/commit/9b81f82c9c50c454f65cb122b36abaeacdb1bfd0) | hoainho |
 | 2026-12-31 | [Merge pull request #234 from img2threejs/fix/issue-74-character-scaffold](https://github.com/img2threejs/img2threejs/commit/6516ceb7fe9f8ea78c2da9cfffde00b7dc695186) | hoainho |
-| 2026-12-31 | [Merge pull request #233 from img2threejs/fix/issue-33-blockout-eviden…](https://github.com/img2threejs/img2threejs/commit/511e5a10430e1ed1756e82b016e965c42a199816) | hoainho |
 
 [See all commits ↗](https://github.com/img2threejs/img2threejs/commits)
 

@@ -14,24 +14,37 @@
 | **Why it's worth a look** | Turns Claude Code or Codex into a deep-research agent |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 5.6k |
 | 🍴 **Forks** | 567 |
-| 🐞 **Open issues + PRs** | [37](https://github.com/jordan-gibbs/hyperresearch/issues) |
+| 🐞 **Open issues + PRs** | [34](https://github.com/jordan-gibbs/hyperresearch/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `agentskills` `claude-code` `deep-research` `deep-research-agent` `codex` `deepresearch` `research` `research-agent` `research-tools` `codex-plugin` `codex-skill` `citations` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-08 (23d ago) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-04-09 |
-| 📦 **Latest release** | [v0.13.3](https://github.com/jordan-gibbs/hyperresearch/releases/tag/v0.13.3) — 2026-11-16 |
+| 📦 **Latest release** | [v0.14.0](https://github.com/jordan-gibbs/hyperresearch/releases/tag/v0.14.0) — 2027-01-02 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 6.7 MB |
 | 🌐 **Website** | https://hyperresearch.ai |
 
 ## 📦 Recent releases
+
+### [v0.14.0](https://github.com/jordan-gibbs/hyperresearch/releases/tag/v0.14.0)
+<sub>2027-01-02 · today</sub>
+
+> **Added**
+> - Optional WebRouter provider for keyless web search with fallback and extraction of a selected page. Install with `pip install "hyperresearch[webrouter]"`. (#221, from @yogev-nimble)
+> - **`firecrawl` web provider.** Web search whose results carry page Markdown, and page fetch as Markdown, through `FIRECRAWL_API_KEY`; opt-in via `[web] provider = "firecrawl"` and `pip install "hyperresearch[firecrawl]"`. A key is required. (#198, from @JuampiHernandez)
+> - **`specstream` web provider.** SpecStream Search API results (ranked sources and result rows, with the answer when a question has one) and page fetch through the Extract API, on one `SPECSTREAM_API_KEY`; opt-in via `[web] provider = "specstream"`, no new dependency. (#196, from @Specstreamai)
+> - **`sofya` web provider.** Web search that returns page content, plus page and document fetch, through one `SOFYA_API_KEY`; opt-in via `[web] provider = "sofya"`, no new dependency. (#191, from @yusufgurdogan)
+> - **`outcrawl` web provider.** Web search with page scrape to Markdown through the same `OUTCRAWL_API_KEY`; opt-in via `[web] provider = "outcrawl"`, no new dependency. (#189, from @heydryft)
+> …
 
 ### [v0.13.3](https://github.com/jordan-gibbs/hyperresearch/releases/tag/v0.13.3)
 <sub>2026-11-16 · 1mo ago</sub>
@@ -72,29 +85,20 @@
 > - **The SSRF gate refuses URLs a browser reads differently.** `check_url` learns the host from urlparse and httpx (RFC 3986), but the crawl4ai lane hands the URL to Chromium (WHATWG). For `http://127.0.0.1\@evil.com/` the gate checked `evil.com` while Chromium, which reads `\` as `/`, connected to 127.0.0.1; the final-URL recheck only ran after the request was sent. The gate now refuses a backslash in the authority, a percent-encoded hostname (`127.0.0.%31`, which Chromium decodes), and a host whose last label is numeric unless it is a canonical dotted quad (`127.1`, `0x7f.1`, `2130706433`: Chromium parses these as IPv4 in its own grammar, getaddrinfo varies by platform). Tabs, newlines and other control characters inside the URL were already refused by the httpx parse. A backslash in the path, query or fragment is still allowed: it cannot move the host. The check is in `check_url`, so every lane gets it.
 > …
 
-### [v0.12.0](https://github.com/jordan-gibbs/hyperresearch/releases/tag/v0.12.0)
-<sub>2026-09-24 · 3mo ago</sub>
-
-> Scholarly search filters, a Serply web provider, and the repo as a Claude Code plugin (`/plugin marketplace add jordan-gibbs/hyperresearch`).
-> **Behaviour change:** crawl4ai's headless browser now verifies TLS certificates. A bad certificate raises `CertVerificationError`; `[fetch] browser_verify_tls = false` opts out.
-> **Migration:** the v13 migration makes `is_retracted` nullable (unknown vs. checked) and runs on first open.
-> **Security:** IPv4-mapped IPv6 classified by its IPv4; run tags and note ids confined to the vault; OA URLs through the SSRF gate.
-> Also: Python 3.14, a PDF lane for the builtin provider, fence-length-aware code stripping, and an OpenAlex outage no longer erases a known retraction. Full list in CHANGELOG.md.
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [release: v0.14.0 (#247)](https://github.com/jordan-gibbs/hyperresearch/commit/8dc750a359732ef8dd1afacc8deada9fa5cca0b2) | jordan-gibbs |
+| 2027-01-02 | [fix(web): match login-wall signals as whole words, not substrings (#222)](https://github.com/jordan-gibbs/hyperresearch/commit/41c71a333dcd34b3fd923b0fe18c2a0367a5eeb8) | efinkelman |
+| 2027-01-02 | [Preserve non-Latin words when matching paper titles across providers …](https://github.com/jordan-gibbs/hyperresearch/commit/69697c091e14d1143a055cbaec1227e7acb92072) | leo-chen-ai |
+| 2027-01-02 | [fix(search): include notes without backlinks at a zero inbound thresh…](https://github.com/jordan-gibbs/hyperresearch/commit/4a5305a2e1419df79a5a61d532d8d8c84004091a) | jackiectl2 |
+| 2027-01-02 | [fix(cli): show working recovery commands when research cannot search …](https://github.com/jordan-gibbs/hyperresearch/commit/01f305dfab98ec55c7076519ad4689cb601aec66) | georgeatparallel |
 | 2026-12-08 | [fix(fetcher): drop the Phase 2 lead quota (#226) (#227)](https://github.com/jordan-gibbs/hyperresearch/commit/ea74a73af425b7ab855864be9fdb6355de90d2bd) | jordan-gibbs |
 | 2026-12-08 | [feat: add Outcrawl web provider (#189)](https://github.com/jordan-gibbs/hyperresearch/commit/b268f51d40fc0a65fece34a40550a7a9c3870f40) | heydryft |
 | 2026-12-08 | [Add Sofya web provider (#191)](https://github.com/jordan-gibbs/hyperresearch/commit/75a7e35879b57779c53f2c7a4682422c4c31925a) | yusufgurdogan |
 | 2026-12-03 | [feat: add optional WebRouter web provider (#221)](https://github.com/jordan-gibbs/hyperresearch/commit/397ef0b2fe9f5770d71a500a2931fab61e802222) | yogev-nimble |
 | 2026-12-03 | [README: add a Community ports section linking the Meta Muse port (#21…](https://github.com/jordan-gibbs/hyperresearch/commit/8864f93647d60da6b8542ab65a771674a5d37ef1) | jordan-gibbs |
-| 2026-12-03 | [feat: add SpecStream search provider (#196)](https://github.com/jordan-gibbs/hyperresearch/commit/faa947470b22b51c3b670267be61f34f550dda80) | Specstreamai |
-| 2026-12-03 | [fix: keep empty research results eligible for retry (#220)](https://github.com/jordan-gibbs/hyperresearch/commit/b29a943ef3c095486b7309cf5437b7ddc5d6fe99) | yogev-nimble |
-| 2026-12-02 | [feat(web): add firecrawl web provider (#198)](https://github.com/jordan-gibbs/hyperresearch/commit/596dfc99b088a252b5e5b0d7ec37f5a8f91d5af8) | JuampiHernandez |
-| 2026-12-02 | [README: swap the AI coding agents sample for the System 1 Decision Mo…](https://github.com/jordan-gibbs/hyperresearch/commit/68177792452997b737b761a9f3b0e00ae28bb966) | jordan-gibbs |
-| 2026-11-17 | [fix: sync indexes the final report, which has no frontmatter by desig…](https://github.com/jordan-gibbs/hyperresearch/commit/8f192b88bf777e2ad6da5e07e4b2ad7af40e2d7c) | fduple |
 
 [See all commits ↗](https://github.com/jordan-gibbs/hyperresearch/commits)
 

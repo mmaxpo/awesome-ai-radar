@@ -26,7 +26,7 @@
 | 💻 **Languages** | C 97% · Python 1% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `usb-host` `usb-device` `usb` `cdc` `hid` `uvc` `uac` `dfu` `ehci` `hub` `rndis` `musb` `dwc2` `xhci` `cherryusb` `cdns2` `cdns3` `ohci` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-01 (yesterday) |
 | 📅 **Created** | 2021-07-10 |
 | 📦 **Latest release** | [v1.7.0](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.7.0) — 2026-12-25 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.7.0](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.7.0) — CherryUSB v1.7.0
-<sub>2026-12-25 · 7d ago</sub>
+<sub>2026-12-25 · 8d ago</sub>
 
 > **Common**
 > - feat(demo): split config to fs & hs, add other speed desc

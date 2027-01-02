@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 594 |
-| 🍴 **Forks** | 83 |
-| 🐞 **Open issues + PRs** | [40](https://github.com/pizza-bot-app/pizza-bot/issues) |
+| ⭐ **Stars** | 595 |
+| 🍴 **Forks** | 85 |
+| 🐞 **Open issues + PRs** | [45](https://github.com/pizza-bot-app/pizza-bot/issues) |
 | 💻 **Languages** | TypeScript 93% · JavaScript 3% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agentic-ai` `ai-agents` `amazon-bedrock` `deepagents` `electron` `human-in-the-loop` `langgraph` `local-first` `mcp` `typescript` `langchain` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-06-26 |
 | 📦 **Latest release** | [v2.0.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v2.0.0) — 2026-12-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 30.8 MB |
+| 💾 **Size** | 31.4 MB |
 | 🌐 **Website** | https://github.com/pizza-bot-app/pizza-bot/releases |
 
 ## 📦 Recent releases
 
 ### [v2.0.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v2.0.0) — Pizza Bot OSS 2.0.0
-<sub>2026-12-27 · 4d ago</sub>
+<sub>2026-12-27 · 5d ago</sub>
 
 > **Upgrading from 1.x?** Read [Upgrading from 1.x](https://github.com/pizza-bot-app/pizza-bot#upgrading-from-1x) first. Automations were off by default in 1.x. Unless you had turned them on, any schedule or webhook that is still enabled starts firing after the upgrade. To keep one paused, disable it under **Routines**. Upgrade the backend and every client together.
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.5.0) — Pizza Bot OSS 1.5.0
-<sub>2026-12-13 · 19d ago</sub>
+<sub>2026-12-13 · 20d ago</sub>
 
 > **Highlights**
 > - **Four new model providers.** You can use [TrustedRouter](https://trustedrouter.com), [LLMTR](https://llmtr.com), Morse, and Atlara as model providers. TrustedRouter lists its privacy presets, like `trustedrouter/zdr`, as models, and **Advanced request JSON** can set a privacy floor such as `{"min_privacy": 2}`. Thanks to @jperla, @knowhycodata, @danruif, and @sachinkrgarg for their first contributions! (#261, #274, #285, #298)

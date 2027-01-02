@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 139.1k |
-| 🍴 **Forks** | 15.6k |
-| 🐞 **Open issues + PRs** | [25](https://github.com/debpalash/VoiceStudio/issues) |
-| 💻 **Languages** | Python 55% · TypeScript 28% · Kotlin 5% · Swift 5% · JavaScript 5% |
+| ⭐ **Stars** | 139.6k |
+| 🍴 **Forks** | 15.7k |
+| 🐞 **Open issues + PRs** | [29](https://github.com/debpalash/VoiceStudio/issues) |
+| 💻 **Languages** | Python 55% · TypeScript 29% · Kotlin 5% · Swift 5% · JavaScript 5% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `tts` `voice-cloning` `voice-generation` `voice-ai` `ai` `cuda` `mlx` `huggingface` `transcription` `translate` `workflow` `omnivoice-studio` `dubbing` `audiobook` `elevenlabs-alternative` `local-first` `speech-to-text` `text-to-speech` `voicestudio` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-04-09 |
 | 📦 **Latest release** | [v0.6.4-beta.5](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.5) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 254.1 MB |
+| 💾 **Size** | 255.1 MB |
 | 🌐 **Website** | https://voicestudio.sh |
 
 ## 📦 Recent releases
 
 ### [v0.6.4-beta.5](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.5) — v0.6.4-beta.5 — VoiceStudio _(pre-release)_
-<sub>2026-12-30 · 2d ago</sub>
+<sub>2026-12-30 · 3d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.6.4-beta.4](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.4) — v0.6.4-beta.4 — VoiceStudio _(pre-release)_
-<sub>2026-12-28 · 3d ago</sub>
+<sub>2026-12-28 · 4d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.6.4-beta.3](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.3) — v0.6.4-beta.3 — VoiceStudio _(pre-release)_
-<sub>2026-12-28 · 4d ago</sub>
+<sub>2026-12-28 · 5d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.6.4-beta.2](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.2) — v0.6.4-beta.2 — VoiceStudio _(pre-release)_
-<sub>2026-12-26 · 5d ago</sub>
+<sub>2026-12-26 · 6d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.6.4-beta.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.1) — v0.6.4-beta.1 — VoiceStudio _(pre-release)_
-<sub>2026-12-26 · 6d ago</sub>
+<sub>2026-12-26 · 7d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [Merge pull request #5133 from debpalash/release/v0.6.4-beta.6](https://github.com/debpalash/VoiceStudio/commit/421507c3f7ecb56f32946d4e4b70222e2682b3fa) | debpalash |
-| 2026-12-30 | [release: 0.6.4-beta.6](https://github.com/debpalash/VoiceStudio/commit/b772fe24bb0397b69433457316e4e9d4a13cd57a) | debpalash |
-| 2026-12-30 | [Merge pull request #5128 from debpalash/fix/mlx-long-text](https://github.com/debpalash/VoiceStudio/commit/2776eae251642dd113eb17a63bfa2301b0e18116) | debpalash |
-| 2026-12-30 | [Merge #5132: dictation keeps acronyms](https://github.com/debpalash/VoiceStudio/commit/0408d77ff2aef64fc114eff70113be83120bf15d) | debpalash |
-| 2026-12-30 | [fix(audiobook): keep pieces when a save fails, retire audio with a do…](https://github.com/debpalash/VoiceStudio/commit/26c5135af039a0c6979d8ac75adc46380a192e52) | debpalash |
-| 2026-12-30 | [fix(dictation): collapse stutters around acronyms and stay stable on …](https://github.com/debpalash/VoiceStudio/commit/6144463abfa9a88d69fe54ebddfecc614a63a072) | debpalash |
-| 2026-12-30 | [docs(changelog): add fragment for #5132](https://github.com/debpalash/VoiceStudio/commit/9a1a522652111987f29970877730afde4bacb5f6) | Roshan-w |
-| 2026-12-30 | [fix(dictation): keep acronyms such as ER and UM out of the hesitation…](https://github.com/debpalash/VoiceStudio/commit/cd89592d2656ed7def7ee2255f40cd99c7584f44) | Roshan-w |
-| 2026-12-30 | [Merge #5131: long chapters continue where they stopped](https://github.com/debpalash/VoiceStudio/commit/c5118a4ab45bee008221f0141979c79415c0c36c) | debpalash |
-| 2026-12-30 | [Merge #5130: word replacement rules at combining marks](https://github.com/debpalash/VoiceStudio/commit/3a1f2fef990c026357867c22ef7aab949282bf1f) | debpalash |
+| 2027-01-02 | [Merge pull request #5094 from debpalash/feat/text-to-speech-page](https://github.com/debpalash/VoiceStudio/commit/e7fc63e695830bbc299c64c1d59101e1656fe422) | velixio |
+| 2027-01-02 | [Merge branch 'main' into feat/text-to-speech-page](https://github.com/debpalash/VoiceStudio/commit/0413cdf150228b224a3c8379d058892874de7af8) | velixio |
+| 2027-01-02 | [Merge pull request #5155 from debpalash/fix/windows-visual-cpp-retry](https://github.com/debpalash/VoiceStudio/commit/44064bf734310e79f40c6a3008bc1d9779b22edc) | velixio |
+| 2027-01-02 | [Merge branch 'main' into feat/text-to-speech-page](https://github.com/debpalash/VoiceStudio/commit/ce0c5f67111780a0e4dc572eb9bed07f2ce39968) | velixio |
+| 2027-01-02 | [fix(windows): check the libraries of every kept interpreter](https://github.com/debpalash/VoiceStudio/commit/9d43f7a8641f327f5de200af4be38a642d90ca11) | velixio |
+| 2027-01-02 | [fix(windows): supply libraries to an existing ROCm environment](https://github.com/debpalash/VoiceStudio/commit/2d316227fde96654aebf8938ba65e5e5382b1218) | velixio |
+| 2027-01-02 | [docs(changelog): add fragment for #5155](https://github.com/debpalash/VoiceStudio/commit/13b5607b54d5f1b95b19911226d10bfa9b0d57e6) | velixio |
+| 2027-01-02 | [fix(windows): survive an interrupted library copy and keep ARM64 repl…](https://github.com/debpalash/VoiceStudio/commit/cef5b1d80a49374b227c5b4d24d7f60acc09c21a) | velixio |
+| 2027-01-02 | [Merge pull request #5153 from debpalash/fix/windows-visual-cpp-setup](https://github.com/debpalash/VoiceStudio/commit/ecf7816adfcd0b532ce9f347adb0773cf19457a4) | velixio |
+| 2027-01-02 | [docs(changelog): add fragment for #5153](https://github.com/debpalash/VoiceStudio/commit/f26229800f8c3b96cb83b31addf8e7787e2f24ef) | velixio |
 
 [See all commits ↗](https://github.com/debpalash/VoiceStudio/commits)
 

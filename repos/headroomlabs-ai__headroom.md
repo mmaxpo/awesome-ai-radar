@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.9k |
+| ⭐ **Stars** | 83.0k |
 | 🍴 **Forks** | 6.6k |
-| 🐞 **Open issues + PRs** | [376](https://github.com/headroomlabs-ai/headroom/issues) |
-| 💻 **Languages** | Python 81% · Rust 12% · JavaScript 2% · TypeScript 2% |
+| 🐞 **Open issues + PRs** | [380](https://github.com/headroomlabs-ai/headroom/issues) |
+| 💻 **Languages** | Python 82% · Rust 12% · JavaScript 2% · TypeScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-01-07 |
 | 📦 **Latest release** | [v0.47.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.47.0) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 120.8 MB |
+| 💾 **Size** | 119.9 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.47.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.47.0) — Release v0.47.0
-<sub>2026-12-31 · today</sub>
+<sub>2026-12-31 · yesterday</sub>
 
 > **[0.47.0](https://github.com/headroomlabs-ai/headroom/compare/v0.46.0...v0.47.0) (2026-12-31)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — Release v0.46.0
-<sub>2026-12-09 · 22d ago</sub>
+<sub>2026-12-09 · 23d ago</sub>
 
 > **[0.46.0](https://github.com/headroomlabs-ai/headroom/compare/v0.45.0...v0.46.0) (2026-12-09)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [fix(ccr): keep the closing bracket off a saved file path (#5499)](https://github.com/headroomlabs-ai/headroom/commit/a372d808982263956525b5efb3dc0a56aa676548) | chopratejas |
+| 2027-01-02 | [fix(router): stop losing savings on agent tool output (#5547)](https://github.com/headroomlabs-ai/headroom/commit/7bb8844fe17559ba4e8d9b8d1df385a1f2d6d048) | chopratejas |
+| 2027-01-01 | [feat(ccr): add an opt-in context mode that keeps nothing for retrieva…](https://github.com/headroomlabs-ai/headroom/commit/e4a07469291dca78cd9ab50650b18367e17d6f81) | chopratejas |
+| 2027-01-01 | [fix(ccr): find offloaded strings in request history and rehash only n…](https://github.com/headroomlabs-ai/headroom/commit/349ee01c478b1f13fe09e2061f280db4df74e926) | chopratejas |
+| 2027-01-01 | [feat(transforms): name long repeated strings once in tool output (#5538)](https://github.com/headroomlabs-ai/headroom/commit/c03416ff9a43890c33fb2f37a20344c5a59f9a9e) | chopratejas |
 | 2027-01-01 | [fix(install): resolve docker via _docker_command in runtime_alive (#5…](https://github.com/headroomlabs-ai/headroom/commit/2d0fb057b7fdd7367197bf9ee972603c181d06a9) | devin-ai-integration[bot] |
 | 2027-01-01 | [fix(cache): attribute prompt-cache misses across the whole cache key …](https://github.com/headroomlabs-ai/headroom/commit/c47e3d7e634ff12cfefda50259e5e0c7210de679) | mosatch |
 | 2027-01-01 | [fix(cache): honour a top-level cache_control TTL (#5391)](https://github.com/headroomlabs-ai/headroom/commit/684b1b07dc7936237d07e07226f0f0057b6d2600) | mosatch |
 | 2027-01-01 | [refactor(config): make HEADROOM_STATELESS and HEADROOM_BEACON depreca…](https://github.com/headroomlabs-ai/headroom/commit/01d1c47455a63a04c9198e180cae9a09eb05bf26) | krishna-bairagi |
 | 2027-01-01 | [fix(install): keep waiting for a first start that is still downloadin…](https://github.com/headroomlabs-ai/headroom/commit/791272b5be71d109125122e4cbd76fcad6e37932) | Ayushraj06-bit |
-| 2027-01-01 | [fix(codex): remove init's hooks and feature flag on unwrap codex (#5339)](https://github.com/headroomlabs-ai/headroom/commit/cdf78af9030867329b24e4ea1f0ed034e6921a10) | wagonkun |
-| 2027-01-01 | [fix(memory): make imported memories searchable (#5438)](https://github.com/headroomlabs-ai/headroom/commit/0b10a4771c2725d63e749582c1a45fe06b522fb8) | Ayushraj06-bit |
-| 2027-01-01 | [docs: fix Python minimum and document Windows install gaps (#5528)](https://github.com/headroomlabs-ai/headroom/commit/64ae78e6bcf8d78b7cba2fc5c1150cd399bb8270) | chopratejas |
-| 2027-01-01 | [feat(telemetry): describe Codex WebSocket and /v1/compress turns (#5535)](https://github.com/headroomlabs-ai/headroom/commit/813044c318880da469186c58139842b7fcb3035a) | chopratejas |
-| 2027-01-01 | [fix(ccr): do not count proactive expansion as a retrieval (#5533)](https://github.com/headroomlabs-ai/headroom/commit/9a6e646444586009121fd55a5ed1e26768146f5d) | chopratejas |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

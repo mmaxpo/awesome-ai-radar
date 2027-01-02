@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 424.2 MB |
+| 💾 **Size** | 424.6 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [BUG: Fix min and max for all-NA IntervalArray (#72954)](https://github.com/pandas-dev/pandas/commit/6bdb6ce33f38145a9141e272b76a86c9fb917c83) | kaushik-6712 |
+| 2027-01-01 | [BUG: DataFrame.to_xml raising TypeError for a text buffer (#72516)](https://github.com/pandas-dev/pandas/commit/368c04c21cc0fc6ce4f2e68ea7f49519d02a525b) | twelfthlabor |
+| 2027-01-01 | [BUG: Respect rcParams colors in DataFrame.boxplot and plot.box (GH#57…](https://github.com/pandas-dev/pandas/commit/4a2227a09d492ebaded2fdefd9508c38a1041558) | yshyuk |
+| 2027-01-01 | [DOC remove unavailable old documentation versions (#73428)](https://github.com/pandas-dev/pandas/commit/9536a569bde39d6060a5054c7b13a8593656a899) | nikexiaobai |
+| 2027-01-01 | [BUG: read_csv pyarrow engine mishandling newlines in values (GH#59009…](https://github.com/pandas-dev/pandas/commit/7c309a014af3ca0faf1834b5bdb963020517d269) | jbrockmendel |
+| 2027-01-01 | [BUG: DataFrame constructor not copying tz-aware and period Series (#7…](https://github.com/pandas-dev/pandas/commit/395d188c5d67a3f063a4356da6fdb42fe1847da7) | jbrockmendel |
+| 2027-01-01 | [PERF: size the ismember hashtable for its load factor (#73417)](https://github.com/pandas-dev/pandas/commit/a6f3bbc4865f131c9959088734df9a36f1ac6a28) | fangchenli |
+| 2027-01-01 | [PERF: date_range with anchored offsets from multiples of the offset (…](https://github.com/pandas-dev/pandas/commit/3fca1349a2562f4bf69feb4dafc5368922a6e7c2) | fangchenli |
 | 2026-12-31 | [BUG/PERF: DataFrame.unstack and Series.unstack with multiple levels i…](https://github.com/pandas-dev/pandas/commit/b83d7d153b6dc6c7c101120cefc161b47d34b49a) | rhshadrach |
 | 2026-12-31 | [DEPR: positional option arguments in GroupBy, Resampler and window me…](https://github.com/pandas-dev/pandas/commit/3b3c30b82c6d673b8d57f6d741f6a51a0df70d5b) | jbrockmendel |
-| 2026-12-31 | [BUG: read_html including rows of nested tables in the outer table (#7…](https://github.com/pandas-dev/pandas/commit/3937f1ba05a5b5bacd707472d0c978d6ee8adaec) | arnabdas1999 |
-| 2026-12-31 | [BUG: DataFrame.__setitem__ with a dictionary view as the key (#73208)](https://github.com/pandas-dev/pandas/commit/018af2c2b3c95d30e04bc9a4fadb032508456028) | Vasudev-Sharma-13 |
-| 2026-12-31 | [BUG: json_normalize raising TypeError for a null partway along record…](https://github.com/pandas-dev/pandas/commit/4332bd53bc86efac179799091b166b5ce53014cd) | kpdagrt22 |
-| 2026-12-31 | [BUG: read_csv with converters reads serially again (GH#72466) (#72974)](https://github.com/pandas-dev/pandas/commit/d0b3d069802409ecd804195b619a51dec9c7a725) | jbrockmendel |
-| 2026-12-31 | [BUG: date_range and timedelta_range with periods returning inexact va…](https://github.com/pandas-dev/pandas/commit/902585ab72967cc519b110d1d0c76c78669c3674) | jbrockmendel |
-| 2026-12-31 | [BUG: qcut placing values on a quantile in the wrong bin (GH#16585) (#…](https://github.com/pandas-dev/pandas/commit/cd97228d8f7b49ad7ad9471e320524b607e08c36) | jbrockmendel |
-| 2026-12-31 | [CI: fix Pyodide build with python-calamine 0.12 and numpy 2.6 (#73373)](https://github.com/pandas-dev/pandas/commit/2413d0e09a3ab39d79d4a712906d2c4dbab392e8) | jbrockmendel |
-| 2026-12-31 | [BUG: Fix Stata weekly export at year boundaries (#73143)](https://github.com/pandas-dev/pandas/commit/6a62687c20d5b8421cf86fed6cde04e84a9209a1) | requirebuzz |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

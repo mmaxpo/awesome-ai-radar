@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 214.2k |
+| ⭐ **Stars** | 214.4k |
 | 🍴 **Forks** | 25.0k |
 | 🐞 **Open issues + PRs** | [1.7k](https://github.com/anthropics/skills/issues) |
 | 💻 **Languages** | Python 87% · JavaScript 6% · HTML 6% |
 | 📜 **License** | — |
 | 🏷 **Topics** | `agent-skills` |
-| 🕒 **Last activity** | 2026-12-22 (9d ago) |
+| 🕒 **Last activity** | 2026-12-22 (10d ago) |
 | 📅 **Created** | 2025-09-22 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

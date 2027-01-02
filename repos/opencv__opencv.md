@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 92.4k |
+| ⭐ **Stars** | 92.5k |
 | 🍴 **Forks** | 57.3k |
 | 🐞 **Open issues + PRs** | [3.3k](https://github.com/opencv/opencv/issues) |
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
@@ -49,7 +49,7 @@
 > **NOTE:** Windows-on-Arm binaries have been validated on Qualcomm Snapdragon devices. Devices with private L2 caches, PPL auto-partitioning may fail in some cases. For those, we recommend building with OpenMP and using it instead.
 
 ### [5.0.0](https://github.com/opencv/opencv/releases/tag/5.0.0) — OpenCV 5.0.0
-<sub>2026-06-06 · 6mo ago</sub>
+<sub>2026-06-06 · 7mo ago</sub>
 
 > OpenCV 5.0.0 released!
 > OpenCV 5.0.0 overview: https://opencv.org/opencv-5

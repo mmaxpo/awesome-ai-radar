@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.0k |
+| ⭐ **Stars** | 25.1k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [9](https://github.com/magicuidesign/magicui/issues) |
+| 🐞 **Open issues + PRs** | [14](https://github.com/magicuidesign/magicui/issues) |
 | 💻 **Languages** | MDX 68% · TypeScript 31% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `framer-motion` `nextjs` `react` `tailwindcss` `typescript` `components` `shadcn-ui` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 84.6 MB |
+| 💾 **Size** | 85.3 MB |
 | 🌐 **Website** | https://magicui.design |
 
 ## 📦 Recent releases
@@ -41,6 +41,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [fix(text-3d-flip): hide duplicate letters from screen readers (#1267)](https://github.com/magicuidesign/magicui/commit/d9bc8c7603c04a8e7a19fdb2573cd33185eec7e8) | dillionverma |
+| 2027-01-01 | [build(deps): update rimraf to resolve glob advisories (#1264)](https://github.com/magicuidesign/magicui/commit/4227033a8276a68944740dc3dc77792fcfcc97e2) | dillionverma |
 | 2026-12-31 | [Revert "fix(docs): remove three exception sources and tag errors from…](https://github.com/magicuidesign/magicui/commit/ef3b3c1e5cbbe06559d6358856a9b1d7e1be38c2) | dillionverma |
 | 2026-12-31 | [fix(docs): remove three exception sources and tag errors from transla…](https://github.com/magicuidesign/magicui/commit/e32e4683658444ea23cbf6c45f88dbefc563835c) | dillionverma |
 | 2026-12-31 | [fix(blog): give the React best practices post one H1 and current advi…](https://github.com/magicuidesign/magicui/commit/8ea1f9957dcd8f3c8bca9fbc5f935518b73eac43) | dillionverma |
@@ -49,8 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-31 | [build(deps): bump minimatch from 11.0.13 to 11.0.31 (#1250)](https://github.com/magicuidesign/magicui/commit/c7a9984b9a3be25672ad480f790c8fe2b6409d94) | dependabot[bot] |
 | 2026-12-31 | [build(deps): bump js-yaml from 4.3.2 to 4.3.3 (#1251)](https://github.com/magicuidesign/magicui/commit/ed9181de24ee85df024fbfb408a59c283b10310a) | dependabot[bot] |
 | 2026-12-31 | [build(deps): bump glob from 14.0.6 to 14.0.9 (#1252)](https://github.com/magicuidesign/magicui/commit/21bc61b22bcd450c8bf0b99d310f9f1db240fd9c) | dependabot[bot] |
-| 2026-12-31 | [fix(docs): confirm clipboard writes before reporting a copy (#1258)](https://github.com/magicuidesign/magicui/commit/3e8c485d84dadd60759a7a8d722428d76deab528) | dillionverma |
-| 2026-12-31 | [feat(analytics): count registry installs, AI reads and menu searches …](https://github.com/magicuidesign/magicui/commit/09eb415382a431f5e635fa4973e9dd060cb898d0) | dillionverma |
 
 [See all commits ↗](https://github.com/magicuidesign/magicui/commits)
 

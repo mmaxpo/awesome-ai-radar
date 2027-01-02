@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.8.2](https://github.com/restatedev/restate/releases/tag/v1.8.2)
-<sub>2026-12-17 · 15d ago</sub>
+<sub>2026-12-17 · 16d ago</sub>
 
 > **Restate v1.8.2**
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.2-rc.3](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.3) _(pre-release)_
-<sub>2026-12-15 · 16d ago</sub>
+<sub>2026-12-15 · 17d ago</sub>
 
 > **Restate v1.8.2-rc.3**
 > **Install**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.8.2-rc.2](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.2) _(pre-release)_
-<sub>2026-12-08 · 23d ago</sub>
+<sub>2026-12-08 · 24d ago</sub>
 
 > **Restate v1.8.2-rc.2**
 > **Install**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.8.2-rc.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.1) _(pre-release)_
-<sub>2026-12-07 · 24d ago</sub>
+<sub>2026-12-07 · 25d ago</sub>
 
 > **Restate v1.8.2-rc.1**
 > **Install**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.8.2-preview.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-preview.1) _(pre-release)_
-<sub>2026-12-02 · 29d ago</sub>
+<sub>2026-12-02 · 1mo ago</sub>
 
 > **Restate v1.8.2-preview.1**
 > **Install**

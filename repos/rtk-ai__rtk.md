@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 92.1k |
+| ⭐ **Stars** | 92.3k |
 | 🍴 **Forks** | 6.0k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/rtk-ai/rtk/issues) |
 | 💻 **Languages** | Rust 97% · Shell 2% |
@@ -28,12 +28,17 @@
 | 🏷 **Topics** | `agentic-coding` `ai-coding` `anthropic` `claude-code` `cli` `command-line-tool` `cost-reduction` `developer-tools` `llm` `open-source` `productivity` `rust` `token-optimization` |
 | 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-01-22 |
-| 📦 **Latest release** | [dev-1.5.0-rc.751](https://github.com/rtk-ai/rtk/releases/tag/dev-1.5.0-rc.751) — 2027-01-01 |
+| 📦 **Latest release** | [dev-1.5.0-rc.752](https://github.com/rtk-ai/rtk/releases/tag/dev-1.5.0-rc.752) — 2027-01-01 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 22.0 MB |
+| 💾 **Size** | 22.1 MB |
 | 🌐 **Website** | https://www.rtk-ai.app |
 
 ## 📦 Recent releases
+
+### [dev-1.5.0-rc.752](https://github.com/rtk-ai/rtk/releases/tag/dev-1.5.0-rc.752) _(pre-release)_
+<sub>2027-01-01 · today</sub>
+
+> _No notes._
 
 ### [dev-1.5.0-rc.751](https://github.com/rtk-ai/rtk/releases/tag/dev-1.5.0-rc.751) _(pre-release)_
 <sub>2027-01-01 · today</sub>
@@ -41,22 +46,17 @@
 > _No notes._
 
 ### [dev-1.4.1-rc.750](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.750) _(pre-release)_
-<sub>2026-12-31 · yesterday</sub>
+<sub>2026-12-31 · 2d ago</sub>
 
 > _No notes._
 
 ### [dev-1.4.1-rc.742](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.742) _(pre-release)_
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > _No notes._
 
 ### [dev-1.4.1-rc.741](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.741) _(pre-release)_
-<sub>2026-12-26 · 6d ago</sub>
-
-> _No notes._
-
-### [dev-1.4.1-rc.740](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.740) _(pre-release)_
-<sub>2026-12-25 · 6d ago</sub>
+<sub>2026-12-26 · 7d ago</sub>
 
 > _No notes._
 
@@ -64,6 +64,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [Merge pull request #5648 from rtk-ai/fix/windows-menu-first-frame](https://github.com/rtk-ai/rtk/commit/1faae8c3ac353d0aa025a872cb0d6e3cf234b65e) | aeppling |
 | 2027-01-01 | [Merge pull request #5622 from rtk-ai/docs/site-links](https://github.com/rtk-ai/rtk/commit/44b8e1dbe7b7afe49797e67776438aefcc4013c3) | aeppling |
 | 2026-12-31 | [Merge pull request #5591 from rtk-ai/dependabot/cargo/develop/getrand…](https://github.com/rtk-ai/rtk/commit/33b7d8bbf049665a2092c3b2817087635f9ebe6f) | KuSh |
 | 2026-12-31 | [Merge pull request #5594 from rtk-ai/dependabot/cargo/develop/htmd-0.8.0](https://github.com/rtk-ai/rtk/commit/3d39615edc0155e9ee7a666b8fed937cd061a39f) | KuSh |
@@ -73,7 +74,6 @@
 | 2026-12-31 | [chore(deps): bump getrandom from 0.4.3 to 0.4.4](https://github.com/rtk-ai/rtk/commit/47bf78f46ebf6b4310f95dff55d36ef776d7a96f) | dependabot[bot] |
 | 2026-12-30 | [Merge pull request #5590 from rtk-ai/dependabot/github_actions/develo…](https://github.com/rtk-ai/rtk/commit/03cb81923d93f220f88e7b7d8994b9a5a4acbcb0) | KuSh |
 | 2026-12-30 | [Merge pull request #5589 from rtk-ai/dependabot/cargo/develop/rusqlit…](https://github.com/rtk-ai/rtk/commit/0516044ba846a4eb3cce1a33207cf621901ff922) | KuSh |
-| 2026-12-30 | [Merge pull request #5588 from rtk-ai/dependabot/cargo/develop/which-8…](https://github.com/rtk-ai/rtk/commit/9be60c5de5e4fc298dbc540bce19ed8462f23fcf) | KuSh |
 
 [See all commits ↗](https://github.com/rtk-ai/rtk/commits)
 

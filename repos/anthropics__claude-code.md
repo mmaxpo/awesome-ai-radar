@@ -21,46 +21,46 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 161.2k |
-| 🍴 **Forks** | 24.9k |
-| 🐞 **Open issues + PRs** | [12.8k](https://github.com/anthropics/claude-code/issues) |
+| 🍴 **Forks** | 25.0k |
+| 🐞 **Open issues + PRs** | [12.9k](https://github.com/anthropics/claude-code/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2025-02-22 |
 | 📦 **Latest release** | [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 43.9 MB |
+| 💾 **Size** | 44.3 MB |
 | 🌐 **Website** | https://code.claude.com/docs/en/overview |
 
 ## 📦 Recent releases
 
 ### [v2.1.358](https://github.com/anthropics/claude-code/releases/tag/v2.1.358)
-<sub>2026-12-24 · 8d ago</sub>
+<sub>2026-12-24 · 9d ago</sub>
 
 > **What's changed**
 > - Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing
 
 ### [v2.1.357](https://github.com/anthropics/claude-code/releases/tag/v2.1.357)
-<sub>2026-12-23 · 9d ago</sub>
+<sub>2026-12-23 · 10d ago</sub>
 
 > **What's changed**
 > - Bug fixes and reliability improvements
 
 ### [v2.1.356](https://github.com/anthropics/claude-code/releases/tag/v2.1.356)
-<sub>2026-12-22 · 9d ago</sub>
-
-> **What's changed**
-> - Bug fixes and reliability improvements
-
-### [v2.1.355](https://github.com/anthropics/claude-code/releases/tag/v2.1.355)
 <sub>2026-12-22 · 10d ago</sub>
 
 > **What's changed**
 > - Bug fixes and reliability improvements
 
+### [v2.1.355](https://github.com/anthropics/claude-code/releases/tag/v2.1.355)
+<sub>2026-12-22 · 11d ago</sub>
+
+> **What's changed**
+> - Bug fixes and reliability improvements
+
 ### [v2.1.354](https://github.com/anthropics/claude-code/releases/tag/v2.1.354)
-<sub>2026-12-21 · 10d ago</sub>
+<sub>2026-12-21 · 11d ago</sub>
 
 > **What's changed**
 > - Added Claude Opus 5.6 (`claude-opus-5-6`), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok
@@ -74,6 +74,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/d4c2149e65a3f91d8e270bdc7981359f825899bb) | actions-user |
+| 2027-01-02 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/8a3c0bd8c61c26db9de3758cfb96ac4aafe44cbe) | actions-user |
+| 2027-01-01 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/85cf2d5c2128fa88f1887ff127b8abe533ac6860) | actions-user |
 | 2026-12-31 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/7fcd2e10cd586aede1a7ac1920927d3bb52e178c) | actions-user |
 | 2026-12-31 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/aeebc01fa39dfd1ecbac2b228f2fa033e91699a6) | actions-user |
 | 2026-12-31 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/61e218495f78cdec575191107a6e0478d56b6d37) | actions-user |
@@ -81,9 +84,6 @@
 | 2026-12-30 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/705f5bd48dadf27760f57b10db3c4b70f8691dc7) | actions-user |
 | 2026-12-30 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/0ae17467611f47c342d6b7f49519380d2320a726) | actions-user |
 | 2026-12-29 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/e266afdac4b15ab80d02fbb97deb1622a41f1656) | actions-user |
-| 2026-12-29 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/c5b940b7ee830594148f959e1f5682b2de227014) | actions-user |
-| 2026-12-29 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/08bd28b3ed83384be527538d2451e99cdc5db250) | actions-user |
-| 2026-12-28 | [Check flag values in gh.sh (#116004)](https://github.com/anthropics/claude-code/commit/eef0ea50ba15195df025f50daacd2101719483bf) | mhegazy |
 
 [See all commits ↗](https://github.com/anthropics/claude-code/commits)
 

@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `convert` `documents` `pdf` `tables` `document-parser` `document-parsing` `docx` `html` `markdown` `pdf-converter` `pdf-to-json` `pdf-to-text` `pptx` `xlsx` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-01 (yesterday) |
 | 📅 **Created** | 2024-07-09 |
 | 📦 **Latest release** | [v2.159.2](https://github.com/docling-project/docling/releases/tag/v2.159.2) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.159.2](https://github.com/docling-project/docling/releases/tag/v2.159.2)
-<sub>2026-12-23 · 8d ago</sub>
+<sub>2026-12-23 · 9d ago</sub>
 
 > **Fix**
 > * **xlsx:** Keep currency codes and units from number formats ([#6157](https://github.com/docling-project/docling/issues/6157)) ([`3b0ef65`](https://github.com/docling-project/docling/commit/3b0ef6576f34952c1d56011614c701a96b3d09f0))
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.159.0](https://github.com/docling-project/docling/releases/tag/v2.159.0)
-<sub>2026-12-14 · 18d ago</sub>
+<sub>2026-12-14 · 19d ago</sub>
 
 > **Feature**
 > * **service:** Create service models for extraction APIs ([#4218](https://github.com/docling-project/docling/issues/4218)) ([`a6f2a91`](https://github.com/docling-project/docling/commit/a6f2a9112d9590cdb10d144b4aa8c32acb533d88))
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.158.0](https://github.com/docling-project/docling/releases/tag/v2.158.0)
-<sub>2026-12-10 · 21d ago</sub>
+<sub>2026-12-10 · 22d ago</sub>
 
 > **Feature**
 > * **asr:** Add a preset registry and per-request ASR options ([#5546](https://github.com/docling-project/docling/issues/5546)) ([`54bf06c`](https://github.com/docling-project/docling/commit/54bf06cba7bed67b9fdfc5cee71a93a339285f79))
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.157.0](https://github.com/docling-project/docling/releases/tag/v2.157.0)
-<sub>2026-12-08 · 24d ago</sub>
+<sub>2026-12-08 · 25d ago</sub>
 
 > **Feature**
 > * **forms:** Key form fields with a trained classifier ([#5712](https://github.com/docling-project/docling/issues/5712)) ([`dd1a6ec`](https://github.com/docling-project/docling/commit/dd1a6ec60074bfedc70b6abf484896bcfc1ae85d))

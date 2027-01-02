@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.2k |
+| ⭐ **Stars** | 61.3k |
 | 🍴 **Forks** | 5.2k |
 | 🐞 **Open issues + PRs** | [922](https://github.com/hesreallyhim/awesome-claude-code/issues) |
 | 💻 **Languages** | Python 95% · Makefile 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `awesome` `awesome-list` `awesome-lists` `awesome-resources` `claude` `claude-code` `agentic-code` `agentic-coding` `ai-workflow-optimization` `ai-workflows` `coding-agent` `coding-agents` `coding-assistant` `agent-skills` `coding-assistants` `llm` `awesome-claude-code` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2025-04-19 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/e353f90235677cbad430f15f6d7e0dcf849e8fd1) | github-actions[bot] |
+| 2027-01-02 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/1ed30daacd502f26b00e3af9916bb2ec99cef8d7) | github-actions[bot] |
+| 2027-01-02 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/d83ca714631e4364690352d9292e3471b0571d6a) | github-actions[bot] |
+| 2027-01-02 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/5fabde62a045939b4d227a7e5cc43b35bf1e2390) | github-actions[bot] |
+| 2027-01-02 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/bcd0d41b8b77a7f4c52efbc325a7e8c20800569f) | github-actions[bot] |
+| 2027-01-01 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/2a68b17e49d65a71444204e45b1624fe2bde8141) | github-actions[bot] |
+| 2027-01-01 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/4d167412465e5de3f9de6abe47fb7cf3cd8080b6) | github-actions[bot] |
+| 2027-01-01 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/1f97272c4b3c34a7ffc0246a41872e80001b28f2) | github-actions[bot] |
 | 2027-01-01 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/3e8bac03e463d84ae67164b850601acabe8bc444) | github-actions[bot] |
 | 2027-01-01 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/103fd719a4be40f3ae585949f762387d7f80fa83) | github-actions[bot] |
-| 2027-01-01 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/fac47448394925ad464dbe0b62f4f5294483b4c3) | github-actions[bot] |
-| 2027-01-01 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/c705d7a0853f3edcc2738194369965b07b7fe043) | github-actions[bot] |
-| 2027-01-01 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/faf2f5250a77462d9ab73b49fffa274a7a953e24) | github-actions[bot] |
-| 2026-12-31 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/fa5044445183b4b488395b95d8ce0c0807429c9d) | github-actions[bot] |
-| 2026-12-31 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/d5b999c514a16d66fa2d45098ab9fa81ba3b2ea6) | github-actions[bot] |
-| 2026-12-31 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/413ecef1b3517e799bbad83a61e2a85400282516) | github-actions[bot] |
-| 2026-12-31 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/cda92295562786e3bb071cef7630e6f1134e4480) | github-actions[bot] |
-| 2026-12-31 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/181ecb00c2f671d35d9febe58f7ee4b3151edc0d) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/hesreallyhim/awesome-claude-code/commits)
 

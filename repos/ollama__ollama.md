@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 192.1k |
+| ⭐ **Stars** | 192.2k |
 | 🍴 **Forks** | 20.1k |
-| 🐞 **Open issues + PRs** | [5.3k](https://github.com/ollama/ollama/issues) |
+| 🐞 **Open issues + PRs** | [5.4k](https://github.com/ollama/ollama/issues) |
 | 💻 **Languages** | Go 92% · C 3% · TypeScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `llm` `llms` `go` `golang` `ollama` `mistral` `gemma` `deepseek` `qwen` `gpt-oss` `glm` `minimax` `muse` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 105.2 MB |
+| 💾 **Size** | 105.0 MB |
 | 🌐 **Website** | https://ollama.com |
 
 ## 📦 Recent releases
 
 ### [v0.40.26](https://github.com/ollama/ollama/releases/tag/v0.40.26)
-<sub>2026-12-24 · 8d ago</sub>
+<sub>2026-12-24 · 9d ago</sub>
 
 > **What's Changed**
 > * More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25)
-<sub>2026-12-19 · 13d ago</sub>
+<sub>2026-12-19 · 14d ago</sub>
 
 > **What's Changed**
 > * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24)
-<sub>2026-12-17 · 14d ago</sub>
+<sub>2026-12-17 · 15d ago</sub>
 
 > **MolmoWeb2**
 > Ai2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23)
-<sub>2026-12-14 · 17d ago</sub>
+<sub>2026-12-14 · 18d ago</sub>
 
 > **Nemotron 3.5 Decision 8B**
 > NVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22)
-<sub>2026-12-05 · 26d ago</sub>
+<sub>2026-12-05 · 27d ago</sub>
 
 > **Conversation paging**
 > Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [llama.cpp: version bump b13895 (#21242)](https://github.com/ollama/ollama/commit/400c7780492f248c72e400800e0b2b8ce58d0905) | jmorganca |
+| 2027-01-02 | [llama/server: remove C++ string delimiters from bundled licenses (#21…](https://github.com/ollama/ollama/commit/d63854be067bc07346d71a30957e9f1d50f63ed5) | jmorganca |
+| 2027-01-01 | [server: preserve chat logprobs across split thinking tags (#21209)](https://github.com/ollama/ollama/commit/f83228c8e5b774502cbdbcaa78d930473e7d3441) | rishabhhgit |
+| 2027-01-01 | [app/ui: keep the latest chat open when requests finish out of order (…](https://github.com/ollama/ollama/commit/023632201e322c0a65537c45806261ae6a98fa40) | rishabhhgit |
+| 2027-01-01 | [cmd: avoid copying streamed agent replies to track tool spacing (#21220)](https://github.com/ollama/ollama/commit/24bdd4b824ba4a937cb911a5df40233135a2bb53) | rishabhhgit |
 | 2027-01-01 | [app: fix upgrades with Move to Applications on macOS (#21183)](https://github.com/ollama/ollama/commit/be38911b99a0b56b94728463d3b5e36dc92f11e8) | jmorganca |
 | 2027-01-01 | [agent: keep finished tool results when a run stops early (#21166)](https://github.com/ollama/ollama/commit/f612236ef1493d313f1b44c3107ce43fbf87407e) | Kuang-xianxin |
 | 2027-01-01 | [llm: share the code that streams llama-server replies (#21179)](https://github.com/ollama/ollama/commit/52cab9881bdfb4cf8d6482fd1f7b51266b94a608) | jmorganca |
 | 2027-01-01 | [app/ui: center the update icon in the sidebar (#21181)](https://github.com/ollama/ollama/commit/8e05546381f1dc832ad30391ee1462ce1ddc824e) | jmorganca |
 | 2026-12-31 | [app/ui: keep unsaved edits when follow-up messages arrive (#21177)](https://github.com/ollama/ollama/commit/5e433ac517daaf148633522b8d61440f9239f6b1) | rishabhhgit |
-| 2026-12-31 | [cmd/tui: delete whole characters from the selector filter (#21162)](https://github.com/ollama/ollama/commit/df900543f53979f4835dbf0c91587c3e170b701e) | ssilistre |
-| 2026-12-31 | [api: preserve JSON number precision in tool calls and schemas (#21174)](https://github.com/ollama/ollama/commit/854633e92621257a1561de05bb31749041980ecc) | jmorganca |
-| 2026-12-31 | [app/ui: keep C#, .NET and names next to punctuation in chat titles (#…](https://github.com/ollama/ollama/commit/f7ee1777fd87db003952c5cd6ea9d7142d56b4e1) | iskhakovzak |
-| 2026-12-31 | [app/ui: find phrases across inline Markdown formatting (#21170)](https://github.com/ollama/ollama/commit/968b8f9f975b499a9dc03ead0d45443593c5eff0) | rishabhhgit |
-| 2026-12-31 | [app/ui: show diffs for approved edits outside the chat folder (#21175)](https://github.com/ollama/ollama/commit/a89900997afd4ff7cef4747a13e17eb2b0e557c4) | jmorganca |
 
 [See all commits ↗](https://github.com/ollama/ollama/commits)
 

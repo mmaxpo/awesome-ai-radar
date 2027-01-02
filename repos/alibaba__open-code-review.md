@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 62.5k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [351](https://github.com/alibaba/open-code-review/issues) |
+| 🐞 **Open issues + PRs** | [357](https://github.com/alibaba/open-code-review/issues) |
 | 💻 **Languages** | Go 69% · TypeScript 11% · JavaScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-05-18 |
 | 📦 **Latest release** | [v1.15.7](https://github.com/alibaba/open-code-review/releases/tag/v1.15.7) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 63.3 MB |
+| 💾 **Size** | 63.4 MB |
 | 🌐 **Website** | https://open-codereview.ai |
 
 ## 📦 Recent releases
 
 ### [v1.15.7](https://github.com/alibaba/open-code-review/releases/tag/v1.15.7)
-<sub>2026-12-31 · today</sub>
+<sub>2026-12-31 · yesterday</sub>
 
 > **🚀 Features**
 > - feat(pages): generate a shared provider catalog for all documentation languages (#2540)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.15.6](https://github.com/alibaba/open-code-review/releases/tag/v1.15.6)
-<sub>2026-12-30 · 2d ago</sub>
+<sub>2026-12-30 · 3d ago</sub>
 
 > **🚀 Features**
 > - feat(agent): show rename paths and mode changes in review summaries (#2538)
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.15.5](https://github.com/alibaba/open-code-review/releases/tag/v1.15.5)
-<sub>2026-12-29 · 3d ago</sub>
+<sub>2026-12-29 · 4d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(pages): improve docs navigation and search focus (#2528)
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.15.4](https://github.com/alibaba/open-code-review/releases/tag/v1.15.4)
-<sub>2026-12-28 · 4d ago</sub>
+<sub>2026-12-28 · 5d ago</sub>
 
 > **🚀 Features**
 > - feat(agent): resolve review groups locally from file relationships and model suggestions (#2468)
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.15.3](https://github.com/alibaba/open-code-review/releases/tag/v1.15.3)
-<sub>2026-12-27 · 5d ago</sub>
+<sub>2026-12-27 · 6d ago</sub>
 
 > **🚀 Features**
 > - feat(dsh): add OCR reviews and previews to DeepSeek Harness (#2466)

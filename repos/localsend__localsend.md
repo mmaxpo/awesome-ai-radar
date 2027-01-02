@@ -14,19 +14,17 @@
 | **Why it's worth a look** | Open-source AirDrop alternative for every platform |
 | **Added** | 2026-11-14 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 107.8k |
+| ⭐ **Stars** | 108.0k |
 | 🍴 **Forks** | 6.4k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/localsend/localsend/issues) |
 | 💻 **Languages** | Dart 79% · Rust 18% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `flutter` `file-sharing` `dart` `flutter-apps` |
-| 🕒 **Last activity** | 2026-12-25 (6d ago) |
+| 🕒 **Last activity** | 2026-12-25 (7d ago) |
 | 📅 **Created** | 2022-12-16 |
 | 📦 **Latest release** | [v1.19.1](https://github.com/localsend/localsend/releases/tag/v1.19.1) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |

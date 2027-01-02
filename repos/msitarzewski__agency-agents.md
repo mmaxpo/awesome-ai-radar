@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 179.4k |
+| ⭐ **Stars** | 179.6k |
 | 🍴 **Forks** | 29.3k |
-| 🐞 **Open issues + PRs** | [300](https://github.com/msitarzewski/agency-agents/issues) |
+| 🐞 **Open issues + PRs** | [302](https://github.com/msitarzewski/agency-agents/issues) |
 | 💻 **Languages** | Shell 86% · Python 13% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [Merge pull request #1416 from msitarzewski/docs/contributing-optional…](https://github.com/msitarzewski/agency-agents/commit/452ae56e973dfdcd2b17396ed206e48123446cba) | msitarzewski |
+| 2027-01-01 | [docs(contributing): say how to list an optional service](https://github.com/msitarzewski/agency-agents/commit/c6b22311677daa689aeea48058e40d9375d9c0e2) | msitarzewski |
+| 2027-01-01 | [Merge pull request #1406 from msitarzewski/docs/contributing-own-service](https://github.com/msitarzewski/agency-agents/commit/451864666a036cbb0cbddc6bdce9ae81dbae5ec0) | msitarzewski |
+| 2027-01-01 | [Merge pull request #1413 from msitarzewski/fix/carousel-free-images](https://github.com/msitarzewski/agency-agents/commit/3b5508626f7173e04c17ae8160aa31259fc1dfed) | msitarzewski |
+| 2027-01-01 | [docs(contributing): a free trial doesn't count as free](https://github.com/msitarzewski/agency-agents/commit/54c6d28ecc415ffd003c775526e4fb2530c3abc0) | msitarzewski |
 | 2027-01-01 | [Merge pull request #1405 from msitarzewski/integrate/skill-engineer-707](https://github.com/msitarzewski/agency-agents/commit/74c8bb7343a5d86dacb5498d866e97fd772104d0) | msitarzewski |
 | 2027-01-01 | [Merge pull request #1404 from msitarzewski/integrate/hermes-stems-1384](https://github.com/msitarzewski/agency-agents/commit/855fd0838ea782353b211fe863c74f5d09137bf9) | msitarzewski |
 | 2027-01-01 | [Merge pull request #1403 from msitarzewski/integrate/translator-1386](https://github.com/msitarzewski/agency-agents/commit/b1fd646700ffb179f9bf8d8021941b91f57d3e46) | msitarzewski |
-| 2026-12-29 | [docs(skill-protocol): correct activation and breaking-change guidance](https://github.com/msitarzewski/agency-agents/commit/11f095d0b40387553e7c2dfa2b43bb1dc0af9b37) | msitarzewski |
-| 2026-12-29 | [Merge #707: add the AI Skill Protocol Engineer agent](https://github.com/msitarzewski/agency-agents/commit/80ffed3acdcb6d7e75d951e778f09259fcf035cf) | msitarzewski |
-| 2026-12-29 | [test(hermes): check that every agent's file name reaches that agent](https://github.com/msitarzewski/agency-agents/commit/7cd84312874604281a81986b388cf51a27998111) | msitarzewski |
-| 2026-12-29 | [Merge #1384: resolve runbook filename stems in the Hermes router](https://github.com/msitarzewski/agency-agents/commit/ae4a4c6ffefaa4f58b6e6dc48b3ff4cf22c7bfd7) | msitarzewski |
-| 2026-12-29 | [chore: regenerate the converted-output manifest for #1386](https://github.com/msitarzewski/agency-agents/commit/bf0d33ed030866a97ebef41ba340e1d19e09868c) | msitarzewski |
-| 2026-12-29 | [Merge #1386: make the translator's Spanish ↔ English scope clear](https://github.com/msitarzewski/agency-agents/commit/b71e54a63891c8a14e76021fd5218e1fc9221040) | msitarzewski |
-| 2026-12-28 | [Merge pull request #1400 from msitarzewski/docs/license-copyright](https://github.com/msitarzewski/agency-agents/commit/fd23acfd643df79c208da537d94a2ba7afc1fe6a) | msitarzewski |
+| 2027-01-01 | [docs(contributing): no agent can require a paid service](https://github.com/msitarzewski/agency-agents/commit/06cd3e7deb6d050e6ac75fe17d20e98c3448021e) | msitarzewski |
+| 2027-01-01 | [fix(marketing): let Carousel Growth Engine make its slides without a …](https://github.com/msitarzewski/agency-agents/commit/f17cc9ca7810ed5db1cd10ae5c7b0f06101d1cd2) | msitarzewski |
 
 [See all commits ↗](https://github.com/msitarzewski/agency-agents/commits)
 

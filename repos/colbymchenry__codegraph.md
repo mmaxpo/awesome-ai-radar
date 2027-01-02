@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.6k |
+| ⭐ **Stars** | 81.7k |
 | 🍴 **Forks** | 5.5k |
-| 🐞 **Open issues + PRs** | [499](https://github.com/colbymchenry/codegraph/issues) |
+| 🐞 **Open issues + PRs** | [528](https://github.com/colbymchenry/codegraph/issues) |
 | 💻 **Languages** | TypeScript 75% · Rust 18% · JavaScript 5% · Svelte 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 83.2 MB |
+| 💾 **Size** | 83.7 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [fix(index): retry a temporarily blocked replacement rebuild marker (#…](https://github.com/colbymchenry/codegraph/commit/b2a2e3b9cec9f72cb798b75bb70175824c013cc8) | colbymchenry |
-| 2027-01-01 | [fix(cpp): recover declarations after a misparsed comparison in a clas…](https://github.com/colbymchenry/codegraph/commit/4b1002507de961e46e7a0b4f812f2c7519d21472) | colbymchenry |
-| 2027-01-01 | [fix(index): retry temporary cleanup failures after an interrupted reb…](https://github.com/colbymchenry/codegraph/commit/d520f7477feb93f0cde7f31b8b03c757576f67e8) | colbymchenry |
-| 2027-01-01 | [fix(mcp): report a rebuilt project ready once searches can use it (#4…](https://github.com/colbymchenry/codegraph/commit/f4f2ecfa249d570f6c04787dd09ecd303ec7d852) | colbymchenry |
-| 2027-01-01 | [fix(ruby): keep receiver constants with the enclosing method (#4075)](https://github.com/colbymchenry/codegraph/commit/b50ce2f034af360b2903b6dbd36a1f0be91bcc88) | colbymchenry |
-| 2027-01-01 | [fix(cfml): recognize query calls across comments and whitespace (#4072)](https://github.com/colbymchenry/codegraph/commit/5e568f1c70e0bce246751668016c147551ee8695) | colbymchenry |
-| 2027-01-01 | [fix(objcpp): distinguish reference-returning prototypes from calls (#…](https://github.com/colbymchenry/codegraph/commit/1edc68da714260395e18c9b0afef65ebfabfde93) | colbymchenry |
-| 2027-01-01 | [fix(ruby): keep delayed default arguments with their declaring method…](https://github.com/colbymchenry/codegraph/commit/7ffb996d7d83084697eb43e4916728a50249f76a) | colbymchenry |
-| 2027-01-01 | [fix(swift): consume explicit semicolons after whitespace (#4069)](https://github.com/colbymchenry/codegraph/commit/31c9952a8159831ba037d7725b445b3e248b8e34) | colbymchenry |
-| 2027-01-01 | [fix(ruby): retain class and module methods after a quoted append (#4068)](https://github.com/colbymchenry/codegraph/commit/583606cd3a0ba416a7baeb5c67e3d845d1eec008) | colbymchenry |
+| 2027-01-02 | [fix(ruby): recognize named captures with hash delimiters (#4133)](https://github.com/colbymchenry/codegraph/commit/5c69d5d92f0e2ae709c22e697e3979448c38a1e1) | colbymchenry |
+| 2027-01-02 | [fix(mcp): preserve Windows share names in forwarded launch paths (#4126)](https://github.com/colbymchenry/codegraph/commit/7e0f1c81cc85cb0d5a79e29ae7226915962db703) | colbymchenry |
+| 2027-01-02 | [fix(ruby): distinguish named capture reads from method calls (#4118)](https://github.com/colbymchenry/codegraph/commit/fb0f44a2aaeb5993f4ade5d7814af1e21a4f1f33) | colbymchenry |
+| 2027-01-02 | [fix(cfml): keep quoted arguments inside query interpolations (#4116)](https://github.com/colbymchenry/codegraph/commit/9eecbda68e76f107291d3cb2b0e4c5cfbe189e2d) | colbymchenry |
+| 2027-01-02 | [fix(cpp): recognize type aliases in single linkage declarations (#4114)](https://github.com/colbymchenry/codegraph/commit/49c638510b1a8e42d0546fe7290b0af828f174c2) | colbymchenry |
+| 2027-01-02 | [fix(swift): exclude numeric tuple positions from method calls (#4113)](https://github.com/colbymchenry/codegraph/commit/c86583da0af43892b23548fa34d8070e7454cb6e) | colbymchenry |
+| 2027-01-02 | [fix(swift): preserve raw strings and documentation around long commen…](https://github.com/colbymchenry/codegraph/commit/3999e757dc96adce5601a8bacae41aa384d2ee18) | colbymchenry |
+| 2027-01-02 | [fix(cfml): recognize queries after Unicode whitespace (#4107)](https://github.com/colbymchenry/codegraph/commit/524e696864607f4dd7d467eae33ab7050bb9bbac) | colbymchenry |
+| 2027-01-02 | [fix(swift): handle long comment runs near documentation and multiline…](https://github.com/colbymchenry/codegraph/commit/a3433ed2701ad875d45b12be5b9f6c4645df609d) | colbymchenry |
+| 2027-01-02 | [fix(ruby): preserve calls before a heredoc default argument (#4105)](https://github.com/colbymchenry/codegraph/commit/d19baab321d97a49cb979219c81c9fe9d8f46bce) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

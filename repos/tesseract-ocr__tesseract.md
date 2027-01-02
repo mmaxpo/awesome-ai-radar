@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 78.2k |
 | 🍴 **Forks** | 11.0k |
-| 🐞 **Open issues + PRs** | [521](https://github.com/tesseract-ocr/tesseract/issues) |
-| 💻 **Languages** | C++ 95% · CMake 1% |
+| 🐞 **Open issues + PRs** | [525](https://github.com/tesseract-ocr/tesseract/issues) |
+| 💻 **Languages** | C++ 95% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2014-08-12 |
-| 📦 **Latest release** | [5.5.6](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6) — 2026-12-19 |
+| 📦 **Latest release** | [5.5.7](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.7) — 2027-01-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 55.5 MB |
+| 💾 **Size** | 55.7 MB |
 | 🌐 **Website** | https://tesseract-ocr.github.io/ |
 
 ## 📦 Recent releases
 
+### [5.5.7](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.7)
+<sub>2027-01-01 · today</sub>
+
+> **What's Changed**
+> This release fixes more crashes, memory errors, endless loops and long run times with crafted model files, images or parameter values. They were found by security scans and reported by users as private vulnerability reports. All users should update.
+> The attached installer for Windows (64 bit) is not signed, so Windows may show a SmartScreen warning when it is started.
+> Security fixes (see also the [security advisories](https://github.com/tesseract-ocr/tesseract/security/advisories)):
+> * **Model files.** Many more checks when a `traineddata` file is loaded: the layers of an LSTM network and their sizes, the recoder, the data of the legacy classifier (`inttemp`, shape table, `normproto`, adapted templates), dictionaries, the unicharset and the ambiguities. A model with inconsistent data is rejected with a message instead of causing invalid memory accesses, a crash, an endless loop or the allocation of gigabytes of memory.
+> * **Images.** Several parts of the layout analysis and of the word recognition needed quadratic or worse time for pages with very many blobs or outlines, for example noise, large tables and underlines. They use faster algorithms or limits now. Text lines which would need too much memory in the LSTM network are skipped with a message.
+> …
+
 ### [5.5.6](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6)
-<sub>2026-12-19 · 12d ago</sub>
+<sub>2026-12-19 · 13d ago</sub>
 
 > **What's Changed**
 > This release fixes many crashes, memory errors, endless loops and long run times with crafted images, model files or parameter values. Most of them were found by a security scan and by OSS-Fuzz. All users should update.
@@ -79,31 +90,20 @@
 > * Fix Apple CMAKE_SYSTEM_PROCESSOR not set when crosscompiling by @ppavacic in https://github.com/tesseract-ocr/tesseract/pull/4503
 > …
 
-### [5.5.2](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.2)
-<sub>2025-12-26 · 1y ago</sub>
-
-> **What's Changed**
-> * Simplify code for osdetect by @stweil in https://github.com/tesseract-ocr/tesseract/pull/4436
-> * Fix and improve configuration for cmake builds by @stweil in https://github.com/tesseract-ocr/tesseract/pull/4437
-> * Modernize some for loops and fix some signed/unsigned issues by @stweil in https://github.com/tesseract-ocr/tesseract/pull/4438
-> * Cmake optimization with warp2 by @zdenop in https://github.com/tesseract-ocr/tesseract/pull/4452
-> * Update checkout action by @rettinghaus in https://github.com/tesseract-ocr/tesseract/pull/4461
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [Initialize all members of PdfWord in the PDF renderer (#4872)](https://github.com/tesseract-ocr/tesseract/commit/fa446d53026e8334331d1c5d9af88b85cda36903) | stweil |
-| 2026-12-31 | [Evaluate conditions only once for debug output and assertion](https://github.com/tesseract-ocr/tesseract/commit/60f3289ef16bef40cd9c0804efb47ba93c166683) | stweil |
-| 2026-12-31 | [Use ASSERT_HOST_MSG for messages followed by ASSERT_HOST(false)](https://github.com/tesseract-ocr/tesseract/commit/dcf811ce5a350ededb124a4131bee62efc43b83f) | stweil |
-| 2026-12-31 | [Remove assertion which cannot fail from fixed_pitch_words](https://github.com/tesseract-ocr/tesseract/commit/7c084aeb4a72fd77728920208b9d9a93a2258a91) | stweil |
-| 2026-12-31 | [Don't abort if the old traineddata cannot be loaded](https://github.com/tesseract-ocr/tesseract/commit/2e99c33e6413f13a93cdf71e4c38bbbf33964012) | stweil |
-| 2026-12-31 | [Make ASSERT_HOST_MSG a single statement and use it more](https://github.com/tesseract-ocr/tesseract/commit/e1edc6a854a30c755d6f3ff3edd6e70fb4149936) | stweil |
-| 2026-12-31 | [Create the fonts for debug images only when they are needed](https://github.com/tesseract-ocr/tesseract/commit/0cd9f8158087cb892631d6030c2ba0bb1ef0aa92) | stweil |
-| 2026-12-31 | [Fix output of --version for Leptonica without image libraries](https://github.com/tesseract-ocr/tesseract/commit/2b7133235e6a79051140a58a2e31d1385cdeecae) | stweil |
-| 2026-12-31 | [Don't throw an exception for a missing tessdata directory](https://github.com/tesseract-ocr/tesseract/commit/4113e182bf3d96bc4f7a2adced45073f689280ff) | stweil |
-| 2026-12-31 | [Delete copy operations of classes which own resources (#4854)](https://github.com/tesseract-ocr/tesseract/commit/2abfcad8dbefed1583d8e861830fb8d321c6d208) | stweil |
+| 2027-01-02 | [Skip the ambiguity test if the legacy engine is disabled (#4877)](https://github.com/tesseract-ocr/tesseract/commit/532522251721f5a67995153c36d1f68f045b977d) | stweil |
+| 2027-01-01 | [Create new release 5.5.7](https://github.com/tesseract-ocr/tesseract/commit/6c1a8129e2c60544df5234543cdd7c98836b358c) | stweil |
+| 2027-01-01 | [Give each copy of a ChoiceIterator its own blob choice iterator](https://github.com/tesseract-ocr/tesseract/commit/c80bb9b81b7472a4911c41362f7352270013fa21) | stweil |
+| 2027-01-01 | [classify: check the shapes of a model before their size is used](https://github.com/tesseract-ocr/tesseract/commit/236d4e3680f5f8bc0748ab2fd48b63974a8729a5) | stweil |
+| 2027-01-01 | [classify: reject a prototype with an invalid variance](https://github.com/tesseract-ocr/tesseract/commit/0d14195ee60d6216b6a2e9d1380f75a186725711) | stweil |
+| 2027-01-01 | [Ignore a requested dot product function which the CPU does not support](https://github.com/tesseract-ocr/tesseract/commit/51ae35146e8f19d8b1c91ad6eed96d8b9e5f886b) | stweil |
+| 2027-01-01 | [Find the new blobs for a word with an index of the blobs by position](https://github.com/tesseract-ocr/tesseract/commit/06319e0af0ca01b5300dd09ec92129982e60961c) | stweil |
+| 2027-01-01 | [Find the duplicate outlines of a blob in one pass](https://github.com/tesseract-ocr/tesseract/commit/7fbb9fa399e189b8d1b1318a31d3f370b4326716) | stweil |
+| 2027-01-01 | [lstm: skip a line which needs too much memory for the network](https://github.com/tesseract-ocr/tesseract/commit/787e1515d7357a80754038c11b00c278ce2fd97f) | stweil |
+| 2027-01-01 | [Don't scale a line image to more than 4 * INT16_MAX pixels of width](https://github.com/tesseract-ocr/tesseract/commit/464277bbd619c860035bd3300180f2f77a8c10bf) | stweil |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 

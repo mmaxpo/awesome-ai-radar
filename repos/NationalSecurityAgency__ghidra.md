@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 104.6k |
+| ⭐ **Stars** | 104.7k |
 | 🍴 **Forks** | 12.1k |
 | 🐞 **Open issues + PRs** | [2.3k](https://github.com/NationalSecurityAgency/ghidra/issues) |
 | 💻 **Languages** | Java 87% · C++ 6% · HTML 4% · C 2% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `software-analysis` `disassembler` `reverse-engineering` |
-| 🕒 **Last activity** | 2026-12-31 (yesterday) |
+| 🕒 **Last activity** | 2026-12-31 (2d ago) |
 | 📅 **Created** | 2019-03-01 |
 | 📦 **Latest release** | [Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) — 2026-10-22 |
 | 🌿 **Default branch** | `master` |
@@ -59,7 +59,7 @@
 > * SHA-256: `93a5d11a9ad510622acaaf908c556a7b9b764d338e78a7567f3689bf5081fd54`
 
 ### [Ghidra_12.1.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.1.2_build) — Ghidra 12.1.2
-<sub>2026-06-05 · 6mo ago</sub>
+<sub>2026-06-05 · 7mo ago</sub>
 
 > * [What's New](https://github.com/NationalSecurityAgency/ghidra/blob/Ghidra_12.1.2_build/Ghidra/Configurations/Public_Release/src/global/docs/WhatsNew.md)
 > * [Change History](https://github.com/NationalSecurityAgency/ghidra/blob/Ghidra_12.1.2_build/Ghidra/Configurations/Public_Release/src/global/docs/ChangeHistory.md)

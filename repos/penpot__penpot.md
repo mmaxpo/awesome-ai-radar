@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 64.0k |
+| ⭐ **Stars** | 64.1k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [929](https://github.com/penpot/penpot/issues) |
+| 🐞 **Open issues + PRs** | [935](https://github.com/penpot/penpot/issues) |
 | 💻 **Languages** | Clojure 81% · Rust 5% · TypeScript 5% · JavaScript 4% · SCSS 2% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design` |
@@ -43,14 +43,14 @@
 > - Fix credentials set by someone who never proved the address survive the owner's own registration: the owner's verification mail activates the earlier registrant's profile with the earlier registrant's password or provider identity (https://github.com/penpot/penpot/security/advisories/GHSA-rm42-fgjx-722p) (PR: [#14070](https://github.com/penpot/penpot/pull/14070))
 
 ### [2.20.2](https://github.com/penpot/penpot/releases/tag/2.20.2)
-<sub>2026-12-29 · 3d ago</sub>
+<sub>2026-12-29 · 4d ago</sub>
 
 > **:lock: Security fixes**
 > - Fix SQL injection through map keys in the legacy (v1) .penpot importer gives any user full database access (https://github.com/penpot/penpot/security/advisories/GHSA-hj6w-xhw9-4j85) (PR: [#14067](https://github.com/penpot/penpot/pull/14067))
 > - Fix credentials set by someone who never proved the address survive the owner's own registration: the owner's verification mail activates the earlier registrant's profile with the earlier registrant's password or provider identity (https://github.com/penpot/penpot/security/advisories/GHSA-rm42-fgjx-722p)
 
 ### [2.20.1](https://github.com/penpot/penpot/releases/tag/2.20.1)
-<sub>2026-12-28 · 3d ago</sub>
+<sub>2026-12-28 · 4d ago</sub>
 
 > **:bug: Bugs**
 > - Fix file export failing and storage GC stalling when media references point to storage objects of another bucket [#12272](https://github.com/penpot/penpot/issues/12272) (PR: [#12273](https://github.com/penpot/penpot/pull/12273))
@@ -61,7 +61,7 @@
 > …
 
 ### [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0)
-<sub>2026-12-09 · 22d ago</sub>
+<sub>2026-12-09 · 23d ago</sub>
 
 > **:boom: Breaking changes & Deprecations**
 > **Make the legacy-db file data backend read-only**

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 364.2k |
-| 🍴 **Forks** | 30.8k |
-| 🐞 **Open issues + PRs** | [241](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 365.6k |
+| 🍴 **Forks** | 30.9k |
+| 🐞 **Open issues + PRs** | [234](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 67% · JavaScript 33% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-28 (3d ago) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
@@ -92,6 +92,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [implement: claim a fetched ticket; drop stating its title (#1693)](https://github.com/mattpocock/skills/commit/03e803c058c5ce2c73de44cf0ebadb3945e136a4) | mattpocock |
+| 2027-01-02 | [setup-matt-pocock-skills: Agent skills block as pointers (#1630)](https://github.com/mattpocock/skills/commit/97598d8dfc44360e2d3af93b806c4ea88ed60f93) | mattpocock |
+| 2027-01-02 | [codebase-design: remove design-it-twice (#1692)](https://github.com/mattpocock/skills/commit/31cbe8df0ed5952069e307cc69775f5483538306) | mattpocock |
 | 2026-12-28 | [docs: add internal aihero.dev links to 4 skill docs (round 2) (#1657)](https://github.com/mattpocock/skills/commit/558baad362af1352fb24c7998d758ba15ed8d581) | joelhooks |
 | 2026-12-27 | [implement: call tdd before changing behaviour (#1654)](https://github.com/mattpocock/skills/commit/a4351dd7ce7ab86cc94a183efb05abaccbae2470) | mattpocock |
 | 2026-12-27 | [improve-codebase-architecture: drop Mermaid's loose security level (#…](https://github.com/mattpocock/skills/commit/7abba51febbd2ba636a1b9198192ab673f650af2) | mattpocock |
@@ -99,9 +102,6 @@
 | 2026-12-27 | [grilling: stop after the summary; act only on an explicit request (#1…](https://github.com/mattpocock/skills/commit/368d722bf705427c51418c802a20b1bf33ddb449) | mattpocock |
 | 2026-12-27 | [Out of scope: a step before grilling's first round (#1650)](https://github.com/mattpocock/skills/commit/c00d7366b32ef2322bdf338c32962d7599c189d9) | mattpocock |
 | 2026-12-23 | [docs: add internal aihero.dev links to 6 skill docs (#1643)](https://github.com/mattpocock/skills/commit/688f28b1fffc493a91d0d92f4a41ec1a8a853194) | joelhooks |
-| 2026-12-23 | [domain-modeling: qualify generic nouns (#1642)](https://github.com/mattpocock/skills/commit/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280) | mattpocock |
-| 2026-12-19 | [GitLab template: glab mr note create (#1629)](https://github.com/mattpocock/skills/commit/6634aff3416b6cd9cc6ac825ab68349096ff35eb) | mattpocock |
-| 2026-12-18 | [wizard: re-prompt on an undecodable .env value instead of wiping it (…](https://github.com/mattpocock/skills/commit/349eb107553f051004ac8fb48323ba4e0e804193) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

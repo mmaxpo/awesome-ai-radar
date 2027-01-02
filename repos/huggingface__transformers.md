@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 170.6k |
 | 🍴 **Forks** | 35.7k |
-| 🐞 **Open issues + PRs** | [1.2k](https://github.com/huggingface/transformers/issues) |
+| 🐞 **Open issues + PRs** | [1.3k](https://github.com/huggingface/transformers/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 584.5 MB |
+| 💾 **Size** | 582.8 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — Patch release v5.27.1
-<sub>2026-12-11 · 20d ago</sub>
+<sub>2026-12-11 · 21d ago</sub>
 
 > **Patch release v5.27.1**
 > This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:
@@ -46,7 +46,7 @@
 > - Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10
 
 ### [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — Release v5.27.0
-<sub>2026-12-07 · 24d ago</sub>
+<sub>2026-12-07 · 25d ago</sub>
 
 > **Release v5.27.0**
 > **New Model additions**
@@ -57,7 +57,7 @@
 > …
 
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · 28d ago</sub>
+<sub>2026-12-04 · 29d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -68,7 +68,7 @@
 > …
 
 ### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
-<sub>2026-12-02 · 29d ago</sub>
+<sub>2026-12-02 · 1mo ago</sub>
 
 > **Patch release v5.25.1**
 > A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:

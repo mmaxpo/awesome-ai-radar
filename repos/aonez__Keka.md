@@ -19,8 +19,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.9k |
-| 🍴 **Forks** | 312 |
-| 🐞 **Open issues + PRs** | [277](https://github.com/aonez/Keka/issues) |
+| 🍴 **Forks** | 313 |
+| 🐞 **Open issues + PRs** | [278](https://github.com/aonez/Keka/issues) |
 | 💻 **Languages** | PHP 85% · HTML 12% · Python 2% · Shell 1% |
 | 📜 **License** | — |
 | 🏷 **Topics** | `keka` `archiver` `macos` `osx` `ios` `ipados` `7zip` `compression` `extraction` `rar` `zip` `zstd` |
@@ -78,7 +78,7 @@
 > …
 
 ### [v1.6.4](https://github.com/aonez/Keka/releases/tag/v1.6.4) — Keka v1.6.4
-<sub>2026-05-07 · 7mo ago</sub>
+<sub>2026-05-07 · 8mo ago</sub>
 
 > 👉 Do not miss [Keka for iOS](https://ios.keka.io) 🤩🤩🤩
 > 👉 Follow us on [Mastodon](https://techhub.social/@keka) and [X](https://x.com/kekaosx) to get all the Keka news

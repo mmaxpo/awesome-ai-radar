@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 10.3k |
-| 🍴 **Forks** | 766 |
-| 🐞 **Open issues + PRs** | [32](https://github.com/getopenscreen/openscreen/issues) |
+| ⭐ **Stars** | 10.4k |
+| 🍴 **Forks** | 768 |
+| 🐞 **Open issues + PRs** | [35](https://github.com/getopenscreen/openscreen/issues) |
 | 💻 **Languages** | TypeScript 48% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `electron` `open-source` `screen-capture` `screen-recorder` `cross-platform` `ffmpeg` `product-demo` `rust` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-03-14 |
 | 📦 **Latest release** | [0.0.0-native.3.0.0.rc.20](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.20) — 2027-01-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 347.6 MB |
+| 💾 **Size** | 344.8 MB |
 | 🌐 **Website** | https://getopenscreen.com/ |
 
 ## 📦 Recent releases
 
 ### [0.0.0-native.3.0.0.rc.20](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.20) — OpenScreen 3.0.0-rc.20 (Native V3) _(pre-release)_
-<sub>2027-01-01 · today</sub>
+<sub>2027-01-01 · yesterday</sub>
 
 > **OpenScreen 3.0.0-rc.20 (Native V3 Pre-Release)**
 > Signed & Apple-notarized Native V3 release candidate built from commit `06d7e1ed3276c9b71ce9f90fc2de9460e49604ae` via [release-native.yml run #53052368036](https://github.com/getopenscreen/openscreen/actions/runs/53052368036) (macOS Apple Notary UUIDs: app/zip `5e218242-1bac-423e-8fb8-f4d0df3c5c9e`, DMG `6aca4684-89e8-4d92-9b7a-73f4841d3ef5`; `spctl`: `source=Notarized Developer ID`).
@@ -47,7 +47,7 @@
 > …
 
 ### [0.0.0-native.3.0.0.rc.19](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.19) — OpenScreen 3.0.0-rc.19 (Native V3) _(pre-release)_
-<sub>2026-12-31 · yesterday</sub>
+<sub>2026-12-31 · 2d ago</sub>
 
 > ﻿# OpenScreen 3.0.0-rc.19 (Native V3 Pre-Release)
 > Signed & Apple-notarized Native V3 release candidate built from commit `4c48c5fb4696f495ed744e7043a2f003887b3862` via [release-native.yml run #52879537691](https://github.com/getopenscreen/openscreen/actions/runs/52879537691).
@@ -58,7 +58,7 @@
 > …
 
 ### [0.0.0-native.3.0.0.rc.18](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.18) — OpenScreen 3.0.0-rc.18 (Native V3) _(pre-release)_
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > ﻿# OpenScreen 3.0.0-rc.18 (Native V3 Pre-Release)
 > Signed & Apple-notarized Native V3 release candidate built from commit `1d3835bbf833508965ce50576a5981850ef630a8` via [release-native.yml run #52757499741](https://github.com/getopenscreen/openscreen/actions/runs/52757499741).
@@ -69,7 +69,7 @@
 > …
 
 ### [0.0.0-native.3.0.0.rc.17](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.17) — OpenScreen 3.0.0-rc.17 (Native V3) _(pre-release)_
-<sub>2026-12-30 · 2d ago</sub>
+<sub>2026-12-30 · 3d ago</sub>
 
 > **OpenScreen 3.0.0-rc.17 (Native V3 Pre-Release)**
 > Signed & Apple-notarized Native V3 release candidate built from commit `2e180b45d1c2eccabc16a6a8037ce35da35f8cf4` via [release-native.yml run #52661388347](https://github.com/getopenscreen/openscreen/actions/runs/52661388347).
@@ -80,7 +80,7 @@
 > …
 
 ### [0.0.0-native.3.0.0.rc.16](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.16) — OpenScreen 3.0.0-rc.16 (Native Preview) _(pre-release)_
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **OpenScreen 3.0.0-rc.16 (Native Preview)**
 > Native V3 preview release for **Windows x64**, **macOS Apple Silicon (Developer ID signed & notarized)**, and **Linux x86_64** built from `697cbb203` (`codex/rc3-native-integration`).

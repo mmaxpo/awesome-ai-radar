@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 146.8k |
+| ⭐ **Stars** | 147.0k |
 | 🍴 **Forks** | 21.6k |
-| 🐞 **Open issues + PRs** | [80](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [81](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 5% · Go Template 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.116.2.0](https://github.com/garrytan/gstack/releases/tag/v1.116.2.0) — 2026-12-29 |
+| 📦 **Latest release** | [v1.117.0.0](https://github.com/garrytan/gstack/releases/tag/v1.117.0.0) — 2027-01-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 351.2 MB |
+| 💾 **Size** | 349.7 MB |
 
 ## 📦 Recent releases
 
+### [v1.117.0.0](https://github.com/garrytan/gstack/releases/tag/v1.117.0.0) — gstack v1.117.0.0
+<sub>2027-01-01 · today</sub>
+
+> **gstack 1.117.0.0**
+> To update, type `/gstack-upgrade`.
+> **Did you once choose "Never ask again" about updates?** Then `/gstack-upgrade` says you have the latest version although you don't. Run `~/.claude/skills/gstack/bin/gstack-config set update_check true` first, then type `/gstack-upgrade`. From this version on it works with the reminders off too, so you can switch them off again afterwards. Reported by @alexanderhaire, who also proposed a fix. ([#6038](https://github.com/garrytan/gstack/pull/6038))
+> **`/benchmark --hunt` finds slow code and proves each speedup**
+> Type it in your project. It measures where people really wait, tries a change, and runs the old and the new code in turns. It keeps a change only if both give the same results and the new one is faster. You get a list of what holds up, with the time saved, and each speedup as a patch. Ideas that failed are listed separately. A hunt can end with nothing.
+> `/benchmark` now comes with every install, and updating adds it for you. If you had turned it off, it stays off. In Codex it's `$benchmark --hunt`. ([#6007](https://github.com/garrytan/gstack/pull/6007), [#6009](https://github.com/garrytan/gstack/pull/6009))
+> …
+
 ### [v1.116.2.0](https://github.com/garrytan/gstack/releases/tag/v1.116.2.0) — gstack v1.116.2.0
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **gstack 1.116.2.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.116.1.0](https://github.com/garrytan/gstack/releases/tag/v1.116.1.0) — gstack v1.116.1.0
-<sub>2026-12-28 · 3d ago</sub>
+<sub>2026-12-28 · 4d ago</sub>
 
 > **gstack 1.116.1.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.116.0.0](https://github.com/garrytan/gstack/releases/tag/v1.116.0.0) — gstack v1.116.0.0
-<sub>2026-12-27 · 4d ago</sub>
+<sub>2026-12-27 · 5d ago</sub>
 
 > **gstack 1.116.0.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.115.0.0](https://github.com/garrytan/gstack/releases/tag/v1.115.0.0) — gstack v1.115.0.0
-<sub>2026-12-26 · 6d ago</sub>
+<sub>2026-12-26 · 7d ago</sub>
 
 > **gstack 1.115.0.0**
 > **Includes a security fix. Please update.** Run `/gstack-upgrade`.
@@ -78,31 +89,20 @@
 >   - "Open <address> at desktop and phone width. Fix what looks wrong, and show me before and after screenshots."
 > …
 
-### [v1.114.1.0](https://github.com/garrytan/gstack/releases/tag/v1.114.1.0) — gstack v1.114.1.0
-<sub>2026-12-24 · 8d ago</sub>
-
-> **gstack 1.114.1.0**
-> **Includes a security fix. Please update.** Run `/gstack-upgrade`.
-> **Before you update**
-> - **Windows:** run `./setup` again after updating. The copies gstack makes for Codex and other tools now include the packages their commands need. We tested the install, not a full Claude Code or Codex session. ([#5811](https://github.com/garrytan/gstack/pull/5811))
-> - **Your own gstack install now always wins over a copy kept inside a project.** If your team keeps gstack in a project, versions can now differ between teammates; `/gstack-upgrade` gets everyone on the latest. People without their own install still use the project's copy. ([#5819](https://github.com/garrytan/gstack/pull/5819))
-> - **`browse` opens only browser profiles gstack made on this machine.** If a project already holds another one, gstack renames it, starts a new one and says where the old one is. After moving a project, or if you use `BROWSE_EXTENSIONS_DIR`, this happens once per project; the message says how to get your logins back. ([#5834](https://github.com/garrytan/gstack/pull/5834), [#5841](https://github.com/garrytan/gstack/pull/5841))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [/ios-design-guidelines puts delete buttons where Apple puts them (#6043)](https://github.com/garrytan/gstack/commit/1ec93813b05036cc3e3d9121818985d8acf0cbfd) | garrytan |
-| 2027-01-01 | [Add /ios-design-guidelines: iPhone and iPad screens by Apple's guidel…](https://github.com/garrytan/gstack/commit/463445f9aaa5d4779911790e3e5fbe747966e26b) | garrytan |
-| 2026-12-31 | [/gstack-upgrade finds the newest version after "Never ask again" (#6038)](https://github.com/garrytan/gstack/commit/1be97c98de919650ec97e69bfb7a4e0b6ff06272) | garrytan |
-| 2026-12-31 | [gstack-pregate finds the tests of Python packages under src/ (#6037)](https://github.com/garrytan/gstack/commit/880fe168955d2886d483054d88e29aa28d091dc6) | garrytan |
-| 2026-12-31 | [/office-hours finds what an idea stands or falls on; /spec writes an …](https://github.com/garrytan/gstack/commit/9d992431514cb481dcc87e9b262c752214694cf9) | garrytan |
-| 2026-12-31 | [Record which free tests a pull request needed, without changing what …](https://github.com/garrytan/gstack/commit/31879c795ac5d3252f0735e6600d9124c8e6f3f5) | garrytan |
-| 2026-12-31 | [/plan-design-review gives a real reason for its first question, and t…](https://github.com/garrytan/gstack/commit/b6ebc84ff1f16cb4edeeebedbcc96d2915baf530) | garrytan |
-| 2026-12-30 | [/plan-ceo-review and /autoplan: a harm they find has to leave the pla…](https://github.com/garrytan/gstack/commit/1a7fd64352b70bafc6d294116ea3af7378e3a34f) | garrytan |
-| 2026-12-30 | [The test check finds Minitest tests, and Xcode archives stay searchab…](https://github.com/garrytan/gstack/commit/63a5acfd39b77327eb29a43a392be78b6c000758) | garrytan |
-| 2026-12-30 | [browse text <selector> reads that element or fails, never the whole p…](https://github.com/garrytan/gstack/commit/14bb0b37c72e5fb258135c45b713493a237a8436) | garrytan |
+| 2027-01-02 | [land: merge a green pull request that GitHub calls blocked for one si…](https://github.com/garrytan/gstack/commit/5d1e2db3dfc1554f79d3f9cf008fe186f7a43d2c) | garrytan |
+| 2027-01-02 | [Land a green pull request right away, and name new slow test files (#…](https://github.com/garrytan/gstack/commit/10e0eb67bd2abe3f2172b49f31dc4c3308717be4) | garrytan |
+| 2027-01-02 | [/ci-audit can tell you whether a CI change made things faster (#6041)](https://github.com/garrytan/gstack/commit/18918a6fbe4054f53871cb3e53629744885ad4a0) | garrytan |
+| 2027-01-02 | [/autoplan: a serious point the plan keeps needs your own pick (#6073)](https://github.com/garrytan/gstack/commit/0762a2ed674597f4899e559a3d42367762e95d8a) | garrytan |
+| 2027-01-02 | [Say who reads last in /review without Codex, and that it finds less (…](https://github.com/garrytan/gstack/commit/14d48552b8962b9d8281d9c83514d410921a58ba) | garrytan |
+| 2027-01-02 | [The check before a command answers faster (#6062)](https://github.com/garrytan/gstack/commit/30a996887c82b0224e7620a9d7feb83de82c47df) | garrytan |
+| 2027-01-02 | [Check in the release gate that /review repairs bugs and /plan-ceo-rev…](https://github.com/garrytan/gstack/commit/ee697b77cdda7be0054d8839e7d18a4ca5f03023) | garrytan |
+| 2027-01-02 | [Get the test machines of a pull request ready sooner (#6069)](https://github.com/garrytan/gstack/commit/0b0aa9349b1012783655528e396f14cfbfb3b8a5) | garrytan |
+| 2027-01-02 | [/captain names the command for a backlog in full (#6067)](https://github.com/garrytan/gstack/commit/bfd2eef36021dc0c7f393fe773ef6e163ead16f9) | garrytan |
+| 2027-01-02 | [/review starts two readers, and four only for large changes (#6068)](https://github.com/garrytan/gstack/commit/df311310e3a89bd6d3ad888235a77de231b3e2d0) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

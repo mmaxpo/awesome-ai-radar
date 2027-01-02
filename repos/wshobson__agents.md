@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 44.3k |
+| ⭐ **Stars** | 44.4k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [24](https://github.com/wshobson/agents/issues) |
+| 🐞 **Open issues + PRs** | [25](https://github.com/wshobson/agents/issues) |
 | 💻 **Languages** | Python 87% · Shell 7% · C# 2% · JavaScript 2% · Cedar 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `agentic-ai` `ai-agents` `cursor` `multi-agent` `opencode` `claude-code` `antigravity` `claude` `claude-skills` `subagents` `codex` `claude-code-plugin` `github-copilot` `coding-agents` `ai-tools` `claude-code-skills` `code-review` `codex-skills` `developer-tools` |
-| 🕒 **Last activity** | 2026-12-28 (4d ago) |
+| 🕒 **Last activity** | 2026-12-28 (5d ago) |
 | 📅 **Created** | 2025-07-24 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

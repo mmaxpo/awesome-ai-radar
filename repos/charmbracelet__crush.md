@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 29.9k |
 | 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [557](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [558](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v1.2.1](https://github.com/charmbracelet/crush/releases/tag/v1.2.1) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 54.0 MB |
+| 💾 **Size** | 54.1 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2027-01-01 · today</sub>
+<sub>2027-01-02 · today</sub>
 
 > ---
 > <details>
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.2.1](https://github.com/charmbracelet/crush/releases/tag/v1.2.1)
-<sub>2026-12-24 · 7d ago</sub>
+<sub>2026-12-24 · 8d ago</sub>
 
 > **Holiday Bonus**
 > Right after the last release, @cdancy piped up [and said](https://github.com/charmbracelet/crush/pull/4670) the world needs his Cyberpunk theme for Christmas. So, here it is.
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0)
-<sub>2026-12-17 · 14d ago</sub>
+<sub>2026-12-17 · 15d ago</sub>
 
 > **Secret redaction, images, and more**
 > This release redacts secrets from the model model, adds image support in chat, and adds a cute little attachment viewer for text and image. Let's go!
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-<sub>2026-12-10 · 21d ago</sub>
+<sub>2026-12-10 · 22d ago</sub>
 
 > [Crush](https://github.com/charmbracelet/crush), is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. In runs in a TUI by default but is very powerful headless.
 > For more on Crush see, the [README](https://github.com/charmbracelet/crush), or read on for the v1.0.0 release notes.
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [docs: update license year to 2027](https://github.com/charmbracelet/crush/commit/985623f5b1000197cbfa7aa25aa2cc9fb92d3f53) | andrinoff |
+| 2027-01-02 | [fix(ui): keep questions and terminals with the session that asked (#5…](https://github.com/charmbracelet/crush/commit/fae1a69582051fce506ff2f1a50530bffaa575ec) | taciturnaxolotl |
+| 2027-01-01 | [chore(legal): @metraflaxtech-png has signed the CLA](https://github.com/charmbracelet/crush/commit/0d54aacf4ffa21151540ce7fdd78b9a8e0d2c686) | charmcli |
 | 2027-01-01 | [test(ui): stop recovering from nil pointers in fake workspaces (#5008)](https://github.com/charmbracelet/crush/commit/7a9360a1fa2f97482c221c8bc194081b91b9d29d) | taciturnaxolotl |
 | 2027-01-01 | [test(acp): wait for the call before its command ends (#5010)](https://github.com/charmbracelet/crush/commit/73118b14e787f3badf43bbbf9270bda3977d604c) | taciturnaxolotl |
 | 2027-01-01 | [docs(config): explain backslashes in crush.json values (#5007)](https://github.com/charmbracelet/crush/commit/0ae262a0f35f7876d3c2c10043d3e820b41f87d5) | taciturnaxolotl |
@@ -101,9 +104,6 @@
 | 2027-01-01 | [fix(agent): fire Interrupt hook on shutdown when a run is still busy …](https://github.com/charmbracelet/crush/commit/57ba676e9729924d4ee2000787512c6f93632abb) | DesolateYH |
 | 2027-01-01 | [fix(agent): bill subagent cost lost when Crush is killed mid-run (#4981)](https://github.com/charmbracelet/crush/commit/186f373d579b9cf5154b5f704f9ffa02be3ec983) | four1er |
 | 2027-01-01 | [fix(edit): keep nested indentation in new_string on whitespace-normal…](https://github.com/charmbracelet/crush/commit/c5f61829c6a8342a27e95bb95962fb8448482def) | ducnt3 |
-| 2027-01-01 | [feat(ui): allow new sessions while the agent is busy (#3783)](https://github.com/charmbracelet/crush/commit/54f02d0f591a81dd56cf059a2da1a830ba158460) | Cubixmeister |
-| 2027-01-01 | [fix(agent): replace images in compaction for text-only models (#5004)](https://github.com/charmbracelet/crush/commit/34b45382a7134e271699262a91cd6c055ff11c23) | taciturnaxolotl |
-| 2027-01-01 | [fix(agent): avoid sending empty tool results (#4783)](https://github.com/charmbracelet/crush/commit/d28dda77c5b6a46b82f995ac73eff0f5d645ce79) | four1er |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

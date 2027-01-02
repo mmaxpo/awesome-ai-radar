@@ -22,21 +22,65 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [9](https://github.com/pypa/pipenv/issues) |
+| 🐞 **Open issues + PRs** | [7](https://github.com/pypa/pipenv/issues) |
 | 💻 **Languages** | Python 85% · HTML 15% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2017-01-20 |
-| 📦 **Latest release** | [v2027.0.3](https://github.com/pypa/pipenv/releases/tag/v2027.0.3) — 2027-01-01 |
+| 📦 **Latest release** | [v2027.0.7](https://github.com/pypa/pipenv/releases/tag/v2027.0.7) — 2027-01-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 241.8 MB |
+| 💾 **Size** | 241.7 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
-### [v2027.0.3](https://github.com/pypa/pipenv/releases/tag/v2027.0.3) — Release v2027.0.3
+### [v2027.0.7](https://github.com/pypa/pipenv/releases/tag/v2027.0.7) — Release v2027.0.7
+<sub>2027-01-02 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Bug Fixes**
+> - Restore `pyproject.toml` to its original state after a failed upgrade
+> - Check `pyproject.toml` edits immediately before replacing the file to avoid partial writes
+> - Edit the correct named group when using `--categories` in `pyproject.toml` projects
+> - Resolve `--categories dev` correctly for `pyproject.toml` projects
+> …
+
+### [v2027.0.6](https://github.com/pypa/pipenv/releases/tag/v2027.0.6) — Release v2027.0.6
 <sub>2027-01-01 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **What's New**
+> **Bug Fixes**
+> - **Script migration**: Callable scripts are now correctly preserved when migrating existing projects.
+> - **Project scaffolding**: New projects are scaffolded in the current directory instead of the parent project directory.
+> - **Extras resolution**: All transitive extras are now retained when generating pure-Python lock files, preventing extras from being silently dropped.
+> …
+
+### [v2027.0.5](https://github.com/pypa/pipenv/releases/tag/v2027.0.5) — Release v2027.0.5
+<sub>2027-01-01 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Bug Fixes**
+> - Fixed an error that now properly fails when a path or URL dependency entry names a different package than expected.
+> - Fixed the changelog publication step to only run after a successful PyPI upload.
+> **Documentation**
+> - Updated the start pages for `pyproject.toml`-based projects.
+> …
+
+### [v2027.0.4](https://github.com/pypa/pipenv/releases/tag/v2027.0.4) — Release v2027.0.4
+<sub>2027-01-01 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Bug Fixes**
+> **Local & File Paths**
+> - Preserve `#` characters and percent-encoded sequences in local paths
+> - Preserve percent escapes in explicit file URLs
+> **Git / VCS**
+> …
+
+### [v2027.0.3](https://github.com/pypa/pipenv/releases/tag/v2027.0.3) — Release v2027.0.3
+<sub>2027-01-01 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Bug Fixes**
@@ -44,64 +88,20 @@
 > ---
 > 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2027.0.2...v2027.0.3
 
-### [v2027.0.2](https://github.com/pypa/pipenv/releases/tag/v2027.0.2) — Release v2027.0.2
-<sub>2027-01-01 · today</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Bug Fixes**
-> - Fixed lock file writes to correctly follow symlinks instead of replacing them.
-> - Fixed staged lock files from conflicting with their backups when they resolve to the same destination.
-> - Restored the `Pipfile` to its original state when `pipenv install -r` fails partway through.
-> - Fixed digest verification to check `sha384` and `sha512` hashes in archive URLs, in addition to `sha256`.
-> …
-
-### [v2027.0.1](https://github.com/pypa/pipenv/releases/tag/v2027.0.1) — Release v2027.0.1
-<sub>2027-01-01 · today</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Bug Fixes**
-> - Fixed `pipenv check` to accept Python version specifiers ending in `"+"`.
-> - Fixed `pipenv check` to read the required Python version from `pyproject.toml`.
-> - Fixed VCS URL handling to preserve `/@` in repository paths.
-> - Fixed VCS URL parsing to read the git ref from the URL path rather than the query string.
-> …
-
-### [v2027.0.0](https://github.com/pypa/pipenv/releases/tag/v2027.0.0) — Release v2027.0.0
-<sub>2026-12-31 · today</sub>
-
-> **🤖 AI-Generated Changelog**
-> **What's New**
-> **New Commands & Features**
-> - **`pipenv new`** – Scaffold a new project from authoring templates (library with setuptools/hatchling, or application).
-> - **`pipenv version`** – Manage the project version from the command line.
-> - **`pipenv init --package`** – Initialise a project with a named package.
-> …
-
-### [v2026.20.3](https://github.com/pypa/pipenv/releases/tag/v2026.20.3) — Release v2026.20.3
-<sub>2026-12-30 · 2d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Bug Fixes**
-> - Fixed handling of archive order and exact names for sdist hard links; hard links without a corresponding file member are now rejected.
-> - Fixed importing of named editable VCS requirements.
-> - Fixed writing of dotted package keys (e.g. `package.extras`) as a single inline table in the Pipfile.
-> ---
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [Merge pull request #7239 from GivenFLY/fix/pyproject-install-index](https://github.com/pypa/pipenv/commit/fd610bd5424ad37e6b985209a11bee59dbec0481) | matteius |
-| 2027-01-01 | [fix: let --index switch back to the default index](https://github.com/pypa/pipenv/commit/ce7b2ef9345f43fa34f29b9e7f4a0c86e7daea3c) | GivenFLY |
-| 2027-01-01 | [fix: refuse --index for optional dependencies in upgrade](https://github.com/pypa/pipenv/commit/6aa23d9976ad14d24a4f19260db87479030ff669) | GivenFLY |
-| 2027-01-01 | [Merge pull request #7240 from GivenFLY/fix/extras-lock-markers](https://github.com/pypa/pipenv/commit/cec8330d8ea290c911a2a5c4ba6900ea3645a703) | matteius |
-| 2027-01-01 | [fix: find the markers of a candidate without a name](https://github.com/pypa/pipenv/commit/287606c2601cf4b3bc1444057be17d6104798c0e) | GivenFLY |
-| 2027-01-01 | [fix: lock one marker for a package and its extras](https://github.com/pypa/pipenv/commit/adf2d1fac68586ec119bec2493b3b740ba33e26d) | GivenFLY |
-| 2027-01-01 | [fix: keep --index when installing into pyproject.toml](https://github.com/pypa/pipenv/commit/1e719fe887307f261197e8e35bf7029572e46b42) | GivenFLY |
-| 2027-01-01 | [Release v2027.0.3](https://github.com/pypa/pipenv/commit/7347be32abf1cd873af4d85ee821f899861534e6) | matteius |
-| 2027-01-01 | [Bumped version to 2027.0.3.](https://github.com/pypa/pipenv/commit/40e0dfa67f4ffe4b4c1953cb9296b2f96a5c9597) | matteius |
-| 2027-01-01 | [fix: keep bare directory dependencies local during lock and sync](https://github.com/pypa/pipenv/commit/7659e0d82769217c1fb4980a49b75368655bca01) | matteius |
+| 2027-01-02 | [Release v2027.0.7](https://github.com/pypa/pipenv/commit/da2b3665bf0807a509c199964d25a9f09bda70b2) | matteius |
+| 2027-01-02 | [Bumped version to 2027.0.7.](https://github.com/pypa/pipenv/commit/7c6f6821dd81c5c3ea1c76ad1c54ab4b725aaa20) | matteius |
+| 2027-01-02 | [Merge pull request #7269 from GGGODLIN/fix/restore-pyproject-after-fa…](https://github.com/pypa/pipenv/commit/d3f8d051a1332ff507a5b00401130c29285fb3b9) | matteius |
+| 2027-01-02 | [Merge pull request #7266 from baimocn/fix/bom-pypirc-netrc](https://github.com/pypa/pipenv/commit/aaba7122ea89968114a1e5445e0bf6604f714c85) | matteius |
+| 2027-01-02 | [test: isolate resolver BOM lookup from local netrc files](https://github.com/pypa/pipenv/commit/24d94ad7be67d472f5ed5a3238253cf3d1c36933) | matteius |
+| 2027-01-02 | [fix: check pyproject edits immediately before replacement](https://github.com/pypa/pipenv/commit/732c6366fb8ed7d96f81fe884e30d4752ddc0061) | matteius |
+| 2027-01-02 | [fix: refuse a .pypirc with a BOM and read such a netrc in the resolver](https://github.com/pypa/pipenv/commit/1fc11d3d0623d31e3996437618d9fd96e88518ff) | matteius |
+| 2027-01-02 | [Merge pull request #7265 from CR4ZYJZ/fix/windows-manifest-path](https://github.com/pypa/pipenv/commit/5ce8094c80a845daf4c4b89bbee98b418c756e78) | matteius |
+| 2027-01-02 | [fix: protect long Windows paths when clearing the cache](https://github.com/pypa/pipenv/commit/bb557109be2236ea6280eddf37bc2d5c4c5b8e63) | matteius |
+| 2027-01-02 | [Merge pull request #7270 from pypa/fix/upgrade-branch-limit](https://github.com/pypa/pipenv/commit/91f56bc2e5a33db76cfbd5531931c25b1d910301) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

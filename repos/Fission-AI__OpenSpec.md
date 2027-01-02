@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 78.2k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [283](https://github.com/Fission-AI/OpenSpec/issues) |
+| 🐞 **Open issues + PRs** | [277](https://github.com/Fission-AI/OpenSpec/issues) |
 | 💻 **Languages** | TypeScript 98% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `spec` `ai` `context-engineering` `engineering` `planning` `prd` `sdlc` `spec-driven-development` `specification` `sdd` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2025-08-05 |
 | 📦 **Latest release** | [v2.5.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.5.0) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 14.9 MB |
+| 💾 **Size** | 15.0 MB |
 | 🌐 **Website** | https://openspec.dev/ |
 
 ## 📦 Recent releases
 
 ### [v2.5.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.5.0)
-<sub>2026-12-29 · 3d ago</sub>
+<sub>2026-12-29 · 4d ago</sub>
 
 > **Minor Changes**
 > - [#2485](https://github.com/Fission-AI/OpenSpec/pull/2485) [`33d82e1`](https://github.com/Fission-AI/OpenSpec/commit/33d82e12f837486784a3168aa9e0f70d2d205fd5) Thanks [@ChrisPaliqaw](https://github.com/ChrisPaliqaw)! - `openspec instructions apply --json` now names the files that hold a change's tasks, in a new `trackingFiles` field. The Apply skill ticks each task in its task file, and the Verify skill reads the tasks there and takes the counts from `progress`.
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.4.2](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.2)
-<sub>2026-12-21 · 10d ago</sub>
+<sub>2026-12-21 · 11d ago</sub>
 
 > **Patch Changes**
 > - [#2454](https://github.com/Fission-AI/OpenSpec/pull/2454) [`328b4e8`](https://github.com/Fission-AI/OpenSpec/commit/328b4e85e589e988889e50b5f796b5a7359eec56) Thanks [@ChrisPaliqaw](https://github.com/ChrisPaliqaw)! - The Explore skill is less than half its previous length: about 1,400 words instead of 3,300. Most of the advice on how to think, the example dialogues and the repeated guardrails are gone.
@@ -55,7 +55,7 @@
 >   Run `openspec update` after upgrading to refresh your installed skills.
 
 ### [v2.4.1](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.1) — v2.4.1 - Safer skill updates
-<sub>2026-12-12 · 19d ago</sub>
+<sub>2026-12-12 · 20d ago</sub>
 
 > **What's New in v2.4.1**
 > OpenSpec protects your edits to global skills and remembers when your team wants to keep skills in the repo.
@@ -66,7 +66,7 @@
 > …
 
 ### [v2.4.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.0) — v2.4.0 - Presets, dedicated store checkouts
-<sub>2026-12-11 · 20d ago</sub>
+<sub>2026-12-11 · 21d ago</sub>
 
 > **What's New in v2.4.0**
 > OpenSpec now lets you share one setup across many projects with presets, and lets parallel agent sessions each work in their own store checkout.
@@ -77,7 +77,7 @@
 > …
 
 ### [v2.3.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.3.0) — v2.3.0 - Lifecycle Actions
-<sub>2026-12-02 · 29d ago</sub>
+<sub>2026-12-02 · 1mo ago</sub>
 
 > **What's New in v2.3.0**
 > OpenSpec now supports lifecycle actions, letting you extend your agent's workflow with reusable actions at specific checkpoints.
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [fix(validate): fail a change whose .openspec.yaml can't be parsed (#2…](https://github.com/Fission-AI/OpenSpec/commit/b2285c82de615127b0047c4d0d01252a8cc7a0f6) | ChrisPaliqaw |
+| 2027-01-02 | [feat(archive): add --allow-incomplete-tasks and stop --yes from bypas…](https://github.com/Fission-AI/OpenSpec/commit/1f4dd533194d9ca2aa549c2829cae87abf388612) | ChrisPaliqaw |
+| 2027-01-02 | [docs(community): add OpenSpec Explorer project (#2524)](https://github.com/Fission-AI/OpenSpec/commit/68bbb8401eb0bc617ebe947f58b79ade2bd1c660) | ChrisPaliqaw |
+| 2027-01-02 | [docs(community): add fix-bug project (#2523)](https://github.com/Fission-AI/OpenSpec/commit/009910f598b3925f3d9f0671fd352463b6d0c6cd) | ChrisPaliqaw |
+| 2027-01-02 | [docs(community): add converging-review (#2520)](https://github.com/Fission-AI/OpenSpec/commit/47dd7e900e91d4c33fabb62c9eb4314f07ffdfc7) | ChrisPaliqaw |
+| 2027-01-02 | [fix(sync): ask before overwriting a contradicting requirement (#2518)](https://github.com/Fission-AI/OpenSpec/commit/e54bab981d85984886d3b3b71bfb99d03bf9a301) | ChrisPaliqaw |
 | 2026-12-31 | [docs(community): add Six Pillars project (#2445) (#2450)](https://github.com/Fission-AI/OpenSpec/commit/44db134422e9a8e730e00a5c789a6b7d23a57027) | ChrisPaliqaw |
 | 2026-12-29 | [Version Packages (#2476)](https://github.com/Fission-AI/OpenSpec/commit/7c853de78c51fc31a2728296f38eae754b9798d5) | openspec-release-bot[bot] |
 | 2026-12-29 | [docs(openspec): archive shorten-remaining-skills at five skills (#2512)](https://github.com/Fission-AI/OpenSpec/commit/59501036257ba732b3e1da7cc93431f65c1fc644) | ChrisPaliqaw |
 | 2026-12-29 | [chore(deps): bump the production-dependencies group across 1 director…](https://github.com/Fission-AI/OpenSpec/commit/30c587b50fee5061e68adfa6c9c6251edeac1c7a) | dependabot[bot] |
-| 2026-12-29 | [feat(bulk-archive): shorten the Bulk archive skill (#2511)](https://github.com/Fission-AI/OpenSpec/commit/a408ed5485437c7eaa07e98679c0c6a7f4e12f99) | ChrisPaliqaw |
-| 2026-12-28 | [docs(openspec): propose separating --yes from the archive incomplete-…](https://github.com/Fission-AI/OpenSpec/commit/8f82cc9865bfb58460d0b7f3b541748528e4c000) | ChrisPaliqaw |
-| 2026-12-28 | [test(presets): check the code and fix when config.yaml changes (#2508)](https://github.com/Fission-AI/OpenSpec/commit/b640ae3d793230b7d741095bb03c24898ffca724) | ChrisPaliqaw |
-| 2026-12-28 | [feat(verify): shorten the Verify skill (#2506)](https://github.com/Fission-AI/OpenSpec/commit/304d005d68563cf024f029aa65efb3d788fa3a10) | ChrisPaliqaw |
-| 2026-12-28 | [fix(presets): stop on hidden presets, config races and broken symlink…](https://github.com/Fission-AI/OpenSpec/commit/c8eaba22a83a0b510b8eac5b167f1922901b07f7) | ChrisPaliqaw |
-| 2026-12-28 | [feat(archive): shorten the Archive skill (#2504)](https://github.com/Fission-AI/OpenSpec/commit/4457532ffdace564e1ce3aeddf622c8da58daeac) | ChrisPaliqaw |
 
 [See all commits ↗](https://github.com/Fission-AI/OpenSpec/commits)
 

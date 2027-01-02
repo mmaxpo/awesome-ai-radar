@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.8k |
+| ⭐ **Stars** | 124.9k |
 | 🍴 **Forks** | 11.1k |
-| 🐞 **Open issues + PRs** | [252](https://github.com/thedotmack/claude-mem/issues) |
+| 🐞 **Open issues + PRs** | [335](https://github.com/thedotmack/claude-mem/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 29% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2025-08-31 |
 | 📦 **Latest release** | [v18.4.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.4.0) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1589.3 MB |
+| 💾 **Size** | 1601.9 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
 ### [v18.4.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.4.0)
-<sub>2026-12-31 · yesterday</sub>
+<sub>2026-12-31 · 2d ago</sub>
 
 > **Access requests in a group chat reach the right agent**
 > - **Someone asks for access in a chat you observe, and the agent of the person they asked hears about it.** "Can you share the repo with Jordan?" goes through TeamBrain with who asked, for whom, for what and in which chat. The rest of the chat isn't sent. (#8589)
@@ -47,7 +47,7 @@
 > …
 
 ### [v18.3.1](https://github.com/thedotmack/claude-mem/releases/tag/v18.3.1)
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > **More installs finish**
 > - **Where GitHub can't be reached, the install now finishes.** Claude-Mem needs Bun, and Bun came only from GitHub's download servers, which often don't answer in China. When that download never arrives, the installer gets the same build from Bun's own npm package, through the npm registry you already use, and checks it before opening it. A download that is stuck gives way after 30 seconds. (#8584)
@@ -55,7 +55,7 @@
 > - While GitHub can't be reached, code search stays off, and the installer tells you how to add it later with `npx claude-mem repair`.
 
 ### [v18.3.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.3.0)
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > **Connect Claude-Mem to another app without leaving the chat**
 > - **One line draws the connect card inside a chat.** Paste it into any chat that can draw a widget: `<script src="https://unpkg.com/claude-mem/connect.js"></script>`. Pick your app and press one button.
@@ -66,7 +66,7 @@
 > …
 
 ### [v18.2.0](https://github.com/thedotmack/claude-mem/releases/tag/v18.2.0)
-<sub>2026-12-30 · 2d ago</sub>
+<sub>2026-12-30 · 3d ago</sub>
 
 > **More Macs finish updating**
 > - **Updates carry on when Claude Code refreshes another plugin.** Until now, a refresh in the middle of an update made Claude-Mem stop and stay on the old version.
@@ -77,7 +77,7 @@
 > …
 
 ### [v18.1.2](https://github.com/thedotmack/claude-mem/releases/tag/v18.1.2)
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **Live capture keeps working with a large history**
 > 18.1.1 kept the worker answering, but with a very large history it was still busy counting past turns long after your first session ended, and most new activity in that time was not saved.
@@ -91,6 +91,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [fix(setup): Wave 1 installer recovery, back-button unlock, account-li…](https://github.com/thedotmack/claude-mem/commit/e5e81e356bc9fba99fa844c8318ecba01bd3e79e) | ajsai47 |
+| 2027-01-01 | [feat(antigravity): add subagent lineage, noise filtering, pre-spool r…](https://github.com/thedotmack/claude-mem/commit/b8e96800877cf30a3b0ed00c0f4edd6edd4d383c) | ajsai47 |
 | 2027-01-01 | [fix(session-store): normalize legacy epoch seconds on orphaned sessio…](https://github.com/thedotmack/claude-mem/commit/790093ff8449a213253d6579cb4063cf0d5ddfbf) | shuhuNB515 |
 | 2027-01-01 | [fix(project-name): decode spaces and accents in Azure DevOps remotes …](https://github.com/thedotmack/claude-mem/commit/e7d611964d4b75a96d1e9e9722c2dbeca2612638) | Kavin-bm |
 | 2027-01-01 | [fix(antigravity): prevent stale tool results and cross-tab error leak…](https://github.com/thedotmack/claude-mem/commit/42ec75c9962c45f0e915e4c0982c696cab505b6f) | jayshen2 |
@@ -99,8 +101,6 @@
 | 2027-01-01 | [fix(wire): scrub the keys of dozens more services (#8802)](https://github.com/thedotmack/claude-mem/commit/b2ff6bacf4c3dfb51ea72574fff67b87b13a2842) | Umais-Adeed |
 | 2027-01-01 | [fix(wire): scrub a private key that was cut before its END line (#8801)](https://github.com/thedotmack/claude-mem/commit/6c87b17bc6c91f246230b155801d64fdd62e118b) | Umais-Adeed |
 | 2027-01-01 | [fix(observer): see gh writes with -R, a joined -X, uploads and workfl…](https://github.com/thedotmack/claude-mem/commit/437650cecf1f024d4a4e820d40f0440c180550cd) | Umais-Adeed |
-| 2027-01-01 | [fix(observer): see kubectl, helm, terraform and docker-compose writes…](https://github.com/thedotmack/claude-mem/commit/7327a7c7ad9d83e009b51d01fa89991e2f61a1b5) | Umais-Adeed |
-| 2027-01-01 | [fix(observer): see curl writes whose options are joined (#8798)](https://github.com/thedotmack/claude-mem/commit/06df45122a47c78c86cf0a7bcb824d11a4ce0b29) | Umais-Adeed |
 
 [See all commits ↗](https://github.com/thedotmack/claude-mem/commits)
 

@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 55.6k |
-| 🍴 **Forks** | 25.1k |
+| 🍴 **Forks** | 25.0k |
 | 🐞 **Open issues + PRs** | [1.0k](https://github.com/FlowiseAI/Flowise/issues) |
 | 💻 **Languages** | TypeScript 62% · JavaScript 27% · HTML 6% · Handlebars 5% |
 | 📜 **License** | Other |

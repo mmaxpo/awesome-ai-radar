@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 67.2k |
+| ⭐ **Stars** | 67.3k |
 | 🍴 **Forks** | 3.5k |
-| 🐞 **Open issues + PRs** | [127](https://github.com/upstash/context7/issues) |
+| 🐞 **Open issues + PRs** | [133](https://github.com/upstash/context7/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `mcp` `mcp-server` `vibe-coding` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-01 (yesterday) |
 | 📅 **Created** | 2025-03-26 |
 | 📦 **Latest release** | [mcpb-v4.9.22](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.22) — 2026-12-31 |
 | 🌿 **Default branch** | `master` |
@@ -36,31 +36,31 @@
 ## 📦 Recent releases
 
 ### [mcpb-v4.9.22](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.22) — context7.mcpb 4.9.22
-<sub>2026-12-31 · yesterday</sub>
+<sub>2026-12-31 · 2d ago</sub>
 
 > MCP Bundle for [@upstash/context7-mcp@4.9.22](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.22)
 
 ### [@upstash/context7-sdk@0.7.2](https://github.com/upstash/context7/releases/tag/%40upstash/context7-sdk%400.7.2)
-<sub>2026-12-31 · yesterday</sub>
+<sub>2026-12-31 · 2d ago</sub>
 
 > **Patch Changes**
 > - 98a38b7: Library search results show each title and description on one line, also when the text contains line breaks.
 
 ### [@upstash/context7-pi@0.2.1](https://github.com/upstash/context7/releases/tag/%40upstash/context7-pi%400.2.1)
-<sub>2026-12-31 · yesterday</sub>
+<sub>2026-12-31 · 2d ago</sub>
 
 > **Patch Changes**
 > - 98a38b7: Library search results show each title and description on one line, also when the text contains line breaks.
 
 ### [@upstash/context7-mcp@4.9.22](https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.22)
-<sub>2026-12-31 · yesterday</sub>
+<sub>2026-12-31 · 2d ago</sub>
 
 > **Patch Changes**
 > - 69838ce: grep-code sends several paths as paths, so the answer names each path that is not in the repository.
 > - 32d8b25: The default server instructions ask agents to call Context7 when they are not sure of a detail or a version is named, instead of before all library code. The instructions and tool descriptions also say that Context7 covers apps, servers, developer tools and small projects.
 
 ### [ctx7@0.13.10](https://github.com/upstash/context7/releases/tag/ctx7%400.13.10)
-<sub>2026-12-31 · yesterday</sub>
+<sub>2026-12-31 · 2d ago</sub>
 
 > **Patch Changes**
 > - 65ac339: `ctx7 setup --project` and `ctx7 remove --project` now resolve the target of a symbolic link the way the system does when they check that a path stays inside the project.

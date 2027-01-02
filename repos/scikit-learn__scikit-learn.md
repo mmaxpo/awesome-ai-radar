@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 92% · Cython 6% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 184.7 MB |
+| 💾 **Size** | 184.5 MB |
 | 🌐 **Website** | https://scikit-learn.org |
 
 ## 📦 Recent releases
 
 ### [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — Scikit-learn 1.10.0
-<sub>2026-12-10 · 22d ago</sub>
+<sub>2026-12-10 · 23d ago</sub>
 
 > We're happy to announce the 1.10.0 release.
 > You can read the release highlights under https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_10_0.html and the long version of the change log under https://scikit-learn.org/stable/whats_new/v1.10.html
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [FIX support `np.str_` keys in `safe_indexing` (#35894)](https://github.com/scikit-learn/scikit-learn/commit/76b1df39352a650940f9e784fff3f1e9af030525) | Charlie-XIAO |
+| 2027-01-01 | [DOC Correctly expose AutoRequestMixin (#35695)](https://github.com/scikit-learn/scikit-learn/commit/e0e4aeea410a9fa26d66b3701cb82a6dfdc45892) | StefanieSenger |
 | 2026-12-31 | [TST fix all warnings in tests of `sklearn.decomposition` (#35791)](https://github.com/scikit-learn/scikit-learn/commit/344c53725ef4d2fe1b58431a0f2ace52895fa1fe) | lorentzenchr |
 | 2026-12-31 | [ENH stop coordinate descent at periodic gap checks (#35799)](https://github.com/scikit-learn/scikit-learn/commit/19ff926374d1c6616749c8af51052e39157ac448) | lorentzenchr |
 | 2026-12-30 | [TST fix all warnings in tests of sklearn.ensemble (#35779)](https://github.com/scikit-learn/scikit-learn/commit/0d48a8b4613a6e2f2230e0cdd6e0fb8d6e7fbe7f) | lorentzenchr |
@@ -102,8 +104,6 @@
 | 2026-12-30 | [FIX Support float32 X with weighted quantile knots in SplineTransform…](https://github.com/scikit-learn/scikit-learn/commit/3d49a205afe9642d32ba271014378522a8c09694) | cakedev0 |
 | 2026-12-29 | [FIX Check the shape of `coef_`, the Gram matrix and `Xy` in coordinat…](https://github.com/scikit-learn/scikit-learn/commit/5339bb0965fddbb2d876ac25fd2688ac923c0417) | adrinjalali |
 | 2026-12-29 | [TST Fixes and improvements to str vs int common classification metric…](https://github.com/scikit-learn/scikit-learn/commit/97ac2013624427fc78f2e67aaf1e2641ec7a273b) | lucyleeow |
-| 2026-12-29 | [FEA: `DecisionTreeRegressor`: add pinball loss support / quantile reg…](https://github.com/scikit-learn/scikit-learn/commit/663cf5f5592f0b22c5d54ae31bcb64a85baeaff6) | cakedev0 |
-| 2026-12-29 | [DOC improve User Guide on Linear Models - Logistic Regression (#35803)](https://github.com/scikit-learn/scikit-learn/commit/6afecfc86c8d920887dc6a26f8a3bbb043d7393b) | lorentzenchr |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

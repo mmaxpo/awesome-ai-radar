@@ -22,49 +22,48 @@
 |---|---|
 | ⭐ **Stars** | 7.9k |
 | 🍴 **Forks** | 758 |
-| 🐞 **Open issues + PRs** | [231](https://github.com/BuilderIO/agent-native/issues) |
+| 🐞 **Open issues + PRs** | [234](https://github.com/BuilderIO/agent-native/issues) |
 | 💻 **Languages** | TypeScript 88% · MDX 9% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `react` `agent-native` `typescript` `agent-framework` `agentic-ai` `ai-agents` `framework` `generative-ui` `mcp` `open-source` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-03-12 |
-| 📦 **Latest release** | [@agent-native/agentkit@0.249.1](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/agentkit%400.249.1) — 2026-12-31 |
+| 📦 **Latest release** | [@agent-native/design-system-react@0.249.2](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/design-system-react%400.249.2) — 2027-01-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1625.0 MB |
+| 💾 **Size** | 1631.0 MB |
 | 🌐 **Website** | https://www.agent-native.com |
 
 ## 📦 Recent releases
 
-### [@agent-native/agentkit@0.249.1](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/agentkit%400.249.1)
-<sub>2026-12-31 · today</sub>
+### [@agent-native/design-system-react@0.249.2](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/design-system-react%400.249.2)
+<sub>2027-01-01 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
 
-### [@agent-native/core-corpus@0.249.1](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/core-corpus%400.249.1)
-<sub>2026-12-31 · today</sub>
+### [@agent-native/mod@0.2.12](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/mod%400.2.12)
+<sub>2027-01-01 · today</sub>
+
+> **Patch Changes**
+> - 494d504: Add Foyer for T3 Code, with a customizable home screen, a canvas for agent threads and live file activity. Install Foyer Fleet or Live Activity separately to keep the standard home screen.
+> - Release all public npm packages with a patch version bump.
+> - b351bfb: Update the bundled PhotoCraft Turbo mod to speed up transforms, filters, brush strokes, compositing and exports. Keep the previous patch available for upgrades and removal.
+> - c9e3714: Update the bundled PhotoCraft Turbo listing to cover layered PSD import, compositing, PNG export and bicubic resizing.
+
+### [@agent-native/core-corpus@0.249.2](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/core-corpus%400.249.2)
+<sub>2027-01-01 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
 
-### [@agent-native/dispatch@0.43.34](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/dispatch%400.43.34)
-<sub>2026-12-31 · today</sub>
-
-> **Patch Changes**
-> - Release all public npm packages with a patch version bump.
-> - Updated dependencies
->   - @agent-native/agentkit@0.249.1
->   - @agent-native/design-system@0.249.1
->   - @agent-native/toolkit@0.249.1
-
-### [@agent-native/design-system-react@0.249.1](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/design-system-react%400.249.1)
-<sub>2026-12-31 · today</sub>
+### [@agent-native/creative-context@0.8.111](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/creative-context%400.8.111)
+<sub>2027-01-01 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
 
-### [@agent-native/otel@0.1.77](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/otel%400.1.77)
-<sub>2026-12-31 · today</sub>
+### [@agent-native/otel@0.1.78](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/otel%400.1.78)
+<sub>2027-01-01 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
@@ -73,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [Add Foyer, Fleet and Live Activity mods for T3 Code (#13068)](https://github.com/BuilderIO/agent-native/commit/494d504dfff96f1900ca925b0e96135e097d4edf) | steve8708 |
-| 2027-01-01 | [Say the Calendar review's hosted app showed Google events, two-way sy…](https://github.com/BuilderIO/agent-native/commit/32e46206de1bdf5cc41369af4966a491a2cd41d6) | steve8708 |
-| 2027-01-01 | [Report the audio check beside its grades and drop the dictation note …](https://github.com/BuilderIO/agent-native/commit/bc409645f9928d2f4e5ee1264b21169fa2f27fde) | steve8708 |
-| 2027-01-01 | [Replace the retiming notes with each speed test's actual limit (#13065)](https://github.com/BuilderIO/agent-native/commit/69f471db57fa62b11c5bc164277b30455f432242) | steve8708 |
-| 2027-01-01 | [Slides: suppress minified Vector visitor-ID fetch errors (#13064)](https://github.com/BuilderIO/agent-native/commit/808cb6a18516487bf6cebd93dd53ba3f8e58030e) | builder-factory |
-| 2027-01-01 | [docs: show PhotoCraft's web edition times beside the Compositor test,…](https://github.com/BuilderIO/agent-native/commit/3bc7a582a9c584124f355b27f78c21e75bd2ed24) | steve8708 |
-| 2027-01-01 | [docs: add the Compositor and PhotoCraft desktop speed tests (#13061)](https://github.com/BuilderIO/agent-native/commit/15c0ca2b81ce5bdf003319462fdf82bdbc00b76b) | steve8708 |
-| 2027-01-01 | [docs: publish the one-Mac retiming of the four RAW photo editors (#13…](https://github.com/BuilderIO/agent-native/commit/a1ed850a255eb8ace1572dcfc9a0eedabc38844f) | steve8708 |
-| 2027-01-01 | [ci: fix closed PR preview sweep and Beta E2E auth-origin checks (#13059)](https://github.com/BuilderIO/agent-native/commit/f310fcc34786ab3bc953507e31e36ffe5fbaa9d4) | rjcortese |
-| 2027-01-01 | [Content: return typed hosted harness denial errors (#13057)](https://github.com/BuilderIO/agent-native/commit/2757a49b70d26ead5ac7728bfb1273eec1c3b5fb) | builder-factory |
+| 2027-01-02 | [Keep Store dialogs usable in short in-app browsers (#13107)](https://github.com/BuilderIO/agent-native/commit/1193ce11c3f877fc2b7479c23678d6391c90ef1a) | steve8708 |
+| 2027-01-01 | [docs: keep one color per app across each speed comparison (#13104)](https://github.com/BuilderIO/agent-native/commit/df0380701d9ab553cb51bd084ad498bd596bdd9e) | steve8708 |
+| 2027-01-01 | [docs: give PhotoCraft and Compositor different bar colors in the spee…](https://github.com/BuilderIO/agent-native/commit/6ad60ce90730a2fb3610e2c6b6db889bea68dc3f) | steve8708 |
+| 2027-01-01 | [Use one scale for all four Rust and Blood resize times (#13102)](https://github.com/BuilderIO/agent-native/commit/a3e4ce458b85630f0fbbd79f3a1c5ff261e0ed24) | steve8708 |
+| 2027-01-01 | [docs: lead the RAW photo guide with the Photos app (#13101)](https://github.com/BuilderIO/agent-native/commit/21cd5a8349865171359564c7c26d23cfdcad4deb) | steve8708 |
+| 2027-01-01 | [Let search engines index translated Store app pages (#13100)](https://github.com/BuilderIO/agent-native/commit/af04f2c49069b6b8bb76a82731b1a6596d9be23e) | steve8708 |
+| 2027-01-01 | [docs: reader-first quality pass on 18 store guides, articles and use …](https://github.com/BuilderIO/agent-native/commit/5fe937b6a44188d1a0d94673064671324703a9fc) | steve8708 |
+| 2027-01-01 | [Group the how-to guides by job and answer the reader's next question …](https://github.com/BuilderIO/agent-native/commit/39bb4e3cfa9db558a6cbec298f8052f1d2b1d0b4) | steve8708 |
+| 2027-01-01 | [Explain file grades in plain words, answer Mac PDF questions first an…](https://github.com/BuilderIO/agent-native/commit/635d1d34e082070ce42470ecaa532a2d6d029c6a) | steve8708 |
+| 2027-01-01 | [docs: clarify what survives media exports and which edition to use (#…](https://github.com/BuilderIO/agent-native/commit/8679778427e3f9a812957d2abf44ea9b55cff07f) | steve8708 |
 
 [See all commits ↗](https://github.com/BuilderIO/agent-native/commits)
 

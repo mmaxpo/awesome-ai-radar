@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.8k |
-| 🍴 **Forks** | 326 |
-| 🐞 **Open issues + PRs** | [45](https://github.com/yctimlin/mcp_excalidraw/issues) |
+| 🍴 **Forks** | 327 |
+| 🐞 **Open issues + PRs** | [43](https://github.com/yctimlin/mcp_excalidraw/issues) |
 | 💻 **Languages** | TypeScript 68% · JavaScript 31% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-31 (yesterday) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2025-03-16 |
 | 📦 **Latest release** | [v2.2.1](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.2.1) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.2.1](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.2.1) — v2.2.1 — More Reliable Arrows, Labels & Canvas Editing
-<sub>2026-12-31 · yesterday</sub>
+<sub>2026-12-31 · 2d ago</sub>
 
 > - **Edit imported diagrams.** Rename a shape or change a connector label and the next export includes the new text. Multiline labels resize around their centers. Moving a shape brings its bound text and arrows along. ([#169](https://github.com/yctimlin/mcp_excalidraw/pull/169), thanks @ruixingshi)
 > - **Keep arrows on course.** Bound arrows retain intermediate waypoints. Elbow arrows keep their right angles when you move or resize a connected shape. ([#153](https://github.com/yctimlin/mcp_excalidraw/pull/153), thanks @ldele, and [#172](https://github.com/yctimlin/mcp_excalidraw/pull/172))
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.1.2](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.1.2)
-<sub>2026-10-04 · 2mo ago</sub>
+<sub>2026-10-04 · 3mo ago</sub>
 
 > **Fixes**
 > - **Snapshot restore and import are atomic:** a rejected restore or replace-import no longer wipes the canvas. Native frames now restore, import, export and can be created through the CLI and MCP. (#101, thanks @sanjayy0612; #120)
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.1.1](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.1.1)
-<sub>2026-10-04 · 2mo ago</sub>
+<sub>2026-10-04 · 3mo ago</sub>
 
 > **Fixes**
 > - **Exports always load:** valid order keys, so saved scenes with more than about 45 labelled shapes no longer fail with `invalid order key`. Free text exports left/top aligned, like the canvas. (#115, thanks @fernandovmacedo)
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [fix: hide the PNG worker's console window on Windows (#174)](https://github.com/yctimlin/mcp_excalidraw/commit/842877e2e4a549bdd76305c8287d8c827e683fd0) | msetsma |
+| 2027-01-02 | [fix: refuse a stale tab's sync so it cannot wipe newer canvas changes…](https://github.com/yctimlin/mcp_excalidraw/commit/04a45164022215b73c2a09a5e8cfbf1da1ba702b) | codewarnab |
 | 2026-12-31 | [chore: release 2.2.1 (#173)](https://github.com/yctimlin/mcp_excalidraw/commit/20f49571865503500ab2be8ae55f69f6ba8db02e) | yctimlin |
 | 2026-12-31 | [fix: keep elbow arrows orthogonal when bound shapes move or resize (#…](https://github.com/yctimlin/mcp_excalidraw/commit/70c0a221308e37fddd237f1e073c91311585977b) | yctimlin |
 | 2026-12-31 | [Fix stale labels and arrow endpoints after editing an imported scene …](https://github.com/yctimlin/mcp_excalidraw/commit/ed0abbc68966eb165c8a287875aae67045a0a425) | ruixingshi |
@@ -102,8 +104,6 @@
 | 2026-12-28 | [fix: reclaim a stale canvas lock that names the server's own PID (#162)](https://github.com/yctimlin/mcp_excalidraw/commit/4b1e8a340dbcdf2e2ff8948b306e60db6bdd3831) | RamiNoodle733 |
 | 2026-12-23 | [Compact canvas toolbar with SVG icons and keyboard shortcuts (#156)](https://github.com/yctimlin/mcp_excalidraw/commit/891b02d3425c4bda09b70dcc1232da5eb06b5180) | codewarnab |
 | 2026-12-23 | [fix: cap Obsidian lz-string decompression at 10 MiB (#159)](https://github.com/yctimlin/mcp_excalidraw/commit/bc1c656fe777afc0cdea770c069f2d20f6c67e9b) | adembilge |
-| 2026-11-28 | [fix: keep waypoints on bound arrows (#153)](https://github.com/yctimlin/mcp_excalidraw/commit/4104b33b0c8b97d7a30fafa88b378fe47616969b) | ldele |
-| 2026-11-10 | [chore: release 2.2.0 (#151)](https://github.com/yctimlin/mcp_excalidraw/commit/81720ac819d2325177cd6137c6ad41d52d0f5374) | yctimlin |
 
 [See all commits ↗](https://github.com/yctimlin/mcp_excalidraw/commits)
 

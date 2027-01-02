@@ -26,17 +26,17 @@
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 16% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2014-02-06 |
 | 📦 **Latest release** | [v3.5.0](https://github.com/dmlc/xgboost/releases/tag/v3.5.0) — 2026-12-21 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 38.8 MB |
+| 💾 **Size** | 38.9 MB |
 | 🌐 **Website** | https://xgboost.readthedocs.io/ |
 
 ## 📦 Recent releases
 
 ### [v3.5.0](https://github.com/dmlc/xgboost/releases/tag/v3.5.0) — Release 3.5.0 stable
-<sub>2026-12-21 · 11d ago</sub>
+<sub>2026-12-21 · 12d ago</sub>
 
 > **Release notes**
 > https://xgboost.readthedocs.io/en/latest/changes/v3.5.0.html
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [[CI] Ensure that xgb-ci.gpu is using EC2 worker's local Docker cache …](https://github.com/dmlc/xgboost/commit/02733efdbc0d09600af332dcbeeb801783796086) | chyunsu3 |
+| 2027-01-02 | [Fix mypy errors (#13083)](https://github.com/dmlc/xgboost/commit/e07836120cf41091be670576e5ca3ff4a90471fe) | chyunsu3 |
+| 2027-01-02 | [[CI] Restore the baked GPU image archive before RunsOn jobs](https://github.com/dmlc/xgboost/commit/a889ae30a385b6df75c69b5f731ba353547c7dcb) | chyunsu3 |
+| 2027-01-02 | [[cat] Don't apply `missing` to the categorical columns of a dataframe…](https://github.com/dmlc/xgboost/commit/b8850c4e25c52cb932ceb3eb53768f9d71cf976e) | xinxuxin |
+| 2027-01-02 | [[python] Convert NumPy scalars in list and tuple parameters (#12951)](https://github.com/dmlc/xgboost/commit/2059145677636525ad9bc95571067c4186a44a64) | mekala27-45 |
+| 2027-01-01 | [[R] Fix CRAN UBSAN checks. (#13020)](https://github.com/dmlc/xgboost/commit/ff58dbab955a4f45baf6c811e910c6dde0adc9d5) | trivialfis |
 | 2026-12-31 | [[R] force .Call() calls to use symbols (not names) (#13059)](https://github.com/dmlc/xgboost/commit/ed28b96be95bf072391dfb6baa40c24928d9736f) | jameslamb |
 | 2026-12-28 | [Preserve full-width array addresses in the C API demos on Win64 (#13045)](https://github.com/dmlc/xgboost/commit/ecb1891b321e26f9db2c9f50144bbda7d76fa24b) | 1akashkalita |
 | 2026-12-27 | [[python] Run every callback when one of them stops the training (#13042)](https://github.com/dmlc/xgboost/commit/50a104ab96d2e88eece16dbe1fa0687c04ccdf6e) | hassaanch23 |
 | 2026-12-23 | [Basic support for ppc64le. (#13019)](https://github.com/dmlc/xgboost/commit/e691f346ecb9f94b60c79525dc9a5b6ded269e1c) | trivialfis |
-| 2026-12-23 | [[R] Fix flaky model compatibility check. (#13012)](https://github.com/dmlc/xgboost/commit/c5592ddfd75581e4215fca27df23dd9a52b2d428) | trivialfis |
-| 2026-12-22 | [Suppress warnings from sphinx-llm. (#12992)](https://github.com/dmlc/xgboost/commit/f8af6f745a7a18201aaf0f93c03ca7cb72f4a7a5) | trivialfis |
-| 2026-12-22 | [Cleanup stats. (#13004)](https://github.com/dmlc/xgboost/commit/7b151b52ba9429e66d43a96ad6a9c40c39ed1ed2) | trivialfis |
-| 2026-12-22 | [Bump vmactions/freebsd-vm (#13016)](https://github.com/dmlc/xgboost/commit/995b519665fda8960875ba382fe8e8454dad3fc8) | dependabot[bot] |
-| 2026-12-21 | [[sycl] Register squared error and squared log objective kernels throu…](https://github.com/dmlc/xgboost/commit/59566b5ddd6ebd4c2b9433e957fc9bf5c545a673) | avolkov-intel |
-| 2026-12-21 | [Bump 3.6.0 dev. (#13011)](https://github.com/dmlc/xgboost/commit/4534bc779b091558ff8119a1ace6faf04566b9fd) | trivialfis |
 
 [See all commits ↗](https://github.com/dmlc/xgboost/commits)
 

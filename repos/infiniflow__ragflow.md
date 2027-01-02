@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 97.5k |
+| ⭐ **Stars** | 97.6k |
 | 🍴 **Forks** | 12.0k |
-| 🐞 **Open issues + PRs** | [685](https://github.com/infiniflow/ragflow/issues) |
+| 🐞 **Open issues + PRs** | [714](https://github.com/infiniflow/ragflow/issues) |
 | 💻 **Languages** | Go 72% · TypeScript 23% · C++ 2% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 217.5 MB |
+| 💾 **Size** | 217.4 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -41,7 +41,7 @@
 > Release nightly created from 665a2f20c93d236b875df0ccf9f5102f536be30d at 2027-01-01 13:11:48+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · 25d ago</sub>
+<sub>2026-12-07 · 26d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -88,6 +88,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [feat(context): add read-only Context API and MCP projection for knowl…](https://github.com/infiniflow/ragflow/commit/e16e0b6f7a40dbe8fb59a5fe0f2792964037a441) | yingfeng |
 | 2027-01-01 | [fix(deepdoc) remove unused debug printout (#24686)](https://github.com/infiniflow/ragflow/commit/665a2f20c93d236b875df0ccf9f5102f536be30d) | JinHai-CN |
 | 2027-01-01 | [fix(deepdoc) sync from EE (#24679)](https://github.com/infiniflow/ragflow/commit/755e64b16d10599ec56565c2780450ea245c69e5) | JinHai-CN |
 | 2027-01-01 | [fix(deepdoc) sync from EE (#24676)](https://github.com/infiniflow/ragflow/commit/cca3edfd1362fc411f8e563755f627ffd8dda56c) | JinHai-CN |
@@ -97,7 +98,6 @@
 | 2026-12-31 | [fix(ingestion): keep a late worker from settling a re-parsed task (#2…](https://github.com/infiniflow/ragflow/commit/37b236e21f7cd331ddfbfc8c69f7e52b1c50ec2d) | Junead04 |
 | 2026-12-31 | [feat: add Guts Verse as a model provider (#24437)](https://github.com/infiniflow/ragflow/commit/6faf387cd72e877c9105c14a71bfca335787a155) | bynguts |
 | 2026-12-31 | [feat: add Lebrel as a model provider (#24259)](https://github.com/infiniflow/ragflow/commit/df2fdb7b64b19992e3ad5a396d13983aa5d08533) | olivervr3 |
-| 2026-12-31 | [chore(deps): bump ws from 8.23.1 to 8.23.4 in /internal/channels/what…](https://github.com/infiniflow/ragflow/commit/d8a33069c8102ae4b33b2cbd22583982279fdd42) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

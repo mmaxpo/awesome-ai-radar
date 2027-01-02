@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 586 |
+| ⭐ **Stars** | 587 |
 | 🍴 **Forks** | 37 |
 | 🐞 **Open issues + PRs** | [363](https://github.com/cables-gl/cables/issues) |
 | 💻 **Languages** | JavaScript 90% · GLSL 9% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-31 (yesterday) |
+| 🕒 **Last activity** | 2026-12-31 (2d ago) |
 | 📅 **Created** | 2015-06-05 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `develop` |

@@ -22,82 +22,75 @@
 |---|---|
 | ⭐ **Stars** | 13.9k |
 | 🍴 **Forks** | 1.5k |
-| 🐞 **Open issues + PRs** | [50](https://github.com/assistant-ui/assistant-ui/issues) |
+| 🐞 **Open issues + PRs** | [54](https://github.com/assistant-ui/assistant-ui/issues) |
 | 💻 **Languages** | TypeScript 85% · MDX 10% · JavaScript 3% · Python 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `conversational-ai` `radix-ui` `shadcn` `ui-components` `copilot` `chatbot` `vercel-ai-sdk` `ai-chatbot` `react-chatbot` `base-ui` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2023-11-22 |
-| 📦 **Latest release** | [@assistant-ui/trajectory@0.1.7](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/trajectory%400.1.7) — 2026-12-30 |
+| 📦 **Latest release** | [@assistant-ui/trajectory@0.2.5](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/trajectory%400.2.5) — 2027-01-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 295.2 MB |
+| 💾 **Size** | 295.3 MB |
 | 🌐 **Website** | https://www.assistant-ui.com |
 
 ## 📦 Recent releases
 
-### [@assistant-ui/trajectory@0.1.7](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/trajectory%400.1.7)
-<sub>2026-12-30 · 2d ago</sub>
+### [@assistant-ui/trajectory@0.2.5](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/trajectory%400.2.5)
+<sub>2027-01-02 · today</sub>
 
 > **Patch Changes**
-> - [#12037](https://github.com/assistant-ui/assistant-ui/pull/12037) [`994c5ad`](https://github.com/assistant-ui/assistant-ui/commit/994c5ad768b4f163dd318b829402c29ec90b3cd0) - feat(trajectory): what another Codex agent wrote to this one is a message of its own, from that agent, in readMessages and in a converted document ([@Yonom](https://github.com/Yonom))
-> - [#12026](https://github.com/assistant-ui/assistant-ui/pull/12026) [`1e694b0`](https://github.com/assistant-ui/assistant-ui/commit/1e694b0e5c03ba8067e6708e24263f9808cf5cad) - fix: a command's deep indentation, its wrapped rows and its guides stay inside a narrow row, so its text shows on a phone ([@Yonom](https://github.com/Yonom))
-> - [#12025](https://github.com/assistant-ui/assistant-ui/pull/12025) [`8373374`](https://github.com/assistant-ui/assistant-ui/commit/8373374e266516a435cab0eb7aafade649df236c) - feat(trajectory): readOutput gives the whole output of a call that a message has only the start of, and a page of readMessages that ends at a message has the result that stands in one line with a person's words under it ([@Yonom](https://github.com/Yonom))
-> - [#12031](https://github.com/assistant-ui/assistant-ui/pull/12031) [`72e671b`](https://github.com/assistant-ui/assistant-ui/commit/72e671b49ede669dff14f7fb767747f3e77c36f4) - feat(trajectory): readOutput takes `saved` and gives the whole of an output that Claude Code keeps in a file of its own; such a file is always one of the session's own tool-results folder ([@Yonom](https://github.com/Yonom))
-> - [#12036](https://github.com/assistant-ui/assistant-ui/pull/12036) [`155fcba`](https://github.com/assistant-ui/assistant-ui/commit/155fcba67e3f3898ccdb22c61f7e24ae7bd6c8c0) - feat(trajectory): codexStart finds where a Codex sub-agent's own lines begin, and logFormats.codex takes it as `start`, so the copy of the parent's history is no longer shown as the sub-agent's conversation ([@Yonom](https://github.com/Yonom))
+> - [#12147](https://github.com/assistant-ui/assistant-ui/pull/12147) [`ba24d69`](https://github.com/assistant-ui/assistant-ui/commit/ba24d69886e75d5dc0305849c2f02a2a040408ae) - A web address in a transcript that ends in a bracket of its own, as in `https://example.com/x[a]`, keeps it in its link. ([@Yonom](https://github.com/Yonom))
+> - [#12145](https://github.com/assistant-ui/assistant-ui/pull/12145) [`c5b0a29`](https://github.com/assistant-ui/assistant-ui/commit/c5b0a29322d345dd884437d27b962cc9e299eda8) - A web address in a transcript ends before the closing quote or bracket around it, also where a Chinese, Japanese or Korean word follows without a space. `TREE_VERSION` is now 11, so a cache of converted steps converts them again once. ([@Yonom](https://github.com/Yonom))
+> - [#12146](https://github.com/assistant-ui/assistant-ui/pull/12146) [`0a6b46a`](https://github.com/assistant-ui/assistant-ui/commit/0a6b46a1641e0794c3a85c61b32a52323e14428f) - Screen readers say which calls in a transcript failed and which commands are done; until now only their color said it. ([@Yonom](https://github.com/Yonom))
 
-### [@assistant-ui/trajectory@0.1.6](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/trajectory%400.1.6)
-<sub>2026-12-29 · 2d ago</sub>
+### [@assistant-ui/trajectory@0.2.4](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/trajectory%400.2.4)
+<sub>2027-01-02 · today</sub>
 
 > **Patch Changes**
-> - [#12011](https://github.com/assistant-ui/assistant-ui/pull/12011) [`3a6b70f`](https://github.com/assistant-ui/assistant-ui/commit/3a6b70faf0eb52a140904885eb1b097ffe5e1329) - feat(trajectory): the events harness-launcher gives Codex are messages of their own, signed words the person's; what Codex tells only the model is left out of readMessages ([@Yonom](https://github.com/Yonom))
-> - [#12020](https://github.com/assistant-ui/assistant-ui/pull/12020) [`302f220`](https://github.com/assistant-ui/assistant-ui/commit/302f220042930c65c91bb82e0fe26705e8540886) - feat: follow the answer Codex is writing from its app-server notifications ([@Yonom](https://github.com/Yonom))
-> - [#12010](https://github.com/assistant-ui/assistant-ui/pull/12010) [`6c33a49`](https://github.com/assistant-ui/assistant-ui/commit/6c33a4917333b76e2d984ebd25cec45e17c6ded3) - feat: `TrajectoryMessages` and `TrajectoryMessage` draw single messages in a page's own list ([@Yonom](https://github.com/Yonom))
-> - [#12022](https://github.com/assistant-ui/assistant-ui/pull/12022) [`80d07eb`](https://github.com/assistant-ui/assistant-ui/commit/80d07eb0f577380a99a845e9dc0f2de42490e6fd) - fix: a call without a command or children opens, a command that outgrew its statements stays drawn, and a subagent launched in the background says "in the background" (`taskState`'s new `background`) until a notification says how it ended; a command drawn as written lists what each recorded command printed; a subagent's call shows its notification's usage, and a notification that can't be drawn no longer breaks its call's message; text that wasn't read as Markdown keeps its spaces in `<safe-hast>` itself, a copy leaves out the marks that set text's direction, and a cut part, error or summary says its size beside itself ([@Yonom](https://github.com/Yonom))
-> - [#12017](https://github.com/assistant-ui/assistant-ui/pull/12017) [`340ce4a`](https://github.com/assistant-ui/assistant-ui/commit/340ce4aede2af45edf469ba4f2c23f81602149db) - feat: `TrajectoryMessages` ties a subagent's call to the notifications in later messages ([@Yonom](https://github.com/Yonom))
+> - [#12143](https://github.com/assistant-ui/assistant-ui/pull/12143) [`11ffeca`](https://github.com/assistant-ui/assistant-ui/commit/11ffeca0484a9319913fb900363f4ed5c978f0bf) - A command Claude Code left running in the background shows how it ended: done, failed with its exit code, or killed. Until the log says so it reads "in the background" instead of done. ([@PohTeyToe](https://github.com/PohTeyToe))
+> - [#12137](https://github.com/assistant-ui/assistant-ui/pull/12137) [`49c482d`](https://github.com/assistant-ui/assistant-ui/commit/49c482d9ead3c13c2064ca0e99ff7ec16f4fb0fa) - Code in messages and call details reads left to right on right-to-left pages, so its punctuation stays in place. ([@PohTeyToe](https://github.com/PohTeyToe))
+> - [#12139](https://github.com/assistant-ui/assistant-ui/pull/12139) [`dadb9ac`](https://github.com/assistant-ui/assistant-ui/commit/dadb9ac52836e58678b10e04b189c7231b07d04f) - A Codex turn that ended in an error reads as failed, with the error Codex recorded, instead of as completed or interrupted. ([@PohTeyToe](https://github.com/PohTeyToe))
+> - [#12140](https://github.com/assistant-ui/assistant-ui/pull/12140) [`e0df291`](https://github.com/assistant-ui/assistant-ui/commit/e0df291cf40db7cb542c9304f1bdd677e74a4b59) - A folded thought or message shows its first lines again once the keyboard has moved past the links and code inside it. ([@PohTeyToe](https://github.com/PohTeyToe))
+> - [#12141](https://github.com/assistant-ui/assistant-ui/pull/12141) [`77b7c26`](https://github.com/assistant-ui/assistant-ui/commit/77b7c2645a5e68d085b99d4a66f4e47af99f8223) - Code on a static page made with `toHast` reads left to right on right-to-left pages, as it does in the transcript. ([@PohTeyToe](https://github.com/PohTeyToe))
 > …
 
-### [cmdfold@0.2.4](https://github.com/assistant-ui/assistant-ui/releases/tag/cmdfold%400.2.4)
-<sub>2026-12-29 · 2d ago</sub>
+### [@assistant-ui/x-buildutils@0.0.38](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/x-buildutils%400.0.38)
+<sub>2027-01-02 · today</sub>
 
 > **Patch Changes**
-> - [#12006](https://github.com/assistant-ui/assistant-ui/pull/12006) [`59d119e`](https://github.com/assistant-ui/assistant-ui/commit/59d119e3186e9052d718a58e24e5d2084c3ba8bd) - fix(cmdfold): fold long lines of semicolons, deep groups and deep substitutions without stalling or overflowing the stack ([@Yonom](https://github.com/Yonom))
+> - [#11947](https://github.com/assistant-ui/assistant-ui/pull/11947) [`fa1f78a`](https://github.com/assistant-ui/assistant-ui/commit/fa1f78ac4c5deb61f25fdb0d007d7477040be50b) - chore: update dependencies ([@Yonom](https://github.com/Yonom))
 
-### [@assistant-ui/vue@0.0.10](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/vue%400.0.10)
-<sub>2026-12-29 · 2d ago</sub>
+### [@assistant-ui/trajectory@0.2.3](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/trajectory%400.2.3)
+<sub>2027-01-02 · today</sub>
 
 > **Patch Changes**
-> - [#11909](https://github.com/assistant-ui/assistant-ui/pull/11909) [`fd89b2a`](https://github.com/assistant-ui/assistant-ui/commit/fd89b2a44c0bb2633600332b758f8582576bafb3) - fix: preserve indentation in default text renderers with `white-space: pre-wrap` ([@nawazish2](https://github.com/nawazish2))
-> - [#11974](https://github.com/assistant-ui/assistant-ui/pull/11974) [`e7785e9`](https://github.com/assistant-ui/assistant-ui/commit/e7785e91e8ed2ded12a23e02969deb3d630c63d4) - fix: let the composer textarea follow the direction of the message by default ([@okisdev](https://github.com/okisdev))
-> - Updated dependencies [[`639dbfa`](https://github.com/assistant-ui/assistant-ui/commit/639dbfa2c205cae8f54193c6e3fd9e55b27a9544), [`88497f2`](https://github.com/assistant-ui/assistant-ui/commit/88497f238909bde97880181c69bced723498d0f4), [`8f47a2e`](https://github.com/assistant-ui/assistant-ui/commit/8f47a2e6c6bfcbda31b56d4d42864ff47be9a664), [`704dc0a`](https://github.com/assistant-ui/assistant-ui/commit/704dc0a7c85c9b373f5f49605e639a5f3d0cc584), [`70cf765`](https://github.com/assistant-ui/assistant-ui/commit/70cf7655e22dc9c4ac96a091a058c1cb02cf93ad), [`1a44e89`](https://github.com/assistant-ui/assistant-ui/commit/1a44e898326d48946d91d1ff5058a39f8807a5dd), [`5d0236c`](https://github.com/assistant-ui/assistant-ui/commit/5d0236ca038dd8c39627402c454fa4840fd52f81), [`528af0b`](https://github.com/assistant-ui/assistant-ui/commit/528af0bb1165269c7347b1b7dd37ebbf9be5d882), [`8660590`](https://github.com/assistant-ui/assistant-ui/commit/86605908e2cae7e2f6552904b3fe3dc7e4508d91), [`f4f2c97`](https://github.com/assistant-ui/assistant-ui/commit/f4f2c971b9ea5eba4a562c48050b9e23fe20dfbe)]:
->   - @assistant-ui/core@0.3.48
->   - @assistant-ui/tap@0.9.30
+> - [#11947](https://github.com/assistant-ui/assistant-ui/pull/11947) [`fa1f78a`](https://github.com/assistant-ui/assistant-ui/commit/fa1f78ac4c5deb61f25fdb0d007d7477040be50b) - chore: update dependencies ([@Yonom](https://github.com/Yonom))
+> - [#12068](https://github.com/assistant-ui/assistant-ui/pull/12068) [`3d28026`](https://github.com/assistant-ui/assistant-ui/commit/3d28026536b6e6992f8e3e9f54216aa382a337c4) - fix(trajectory): a Codex run's token totals include the answers that called tools ([@PohTeyToe](https://github.com/PohTeyToe))
+> - [#12070](https://github.com/assistant-ui/assistant-ui/pull/12070) [`5a4f00c`](https://github.com/assistant-ui/assistant-ui/commit/5a4f00c4d1f730a9ea6e102688915137e3210987) - Codex runs no longer show an extra `exec` row under a command whose whole result its script printed. ([@PohTeyToe](https://github.com/PohTeyToe))
+> - [#12112](https://github.com/assistant-ui/assistant-ui/pull/12112) [`7f282a3`](https://github.com/assistant-ui/assistant-ui/commit/7f282a32db5c1c3ab0c3ddf79eac6cc3d69818cf) - fix(trajectory): an error in a run's transcript stands out from its notes ([@PohTeyToe](https://github.com/PohTeyToe))
+> - [#12133](https://github.com/assistant-ui/assistant-ui/pull/12133) [`bd59b85`](https://github.com/assistant-ui/assistant-ui/commit/bd59b85eceb461409fe09e87caf2ec84f774d4a6) - fix(trajectory): on narrow screens, a wide table scrolls without squeezing its columns, a path beside a call wraps at its slashes, and thoughts and calls that only read are easier to see where there is no hover ([@Yonom](https://github.com/Yonom))
 > …
 
-### [@assistant-ui/variants@0.0.8](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/variants%400.0.8)
-<sub>2026-12-29 · 2d ago</sub>
+### [setup-agent@0.2.9](https://github.com/assistant-ui/assistant-ui/releases/tag/setup-agent%400.2.9)
+<sub>2027-01-02 · today</sub>
 
 > **Patch Changes**
-> - [#11741](https://github.com/assistant-ui/assistant-ui/pull/11741) [`097a462`](https://github.com/assistant-ui/assistant-ui/commit/097a4626b6fd74545f9eeb6d9e87e24a9441d2db) - keep MDX notes on live variants after links and preserve inline JSX when inserting notes ([@jimmyallinai](https://github.com/jimmyallinai))
-> - [#11720](https://github.com/assistant-ui/assistant-ui/pull/11720) [`33af6a8`](https://github.com/assistant-ui/assistant-ui/commit/33af6a8b459650db18c721b9f2036b8733f9d764) - recognize groups after escaped backticks in MDX and keep notes out of inline code examples. ([@jimmyallinai](https://github.com/jimmyallinai))
-> - [#11722](https://github.com/assistant-ui/assistant-ui/pull/11722) [`750e4ec`](https://github.com/assistant-ui/assistant-ui/commit/750e4eccc0708b3ed9c10c14ad6f799c101db103) - keep MDX notes out of escaped tag and expression examples. ([@jimmyallinai](https://github.com/jimmyallinai))
-> - [#11749](https://github.com/assistant-ui/assistant-ui/pull/11749) [`04b9b16`](https://github.com/assistant-ui/assistant-ui/commit/04b9b16d83c56b94ebd8b2d92f3f838c0a9fbf3a) - keep live MDX groups visible when an import/export block contains tag-like text in a string or comment. ([@jimmyallinai](https://github.com/jimmyallinai))
-> - [#11707](https://github.com/assistant-ui/assistant-ui/pull/11707) [`7706e0c`](https://github.com/assistant-ui/assistant-ui/commit/7706e0c465d6c845ac8bce7935fdddf3c0c7e957) - keep sample tags inside MDX code fences out of variant scans and note edits. ([@jimmyallinai](https://github.com/jimmyallinai))
-> …
+> - [#12066](https://github.com/assistant-ui/assistant-ui/pull/12066) [`d2f94b2`](https://github.com/assistant-ui/assistant-ui/commit/d2f94b2ef388b127309c2eecd31b334722638f62) - fix: refuse `--flag=value` instead of ignoring the value, so `env --file=.env` no longer writes the key to `.env.local` ([@greglum](https://github.com/greglum))
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [chore: update versions (#12048)](https://github.com/assistant-ui/assistant-ui/commit/f410aee1181d0e9a027c6d7d5104f6a309a216f6) | assistant-ui-bot[bot] |
-| 2027-01-01 | [feat(chat-tree): conversations stream as renderable trees (#11491)](https://github.com/assistant-ui/assistant-ui/commit/5b5b1f9ed16aec56c481ca31af4eeccc4098f2dc) | Yonom |
-| 2027-01-01 | [fix(docs): embedded examples follow the docs theme (#12085)](https://github.com/assistant-ui/assistant-ui/commit/87a04fb4d1715725061b8e7bb7133e634e21afaa) | Yonom |
-| 2026-12-31 | [fix(ui): keep long filenames inside attachment tooltips (#11933)](https://github.com/assistant-ui/assistant-ui/commit/0fa7d04d045cb77f9b7dfb79e53a35a4757d7e06) | PohTeyToe |
-| 2026-12-31 | [fix(store): switching conversations during a scroll opens the latest …](https://github.com/assistant-ui/assistant-ui/commit/90f63c332415323821f1a746d1aa46a174158ad6) | PohTeyToe |
-| 2026-12-31 | [fix(generative-ui): omit invalid Slack and empty Teams images (#11981)](https://github.com/assistant-ui/assistant-ui/commit/e8af39c347e5ba8ae0d02e2dc22cebc54af7d2d7) | greglum |
-| 2026-12-31 | [fix(react-langchain): shows provider reasoning (#12028)](https://github.com/assistant-ui/assistant-ui/commit/a70fb9d5436b1fa7b97d874a64595960617404a1) | mahmadmanzoor |
-| 2026-12-31 | [fix(react-a2a): task filters and history limits reach A2A servers (#1…](https://github.com/assistant-ui/assistant-ui/commit/648739621be89cc577829e10b9611122743ae2b6) | kim-fung |
-| 2026-12-31 | [fix(vue): keep the textarea aligned with corrected drafts (#12050)](https://github.com/assistant-ui/assistant-ui/commit/ae1c8b823182bb4dfe7d603bc7cfdd66fb3a32dd) | dante01yoon |
-| 2026-12-31 | [fix(react-ag-ui): send non-http image URLs as url sources (#12061)](https://github.com/assistant-ui/assistant-ui/commit/7a27924db7ed259afdd1980e1de103b4f98aceeb) | greglum |
+| 2027-01-02 | [chore(trajectory): version 0.2.5 (#12148)](https://github.com/assistant-ui/assistant-ui/commit/de004aa4bc792911050db5d74288ffd26a4a64b2) | Yonom |
+| 2027-01-02 | [fix(trajectory): bare URLs keep their paired closing brackets (#12147)](https://github.com/assistant-ui/assistant-ui/commit/ba24d69886e75d5dc0305849c2f02a2a040408ae) | Yonom |
+| 2027-01-02 | [fix(trajectory): bare links exclude surrounding punctuation (#12145)](https://github.com/assistant-ui/assistant-ui/commit/c5b0a29322d345dd884437d27b962cc9e299eda8) | Yonom |
+| 2027-01-02 | [fix(trajectory): failed and done states reach screen readers (#12146)](https://github.com/assistant-ui/assistant-ui/commit/0a6b46a1641e0794c3a85c61b32a52323e14428f) | Yonom |
+| 2027-01-02 | [fix(with-openui): the example installs with npm (#12107)](https://github.com/assistant-ui/assistant-ui/commit/1ca554783fe982468e86d4125ad51d8e2044b870) | Yonom |
+| 2027-01-02 | [feat(assistant-stream): accepts redis 6 alongside v5 (#12106)](https://github.com/assistant-ui/assistant-ui/commit/bc5f73527f825ce9e877f9c4246597108e469ad9) | Yonom |
+| 2027-01-02 | [chore: update versions (#12138)](https://github.com/assistant-ui/assistant-ui/commit/5659b8f65d8764e4630dfe3af520d85c78acf0eb) | assistant-ui-bot[bot] |
+| 2027-01-02 | [fix(trajectory): background commands show their final status (#12143)](https://github.com/assistant-ui/assistant-ui/commit/11ffeca0484a9319913fb900363f4ed5c978f0bf) | PohTeyToe |
+| 2027-01-02 | [fix(trajectory): scrolling tables have screen-reader names (#12142)](https://github.com/assistant-ui/assistant-ui/commit/017b09813be37077e628c933d2171d06738b54f8) | PohTeyToe |
+| 2027-01-02 | [fix(trajectory): folded text resets after focus leaves (#12140)](https://github.com/assistant-ui/assistant-ui/commit/e0df291cf40db7cb542c9304f1bdd677e74a4b59) | PohTeyToe |
 
 [See all commits ↗](https://github.com/assistant-ui/assistant-ui/commits)
 

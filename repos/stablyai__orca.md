@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 229.2k |
-| 🍴 **Forks** | 15.0k |
-| 🐞 **Open issues + PRs** | [15.3k](https://github.com/stablyai/orca/issues) |
-| 💻 **Languages** | TypeScript 96% · JavaScript 2% |
+| ⭐ **Stars** | 230.8k |
+| 🍴 **Forks** | 15.1k |
+| 🐞 **Open issues + PRs** | [15.5k](https://github.com/stablyai/orca/issues) |
+| 💻 **Languages** | TypeScript 97% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `openclaw` `runtime` `swarm` `ade` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-03-17 |
-| 📦 **Latest release** | [v1.4.329](https://github.com/stablyai/orca/releases/tag/v1.4.329) — 2026-12-31 |
+| 📦 **Latest release** | [v1.4.330](https://github.com/stablyai/orca/releases/tag/v1.4.330) — 2027-01-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 7827.6 MB |
+| 💾 **Size** | 8029.7 MB |
 | 🌐 **Website** | https://orca.dev |
 
 ## 📦 Recent releases
 
+### [v1.4.330](https://github.com/stablyai/orca/releases/tag/v1.4.330)
+<sub>2027-01-02 · today</sub>
+
+> 🎆 **Happy New Year!**
+> Welcome to 2027, and to our first Orca release of the year. Thank you to everyone in our community for building with us. Your feedback, ideas, and contributions shape every release, and we can't wait to share what comes next. We wish you a wonderful year ahead!
+> > 💡 **Tip:** Grab elements and annotate live pages in Orca's browser. Open your local app or any site in a browser tab and click **Annotate, grab or draw** to pick a page element, leave notes, or mark up a screenshot. Choose **Send** to pass it all straight to an existing or new agent.
+> >
+> > <img src="https://github.com/stablyai/orca/releases/download/v1.4.330/browser-annotate-tip.png" alt="Mockup of a note on a page button in Orca's browser, with the Annotate, Grab and Draw tools" width="300" />
+> >
+> …
+
+### [android-v0.0.90](https://github.com/stablyai/orca/releases/tag/android-v0.0.90) — Orca Mobile Android android-v0.0.90 _(pre-release)_
+<sub>2027-01-01 · today</sub>
+
+> Thank you so much for using Orca and for your continued support! ❤️
+> **The short version**
+> 0.0.90 builds on 0.0.89. For the big picture, read the [0.0.89 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.89). This release adds:
+> - **A new look:** Glass bars and buttons, menus that grow out of the button you tapped, and a floating tab bar you can hold and slide across. Photos open from their thumbnail. Arrives over the air with Orca 1.4.329 on your computer. If Home still has the old look, it **needs a mobile app update** (this release).
+> - **Clear your Threads with a swipe:** Swipe left to snooze a thread or mark it done, and your computers show the same. Threads is now one list with questions on top, then your most recent work, with pull requests and failures on each row. You can also filter by project. Arrives over the air with Orca 1.4.329 on your computer.
+> - **Smoother on Android:** The message box moves up and down together with the keyboard, also with the phone on its side. Tapping an Orca link opens what you tapped, even after Android has closed the app in the background. **Needs a mobile app update** (this release); not delivered over the air.
+> …
+
 ### [v1.4.329](https://github.com/stablyai/orca/releases/tag/v1.4.329)
-<sub>2026-12-31 · yesterday</sub>
+<sub>2026-12-31 · 2d ago</sub>
 
 > 🎆 **Happy New Year!**
 > Thank you to everyone in our community for supporting Orca in 2026. Every piece of feedback, every share, and every moment you spent with us kept us going. We wish you all a wonderful 2027!
@@ -47,7 +69,7 @@
 > …
 
 ### [android-v0.0.89](https://github.com/stablyai/orca/releases/tag/android-v0.0.89) — Orca Mobile Android android-v0.0.89 _(pre-release)_
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > Thank you so much for using Orca and for your continued support! ❤️
 > **The short version**
@@ -58,46 +80,24 @@
 > …
 
 ### [mobile-ios-symbols-v0.0.89](https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.89) — Orca Mobile iOS symbols mobile-ios-symbols-v0.0.89 _(pre-release)_
-<sub>2026-12-30 · yesterday</sub>
-
-> Source maps and debug symbols for Orca Mobile iOS crash reports. Install the app from the App Store or TestFlight.
-
-### [v1.4.328](https://github.com/stablyai/orca/releases/tag/v1.4.328)
-<sub>2026-12-30 · yesterday</sub>
-
-> **Custom agents, Workspaces tab on mobile**
-> Install custom ACP and CLI agents in **Settings → Agents**, and open **Workspaces** straight from its own tab on mobile **Home**.
-> > 💡 **Tip: Orchestrate parallel agents & cross-model reviews.** Ask your agent to fan out subtasks to Orca workers in isolated child worktrees, using models like Claude, Codex, or Antigravity for independent reviews, and report results back automatically.
-> **New in this release**
-> - **Custom ACP and CLI agents.** Install agents from the Official ACP Registry or add custom ACP and CLI agents in **Settings → Agents** for chat, terminals, bots, and history. Custom ACP agents show subagents.
-> - **Workspaces tab on mobile.** The mobile bottom bar is now **Feed**, **Bots**, **Threads**, **Workspaces**, and **More**, with **Activity** and **Usage** in **More** and **Needs you** counts on tabs. **Threads** and working dots match desktop.
-> …
-
-### [android-v0.0.88](https://github.com/stablyai/orca/releases/tag/android-v0.0.88) — Orca Mobile Android android-v0.0.88 _(pre-release)_
 <sub>2026-12-30 · 2d ago</sub>
 
-> Thank you so much for using Orca and for your continued support! ❤️
-> **The short version**
-> 0.0.88 builds on 0.0.87. For the big picture, read the [0.0.87 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.87). This release adds:
-> - **Side tabs on foldables, and a Home that updates with your computer:** On foldables with a side strip tall enough for all five tabs, Home's tab bar moves into the strip for more list room. The app is also ready to take Home, its tabs, and Settings from a paired computer, starting with a later Orca desktop release. **Needs a mobile app update** (this release); not delivered over the air.
-> - **Faster reconnection and Android 17 startup:** Orca reconnects sooner over Wi-Fi, Orca Relay, and Tailscale when you switch networks or come back to the app, and on Android 17 it responds to input sooner while it starts. **Needs a mobile app update** (this release); not delivered over the air.
-> - **Smoother computer-served lists and sheets:** Pull down to refresh lists served by your computer, and drag sheets down directly from their content when at the top. Sheets snap cleanly alongside the Android keyboard and glide open and closed smoothly while a chat streams. Arrives over the air with the next Orca update on your computer, after 1.4.327.
-> …
+> Source maps and debug symbols for Orca Mobile iOS crash reports. Install the app from the App Store or TestFlight.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [refactor(cloud): give the jobs inside six long functions their own na…](https://github.com/stablyai/orca/commit/a37e3cea88080e47a924fbfbbaa0ad73b26cc71e) | nwparker |
-| 2027-01-01 | [fix(ssh): install a server again when its Node program is gone, and l…](https://github.com/stablyai/orca/commit/4997be65c06ea952c549f1cf3b196f4862fa416c) | nwparker |
-| 2027-01-01 | [fix(markdown): cross out the right words beside Chinese, Japanese and…](https://github.com/stablyai/orca/commit/4ed1f21ebc4818390bf5db3c0546d140949ba655) | Calista0429 |
-| 2027-01-01 | [feat(palette): find past chats by name in Cmd+K (#89427)](https://github.com/stablyai/orca/commit/6cbaf3b4c50c9a8723a938d149dec9df8b4f7280) | brennanb2025 |
-| 2027-01-01 | [feat(bots): let bots on a Mac or Linux server work as orca-bots (#101…](https://github.com/stablyai/orca/commit/8161d71fa624578e000ee3a0a3ea97ab09d0d051) | Jinwoo-H |
-| 2027-01-01 | [fix(cli): refuse a whitespace-only --question, --resolution or --obje…](https://github.com/stablyai/orca/commit/3516de0379e5ac81139e06c7f285b2c978fd777c) | NewAmorend |
-| 2027-01-01 | [fix(shortcuts): hold Tasks, board and dashboard shortcuts while a dia…](https://github.com/stablyai/orca/commit/7c1e770fd1858ca62efdc2a36de11c51d06ebe1b) | Pr1p |
-| 2027-01-01 | [refactor(renderer): end five pairs of folders that import each other …](https://github.com/stablyai/orca/commit/2d3bcd8f7ad20ac9fbd50d17157d68a813ee0189) | nwparker |
-| 2027-01-01 | [fix(cli): refuse a whitespace-only --subject or --spec on orchestrati…](https://github.com/stablyai/orca/commit/0b8f0a3a6cffa6bd27ed73663a74889b1fc7099c) | NewAmorend |
-| 2027-01-01 | [fix(orchestration): don't send a message left unsent before a restart…](https://github.com/stablyai/orca/commit/503a772cf262244732e91b213ec3da0c715e5822) | ArcueidMP |
+| 2027-01-02 | [refactor: say four untold rules where they are broken (#102700)](https://github.com/stablyai/orca/commit/7d63eb5d6bffa8f91d07398ecf9469cf4e1ff60c) | nwparker |
+| 2027-01-02 | [fix(markdown): keep the link box open when an agent changes the file …](https://github.com/stablyai/orca/commit/6db4df633012422e1e699ee82b94035d4bdf7ddd) | qiushi-dev |
+| 2027-01-02 | [refactor(updates): name the steps of the plugin update dialog and the…](https://github.com/stablyai/orca/commit/d864784c9770a6c109f1929e87c1419f18d1b8e2) | nwparker |
+| 2027-01-02 | [fix(claude): recognize API-key 5-hour usage quota 429s and their abso…](https://github.com/stablyai/orca/commit/2f0694ddba703c643623f0733f9f1718e0297613) | bbingz |
+| 2027-01-02 | [fix(mobile): match multi-word queries in workspace options project fi…](https://github.com/stablyai/orca/commit/45fdbf81288a35cd96a76c479e8795a47da78394) | xiaoyuCR7 |
+| 2027-01-02 | [fix(linear): keep an unfinished title or description when switching a…](https://github.com/stablyai/orca/commit/f0ac853a73331e2ef3422d9dcf5d744ce3861cb6) | SeungWoonSong |
+| 2027-01-02 | [fix(settings): update every Appearance row when the language changes …](https://github.com/stablyai/orca/commit/c69a7e5a87ff72e1564d87709e9ac94096be246f) | Calista0429 |
+| 2027-01-02 | [fix(browser): refuse an unknown set offline state instead of going of…](https://github.com/stablyai/orca/commit/57e0cb54171a0932171320a867a9a4a557092e77) | waihungho |
+| 2027-01-02 | [Keep slow process starts from using up OpenCode text task and avatar …](https://github.com/stablyai/orca/commit/9263d6ceb0b530b7205986837c4504b7ce6ee4bd) | brennanb2025 |
+| 2027-01-02 | [fix(muse): use on-disk skills for the slash menu of a Muse chat that …](https://github.com/stablyai/orca/commit/e059117161e6b36aed51c0820ec113c5ac59538c) | brennanb2025 |
 
 [See all commits ↗](https://github.com/stablyai/orca/commits)
 

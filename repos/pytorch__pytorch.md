@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 106.6k |
 | 🍴 **Forks** | 30.5k |
-| 🐞 **Open issues + PRs** | [20.0k](https://github.com/pytorch/pytorch/issues) |
+| 🐞 **Open issues + PRs** | [20.1k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1766.7 MB |
+| 💾 **Size** | 1769.1 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
 
 ### [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — PyTorch 2.16.0 Release
-<sub>2026-12-17 · 14d ago</sub>
+<sub>2026-12-17 · 15d ago</sub>
 
 > **PyTorch 2.16.0 Release Notes**
 > - [Highlights](#highlights)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [Revert "[CD] Verify Linux wheels against build attestations before up…](https://github.com/pytorch/pytorch/commit/8ff5e9af377aec81921706ff342941759a8f09af) | pytorchmergebot |
-| 2027-01-01 | [[inductor] fix symbolic scalars rounding like python scalars (#212146)](https://github.com/pytorch/pytorch/commit/7a693f8fe12217dc877d0ee8ec49fcc269f6b13b) | khushi-411 |
-| 2027-01-01 | [[inductor] port `full` and `fmod` to accept symint args (#211979)](https://github.com/pytorch/pytorch/commit/9d9f0fe4479eccb1233e5d3adcb8cb0c612d5d81) | khushi-411 |
-| 2027-01-01 | [[docs] Note that FP32 atomic additions on NVIDIA GPUs flush denormals…](https://github.com/pytorch/pytorch/commit/7cbe09277ba6657825141eb07fe5269aed90a98a) | leimao |
-| 2027-01-01 | [Fix remove_identity crash on keyword-form Identity call (#195693)](https://github.com/pytorch/pytorch/commit/93dabb2f2c47e29aedbe3f73448f5840c4651a80) | xThreeh |
-| 2027-01-01 | [[fx] Move the constant propagation tail of proxy_call into a named st…](https://github.com/pytorch/pytorch/commit/bd0bb3917ee40fdf5ce2d56ad315b03d1f782d3f) | bobrenjc93 |
-| 2027-01-01 | [[fx] Move the opaque object branch of set_proxy_slot into a named ste…](https://github.com/pytorch/pytorch/commit/73e7c12ea1a4f46d23d866094550083a4f2bd0b7) | bobrenjc93 |
-| 2027-01-01 | [[fx] Turn the fakify_leaf closure of _MakefxTracer._convert_args_to_f…](https://github.com/pytorch/pytorch/commit/c5e72f344663edb825e9036cc414789d9a95765a) | bobrenjc93 |
-| 2027-01-01 | [[fx] Split entering the tracing modes and the runtime asserts out of …](https://github.com/pytorch/pytorch/commit/5f195f84e5ce8bb691036ac61b535374ee96bae6) | bobrenjc93 |
-| 2027-01-01 | [[fx] Move the AttrProxy class and the submodule scan out of _ModuleSt…](https://github.com/pytorch/pytorch/commit/a653efc6db294f68225707296dd48a9a51b8836a) | bobrenjc93 |
+| 2027-01-02 | [[MPS][Inductor] Freeze FlexAttention input layouts before reading str…](https://github.com/pytorch/pytorch/commit/2d1f4c11f869cbc6e25fd47cdb22af9aea6b750a) | Isalia20 |
+| 2027-01-02 | [[AOTAutograd][HOP] Fix silent gradient drop when reusing effectful in…](https://github.com/pytorch/pytorch/commit/1d4c39c437fa358c891ed5a0ff0a7d49055e8974) | zhaoyizhang-ai |
+| 2027-01-02 | [[aot_autograd] Split the forward walk of wrap_all_sync_nodes_with_con…](https://github.com/pytorch/pytorch/commit/4fe337e463aa8378bfa507f8b06c940ddcde1569) | bobrenjc93 |
+| 2027-01-02 | [[aot_autograd] Split the getitem insertion and user rewiring out of _…](https://github.com/pytorch/pytorch/commit/b067a2087c952190a0750a56fb422884c8dae149) | bobrenjc93 |
+| 2027-01-02 | [[aot_autograd] Split the reverse liveness walk of _collect_sync_forwa…](https://github.com/pytorch/pytorch/commit/daef5efdf34ec24295167d112cea151187c4880f) | bobrenjc93 |
+| 2027-01-02 | [[dynamo] Split the torch function dispatch and the graph call out of …](https://github.com/pytorch/pytorch/commit/d8be7d6b0e9d510e2f4f9141816c1dc01d219f2f) | bobrenjc93 |
+| 2027-01-02 | [[dynamo] Move the cold branches of TensorVariable.tp_getattro_impl to…](https://github.com/pytorch/pytorch/commit/a225e0348f7202497416e82734efec922d011e34) | bobrenjc93 |
+| 2027-01-02 | [[dynamo] Split the subclass attribute and the source evaluation out o…](https://github.com/pytorch/pytorch/commit/599ea1e1209522df637d26943a0cbdc7b61b9bac) | bobrenjc93 |
+| 2027-01-02 | [[inductor] Support Triton CompiledKernel._init_lock/_launcher and Hoo…](https://github.com/pytorch/pytorch/commit/10fa2f955e114d6949a0ad1e48a6175888512192) | mydatascience |
+| 2027-01-02 | [[dynamo] Move the AOT backward graph copy of compiled autograd's prox…](https://github.com/pytorch/pytorch/commit/d3db64afaa9a3c69f14007e696d42f0c50f6b397) | bobrenjc93 |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

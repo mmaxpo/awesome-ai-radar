@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 73% · Jupyter Notebook 25% · Makefile 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `application` `data` `fine-tuning` `framework` `llamaindex` `llm` `rag` `vector-database` `multi-agents` |
-| 🕒 **Last activity** | 2026-12-30 (2d ago) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2022-11-02 |
 | 📦 **Latest release** | [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26) — 2026-11-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 571.2 MB |
+| 💾 **Size** | 571.0 MB |
 | 🌐 **Website** | https://developers.llamaindex.ai |
 
 ## 📦 Recent releases

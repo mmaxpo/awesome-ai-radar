@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 53% · TypeScript 43% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-agents` `openclaw` `agent-framework` `chatbot` `chatops` `discord-bot` `llm-agents` `llms` `local-llm` `mcp` `model-context-protocol` `multi-agent` `openai-compatible` `personal-ai-assistant` `python` `self-hosted` `telegram-bot-ai-assistant` `webui` `workflow-automation` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-02-01 |
 | 📦 **Latest release** | [v0.5.1](https://github.com/HKUDS/nanobot/releases/tag/v0.5.1) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 165.7 MB |
+| 💾 **Size** | 163.6 MB |
 | 🌐 **Website** | https://nanobot.wiki |
 
 ## 📦 Recent releases
 
 ### [v0.5.1](https://github.com/HKUDS/nanobot/releases/tag/v0.5.1)
-<sub>2026-12-14 · 17d ago</sub>
+<sub>2026-12-14 · 18d ago</sub>
 
 > This patch reduces repeated work in long conversations and improves recovery when a connection drops.
 > - **Sessions and tools.** nanobot reuses stable prompt content between tool calls and writes less data at recovery checkpoints. The token counter now includes the `cl100k_base` vocabulary for offline use.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.0](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0) — v0.5.0: Brand New Day
-<sub>2026-12-07 · 24d ago</sub>
+<sub>2026-12-07 · 25d ago</sub>
 
 > *Meanwhile, in your workspace…*
 > Last night you left nanobot reviewing a patch and switched chats to plan a release. This morning the review is in. Open **Chats**: the reply is waiting, and neither conversation has moved. Pick up the thread.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [ci: sync main into opted-in PR branches and trigger PR checks (#7802)](https://github.com/HKUDS/nanobot/commit/a2b0dfb70f1ea3ba3813fa99cd044ff508a7d2ba) | chengyongru |
+| 2027-01-02 | [fix(memory): keep unanswered numbered options when a chat is compacte…](https://github.com/HKUDS/nanobot/commit/3d08f99e0ae8aedf6ade8b24767706c9a8690b68) | hxdflying |
+| 2027-01-02 | [fix(providers): stop blaming images for unrelated HTTP 400 errors (#7…](https://github.com/HKUDS/nanobot/commit/acbb6c9035979ab50c8127541036726e6fd30a86) | chengyongru |
+| 2027-01-01 | [fix(webui): play local video links and offer downloads for binary fil…](https://github.com/HKUDS/nanobot/commit/3336e56588a62111269e6fdffe4283e05f169b37) | chengyongru |
+| 2027-01-01 | [fix(usage): keep token history without rescanning past days on each w…](https://github.com/HKUDS/nanobot/commit/f40796276ad5807d0ad6c1460971e9da12294174) | chengyongru |
+| 2027-01-01 | [fix(webui): restore sending queued messages with a second Enter (#7796)](https://github.com/HKUDS/nanobot/commit/5966bb793e8bb5e32e645a8452136ffc3276b661) | chengyongru |
 | 2027-01-01 | [fix(webui): queue follow-ups with the existing composer button (#7705)](https://github.com/HKUDS/nanobot/commit/4baa9cd99351944a41a5780dec13eb9b4c4cd311) | chengyongru |
 | 2027-01-01 | [fix(providers): preserve disabled reasoning for GPT-6 Sol and Luna (#…](https://github.com/HKUDS/nanobot/commit/d5914951d9085d25ba3dd4a406079ed98ec0a363) | KailBug |
 | 2027-01-01 | [fix(agent): back off idle compaction after a failure (#7781)](https://github.com/HKUDS/nanobot/commit/7ab264e451f26122081800e5d7e6c50ab27efbb8) | shakewingo |
 | 2027-01-01 | [refactor(webui): remove microphone dictation and keep channel transcr…](https://github.com/HKUDS/nanobot/commit/1f5bfb4c7974408e66366cc59a44343c3ef684a1) | chengyongru |
-| 2027-01-01 | [feat(webui): show skill instructions when the mobile drawer opens (#7…](https://github.com/HKUDS/nanobot/commit/519a8176289d02d3665b391b321ba786101c9279) | chengyongru |
-| 2027-01-01 | [fix(session): preserve policy when forking restricted and temporary s…](https://github.com/HKUDS/nanobot/commit/3c014040b8174e954a9999014cc681d9ad717162) | QQQ300kuai |
-| 2027-01-01 | [feat(webui): resume interrupted tasks after a gateway restart (#7791)](https://github.com/HKUDS/nanobot/commit/561e919c65366e1087d3df7b8c7bb59ba8da048d) | chengyongru |
-| 2027-01-01 | [feat(webui): show project and shared skills in the catalog (#7785)](https://github.com/HKUDS/nanobot/commit/ec8f9dbe6d30614f30fe40c02253b88d773678b7) | chengyongru |
-| 2027-01-01 | [fix(subagent): inherit and enforce session tool restrictions (#6112)](https://github.com/HKUDS/nanobot/commit/72ab09933ebbeb96e1a33a6c343fd739d3004ad6) | KailBug |
-| 2027-01-01 | [fix(agent): isolate inline command failures (#6497)](https://github.com/HKUDS/nanobot/commit/26606d1b000416f6b81a3721f23ab11f92a9d903) | yorkhellen |
 
 [See all commits ↗](https://github.com/HKUDS/nanobot/commits)
 

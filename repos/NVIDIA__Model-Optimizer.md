@@ -21,28 +21,28 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.9k |
-| 🍴 **Forks** | 912 |
-| 🐞 **Open issues + PRs** | [731](https://github.com/NVIDIA/Model-Optimizer/issues) |
+| 🍴 **Forks** | 913 |
+| 🐞 **Open issues + PRs** | [730](https://github.com/NVIDIA/Model-Optimizer/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2024-04-23 |
 | 📦 **Latest release** | [0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 192.8 MB |
+| 💾 **Size** | 190.3 MB |
 | 🌐 **Website** | https://nvidia.github.io/Model-Optimizer/ |
 
 ## 📦 Recent releases
 
 ### [0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) — ModelOpt 0.48.1 Release
-<sub>2026-12-09 · 22d ago</sub>
+<sub>2026-12-09 · 23d ago</sub>
 
 > **Bug Fixes**
 > - Fix NVFP4 fake quantization (e.g. ``NVFP4_DEFAULT_CFG``) with Triton 3.9, as in the PyTorch 26.11 container, on GPUs with compute capability 8.9 or newer: it failed with ``NotImplementedError: Block pointers have been removed in favor of the tensor descriptor API``.
 
 ### [0.48.1rc0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1rc0) _(pre-release)_
-<sub>2026-12-09 · 22d ago</sub>
+<sub>2026-12-09 · 23d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -50,7 +50,7 @@
 > ```
 
 ### [0.49.0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0) — ModelOpt 0.49.0 Release
-<sub>2026-12-09 · 22d ago</sub>
+<sub>2026-12-09 · 23d ago</sub>
 
 > **New Features**
 > **Quantization - ONNX**
@@ -61,7 +61,7 @@
 > …
 
 ### [0.49.0rc2](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc2) _(pre-release)_
-<sub>2026-12-08 · 23d ago</sub>
+<sub>2026-12-08 · 24d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -80,6 +80,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [[SpecDec] Preserve sampled training examples across transient streami…](https://github.com/NVIDIA/Model-Optimizer/commit/06d4f9248a729f137376fd40b186f879b54cb4ef) | adamkbaranowski |
+| 2027-01-01 | [Build(deps): Bump the github-actions group across 2 directories with …](https://github.com/NVIDIA/Model-Optimizer/commit/354a73ab65dd415b7b6bd96f7bb7e8c3b6414f57) | dependabot[bot] |
 | 2027-01-01 | [[4/4] mse/local_hessian: free the calibrators' copies of the weight b…](https://github.com/NVIDIA/Model-Optimizer/commit/ca2e5d8fbb0b7afc72f954e98595d4d33d93d16d) | meenchen |
 | 2027-01-01 | [Fix ONNX Runtime on ARM64 and use ONNX Runtime 1.32 on Linux (#3961)](https://github.com/NVIDIA/Model-Optimizer/commit/26a8198a46860098f33570abd216d7238b0d643d) | haoxiz-nvidia |
 | 2026-12-31 | [[SpecDec] Invalidate RDMA reads before overwriting a hidden-state slo…](https://github.com/NVIDIA/Model-Optimizer/commit/aaa472c1cc88b89fb2c155bb84b47a1bdb5b66b7) | adamkbaranowski |
@@ -88,8 +90,6 @@
 | 2026-12-31 | [[3/4] local_hessian: sum the per-block Hessians over data-parallel ra…](https://github.com/NVIDIA/Model-Optimizer/commit/f91ca52ad3c3d5343d62bbb6a2f5d9181cc0aefa) | meenchen |
 | 2026-12-31 | [Save calibrated Hugging Face PTQ checkpoints before deployment export…](https://github.com/NVIDIA/Model-Optimizer/commit/5d2fa5585b2af3aedd034a884a01253c3c135fef) | sychen52 |
 | 2026-12-31 | [Fix TensorRT parse of ONNX models over 2 GiB with empty initializers …](https://github.com/NVIDIA/Model-Optimizer/commit/1c6322d7b45d8a8781361b63578a89e21f911760) | jai17 |
-| 2026-12-31 | [Support Megatron SSA operand quantization for PTQ (#3981)](https://github.com/NVIDIA/Model-Optimizer/commit/56e0f13a042f8791b2bab23131d148193a51dc49) | yueshen2016 |
-| 2026-12-31 | [Fix GatedDeltaNet fake quantization with fla-core 0.6.1 and 0.6.2 (#4…](https://github.com/NVIDIA/Model-Optimizer/commit/32fe5471cbb12c4d14e613a2935ef4d7db7aa438) | LfWhat |
 
 [See all commits ↗](https://github.com/NVIDIA/Model-Optimizer/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 31.7k |
-| 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [9](https://github.com/openai/openai-agents-python/issues) |
+| ⭐ **Stars** | 31.8k |
+| 🍴 **Forks** | 5.4k |
+| 🐞 **Open issues + PRs** | [8](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2025-03-11 |
 | 📦 **Latest release** | [v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0) — 2026-12-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 220.9 MB |
+| 💾 **Size** | 224.5 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
 ### [v0.30.0](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0)
-<sub>2026-12-24 · 8d ago</sub>
+<sub>2026-12-24 · 9d ago</sub>
 
 > **[0.30.0](https://github.com/openai/openai-agents-python/compare/v0.29.0...v0.30.0) (2026-12-24)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.29.0](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)
-<sub>2026-12-21 · 10d ago</sub>
+<sub>2026-12-21 · 11d ago</sub>
 
 > **[0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)
-<sub>2026-12-18 · 13d ago</sub>
+<sub>2026-12-18 · 14d ago</sub>
 
 > **[0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18)**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) — OpenAI Agents SDK v1.0.0-alpha.7 _(pre-release)_
-<sub>2026-12-14 · 17d ago</sub>
+<sub>2026-12-14 · 18d ago</sub>
 
 > **OpenAI Agents SDK for Python v1.0.0-alpha.7**
 > Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arrive. The experimental Temporal adapter adds specialists, concurrent children and searchable tool catalogs.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)
-<sub>2026-12-09 · 22d ago</sub>
+<sub>2026-12-09 · 23d ago</sub>
 
 > **[0.27.0](https://github.com/openai/openai-agents-python/compare/v0.26.2...v0.27.0) (2026-12-09)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [fix(deps): bump googleapis/release-please-action from 5.0.0 to 5.0.4 …](https://github.com/openai/openai-agents-python/commit/1f447a8bb80038fcd9e7db494eb5b86b84a4d34b) | dependabot[bot] |
-| 2027-01-01 | [fix(deps): bump the codeql group with 2 updates (#7169)](https://github.com/openai/openai-agents-python/commit/b1a448196450e030f3c6563ae7c8fba517c1971b) | dependabot[bot] |
-| 2027-01-01 | [fix(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2 (#7172)](https://github.com/openai/openai-agents-python/commit/ecf0439a7e1eac135f79602dc237b77cbb64c51b) | dependabot[bot] |
-| 2027-01-01 | [fix(deps): bump actions/create-github-app-token from 3.4.0 to 3.5.0 (…](https://github.com/openai/openai-agents-python/commit/4ab262d37c332d46cf1cda7a632eeb2a580fdbcd) | dependabot[bot] |
-| 2027-01-01 | [docs: preserve reference link spacing and explain Markdown translatio…](https://github.com/openai/openai-agents-python/commit/15df15ea3d3958eee09cf4a2ab16494335f2cde5) | seratch |
-| 2027-01-01 | [fix: preserve RunState approval ownership with default model settings…](https://github.com/openai/openai-agents-python/commit/e1cacc183baa0b1204099218d8115c78f8b6ac97) | seratch |
-| 2027-01-01 | [fix: preserve literal trailing carriage returns in V4A patches (#7164)](https://github.com/openai/openai-agents-python/commit/d82f5cd98e57201d9fe740558a336faaf12b7a0e) | seratch |
-| 2026-12-31 | [fix: prevent sandbox handoffs from overwriting workspace snapshots (#…](https://github.com/openai/openai-agents-python/commit/cbd64444f9a92c7b757eb0dd238295ffb19d6044) | seratch |
-| 2026-12-31 | [fix: preserve SQLAlchemy session history when custom decoding fails (…](https://github.com/openai/openai-agents-python/commit/01052a9cb24562db8c5511ffa83262ccf1a963f1) | seratch |
-| 2026-12-31 | [fix: check the click target in the computer use example (#7159)](https://github.com/openai/openai-agents-python/commit/3263a0551df33371fcbcd04e69c3c1ef3dedd488) | seratch |
+| 2027-01-02 | [fix: preserve RunState ownership after completed handoffs (#7198)](https://github.com/openai/openai-agents-python/commit/285540d7289fc8fdd9efac3f56cf9e562709961e) | seratch |
+| 2027-01-02 | [fix: reject ambiguous handoff owners when saving interrupted runs (#7…](https://github.com/openai/openai-agents-python/commit/0e8c9b1396da6e8f6293bdc008b88e8be88a88ff) | seratch |
+| 2027-01-02 | [fix: preserve sibling sandbox checkpoints across approvals (#7189)](https://github.com/openai/openai-agents-python/commit/cd98e59050ebf9246cde99608f13d781055a3ad2) | seratch |
+| 2027-01-02 | [fix: reject ambiguous sibling sandbox snapshot restores (#7195)](https://github.com/openai/openai-agents-python/commit/05f933eaef5de523f66816905d2ab75375079dfe) | seratch |
+| 2027-01-02 | [fix: preserve new files in nested UnixLocal handoffs (#7191)](https://github.com/openai/openai-agents-python/commit/8000c57548e3e5a7951e900ac9741ffcf75cde66) | seratch |
+| 2027-01-02 | [chore: limit host access during verification and snapshot tests (#7196)](https://github.com/openai/openai-agents-python/commit/987a32faa608432ebdbbe17528b560cb73f07d70) | seratch |
+| 2027-01-02 | [docs: document when to edit shared session history (#7192)](https://github.com/openai/openai-agents-python/commit/cbf7cc473b4f2f1658c192555addb39ddee5e1d8) | seratch |
+| 2027-01-02 | [fix: preserve named sandbox checkpoints on failed retries (#7187)](https://github.com/openai/openai-agents-python/commit/1d256e00d61b1937c17ee762d6fe02bb9b0adaaa) | seratch |
+| 2027-01-02 | [fix: isolate nested sandbox snapshots on approval resume (#7186)](https://github.com/openai/openai-agents-python/commit/3a29ec04b41a053c4c0a17a1069f77d7128a3112) | seratch |
+| 2027-01-02 | [fix: preserve existing snapshots when fresh sandbox runs fail (#7184)](https://github.com/openai/openai-agents-python/commit/2f528e51155b440faded31ef9b6739e13d2396cc) | seratch |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

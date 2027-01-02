@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.3k |
+| ⭐ **Stars** | 62.4k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [57](https://github.com/Imbad0202/academic-research-skills/issues) |
+| 🐞 **Open issues + PRs** | [71](https://github.com/Imbad0202/academic-research-skills/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `academic-writing` `ai-research` `claude` `claude-code` `literature-review` `peer-review` `prompt-engineering` `academic-pipeline` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-02-26 |
 | 📦 **Latest release** | [v3.24.7](https://github.com/Imbad0202/academic-research-skills/releases/tag/v3.24.7) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 27.6 MB |
+| 💾 **Size** | 28.0 MB |
 | 🌐 **Website** | https://buymeacoffee.com/crucify020v |
 
 ## 📦 Recent releases
 
 ### [v3.24.7](https://github.com/Imbad0202/academic-research-skills/releases/tag/v3.24.7) — v3.24.7 — PyYAML 6.0.5, corrected citation checks, and import repairs
-<sub>2026-12-22 · 10d ago</sub>
+<sub>2026-12-22 · 11d ago</sub>
 
 > > **If you run the Python scripts, update PyYAML yourself.** Versions before 6.0.5 have CVE-2026-142207, which lets a crafted YAML file use excessive CPU time. Updating ARS does not update PyYAML, and the scripts do not check the installed version. Run `python3 -m pip install --upgrade "PyYAML>=6.0.5"`, which needs Python 3.10 or later (#1344).
 > >
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.24.6](https://github.com/Imbad0202/academic-research-skills/releases/tag/v3.24.6) — v3.24.6 — Gemini 4 Neon before Gemini 4 Argon retires, an opt-in retraction chec…
-<sub>2026-12-13 · 19d ago</sub>
+<sub>2026-12-13 · 20d ago</sub>
 
 > > **Model-currency, citation-resolver, formatter, and reviewer repairs, one opt-in check, and a share rule and two writing-quality prompts for the writers; no new skill or mode, and the prompt-level changes are unmeasured:** Gemini 4 Neon replaces Gemini 4 Argon as the recommended Google cross-model verifier, because Google retires `gemini-4-argon` on 2026-12-15 and then routes its requests to `gemini-4-carbon` at Carbon rates. Neon is provisional, with no smoke or bakeoff run, and is preferred on cost and latency, not on shown verification accuracy. ARS sends no request under `gemini-4-argon`: a setup that still names it falls back to single-model verification (#1235). The panel-claim audit's Google judge also moves to Neon, and no Neon run has been scored (#1219). GPT-6.3 Astra replaces GPT-6.2 Astra as the recommended OpenAI id. It passed the entry-gate smoke on the ChatGPT-subscription citation transport. No API-route smoke or Promotion Bakeoff is recorded, so it remains provisional on both transports, and its system card has not been audited for ARS (#1263). `scripts/check_manuscript_retractions.py check --list <file>` looks up only the DOIs in a list file the user writes, in OpenAlex and Crossref, and reports retracted, disputed, and reinstated DOIs as an advisory attachment to the Editorial Decision Letter. In a review, the user first sees the DOIs the check would send (`--dry-run`) and says when to run it. It does not read the manuscript, it was tested on synthetic fixtures and not run live, and no effect on review quality is claimed (#1108, #1140). The report and paper writers state a share only when the source reports it, or when the source's counts show that the denominator is the whole group the sentence names and the numerator counts all and only its members that meet the condition. When the text needs a share the source does not support, they report the source's figures and add `[MATERIAL GAP: ...]` (#1244). The Writing Quality Check gains two non-blocking §D entries, for an unstated relationship between adjacent statements and for a paragraph that does no work for this paper (#1246). Two held-out sets for the #1244 argument-map work are seeded, an argument-dependency set (#1247, #1251) and a focus and connection set (#1244), and no subject has been run on them. The revision token audit now sees a sign change of a number written right after `≤`, `≥`, `≈`, or `≠`, but not right after ASCII `<` or `>`, and a swap that both of its readings cancel, such as `x≤-1, y≥1` to `x≤1, y≥-1`, is still reported as conserved (#1244). The Pi wrapper packages `sr-screener` as its fifth skill; one synthetic batch ran end to end with the reviewers in separate Pi processes; subagent dispatch inside one Pi session is untested, and without isolated subagents only `quick` mode applies (#1223, #1224). OpenAlex, Crossref, and Semantic Scholar report an HTTP 200 body that parses as JSON but is not an object, and a DOI response without its record field, as unavailable rather than as a miss; a 404 is still a miss (#1184 items 2–4 and 19–21). The exact-title gate treats a typeset dash or quotation mark as the ASCII punctuation it stands for (#1201). The formatter selects the PDF bibliography backend from the generated LaTeX, keeps uncited entries in LaTeX and PDF output in `full` mode, corrects year placement for journal articles and books in MLA 9, IEEE, Vancouver, and Chicago Notes-Bibliography, keeps reference numbers when converting between IEEE and Vancouver unless they do not follow first appearance, and, for APA 7 LaTeX output, loads `xeCJK` only when the paper contains CJK text (#1187, #1192, #1193, #1194, #1198). These formatter rules are prompt-level. Other changes to the E4 and Devil's Advocate reviewer prompts, the author-letter checker, the committee-correspondence gate, source verification, the run ledger, the reviewer contract check on Windows, the write-scope guard launcher, Pipeline Stage 5, the review-panel provenance carrier, the CI manifest lint, and the top-journals reference, and the removal of seven unused helpers, are described in the entries below (#1195, #1209, #1210, #1215, #1123, #1141, #1137, #1142, #1229, #1211, #1204, #1025, #1130, #1184, #1222, #1208, #1231).
 > **Added**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [docs(academic-paper): add the APA 7 bibliography command and the Chin…](https://github.com/Imbad0202/academic-research-skills/commit/a0bea6a8e940cc10144b6a65123c0b63c2ba319d) | teach97 |
+| 2027-01-02 | [docs(adapters): clarify Obsidian Convention A requires a citekey key …](https://github.com/Imbad0202/academic-research-skills/commit/6ef28276f18bde4b26c20a0e3863a2de49d074ca) | xujiantop-crypto |
+| 2027-01-02 | [test(socratic): pin exploratory early-end probe status rule (#1184 it…](https://github.com/Imbad0202/academic-research-skills/commit/65b311bf72f2174543e8ea40ef8c32a3b5a14fff) | xujiantop-crypto |
+| 2027-01-02 | [fix(adapters): preserve U+0085 (NEL) in dump_yaml_stable round-trips …](https://github.com/Imbad0202/academic-research-skills/commit/b9ae9ccac8d4e5efe06fad3ded5a602061af5689) | xujiantop-crypto |
+| 2027-01-02 | [fix(evals): match role-count arms to repeated solo calls (#1418)](https://github.com/Imbad0202/academic-research-skills/commit/a4a7ad13595c880b09db4569570729b5eb5ead28) | sergiobuilds |
 | 2027-01-01 | [fix(adapters): ignore fenced examples when reading Obsidian metadata …](https://github.com/Imbad0202/academic-research-skills/commit/4c014508f0daeded76e7dc8d84c02b5c021a4c5e) | yanglqangela |
 | 2027-01-01 | [fix(adapters): strip UTF-8 BOM in Obsidian adapter before parsing (#1…](https://github.com/Imbad0202/academic-research-skills/commit/2cc9e41402fa895a5fd3e9ce6288fe21951ef24a) | zhengqiuyang |
 | 2027-01-01 | [fix(arxiv): catch LookupError on unknown XML encoding declarations (#…](https://github.com/Imbad0202/academic-research-skills/commit/d82dca18c3f855334f25081cf9854081a945e985) | zhengqiuyang |
 | 2027-01-01 | [Keep calibration running when a judge returns a malformed response (#…](https://github.com/Imbad0202/academic-research-skills/commit/1e4bfe1090708017c93eada2ac88b600e63c41f7) | flipcyde101 |
 | 2027-01-01 | [fix(obsidian): bound Convention B line regexes to splitlines breaks (…](https://github.com/Imbad0202/academic-research-skills/commit/bc1c115a3d2852bf2edd57628625a420eb7eab71) | flipcyde101 |
-| 2027-01-01 | [Score valid PARTIAL verdicts consistently in claim calibration (#1409)](https://github.com/Imbad0202/academic-research-skills/commit/9fe665738eee031908462771542f33fdedd4f856) | flipcyde101 |
-| 2026-12-31 | [docs: explain how the claim-audit gold set grew from 20 to 25 tuples …](https://github.com/Imbad0202/academic-research-skills/commit/d67623af8e83e8dec448c2be21e94bbbc1a42e9a) | yanglqangela |
-| 2026-12-31 | [fix(sr-screener): strip only HTML tags in norm_title so comparison op…](https://github.com/Imbad0202/academic-research-skills/commit/b5cc1b146cc6c24dce7e31776f37aeea7709e2c3) | zhengqiuyang |
-| 2026-12-31 | [fix(adapters): restrict Obsidian Convention B field regexes to a sing…](https://github.com/Imbad0202/academic-research-skills/commit/16a97a3686cf2d780b42b60efed1b8bf515d669a) | zhengqiuyang |
-| 2026-12-31 | [test(adapters): tighten folder_scan collision and space-URI tests (#1…](https://github.com/Imbad0202/academic-research-skills/commit/7be42bf96137537ef2f567a474d7d991c6eef467) | flipcyde101 |
 
 [See all commits ↗](https://github.com/Imbad0202/academic-research-skills/commits)
 

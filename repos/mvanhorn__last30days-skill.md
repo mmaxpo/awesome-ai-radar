@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 89.3k |
+| ⭐ **Stars** | 89.4k |
 | 🍴 **Forks** | 8.0k |
-| 🐞 **Open issues + PRs** | [37](https://github.com/mvanhorn/last30days-skill/issues) |
+| 🐞 **Open issues + PRs** | [48](https://github.com/mvanhorn/last30days-skill/issues) |
 | 💻 **Languages** | Python 95% · HTML 2% · Go 2% · Rust 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `reddit` `twitter` `youtube` `instagram` `tiktok` `agent-skills` `artificial-intelligence` `llms` `osint` `python3` `automation` `codex` `claude-code-plugin` `claude-code-skills` `claude-skills` `cursor` `mcp-server` `openclaw` `ai-agent` `dsh-plugin` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | [v5.1.2](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.2) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v5.1.2](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.2)
-<sub>2026-12-21 · 10d ago</sub>
+<sub>2026-12-21 · 11d ago</sub>
 
 > **Fixed**
 > - OpenRouter reasoning now defaults to Gemini 3.1 Flash Lite GA before the preview retires. Explicit model pins and custom gateway defaults stay unchanged.
@@ -57,7 +57,7 @@
 > …
 
 ### [v5.1.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.0)
-<sub>2026-12-19 · 12d ago</sub>
+<sub>2026-12-19 · 13d ago</sub>
 
 > **Added**
 > - Track current GitHub repository momentum in research and discovery with `--search trendshift` or `INCLUDE_SOURCES=trendshift`. No key is required. Default and deep runs include the configured source when a host plan leaves it unnamed, unless explicitly excluded. ([#861](https://github.com/mvanhorn/last30days-skill/issues/861))
@@ -68,7 +68,7 @@
 > …
 
 ### [v5.0.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.0.1)
-<sub>2026-12-18 · 14d ago</sub>
+<sub>2026-12-18 · 15d ago</sub>
 
 > **What's Changed**
 > * fix(person): read a LinkedIn posts miss as zero posts, confirm identity against --company by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1930
@@ -76,7 +76,7 @@
 > **Full Changelog**: https://github.com/mvanhorn/last30days-skill/compare/v5.0.0...v5.0.1
 
 ### [v5.0.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.0.0)
-<sub>2026-12-18 · 14d ago</sub>
+<sub>2026-12-18 · 15d ago</sub>
 
 > **What's Changed**
 > * fix(amazon): serve Amazon from treg first, read product names from URL slugs by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1860

@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 141.5k |
+| ⭐ **Stars** | 141.6k |
 | 🍴 **Forks** | 28.3k |
 | 🐞 **Open issues + PRs** | [3.6k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 56% · C 17% · Python 7% · TypeScript 6% · Cuda 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13880](https://github.com/ggml-org/llama.cpp/releases/tag/b13880) — 2027-01-01 |
+| 📦 **Latest release** | [b13898](https://github.com/ggml-org/llama.cpp/releases/tag/b13898) — 2027-01-02 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 557.6 MB |
+| 💾 **Size** | 558.6 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13880](https://github.com/ggml-org/llama.cpp/releases/tag/b13880) _(pre-release)_
+### [b13898](https://github.com/ggml-org/llama.cpp/releases/tag/b13898) _(pre-release)_
+<sub>2027-01-02 · today</sub>
+
+> <details open>
+> cuda : support non-contiguous I64 in ggml_cuda_cpy (#35454)
+> * cuda : support non-contiguous I64 in ggml_cuda_cpy
+> * vulkan : add 64-bit copy shaders (cpy_64 / contig_cpy_64)
+> ---------
+> Co-authored-by: fokinfs <fokinfs@student.bmstu.ru>
+> …
+
+### [b13895](https://github.com/ggml-org/llama.cpp/releases/tag/b13895) _(pre-release)_
 <sub>2027-01-01 · today</sub>
 
 > <details open>
-> opencl: bug fix for Adreno A6x, write the q4_0 noshuffle GEMM output through the parent buffer (#36357)
-> </details>
-> **Website:**
-> - <https://llama.app>
-> **Attestations:**
-> …
-
-### [b13879](https://github.com/ggml-org/llama.cpp/releases/tag/b13879) _(pre-release)_
-<sub>2027-01-01 · today</sub>
-
-> <details open>
-> llama : graph arenas per topology, with schedulers that share the compute buffers (#31156)
-> </details>
-> **Website:**
-> - <https://llama.app>
-> **Attestations:**
-> …
-
-### [b13877](https://github.com/ggml-org/llama.cpp/releases/tag/b13877) _(pre-release)_
-<sub>2027-01-01 · today</sub>
-
-> <details open>
-> opencl : speed up flash attention decode for GQA 2 at head size 128 (#36408)
-> </details>
-> **Website:**
-> - <https://llama.app>
-> **Attestations:**
-> …
-
-### [b13876](https://github.com/ggml-org/llama.cpp/releases/tag/b13876) _(pre-release)_
-<sub>2026-12-31 · today</sub>
-
-> <details open>
-> sycl: stop the DPAS FA kernel at the end of each grouped K/V row list (#36074)
-> </details>
-> **Website:**
-> - <https://llama.app>
-> **Attestations:**
-> …
-
-### [b13875](https://github.com/ggml-org/llama.cpp/releases/tag/b13875) _(pre-release)_
-<sub>2026-12-31 · today</sub>
-
-> <details open>
-> jinja : support the le test and comparison aliases in filters (#36435)
+> chat : pass add_generation_prompt to Jinja when false (#36520)
+> * chat : pass add_generation_prompt to Jinja when false
 > Assisted-by: OpenAI Codex
+> * tests : remove
+> ---------
+> …
+
+### [b13894](https://github.com/ggml-org/llama.cpp/releases/tag/b13894) _(pre-release)_
+<sub>2027-01-01 · today</sub>
+
+> <details open>
+> CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ (#36172)
+> * CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ
+> Assisted-by: Gemini 4 Neon
+> * cuda : keep AMD MXFP4 MMVQ configs at vdr=2
+> Per review:
+> …
+
+### [b13893](https://github.com/ggml-org/llama.cpp/releases/tag/b13893) _(pre-release)_
+<sub>2027-01-01 · today</sub>
+
+> <details open>
+> jinja : unify string default filter with default_value (#36493)
+> Replace the duplicate string default handler with default_value so keyword
+> arguments and undefined fallbacks work on strings too, and validate kwargs.
+> Assisted-by: Gemini Hydrogen
 > </details>
-> **Website:**
-> - <https://llama.app>
+> …
+
+### [b13888](https://github.com/ggml-org/llama.cpp/releases/tag/b13888) _(pre-release)_
+<sub>2027-01-01 · today</sub>
+
+> <details open>
+> jinja : count characters instead of bytes in string length, index, slice and loops (#36396)
+> * jinja : count characters instead of bytes in string length, index, slice and loops
+> Assisted-by: Claude Opus 5.6
+> * jinja : simplify UTF-8 character helpers
+> Assisted-by: Claude Opus 5.6
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [mtmd : limit audio duration in helper decode (#36168)](https://github.com/ggml-org/llama.cpp/commit/7f5d6806daf908a21f9ce87afc5ef23eb6e5086e) | Quchaosheng |
-| 2027-01-01 | [vulkan: remove hand fusion logic for rms_norm (#35720)](https://github.com/ggml-org/llama.cpp/commit/96af9c8e94ce317101f2f38f013babd1759cc28a) | jeffbolznv |
-| 2027-01-01 | [vulkan : use more matmul split-k on Intel (#36411)](https://github.com/ggml-org/llama.cpp/commit/6515fc4bd96fbd8631027319b1a6be75eb0bf7d9) | 0cc4m |
-| 2027-01-01 | [CUDA: multiply the Q8_1 tile scales in FP32 without MMA (#36369)](https://github.com/ggml-org/llama.cpp/commit/f12b646319d9a6e8be809279c3611802f66bb8d5) | am17an |
-| 2027-01-01 | [webgpu : avoid f16 overflow in Flash Attention by scaling Q before th…](https://github.com/ggml-org/llama.cpp/commit/f36c8ea8aaa17776eee592b20c1fd52eb324c262) | LeON-Nie-code |
-| 2027-01-01 | [opencl: bug fix for Adreno A6x, write the q4_0 noshuffle GEMM output …](https://github.com/ggml-org/llama.cpp/commit/2836c22f36f803f83b7bf6804f52f3d8ace96562) | wanghqc |
-| 2027-01-01 | [llama : graph arenas per topology, with schedulers that share the com…](https://github.com/ggml-org/llama.cpp/commit/9965d267ddb48a24f3031691528c0a02b622bd99) | am17an |
-| 2027-01-01 | [opencl : use UTF-8 when embedding kernels on non-UTF-8 hosts (#36367)](https://github.com/ggml-org/llama.cpp/commit/87e4d57f669813d59171ad93691d0dba8f420a7a) | Tiny-Pickle-Rick |
-| 2027-01-01 | [opencl : speed up flash attention decode for GQA 2 at head size 128 (…](https://github.com/ggml-org/llama.cpp/commit/2dfe4b4aae1dbb0a23d72d780fe470e8ea7968ee) | blackicon-eth |
-| 2026-12-31 | [sycl: stop the DPAS FA kernel at the end of each grouped K/V row list…](https://github.com/ggml-org/llama.cpp/commit/6ea86e84164929ef675bc0dbbfaef131f9117427) | oalterg |
+| 2027-01-02 | [tests : use the OUT_PROD error limit in test_out_prod_epilogue (#36569)](https://github.com/ggml-org/llama.cpp/commit/38004c66c115636ed1c281e4f0d941f1da4bd963) | am17an |
+| 2027-01-02 | [gguf-py : reset tensor alignment when removing general.alignment (#36…](https://github.com/ggml-org/llama.cpp/commit/d8a345574c7de8e13d805ac59fad05e4cb70b2e6) | RanoGames |
+| 2027-01-02 | [gguf-py : handle bracketed chat templates in gguf-new-metadata (#36522)](https://github.com/ggml-org/llama.cpp/commit/de5790a8d52c3d12ec20127ac2181967ebb578bc) | RanoGames |
+| 2027-01-02 | [convert : fix CogVLM conversion (#36549)](https://github.com/ggml-org/llama.cpp/commit/ffa652ee935063f5d6d49d90062c9ce9b0474667) | NicolasDuran |
+| 2027-01-02 | [ggml-alloc : don't reuse a broadcast src in place (#35455)](https://github.com/ggml-org/llama.cpp/commit/87ef6595c49b65301640336671e7324e366ea6ef) | jeffbolznv |
+| 2027-01-02 | [vulkan: rewrite graph_optimize with fusion groups and a wave schedule…](https://github.com/ggml-org/llama.cpp/commit/3173ef6f8fe7f11dd5ec32b29fc9fa77fd645453) | jeffbolznv |
+| 2027-01-02 | [vulkan: SSM_SCAN and GDN as anchor nodes (#36244)](https://github.com/ggml-org/llama.cpp/commit/d764f8791d62c187ddf01b694983c92a4c8524ef) | jeffbolznv |
+| 2027-01-02 | [vulkan: read whole rows as vec4s in the small-K matmul (#36229)](https://github.com/ggml-org/llama.cpp/commit/63471a77a56de326244279d12ada0619c8bc78d3) | jeffbolznv |
+| 2027-01-02 | [vulkan: use a constant head ratio for attention tiles with several to…](https://github.com/ggml-org/llama.cpp/commit/e2943ca4a1e2013329639bd1d51c0c80f803d0ad) | jeffbolznv |
+| 2027-01-02 | [cuda : add fused single-block radix TOP_K kernel (#36394)](https://github.com/ggml-org/llama.cpp/commit/b65beb749ecc59eb38139a82c4c473dda7c01584) | LLLeix |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

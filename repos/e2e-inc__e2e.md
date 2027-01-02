@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 15.5k |
-| 🍴 **Forks** | 920 |
-| 🐞 **Open issues + PRs** | [150](https://github.com/e2e-inc/e2e/issues) |
-| 💻 **Languages** | TypeScript 87% · Rust 11% |
+| 🍴 **Forks** | 923 |
+| 🐞 **Open issues + PRs** | [250](https://github.com/e2e-inc/e2e/issues) |
+| 💻 **Languages** | TypeScript 85% · Rust 13% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `e2e` `e2e-testing` `end-to-end-testing` `mobile` `mobile-testing` `playwright` `web` `ai-testing` `automation-testing` `qa` `test-automation` `testing` `testing-framework` `testing-tools` `ui-testing` `agentic-testing` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-07-22 |
 | 📦 **Latest release** | [@e2e-dev/core@0.26.1](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/core%400.26.1) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 186.8 MB |
+| 💾 **Size** | 187.0 MB |
 | 🌐 **Website** | https://e2e.com |
 
 ## 📦 Recent releases
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [fix(core): name the tool in tool-gap errors and replayed summaries (#…](https://github.com/e2e-inc/e2e/commit/2449c141ef333d40efd933f3c7aa75327540b7a2) | okwasniewski |
-| 2027-01-01 | [chore(deps): bump workspace dev dependencies (#4778)](https://github.com/e2e-inc/e2e/commit/ca9d2745c3da61b3c0190dd377329515fcd8ab3a) | e2e-oss-bot |
-| 2027-01-01 | [fix(runner): reuse worker fixtures for fragment imports under Node re…](https://github.com/e2e-inc/e2e/commit/a75c0082c37c18a727277bd7ad10fb6c25286fd4) | michal-e2e |
-| 2027-01-01 | [fix(e2e): refuse a second run into an output directory in use (#4584)](https://github.com/e2e-inc/e2e/commit/7e54b60945a142ebc41f0a12a987edd70b1bb55b) | ngocgiang99 |
-| 2027-01-01 | [docs: say when to use e2e and how it fits a Playwright suite (#4731)](https://github.com/e2e-inc/e2e/commit/656b54b4d7943d38921f015424458f63c800caf1) | michal-e2e |
-| 2027-01-01 | [perf(web,e2e): reduce Chromium CDP round trips and pre-warm multi-wor…](https://github.com/e2e-inc/e2e/commit/a83f8fd70ae9f5d955abdb7894252d1ad20ed26f) | Thimorrow |
-| 2027-01-01 | [fix(electron): respect WebContentsView visibility, covers, and drawin…](https://github.com/e2e-inc/e2e/commit/924b4070702e3b592f6413950df6923d7edb3de3) | kdy1 |
-| 2027-01-01 | [fix(e2e): wait for a readyPath that takes over 2 seconds to answer (#…](https://github.com/e2e-inc/e2e/commit/f999369fb5073b872f104aaec90e1bfe2a1566c3) | Toraastrta |
-| 2027-01-01 | [perf(core,mobile,dom): speed up redaction, locator resolution, and in…](https://github.com/e2e-inc/e2e/commit/8577acaafd7ed86c60dd8dfd67e91ca7d4980dc6) | Thimorrow |
-| 2027-01-01 | [fix(core): stop stale agent taps from opening the wrong row (#3764)](https://github.com/e2e-inc/e2e/commit/7f6483315edee1b02ba297b37f90ebb30995a09c) | michal-e2e |
+| 2027-01-02 | [perf(mobile-experimental): speed up iPhone session opens and prune ru…](https://github.com/e2e-inc/e2e/commit/33bcd3d478f5c19c9d12d4b53ed0b3959968e5b3) | okwasniewski |
+| 2027-01-02 | [fix(mobile-experimental): read Android model and legacy qemu props (#…](https://github.com/e2e-inc/e2e/commit/073107f282602708f2c585fabc9381be55ea9269) | okwasniewski |
+| 2027-01-02 | [fix(mobile-experimental): map closed sessions to INVALID_STATE (#5013)](https://github.com/e2e-inc/e2e/commit/c804e69787c958ab83b77eae46435ef9496580f3) | okwasniewski |
+| 2027-01-02 | [fix(mobile-experimental): treat custom-action bottom sheets as covers…](https://github.com/e2e-inc/e2e/commit/449e0d029ab193cc162bff974cb8d46b3f4b0534) | okwasniewski |
+| 2027-01-02 | [fix(mobile-experimental): accept foreign top activity in app's own ta…](https://github.com/e2e-inc/e2e/commit/c2bc32a255c9d2cea0c7490a5394b996a825cedd) | okwasniewski |
+| 2027-01-02 | [perf(mobile-experimental): capture iPhone video frames directly from …](https://github.com/e2e-inc/e2e/commit/8ca668b52cfe465ca57e278e0bf14ff623eb4036) | okwasniewski |
+| 2027-01-02 | [fix(expect): show buffer, search param, header, and form data content…](https://github.com/e2e-inc/e2e/commit/d0bc4272ca6ff47b97aee4861c9d0c925f71a4b9) | privanindivan |
+| 2027-01-02 | [docs(pt): sync upgrading and 4 more pages with English (#4894)](https://github.com/e2e-inc/e2e/commit/ec4c091e572fdb094c203117e83f8399203a9242) | eriveltonelias |
+| 2027-01-02 | [feat!: report busy mobile devices with DEVICE_BUSY error code (#5014)](https://github.com/e2e-inc/e2e/commit/6af4ab371cb839540207508f630de89f6cb4ef2a) | okwasniewski |
+| 2027-01-02 | [refactor(mobile-experimental)!: remove unused wire and masking fields…](https://github.com/e2e-inc/e2e/commit/0f670b3ba92025977ed2e7db7e4a548c733f6f90) | okwasniewski |
 
 [See all commits ↗](https://github.com/e2e-inc/e2e/commits)
 

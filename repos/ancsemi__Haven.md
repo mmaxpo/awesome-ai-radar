@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.3k |
-| 🍴 **Forks** | 137 |
-| 🐞 **Open issues + PRs** | [20](https://github.com/ancsemi/Haven/issues) |
+| 🍴 **Forks** | 139 |
+| 🐞 **Open issues + PRs** | [19](https://github.com/ancsemi/Haven/issues) |
 | 💻 **Languages** | JavaScript 83% · HTML 9% · CSS 7% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v4.34.0](https://github.com/ancsemi/Haven/releases/tag/v4.34.0) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 27.6 MB |
+| 💾 **Size** | 28.1 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
 ### [v4.35.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.35.0-beta.2) — Haven 4.35.0-beta.2 _(pre-release)_
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > This is an early access build. It has the same security fixes as Haven 4.34.0, so everyone on early access should update to it.
 > **Fixed**
@@ -45,7 +45,7 @@
 > Everything else is the same as 4.35.0-beta.1.
 
 ### [v4.34.0](https://github.com/ancsemi/Haven/releases/tag/v4.34.0) — Haven 4.34.0
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > This release has security fixes, so please update when you can. It also collects everything from the 4.34.0 early access builds.
 > Haven Desktop 1.11.0 comes out alongside it.
@@ -56,7 +56,7 @@
 > …
 
 ### [v4.35.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.35.0-beta.1) — Haven 4.35.0-beta.1 _(pre-release)_
-<sub>2026-12-30 · 2d ago</sub>
+<sub>2026-12-30 · 3d ago</sub>
 
 > Early access build, for servers with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image. It has everything in 4.34.0-beta.2, plus:
 > **Added**
@@ -67,7 +67,7 @@
 > …
 
 ### [v4.34.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.34.0-beta.2) — Haven 4.34.0-beta.2 _(pre-release)_
-<sub>2026-12-24 · 7d ago</sub>
+<sub>2026-12-24 · 8d ago</sub>
 
 > Early access build. It has everything in 4.34.0-beta.1, plus:
 > **Changed**
@@ -78,7 +78,7 @@
 > …
 
 ### [v4.34.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.34.0-beta.1) — Haven 4.34.0-beta.1 _(pre-release)_
-<sub>2026-12-24 · 8d ago</sub>
+<sub>2026-12-24 · 9d ago</sub>
 
 > Early access build. It has everything in 4.33.0, plus:
 > **Added**
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [Run opening channels, member lists and status on both databases (#6066)](https://github.com/ancsemi/Haven/commit/6ee6901b1d44d097f2124eefbefeac9eda2f9e44) | envention-steve |
+| 2027-01-02 | [Run channel tools and temporary channels on both databases (#6064)](https://github.com/ancsemi/Haven/commit/00d7b6098dd295cdffff0eafcf37836890ce835e) | envention-steve |
+| 2027-01-02 | [End a link in a message where its address ends (#6072)](https://github.com/ancsemi/Haven/commit/918b06c184c37bbb69eb3eebb3d2adf0d0aa894e) | Claniel |
+| 2027-01-02 | [Give the text box and channel list room on upright phones (#6071)](https://github.com/ancsemi/Haven/commit/108f80c948ed66849807e3d5bc58547cb3784c49) | Kuro-Yama |
 | 2026-12-31 | [Add webhooks, import and backups to the changelog (#6060)](https://github.com/ancsemi/Haven/commit/8a6d2effaecfeb6ff4d689b494209465406b9046) | ancsemi |
 | 2026-12-31 | [Run webhooks, import, templates and backups on both databases (#6060)](https://github.com/ancsemi/Haven/commit/81e292ba86c5bcfc03190eb150b16c173fc30b2b) | envention-steve |
 | 2026-12-31 | [Update the changelog for the merged database work](https://github.com/ancsemi/Haven/commit/83cc5bd2d457537b7e9e48bd32a0ec0515517c21) | ancsemi |
 | 2026-12-31 | [Match two Portuguese image hints to the English ones (#6061)](https://github.com/ancsemi/Haven/commit/fc2c41ba0aec97cf0e5751d840f5f6746a159d18) | ancsemi |
 | 2026-12-31 | [Skip two upload tests that Windows cannot run (#6057)](https://github.com/ancsemi/Haven/commit/73ec91e8e4e36e81704dbbf909ba7d37896a5f3a) | ancsemi |
 | 2026-12-31 | [Fix photos keeping their location when Windows locks the file](https://github.com/ancsemi/Haven/commit/fe2a16dab18dca634c8daab2fbf74ac8922fd183) | ancsemi |
-| 2026-12-31 | [Run joining, leaving, inviting and removing on both databases (#6058)](https://github.com/ancsemi/Haven/commit/2b5dd13147cbc570dd896774053a0eaf0883580a) | envention-steve |
-| 2026-12-31 | [Run search, media and scheduled messages on both databases (#6056)](https://github.com/ancsemi/Haven/commit/8d3820a12b30d6eb272ad2f79ce4e1501638662e) | envention-steve |
-| 2026-12-31 | [Run chat files, sounds, emojis and stickers on both databases (#6059)](https://github.com/ancsemi/Haven/commit/2484e2cbee28b3266c00d208ef70d9d1effd3987) | envention-steve |
-| 2026-12-31 | [Support AutoMod actions and media cache clearing on PostgreSQL (#6053)](https://github.com/ancsemi/Haven/commit/b94b13cfdc764b43e3172ca28aa24bd0881c0663) | Slyke |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

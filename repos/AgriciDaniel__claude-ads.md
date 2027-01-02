@@ -14,17 +14,19 @@
 | **Why it's worth a look** | Claude Code skill for paid-ads work across 12 ad platforms |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 12.2k |
 | 🍴 **Forks** | 1.8k |
-| 🐞 **Open issues + PRs** | [3](https://github.com/AgriciDaniel/claude-ads/issues) |
+| 🐞 **Open issues + PRs** | [5](https://github.com/AgriciDaniel/claude-ads/issues) |
 | 💻 **Languages** | Python 90% · JavaScript 6% · TypeScript 3% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `claude-code-skill` `ai-marketing` `ai` `marketing-automation` `open-source` `agent-skills` `google-ads` `meta-ads` `paid-advertising` `ppc` |
-| 🕒 **Last activity** | 2026-12-13 (19d ago) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v3.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v3.0.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |

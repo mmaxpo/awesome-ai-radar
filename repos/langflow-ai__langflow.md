@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 72% · TypeScript 21% · JavaScript 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `react-flow` `chatgpt` `large-language-models` `generative-ai` `agents` `multiagent` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2023-02-08 |
 | 📦 **Latest release** | [v1.14.1](https://github.com/langflow-ai/langflow/releases/tag/v1.14.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1817.1 MB |
+| 💾 **Size** | 1816.8 MB |
 | 🌐 **Website** | http://www.langflow.org |
 
 ## 📦 Recent releases
 
 ### [v1.14.1](https://github.com/langflow-ai/langflow/releases/tag/v1.14.1) — 1.14.1
-<sub>2026-12-15 · 16d ago</sub>
+<sub>2026-12-15 · 17d ago</sub>
 
 > **Component compatibility changes**
 > No acknowledged component contract breaks were found.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.14.0](https://github.com/langflow-ai/langflow/releases/tag/v1.14.0) — 1.14.0
-<sub>2026-12-08 · 23d ago</sub>
+<sub>2026-12-08 · 24d ago</sub>
 
 > **Component compatibility changes**
 > **ALTK Agent retirement in langflow**

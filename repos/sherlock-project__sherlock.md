@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.9k |
+| ⭐ **Stars** | 125.0k |
 | 🍴 **Forks** | 14.1k |
-| 🐞 **Open issues + PRs** | [175](https://github.com/sherlock-project/sherlock/issues) |
-| 💻 **Languages** | Python 99% |
+| 🐞 **Open issues + PRs** | [181](https://github.com/sherlock-project/sherlock/issues) |
+| 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `osint` `reconnaissance` `linux` `cli` `sherlock` `python3` `redteam` `tools` `information-gathering` `hacktoberfest` `python` `cybersecurity` `cti` `forensics` `infosec` `pentesting` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2018-12-24 |
 | 📦 **Latest release** | [v0.16.2](https://github.com/sherlock-project/sherlock/releases/tag/v0.16.2) — 2026-09-08 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 19.2 MB |
+| 💾 **Size** | 19.3 MB |
 | 🌐 **Website** | https://sherlockproject.org |
 
 ## 📦 Recent releases
@@ -67,16 +67,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-26 | [Merge pull request #3393 from rakeshsinghrawat107/remove/splits-io](https://github.com/sherlock-project/sherlock/commit/d6e51463ba69a6f6c9f97fe3054e689f8e3b1a3a) | ppfeister |
-| 2026-12-26 | [Add Splits.io to removed sites](https://github.com/sherlock-project/sherlock/commit/da5842c6ee1727bd25d6b037d8e40819d70a52f7) | rakeshsinghrawat107 |
-| 2026-12-26 | [Remove Splits.io from data.json](https://github.com/sherlock-project/sherlock/commit/12ee1892a174d26a97718151e79139ed4e2654be) | rakeshsinghrawat107 |
-| 2026-12-24 | [Merge pull request #3383 from sherlock-project/site-health-check](https://github.com/sherlock-project/sherlock/commit/27c8b92a817767c85a62943fefe798a7b71a67c8) | sdushantha |
-| 2026-12-24 | [Run the site health check at 11:00 UTC](https://github.com/sherlock-project/sherlock/commit/d09a46776478a2a081b8117f5ca7ebf6b071d62c) | sdushantha |
-| 2026-12-23 | [Add daily site health check](https://github.com/sherlock-project/sherlock/commit/d4e6f43406109e83b37986ec4c5f4c8c47bb6bc6) | sdushantha |
-| 2026-12-23 | [Merge pull request #3090 from juliosuas/fix/gnome-vcs-patched-clean](https://github.com/sherlock-project/sherlock/commit/c1c0fc811d4b816e41f28c501045fc6576d86e2a) | sdushantha |
-| 2026-12-23 | [Merge pull request #3381 from sherlock-project/improve-actions](https://github.com/sherlock-project/sherlock/commit/a860e538e9d02b862442cc752df2bbfb31f172e2) | sdushantha |
-| 2026-12-23 | [Stop testing on Python 3.10, which is end-of-life](https://github.com/sherlock-project/sherlock/commit/be9242a61e51bf3db44bb1cbfbeabe36fba62191) | sdushantha |
-| 2026-12-23 | [Reduce CI test matrix and run live tests once](https://github.com/sherlock-project/sherlock/commit/76dea2af2fd7f1624448b1b56e6725c3c04a7349) | sdushantha |
+| 2027-01-02 | [Require Python 3.11+ and update vulnerable dependencies (#3488)](https://github.com/sherlock-project/sherlock/commit/de9cbaab57f2bcd519e012d0172fc671d193045f) | matheusfelipeog |
+| 2027-01-02 | [Update GitHub Actions and pin workflow dependencies for improved secu…](https://github.com/sherlock-project/sherlock/commit/3df966a0fbbab7785dfd5249a53a78e47df4858f) | matheusfelipeog |
+| 2027-01-02 | [Remove Apify Actor integration (#3486)](https://github.com/sherlock-project/sherlock/commit/529c59098177112a64bcb297c97e44152b189796) | matheusfelipeog |
+| 2027-01-02 | [Merge pull request #3485 from sherlock-project/docs/update-copyright-…](https://github.com/sherlock-project/sherlock/commit/19ae8b6421a297dcbeee52321848add510b0ab4b) | matheusfelipeog |
+| 2027-01-02 | [chore(deps-dev): upgrade pytest to 9.2.0](https://github.com/sherlock-project/sherlock/commit/a67fed30085641348919a314bf59b7de7c53ec19) | matheusfelipeog |
+| 2027-01-02 | [fix(deps): update requests and urllib3 to address security vulnerabil…](https://github.com/sherlock-project/sherlock/commit/a2be941d6451e40a38282fca19a10834092c6534) | matheusfelipeog |
+| 2027-01-01 | [chore!: drop support for Python 3.9 and 3.10](https://github.com/sherlock-project/sherlock/commit/63980414609e1a3064fcadc447c16a4e18dad478) | matheusfelipeog |
+| 2027-01-01 | [chore: update gitignore and track poetry.lock](https://github.com/sherlock-project/sherlock/commit/b232511c5057522b74cb7b5e0ad4b4644f6e5bbc) | matheusfelipeog |
+| 2027-01-01 | [ci: pin Poetry to version 2.5.4 in GitHub Actions](https://github.com/sherlock-project/sherlock/commit/eef9c82dafe112f825c5cac51036e29e8cb44d59) | matheusfelipeog |
+| 2027-01-01 | [ci: upgrade GitHub Actions and pin each to a commit SHA](https://github.com/sherlock-project/sherlock/commit/080287b09e0cd4a73d37b2516a5cfb5ebd102b5e) | matheusfelipeog |
 
 [See all commits ↗](https://github.com/sherlock-project/sherlock/commits)
 

@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 69.2k |
 | 🍴 **Forks** | 6.0k |
-| 🐞 **Open issues + PRs** | [58](https://github.com/openinterpreter/openinterpreter/issues) |
+| 🐞 **Open issues + PRs** | [61](https://github.com/openinterpreter/openinterpreter/issues) |
 | 💻 **Languages** | Rust 97% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `coding-agent` `deepseek` `kimi` `qwen` `rust` `acp` `python` |
-| 🕒 **Last activity** | 2026-12-28 (4d ago) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2023-07-14 |
-| 📦 **Latest release** | [rust-v0.0.71](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71) — 2026-12-07 |
+| 📦 **Latest release** | [rust-v0.0.75](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.75) — 2027-01-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 427.8 MB |
+| 💾 **Size** | 428.1 MB |
 | 🌐 **Website** | https://www.openinterpreter.com/ |
 
 ## 📦 Recent releases
 
+### [rust-v0.0.75](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.75) — Interpreter Code 0.0.75
+<sub>2027-01-01 · today</sub>
+
+> **Interpreter Code 0.0.75**
+> **This version fixes a privacy problem. Please update.**
+> Interpreter Code is a fork of Codex, OpenAI's open source coding agent. Codex reports usage and feedback to OpenAI. When we made our version from it, some of that reporting was still switched on, and we missed it.
+> In those versions, the program sent usage data to OpenAI about a minute after it started, even with a local model and without signing in. This data did not contain your chats. If you used the /feedback command, your report went to OpenAI and not to us. Logs were included by default, and they can contain chat text.
+> 0.0.75 stops both. With a local model and no sign-in, it contacts no outside server. /feedback now goes to us, and logs are only included if you choose that.
+> We are sorry we did not catch this earlier.
+> …
+
 ### [rust-v0.0.71](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71) — Open Interpreter 0.0.71
-<sub>2026-12-07 · 25d ago</sub>
+<sub>2026-12-07 · 26d ago</sub>
 
 > **Open Interpreter 0.0.71**
 > **Models**
@@ -44,7 +55,7 @@
 > - Standard 0.0.71 Open Interpreter archives omit `llama-server` and GGUF model files. The optional llama.cpp engine download is not enabled in 0.0.71 because no release manifest is published for it. To use local GGUF models, supply a compatible `llama-server`.
 
 ### [rust-v0.0.70](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.70) — Open Interpreter 0.0.70
-<sub>2026-12-04 · 28d ago</sub>
+<sub>2026-12-04 · 29d ago</sub>
 
 > **Open Interpreter 0.0.70**
 > **Models**
@@ -73,17 +84,6 @@
 >   in this release.
 > **Release**
 > - Add a maximum yield time setting for code-mode cells.
-> …
-
-### [rust-v0.0.61](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.61) — Open Interpreter 0.0.61
-<sub>2026-11-11 · 1mo ago</sub>
-
-> **Open Interpreter 0.0.61**
-> **Models**
-> - No model-provider catalog or request-admission behavior changes are included
->   in this release.
-> **Release**
-> - Attest Linux Open Interpreter archives and their checksum manifest in the
 > …
 
 ## 🔨 Latest commits

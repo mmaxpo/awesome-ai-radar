@@ -26,22 +26,22 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.3.7](https://github.com/agno-agi/agno/releases/tag/v3.3.7) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 355.0 MB |
+| 💾 **Size** | 355.7 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
 ### [v3.3.7](https://github.com/agno-agi/agno/releases/tag/v3.3.7)
-<sub>2026-12-31 · yesterday</sub>
+<sub>2026-12-31 · 2d ago</sub>
 
 > _No notes._
 
 ### [v3.3.6](https://github.com/agno-agi/agno/releases/tag/v3.3.6)
-<sub>2026-12-23 · 8d ago</sub>
+<sub>2026-12-23 · 9d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -52,7 +52,7 @@
 > …
 
 ### [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5)
-<sub>2026-12-18 · 13d ago</sub>
+<sub>2026-12-18 · 14d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -63,7 +63,7 @@
 > …
 
 ### [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4)
-<sub>2026-12-14 · 17d ago</sub>
+<sub>2026-12-14 · 18d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -74,7 +74,7 @@
 > …
 
 ### [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3)
-<sub>2026-12-11 · 20d ago</sub>
+<sub>2026-12-11 · 21d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [feat: add a standalone tiktoken extra (#12802)](https://github.com/agno-agi/agno/commit/f68c2e1da859a14bd54e355b149e31d90e839548) | ashpreetbedi |
-| 2027-01-01 | [[cookbook] Add ViewChat OpenInference observability example (#12783)](https://github.com/agno-agi/agno/commit/665830a3d6ceaac951d3408401d200e0142a3e09) | uriva |
-| 2027-01-01 | [feat: discover, ingest and refresh selected knowledge pages (#12788)](https://github.com/agno-agi/agno/commit/d3665b3700a5df435cb77378d81c7277274ce13c) | ashpreetbedi |
-| 2026-12-31 | [feat: add WebsiteKnowledge for synchronized website search and readin…](https://github.com/agno-agi/agno/commit/f4c67f9754b6dc0fe6686e6aaa3a5b961a148ee0) | ashpreetbedi |
-| 2026-12-31 | [fix: persist cancellation of queued workflow continuations (#12792)](https://github.com/agno-agi/agno/commit/5a08836a2ff6f4268112ad4f93175429e97bf59a) | kausmeows |
-| 2026-12-31 | [fix: populate session_state on TeamRunCompletedEvent (#7671)](https://github.com/agno-agi/agno/commit/f77990f802c670e022a32976353f08c925565791) | rodrigocoliveira |
-| 2026-12-31 | [fix: forward limit as keyword argument in Reranker.arerank (#12242)](https://github.com/agno-agi/agno/commit/f5a928e4f3b3903c3976ddec9a86578d34777219) | themanoj-025 |
-| 2026-12-31 | [[fix] Sort SQLite knowledge contents with asc()/desc() (#12641)](https://github.com/agno-agi/agno/commit/7553dd73e591087433e4b029712b6e1fe6a50f9d) | kun654 |
-| 2026-12-31 | [cookbook: Add Unstructured Transform MCP example for hosted document …](https://github.com/agno-agi/agno/commit/4edb8ccccdf01bf72d4a7acf06cf4521e11360d9) | ryannikolaidis |
-| 2026-12-31 | [chore: release 3.3.7 (#12780)](https://github.com/agno-agi/agno/commit/10852708ffd69dcdc11dafb07d81c5c8bfb041b0) | ysolanky |
+| 2027-01-02 | [feat: provision AWS AgentCore sandboxes with agnoctl (#12822)](https://github.com/agno-agi/agno/commit/b408280f1539441572711c63345e46d6aac28d7c) | ashpreetbedi |
+| 2027-01-02 | [fix: forward scalar workflow results to agent and team steps (#12836)](https://github.com/agno-agi/agno/commit/50649ceafce5a1b0f12f3a41817ff44618624fc4) | kausmeows |
+| 2027-01-02 | [refactor: rename AgentOS docs_enabled to api_docs (#12819)](https://github.com/agno-agi/agno/commit/a08f1e73c7bd85886561a8eb87201522bc06aab2) | ashpreetbedi |
+| 2027-01-02 | [feat: refresh managed knowledge through AgentOS, Python and the CLI (…](https://github.com/agno-agi/agno/commit/693b918a3f70bc4145961cc1748b2c13d538ce4c) | ashpreetbedi |
+| 2027-01-02 | [feat: discover Compose bindings and verify AgentOS on up and check (#…](https://github.com/agno-agi/agno/commit/0bfa17f678859010b584f0afa11aa71588487996) | ashpreetbedi |
+| 2027-01-02 | [feat: support a trusted client IP header for PublicSurface rate limit…](https://github.com/agno-agi/agno/commit/6964b385f79bc4c7ac0409b1e024eb2b8a9bc507) | ashpreetbedi |
+| 2027-01-01 | [fix: default the PublicSurface rate-limit namespace (#12817)](https://github.com/agno-agi/agno/commit/f73a19be6355ef9a5ba5481573623a54b62e9ecf) | ashpreetbedi |
+| 2027-01-01 | [fix: pin citations to page evidence returned by filesystem tools (#12…](https://github.com/agno-agi/agno/commit/8983953d399ba86a5c131d24ee82a82c31ee5cac) | ashpreetbedi |
+| 2027-01-01 | [feat: budget page context for WebsiteKnowledge and DocsKnowledge (#12…](https://github.com/agno-agi/agno/commit/57e70c1292ce0ed0ec927a50d597eb3460a134e2) | ashpreetbedi |
+| 2027-01-01 | [feat: manage shared knowledge through Super Agent (#12790)](https://github.com/agno-agi/agno/commit/0dbdb6a781ce79d5568af3b590fd9e623aaebef4) | ashpreetbedi |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

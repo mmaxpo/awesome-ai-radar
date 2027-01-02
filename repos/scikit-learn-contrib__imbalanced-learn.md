@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 7.2k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [142](https://github.com/scikit-learn-contrib/imbalanced-learn/issues) |
+| 🐞 **Open issues + PRs** | [146](https://github.com/scikit-learn-contrib/imbalanced-learn/issues) |
 | 💻 **Languages** | Python 98% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |

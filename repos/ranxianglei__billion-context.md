@@ -21,21 +21,21 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 9.9k |
-| 🍴 **Forks** | 803 |
-| 🐞 **Open issues + PRs** | [2.6k](https://github.com/ranxianglei/billion-context/issues) |
+| 🍴 **Forks** | 805 |
+| 🐞 **Open issues + PRs** | [2.9k](https://github.com/ranxianglei/billion-context/issues) |
 | 💻 **Languages** | TypeScript 95% · JavaScript 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-08-06 |
 | 📦 **Latest release** | [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219) — 2026-12-06 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 126.0 MB |
+| 💾 **Size** | 125.2 MB |
 
 ## 📦 Recent releases
 
 ### [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219)
-<sub>2026-12-06 · 26d ago</sub>
+<sub>2026-12-06 · 27d ago</sub>
 
 > **What's Changed**
 > * [PR] kernel: Remove crush tool result rewriter (owner directive) — mark config keys as INERT, synchronously remove invariant- | kernel: 移除 crush 工具结果重写器（owner 指令）— 配置键 INERT 化，invariant-judge 豁免同步删除 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7966
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [Merge pull request #9937 from ranxianglei/fix/probe-lookalike-uniquen…](https://github.com/ranxianglei/billion-context/commit/8d1703b51e06a652ad5bbe881bd85872021e918c) | ranxianglei |
-| 2027-01-01 | [fix(egress): exclude tool look-alikes from the anchor uniqueness coun…](https://github.com/ranxianglei/billion-context/commit/0817456a1678c537357e4dc201b509e135c8dea6) | ranxianglei |
-| 2027-01-01 | [Merge pull request #9931 from ranxianglei/feat/log-error-filter](https://github.com/ranxianglei/billion-context/commit/6c30371a9ac61eed3d5b08b3b16aa591c6d9ff7b) | ranxianglei |
-| 2027-01-01 | [Merge pull request #9933 from ranxianglei/fix/probe-skip-tool-msg-anc…](https://github.com/ranxianglei/billion-context/commit/1b2d3d3b9da766586012b15b6030564c2450c8eb) | ranxianglei |
-| 2027-01-01 | [fix(egress): skip duplicated docstring look-alike anchors on tool-res…](https://github.com/ranxianglei/billion-context/commit/116fa5ba5c97f4c256b37d3952ba036449e34dd2) | ranxianglei |
-| 2027-01-01 | [fix(logs): review round-1 — theme-var reds + order-independent combin…](https://github.com/ranxianglei/billion-context/commit/837ae99ad4cd55afd78b7bdaa426454e5ce30a12) | ranxianglei |
-| 2027-01-01 | [feat(logs): errors-only filter + red marking of [error] rows — level=…](https://github.com/ranxianglei/billion-context/commit/efb619865d94e8b1a588bb8f9d4d03e8d8fa1aed) | ranxianglei |
-| 2027-01-01 | [Merge pull request #9914 from ranxianglei/test/9732-migrate-issue1086](https://github.com/ranxianglei/billion-context/commit/c7860a067b39b9c6d781caf46d579a5affb58ec3) | ranxianglei |
-| 2027-01-01 | [Merge pull request #9909 from ranxianglei/test/9732-scope-preflight-4…](https://github.com/ranxianglei/billion-context/commit/cfe7dc4ce76dbef017f49c91c1bc321955cd2ad3) | ranxianglei |
-| 2027-01-01 | [Merge pull request #9908 from ranxianglei/test/9732-migrate-batch3](https://github.com/ranxianglei/billion-context/commit/1aa1d294f1a2df538bf4a704b68f5c573a6b14d3) | ranxianglei |
+| 2027-01-02 | [Merge pull request #10204 from ranxianglei/fix/9963-recommend-plan-ga…](https://github.com/ranxianglei/billion-context/commit/b3401c35fa527c59e756a16b7f79299a6e524b41) | ranxianglei |
+| 2027-01-02 | [fix(egress): #9963 root fix — recommendation builds on the exact fold…](https://github.com/ranxianglei/billion-context/commit/c9fd81fab6b2ceddf96783a4abc478f46def1b86) | ranxianglei |
+| 2027-01-02 | [fix(kernel): #9963 root fix — recommendation IS the fold plan output …](https://github.com/ranxianglei/billion-context/commit/8e185887b5f74b0ebdbd889e245c9a06271ab2a0) | ranxianglei |
+| 2027-01-02 | [Merge pull request #10165 from ranxianglei/fix/degenerate-output-budget](https://github.com/ranxianglei/billion-context/commit/6976813d1a1d11fe09ebf3e31f645a34b362a132) | ranxianglei |
+| 2027-01-02 | [Merge pull request #10201 from ranxianglei/fix/9963-noop-recovery-ant…](https://github.com/ranxianglei/billion-context/commit/51cb8001814381eb5dcea9cb04c7bc05a39447d2) | ranxianglei |
+| 2027-01-02 | [fix(stream): no-op recovery offer must not re-advertise the rejected …](https://github.com/ranxianglei/billion-context/commit/5290ae261805746dd6f0eac6ec685da814e130d0) | ranxianglei |
+| 2027-01-02 | [Merge pull request #10197 from ranxianglei/fix/receipt-visible-anchor](https://github.com/ranxianglei/billion-context/commit/179cd7f2179c289117172f0cb751d7d5ed577820) | ranxianglei |
+| 2027-01-02 | [test(#9963): B#1 reversed — compress marker carries the visible recei…](https://github.com/ranxianglei/billion-context/commit/3c1179f2d1b34e15103d61a978143fb923e7895d) | ranxianglei |
+| 2027-01-02 | [fix(loop): visible receipt anchor on the compress marker (#9963/#1001…](https://github.com/ranxianglei/billion-context/commit/2eaf61424523a44351db03cbab8bdd7615a67d4e) | ranxianglei |
+| 2027-01-02 | [Merge pull request #10173 from ranxianglei/fix/fold-carrier-role-turn…](https://github.com/ranxianglei/billion-context/commit/7138547841266e32f44540951f328ec3c24c5a67) | ranxianglei |
 
 [See all commits ↗](https://github.com/ranxianglei/billion-context/commits)
 

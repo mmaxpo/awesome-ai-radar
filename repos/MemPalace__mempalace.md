@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.2k |
+| ⭐ **Stars** | 61.3k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [604](https://github.com/MemPalace/mempalace/issues) |
+| 🐞 **Open issues + PRs** | [613](https://github.com/MemPalace/mempalace/issues) |
 | 💻 **Languages** | Python 94% · JavaScript 2% · Rust 1% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chromadb` `llm` `mcp` `memory` `python` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-04-05 |
 | 📦 **Latest release** | [v3.12.1](https://github.com/MemPalace/mempalace/releases/tag/v3.12.1) — 2026-12-25 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 37.4 MB |
+| 💾 **Size** | 37.5 MB |
 | 🌐 **Website** | http://mempalaceofficial.com/ |
 
 ## 📦 Recent releases
 
 ### [v3.12.1](https://github.com/MemPalace/mempalace/releases/tag/v3.12.1) — v3.12.1 — new installs work again
-<sub>2026-12-25 · 7d ago</sub>
+<sub>2026-12-25 · 8d ago</sub>
 
 > MemPalace 3.12.1 fixes new installs. 3.12.0 set no upper limit on `tokenizers`, so on Python 3.11 and newer a fresh install picks tokenizers 1.0, and every command that embeds text fails, including mining and search. Nothing else changes from 3.12.0.
 > **Bug fixes**

@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 39% · TypeScript 20% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 373.7 MB |
+| 💾 **Size** | 372.5 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [fix(jobs): exclude Coupang's internal-transfer board (#2473)](https://github.com/davila7/claude-code-templates/commit/9b9b93cbbb188f046af18aa828929ad7bcb34d46) | davila7 |
+| 2027-01-02 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/9eb5ea528df84a40c29aeb61388b38a0e5408d0b) | github-actions[bot] |
+| 2027-01-02 | [feat: discover jobs and certifications with Exa, read courses from Cl…](https://github.com/davila7/claude-code-templates/commit/ef4bdfb6574be28d504e13ed01d5f4b683e74cdc) | davila7 |
+| 2027-01-01 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/5f9af00cc8687559e405dcab2e6062e3f738b0fb) | github-actions[bot] |
+| 2027-01-01 | [feat(skills): add audit-supabase-security (#2465)](https://github.com/davila7/claude-code-templates/commit/f502dc6c84412324cb5edbaac0401c14805e60dc) | davila7 |
 | 2027-01-01 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/76a04bcc436142459417fab9fe91fb121df967eb) | github-actions[bot] |
 | 2027-01-01 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/3e62155cdfbe5a55420b2a6dffaf83c9f6161604) | github-actions[bot] |
 | 2026-12-31 | [1.35.3](https://github.com/davila7/claude-code-templates/commit/8fdceafc6772d135314bfebaa02d473261a6a0bc) | davila7 |
 | 2026-12-31 | [fix(cli): install only names the catalog resolves; retire --chats](https://github.com/davila7/claude-code-templates/commit/7427bcebaa653d9126df2d7443fefa400dbefdcc) | claude |
 | 2026-12-31 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/750ee5d6db9717f760212a88169580b12820dd5b) | github-actions[bot] |
-| 2026-12-31 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/79fc13725010f80869dc365af359bd1511d09bfb) | github-actions[bot] |
-| 2026-12-31 | [fix(catalog): keep install paths to plain category/name (#2451)](https://github.com/davila7/claude-code-templates/commit/53c2535356b526709d27c397cd79da90aa314e77) | davila7 |
-| 2026-12-31 | [chore(components): retire 13 low-use components (#2452)](https://github.com/davila7/claude-code-templates/commit/3f068867dd170ffa48bfd2c70e4446b19613faf4) | davila7 |
-| 2026-12-31 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/6d10e1b4e0bc8d0e169913ec69b012109be788eb) | github-actions[bot] |
-| 2026-12-31 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/a128f3d55fb30b50fbf32cbc36ed1eb434e470d7) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

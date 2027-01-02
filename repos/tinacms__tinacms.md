@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.9k |
-| 🍴 **Forks** | 776 |
-| 🐞 **Open issues + PRs** | [505](https://github.com/tinacms/tinacms/issues) |
+| 🍴 **Forks** | 778 |
+| 🐞 **Open issues + PRs** | [507](https://github.com/tinacms/tinacms/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `cms` `nextjs` `react` `content-management-system` `tinacms` `markdown` `typescript` `tina` `forestry` |
-| 🕒 **Last activity** | 2026-12-31 (yesterday) |
+| 🕒 **Last activity** | 2026-12-31 (2d ago) |
 | 📅 **Created** | 2019-07-23 |
 | 📦 **Latest release** | [next-tinacms-cloudinary@27.0.7](https://github.com/tinacms/tinacms/releases/tag/next-tinacms-cloudinary%4027.0.7) — 2026-12-29 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [next-tinacms-cloudinary@27.0.7](https://github.com/tinacms/tinacms/releases/tag/next-tinacms-cloudinary%4027.0.7)
-<sub>2026-12-29 · 3d ago</sub>
+<sub>2026-12-29 · 4d ago</sub>
 
 > **Patch Changes**
 > - [`ba7c466`](https://github.com/tinacms/tinacms/commit/ba7c466db4fd4c3412e084bb0b5df292b286558f) Thanks [@joshbermanssw](https://github.com/joshbermanssw)! - Tidy the output when listing Cloudinary media fails.
@@ -44,7 +44,7 @@
 > This release fixes a security issue: the Cloudinary API secret could be written to server logs when listing media failed. See [GHSA-9g9g-2pxq-cwcg](https://github.com/tinacms/tinacms/security/advisories/GHSA-9g9g-2pxq-cwcg) for the affected versions and what to do.
 
 ### [@tinacms/schema-tools@2.11.1](https://github.com/tinacms/tinacms/releases/tag/%40tinacms/schema-tools%402.11.1)
-<sub>2026-12-29 · 3d ago</sub>
+<sub>2026-12-29 · 4d ago</sub>
 
 > **Patch Changes**
 > - [#8202](https://github.com/tinacms/tinacms/pull/8202) [`9f2e501`](https://github.com/tinacms/tinacms/commit/9f2e501feec20c195e7f54fe746d406a714c5249) Thanks [@joshbermanssw](https://github.com/joshbermanssw)! - Add `loadTinaLock` to read v3 and v4 locks and `buildV4GraphQL` to build an indexable schema from v4 collections.
@@ -55,7 +55,7 @@
 > …
 
 ### [@tinacms/mdx@2.4.3](https://github.com/tinacms/tinacms/releases/tag/%40tinacms/mdx%402.4.3)
-<sub>2026-12-29 · 3d ago</sub>
+<sub>2026-12-29 · 4d ago</sub>
 
 > **Patch Changes**
 > - [#8194](https://github.com/tinacms/tinacms/pull/8194) [`08a287d`](https://github.com/tinacms/tinacms/commit/08a287d63b011edd4bc63675af13542ea455fbd8) Thanks [@joshbermanssw](https://github.com/joshbermanssw)! - Preserve rich-text embeds and shortcodes when saving MDX. When an embed cannot be edited safely, Tina keeps the original source and identifies the affected embed.
@@ -63,7 +63,7 @@
 >   - @tinacms/schema-tools@2.11.1
 
 ### [@tinacms/graphql@4.2.0](https://github.com/tinacms/tinacms/releases/tag/%40tinacms/graphql%404.2.0)
-<sub>2026-12-29 · 3d ago</sub>
+<sub>2026-12-29 · 4d ago</sub>
 
 > **Minor Changes**
 > - [#8202](https://github.com/tinacms/tinacms/pull/8202) [`9f2e501`](https://github.com/tinacms/tinacms/commit/9f2e501feec20c195e7f54fe746d406a714c5249) Thanks [@joshbermanssw](https://github.com/joshbermanssw)! - Add `loadTinaLock` to read v3 and v4 locks and `buildV4GraphQL` to build an indexable schema from v4 collections.
@@ -74,7 +74,7 @@
 > …
 
 ### [create-tina-app@2.2.6](https://github.com/tinacms/tinacms/releases/tag/create-tina-app%402.2.6)
-<sub>2026-12-21 · 10d ago</sub>
+<sub>2026-12-21 · 11d ago</sub>
 
 > **Patch Changes**
 > - [#8195](https://github.com/tinacms/tinacms/pull/8195) [`4135c5b`](https://github.com/tinacms/tinacms/commit/4135c5b8a655b3cf6c8e29581aff9473bbfbcf1d) Thanks [@joshbermanssw](https://github.com/joshbermanssw)! - Add the `TinaDocs (Astro)` starter (`--template tina-docs-astro`). Also keep the chosen theme when scaffolding a TinaDocs starter, and drop a starter's `packageManager` field when you pick a different package manager.

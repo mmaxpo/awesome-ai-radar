@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 15.2k |
 | 🍴 **Forks** | 1.3k |
-| 🐞 **Open issues + PRs** | [4](https://github.com/microsoft/playwright-python/issues) |
+| 🐞 **Open issues + PRs** | [2](https://github.com/microsoft/playwright-python/issues) |
 | 💻 **Languages** | Python 92% · HTML 4% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `playwright` `chromium` `firefox` `webkit` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.66.1](https://github.com/microsoft/playwright-python/releases/tag/v1.66.1)
-<sub>2026-12-18 · 13d ago</sub>
+<sub>2026-12-18 · 14d ago</sub>
 
 > **Highlights**
 > The bundled Node.js of the Python driver is updated from 26.15.0 to 26.15.1.
@@ -45,7 +45,7 @@
 > - Mozilla Firefox 162.0.1
 
 ### [v1.66.0](https://github.com/microsoft/playwright-python/releases/tag/v1.66.0)
-<sub>2026-12-10 · 21d ago</sub>
+<sub>2026-12-10 · 22d ago</sub>
 
 > **🔌 Connect to a browser profile**
 > [`browser_type.connect_over_cdp()`](https://playwright.dev/python/docs/api/class-browsertype#browser-type-connect-over-cdp) now accepts `extension://` URLs to connect through the [Playwright Extension](https://chromewebstore.google.com/detail/playwright-extension/mmlmfjhmonkocbjadbfplnigmagldckm). The browser opens the extension's connect page, where you select the tabs to share:
@@ -86,6 +86,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-01 | [fix(tests): honor launch options in CDP session close test (#3462)](https://github.com/microsoft/playwright-python/commit/1c7c04882fd97b936fa8ca831a378e526204dc87) | microsoft-playwright-automation[bot] |
+| 2027-01-01 | [chore: roll Playwright to 1.67.0-next (caf60ae7e9) (#3460)](https://github.com/microsoft/playwright-python/commit/2a4e440f4b30183ab04e4c85ed29d72e2f9e1086) | microsoft-playwright-automation[bot] |
 | 2026-12-31 | [build(deps): bump the actions group with 2 updates (#3458)](https://github.com/microsoft/playwright-python/commit/3c0185426a1892c06dd6c9b2b7235f0bf173656a) | dependabot[bot] |
 | 2026-12-31 | [build(deps): bump types-pyyaml from 6.0.12.20261217 to 6.0.12.2026122…](https://github.com/microsoft/playwright-python/commit/db3c7cb1de95b8003ecf8b6cf1c62369c7438bda) | dependabot[bot] |
 | 2026-12-30 | [fix(asyncio): bound task-boundary waits on busy event loops (#3453)](https://github.com/microsoft/playwright-python/commit/2656b936674aa8cf0dfbd81efab33d64811cf620) | microsoft-playwright-automation[bot] |
@@ -94,8 +96,6 @@
 | 2026-12-28 | [chore: roll Playwright to 1.67.0-next (854ed01775) (#3446)](https://github.com/microsoft/playwright-python/commit/293a36f84b56230a461fac18b9dd124ef2dbada1) | microsoft-playwright-automation[bot] |
 | 2026-12-26 | [chore: roll Playwright to 1.67.0-next (d1e04e6a12) (#3445)](https://github.com/microsoft/playwright-python/commit/6990114dc5b88fb0968d8f5b2743a241d22ce34d) | microsoft-playwright-automation[bot] |
 | 2026-12-24 | [build(deps): bump types-pyyaml from 6.0.12.20261206 to 6.0.12.2026121…](https://github.com/microsoft/playwright-python/commit/cea79a3a9c87bbdb2e71936fdae3d73921375ecb) | dependabot[bot] |
-| 2026-12-24 | [fix(clock): preserve exact datetime milliseconds (#3440)](https://github.com/microsoft/playwright-python/commit/c8314a9108e3f925ad0d3055b16b152e379d3b51) | microsoft-playwright-automation[bot] |
-| 2026-12-24 | [build(deps): bump mypy from 2.4.0 to 2.5.0 (#3441)](https://github.com/microsoft/playwright-python/commit/1fe8973b5922e96f6c762de846ac8452fc015b0c) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/microsoft/playwright-python/commits)
 

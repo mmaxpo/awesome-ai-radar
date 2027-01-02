@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 28.1k |
 | 🍴 **Forks** | 2.3k |
-| 🐞 **Open issues + PRs** | [63](https://github.com/google/skills/issues) |
+| 🐞 **Open issues + PRs** | [62](https://github.com/google/skills/issues) |
 | 💻 **Languages** | Python 88% · Shell 7% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `google` `googlecloud` `skills` |
-| 🕒 **Last activity** | 2026-12-31 (yesterday) |
+| 🕒 **Last activity** | 2026-12-31 (2d ago) |
 | 📅 **Created** | 2026-03-31 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

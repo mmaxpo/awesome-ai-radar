@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 84.8k |
+| ⭐ **Stars** | 84.9k |
 | 🍴 **Forks** | 15.4k |
-| 🐞 **Open issues + PRs** | [104](https://github.com/rohitg00/ai-engineering-from-scratch/issues) |
+| 🐞 **Open issues + PRs** | [106](https://github.com/rohitg00/ai-engineering-from-scratch/issues) |
 | 💻 **Languages** | Python 38% · JavaScript 29% · TypeScript 15% · HTML 9% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `ai-engineering` `computer-vision` `course` `deep-learning` `from-scratch` `llm` `machine-learning` `mcp` `python` `reinforcement-learning` `rust` `tutorial` `typescript` `rea` `dsh` `agent-swarm` `genai` |
-| 🕒 **Last activity** | 2026-12-31 (today) |
+| 🕒 **Last activity** | 2026-12-31 (yesterday) |
 | 📅 **Created** | 2026-03-18 |
 | 📦 **Latest release** | [v2026.12.2](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.2) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2026.12.2](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.2) — Edition 2026.12.2: AWS and Google Cloud Labs, RAG Guides and Free Credits
-<sub>2026-12-18 · 14d ago</sub>
+<sub>2026-12-18 · 15d ago</sub>
 
 > You can now prepare for 11 AWS and 7 Google Cloud certifications. Try a model rollout, test a refund bot against its sources or watch gradient descent overshoot on the homepage.
 > [Choose a track](https://aiengineeringfromscratch.com/certifications) · [Browse 542 course lessons](https://aiengineeringfromscratch.com/catalog) · [Find free credits](https://aiengineeringfromscratch.com/free-credits)
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.12.1](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.1) — Edition 2026.12.1: SGLang 1.0, Trace Replay and Agent-Ready Pages
-<sub>2026-12-06 · 25d ago</sub>
+<sub>2026-12-06 · 26d ago</sub>
 
 > The SGLang manual moves to SGLang 1.0 with fresh measurements on two L4 GPUs. You can now load your own agent traces and benchmark records into the 3D machine pages. The site answers agents better: Markdown, JSON errors and clearer 404s. Quiz answers no longer give themselves away by length.
 > [Start learning](https://aiengineeringfromscratch.com) · [SGLang 101](https://aiengineeringfromscratch.com/manual-sglang-101) · [Learning paths](https://aiengineeringfromscratch.com/learning-paths)

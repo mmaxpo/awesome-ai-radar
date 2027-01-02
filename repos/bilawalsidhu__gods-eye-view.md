@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 71.0k |
+| ⭐ **Stars** | 71.1k |
 | 🍴 **Forks** | 14.1k |
-| 🐞 **Open issues + PRs** | [415](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [418](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-06-22 |
-| 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
+| 📦 **Latest release** | [v0.4.1](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.1) — 2027-01-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 375.8 MB |
+| 💾 **Size** | 375.6 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
+### [v0.4.1](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.1) — v0.4.1 — Fresh Satellite Imagery, Satellite Passes, and Themes
+<sub>2027-01-02 · today</sub>
+
+> v0.4.1 turns the globe into a place to work. Browse Sentinel-2 days at 10 m and compare two of them; ask when a satellite will next pass over a place, or which ones can image it; draw an area or import a Shapefile and see what is inside it; and ask for places the way you would say it ("hospitals near active fires in Portugal"). The interface now has one look, with four color themes, 38 new Data Library entries and five new camera packs on by default come with it, and the map does far less work per frame.
+> **Recent Imagery at 10 m**
+> <img width="1600" alt="Recent Imagery comparing two Sentinel-2 days over Denver: snow on 8 December against bare ground on 28 December, with the list of days beside the map" src="https://github.com/bilawalsidhu/gods-eye-view/releases/download/v0.4.1/recent-imagery.png" />
+> Recent Imagery now reads Sentinel-2 at 10 m, straight from the public scenes, for boxes up to 200 km a side. Open it from **Tools**, from a site's card with **Recent imagery here**, or from the row Context shows when the view has a clear day.
+> - **Clear days first.** A day is judged by the cloud over your box, not over the whole scene. **Max cloud** hides cloudy days, a button hatches the clouds over the shown day, and when the last 30 days hold no clear one it looks back 90.
+> - **Compare two days**, or a day against the basemap, with a swipe. A single day drapes on Google 3D without switching the map.
+> …
+
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 28d ago</sub>
+<sub>2026-12-04 · 29d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -79,31 +90,20 @@
 > - **Embed mode.** `?embed=1` shows the globe alone for pages that frame the app.
 > …
 
-### [v0.1.1](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.1.1) — v0.1.1 — Installation and live-data fixes
-<sub>2026-09-01 · 4mo ago</sub>
-
-> v0.1.1 is a reliability patch for one-click setup and live-data ingestion.
-> **Fixed**
-> - **Pinokio setup:** Completed clean installs now expose **Start** instead of returning to **Install**.
-> - **macOS keyless launch:** `./scripts/dev-fresh.sh` no longer crashes under the stock Bash 3.2 runtime when no provider keys are exported.
-> - **Active Fires:** All three VIIRS source batches are retained when global record counts exceed the JavaScript engine's argument limit.
-> - **GBFS safety:** Response-size limits are now measured in bytes, including multi-byte upstream payloads.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [Merge pull request #2784 from bilawalsidhu/perf/detection-off-view](https://github.com/bilawalsidhu/gods-eye-view/commit/7ed3eda068f5645d9d267e81835d885e131ccb98) | samehkhamis |
-| 2027-01-01 | [style: format detectionOffView.js](https://github.com/bilawalsidhu/gods-eye-view/commit/13ffe0090fdd026263c4acce37232e1abe5b19c3) | samehkhamis |
-| 2027-01-01 | [test(detection): a pan at one height over the contacts outside the view](https://github.com/bilawalsidhu/gods-eye-view/commit/8ff3b289d2562a17d33f858566bb8d4ee483e18e) | samehkhamis |
-| 2027-01-01 | [perf(detection): no second walk where no layer gives a source](https://github.com/bilawalsidhu/gods-eye-view/commit/d392f4a97195fc63841c81abd819577007409bdc) | samehkhamis |
-| 2027-01-01 | [fix(detection): a high contact with a wide bracket is noted wherever …](https://github.com/bilawalsidhu/gods-eye-view/commit/cfe0770f7cc2accb9d01f1c8b8a58e621df99311) | samehkhamis |
-| 2027-01-01 | [docs: changelog for contacts outside the view](https://github.com/bilawalsidhu/gods-eye-view/commit/b866e35bc9ec7be828644c51b5df0d51fb5dad85) | samehkhamis |
-| 2027-01-01 | [perf(detection): pass over contacts well outside the view](https://github.com/bilawalsidhu/gods-eye-view/commit/c476a56dd624efe0391c148802644b127c82b939) | samehkhamis |
-| 2027-01-01 | [Merge pull request #2783 from bilawalsidhu/perf/fires-zoom-in-parts](https://github.com/bilawalsidhu/gods-eye-view/commit/fa1b31305cb19ff07a1b903303a967a8352a719b) | samehkhamis |
-| 2027-01-01 | [perf(firms): an application may have the fires of a closer view liste…](https://github.com/bilawalsidhu/gods-eye-view/commit/c81e1cea93d6b944b55502de0725a5bc2867fea4) | samehkhamis |
-| 2027-01-01 | [docs(changelog): fires in a closer view](https://github.com/bilawalsidhu/gods-eye-view/commit/fe51b0cc1a77305003ce25db965dac4640bf7e09) | samehkhamis |
+| 2027-01-01 | [chore(release): prepare v0.4.1](https://github.com/bilawalsidhu/gods-eye-view/commit/1f0d6ba279f0330c2d5051bc0b5c0639017abe65) | samehkhamis |
+| 2027-01-01 | [Merge pull request #2789 from bilawalsidhu/fix/ship-type-codes-in-que…](https://github.com/bilawalsidhu/gods-eye-view/commit/d793ae4165b566a797fd55c84deaddd685770e6c) | samehkhamis |
+| 2027-01-01 | [fix(voice): match a ship type by its code as well as its words](https://github.com/bilawalsidhu/gods-eye-view/commit/02adc3e258573cf6dde2aaa9b7cc730f2afedf42) | samehkhamis |
+| 2027-01-01 | [docs(changelog): add the fragment for #2789](https://github.com/bilawalsidhu/gods-eye-view/commit/0f36e32d662983135484bdab1c80d9402943dcbc) | samehkhamis |
+| 2027-01-01 | [fix(voice): "show only tankers" matches the ship type codes live feed…](https://github.com/bilawalsidhu/gods-eye-view/commit/272472d738e38987069dff3fd58a4465cb6542e5) | samehkhamis |
+| 2027-01-01 | [Merge pull request #2788 from bilawalsidhu/fix/vessels-row-after-zoom](https://github.com/bilawalsidhu/gods-eye-view/commit/54510d421586b5ef0b0bfc1e2fccef2cbb2d1140) | samehkhamis |
+| 2027-01-01 | [docs(changelog): add the fragment for #2788](https://github.com/bilawalsidhu/gods-eye-view/commit/d4501ece584335b50b747f1d0b4776578485f7cb) | samehkhamis |
+| 2027-01-01 | [fix(vessels): the layer row says at once that ships have loaded](https://github.com/bilawalsidhu/gods-eye-view/commit/905282fefb2214cdea4ceec273668f0282bae683) | samehkhamis |
+| 2027-01-01 | [Merge pull request #2785 from bilawalsidhu/feat/open-waters-follows-view](https://github.com/bilawalsidhu/gods-eye-view/commit/f315893b160d3bd0c6abaa98056fb1117d123521) | samehkhamis |
+| 2027-01-01 | [fix(voice): refuse a count when every layer asked about needs a close…](https://github.com/bilawalsidhu/gods-eye-view/commit/ec04ebce0ca569d713af1200c1568ce0f9133d1f) | samehkhamis |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

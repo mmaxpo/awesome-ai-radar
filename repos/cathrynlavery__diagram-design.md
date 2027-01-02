@@ -20,23 +20,28 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 85.1k |
+| ⭐ **Stars** | 85.2k |
 | 🍴 **Forks** | 5.8k |
-| 🐞 **Open issues + PRs** | [20](https://github.com/cathrynlavery/diagram-design/issues) |
+| 🐞 **Open issues + PRs** | [21](https://github.com/cathrynlavery/diagram-design/issues) |
 | 💻 **Languages** | HTML 51% · Python 49% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `claude-code` `codex` `data-visualization` `diagrams` `drawio` `mermaid` `svg` |
 | 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-04-16 |
-| 📦 **Latest release** | [v2.6.286](https://github.com/cathrynlavery/diagram-design/releases/tag/v2.6.286) — 2026-12-26 |
+| 📦 **Latest release** | [v2.6.308](https://github.com/cathrynlavery/diagram-design/releases/tag/v2.6.308) — 2027-01-01 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 40.4 MB |
 | 🌐 **Website** | https://diagramdesign.dev |
 
 ## 📦 Recent releases
 
+### [v2.6.308](https://github.com/cathrynlavery/diagram-design/releases/tag/v2.6.308) — Diagram Design v2.6.308 for Claude Desktop
+<sub>2027-01-01 · today</sub>
+
+> [Claude Desktop installation instructions](https://github.com/cathrynlavery/diagram-design#install-in-the-claude-desktop-app) · [Changes since v2.6.286](https://github.com/cathrynlavery/diagram-design/compare/v2.6.286...v2.6.308)
+
 ### [v2.6.286](https://github.com/cathrynlavery/diagram-design/releases/tag/v2.6.286) — Diagram Design v2.6.286 — Install in Claude Desktop
-<sub>2026-12-26 · 5d ago</sub>
+<sub>2026-12-26 · 6d ago</sub>
 
 > **Install Diagram Design in Claude Desktop**
 > You can now get from GitHub to your first diagram without opening a terminal. Both options work on Claude’s free plan.

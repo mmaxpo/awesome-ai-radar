@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 154.2k |
+| ⭐ **Stars** | 154.4k |
 | 🍴 **Forks** | 18.7k |
 | 🐞 **Open issues + PRs** | [6.0k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2023-01-17 |
 | 📦 **Latest release** | [v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0) — 2026-12-23 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.50.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0)
-<sub>2026-12-23 · 8d ago</sub>
+<sub>2026-12-23 · 9d ago</sub>
 
 > **What's Changed**
 > * Optimize resident quantized weights for GEMM by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/17861
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0)
-<sub>2026-12-15 · 17d ago</sub>
+<sub>2026-12-15 · 18d ago</sub>
 
 > **Highlights**
 > * ACE Music V1 Flash
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
-<sub>2026-12-09 · 22d ago</sub>
+<sub>2026-12-09 · 23d ago</sub>
 
 > **Highlights**
 > * Ideogram 4.6
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [Update nvidia portable to cu135 + python 3.14 and remove torchaudio. …](https://github.com/Comfy-Org/ComfyUI/commit/756a14f758682361d57a5332f837080b1624df5f) | comfyanonymous |
+| 2027-01-01 | [[Partner Nodes] feat(MAGI): add MAGI-2.5 nodes (#18804)](https://github.com/Comfy-Org/ComfyUI/commit/619d70d542ce68fc35270e9285c230dd27ef384b) | bigcat88 |
 | 2027-01-01 | [[Partner Nodes] feat(Tencent): add Hy3D UV 4.0 node (#18794)](https://github.com/Comfy-Org/ComfyUI/commit/0aa03ca6f28b8002ead556df2a00683e9ee023c3) | bigcat88 |
 | 2026-12-31 | [Update PyTorch installation commands for CUDA and ROCm (#18784)](https://github.com/Comfy-Org/ComfyUI/commit/507b58302b1a4c466d64be50aca5173c88c30da6) | comfyanonymous |
 | 2026-12-31 | [[Partner Nodes] feat(Qwen): add Qwen-Image 3.5 (#18770)](https://github.com/Comfy-Org/ComfyUI/commit/d23ff2d42f8eefd28f2a5bba77f7faf04ec22676) | bigcat88 |
@@ -102,8 +104,6 @@
 | 2026-12-29 | [Make Morphology node work on masks. (#18748)](https://github.com/Comfy-Org/ComfyUI/commit/b1236404b5548be324833da7504bf4152eface82) | comfyanonymous |
 | 2026-12-29 | [bump manager version to 4.8 (#18737)](https://github.com/Comfy-Org/ComfyUI/commit/506bd3abf689504ee720b8da51b72b1247eb72c4) | ltdrdata |
 | 2026-12-29 | [[Partner Nodes] chore(Bria): update image editing price badges (#18742)](https://github.com/Comfy-Org/ComfyUI/commit/b4856d12a93d5521c5722d80b903a47550947e9a) | bigcat88 |
-| 2026-12-28 | [Make GetImageSize work with images and masks. (#18719)](https://github.com/Comfy-Org/ComfyUI/commit/cf82f2ac9899a04303c1b7cdbbfb17e5c74d0733) | comfyanonymous |
-| 2026-12-28 | [[Partner Nodes] fix(Tencent): return GLB from Hy3D 3D Part and add Po…](https://github.com/Comfy-Org/ComfyUI/commit/f0c5e28f8d8e083bff003c144175964b94e40eaf) | bigcat88 |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

@@ -22,66 +22,70 @@
 |---|---|
 | ⭐ **Stars** | 16.5k |
 | 🍴 **Forks** | 2.8k |
-| 🐞 **Open issues + PRs** | [346](https://github.com/horizon-rust/horizon/issues) |
-| 💻 **Languages** | Rust 87% · Python 10% · Java 2% |
+| 🐞 **Open issues + PRs** | [447](https://github.com/horizon-rust/horizon/issues) |
+| 💻 **Languages** | Rust 87% · Python 11% · Java 2% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `game-engine` `linux` `minecraft` `reimplementation` `rust` `vulkan` `wgpu` `gamedev` `minecraft-java` `voxel` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-10-03 |
-| 📦 **Latest release** | [launcher@0.2.181](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.181) — 2027-01-01 |
+| 📦 **Latest release** | [launcher@0.2.188](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.188) — 2027-01-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 942.9 MB |
+| 💾 **Size** | 947.9 MB |
 | 🌐 **Website** | https://playhorizon.dev |
 
 ## 📦 Recent releases
 
-### [launcher@0.2.181](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.181) — Horizon launcher 0.2.181
-<sub>2027-01-01 · today</sub>
+### [launcher@0.2.188](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.188) — Horizon launcher 0.2.188
+<sub>2027-01-02 · today</sub>
 
-> **Fixed**
-> - Free the run lock at once after a storage clean-up, and wait for it in its test (#32719)
-> - Unlock the clean-up and prepare locks before closing them (#32722)
+> **New**
+> - Open Settings with Cmd+, / Ctrl+, (#32889)
 > **Contributors**
-> Thanks to @NikitaMGrimm.
-> Your launcher updates itself. New here? On Linux take the .AppImage below, make it executable and run it; on Windows and macOS download the archive, extract it and run `horizon-launcher` (Horizon.app on macOS). Website: https://playhorizon.dev
-> …
-
-### [launcher@0.2.180](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.180) — Horizon launcher 0.2.180
-<sub>2027-01-01 · today</sub>
-
-> **Fixed**
-> - Put a copied screenshot on the clipboard on Linux (#32644, fixes #32643)
-> **Contributors**
-> Thanks to @NikitaMGrimm.
+> Thanks to @suwupnil.
 > Your launcher updates itself. New here? On Linux take the .AppImage below, make it executable and run it; on Windows and macOS download the archive, extract it and run `horizon-launcher` (Horizon.app on macOS). Website: https://playhorizon.dev
 > ---
 > …
 
-### [nightly](https://github.com/horizon-rust/horizon/releases/tag/nightly) — Nightly 2027-01-01 · 0632bb9 _(pre-release)_
-<sub>2027-01-01 · today</sub>
+### [launcher@0.2.187](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.187) — Horizon launcher 0.2.187
+<sub>2027-01-02 · today</sub>
 
-> <h1>Want to play? Download the <a href="https://playhorizon.dev">Horizon launcher</a>.</h1><h1>Do NOT run the files below. They will not work on their own.</h1><p>The launcher installs this version and keeps it up to date. You need your own copy of Minecraft: Java Edition. The files below are what the launcher installs, and the dedicated server for people who host one.</p>
-> Nightly 2027-01-01 · 0632bb9: main (0632bb9), built from `nightly/build-2027-01-01-2` (0632bb989214233e82dcd837950a521c15d97d02).
-> Source: commit 0632bb989214233e82dcd837950a521c15d97d02, kept for good as the tag `nightly-source/2027-01-01-0632bb9`; horizon-source.tar.gz is its tree. Native mods built for this Nightly pin that commit.
-> The launcher installs it by itself; your worlds stay as they are. A Nightly can include pull requests the Team picked before they are merged (below). Report bugs with the version the game shows ("Nightly <date> · <commit>").
-> **New**
-> - Check cross-release compatibility before install (#32159)
+> **Fixed**
+> - Keep the API build key independent of engine slices (#32978, fixes #32976)
+> - Skip unused guest glue in native-only builds (#32983, fixes #32974)
+> **Contributors**
+> Thanks to @kwent1.
+> Your launcher updates itself. New here? On Linux take the .AppImage below, make it executable and run it; on Windows and macOS download the archive, extract it and run `horizon-launcher` (Horizon.app on macOS). Website: https://playhorizon.dev
 > …
 
-### [sdk-0632bb989214233e82dcd837950a521c15d97d02](https://github.com/horizon-rust/horizon/releases/tag/sdk-0632bb989214233e82dcd837950a521c15d97d02) — Mod SDK 0632bb9892 _(pre-release)_
-<sub>2027-01-01 · today</sub>
-
-> Exact-build SDK for 0632bb989214233e82dcd837950a521c15d97d02; sdk.json inventories every asset and SHA256SUMS is signed for sdk-0632bb989214233e82dcd837950a521c15d97d02.
-> **Changes since `sdk-b7fad5b4222906033b3a3621924169e9256b1eee`**
-> No change notes for this comparison.
-
-### [launcher@0.2.179](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.179) — Horizon launcher 0.2.179
+### [launcher@0.2.186](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.186) — Horizon launcher 0.2.186
 <sub>2027-01-01 · today</sub>
 
 > **Fixed**
-> - Keep the update card while a switched mod is checked (#32583, fixes #32563)
+> - Let Horizon modpacks ship files for a mod's data folder (#32882, fixes #32865)
 > **Contributors**
-> Thanks to @zakoten.
+> Thanks to @thomasxd24.
+> Your launcher updates itself. New here? On Linux take the .AppImage below, make it executable and run it; on Windows and macOS download the archive, extract it and run `horizon-launcher` (Horizon.app on macOS). Website: https://playhorizon.dev
+> ---
+> …
+
+### [launcher@0.2.185](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.185) — Horizon launcher 0.2.185
+<sub>2027-01-01 · today</sub>
+
+> **New**
+> - Name sliders, steppers, dropdown triggers and disclosure toggles (#31931)
+> **Contributors**
+> Thanks to @veroes21.
+> Your launcher updates itself. New here? On Linux take the .AppImage below, make it executable and run it; on Windows and macOS download the archive, extract it and run `horizon-launcher` (Horizon.app on macOS). Website: https://playhorizon.dev
+> ---
+> …
+
+### [launcher@0.2.184](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.184) — Horizon launcher 0.2.184
+<sub>2027-01-01 · today</sub>
+
+> **Fixed**
+> - Rebuild native mods and patches when embedded files change or disappear (#32827, fixes #31390, fixes #32823)
+> **Contributors**
+> Thanks to @Online5277.
 > Your launcher updates itself. New here? On Linux take the .AppImage below, make it executable and run it; on Windows and macOS download the archive, extract it and run `horizon-launcher` (Horizon.app on macOS). Website: https://playhorizon.dev
 > ---
 > …
@@ -90,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [bug(rendering): draw every cloud side wall the camera can see from ab…](https://github.com/horizon-rust/horizon/commit/6376b3730c841e3e898e56d7072ca3f8f763972a) | NikitaMGrimm |
-| 2027-01-01 | [bug(launcher): ask the network again on Try again (#32773)](https://github.com/horizon-rust/horizon/commit/625ef4ffed6ef06c9b9c439359fde1059c1e3e5d) | NikitaMGrimm |
-| 2027-01-01 | [bug(datapacks): leave out packs with links that aren't allowed when c…](https://github.com/horizon-rust/horizon/commit/836039f95e7738a50929954afd7c5721b4b72104) | ThribhuwanR |
-| 2027-01-01 | [parity(mobs): untying a mob no longer uses the item in the hand (#32760)](https://github.com/horizon-rust/horizon/commit/33e652feaffd8d970412db59d8679e5fd61d47a1) | Aplite36 |
-| 2027-01-01 | [parity(mobs,entities): a changed scale changes the hitbox of mobs and…](https://github.com/horizon-rust/horizon/commit/fd9b19f52d0fdffe6cd75c4a311de42f2f4cd124) | Aplite36 |
-| 2027-01-01 | [parity(items): dropped items burn in every lava or fire block they pa…](https://github.com/horizon-rust/horizon/commit/6fb9713acedadc2549c0fbce8976d24930356537) | Aplite36 |
-| 2027-01-01 | [parity(mobs): an untamed nautilus no longer eats cod and breeds (#32752)](https://github.com/horizon-rust/horizon/commit/034476db28b50bf2fef580f2d9e0e52167fbed12) | Aplite36 |
-| 2027-01-01 | [parity(entities): powder snow slows minecarts and stops carts, boats …](https://github.com/horizon-rust/horizon/commit/a3c9e35b9cc53d7ac33cb36f0dabd23da5b4e72b) | Aplite36 |
-| 2027-01-01 | [docs(modding): clarify dynamic texture upload timing (#32749)](https://github.com/horizon-rust/horizon/commit/6867997048df85bd2761a399ed03b487ac22900a) | not-exist |
-| 2027-01-01 | [tooling(ci): run Rust checks for documented test inputs (#32772)](https://github.com/horizon-rust/horizon/commit/69e4ce7ce717042910ff6c2eca359753d18fa2a2) | not-exist |
+| 2027-01-02 | [parity(rendering): jab the empty hand and held maps on a stab swing (…](https://github.com/horizon-rust/horizon/commit/7f3d9d3c67d55b1f2cb6a699385c518edce47dd1) | NikitaMGrimm |
+| 2027-01-02 | [bug(mods): key_mapping_pre hears control socket input without an agen…](https://github.com/horizon-rust/horizon/commit/cc01fd150d3fb2af4dbad7fbb368e75ae7b89173) | DrDth |
+| 2027-01-02 | [bug(mods): a click a mod's block took does not go on to the held item…](https://github.com/horizon-rust/horizon/commit/d9fb7337623fdf40721c8f8bcb9df1773a967962) | DrDth |
+| 2027-01-02 | [parity(mobs): a mannequin draws the elytra it wears (#33043)](https://github.com/horizon-rust/horizon/commit/f68ff47758b0af383711a9bed5e0a134e779b596) | fluxxy33 |
+| 2027-01-02 | [parity(tooltips): a component a stack removes has no tooltip line (#3…](https://github.com/horizon-rust/horizon/commit/cb316982afef79e67ed0b99a1d56a0586a9adda2) | fluxxy33 |
+| 2027-01-02 | [parity(ui): space the lines of a tooltip that isn't an item's evenly …](https://github.com/horizon-rust/horizon/commit/c3d6b8375d96e5e849c2e6df81971922ba44f193) | bangavi |
+| 2027-01-02 | [parity(combat): thrown and shot projectiles hit players as they do in…](https://github.com/horizon-rust/horizon/commit/c91ad0697db60236a36d45b1177f1aeb09492dfe) | bangavi |
+| 2027-01-02 | [parity(client): pausing cancels the item in use (#32903) (#33094)](https://github.com/horizon-rust/horizon/commit/a99816a3ad0327526baedbd0b681854db7a45dba) | bangavi |
+| 2027-01-02 | [bug(launcher): a waiting mod update stays shown while its site cannot…](https://github.com/horizon-rust/horizon/commit/38e7ce9c4ad0f0907444953b50be1271a11bc38a) | fluxxy33 |
+| 2027-01-02 | [parity(trading): Repeat Recipe/Trade repeats the clicked offer, and w…](https://github.com/horizon-rust/horizon/commit/ba02b7d30ee8b78383ce46649d099c7007f9f84d) | fluxxy33 |
 
 [See all commits ↗](https://github.com/horizon-rust/horizon/commits)
 

@@ -19,12 +19,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.4k |
-| 🍴 **Forks** | 210 |
+| 🍴 **Forks** | 211 |
 | 🐞 **Open issues + PRs** | [15](https://github.com/paper-design/shaders/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `react` `shaders` `webgl` |
-| 🕒 **Last activity** | 2026-12-18 (13d ago) |
+| 🕒 **Last activity** | 2026-12-18 (14d ago) |
 | 📅 **Created** | 2024-10-09 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

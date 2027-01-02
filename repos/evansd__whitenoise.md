@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.8k |
-| 🍴 **Forks** | 166 |
-| 🐞 **Open issues + PRs** | [35](https://github.com/evansd/whitenoise/issues) |
+| 🍴 **Forks** | 165 |
+| 🐞 **Open issues + PRs** | [33](https://github.com/evansd/whitenoise/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `django` |
-| 🕒 **Last activity** | 2026-12-29 (2d ago) |
+| 🕒 **Last activity** | 2026-12-29 (3d ago) |
 | 📅 **Created** | 2013-08-08 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

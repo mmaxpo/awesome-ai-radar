@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `openai` `python` |
-| 🕒 **Last activity** | 2026-12-30 (yesterday) |
+| 🕒 **Last activity** | 2026-12-30 (2d ago) |
 | 📅 **Created** | 2020-10-25 |
 | 📦 **Latest release** | [v3.77.0](https://github.com/openai/openai-python/releases/tag/v3.77.0) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.77.0](https://github.com/openai/openai-python/releases/tag/v3.77.0)
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > **[3.77.0](https://github.com/openai/openai-python/compare/v3.76.1...v3.77.0) (2026-12-29)**
 > **Compatibility notes**
@@ -47,21 +47,21 @@
 > …
 
 ### [v3.76.1](https://github.com/openai/openai-python/releases/tag/v3.76.1)
-<sub>2026-12-23 · 9d ago</sub>
+<sub>2026-12-23 · 10d ago</sub>
 
 > **[3.76.1](https://github.com/openai/openai-python/compare/v3.76.0...v3.76.1) (2026-12-23)**
 > **Bug Fixes**
 > * **api:** remove source fields from project rate limits ([#4549](https://github.com/openai/openai-python/issues/4549)) ([bd0b6f5](https://github.com/openai/openai-python/commit/bd0b6f51b859466393fbefa0a4ec46d689efd795))
 
 ### [v3.76.0](https://github.com/openai/openai-python/releases/tag/v3.76.0)
-<sub>2026-12-23 · 9d ago</sub>
+<sub>2026-12-23 · 10d ago</sub>
 
 > **[3.76.0](https://github.com/openai/openai-python/compare/v3.75.0...v3.76.0) (2026-12-23)**
 > **Features**
 > * **api:** show which project rate limits inherit organization defaults ([#4547](https://github.com/openai/openai-python/issues/4547)) ([11629a3](https://github.com/openai/openai-python/commit/11629a3033f0bbaaf8249eccd5c2a6c0be7eaab7))
 
 ### [v3.75.0](https://github.com/openai/openai-python/releases/tag/v3.75.0)
-<sub>2026-12-22 · 9d ago</sub>
+<sub>2026-12-22 · 10d ago</sub>
 
 > **[3.75.0](https://github.com/openai/openai-python/compare/v3.74.1...v3.75.0) (2026-12-22)**
 > **Features**
@@ -72,7 +72,7 @@
 > …
 
 ### [v3.74.1](https://github.com/openai/openai-python/releases/tag/v3.74.1)
-<sub>2026-12-18 · 13d ago</sub>
+<sub>2026-12-18 · 14d ago</sub>
 
 > **[3.74.1](https://github.com/openai/openai-python/compare/v3.74.0...v3.74.1) (2026-12-18)**
 > **Performance Improvements**

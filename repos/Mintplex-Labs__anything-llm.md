@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 69.9k |
 | 🍴 **Forks** | 8.0k |
-| 🐞 **Open issues + PRs** | [324](https://github.com/Mintplex-Labs/anything-llm/issues) |
+| 🐞 **Open issues + PRs** | [317](https://github.com/Mintplex-Labs/anything-llm/issues) |
 | 💻 **Languages** | JavaScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `rag` `localai` `vector-database` `llm` `ai-agents` `multimodal` `agent-harness` `agentic-ai` `hermes-agent` `local-ai` `self-hosted-ai` `agent-computer` `computer-use` `agent-orchestration` `agentic-workflow` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2023-06-04 |
 | 📦 **Latest release** | [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 96.6 MB |
+| 💾 **Size** | 96.7 MB |
 | 🌐 **Website** | https://anythingllm.com |
 
 ## 📦 Recent releases
 
 ### [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — AnythingLLM v1.21.0
-<sub>2026-12-11 · 21d ago</sub>
+<sub>2026-12-11 · 22d ago</sub>
 
 > ![AnythingLLM v1.21.0](https://github.com/user-attachments/assets/f6225875-16c5-425e-a4b7-b378b8cdc46f)
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [fix: log MCP tool error results as failures (#8204)](https://github.com/Mintplex-Labs/anything-llm/commit/69f479b67d9b76e4af42b636cd0d928cedcbc945) | LuckVd |
+| 2027-01-02 | [fix(bedrock): normalize ca./in./us-gov. inference profile prefixes in…](https://github.com/Mintplex-Labs/anything-llm/commit/deded2a356b695f128062418eaf1afd0f9c444c5) | rtmalikian |
+| 2027-01-02 | [fix: count each send time once for the daily message limit (#8200)](https://github.com/Mintplex-Labs/anything-llm/commit/23d2efefc9317653ce25967c4ffef4e4467ff8a9) | timothycarambat |
+| 2027-01-01 | [fix: keep spaced asterisks in read aloud text (#8199)](https://github.com/Mintplex-Labs/anything-llm/commit/b7997314219aaffea01d5e6cdacef1b42eb05706) | timothycarambat |
+| 2027-01-01 | [fix: stop math blocks from swallowing text after a mid-line closing d…](https://github.com/Mintplex-Labs/anything-llm/commit/d94efaba25c77ebf55db55addcc240da1dd1236b) | timothycarambat |
+| 2027-01-01 | [fix: draw every agent chart type in Telegram (#8192)](https://github.com/Mintplex-Labs/anything-llm/commit/3e6340d7580b66d07679fbb1670375efa67d78d6) | Israel-Kli |
+| 2027-01-01 | [fix: abort failed API agent chats before saving them to history (#8177)](https://github.com/Mintplex-Labs/anything-llm/commit/2b7d98ef4acedd8270679d5cc93c8366e754ff72) | WangJinyangX |
+| 2027-01-01 | [fix: skip leading blank lines when detecting Excel tool CSV delimiter…](https://github.com/Mintplex-Labs/anything-llm/commit/eb9d39dee48c9fa3f92f1d64348a7c1f3f5b033f) | wallwithbce77 |
+| 2027-01-01 | [fix: send tool_name on Ollama tool results (#8032)](https://github.com/Mintplex-Labs/anything-llm/commit/37084ce3d7f33004a41c745a09da655fb7a1bb8e) | felixpy |
 | 2027-01-01 | [fix: add SerpApi Light and Search Index engines, default to Google (#…](https://github.com/Mintplex-Labs/anything-llm/commit/b929ced7b1d9852e8f4d219f45a3bbcb38ebc4db) | timothycarambat |
-| 2027-01-01 | [fix: separate PDF text runs on one line that have a gap between them …](https://github.com/Mintplex-Labs/anything-llm/commit/200782b21e82d1850ff0b9d2c289b825f293e680) | Israel-Kli |
-| 2027-01-01 | [fix: match path patterns like reports/*.csv in filesystem search (#7987)](https://github.com/Mintplex-Labs/anything-llm/commit/25e4f8c535cf79876a79985caafae3ddaba34a96) | praffulomg |
-| 2027-01-01 | [fix: do not append null when a reasoning model returns no answer (#8009)](https://github.com/Mintplex-Labs/anything-llm/commit/08917081d3df78da413e7e764300b9fa2bca1c58) | selvaganesh19 |
-| 2027-01-01 | [fix: match confirm dialogs to the toggle action (#8021)](https://github.com/Mintplex-Labs/anything-llm/commit/422abbf60d66be4249643f24ee61235e9375e0fd) | YokoAC |
-| 2027-01-01 | [fix: stop filesystem search from answering "No matches found" when ri…](https://github.com/Mintplex-Labs/anything-llm/commit/56c66148dfddd4ed025ced96fdeb6ec01416b95f) | praffulomg |
-| 2027-01-01 | [fix: keep DrupalWiki table header case (#8167)](https://github.com/Mintplex-Labs/anything-llm/commit/e4de3dbeca170994429120c76c6dd65290ea0193) | LuckVd |
-| 2027-01-01 | [fix: read PowerPoint slides in the order the deck shows them (#8144)](https://github.com/Mintplex-Labs/anything-llm/commit/37d88b85d432e8faee1598b90d369257835b2c8d) | Umais-Adeed |
-| 2027-01-01 | [fix: do not save HTTP error pages as documents or sync them over good…](https://github.com/Mintplex-Labs/anything-llm/commit/5d7ff8b9fd43a28e953a204a99b4cc5d40165324) | Umais-Adeed |
-| 2027-01-01 | [fix: skip binary files in the GitLab and Gitea repo loaders (#7932)](https://github.com/Mintplex-Labs/anything-llm/commit/64b9f086c5db1158beeb8477694d64fdc4bff839) | corawz |
 
 [See all commits ↗](https://github.com/Mintplex-Labs/anything-llm/commits)
 

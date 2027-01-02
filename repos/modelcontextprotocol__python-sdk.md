@@ -14,21 +14,23 @@
 | **Why it's worth a look** | Official Python SDK to build MCP servers/clients |
 | **Added** | 2026-11-11 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 25.4k |
-| 🍴 **Forks** | 4.3k |
-| 🐞 **Open issues + PRs** | [223](https://github.com/modelcontextprotocol/python-sdk/issues) |
+| 🍴 **Forks** | 4.4k |
+| 🐞 **Open issues + PRs** | [228](https://github.com/modelcontextprotocol/python-sdk/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `mcp` `mcp-server` `mcp-client` |
-| 🕒 **Last activity** | 2026-12-23 (9d ago) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2024-09-24 |
 | 📦 **Latest release** | [v2.4.1](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 23.2 MB |
+| 💾 **Size** | 22.9 MB |
 | 🌐 **Website** | https://py.sdk.modelcontextprotocol.io/ |
 
 ## 📦 Recent releases
@@ -45,7 +47,7 @@
 > …
 
 ### [v2.4.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0) — v2.4.0 - New OAuth client, Skills, extensions API, and middleware
-<sub>2026-12-18 · 13d ago</sub>
+<sub>2026-12-18 · 14d ago</sub>
 
 > **🔐 New OAuth client, Skills, extensions API, and middleware**
 > `mcp` 2.4.0 introduces a batteries-included OAuth client (`mcp.client.oauth`), provisional Agent Skills support, public extension points for custom protocol methods and middleware, and Python 3.15 support while dropping Python 3.10.

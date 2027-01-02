@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 6.1k |
 | 🍴 **Forks** | 260 |
-| 🐞 **Open issues + PRs** | [24](https://github.com/jacklandrin/OnlySwitch/issues) |
-| 💻 **Languages** | Swift 78% · HTML 18% · JavaScript 3% |
+| 🐞 **Open issues + PRs** | [23](https://github.com/jacklandrin/OnlySwitch/issues) |
+| 💻 **Languages** | Swift 79% · HTML 17% · JavaScript 3% |
 | 📜 **License** | MIT |
-| 🏷 **Topics** | `macos` `swiftui` `statusbar` `menubar-app` `notch` `audioplayer` `dark-mode` `pomodoro-timer` `shortcuts` `composable-architecture` `stagemanager` `widgetkit` `widgets` `ai` `ai-agents` `remote-control` `systemmonitor` `claude-code` `codex` `screenshot` |
+| 🏷 **Topics** | `macos` `swiftui` `statusbar` `menubar-app` `notch` `audioplayer` `dark-mode` `pomodoro-timer` `shortcuts` `composable-architecture` `stagemanager` `widgetkit` `ai` `ai-agents` `remote-control` `systemmonitor` `claude-code` `codex` `screenshot` `home-assistant` |
 | 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2021-11-30 |
-| 📦 **Latest release** | [release_3.10.3](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.3) — 2026-12-28 |
+| 📦 **Latest release** | [release_3.11.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.11.0) — 2027-01-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 68.3 MB |
+| 💾 **Size** | 69.6 MB |
 | 🌐 **Website** | https://onlyswitch.click/ |
 
 ## 📦 Recent releases
 
+### [release_3.11.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.11.0)
+<sub>2027-01-01 · today</sub>
+
+> OnlySwitch 3.11.0 brings Home Assistant to your menu bar, adds menu bar spacing and makes System Monitor more detailed.
+> - **Home Assistant:** connect to your server and choose which devices to show in a new tab or place in the Only Control layout. You can operate lights, switches, fans, scenes, scripts and buttons. Other devices show their state.
+> - **Menu Bar Spacing** lets you adjust the space between menu bar icons.
+> - **System Monitor** shows the usage of each CPU core, more GPU details and the apps using the most memory, in a more compact layout. Its menu bar metrics now share one item.
+> - **Hide Menu Bar Icons:** the second row stays open after you choose an icon, and menus open below the icon where possible. If icons can't be hidden, OnlySwitch now explains why.
+> - **Model Providers** now supports AI/ML API in the OpenAI-compatible settings. Thanks to @Lookoff-AIMLAPI and @afzalsag for contributing.
+> …
+
 ### [release_3.10.3](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.3)
-<sub>2026-12-28 · 3d ago</sub>
+<sub>2026-12-28 · 4d ago</sub>
 
 > OnlySwitch 3.10.3 keeps hidden menu bar icons hidden after sleep and adds two OpenAI-compatible services.
 > - **Hide Menu Bar Icons:** on macOS 27, hidden icons could reappear after your Mac slept, its lid closed or its screen locked. They now stay hidden.
@@ -44,7 +55,7 @@
 > OnlySwitch supports Apple silicon and Intel Macs running macOS 14 or later. The Stream Deck plugin is unchanged from 3.10.2 and requires Stream Deck 7.1 or later.
 
 ### [release_3.10.2](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.2)
-<sub>2026-12-27 · 5d ago</sub>
+<sub>2026-12-27 · 6d ago</sub>
 
 > OnlySwitch 3.10.2 improves Only Control in full-screen Spaces and fixes how Hide Windows restores your apps.
 > - **Full-screen apps:** Only Control now opens over other apps in full screen. After you use Hide Windows, the classic popover also continues to open over them.
@@ -53,7 +64,7 @@
 > OnlySwitch supports Apple silicon and Intel Macs running macOS 14 or later. The Stream Deck plugin is unchanged from 3.10.1 and requires Stream Deck 7.1 or later.
 
 ### [release_3.10.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.1)
-<sub>2026-12-26 · 5d ago</sub>
+<sub>2026-12-26 · 6d ago</sub>
 
 > OnlySwitch 3.10.1 adds continuous conversation to Skywalk and fixes issues with model selection and settings.
 > - **Continuous conversation** is available with Codex and Ollama and is off by default. Once enabled, tap the talk shortcut to start listening and tap again to stop. You can interrupt a spoken reply when echo cancellation is working. Holding the shortcut still works as before.
@@ -64,7 +75,7 @@
 > …
 
 ### [release_3.10.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.10.0)
-<sub>2026-12-25 · 6d ago</sub>
+<sub>2026-12-25 · 7d ago</sub>
 
 > OnlySwitch 3.10.0 introduces Skywalk and adds new ways to find settings, monitor your Mac, and use your menu bar.
 > - **Skywalk (macOS 26 or later)** lets you ask about the screen by voice or text and get step-by-step guidance. Enable actions to run or resume tasks across apps. Risky steps ask for confirmation, and you approve anything Skywalk saves to memory.
@@ -74,29 +85,20 @@
 > - **Sound Wave** visualizes Apple Music and Spotify playback, with a Dock visualization on macOS 26 or later.
 > …
 
-### [release_3.9.2](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.2)
-<sub>2026-12-19 · 12d ago</sub>
-
-> OnlySwitch 3.9.2 fixes Screen Test and Stream Deck controls and adds more ways to use OnlySwitch Remote.
-> - Screen Test now opens only once, even if you start it repeatedly. You can also end a running test from Remote.
-> - The Stream Deck plugin now remembers the switch selected for each key. Install the updated plugin from the assets below.
-> - In the companion Remote app, you can see the Pomodoro countdown and control Back Noises as a media player. Dragged controls stay visible after you drop them in Customize.
-> Requires macOS 14 or later on Apple silicon or Intel. Remote interface changes require the corresponding companion app update.
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/4cb24dc104fc5c961059f6da7eadce1187626ac1) | jacklandrin |
-| 2027-01-01 | [Tighten icon spacing in the menu bar second row](https://github.com/jacklandrin/OnlySwitch/commit/3f1b484cc8894280c86cb28a2b1db09f0f91bdfb) | jacklandrin |
-| 2027-01-01 | [Merge branch 'main' of https://github.com/jacklandrin/OnlySwitch](https://github.com/jacklandrin/OnlySwitch/commit/82759a59ae5bb32b4a0db5a86d8701053cc8dfe2) | jacklandrin |
-| 2027-01-01 | [Merge pull request #251 from y-u-s-u-f/fix/168-low-power-mode-status](https://github.com/jacklandrin/OnlySwitch/commit/a90b7a0916119c9c2e1779068201389fed676446) | jacklandrin |
-| 2027-01-01 | [Read Low Power Mode status from powermode too](https://github.com/jacklandrin/OnlySwitch/commit/0bb551c147bd9ea4c7c9e1e5b655a1d1a0c557c2) | y-u-s-u-f |
-| 2026-12-31 | [Accept brightness from a relaunched Mac in OnlyRemote](https://github.com/jacklandrin/OnlySwitch/commit/fd08d507e96d104e0810164b9395102e3261dd95) | jacklandrin |
-| 2026-12-31 | [Let the app quit after downloading an update](https://github.com/jacklandrin/OnlySwitch/commit/bc9c9d9299be59b83450b1678fbf4fd90c0be362) | jacklandrin |
-| 2026-12-31 | [Add menu bar spacing and compact the System Monitor surfaces](https://github.com/jacklandrin/OnlySwitch/commit/9af55092330ef02c32b53190bdf7d8d245065f0b) | jacklandrin |
-| 2026-12-31 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/710763d9bae9d99a94da32a9955368d2a6644dfc) | jacklandrin |
-| 2026-12-31 | [Hide the notch when the menu bar background is shown](https://github.com/jacklandrin/OnlySwitch/commit/ee7e838bb1b0ba23d8cc795be02b3c606c983f39) | jacklandrin |
+| 2027-01-01 | [update README](https://github.com/jacklandrin/OnlySwitch/commit/587b090c66edb1349a124926ce6d62ece60ede8d) | jacklandrin |
+| 2027-01-01 | [fix: show the real brightness soon after a slider is released](https://github.com/jacklandrin/OnlySwitch/commit/13ab1c90bac0e781853d0253d68bbbbee49fc5c3) | jacklandrin |
+| 2027-01-01 | [bump OnlyRemote version](https://github.com/jacklandrin/OnlySwitch/commit/f4474c2061f9d06067e26113cdad527fc1e869ed) | jacklandrin |
+| 2027-01-01 | [Keep parallel tests from refreshing each other's Only Control](https://github.com/jacklandrin/OnlySwitch/commit/d28e00bd052caa5d1a6ad847478111c382b30505) | jacklandrin |
+| 2027-01-01 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/07575f19a5b5cbe6b6542231006895ce55806120) | jacklandrin |
+| 2027-01-01 | [docs: thank recent contributors in the READMEs](https://github.com/jacklandrin/OnlySwitch/commit/2d23b40d358c145f6f22517fe55fbc601399d667) | jacklandrin |
+| 2027-01-01 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/723f342c80964f1fb68cd5b1e57bbc001aff102b) | jacklandrin |
+| 2027-01-01 | [Bring Home Assistant devices to OnlyRemote](https://github.com/jacklandrin/OnlySwitch/commit/04de86ee9482c4cba8d14276d3bab57c234fe98e) | jacklandrin |
+| 2027-01-01 | [Draw the Dock sound wave at 20 frames per second](https://github.com/jacklandrin/OnlySwitch/commit/7a726978bd5a59a05285c74726193ac2176b4cdd) | jacklandrin |
+| 2027-01-01 | [Reduce the polling cost of the desktop pet](https://github.com/jacklandrin/OnlySwitch/commit/077e113ec5f91e2d88336d1198340f73066a6399) | jacklandrin |
 
 [See all commits ↗](https://github.com/jacklandrin/OnlySwitch/commits)
 

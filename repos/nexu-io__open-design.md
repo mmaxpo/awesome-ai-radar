@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 114.3k |
+| ⭐ **Stars** | 114.4k |
 | 🍴 **Forks** | 12.8k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/nexu-io/open-design/issues) |
 | 💻 **Languages** | TypeScript 72% · HTML 21% · CSS 4% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-design` `byok` `design-systems` `claude-design` `hermes-agent` `agent-skills` `desktop-app` `figma-alternative` `prototyping` `ui-generator` `claude-code-for-design` `codex-design` `cursor-design` `deepseek-harness` `dsh-plugin` `dsh` `deepseek` `desktop-apps` `local-first` `vibe-coding` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-04-28 |
 | 📦 **Latest release** | [desktop-next-v1.0.0-beta.10](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.10) — 2026-12-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 2157.4 MB |
+| 💾 **Size** | 2159.5 MB |
 | 🌐 **Website** | https://open-design.ai |
 
 ## 📦 Recent releases
 
 ### [desktop-next-v1.0.0-beta.10](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.10) — OpenDesign 1.0.0-beta.10 _(pre-release)_
-<sub>2026-12-31 · today</sub>
+<sub>2026-12-31 · yesterday</sub>
 
 > **OpenDesign 1.0.0-beta.10**
 > **What’s new**
@@ -47,7 +47,7 @@
 > …
 
 ### [desktop-next-v1.0.0-beta.7](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.7) — OpenDesign 1.0.0-beta.7 _(pre-release)_
-<sub>2026-12-30 · 2d ago</sub>
+<sub>2026-12-30 · 3d ago</sub>
 
 > **OpenDesign 1.0.0-beta.7**
 > **What’s new**
@@ -58,7 +58,7 @@
 > …
 
 ### [desktop-next-v1.0.0-beta.6](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.6) — OpenDesign 1.0.0-beta.6 _(pre-release)_
-<sub>2026-12-29 · 3d ago</sub>
+<sub>2026-12-29 · 4d ago</sub>
 
 > **OpenDesign 1.0.0-beta.6**
 > **What’s new**
@@ -69,7 +69,7 @@
 > …
 
 ### [desktop-next-v1.0.0-beta.5](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.5) — OpenDesign 1.0.0-beta.5 _(pre-release)_
-<sub>2026-12-29 · 3d ago</sub>
+<sub>2026-12-29 · 4d ago</sub>
 
 > **OpenDesign 1.0.0-beta.5**
 > **What’s new**
@@ -80,7 +80,7 @@
 > …
 
 ### [desktop-next-v1.0.0-beta.4](https://github.com/nexu-io/open-design/releases/tag/desktop-next-v1.0.0-beta.4) — OpenDesign 1.0.0-beta.4 _(pre-release)_
-<sub>2026-12-27 · 5d ago</sub>
+<sub>2026-12-27 · 6d ago</sub>
 
 > **OpenDesign 1.0.0-beta.4**
 > **What’s new**

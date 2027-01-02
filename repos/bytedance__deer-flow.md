@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 88.5k |
+| ⭐ **Stars** | 88.7k |
 | 🍴 **Forks** | 12.7k |
-| 🐞 **Open issues + PRs** | [950](https://github.com/bytedance/deer-flow/issues) |
-| 💻 **Languages** | Python 82% · TypeScript 14% · MDX 3% |
+| 🐞 **Open issues + PRs** | [984](https://github.com/bytedance/deer-flow/issues) |
+| 💻 **Languages** | Python 81% · TypeScript 15% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 138.6 MB |
+| 💾 **Size** | 138.9 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [feat(memory): let users confirm facts to reset staleness and eviction…](https://github.com/bytedance/deer-flow/commit/707c687173caf6ae72a869fbd6098b49c76361b9) | mvanhorn |
-| 2027-01-01 | [fix(memory): migrate global DeerMem facts before single-fact lookups …](https://github.com/bytedance/deer-flow/commit/076e59d30c6a6903643f8ecb9302efbc9d148c2d) | yifjfgup |
-| 2027-01-01 | [fix(guardrails): reject non-bool allow verdicts in middleware and aut…](https://github.com/bytedance/deer-flow/commit/812f1e8a371273430302b7dd4fd5e8c72b0927df) | xyyyyds666-Temul |
-| 2027-01-01 | [test(extensions): verify inline receipts separately from tool-visible…](https://github.com/bytedance/deer-flow/commit/257e53b3010a29a07f9a883d1c44c571bc747749) | WillemJiang |
-| 2027-01-01 | [docs(frontend): compact the guide navigation for #9792 (#10189)](https://github.com/bytedance/deer-flow/commit/efe972c6a1bd008d6473b6c7bf2c3f4a862e5a1a) | 124369776 |
-| 2027-01-01 | [refactor(channels): replace langgraph_sdk with thin Gateway HTTP/SSE …](https://github.com/bytedance/deer-flow/commit/c1a95a724d751414fdba7ce2f34c7b76a162f061) | AnnaSuSu |
-| 2027-01-01 | [fix(persistence): translate application_name and connect_timeout for …](https://github.com/bytedance/deer-flow/commit/780d2c9a8e26b1cac37243ff67054c33b23aa443) | juemimgcd |
-| 2027-01-01 | [fix(sandbox): preserve trailing slashes in LocalSandbox script paths …](https://github.com/bytedance/deer-flow/commit/d90619a692d48953d968fb3c3874dea5dcc951fd) | juemimgcd |
-| 2027-01-01 | [feat(deep-research): add claim evidence mapping and offline checks (#…](https://github.com/bytedance/deer-flow/commit/3578667a074162e97f846daf73cccf42a6648d7c) | xypw |
-| 2027-01-01 | [fix(harness): render tool receipts inline so request history stays ap…](https://github.com/bytedance/deer-flow/commit/b6c302dd85dd081ed1eba62e96076c48ce1caba2) | huangzz |
+| 2027-01-02 | [fix(artifacts): skip failed tool results marked in structured metadat…](https://github.com/bytedance/deer-flow/commit/982eab4c5fb9a0f249398d32fce9be7179680296) | 57-H |
+| 2027-01-02 | [fix(goal): retain acceptance checks when shortening task results (#10…](https://github.com/bytedance/deer-flow/commit/301af10960bfdb2f6421d6f1d9fd4d8558f9fa44) | junnhwan |
+| 2027-01-02 | [fix(skill-creator): skip invalid grades in numbered benchmark runs (#…](https://github.com/bytedance/deer-flow/commit/03cbb8b2c7074c75169702b215fcfc62b793bbfe) | fengyihao34-boom |
+| 2027-01-02 | [feat(extensions): let extensions provide memory backends (#9668)](https://github.com/bytedance/deer-flow/commit/ffaa9bcc0dad2ab4a8acb0b5e215fdc2feadc26d) | q2727 |
+| 2027-01-02 | [feat(coordination): let a Worker read one archived file from a prereq…](https://github.com/bytedance/deer-flow/commit/ba67832fc6e8518aadee702a6b3d19e2d86aaf5c) | MasterZRC |
+| 2027-01-02 | [fix(authz): use distinct middleware name when guardrails are also ena…](https://github.com/bytedance/deer-flow/commit/574de39a92d45ca04a5067093699ab0f5bf488ea) | mmmmiss |
+| 2027-01-02 | [fix(acp): raise StreamReader limit for large JSON-RPC lines (#10223)](https://github.com/bytedance/deer-flow/commit/e466c39e0606a23cd73dc2442ca454ed3cb06614) | mmmmiss |
+| 2027-01-02 | [fix(benchmark): record failed OpenSandbox _retire cleanups (#10221)](https://github.com/bytedance/deer-flow/commit/2bbfce836ec8d9611c2303c3a4ab3443f717bae4) | AnnaSuSu |
+| 2027-01-02 | [fix(agents): keep fitting history under usage-based token scaling (#1…](https://github.com/bytedance/deer-flow/commit/330406b2f1a3f63c0138f2b7809bbd45f99d8670) | hwl668 |
+| 2027-01-02 | [fix(nginx): preserve forwarded HTTPS scheme in local config (#10225)](https://github.com/bytedance/deer-flow/commit/5b4977e3a8312b5a8e7f22c933eef74972c6bc2d) | longbean1016 |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

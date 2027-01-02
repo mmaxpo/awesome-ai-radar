@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 332.9k |
-| 🍴 **Forks** | 48.4k |
-| 🐞 **Open issues + PRs** | [340](https://github.com/affaan-m/ECC/issues) |
+| ⭐ **Stars** | 333.4k |
+| 🍴 **Forks** | 48.5k |
+| 🐞 **Open issues + PRs** | [357](https://github.com/affaan-m/ECC/issues) |
 | 💻 **Languages** | JavaScript 76% · Python 11% · Rust 10% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm` `mcp` `productivity` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v2.2.3](https://github.com/affaan-m/ECC/releases/tag/v2.2.3) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 69.8 MB |
+| 💾 **Size** | 69.9 MB |
 | 🌐 **Website** | https://ecc.tools |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2027-01-02 | [Merge pull request #4590 from affaan-m/integrate-desktop-notify-markup](https://github.com/affaan-m/ECC/commit/e5e497c2be90cdb09475a470ab25b2eee4df7840) | haelyra |
+| 2027-01-02 | [Merge main into integrate-desktop-notify-markup](https://github.com/affaan-m/ECC/commit/88adfc368b38850a05d61c9bb381940b2955912c) | haelyra |
+| 2027-01-02 | [fix(worktrees): keep locked worktrees out of cleanup plans (#4686)](https://github.com/affaan-m/ECC/commit/f6d4705220ca5c11868a56792b00c6bff67ac12a) | zzb99 |
+| 2027-01-02 | [fix(lib): normalize unbracketed IPv6 hosts in buildAllowedHostnames (…](https://github.com/affaan-m/ECC/commit/59f89e525fb95a842ab7f2115a747b5fcc91e738) | zzb99 |
+| 2027-01-02 | [fix(orchestration): look up plan sessions by the name the orchestrato…](https://github.com/affaan-m/ECC/commit/69baee72db04d2efd75c63567f240263f7de2162) | mmoore950 |
+| 2027-01-02 | [fix(hooks): stop the dev server from killing the user's tmux session …](https://github.com/affaan-m/ECC/commit/0c45ed811ae58b3a2bd261a70ef96908d40ddf47) | hichembenamara |
+| 2027-01-02 | [fix(sessions): resolve saved aliases when inspecting a Claude session…](https://github.com/affaan-m/ECC/commit/b8c2d820c62b4581ee36a41ec4604bab0b64c64c) | Marve10s |
+| 2027-01-01 | [ci: allow coverage jobs to finish (#4683)](https://github.com/affaan-m/ECC/commit/d2ea884e813acaef74362f09a53f4a5d6626ecdd) | haelyra |
 | 2027-01-01 | [Merge pull request #4626 from affaan-m/maintainer/context-discovery-l…](https://github.com/affaan-m/ECC/commit/72d0fe2643fa32c3f985304b926201df52b23c6e) | haelyra |
-| 2027-01-01 | [test(context): clean up synced fixture formatting](https://github.com/affaan-m/ECC/commit/786797c778072476663d803f69ba0aabb2e335bd) | haelyra |
-| 2027-01-01 | [Merge main into maintainer/context-discovery-listing](https://github.com/affaan-m/ECC/commit/13cd7e6b3f47c8bffa020e06b1b630f11d111a52) | haelyra |
-| 2027-01-01 | [test(context): anchor Latin-1 fixture insertion](https://github.com/affaan-m/ECC/commit/8992e13d87ea227c698524de6538f830f2a7d4dd) | haelyra |
-| 2027-01-01 | [Merge pull request #4675 from affaan-m/stewardship/audio-state-work-i…](https://github.com/affaan-m/ECC/commit/229a81add4eb409e1f2ad102782ebcb6a29530ae) | haelyra |
-| 2027-01-01 | [fix(hooks): return PostToolUse warnings as additionalContext (#4645)](https://github.com/affaan-m/ECC/commit/5f4c295bc1d4b8fc0196e2f5ae18a8a8392649e0) | akshit9162 |
-| 2027-01-01 | [fix(claw): keep reply text after a horizontal rule (#4535)](https://github.com/affaan-m/ECC/commit/3b1d096f631c2f14f219ee6c8b3d23f5dfd31d48) | mmoore950 |
-| 2027-01-01 | [chore: preserve trigger manifest formatting](https://github.com/affaan-m/ECC/commit/e6f428a3fdf54619180dd7938fc5a5011ed86ac7) | haelyra |
-| 2027-01-01 | [fix: keep bypass out of audio recall comparisons](https://github.com/affaan-m/ECC/commit/3a3f79ef1a0380ebccb2af410ae9519fd482d1c7) | haelyra |
-| 2027-01-01 | [fix: report unverified work item closures](https://github.com/affaan-m/ECC/commit/afc749a25f0672280973d292413f79d9bb012ea0) | haelyra |
+| 2027-01-01 | [Merge main into integrate-desktop-notify-markup](https://github.com/affaan-m/ECC/commit/d01cd7c5827477a4e4afc09eb1745ccd9cf3d7d1) | haelyra |
 
 [See all commits ↗](https://github.com/affaan-m/ECC/commits)
 

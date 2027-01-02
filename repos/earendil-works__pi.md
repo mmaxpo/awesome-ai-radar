@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 131.0k |
+| ⭐ **Stars** | 131.2k |
 | 🍴 **Forks** | 17.1k |
-| 🐞 **Open issues + PRs** | [333](https://github.com/earendil-works/pi/issues) |
+| 🐞 **Open issues + PRs** | [335](https://github.com/earendil-works/pi/issues) |
 | 💻 **Languages** | TypeScript 93% · Swift 2% · HTML 1% · C# 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.12.0](https://github.com/earendil-works/pi/releases/tag/v1.12.0) — 2026-12-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 239.6 MB |
+| 💾 **Size** | 241.2 MB |
 
 ## 📦 Recent releases
 
 ### [v1.12.0](https://github.com/earendil-works/pi/releases/tag/v1.12.0)
-<sub>2026-12-25 · 6d ago</sub>
+<sub>2026-12-25 · 7d ago</sub>
 
 > **Changed**
 > - Changed the Radius MCP install description
@@ -45,7 +45,7 @@
 > - Fixed the `bash` tool's timeout message for a shell that had already exited counting the shell's run time from after the setup that follows `spawn()` instead of from when `spawn()` returned, so slow setup made a shell that ran `sleep 0.2` report "exited with code 3 after 0 seconds" ([#11613](https://github.com/earendil-works/pi/issues/11613))
 
 ### [v1.11.0](https://github.com/earendil-works/pi/releases/tag/v1.11.0)
-<sub>2026-12-21 · 10d ago</sub>
+<sub>2026-12-21 · 11d ago</sub>
 
 > **New Features**
 > - **Decision and image models in `models.json`**: declare them with `"type": "classifier"` or `"type": "image"` on any provider, and adjust built-in ones with `classifierModelOverrides` and `imageModelOverrides`. See [Declare decision and image models](https://github.com/earendil-works/pi/blob/v1.11.0/packages/coding-agent/docs/models.md#declare-decision-and-image-models) and [Use decision models](https://github.com/earendil-works/pi/blob/v1.11.0/packages/coding-agent/docs/models.md#use-decision-models).
@@ -56,7 +56,7 @@
 > …
 
 ### [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0)
-<sub>2026-12-11 · 20d ago</sub>
+<sub>2026-12-11 · 21d ago</sub>
 
 > **New Features**
 > - **GPT-6.3 Astra**: available on the `openai` and `openai-codex` providers. See [Providers](https://github.com/earendil-works/pi/blob/v1.10.0/packages/coding-agent/docs/providers.md).
@@ -67,7 +67,7 @@
 > …
 
 ### [v1.9.1](https://github.com/earendil-works/pi/releases/tag/v1.9.1)
-<sub>2026-12-10 · 21d ago</sub>
+<sub>2026-12-10 · 22d ago</sub>
 
 > **New Features**
 > - Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more [here](https://earendil.com/posts/radius/).
@@ -78,7 +78,7 @@
 > …
 
 ### [v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0)
-<sub>2026-12-09 · 22d ago</sub>
+<sub>2026-12-09 · 23d ago</sub>
 
 > **New Features**
 > - **Google AI Ultra plan sign-in**: `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See [Google AI Ultra plan](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan).
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [feat(pi-roam): a page can say that it needs another plugin that is mi…](https://github.com/earendil-works/pi/commit/1b2b86ba26ee0624c9538c14824562798e45b07b) | badlogic |
-| 2027-01-01 | [fix(pi-roam): plugin check takes a socket's address made from locatio…](https://github.com/earendil-works/pi/commit/908099a644af9602a1f1bf1e92b4cd6d31f91af6) | badlogic |
-| 2027-01-01 | [feat(pi-roam): plugin check warns about page code that reads location…](https://github.com/earendil-works/pi/commit/078bfc1c2ead66e80e2f7d3fedd142013885faba) | badlogic |
-| 2027-01-01 | [feat(pi-roam): /v1/web tells plugins where the page is (useRoute, cur…](https://github.com/earendil-works/pi/commit/dfdf531a36eb352985e36519e63efad33f310118) | badlogic |
-| 2027-01-01 | [fix(pi-roam): the shared text's page test loads the layout plugin, wh…](https://github.com/earendil-works/pi/commit/ca480fc624ffe811ea113ed18cd2ed7390f4cca1) | badlogic |
-| 2027-01-01 | [feat(pi-roam): plugins add items to a tab's own menu (TabMenuActions)](https://github.com/earendil-works/pi/commit/d4cc4bd9a60b438d495d2b2b9876a2c82637be26) | badlogic |
-| 2027-01-01 | [feat(pi-roam): a RowSheet with pages of its own has an arrow back](https://github.com/earendil-works/pi/commit/7f35da2803aa0d3902eefccb3a16d709e0ce1da7) | badlogic |
-| 2027-01-01 | [feat(pi-roam): a test holds what plugins use to the newest release's …](https://github.com/earendil-works/pi/commit/a82938798e7a06fdc354f3ac01bae57cd7f50e6a) | badlogic |
-| 2027-01-01 | [fix(pi-roam): five settings kinds serve plugins built against their v…](https://github.com/earendil-works/pi/commit/7ae003cffc3c564ca866a0cc002229164bd1c15a) | badlogic |
-| 2027-01-01 | [fix(pi-roam): work on a remote machine gets its environment under any…](https://github.com/earendil-works/pi/commit/ef97b92132587af1e08b49a12d6e9bde7bd153dd) | badlogic |
+| 2027-01-01 | [fix(pi-roam): a key typed in a session no longer has WebKit check the…](https://github.com/earendil-works/pi/commit/fb582c9f461a7b5711aff99d59de29aff4d0be96) | badlogic |
+| 2027-01-01 | [fix(pi-roam): in Safari the transcript no longer throws the reader up…](https://github.com/earendil-works/pi/commit/eb65d38f403e192b38d9c95067271debf7d9150a) | badlogic |
+| 2027-01-01 | [fix(pi-roam): two :has() rules no longer restyle the whole page](https://github.com/earendil-works/pi/commit/4df9a1d28cd78964be661cc884185f870082bec8) | HazAT |
+| 2027-01-01 | [fix(roam): the home screen steps stay beside Safari's Share sheet on …](https://github.com/earendil-works/pi/commit/7f6ff5ec86e8a5df8a989e59a64b4da80963526b) | badlogic |
+| 2027-01-01 | [fix(roam): an iPhone's home screen steps stay readable above Safari's…](https://github.com/earendil-works/pi/commit/248ae6fc7e8d60450bca8108e3f821e29de9c0bd) | badlogic |
+| 2027-01-01 | [test(pi-roam): the command menu's Share of a kind whose interface dec…](https://github.com/earendil-works/pi/commit/728a344256d56d6b9c5e2751d1d05565d2496d26) | badlogic |
+| 2027-01-01 | [fix(pi-roam): opening a document no longer waits for every kind to de…](https://github.com/earendil-works/pi/commit/7bf594b9cb0e578f94dfec1ef7e3070da8135344) | badlogic |
+| 2027-01-01 | [feat(pi-roam): a thing or place shown by itself has its menu in the t…](https://github.com/earendil-works/pi/commit/e85ebee6846b1c6726ced33f3fb45cbd1a377f72) | badlogic |
+| 2027-01-01 | [feat(pi-roam): the command menu's Copy invite link follows the rule o…](https://github.com/earendil-works/pi/commit/a75d923651a4919ec59123195a2a936cef9ea6e3) | badlogic |
+| 2027-01-01 | [feat(pi-roam): the command menu offers Share only to who may share wh…](https://github.com/earendil-works/pi/commit/9ab7576cc002988ca9d1d9f5dfa7c96ebca1a9cb) | badlogic |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

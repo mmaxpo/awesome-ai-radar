@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 36.6k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [132](https://github.com/NandhaKishorM/laya/issues) |
-| 💻 **Languages** | Python 48% · Rust 12% · Java 11% · C# 10% · TypeScript 7% |
+| 🐞 **Open issues + PRs** | [115](https://github.com/NandhaKishorM/laya/issues) |
+| 💻 **Languages** | Python 47% · Java 12% · Rust 11% · C# 10% · TypeScript 7% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `calibration` `classification` `decision-model` `huggingface` `jev` `modernbert` `multilingual` `nlp` `python` `pytorch` `routing` `typed-decisions` `zero-shot` |
-| 🕒 **Last activity** | 2026-12-30 (2d ago) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2026-09-18 |
-| 📦 **Latest release** | [v0.7.1](https://github.com/NandhaKishorM/laya/releases/tag/v0.7.1) — 2026-12-29 |
+| 📦 **Latest release** | [v0.7.2](https://github.com/NandhaKishorM/laya/releases/tag/v0.7.2) — 2027-01-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 27.3 MB |
+| 💾 **Size** | 29.0 MB |
 | 🌐 **Website** | https://huggingface.co/convaiinnovations/laya |
 
 ## 📦 Recent releases
 
+### [v0.7.2](https://github.com/NandhaKishorM/laya/releases/tag/v0.7.2)
+<sub>2027-01-02 · today</sub>
+
+> **If you calibrated with `option_order`, calibrate again after upgrading.** Before 0.7.2 a score could be recorded against the wrong option (#1812).
+> **What's Changed**
+> * fix(ci): distinguish a single optional audit finding from a failed scan by @bujishx in https://github.com/NandhaKishorM/laya/pull/1815
+> * docs(readme): link vegaml.ai and state vision at top of README by @NandhaKishorM in https://github.com/NandhaKishorM/laya/pull/1820
+> * fix(laya-ts): apply decideBatch confidence thresholds before end hooks by @GoldArowana in https://github.com/NandhaKishorM/laya/pull/1801
+> * perf(ts): avoid quadratic question grouping in Router.predictBatch by @xinpingzh in https://github.com/NandhaKishorM/laya/pull/1803
+> …
+
 ### [v0.7.1](https://github.com/NandhaKishorM/laya/releases/tag/v0.7.1)
-<sub>2026-12-29 · 3d ago</sub>
+<sub>2026-12-29 · 4d ago</sub>
 
 > **What's Changed**
 > * fix(agno): forward task and lang_guess to remote decisions by @xqnode in https://github.com/NandhaKishorM/laya/pull/1685
@@ -47,12 +58,12 @@
 > …
 
 ### [v0.6.0](https://github.com/NandhaKishorM/laya/releases/tag/v0.6.0)
-<sub>2026-12-09 · 22d ago</sub>
+<sub>2026-12-09 · 23d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.13...v0.6.0
 
 ### [v0.5.13](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.13)
-<sub>2026-12-07 · 24d ago</sub>
+<sub>2026-12-07 · 25d ago</sub>
 
 > **What's Changed**
 > * fix(verify): --record stamps the revision its hashes were measured at by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1607
@@ -63,35 +74,24 @@
 > …
 
 ### [v0.5.12](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.12)
-<sub>2026-12-02 · 29d ago</sub>
+<sub>2026-12-02 · 1mo ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.11...v0.5.12
-
-### [v0.5.11](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.11)
-<sub>2026-12-02 · 29d ago</sub>
-
-> **What's Changed**
-> * fix(agent): read the checkpoint config and calibration as utf-8-sig by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1612
-> * fix(onnx): a misspelled option_layout reads as a bad config by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1614
-> * fix(load): refuse the torch-only options alongside backend="onnx" by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1615
-> * fix(vega): refuse classic-only options instead of dropping them by @rodrigol1976 in https://github.com/NandhaKishorM/laya/pull/1619
-> * fix(ts): an empty probabilities object has no option-count bucket, as Python does by @leninworld in https://github.com/NandhaKishorM/laya/pull/1545
-> …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [Merge pull request #1820 from NandhaKishorM/docs/readme-vegaml-ai](https://github.com/NandhaKishorM/laya/commit/d4d5d4c8647d755767f392323a2cc757d252dedf) | NandhaKishorM |
-| 2026-12-30 | [docs(readme): link vegaml.ai and state vision at top of README](https://github.com/NandhaKishorM/laya/commit/f3eb988446e3279dbfaf323a11510be0c4238d26) | NandhaKishorM |
-| 2026-12-30 | [Merge pull request #1815 from bujishx/fix/optional-audit-report](https://github.com/NandhaKishorM/laya/commit/c524739cf6dc60d0ec21ef118393ef32c3302778) | NandhaKishorM |
-| 2026-12-29 | [fix(ci): distinguish a single optional audit finding from a failed scan](https://github.com/NandhaKishorM/laya/commit/658b3f499e07f448a3c22e99477df7d7e66f8f13) | bujishx |
-| 2026-12-29 | [chore(release): laya 0.7.1](https://github.com/NandhaKishorM/laya/commit/ea0e4d3c9a319372534542f9f66cae4b3a1a23c9) | NandhaKishorM |
-| 2026-12-26 | [Merge pull request #1782 from GoldArowana/fix/shortlist-cache-f32-b02…](https://github.com/NandhaKishorM/laya/commit/e7d4dfdef93b4db9d86e520c56e4da86a76b9f6f) | NandhaKishorM |
-| 2026-12-26 | [Merge pull request #1781 from GoldArowana/fix/batch-confidence-types-…](https://github.com/NandhaKishorM/laya/commit/97523d73297c01633a7cb38951ee53bb34fbd8ce) | NandhaKishorM |
-| 2026-12-26 | [Merge pull request #1780 from xinpingzh/fix/ts-router-load-lifecycle](https://github.com/NandhaKishorM/laya/commit/b43cc3e20a82bbaaf96dc5bdd68bf4501d2eb9f9) | NandhaKishorM |
-| 2026-12-26 | [Merge pull request #1779 from PerryLink/fix/vega-expected-score-1757](https://github.com/NandhaKishorM/laya/commit/00093e4b090ba7f774fc2f13bf46de73b4c26f7b) | NandhaKishorM |
-| 2026-12-26 | [Merge pull request #1778 from PerryLink/fix/java-router-predict-budgets](https://github.com/NandhaKishorM/laya/commit/ebdc3f661b61f3600225a9edffae20664fbc2e33) | NandhaKishorM |
+| 2027-01-02 | [chore(release): laya 0.7.2](https://github.com/NandhaKishorM/laya/commit/15546aa3ef325fce31a319b7169f49b3bfb6047e) | NandhaKishorM |
+| 2027-01-01 | [feat(dotnet,rust,ts): load calibration on a built engine (#1791)](https://github.com/NandhaKishorM/laya/commit/8d230a817dfd164c258ce392f9c9c75dff4528e6) | kevin-gatimu |
+| 2027-01-01 | [fix(java): ignore lang_temperatures in the checkpoint config, as Pyth…](https://github.com/NandhaKishorM/laya/commit/4267b16e767044a3291cfa914e449f5cebae32c7) | kevin-gatimu |
+| 2027-01-01 | [feat(java): per-call token budgets, routing block, lang_temperatures …](https://github.com/NandhaKishorM/laya/commit/6abe0513a42573adc5b05eecf61623daaa6c7630) | kevin-gatimu |
+| 2027-01-01 | [feat(java): match Python's Router hooks and run hooks on predictLong …](https://github.com/NandhaKishorM/laya/commit/180c2594c66a51fefefebf7aacd4a9bc28679c7e) | kevin-gatimu |
+| 2027-01-01 | [feat(java): SHA-256 digest checks, route_batch and explain (#1788)](https://github.com/NandhaKishorM/laya/commit/3159e03d35c66e1234f9f51841563385f22b025b) | kevin-gatimu |
+| 2027-01-01 | [feat(java): per-call hooks and register/unregister on the Router (#1787)](https://github.com/NandhaKishorM/laya/commit/f07fa4e8626773e9ecd60a922463198d1474a367) | kevin-gatimu |
+| 2027-01-01 | [feat(java): add min_confidence to predict and predictBatch (#1785)](https://github.com/NandhaKishorM/laya/commit/a0583899df1580d747e4a0ea09b287aae9553691) | kevin-gatimu |
+| 2027-01-01 | [ci(dotnet): hold one test engine at a time in the parity cells (#1800)](https://github.com/NandhaKishorM/laya/commit/0dc745553a54bd090ac1c1e5742c091b27682a0b) | kevin-gatimu |
+| 2027-01-01 | [fix(ts): reject incomplete encoder vectors before shortlist pooling (…](https://github.com/NandhaKishorM/laya/commit/553f8182d3edc3e00d0d9042b5a453dd100859b1) | bujishx |
 
 [See all commits ↗](https://github.com/NandhaKishorM/laya/commits)
 

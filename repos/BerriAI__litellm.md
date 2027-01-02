@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 82% · TypeScript 10% · Rust 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `anthropic` `langchain` `llm` `llmops` `openai` `ai-gateway` `azure-openai` `bedrock` `gateway` `openai-proxy` `vertex-ai` `llm-gateway` `litellm` `mcp-gateway` `rust` `rust-ai` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2023-07-27 |
 | 📦 **Latest release** | [v1.108.36](https://github.com/BerriAI/litellm/releases/tag/v1.108.36) — 2026-12-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4021.7 MB |
+| 💾 **Size** | 4040.0 MB |
 | 🌐 **Website** | https://docs.litellm.ai/docs/ |
 
 ## 📦 Recent releases
 
 ### [v1.108.36](https://github.com/BerriAI/litellm/releases/tag/v1.108.36) — 1.108.36 (LTS)
-<sub>2026-12-30 · 2d ago</sub>
+<sub>2026-12-30 · 3d ago</sub>
 
 > > [!TIP]
 > > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.117.0-rc.1](https://github.com/BerriAI/litellm/releases/tag/v1.117.0-rc.1) _(pre-release)_
-<sub>2026-12-30 · 2d ago</sub>
+<sub>2026-12-30 · 3d ago</sub>
 
 > **Verify this release**
 > ```bash
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.116.0](https://github.com/BerriAI/litellm/releases/tag/v1.116.0)
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > **Verify Docker Image Signature**
 > ```bash
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.114.3](https://github.com/BerriAI/litellm/releases/tag/v1.114.3)
-<sub>2026-12-25 · 7d ago</sub>
+<sub>2026-12-25 · 8d ago</sub>
 
 > **Verify this release**
 > ```bash
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.115.1](https://github.com/BerriAI/litellm/releases/tag/v1.115.1)
-<sub>2026-12-25 · 7d ago</sub>
+<sub>2026-12-25 · 8d ago</sub>
 
 > **Verify this release**
 > ```bash
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [fix(mcp): replace catalog entries that pointed at unpublished package…](https://github.com/BerriAI/litellm/commit/3a9adf2d93c410b4872e6293d731121d0e5ae83b) | ishaan-j-berri |
-| 2027-01-01 | [fix(proxy): keep sign-in redirects relative when PROXY_BASE_URL is em…](https://github.com/BerriAI/litellm/commit/15f44ec78d1b616068d5a53d8747ee2e95e2312a) | mateo-berri |
-| 2027-01-01 | [fix(router): deliver a refused streamed web search instead of falling…](https://github.com/BerriAI/litellm/commit/ac1c4cd599aa3d819c5ca8a9ad2b405e84334e35) | devin-ai-integration[bot] |
-| 2027-01-01 | [fix(azure_ai): accept the sampling params a gpt-5 base_model offers o…](https://github.com/BerriAI/litellm/commit/ea4972736fac36fbafa0da831d45bce34ae81cb1) | mateo-berri |
-| 2027-01-01 | [fix(sso): resume a signed-in browser's return_to without an identity …](https://github.com/BerriAI/litellm/commit/85374694d973853d61c22c1a624fbc063a31f961) | ishaan-j-berri |
-| 2027-01-01 | [fix(router): answer agent text completions once on Hyperbolic, W&B an…](https://github.com/BerriAI/litellm/commit/478ea068cb8f76638dd454ae6c33044add500e98) | mateo-berri |
-| 2027-01-01 | [fix(cli): let lite models add and update take os.environ/NAME for a t…](https://github.com/BerriAI/litellm/commit/a9b467c929f557e4bb41f5a4f110bce6c7fd164b) | mateo-berri |
-| 2027-01-01 | [fix(proxy): show model details for keys limited to a team-scoped wild…](https://github.com/BerriAI/litellm/commit/42d0a4d3e58cd6a954263144f1c7c6c6d3094713) | mateo-berri |
-| 2027-01-01 | [fix(websearch_interception): cache the fallback's streamed answer aft…](https://github.com/BerriAI/litellm/commit/2f9eaa8ea98342ac52f708caf594d76e7a1f5b68) | mateo-berri |
-| 2027-01-01 | [fix(router): send agent text completions, fallbacks and agent pairs t…](https://github.com/BerriAI/litellm/commit/409e681fd863bc31af7bf8e43ca88e0f03166116) | mateo-berri |
+| 2027-01-02 | [test(proxy): freeze the loop clock in two auto-router baseline cache …](https://github.com/BerriAI/litellm/commit/4f527c94530630c301148a5cbb38d1668572bde0) | tin-berri |
+| 2027-01-02 | [fix(cost-map): rolling model metadata audit (2027-01-01) (#63026)](https://github.com/BerriAI/litellm/commit/7b6f0cff32b67f23665f0afb536bed5df593f505) | devin-ai-integration[bot] |
+| 2027-01-01 | [fix(router): run content policy fallbacks for streams filtered before…](https://github.com/BerriAI/litellm/commit/bf7a83d271e30e63e1fbd8881910ab2f4e8956c6) | kenneth-berri |
+| 2027-01-01 | [refactor(ui): remove five unused dashboard exports and re-exports (#6…](https://github.com/BerriAI/litellm/commit/627d3b2bbc7f55ddb1066c9055a3395399d7dd42) | yuneng-berri |
+| 2027-01-01 | [refactor(ui): remove unused dashboard component, utility, and types (…](https://github.com/BerriAI/litellm/commit/f7aa16aceb809d31798e3cf9b2b08b85d09b20fa) | yuneng-berri |
+| 2027-01-01 | [feat(ui): apply Phase 2 form behavior to Projects and Access Groups m…](https://github.com/BerriAI/litellm/commit/c6bf37da8a44cf9a738f4d2a26563f86a567be1c) | yuneng-berri |
+| 2027-01-01 | [fix(watsonx): check per-model budgets on the pass-through deployment …](https://github.com/BerriAI/litellm/commit/1ec444e71fcbb5aecb920dc7f2836f2c6044e58f) | mateo-berri |
+| 2027-01-01 | [test(integration): expect the post promo Gemini 3.8 Flash prices in t…](https://github.com/BerriAI/litellm/commit/a3c154b964614651874acb144348f32527f8fec1) | devin-ai-integration[bot] |
+| 2027-01-01 | [test(integration): expect both model calls in the restreamed web sear…](https://github.com/BerriAI/litellm/commit/facc6896bf4934b424ff02b27ae0f08e931a41b9) | devin-ai-integration[bot] |
+| 2027-01-01 | [test(e2e): wait out Azure Foundry's own quota 429 on the count_tokens…](https://github.com/BerriAI/litellm/commit/367ddfc35919c4ebf363371772bf5e8a00b507bc) | devin-ai-integration[bot] |
 
 [See all commits ↗](https://github.com/BerriAI/litellm/commits)
 

@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 167.8k |
+| ⭐ **Stars** | 168.4k |
 | 🍴 **Forks** | 16.2k |
 | 🐞 **Open issues + PRs** | [2.2k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `graphrag` `knowledge-graph` `codex` `openclaw` `skills` `antigravity` `gemini` `leiden` `rag` `tree-sitter` `ai-agents` `ast` `code-analysis` `code-search` `cursor` `developer-tools` `llm` `mcp` `graphify` |
-| 🕒 **Last activity** | 2026-12-30 (yesterday) |
+| 🕒 **Last activity** | 2027-01-01 (today) |
 | 📅 **Created** | 2026-04-03 |
-| 📦 **Latest release** | [v0.9.139](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.139) — 2026-12-30 |
+| 📦 **Latest release** | [v0.9.140](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.140) — 2027-01-01 |
 | 🌿 **Default branch** | `v8` |
-| 💾 **Size** | 41.1 MB |
+| 💾 **Size** | 41.2 MB |
 | 🌐 **Website** | graphify.com |
 
 ## 📦 Recent releases
 
+### [v0.9.140](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.140) — graphify 0.9.140
+<sub>2027-01-01 · today</sub>
+
+> **0.9.140 (2026-12-31)**
+> Call-binding fixes for Python, Swift and Java, a Lua extraction fix for functions written as assignments, `.zsh` files now extracted as shell source, and three CLI input-validation guards. The Lua, Swift and Java changes alter AST-cached extraction output, so the AST cache schema is bumped (74 to 75) and cached Lua, Swift and Java extractions re-run on the first build after upgrading. The Python capitalized-submodule fix runs in a post-cache resolution pass, and the `.zsh` change routes a new extension to the unchanged bash extractor, so neither needs a rebuild; the CLI guards are in the command layer and do not touch extraction.
+> **Call graph**
+> - **python** A capitalized, unaliased `from pkg import CapMod` submodule import did not resolve `CapMod.run()` to the module, and a capitalized module reference in a dispatch table (`{'c': CapMod.run}`, `import Config` then `Config.load`) emitted no indirect call, both because the capitalized-receiver path did not consult submodule imports. Unaliased submodule imports now bind their capitalized name so the call resolves, and dispatch-table values resolve capitalized module aliases, capitalized module names and capitalized submodules as inferred indirect calls. A local class, a package `__init__.py` re-export, or an aliased import still takes precedence, so a capitalized receiver that is not a bound module emits no edge. #6421. Thanks @ZoneDawn.
+> - **swift** A call made directly on a freshly constructed instance (`Service().fetch()`) bound only to the type, not to the method, so the call edge to `Service.fetch` was missing. The constructed type is now derived from the construction expression and the call binds to that type's method as an inferred edge. It fails closed when the type is unknown, when the receiver is a method result (`make().fetch()`), or when two project types share the name, and a chained `A().b().c()` binds the inner call without fabricating an edge for the outer call on the method result. #6439, #6436. Thanks @aryanbonigala.
+> - **java** A method that declared a local variable of some type and used it did not record a reference from the method to that type, so impact queries ("which methods use `Item`?") missed local-variable uses. Local-variable declarations now emit `references` edges to their types, including declarations without an initializer, for-each loop variables, try-with-resources and catch locals, and their generic arguments. `var` and in-scope type parameters are skipped, and unknown types are treated the same as in the existing parameter, field and return contexts. #6432, #6430. Thanks @marcatkin.
+> …
+
 ### [v0.9.139](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.139) — graphify 0.9.139
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > Fixes for the bitemporal history layer and a stable order for graph diffs, call-binding and name-matching accuracy fixes across several languages, and a fix for an orphaned backup file after a concurrent atomic write. The Python import-rebinding change, a C++ parsing fix for Qt QML macros, and a node-id fix for a nested type colliding with a same-cased method all alter AST-cached extraction output, so the AST cache schema is bumped (73 to 74) and cached extractions re-run on the first build after upgrading; the constructor-resolution and non-ASCII name-matching fixes run in post-cache resolution passes and need no rebuild. History files and SQLite stores written by earlier versions still load; run `graphify history export-sqlite` again on a store exported by 0.9.137 or earlier, so its times are in UTC like the queries (#6404).
 > **Call graph**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.9.138](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.138) — graphify 0.9.138
-<sub>2026-12-29 · 2d ago</sub>
+<sub>2026-12-29 · 3d ago</sub>
 
 > Call-binding accuracy fixes across several languages, a path-traversal fix in the terse CLI commands, and a bitemporal history correctness fix. The C#, PHP, Swift, Ruby, Kotlin, Java, Scala, C++, and Python changes alter AST-cached extraction output, so the AST cache schema is bumped (72 to 73) and cached extractions for those languages re-run on the first build after upgrading.
 > **Security**
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.9.137](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.137) — v0.9.137 — Blood AST extractor and constructor call edges
-<sub>2026-12-28 · 4d ago</sub>
+<sub>2026-12-28 · 5d ago</sub>
 
 > Upgrades the Blood extractor to a real tree-sitter AST pass behind an optional dependency, and points construction call edges at the constructor in five more languages. Cached extractions for affected files re-run on the first build after upgrading (the AST cache is namespaced by version); no schema bump.
 > **Blood**
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.9.136](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.136) — v0.9.136 — Bitemporal history layer
-<sub>2026-12-27 · 4d ago</sub>
+<sub>2026-12-27 · 5d ago</sub>
 
 > **Bitemporal history layer**
 > graphify can now keep an append-only **bitemporal history** beside `graph.json` so you can query the graph over time. Add `--history` and every rebuild folds into `graphify-out/history.json`, across three independent axes — **valid time**, **transaction time**, and **git commit** — and facts are never deleted (a symbol or edge that disappears has its interval closed; every prior version stays queryable).
@@ -79,31 +90,20 @@
 > - `graphify history export-sqlite <db>` + `as-of`/`at-commit`/`neighbors --store` — an indexed store for histories too large to hold in memory; a subset neighbors query runs ~44x faster with far less peak memory, reconstructing identically to the JSON log.
 > …
 
-### [v0.9.135](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.135)
-<sub>2026-12-27 · 4d ago</sub>
-
-> **0.9.135**
-> Adds **Blood** as a new extractable language.
-> graphify now indexes [Blood](https://github.com/anomalyco/blood) source (`.blood`) — Anomaly's Rust-like systems language (compile-time memory safety, no GC, no lifetime syntax). The extractor emits nodes for functions, methods, structs, enums (with a `case_of` edge per variant), traits, type aliases, consts, `service`/`layer`/`bundle` declarations and `test`/`prop` blocks; `contains`/`method`/`case_of` structure edges; an `implements` edge for `impl Trait for Type`; and `calls` edges for same-file calls, with member and full-path calls (`obj.m()`, `std.sys.Fs.open()`) reported for cross-file resolution.
-> It handles the forms that appear across the full Blood source tree:
-> - **namespace-qualified declarations** — `fn std.Ordering.then` is a method on `Ordering`, `fn std.num.by_key` a free function, `pub enum std.Option` the type `Option`;
-> - **raw identifiers** — `std.r#test.Asserts` is `std.test.Asserts`, and the escaped keyword is not read as an item;
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-30 | [docs(changelog): add the constructor, Blood, Qt QML, and id-collision…](https://github.com/Graphify-Labs/graphify/commit/ceb04c798b4043608bfa890b1eb2483cd0abc16f) | safishamsi |
-| 2026-12-30 | [fix(ids): register reused ids in lookup index when requested (#6362)](https://github.com/Graphify-Labs/graphify/commit/7225a10023e21675f67c8b6ef2654080fb2b704f) | mohitdixit02 |
-| 2026-12-30 | [fix(extract): keep nested type and same-cased method ids distinct (#6…](https://github.com/Graphify-Labs/graphify/commit/24cf8b5aa88e8a30671e2e6afa2948cc0c25536b) | mohitdixit02 |
-| 2026-12-30 | [fix(extract): use the effective file extension for constructor resolu…](https://github.com/Graphify-Labs/graphify/commit/177cd9f0145ef089edc6369506f29dce16858710) | azizur100389 |
-| 2026-12-30 | [fix(extract): keep distinct call sites when redirecting to constructors](https://github.com/Graphify-Labs/graphify/commit/216ab731fcd5cc7b09ae44856d2b590c0dcdf5be) | azizur100389 |
-| 2026-12-30 | [fix(extract): blank only Qt's own QML_* registration macros](https://github.com/Graphify-Labs/graphify/commit/13d714cb2be0b809b8d2221c669f8949eb72cc0d) | OscarLawrence |
-| 2026-12-30 | [fix(extract): keep C++ classes that use Qt QML_* macros](https://github.com/Graphify-Labs/graphify/commit/d97135cfd052d99f29b49044d8b26d2098d208fd) | OscarLawrence |
-| 2026-12-30 | [fix(blood): preserve each qualified call site during dispatch](https://github.com/Graphify-Labs/graphify/commit/781aca5001069e97e8f8894e0f6eee83895da740) | azizur100389 |
-| 2026-12-30 | [docs(changelog): fold the call-binding, non-ASCII key, and backup fix…](https://github.com/Graphify-Labs/graphify/commit/6c582f14c771e5d8c60e67b6d9691408e008de0f) | safishamsi |
-| 2026-12-30 | [fix(python): decide import rebinding by module scope, fail closed acr…](https://github.com/Graphify-Labs/graphify/commit/a7393f5a19f2011130da686929a82f0ef77946a4) | Aman-kumar-git12 |
+| 2027-01-01 | [chore(release): 0.9.140](https://github.com/Graphify-Labs/graphify/commit/6f8b2d1da28a9b53b7282ea2bfdaa90f1032f770) | safishamsi |
+| 2027-01-01 | [docs(changelog): add the #6421 capitalized-submodule fix to 0.9.140](https://github.com/Graphify-Labs/graphify/commit/199bf2e63f627cb857753d91635e99cfa6bede98) | safishamsi |
+| 2027-01-01 | [fix(extract): record submodule imports in plain_bound for capitalized…](https://github.com/Graphify-Labs/graphify/commit/7f3dffb5d107b6c609488ba3f9619b698ade4744) | safishamsi |
+| 2027-01-01 | [fix(extract): preserve local and package class precedence over submod…](https://github.com/Graphify-Labs/graphify/commit/7c63717a7bc0fdc2fce48bfd9de0e47980414c26) | ZoneDawn |
+| 2027-01-01 | [fix(extract): resolve capitalized Python submodules and dispatch-tabl…](https://github.com/Graphify-Labs/graphify/commit/95d1b3c259edeb4aa147f024b5a32284fbcd6160) | ZoneDawn |
+| 2026-12-31 | [docs(changelog): add the Swift, Java, Lua, .zsh and CLI-guard fixes t…](https://github.com/Graphify-Labs/graphify/commit/c46fd259fc9f32b7095eb630acb624a588ba9dc1) | safishamsi |
+| 2026-12-31 | [chore(cache): bump AST schema 74->75 for the Lua, Swift and Java extr…](https://github.com/Graphify-Labs/graphify/commit/13fe40161c9a5b1743a704dcaf665a4355791b08) | safishamsi |
+| 2026-12-31 | [fix(java): reference for-each, resource, and catch local types (#6430)](https://github.com/Graphify-Labs/graphify/commit/1219b06c4b2f9f35bc0a5f5d3617b97853432016) | marcatkin |
+| 2026-12-31 | [fix(java): reference local variable types from methods (#6430)](https://github.com/Graphify-Labs/graphify/commit/d632e1025bc24676948d7b1d64d97fcff34cff84) | marcatkin |
+| 2026-12-31 | [fix(swift): bind a call on a new instance to the type's method](https://github.com/Graphify-Labs/graphify/commit/85767d334407a1b96b820f98e876ef693742552a) | aryanbonigala |
 
 [See all commits ↗](https://github.com/Graphify-Labs/graphify/commits)
 

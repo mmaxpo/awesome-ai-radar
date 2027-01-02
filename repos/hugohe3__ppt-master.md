@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 88.0k |
-| 🍴 **Forks** | 6.7k |
-| 🐞 **Open issues + PRs** | [2](https://github.com/hugohe3/ppt-master/issues) |
+| ⭐ **Stars** | 88.1k |
+| 🍴 **Forks** | 6.8k |
+| 🐞 **Open issues + PRs** | [4](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 97% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2027-01-01 (today) |
+| 🕒 **Last activity** | 2027-01-02 (today) |
 | 📅 **Created** | 2025-12-10 |
 | 📦 **Latest release** | [v8.6.0](https://github.com/hugohe3/ppt-master/releases/tag/v8.6.0) — 2027-01-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 148.5 MB |
+| 💾 **Size** | 147.8 MB |
 | 🌐 **Website** | https://hugohe3.github.io/ppt-master-examples/ |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v8.5.2](https://github.com/hugohe3/ppt-master/releases/tag/v8.5.2)
-<sub>2026-12-31 · today</sub>
+<sub>2026-12-31 · yesterday</sub>
 
 > **What's Changed**
 > Hotfix release addressing Python 3.10–3.13 compatibility and real-world PPTX slide part numbering edge cases reported after `v8.5.0`/`v8.5.1`.
@@ -58,7 +58,7 @@
 > …
 
 ### [v8.5.1](https://github.com/hugohe3/ppt-master/releases/tag/v8.5.1)
-<sub>2026-12-31 · today</sub>
+<sub>2026-12-31 · yesterday</sub>
 
 > This patch release significantly accelerates native PPTX export, lossless slide preview rendering, and multi-slide backdrop contrast checking, cleans up disposable draft staging files after publication, resolves workflow friction across transition-only verification, slice grid orientation, Wikimedia rate-limit reporting, and `svg_slide.py` study discovery, and sharpens aesthetic-fit judgment for canvas grounds and spot-illustration sheets.
 > **Export, Preview & Checker Performance + Post-Publish Cleanup**
@@ -80,7 +80,7 @@
 > …
 
 ### [v8.4.1](https://github.com/hugohe3/ppt-master/releases/tag/v8.4.1)
-<sub>2026-12-30 · yesterday</sub>
+<sub>2026-12-30 · 2d ago</sub>
 
 > This patch release strengthens out-of-the-box visual richness and runtime reliability across Quick Mode and Guided Mode: adding a tiered `preflight.py` dependency gate, hardening Live Preview startup and local UI server locks, upgrading composition recall to 9-tile sampling, activating reusable role-tiered canvas grounds and transparent spot-illustration sheets under a default-on capability kit, adding composite backdrop contrast verification, and recording provenance automatically for AI-generated and sliced assets.
 > **Preflight Gate, Live Preview & Local UI Hardening**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2027-01-01 | [chore(release): bump version to 8.6.0](https://github.com/hugohe3/ppt-master/commit/10418bdd618ac3258cf21e7986b2564490aec17e) | hugohe3 |
-| 2027-01-01 | [feat(fonts): expand curated OFL catalog to 18 families with true ital…](https://github.com/hugohe3/ppt-master/commit/f76b88874abe693330acbb8959ea868b11372439) | hugohe3 |
-| 2027-01-01 | [Add bundled OFL glyph advances and mount font cache in text_measure c…](https://github.com/hugohe3/ppt-master/commit/5e63019fc16ad10ba4be391816ce61d0d3ea2c0a) | hugohe3 |
-| 2027-01-01 | [Update typography prompts, docs, and manifest for curated OFL fonts (…](https://github.com/hugohe3/ppt-master/commit/9c233fa02b7b78506df6bbc764c748eb2670650e) | hugohe3 |
-| 2027-01-01 | [Fix svg_slide external image data URI call arguments](https://github.com/hugohe3/ppt-master/commit/324ae93931f0856007c242bf416b26e2132173fc) | hugohe3 |
-| 2027-01-01 | [Add on-demand OFL font cache, EOT v2.1 embedding, and preview mountin…](https://github.com/hugohe3/ppt-master/commit/8be46efc12de6b264c00fb59a9d3695a12686298) | hugohe3 |
-| 2027-01-01 | [Add curated font catalog, resolver, and stop silent font downgrades (…](https://github.com/hugohe3/ppt-master/commit/2cb4049aa2fe47cdbf59e8f979ccfff07dde03d5) | hugohe3 |
-| 2027-01-01 | [fix(image-backends): harden data URI parsing and pixel-level image va…](https://github.com/hugohe3/ppt-master/commit/5b7f26ce3d64b8f5fe85450ad77718ba3a527f72) | hugohe3 |
-| 2027-01-01 | [fix(svg,pptx): align XML encoding recovery, raster verification, data…](https://github.com/hugohe3/ppt-master/commit/ac13096f958cfff4216b9e01207a7e7c38195c07) | hugohe3 |
-| 2027-01-01 | [fix(source-to-md): harden charset priority, EPUB/IPYNB/web media, SVG…](https://github.com/hugohe3/ppt-master/commit/646c4bfe8881020f0c5a30ec4567c33018d8e6a5) | hugohe3 |
+| 2027-01-02 | [fix(recall,prompts): restore color-coded recall previews, default 9-c…](https://github.com/hugohe3/ppt-master/commit/2930d1c2be38438a2249ad2e52d3e2d056c571eb) | hugohe3 |
+| 2027-01-02 | [refactor(layout,diagram): sharpen grouping-vs-shape boundary and drop…](https://github.com/hugohe3/ppt-master/commit/c408f2decc59749c7083ec846525e95bb6a0921d) | hugohe3 |
+| 2027-01-02 | [docs(layout): prefer unboxed editorial grouping over repetitive box-p…](https://github.com/hugohe3/ppt-master/commit/665d261e0c7f1b64db12ee7136b5541784b15e4a) | hugohe3 |
+| 2027-01-02 | [docs(motion): align workflow and confirm-UI defaults to transition-on…](https://github.com/hugohe3/ppt-master/commit/8a81553a75faaf96f4f14cba6231e3cebb0a2ac4) | hugohe3 |
+| 2027-01-02 | [feat(layout): support explicit foreground cutout 3D depth pop-out acr…](https://github.com/hugohe3/ppt-master/commit/aba37aaa99f3145ca5c3dd9ab171325ddb48426b) | hugohe3 |
+| 2027-01-02 | [docs(color): adopt RYB color-harmony discipline, grayscale value hier…](https://github.com/hugohe3/ppt-master/commit/61d0ddf369b8a57fcef10a6afa74ad2591d26702) | hugohe3 |
+| 2027-01-02 | [feat(color,charts): derive harmonious default chart palettes, neutral…](https://github.com/hugohe3/ppt-master/commit/a7e5a905c86199a30b142df283747524cff8fa56) | hugohe3 |
+| 2027-01-02 | [docs(prompts): adopt per-role composition recall batches and document…](https://github.com/hugohe3/ppt-master/commit/ba3497bf7d0130a93a8a498171b6d1f0dcc354f7) | hugohe3 |
+| 2027-01-02 | [fix(recall,text): add preview fallback, study provenance telemetry, a…](https://github.com/hugohe3/ppt-master/commit/e7ad6c6081817339b57744ff04db81d631b52b26) | hugohe3 |
+| 2027-01-02 | [feat(preview): add Windows PowerPoint COM PDF backend, unified render…](https://github.com/hugohe3/ppt-master/commit/12189da2eec1976c9e4ddcc29f5261fcf39f5c4a) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 
